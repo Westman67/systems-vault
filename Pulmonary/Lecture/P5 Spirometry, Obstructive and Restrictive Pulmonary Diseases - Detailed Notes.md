@@ -50,9 +50,9 @@ Spirometry measures forced expiratory volume and flow. Obstructive disease prima
 - **8-Page Practice:** `P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test without answers.pdf`
 - **5-Page Practice Answers:** `P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test Answers.pdf`
 - **141-Page Duplicate Export:** `PP5 Obstructive and Restrictive Pulmonary Diseases.pdf`
-- **Photo:** `Flow-volume loop in obstructive and restrictive lung diseases.jpg`
+- **Photo:** `Flow-volume loop in obstructive and restrictive lung diseases.webp`
 - **Photo:** `lung-compliance-emphysema-vs-fibrosis.png`
-- **Photo:** `Pulmonary fibrosis.jpg`
+- **Photo:** `Pulmonary fibrosis.webp`
 
 ## Learning objectives
 
@@ -128,10 +128,10 @@ The emphysema case links smoking, alveolar destruction, increased compliance, re
 > [!info] Selected professor-source visuals
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-![[Flow-volume loop in obstructive and restrictive lung diseases.jpg|1000]]
+![[Flow-volume loop in obstructive and restrictive lung diseases.webp|1000]]
 *Flow volume loop in obstructive and restrictive lung diseases.*
 
-![[Pulmonary fibrosis.jpg|1000]]
+![[Pulmonary fibrosis.webp|1000]]
 *Pulmonary fibrosis.*
 
 ## Emphasized Exam Content

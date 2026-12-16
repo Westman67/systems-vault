@@ -45,7 +45,7 @@ cssclasses:
 - **2-Page Handout:** `P2 Respiration Basics Equations.pdf`
 - **Photo:** `lung-volumes-and-capacities-diagram.png`
 - **Photo:** `physiological-lung-volumes-key.png`
-- **Photo:** `Positional changes of the thorax and diaphragm during breathing.jpg`
+- **Photo:** `Positional changes of the thorax and diaphragm during breathing.webp`
 
 ## Learning objectives
 
@@ -93,7 +93,7 @@ Identify tidal oscillations first, then locate maximal inspiration and expiratio
 > [!info] Selected professor-source visuals
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-![[Positional changes of the thorax and diaphragm during breathing.jpg|1000]]
+![[Positional changes of the thorax and diaphragm during breathing.webp|1000]]
 *Positional changes of the thorax and diaphragm during breathing.*
 
 ![[lung-volumes-and-capacities-diagram.webp|1000]]

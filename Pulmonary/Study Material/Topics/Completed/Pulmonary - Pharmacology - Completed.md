@@ -11,7 +11,7 @@ cssclasses:
 
 # Pulmonary Pharmacology — Completed
 
-Therapeutic-purpose and class-organized review from the running [[Pulmonary - Pharmacology|Pharmacology Topic]]. Use the [[Pulmonary Drug Index|Drug Index]] for individual generic-drug retrieval.
+Therapeutic-purpose and class-organized review from the running [[Pulmonary - Pharmacology|Pharmacology Topic]]. Use [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Pulmonary - Drug Comparator]] for side-by-side Step 1 drug comparison and [[Pulmonary Drug Index|Drug Index]] for individual generic-drug retrieval.
 
 > [!important] Lecturer guidance remains separate
 > Use [[Pulmonary - Pharmacology#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary - Pharmacology#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.

@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-16T14:56:00-05:00
+generated_at: 2026-12-16T17:22:49-05:00
 cssclasses:
   - study-guide
 ---
@@ -16,19 +16,19 @@ cssclasses:
 
 ## Vault overview
 
-5 systems · 162 lecture manifests · 0 blocking items · 1 provisional/actionable items
+5 systems · 163 lecture manifests · 0 blocking items · 1 provisional/actionable items
 
 | System | Lectures | Source-ready | Blocking | Concepts | Drugs | Integration | Comprehensive guide |
 |---|---:|---:|---:|---:|---:|---|---|
 | [[Cardiovascular/Cardiovascular Hub\|Cardiovascular]] | 0 | 0 | 0 | 248 | 26 | imported (18 notes) | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide\|imported]] |
-| [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 38 | 38 | 0 | 72 | 40 | 14 notes | [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide\|validated]] |
+| [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 39 | 39 | 0 | 72 | 40 | 14 notes | [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide\|validated]] |
 | [[Renal/Renal Hub\|Renal]] | 41 | 41 | 0 | 31 | 24 | 11 notes | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|validated]] |
 | [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | 6 notes | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
 | [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|validated]] |
 
 ## Actionable attention
 
-> [!success] Zero blocking manifest or source-validation issues across all 162 processed lectures.
+> [!success] Zero blocking manifest or source-validation issues across all 163 processed lectures.
 
 | System | Lecture | Note |
 |---|---|---|
@@ -40,7 +40,7 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 
 | System | PQ supplied | PQ pending (RLS lectures) | PQ N/A (guide-only / Bricks) | PQ not recorded | Optional visual gaps |
 |---|---:|---:|---:|---:|---:|
-| [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 0 | 0 | 0 | 38 | 0 |
+| [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 0 | 0 | 0 | 39 | 0 |
 | [[Renal/Renal Hub\|Renal]] | 19 | 21 | 0 | 1 | 60 |
 | [[Repro/Repro Hub\|Repro]] | 30 | 4 | 2 | 0 | 0 |
 | [[Endo/Endo Hub\|Endo]] | 29 | 4 | 13 | 1 | 119 |
@@ -49,9 +49,9 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 
 Open [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] *(imported review library — 250 concepts, 26 drug references, 17 integration notes; no prospective lecture manifests)*.
 
-### Pulmonary (38 lectures)
+### Pulmonary (39 lectures)
 
-> [!note]- View all 38 lecture manifests · Open [[Pulmonary/Pulmonary Hub|Pulmonary Hub]]
+> [!note]- View all 39 lecture manifests · Open [[Pulmonary/Pulmonary Hub|Pulmonary Hub]]
 > | Lecture | Scope | Source review | Library curation | Picture Quiz |
 > |---|---|---|---|---|
 > | [[P1 Histology of the Respiratory System Review - Detailed Notes\|P1 · Histology of the Respiratory System Review]] | notes | complete | excluded | not_recorded |
@@ -92,6 +92,7 @@ Open [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] *(imported review 
 > | [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes\|P37 · Advanced Spirometry Review - Interactive Workshop]] | notes | complete | excluded | not_recorded |
 > | [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes\|P38 · Mystery Illness Review Session - Interactive Workshop]] | notes | complete | excluded | not_recorded |
 > | [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes\|P39 · Clinical Pathology & Imaging - Interactive Workshop]] | notes | complete | excluded | not_recorded |
+> | [[Pulmonary/Lecture/P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) - Detailed Notes\|P40 · Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology)]] | rls-only | complete | excluded | not_recorded |
 ### Renal (41 lectures)
 
 > [!note]- View all 41 lecture manifests · Open [[Renal/Renal Hub|Renal Hub]]

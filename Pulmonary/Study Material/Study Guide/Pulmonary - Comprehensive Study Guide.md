@@ -11,7 +11,7 @@ cssclasses:
 # Pulmonary — Comprehensive Study Guide
 
 > [!info] How to use this guide
-> This is the canonical system-wide, subject-organized review for P1–P39 (with P22–23 combined). Start here; use completed Topics for domain depth, Integration notes for cross-domain reasoning, Concepts and Drugs for focused retrieval, and canonical detailed lecture notes for source-grounded depth. The Running Study Guide remains the lecture-ordered audit trail.
+> This is the canonical system-wide, subject-organized review for **P1–P40** (with P22–23 combined). Start here; use [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]], [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]], [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]], and [[Pulmonary/Study Material/Study Guide/Pulmonary - Lectures in One Minute|Lectures in One Minute]] for high-yield Step 1 drills; use completed Topics, Integration notes, Concepts, Drugs, and canonical detailed lecture notes for depth. The Running Study Guide remains the lecture-ordered audit trail.
 
 > [!warning] P16 source limitation
 > P16 is intentionally provisional and transcript-only. The encounter's history and examination are included, but missing slides, prior test results, and the final diagnosis are not inferred.
@@ -153,7 +153,7 @@ Minute ventilation = VT × frequency (F). Alveolar ventilation = (VT − dead sp
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — anatomic versus alveolar dead space**
 
-![[Anatomical Vs. Alveolar Dead Space (Minute Ventilation).jpg|700]]
+![[Anatomical Vs. Alveolar Dead Space (Minute Ventilation).webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 
@@ -466,7 +466,7 @@ Centriacinar emphysema is strongly linked to smoking; panacinar disease is the c
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — airway narrowing, hyperinflation, parenchymal destruction, and bronchial dilation**
 
-![[P346 Asthma Pathology.webp|370]] ![[Chronic-Obstructive-Pulmonary-Disease-Chest-Xray.jpg|300]]
+![[P346 Asthma Pathology.webp|370]] ![[Chronic-Obstructive-Pulmonary-Disease-Chest-Xray.webp|300]]
 
 ![[Emphysema-vs-Normal-Chest-Ct.webp|370]] ![[Bronchiectasis-Signet-Ring-Sign.webp|370]]
 <!-- pictures:comprehensive-guide:end -->
@@ -493,7 +493,7 @@ STOP-BANG is sensitive rather than specific. Polysomnography records EEG, airflo
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — obstructive apnea preserves respiratory effort while airflow stops**
 
-![[Pulmonary/Other/Media/Comprehensive Study Guide/Obstructive-Sleep-Apnea.jpg|700]]
+![[Pulmonary/Other/Media/Comprehensive Study Guide/Obstructive-Sleep-Apnea.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 18. Asthma and COPD pharmacology
@@ -518,7 +518,7 @@ Phenotype-directed biologics: omalizumab → IgE, mepolizumab → IL-5, benraliz
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — type-2 inflammatory pathways and biologic targets**
 
-![[Asthma-TH2-Pathways-and-Biologic-Targets.jpg|700]]
+![[Asthma-TH2-Pathways-and-Biologic-Targets.webp|700]]
 
 *Web image: Elisabeth Pakic for Struß and Hohlfeld, Allergologie Select (2021); figure public domain with incorporated CC BY-SA 4.0/CC0 elements. [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC7890935/).*
 <!-- pictures:comprehensive-guide:end -->
@@ -546,15 +546,19 @@ HRCT pattern families are reticular, nodular, increased attenuation, and decreas
 - Extrinsic restriction includes kyphoscoliosis, pectus deformity, ankylosed spine, and pleural thickening or effusion
     - Ankylosing spondylitis can also cause upper-lobe fibrosis or bullae, pleural disease, or pneumothorax
     - Severe neuromuscular or chest wall disease can end in hypoxemic and hypercapnic failure
+- **Restrictive case patterns (`P40` workshop):**
+    - **Chronic occupational/smoking/avian ILD (Case 1):** Basilar crackles, `2+` clubbing, `TLC 69%`, **`DLCO 49%`**, low `PaCO2 34`, and widened **`A-a` gradient (`51 mmHg`)** reflect Fick thickening (`T` ↑, surface area `A` ↓) across asbestosis, silicosis (screen TB), hypersensitivity pneumonitis (pigeon breeder's lung), IPF, and CPFE
+    - **Sarcoidosis (Case 2):** Bilateral hilar adenopathy + recent **erythema nodosum** requires excluding TB/lymphoma/berylliosis, ophthalmology screen (uveitis `10–25%`), and biopsy confirmation (non-necrotizing granulomas + `↑BAL CD4:CD8`, or clinical Löfgren syndrome); wait-and-watch if asymptomatic without organ danger
+    - **Obesity / OSA / OHS (Case 3):** Chest-wall mass loading gives extrapulmonary restriction with **markedly depressed `ERV (36%)` and `FRC (61%)`** yet **preserved `DLCO (80%)`**; manage with PAP, avoiding alcohol/sedatives, lateral sleep positioning, weight loss, or hypoglossal nerve stimulation (`AHI 15–100`, `BMI <32` optimal, `<25%` central/mixed, no concentric palatal collapse)
 
 ![[12 - Restrictive Lung Disease Localization Flow.webp]]
 
-Sources: [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24]] · [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25]]
+Sources: [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24]] · [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25]] · [[Pulmonary/Lecture/P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) - Detailed Notes|P40]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — UIP pattern and asbestos exposure marker**
 
-![[Usual-Interstitial-Pneumonia.jpg|380]] ![[A Asbestos Related Pleural Plaques CT.webp|330]]
+![[Usual-Interstitial-Pneumonia.webp|380]] ![[A Asbestos Related Pleural Plaques CT.webp|330]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning
@@ -591,7 +595,7 @@ Sources: [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — CTPA filling defect and plexiform arteriopathy**
 
-![[Pulmonary Embolism CT Chest.jpg|400]] ![[P010 Primary Pulmonary Hypertension Plexiform Lesion.webp|330]]
+![[Pulmonary Embolism CT Chest.webp|400]] ![[P010 Primary Pulmonary Hypertension Plexiform Lesion.webp|330]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 21. Pulmonary infection: image pattern to organism to source control
@@ -636,7 +640,7 @@ Organism-centered review: [[Pulmonary/Study Material/Organisms/Pulmonary - Organ
 
 ![[P002 Lobar Pneumonia CXR.webp|330]] ![[P002 Lobar Pneumonia Acute Alveolar Inflammation Histology.webp|330]]
 
-![[Streptococcus Pneumoniae with Capsule.jpg|240]] ![[Invasive Aspergillosis.webp|240]] ![[Histoplasmosis Histology.webp|240]]
+![[Streptococcus Pneumoniae with Capsule.webp|240]] ![[Invasive Aspergillosis.webp|240]] ![[Histoplasmosis Histology.webp|240]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 22. Lung cancer and pulmonary-renal syndromes
@@ -723,9 +727,9 @@ Sources: [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]] ·
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — upper-airway emergency and congenital thoracic anatomy**
 
-![[Epiglottitis-Normal-vs-Enlarged-Epiglottis.webp|370]] ![[Congenital-Diaphragmatic-Hernia-Chest-Xray.jpg|370]]
+![[Epiglottitis-Normal-vs-Enlarged-Epiglottis.webp|370]] ![[Congenital-Diaphragmatic-Hernia-Chest-Xray.webp|370]]
 
-![[Pulmonary-sequestration-systemic-feeding-artery-annotated-CT-Hellerhoff.jpg|650]]
+![[Pulmonary-sequestration-systemic-feeding-artery-annotated-CT-Hellerhoff.webp|650]]
 
 *Web image: Hellerhoff, annotated pulmonary sequestration CT/angiography, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lungensequester_rechter_Unterlappen_20tW_-_CT_KM_arteriell_-_001_-_Annotation.jpg), CC BY-SA 4.0.*
 <!-- pictures:comprehensive-guide:end -->
@@ -817,11 +821,11 @@ Sources: [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — workshop pattern recognition and monitoring**
 
-![[Reversible-Obstruction-on-Spirometry-in-Patients-with-Asthma.webp|370]] ![[Flow-Volume-Loop-for-Fixed-Immobile-Upper-Airway-Obstruction.jpg|370]]
+![[Reversible-Obstruction-on-Spirometry-in-Patients-with-Asthma.webp|370]] ![[Flow-Volume-Loop-for-Fixed-Immobile-Upper-Airway-Obstruction.webp|370]]
 
-![[Cystic Fibrosis Pathophysiology.jpg|370]] ![[Finger Clubbing and Hippocratic Nails in Cystic Fibrosis.jpg|370]]
+![[Cystic Fibrosis Pathophysiology.webp|370]] ![[Finger Clubbing and Hippocratic Nails in Cystic Fibrosis.webp|370]]
 
-![[Peak-Flow-Meter-PersonalBest-with-Zone-Markers.jpg|380]]
+![[Peak-Flow-Meter-PersonalBest-with-Zone-Markers.webp|380]]
 
 *Web image: Salicyna, peak-flow meter with zone markers, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peak_flow_meter_Philips_Respironics_PersonalBest_2019-11-29_5272.jpg), CC BY-SA 4.0.*
 <!-- pictures:comprehensive-guide:end -->

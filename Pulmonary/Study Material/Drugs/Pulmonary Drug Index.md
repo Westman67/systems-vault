@@ -9,6 +9,9 @@ cssclasses:
 
 # Pulmonary Drugs
 
+- [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Pulmonary - Drug Comparator]] — side-by-side matrix of all 40 Pulmonary drugs (airway, PAH 4-pathways, CFTR, antifibrotics, antimicrobials, ENT, smoking cessation)
+- [[Pulmonary/Study Material/Topics/Completed/Pulmonary - Pharmacology - Completed|Pulmonary Pharmacology Completed]] — consolidated topic review
+
 - [[Albuterol|Albuterol]] — rapid SABA rescue bronchodilator (P2, P22-23, P34)
 - [[Benralizumab|Benralizumab]] — anti-IL-5R biologic for severe eosinophilic asthma (P22-23, P34)
 - [[Budesonide|Budesonide]] — inhaled/topical glucocorticoid for asthma and selected sinonasal/airway use (P22-23, P33)

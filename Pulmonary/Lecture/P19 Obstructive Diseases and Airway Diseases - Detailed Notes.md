@@ -33,7 +33,7 @@ cssclasses:
 - **23-Page Transcript:** `P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf`
 - **81-Page Lecture Slides:** `P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases _ Airway Diseases (Pathology) - Part 1 Lecture Slides.pdf`
 - **Photo:** `obstructive-lung-diseases.png`
-- **Photo:** `flow-volume-loop-for-small-airway-obstructive-lung-disease.jpg`
+- **Photo:** `flow-volume-loop-for-small-airway-obstructive-lung-disease.webp`
 - **Photo:** `asthma-allergen-pathophysiology.png`
 - **Photo:** `P346_Asthma_Pathology.png`
 - **Photo:** `E_Asthma_Mucus_Plug_Histology.png`
@@ -124,7 +124,7 @@ Severe asthma traps air dynamically and can progress to respiratory failure. Chr
 ![[obstructive-lung-diseases.webp|1000]]
 *Compact pathology overview linking asthma, chronic bronchitis, emphysema, bronchiectasis, cystic fibrosis, and bronchiolitis to representative visuals.*
 
-![[flow-volume-loop-for-small-airway-obstructive-lung-disease.jpg|1000]]
+![[flow-volume-loop-for-small-airway-obstructive-lung-disease.webp|1000]]
 *Shows the scooped expiratory limb, air trapping, increased residual volume, and reduced vital capacity emphasized in the lecture.*
 
 ## Organisms Mentioned

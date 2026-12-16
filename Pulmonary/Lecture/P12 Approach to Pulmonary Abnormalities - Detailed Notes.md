@@ -37,17 +37,17 @@ cssclasses:
 - **15-Page RLS:** `P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) RLS.pdf`
 - **15-Page Transcript:** `P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf`
 - **Photo:** `Facial features in chronic bronchitis.jpg`
-- **Photo:** `P038_Lung_Physical_Exam_Digital_Clubbing.jpeg`
+- **Photo:** `P038_Lung_Physical_Exam_Digital_Clubbing.webp`
 - **Photo:** `P102_Barrel_Chest.png`
 - **Photo:** `P279_Lung_Auscultation_01.png`
 - **Photo:** `P279_Lung_Auscultation_02.png`
 - **Photo:** `P288_Fremitus_01.png`
 - **Photo:** `P289_Tracheal_Deviation_01.png`
 - **Photo:** `P289_Tracheal_Deviation_02.png`
-- **Photo:** `Positional changes of the thorax and diaphragm during breathing.jpg`
+- **Photo:** `Positional changes of the thorax and diaphragm during breathing.webp`
 - **Photo:** `Thoracic deformities.jpg`
 - **Photo:** `_review-contact-sheet.jpg`
-- **Photo:** `hyperinflation-in-obstructive-lung-disease.jpg`
+- **Photo:** `hyperinflation-in-obstructive-lung-disease.webp`
 - **Photo:** `physical-exam-findings-in-lung-disease.png`
 - **Photo:** `right-pleural-effusion-percussion.png`
 - **Photo:** `tactile-fremitus-pneumonia-vs-pleural-effusion.png`
@@ -113,7 +113,7 @@ At the bedside, use the complete inspection, palpation, percussion, and ausculta
 > [!info] Pulmonary Pictures supplement
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-![[P038_Lung_Physical_Exam_Digital_Clubbing.jpeg|1000]]
+![[P038_Lung_Physical_Exam_Digital_Clubbing.webp|1000]]
 *Clear clinical photograph of digital clubbing, an emphasized general-appearance finding.*
 
 ![[P102_Barrel_Chest.webp|1000]]

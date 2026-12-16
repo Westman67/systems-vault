@@ -118,7 +118,7 @@ For COPD, tiotropium is the lecture's preferred initial maintenance answer. LAMA
 ![[P386_COPD_and_Asthma_-_Medication_Overview.webp|1000]]
 *Compact class tree connects the major asthma and COPD drug classes to the exemplar generic drugs emphasized in the lecture.*
 
-![[Mechanism of action- asthma medication.jpg|1000]]
+![[Mechanism of action- asthma medication.webp|1000]]
 *Integrated airway diagram locates beta2 agonists, steroids, antimuscarinics, leukotriene modifiers, and biologics along the inflammatory and smooth-muscle pathways.*
 
 ## Emphasized Exam Content
