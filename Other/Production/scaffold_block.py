@@ -1,0 +1,334 @@
+#!/usr/bin/env python3
+"""
+Scaffold a new medical-school block inside Systems Vault following Next-Block Blueprint.md.
+
+Usage:
+  python3 scaffold_block.py "GI" --dry-run
+  python3 scaffold_block.py "GI" --external-sources "/Users/chriselwell/Desktop/GI/Lectures" --external-pictures "/Users/chriselwell/Desktop/GI Pictures"
+  python3 scaffold_block.py "Neuro" --update-bookmarks
+"""
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+CONTENT_ROOT = Path("/Users/chriselwell/Desktop/Systems Vault/Systems Vault")
+OUTER_VAULT = CONTENT_ROOT.parent
+
+
+def build_files(system: str, ext_sources: str, ext_pictures: str) -> dict[Path, str]:
+    sdir = CONTENT_ROOT / system
+    sm = sdir / "Study Material"
+
+    hub = f"""---
+title: {system} Hub
+type: system-hub
+system: {system}
+status: active
+cssclasses:
+  - study-guide
+---
+
+# {system}
+
+> [!info] Module setup
+> Scaffolded with the lean 5-layer blueprint ([[Other/Next-Block Blueprint|Next-Block Blueprint]]). Update assessment dates, lecture schedule, and exam-scope cues once the syllabus arrives.
+
+## Start here
+
+- **Active exam prep:** [[{system}/Study Material/Study Guide/{system} - Quiz 1 Study Map|{system} Quiz 1 Study Map]] · [[{system}/Study Material/Study Guide/{system} - Final Study Map|{system} Final Study Map]]
+- **Fast daily review:** [[{system}/Study Material/Study Guide/{system} - Lectures in One Minute|Lectures in One Minute]] · [[{system}/Study Material/Study Guide/{system} - Emphasized Exam Content|Emphasized Exam Content]]
+- **Side-by-side comparators:** [[{system}/Study Material/Conditions/{system} - Condition Comparators|Condition Comparators]] · [[{system}/Study Material/Conditions/{system} - Conditions Quick HY Review|Conditions Quick HY Review]] · [[{system}/Study Material/Drugs/{system} - Drug Comparator|Drug Comparator]]
+- **Live lecture index:** [[{system}/Lecture/{system} - Lecture Index|{system} Lecture Index]] · [[Other/Bases/Vault Lectures.base|Vault Lectures Base]]
+
+## Assessments
+
+| Assessment | Date | Weight | Scope / Map |
+|---|---|---:|---|
+| **Quiz 1** | TBD | TBD | [[{system}/Study Material/Study Guide/{system} - Quiz 1 Study Map\\|Quiz 1 Study Map]] |
+| **Final exam** | TBD | TBD | [[{system}/Study Material/Study Guide/{system} - Final Study Map\\|Final Study Map]] |
+
+## Per-exam-unit Integration checkpoints
+
+Build integration pathways **at the end of each exam unit** (never wait until finals week):
+
+- [ ] **Quiz 1 unit:** *(list 2–4 cross-lecture reasoning pathways once Week 1–2 lectures arrive)*
+- [ ] **Final / late-block unit:** *(list 2–4 late-block pathways — required before `complete-system` passes)*
+
+## Source locations (external & read-only)
+
+| Role | Location |
+|---|---|
+| **Lecture sources (RLS, Slides, Transcripts)** | `{ext_sources}` |
+| **Pictures & Slide Exports (originals)** | `{ext_pictures}` |
+| **Vault media (WebP q85 ≤1,800 px)** | `{system}/Other/Media/<ID>/` |
+| **Manifests & validation** | `{system}/Other/Production/` |
+"""
+
+    lecture_index = f"""---
+title: {system} - Lecture Index
+type: lecture-index
+system: {system}
+status: active
+cssclasses:
+  - study-guide
+---
+
+# {system} — Lecture Index
+
+Each lecture has one canonical flat detailed note in `{system}/Lecture/` (target ≤3,500 words, bold ≤15–20%). Source files remain external and read-only.
+
+## Live View (Obsidian Base)
+
+![[Other/Bases/Vault Lectures.base#All Lectures by System]]
+
+## Lecture Log
+
+| ID | Lecture | Exam Unit | Canonical Note | Source Status |
+|---|---|---|---|---|
+"""
+
+    one_min = f"""---
+title: {system} - Lectures in One Minute
+type: study-guide
+system: {system}
+status: active
+cssclasses:
+  - study-guide
+---
+
+# {system} — Lectures in One Minute
+
+> [!info] Budget rule
+> Strictly **3–5 bullets (≤100 words) per lecture** so the entire block stays readable in ~15 minutes.
+"""
+
+    emphasized = f"""---
+title: {system} - Emphasized Exam Content
+type: study-guide
+system: {system}
+status: active
+cssclasses:
+  - study-guide
+---
+
+# {system} — Emphasized Exam Content
+
+Explicit lecturer exam cues, repeated stress points, and confirmed "not tested" boundaries captured from transcripts and slide notes.
+"""
+
+    quiz1_map = f"""---
+title: {system} - Quiz 1 Study Map
+type: study-map
+system: {system}
+status: active
+exam_unit: Quiz 1
+cssclasses:
+  - study-guide
+---
+
+# {system} — Quiz 1 Study Map
+
+> [!info] Assessment scope
+> Date: TBD · Weight: TBD · Covers lectures tagged `exam_unit: Quiz 1`.
+
+## In-Scope Lectures
+
+![[Other/Bases/Vault Lectures.base#By Exam Unit]]
+
+## Must-Know Comparators & Integration Pathways
+
+- 
+
+## Explicitly Out of Scope
+
+- 
+"""
+
+    final_map = f"""---
+title: {system} - Final Study Map
+type: study-map
+system: {system}
+status: active
+exam_unit: Final
+cssclasses:
+  - study-guide
+---
+
+# {system} — Final Study Map
+
+> [!info] Assessment scope
+> Date: TBD · Weight: TBD · Cumulative — highlight late-block heavy topics here.
+
+## High-Yield Priorities
+
+- [[{system}/Study Material/Study Guide/{system} - Emphasized Exam Content|Emphasized Exam Content]]
+- [[{system}/Study Material/Conditions/{system} - Condition Comparators|Condition Comparators]]
+- [[{system}/Study Material/Drugs/{system} - Drug Comparator|Drug Comparator]]
+"""
+
+    drug_comp = f"""---
+title: {system} - Drug Comparator
+type: comparator
+system: {system}
+status: active
+cssclasses:
+  - study-guide
+---
+
+# {system} — Drug Comparator
+
+> [!info] Pharmacology completeness rule
+> Every lecture teaching pharmacology MUST route its drug classes here (class-level tables first; avoid near-identical per-drug clone notes).
+
+| Class | Prototypes | Mechanism / Target | Primary Clinical Uses | Signature Adverse Effects / Contraindications | Source |
+|---|---|---|---|---|---|
+"""
+
+    cond_comp = f"""---
+title: {system} - Condition Comparators
+type: condition-comparator
+system: {system}
+status: active
+cssclasses:
+  - study-guide
+---
+
+# {system} — Condition Comparators
+
+> [!info] Scope
+> Core and Comparator conditions only (incidental mentions excluded; synonyms merged to one canonical heading). Link organ-grouped comparator sheets below.
+
+## Organ / Topic Comparator Sheets
+
+- *(Add links to `{system}/Study Material/Conditions/Comparator/{system} - <Group>.md` as lectures are processed)*
+"""
+
+    cond_hy = f"""---
+title: {system} - Conditions Quick HY Review
+type: conditions-quick-hy
+system: {system}
+status: active
+cssclasses:
+  - study-guide
+---
+
+# {system} — Conditions Quick HY Review
+
+High-yield 3-line discriminator cards for **Core** and **Comparator** conditions only.
+"""
+
+    integ_json = json.dumps(
+        {
+            "schema_version": 2,
+            "system": system,
+            "exam_units_checked": [],
+            "candidates": [],
+            "waived": [],
+            "unresolved": [],
+            "built_notes": [],
+            "validated": False,
+        },
+        indent=2,
+    ) + "\n"
+
+    return {
+        sdir / f"{system} Hub.md": hub,
+        sdir / "Lecture" / f"{system} - Lecture Index.md": lecture_index,
+        sm / "Study Guide" / f"{system} - Lectures in One Minute.md": one_min,
+        sm / "Study Guide" / f"{system} - Emphasized Exam Content.md": emphasized,
+        sm / "Study Guide" / f"{system} - Quiz 1 Study Map.md": quiz1_map,
+        sm / "Study Material": None,  # unused placeholder
+        sm / "Study Guide" / f"{system} - Final Study Map.md": final_map,
+        sm / "Drugs" / f"{system} - Drug Comparator.md": drug_comp,
+        sm / "Conditions" / f"{system} - Condition Comparators.md": cond_comp,
+        sm / "Conditions" / f"{system} - Conditions Quick HY Review.md": cond_hy,
+        sdir / "Other" / "Production" / "integration-resolution.json": integ_json,
+    }
+
+
+def update_bookmarks(system: str, dry_run: bool) -> None:
+    bm_path = OUTER_VAULT / ".obsidian" / "bookmarks.json"
+    data = json.loads(bm_path.read_text(encoding="utf-8"))
+    new_group = {
+        "type": "group",
+        "ctime": 1796500000000,
+        "title": f"{system} — Active Study",
+        "items": [
+            {"type": "file", "ctime": 1796500000001, "path": f"Systems Vault/{system}/{system} Hub.md", "title": f"{system} Hub"},
+            {"type": "file", "ctime": 1796500000002, "path": f"Systems Vault/{system}/Study Material/Study Guide/{system} - Quiz 1 Study Map.md", "title": f"{system} Quiz 1 Study Map"},
+            {"type": "file", "ctime": 1796500000003, "path": f"Systems Vault/{system}/Study Material/Study Guide/{system} - Lectures in One Minute.md", "title": "Lectures in One Minute"},
+            {"type": "file", "ctime": 1796500000004, "path": f"Systems Vault/{system}/Study Material/Conditions/{system} - Condition Comparators.md", "title": "Condition Comparators"},
+            {"type": "file", "ctime": 1796500000005, "path": f"Systems Vault/{system}/Study Material/Drugs/{system} - Drug Comparator.md", "title": "Drug Comparator"},
+        ],
+    }
+    # Keep Vault Control & Bases group, replace any older active block group or prepend new group
+    kept = [it for it in data.get("items", []) if it.get("title") == "Vault Control & Bases"]
+    data["items"] = kept + [new_group]
+    if dry_run:
+        print(f"[DRY RUN] Would update {bm_path} with '{system} — Active Study' bookmark group.")
+    else:
+        bm_path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+        print(f"Updated {bm_path} with '{system} — Active Study' bookmark group.")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Scaffold a new medical block in Systems Vault.")
+    parser.add_argument("system", help="Exact block/system folder name (e.g., GI, Neuro, Heme)")
+    parser.add_argument("--external-sources", default=None, help="External read-only lecture source path")
+    parser.add_argument("--external-pictures", default=None, help="External read-only pictures path")
+    parser.add_argument("--update-bookmarks", action="store_true", help="Rotate Obsidian bookmarks to this new block")
+    parser.add_argument("--dry-run", action="store_true", help="Preview folders/files without writing")
+    args = parser.parse_args()
+
+    system = args.system.strip()
+    if not system or "/" in system or "\\" in system:
+        print("Error: system name must be a clean folder name without slashes.", file=sys.stderr)
+        return 1
+
+    ext_sources = args.external_sources or f"/Users/chriselwell/Desktop/{system}/Lectures/"
+    ext_pictures = args.external_pictures or f"/Users/chriselwell/Desktop/{system} Pictures/"
+
+    sdir = CONTENT_ROOT / system
+    extra_dirs = [
+        sdir / "Lecture",
+        sdir / "Study Material" / "Study Guide",
+        sdir / "Study Material" / "Conditions" / "Comparator",
+        sdir / "Study Material" / "Drugs",
+        sdir / "Study Material" / "Concepts",
+        sdir / "Study Material" / "Integration",
+        sdir / "Other" / "Media",
+        sdir / "Other" / "Production",
+    ]
+
+    files = {k: v for k, v in build_files(system, ext_sources, ext_pictures).items() if v is not None}
+
+    if args.dry_run:
+        print(f"[DRY RUN] Would create {len(extra_dirs)} directories and {len(files)} starter files under {sdir}:")
+        for p in sorted(files):
+            status = "EXISTS (skip)" if p.exists() else "CREATE"
+            print(f"  [{status}] {p.relative_to(CONTENT_ROOT)}")
+    else:
+        for d in extra_dirs:
+            d.mkdir(parents=True, exist_ok=True)
+        created = 0
+        skipped = 0
+        for p, content in sorted(files.items()):
+            if p.exists():
+                skipped += 1
+                print(f"  [SKIP existing] {p.relative_to(CONTENT_ROOT)}")
+            else:
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(content, encoding="utf-8")
+                created += 1
+                print(f"  [CREATED] {p.relative_to(CONTENT_ROOT)}")
+        print(f"Scaffold complete for '{system}': {created} files created, {skipped} skipped.")
+
+    if args.update_bookmarks:
+        update_bookmarks(system, args.dry_run)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
