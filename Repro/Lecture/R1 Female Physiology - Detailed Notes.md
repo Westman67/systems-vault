@@ -46,7 +46,7 @@ cssclasses:
     - **Thelarche** is the onset of breast development
     - **Adrenarche** is increased adrenal androgen (male-type sex steroid) secretion
 
-![[Repro/Other/Media/3rd Party/R1/Female sexual maturity rating (Tanner stages) - Diagram.jpg|400]]
+![[Repro/Other/Media/3rd Party/R1/Female sexual maturity rating (Tanner stages) - Diagram.webp|400]]
 
 *3rd Party, R1 · Diagram · Female sexual maturity rating (Tanner stages)*
 
@@ -57,7 +57,7 @@ cssclasses:
     - Lower leptin in athletes is associated with later menarche
     - Leptin is described as accelerating hypothalamic GnRH (gonadotropin-releasing hormone) pulses
 
-![[Repro/Other/Media/3rd Party/R1/Normal pubertal growth in girls - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R1/Normal pubertal growth in girls - Diagram.webp|420]]
 
 *3rd Party, R1 · Diagram · Normal pubertal growth in girls*
 
@@ -465,7 +465,7 @@ flowchart TD
 
 *3rd Party, R1 · Table · Overview of combined hormonal contraceptives*
 
-![[Repro/Other/Media/3rd Party/R1/Diaphragm contraceptive - Diagram.jpg|440]]
+![[Repro/Other/Media/3rd Party/R1/Diaphragm contraceptive - Diagram.webp|440]]
 
 *3rd Party, R1 · Diagram · Diaphragm contraceptive*
 
@@ -506,15 +506,15 @@ flowchart TD
 
 *Sources RLS pp. 35–37 and transcript pp. 10–11*
 
-![[Repro/Other/Media/3rd Party/R1/Copper IUD - Diagram.jpg|480]]
+![[Repro/Other/Media/3rd Party/R1/Copper IUD - Diagram.webp|480]]
 
 *3rd Party, R1 · Diagram · Copper IUD*
 
-![[Repro/Other/Media/3rd Party/R1/Levonorgestrel IUD - Diagram.jpg|480]]
+![[Repro/Other/Media/3rd Party/R1/Levonorgestrel IUD - Diagram.webp|480]]
 
 *3rd Party, R1 · Diagram · Levonorgestrel IUD*
 
-![[Repro/Other/Media/3rd Party/R1/Subdermal progestin implant - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R1/Subdermal progestin implant - Diagram.webp|420]]
 
 *3rd Party, R1 · Diagram · Subdermal progestin implant*
 
@@ -542,7 +542,7 @@ flowchart TD
 
 *Sources RLS pp. 38–39 and transcript pp. 11–12*
 
-![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp|640]]
 
 *3rd Party, R1 · Diagram · Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis*
 

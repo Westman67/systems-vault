@@ -70,8 +70,8 @@
     "lecturer_emphasis_ledger": "Repro/Other/Production/R4 - Menopause/lecturer-emphasis-ledger.json",
     "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
-      "Repro/Study Material/Conditions/Neonatal and Menopausal Conditions.md"
+      "Repro/Study Material/Conditions/Comparator/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Comparator/Neonatal and Menopausal Conditions.md"
     ]
   },
   "validation": {

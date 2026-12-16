@@ -89,9 +89,9 @@
     "lecturer_emphasis_ledger": "Repro/Other/Production/R2 - Male Physiology/lecturer-emphasis-ledger.json",
     "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
-      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
-      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md"
+      "Repro/Study Material/Conditions/Comparator/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Comparator/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Comparator/Scrotal and Testicular Conditions.md"
     ]
   },
   "validation": {

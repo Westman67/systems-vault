@@ -102,7 +102,7 @@ Several conditions lower GnRH secretion and therefore LH and FSH, which halts ov
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp|640]]
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis*
 
@@ -247,7 +247,7 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 *3rd Party, R5 · Table · Differences of sex development*
 
-![[Repro/Other/Media/3rd Party/R5/Androgen insensitivity syndrome - Diagram.jpg|360]]
+![[Repro/Other/Media/3rd Party/R5/Androgen insensitivity syndrome - Diagram.webp|360]]
 
 *3rd Party, R5 · Diagram · Androgen insensitivity syndrome*
 
@@ -255,7 +255,7 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 *3rd Party, R5 · Table · Development of external genitalia*
 
-![[Repro/Other/Media/3rd Party/R5/Genital development - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R5/Genital development - Diagram.webp|420]]
 
 *3rd Party, R5 · Diagram · Genital development*
 
@@ -499,7 +499,7 @@ Falling estrogen acts on the hypothalamus, genital tract, bone, and CNS, and it 
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.jpg|500]]
+![[Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.webp|500]]
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
@@ -1021,7 +1021,7 @@ R17 adds that p57 is lost in complete mole and retained in partial mole, that a 
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.jpg|500]]
+![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.webp|500]]
 
 *3rd Party, R5 · Diagram · Cervical effacement and dilation*
 

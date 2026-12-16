@@ -335,7 +335,7 @@ cssclasses:
 
 - Normal fetal lung development with adequate surfactant synthesis and secretion is critical for neonatal survival
 
-![[Repro/Other/Media/3rd Party/R7/Stages of lung development - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R7/Stages of lung development - Diagram.webp|640]]
 
 *3rd Party, R7 · Diagram · Stages of lung development*
 

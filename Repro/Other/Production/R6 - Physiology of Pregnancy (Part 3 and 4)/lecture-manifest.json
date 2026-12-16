@@ -70,7 +70,7 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R6 - Physiology of Pregnancy (Part 3 and 4)/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md"
+      "Repro/Study Material/Conditions/Comparator/Menstrual and Endocrine Disorders.md"
     ]
   },
   "validation": {

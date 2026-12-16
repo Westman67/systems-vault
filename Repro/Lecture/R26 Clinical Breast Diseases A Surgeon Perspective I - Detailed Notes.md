@@ -448,8 +448,8 @@ cssclasses:
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Cancer|Cancer Condition Comparator]]
-- [[Repro/Study Material/Conditions/Skin and Breast Development|Skin and Breast Development Condition Comparator]]
+- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
+- [[Skin and Breast Development|Skin and Breast Development Condition Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
 - [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]

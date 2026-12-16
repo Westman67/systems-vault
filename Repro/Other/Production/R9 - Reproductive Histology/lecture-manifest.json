@@ -55,7 +55,7 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R9 - Reproductive Histology/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md"
+      "Repro/Study Material/Conditions/Comparator/Scrotal and Testicular Conditions.md"
     ]
   },
   "validation": {

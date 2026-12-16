@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-16T14:25:33-05:00
+generated_at: 2026-12-16T14:35:53-05:00
 cssclasses:
   - study-guide
 ---
@@ -23,7 +23,7 @@ cssclasses:
 | [[Cardiovascular/Cardiovascular Hub\|Cardiovascular]] | 0 | 0 | 0 | 248 | 26 | imported (18 notes) | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide\|imported]] |
 | [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 38 | 38 | 0 | 72 | 40 | 14 notes | [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide\|validated]] |
 | [[Renal/Renal Hub\|Renal]] | 41 | 41 | 0 | 31 | 24 | 11 notes | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|validated]] |
-| [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | none built (0 notes) | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
+| [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | 6 notes | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
 | [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|validated]] |
 
 ## Actionable attention

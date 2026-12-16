@@ -9,7 +9,7 @@ cssclasses:
 
 # Repro Conditions Study Review
 
-This review groups every condition named in the Repro lectures by clinical and pathologic reasoning, with each entry preserving its taught aliases, role, and source links. Use the [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] to find a name, the [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]] for look-alike contrasts, and the [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide|Comprehensive Study Guide]] for the integrated review. The canonical detailed lecture notes remain the source audit layer
+This review groups every condition named in the Repro lectures by clinical and pathologic reasoning, with each entry preserving its taught aliases, role, and source links. Use the [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] to find a name, the [[Repro - Condition Comparators|Condition Comparators]] for look-alike contrasts, and the [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide|Comprehensive Study Guide]] for the integrated review. The canonical detailed lecture notes remain the source audit layer
 
 | Group | Entries | Core | Comparator | Limited mentions |
 | --- | ---: | ---: | ---: | ---: |

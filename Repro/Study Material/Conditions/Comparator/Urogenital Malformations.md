@@ -10,7 +10,7 @@ cssclasses:
 
 # Urogenital Malformations
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
 
 > [!info] How to use this note
 > Compare the kidney, ureter, bladder, urethral, and uterine malformations taught in R8 and R11 by the embryologic step that failed
@@ -486,7 +486,7 @@ flowchart TD
 
 ## Related
 
-- [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro - Condition Comparators|Condition Comparators hub]]
 - [[Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
 - [[Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Mullerian Duct Anomalies and Their Clinical Consequences]]
 - [[Repro - Clinical|Clinical Topic]]

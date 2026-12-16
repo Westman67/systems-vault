@@ -59,10 +59,10 @@
     ],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md",
-      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
-      "Repro/Study Material/Conditions/Cancer.md",
-      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+      "Repro/Study Material/Conditions/Comparator/Uterine and Ovarian Conditions.md",
+      "Repro/Study Material/Conditions/Comparator/Scrotal and Testicular Conditions.md",
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md",
+      "Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R31 - Pathology of the GU System Radiology/lecturer-emphasis-ledger.json"
   },

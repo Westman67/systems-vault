@@ -875,7 +875,7 @@ The lecturer says to read PSA with the patient's age, that an elevated PSA needs
 - Male stress incontinence is mostly iatrogenic after radical prostatectomy
 - The lecturer says micturition innervation and the hematuria risk table need not be memorized
 
-The lecturer says sterile pyuria and *S. saprophyticus* are favorite test items and that ischemic priapism is an emergency. Concept notes are [[Repro/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]] and [[Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]], with the [[Repro/Study Material/Conditions/Urinary Tract Infection and Incontinence|comparator]]
+The lecturer says sterile pyuria and *S. saprophyticus* are favorite test items and that ischemic priapism is an emergency. Concept notes are [[Repro/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]] and [[Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]], with the [[Urinary Tract Infection and Incontinence|comparator]]
 
 [[R23 Clinical GU II - Detailed Notes|Detailed R23 teaching and source discrepancies]]
 <!-- lecture:R23:end -->

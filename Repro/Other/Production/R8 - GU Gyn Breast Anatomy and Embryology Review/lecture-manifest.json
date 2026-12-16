@@ -46,11 +46,11 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R8 - GU Gyn Breast Anatomy and Embryology Review/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
-      "Repro/Study Material/Conditions/Urogenital Malformations.md",
-      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
-      "Repro/Study Material/Conditions/Skin and Breast Development.md",
-      "Repro/Study Material/Conditions/Cancer.md"
+      "Repro/Study Material/Conditions/Comparator/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Comparator/Urogenital Malformations.md",
+      "Repro/Study Material/Conditions/Comparator/Scrotal and Testicular Conditions.md",
+      "Repro/Study Material/Conditions/Comparator/Skin and Breast Development.md",
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md"
     ]
   },
   "validation": {

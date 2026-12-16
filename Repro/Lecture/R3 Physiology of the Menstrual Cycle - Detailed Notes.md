@@ -158,7 +158,7 @@ flowchart TD
 
 *Course study map of dysmenorrhea causes and treatments as taught*
 
-![[Repro/Other/Media/3rd Party/R3/Adenomyosis vs fibroids - Diagram.jpg|460]]
+![[Repro/Other/Media/3rd Party/R3/Adenomyosis vs fibroids - Diagram.webp|460]]
 
 *3rd Party, R3 · Diagram · Adenomyosis vs fibroids*
 
@@ -219,7 +219,7 @@ flowchart TD
     - **Primary amenorrhea is no menstrual cycle by age 16**
     - **Secondary amenorrhea is a menstrual cycle that has stopped for at least three months**
 
-![[Repro/Other/Media/3rd Party/R3/Primary amenorrhea evaluation - Algorithm.jpg|540]]
+![[Repro/Other/Media/3rd Party/R3/Primary amenorrhea evaluation - Algorithm.webp|540]]
 
 *3rd Party, R3 · Algorithm · Primary amenorrhea evaluation*
 
@@ -235,7 +235,7 @@ flowchart TD
     - Premature ovarian failure (loss of ovarian function at a young age)
     - Cushing's disease (high cortisol from a pituitary ACTH-secreting tumor)
 
-![[Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.jpg|360]]
+![[Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.webp|360]]
 
 *3rd Party, R3 · Diagram · Prolactin & amenorrhea*
 

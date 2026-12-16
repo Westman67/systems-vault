@@ -388,7 +388,7 @@ The notes describe an initial testosterone flare followed after roughly 1–3 we
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp|640]]
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis*
 
@@ -406,7 +406,7 @@ The notes describe an initial testosterone flare followed after roughly 1–3 we
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp|640]]
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis*
 

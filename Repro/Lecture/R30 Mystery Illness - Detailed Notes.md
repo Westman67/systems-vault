@@ -532,8 +532,8 @@ flowchart TD
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Neonatal and Menopausal Conditions|Neonatal and Menopausal Conditions Comparator]]
-- [[Repro/Study Material/Conditions/Menstrual and Endocrine Disorders|Menstrual and Endocrine Disorders Comparator]]
+- [[Neonatal and Menopausal Conditions|Neonatal and Menopausal Conditions Comparator]]
+- [[Menstrual and Endocrine Disorders|Menstrual and Endocrine Disorders Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
 - [[Repro - Physiology|Physiology Topic]]
 - [[Repro - Pharmacology|Pharmacology Topic]]

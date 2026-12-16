@@ -10,10 +10,10 @@ cssclasses:
 
 # Cancer Molecular Markers Chart
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Cancer|Cancer]] · [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Reproductive Cancers|Repro - Reproductive Cancers]] · [[Repro - Condition Comparators|Condition Comparators]]
 
 > [!info] What this chart is
-> One lookup for every gene change, immunostain, serum marker, virus, and cell of origin taught for the cancers on the [[Repro/Study Material/Conditions/Cancer|Cancer]] page
+> One lookup for every gene change, immunostain, serum marker, virus, and cell of origin taught for the cancers on the [[Repro - Reproductive Cancers|Repro - Reproductive Cancers]] page
 > - A dash means the lecture did not teach a value, and nothing was filled in from outside the course
 > - Several lecturers say the full immunostain panels are **not for memorization**, so the bold entries are the ones the lectures stress
 > - This is a source-backed study comparison, not clinical guidance

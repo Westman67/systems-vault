@@ -58,8 +58,8 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R12 - Gyn Pathology II/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Cancer.md",
-      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md"
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md",
+      "Repro/Study Material/Conditions/Comparator/Uterine and Ovarian Conditions.md"
     ],
     "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md"
   },

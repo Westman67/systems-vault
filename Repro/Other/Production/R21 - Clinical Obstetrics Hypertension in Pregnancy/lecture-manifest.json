@@ -61,7 +61,7 @@
     ],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Hypertensive Disorders of Pregnancy.md"
+      "Repro/Study Material/Conditions/Comparator/Hypertensive Disorders of Pregnancy.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R21 - Clinical Obstetrics Hypertension in Pregnancy/lecturer-emphasis-ledger.json"
   },

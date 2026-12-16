@@ -10,76 +10,101 @@ cssclasses:
 # Repro
 
 > [!info] Module setup
-> R0 is the module orientation lecture and syllabus, which teach no disease content. R1 female physiology, R2 male physiology, R3 physiology of the menstrual cycle, R4 menopause, R5 physiology of pregnancy including parts 3 and 4, R6 physiology of pregnancy parts 3 and 4 as a dedicated note, R7 neo-natal physiology, R9 reproductive histology, R10 gynecologic pathology part 1, R11 imaging anatomy and physiology, R12 gynecologic pathology part 2, R15 and R16 lower genitourinary pathology parts 1 and 2, R17 placenta pathology, R18 breast pathology, R19 clinical gynecology primary and secondary amenorrhea, R21 clinical obstetrics hypertension in pregnancy, R22 and R23 clinical urology, R24 GU pharmacology, R25 sex hormone antagonists, R26 clinical breast diseases, R27 and R28 clinical gynecologic oncology parts 1 and 2, R29 GU and GYN case review, R30 mystery illness on menopause and amenorrhea, R31 and R32 radiology of GU and gynecologic pathology with interactive cases, R33 nutrition and pregnancy, R13 puberty, R14.1 and R14.2 clinical case studies, and R20 sex hormone pharmacology are source-reconciled lectures with lecture photos from the Repro Pictures study-visual export. The later lecture sequence is not yet confirmed.
+> The Reproductive module is the second module of the Renal–Reproduction–Endocrine course (Academic Year 2026–27) and runs Oct 28 to Nov 19, 2026. It covers female and male HPG physiology, menstrual cycle and menopause, pregnancy and neonatal transition, GU/GYN/breast embryology and histology, GYN/GU/placental/breast pathology, primary and secondary amenorrhea, hypertension in pregnancy, reproductive and urologic pharmacology, GYN/GU oncology, and GU radiology. All **36 processed units** (`R0`–`R33` including `R14.1` and `R14.2`, plus `RX`) are source-verified and integrated across the Comprehensive Study Guide, Condition Comparators, Drug/Hormone Comparators, Emphasized Exam Content, and Integration layers.
 
-## Start here
+## Start here (Step 1 & Cumulative Review)
 
-- [[Repro - Lecture Index|Repro - Lecture Index]]
-- [[R0 Repro Syllabus - Detailed Notes|R0 Syllabus]]
-- [[R1 Female Physiology - Detailed Notes|R1 Female Physiology]]
-- [[R2 Male Physiology - Detailed Notes|R2 Male Physiology]]
-- [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 Physiology of the Menstrual Cycle]]
-- [[R4 Menopause - Detailed Notes|R4 Menopause]]
-- [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 Physiology of Pregnancy (Part 1 and 2)]]
-- [[R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 Physiology of Pregnancy (Part 3 and 4)]]
-- [[R7 Neo-Natal Physiology - Detailed Notes|R7 Neo-Natal Physiology]]
-- [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8 GU Gyn Breast Anatomy and Embryology Review]]
-- [[R9 Reproductive Histology - Detailed Notes|R9 Reproductive Histology]]
-- [[R10 Gyn Pathology I - Detailed Notes|R10 Gyn Pathology I]]
-- [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 GU Gyn Anatomy Physiology Through Imaging]]
-- [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
-- [[R13 Puberty and Transgender Health - Detailed Notes|R13 Puberty and Transgender Health]]
-- [[R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes|R14.1 Physiologist and Physician Clinical Case Studies]]
-- [[R14.2 Puberty Case Study - Detailed Notes|R14.2 Puberty Case Study]]
-- [[R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
-- [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
-- [[R17 Placenta Pathology - Detailed Notes|R17 Placenta Pathology]]
-- [[R18 Pathology of Breast Diseases - Detailed Notes|R18 Pathology of Breast Diseases]]
-- [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 Clinical Gyn Primary and Secondary Amenorrhea]]
-- [[R20 Sex Hormones Pharm - Detailed Notes|R20 Sex Hormones Pharm]]
-- [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 Clinical Obstetrics Hypertension in Pregnancy]]
-- [[R22 Clinical GU I - Detailed Notes|R22 Clinical GU I]]
-- [[R23 Clinical GU II - Detailed Notes|R23 Clinical GU II]]
-- [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 Pharmacology Therapy for GU Disorders]]
-- [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 Sex Hormones Pharmacology III]]
-- [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 Clinical Breast Diseases A Surgeon Perspective I]]
-- [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 Clinical GYN Oncology Part I]]
-- [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 Clinical GYN Oncology Part II]]
-- [[R29 GU and GI Diseases - Detailed Notes|R29 GU and GI Diseases]]
-- [[R30 Mystery Illness - Detailed Notes|R30 Mystery Illness]]
-- [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 Pathology of the GU System Radiology]]
-- [[R32 GU Radiology Cases - Detailed Notes|R32 GU Radiology Cases]]
-- [[R33 Nutrition And Pregnancy - Detailed Notes|R33 Nutrition And Pregnancy]]
-- [[RX Gyn Task Trainers Guide - Detailed Notes|RX Gyn Task Trainers Guide]]
-- [[Repro/Study Material/Study Guide/Repro - Lectures in One Minute|Lectures in One Minute]]
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
-- [[Repro/Study Material/Concepts/Completed/Repro Concepts - Completed|Completed Concepts]]
-- [[Repro/Study Material/Drugs/Completed/Repro Drugs - Completed|Completed Drugs]]
-- [[Repro - Physiology - Completed|Completed Physiology]] · [[Repro - Pathology - Completed|Completed Pathology]] · [[Repro - Clinical - Completed|Completed Clinical]] · [[Repro - Pharmacology - Completed|Completed Pharmacology]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]]
-- [[Repro/Study Material/Conditions/All Flowcharts|All Flowcharts]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
-- [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
-- [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
-- [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
-- [[Repro - Physiology|Physiology Topic]]
-- [[Repro - Pharmacology|Pharmacology Topic]]
-- [[Repro - Pathology|Pathology Topic]]
-- [[Repro - Clinical|Clinical Topic]]
+- **High-yield review:** [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Repro/Study Material/Study Guide/Repro - Emphasized Exam Content|Emphasized Exam Content]] · [[Repro/Study Material/Study Guide/Repro - Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators:** [[Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] · [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] · [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Repro/Study Material/Conditions/Repro - All Flowcharts|All Flowcharts]]
+- **Completed topic & concept roll-ups:** [[Repro/Study Material/Topics/Completed/Repro - Physiology - Completed|Physiology]] · [[Repro/Study Material/Topics/Completed/Repro - Pathology - Completed|Pathology]] · [[Repro/Study Material/Topics/Completed/Repro - Pharmacology - Completed|Pharmacology]] · [[Repro/Study Material/Topics/Completed/Repro - Clinical - Completed|Clinical]] · [[Repro/Study Material/Concepts/Completed/Repro Concepts - Completed|Completed Concepts]] · [[Repro/Study Material/Drugs/Completed/Repro Drugs - Completed|Completed Drugs]]
+- **Integration pathways (6 cross-lecture chains):**
+  - [[Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup|HPO Axis, Amenorrhea, and Menstrual-Menopause Workup]]
+  - [[Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways|Sex Differentiation, DSD, and Puberty Pathways]]
+  - [[Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders|Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders]]
+  - [[Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology|Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology]]
+  - [[Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy|Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy]]
+  - [[Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology|Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology]]
 
-## Structure
+> [!note]- Reference & archive layers
+> - [[Repro/Lecture/Repro - Lecture Index|Lecture Index]] · [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
+> - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]] · [[Repro/Study Material/Integration/Completed/Repro Integration - Completed|Completed Integration]]
+> - [[Repro/Study Material/Conditions/Comparator/Repro - Cancer Molecular Markers Chart|Cancer Molecular Markers Chart]] · [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+> - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+> - `Repro/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
-- `Repro/Lecture/` holds one canonical detailed note per confirmed lecture.
-- `Repro/Study Material/` holds source-backed review materials.
-- `Repro/Other/Production/` holds provenance and validation records.
-- `Repro/Other/Media/` holds module media.
+## Processed lectures
 
-## Intake needed
+- [[Repro/Lecture/R0 Repro Syllabus - Detailed Notes|R0 Repro Syllabus]]
+- [[Repro/Lecture/R1 Female Physiology - Detailed Notes|R1 Female Physiology]]
+- [[Repro/Lecture/R2 Male Physiology - Detailed Notes|R2 Male Physiology]]
+- [[Repro/Lecture/R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 Physiology of the Menstrual Cycle]]
+- [[Repro/Lecture/R4 Menopause - Detailed Notes|R4 Menopause]]
+- [[Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 Physiology of Pregnancy (Part 1 and 2)]]
+- [[Repro/Lecture/R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 Physiology of Pregnancy (Part 3 and 4)]]
+- [[Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes|R7 Neo-Natal Physiology]]
+- [[Repro/Lecture/R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8 GU Gyn Breast Anatomy and Embryology Review]]
+- [[Repro/Lecture/R9 Reproductive Histology - Detailed Notes|R9 Reproductive Histology]]
+- [[Repro/Lecture/R10 Gyn Pathology I - Detailed Notes|R10 Gyn Pathology I]]
+- [[Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 GU Gyn Anatomy Physiology Through Imaging]]
+- [[Repro/Lecture/R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
+- [[Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes|R13 Puberty and Transgender Health]]
+- [[Repro/Lecture/R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes|R14.1 Physiologist and Physician Clinical Case Studies]]
+- [[Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes|R14.2 Puberty Case Study]]
+- [[Repro/Lecture/R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
+- [[Repro/Lecture/R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
+- [[Repro/Lecture/R17 Placenta Pathology - Detailed Notes|R17 Placenta Pathology]]
+- [[Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes|R18 Pathology of Breast Diseases]]
+- [[Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 Clinical Gyn Primary and Secondary Amenorrhea]]
+- [[Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes|R20 Sex Hormones Pharm]]
+- [[Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 Clinical Obstetrics Hypertension in Pregnancy]]
+- [[Repro/Lecture/R22 Clinical GU I - Detailed Notes|R22 Clinical GU I]]
+- [[Repro/Lecture/R23 Clinical GU II - Detailed Notes|R23 Clinical GU II]]
+- [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 Pharmacology Therapy for GU Disorders]]
+- [[Repro/Lecture/R25 Sex Hormones Pharmacology III - Detailed Notes|R25 Sex Hormones Pharmacology III]]
+- [[Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 Clinical Breast Diseases A Surgeon Perspective I]]
+- [[Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes|R27 Clinical GYN Oncology Part I]]
+- [[Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes|R28 Clinical GYN Oncology Part II]]
+- [[Repro/Lecture/R29 GU and GI Diseases - Detailed Notes|R29 GU and GI Diseases]]
+- [[Repro/Lecture/R30 Mystery Illness - Detailed Notes|R30 Mystery Illness]]
+- [[Repro/Lecture/R31 Pathology of the GU System Radiology - Detailed Notes|R31 Pathology of the GU System Radiology]]
+- [[Repro/Lecture/R32 GU Radiology Cases - Detailed Notes|R32 GU Radiology Cases]]
+- [[Repro/Lecture/R33 Nutrition And Pregnancy - Detailed Notes|R33 Nutrition And Pregnancy]]
+- [[Repro/Lecture/RX Gyn Task Trainers Guide - Detailed Notes|RX Gyn Task Trainers Guide]]
 
-- The syllabus identifies the official module as the Reproductive Module within Systems 3, Renal–Reproduction–Endocrine.
-- Confirm the subsequent lecture sequence and provide lecture-specific documents or their locations.
-- Identify any course-specific priorities or exclusions before lecture processing.
+## Assessments
+
+Source *R0 Repro Syllabus* and *Module Orientation*.
+
+| Assessment | Date | Weight | Format |
+|---|---|---:|---|
+| **Reproduction Physiology Quiz** | Thu Nov 5 | 25% | In person; covers Week 1–2 physiology lectures and recordings |
+| **Mystery Illness Submission** | Tue Nov 10 (10:00 AM) | 5% | Written diagnostic case submission |
+| **Custom NBME Reproduction Quiz** | Thu Nov 12 | 0% | Ungraded NBME formative feedback quiz |
+| **Cumulative Final Exam** | Thu Nov 19 | 70% | Proctored in person, up to 120 questions, cumulative, **65% required to pass** |
+
+## Module roadmap
+
+Source *R0 Weekly Schedule* (`Weeks 1–4`).
+
+| Week | Dates | Topics | Lectures & sessions |
+|---|---|---|---|
+| **1** | Oct 28–30 | HPG physiology, pregnancy, neonate, anatomy/embryology, histology, early pathology | Orientation (`R0`), Female/Male Physiology (`R1`–`R2`), Menstrual Cycle (`R3`), Menopause (`R4`), Pregnancy (`R5`–`R6`), Neonatal (`R7`), Anatomy/Embryology (`R8`), Histology (`R9`), Gyn Path I (`R10`), Imaging A&P (`R11`), Task Trainers (`RX`) |
+| **2** | Nov 2–6 | GYN/GU/placenta/breast pathology, puberty, amenorrhea, OB HTN, GU & sex hormone pharm | Gyn Path II (`R12`), Puberty (`R13`, `R14.2`), Mini-Cases (`R14.1`), GU Path I–II (`R15`–`R16`), Placenta (`R17`), Breast Path (`R18`), Physiology Quiz, Amenorrhea (`R19`), Sex Hormones Pharm I–II (`R20`), OB HTN (`R21`), Clinical GU I–II (`R22`–`R23`), GU Pharm (`R24`) |
+| **3** | Nov 9–13 | Breast surgery, GYN oncology, nutrition, Mystery Illness, radiology cases | Sex Hormones Pharm III (`R25`), Clinical Breast (`R26`), Mystery Illness (`R30`), GYN Oncology I–II (`R27`–`R28`), GU/GI Cases (`R29`), Nutrition & Pregnancy (`R33`), GU Pathology Radiology & Cases (`R31`–`R32`) |
+| **4** | Nov 16–19 | Evidence-based medicine, clinical skills, Final exam | HRT EBM controversy, standardized patients, study day, Cumulative Final Exam (Nov 19) |
+
+## Source locations
+
+| Role | Location | Status |
+|---|---|---|
+| **Processed lecture sources** | External Year 2 archive (`Repro/Lectures/`, read-only) | Holds `R0`–`R33` and `RX` RLS, Lecture Slides, and transcripts (exact paths tracked in `Repro/Other/Production/`) |
+| **Pictures & slide exports** | External Year 2 archive (`Repro/Repro Pictures/`, read-only) | Curated lecture visuals and 3rd-party diagrams; vault embeds stored as WebP in `Repro/Other/Media/` |
+| **Picture Quiz material** | External Picture Quiz archive (`Reproduction/`, read-only) | Manual captures supplied for 30 lectures; `R0`, `R6`, `R33` pending; `R8`, `RX` guide-only N/A |
+
+## Cross-system integration priorities
+
+- Pituitary prolactinomas, thyroid disorders, CAH steroidogenesis, and osteoporosis link to [[Endo/Endo Hub|Endo]]
+- Pregnancy GFR/BP adaptations, glomerular endotheliosis, nephrolithiasis, RCC varicocele, and UTIs link to [[Renal/Renal Hub|Renal]]
+- Fetal-to-neonatal circulatory shunts, maternal hemodynamics, VTE risk, and pregnancy antihypertensives link to [[Cardiovascular/Cardiovascular Hub|Cardiovascular]]
+- Maternal respiratory alkalosis of pregnancy, neonatal RDS/surfactant, and choriocarcinoma/GCT lung metastases link to [[Pulmonary/Pulmonary Hub|Pulmonary]]
+- Link to the sibling system instead of duplicating its notes

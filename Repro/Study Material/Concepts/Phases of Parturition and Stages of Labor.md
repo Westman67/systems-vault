@@ -43,7 +43,7 @@ cssclasses:
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.jpg|500]]
+![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.webp|500]]
 
 *3rd Party, R5 · Diagram · Cervical effacement and dilation*
 

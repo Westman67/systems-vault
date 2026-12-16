@@ -59,7 +59,7 @@ cssclasses:
 
 *Sources RLS pp. 3 and 5–7, Lecture Slides pp. 3 and 5, Lecture Notes p. 1*
 
-![[Repro/Other/Media/3rd Party/R2/Descent of testes - Diagram.jpg|440]]
+![[Repro/Other/Media/3rd Party/R2/Descent of testes - Diagram.webp|440]]
 
 *3rd Party, R2 · Diagram · Descent of testes*
 
@@ -413,11 +413,11 @@ flowchart TD
 
 *Sources RLS p. 27 and Lecture Notes p. 7*
 
-![[Repro/Other/Media/3rd Party/R2/Male sexual maturity rating (Tanner stages) - Diagram.jpg|360]]
+![[Repro/Other/Media/3rd Party/R2/Male sexual maturity rating (Tanner stages) - Diagram.webp|360]]
 
 *3rd Party, R2 · Diagram · Male sexual maturity rating (Tanner stages)*
 
-![[Repro/Other/Media/3rd Party/R2/Normal pubertal growth in boys - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R2/Normal pubertal growth in boys - Diagram.webp|420]]
 
 *3rd Party, R2 · Diagram · Normal pubertal growth in boys*
 
@@ -521,7 +521,7 @@ flowchart TD
 
 *Sources RLS pp. 31–32 and Lecture Notes pp. 7–8*
 
-![[Repro/Other/Media/3rd Party/R2/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R2/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp|640]]
 
 *3rd Party, R2 · Diagram · Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis*
 

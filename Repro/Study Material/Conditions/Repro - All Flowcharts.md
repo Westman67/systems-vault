@@ -9,7 +9,7 @@ cssclasses:
 
 # All Flowcharts
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 
 > [!info] How to use this page
 > Every flowchart in the Repro vault is collected here, starting with the condition comparator pages, then the lecture notes, then the drug, hormone, organism, and study guide notes, each with a link back to the note that holds it
@@ -21,7 +21,7 @@ cssclasses:
 
 ## Menstrual and Endocrine Disorders
 
-[[Repro/Study Material/Conditions/Menstrual and Endocrine Disorders|Open the Menstrual and Endocrine Disorders page]]
+[[Menstrual and Endocrine Disorders|Open the Menstrual and Endocrine Disorders page]]
 
 ### Period and pain complaints
 
@@ -260,7 +260,7 @@ flowchart TD
 
 ## Vulvovaginal Infections and Lesions
 
-[[Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions|Open the Vulvovaginal Infections and Lesions page]]
+[[Vulvovaginal Infections and Lesions|Open the Vulvovaginal Infections and Lesions page]]
 
 ### Discharge, itching, or odor
 
@@ -429,7 +429,7 @@ flowchart TD
 
 ## Uterine and Ovarian Conditions
 
-[[Repro/Study Material/Conditions/Uterine and Ovarian Conditions|Open the Uterine and Ovarian Conditions page]]
+[[Uterine and Ovarian Conditions|Open the Uterine and Ovarian Conditions page]]
 
 ### Uterine bleeding, uterine mass, or pelvic pain
 
@@ -550,7 +550,7 @@ flowchart TD
 
 ## Gestational Trophoblastic Disease and Early Pregnancy
 
-[[Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy|Open the Gestational Trophoblastic Disease and Early Pregnancy page]]
+[[Gestational Trophoblastic Disease and Early Pregnancy|Open the Gestational Trophoblastic Disease and Early Pregnancy page]]
 
 ### Molar pregnancy and trophoblastic disease
 
@@ -657,7 +657,7 @@ flowchart TD
 
 ## Hypertensive Disorders of Pregnancy
 
-[[Repro/Study Material/Conditions/Hypertensive Disorders of Pregnancy|Open the Hypertensive Disorders of Pregnancy page]]
+[[Hypertensive Disorders of Pregnancy|Open the Hypertensive Disorders of Pregnancy page]]
 
 ### Type of hypertension
 
@@ -792,7 +792,7 @@ flowchart TD
 
 ## Neonatal and Menopausal Conditions
 
-[[Repro/Study Material/Conditions/Neonatal and Menopausal Conditions|Open the Neonatal and Menopausal Conditions page]]
+[[Neonatal and Menopausal Conditions|Open the Neonatal and Menopausal Conditions page]]
 
 ### Newborn findings
 
@@ -891,7 +891,7 @@ flowchart TD
 
 ## Scrotal and Testicular Conditions
 
-[[Repro/Study Material/Conditions/Scrotal and Testicular Conditions|Open the Scrotal and Testicular Conditions page]]
+[[Scrotal and Testicular Conditions|Open the Scrotal and Testicular Conditions page]]
 
 ### Acute scrotal pain
 
@@ -1038,7 +1038,7 @@ flowchart TD
 
 ## Urinary Tract Infection and Incontinence
 
-[[Repro/Study Material/Conditions/Urinary Tract Infection and Incontinence|Open the Urinary Tract Infection and Incontinence page]]
+[[Urinary Tract Infection and Incontinence|Open the Urinary Tract Infection and Incontinence page]]
 
 ### Urinary infection clues
 
@@ -1223,7 +1223,7 @@ flowchart TD
 
 ## Urogenital Malformations
 
-[[Repro/Study Material/Conditions/Urogenital Malformations|Open the Urogenital Malformations page]]
+[[Urogenital Malformations|Open the Urogenital Malformations page]]
 
 ### Kidney, bladder, and urethra
 
@@ -1497,7 +1497,7 @@ flowchart TD
 
 ## Disorders of Sex Development
 
-[[Repro/Study Material/Conditions/Disorders of Sex Development|Open the Disorders of Sex Development page]]
+[[Disorders of Sex Development|Open the Disorders of Sex Development page]]
 
 ### Phenotype, karyotype, and hormone clues
 
@@ -1622,7 +1622,7 @@ flowchart TD
 
 ## Skin and Breast Development
 
-[[Repro/Study Material/Conditions/Skin and Breast Development|Open the Skin and Breast Development page]]
+[[Skin and Breast Development|Open the Skin and Breast Development page]]
 
 ### Skin, hair, and pigment
 
@@ -1790,7 +1790,7 @@ flowchart TD
 
 ## Cancer
 
-[[Repro/Study Material/Conditions/Cancer|Open the Cancer page]]
+[[Repro - Reproductive Cancers|Open the Cancer page]]
 
 ### Female genital tract and pregnancy
 
@@ -2027,7 +2027,7 @@ flowchart TD
 
 ## Which comparator page answers the question
 
-[[Repro/Study Material/Conditions/Repro - Condition Comparators|Open the Condition Comparators hub]]
+[[Repro - Condition Comparators|Open the Condition Comparators hub]]
 
 ```mermaid
 ---

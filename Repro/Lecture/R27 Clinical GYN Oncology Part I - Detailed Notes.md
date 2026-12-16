@@ -728,8 +728,8 @@ flowchart TD
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Cancer|Cancer Condition Comparator]]
-- [[Repro/Study Material/Conditions/Uterine and Ovarian Conditions|Uterine and Ovarian Conditions Comparator]]
+- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
+- [[Uterine and Ovarian Conditions|Uterine and Ovarian Conditions Comparator]]
 - [[Repro - Pathology|Pathology Topic]]
 - [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary Gynecologic Cancer BRCA and Lynch]]

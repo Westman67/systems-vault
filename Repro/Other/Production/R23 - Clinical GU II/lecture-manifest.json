@@ -57,7 +57,7 @@
     ],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Urinary Tract Infection and Incontinence.md"
+      "Repro/Study Material/Conditions/Comparator/Urinary Tract Infection and Incontinence.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R23 - Clinical GU II/lecturer-emphasis-ledger.json"
   },

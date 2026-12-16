@@ -170,7 +170,7 @@ flowchart TD
 
 *Lecture Slides Photos, R1 · Synthesis of ovarian progesterone in the luteal phase, RLS p. 25*
 
-![[Repro/Other/Media/3rd Party/R1/Estrogen synthesis - Diagram.jpg|560]]
+![[Repro/Other/Media/3rd Party/R1/Estrogen synthesis - Diagram.webp|560]]
 
 *3rd Party, R1 · Diagram · Estrogen synthesis*
 
@@ -305,7 +305,7 @@ flowchart TD
 
 *Lecture Slides Photos, R3 · Thyroid axis feedback loop, RLS p. 22*
 
-![[Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.jpg|340]]
+![[Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.webp|340]]
 
 *3rd Party, R3 · Diagram · Prolactin and amenorrhea*
 
@@ -379,7 +379,7 @@ flowchart TD
 
 *Lecture Slides Photos, R4 · Menopause leads to osteoporosis, RLS p. 17, source Cecil Essentials of Medicine ch. 75, the source slide clips some edge labels*
 
-![[Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.jpg|520]]
+![[Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.webp|520]]
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
@@ -520,7 +520,7 @@ flowchart TD
 
 *3rd Party, R5 · Pearl · Umbilical artery vs vein oxygenation*
 
-![[Repro/Other/Media/3rd Party/R5/Placental gas and nutrient exchange - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R5/Placental gas and nutrient exchange - Diagram.webp|640]]
 
 *3rd Party, R5 · Diagram · Placental gas and nutrient exchange*
 
@@ -576,7 +576,7 @@ flowchart TD
     - *Source* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · Part 2 transcript p. 9
 <!-- exam-guidance:R5:emphasized:end -->
 
-![[Repro/Other/Media/3rd Party/R5/Physiological changes in pregnancy - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R5/Physiological changes in pregnancy - Diagram.webp|640]]
 
 *3rd Party, R5 · Diagram · Physiological changes in pregnancy*
 
@@ -588,11 +588,11 @@ flowchart TD
 
 *3rd Party, R5 · Table · Pulmonary changes in pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Lung volume changes in pregnancy - Diagram.jpg|520]]
+![[Repro/Other/Media/3rd Party/R5/Lung volume changes in pregnancy - Diagram.webp|520]]
 
 *3rd Party, R5 · Diagram · Lung volume changes in pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Renal adaptations during pregnancy - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R5/Renal adaptations during pregnancy - Diagram.webp|420]]
 
 *3rd Party, R5 · Diagram · Renal adaptations during pregnancy*
 
@@ -662,7 +662,7 @@ flowchart TD
 
 *Lecture Slides Photos, R5 · Phases of parturition and stages of labor, RLS p. 27*
 
-![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.jpg|520]]
+![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.webp|520]]
 
 *3rd Party, R5 · Diagram · Cervical effacement and dilation*
 
@@ -791,7 +791,7 @@ flowchart TD
 
 *Lecture Slides Photos, R7 · Pulmonary surfactant and alveolar surface tension, RLS p. 8*
 
-![[Repro/Other/Media/3rd Party/R7/Stages of lung development - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R7/Stages of lung development - Diagram.webp|640]]
 
 *3rd Party, R7 · Diagram · Stages of lung development*
 

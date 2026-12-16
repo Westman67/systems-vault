@@ -55,8 +55,8 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R10 - Gyn Pathology I/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions.md",
-      "Repro/Study Material/Conditions/Cancer.md"
+      "Repro/Study Material/Conditions/Comparator/Vulvovaginal Infections and Lesions.md",
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md"
     ]
   },
   "validation": {

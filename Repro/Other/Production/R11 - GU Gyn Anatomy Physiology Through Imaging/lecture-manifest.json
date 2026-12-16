@@ -56,11 +56,11 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R11 - GU Gyn Anatomy Physiology Through Imaging/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
-      "Repro/Study Material/Conditions/Urogenital Malformations.md",
-      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
-      "Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy.md",
-      "Repro/Study Material/Conditions/Cancer.md"
+      "Repro/Study Material/Conditions/Comparator/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Comparator/Urogenital Malformations.md",
+      "Repro/Study Material/Conditions/Comparator/Scrotal and Testicular Conditions.md",
+      "Repro/Study Material/Conditions/Comparator/Gestational Trophoblastic Disease and Early Pregnancy.md",
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md"
     ]
   },
   "validation": {

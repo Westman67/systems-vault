@@ -53,8 +53,8 @@
     "drugs": [],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Cancer.md",
-      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md"
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md",
+      "Repro/Study Material/Conditions/Comparator/Scrotal and Testicular Conditions.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R16 - GU Pathology II/lecturer-emphasis-ledger.json"
   },

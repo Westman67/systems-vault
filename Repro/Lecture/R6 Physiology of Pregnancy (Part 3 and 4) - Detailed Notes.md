@@ -178,7 +178,7 @@ cssclasses:
     - Fundic contraction pushes the baby down and stretches the cervix some more
     - The cycle repeats over and over
 
-![[Repro/Other/Media/3rd Party/R6/Hypothalamic-pituitary axis- oxytocin - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R6/Hypothalamic-pituitary axis- oxytocin - Diagram.webp|420]]
 
 *3rd Party, R6 · Diagram · Hypothalamic-pituitary axis, oxytocin*
 
@@ -306,7 +306,7 @@ flowchart TD
     - **Clinical stage 2** is delivery of the baby
     - **Clinical stage 3** is delivery of the placenta
 
-![[Repro/Other/Media/3rd Party/R6/Cervical effacement & dilation - Diagram.jpg|520]]
+![[Repro/Other/Media/3rd Party/R6/Cervical effacement & dilation - Diagram.webp|520]]
 
 *3rd Party, R6 · Diagram · Cervical effacement and dilation, the centimeter values are outside this lecture*
 
@@ -368,7 +368,7 @@ flowchart TD
     - The Lecture Slides annotation says rising prolactin in pregnancy does not give substantial milk secretion because elevated estrogen and progesterone inhibit prolactin's effects on the breast
     - Their decline after placental delivery allows prolactin to stimulate lactation
 
-![[Repro/Other/Media/3rd Party/R6/Hormonal changes in pregnancy - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R6/Hormonal changes in pregnancy - Diagram.webp|420]]
 
 *3rd Party, R6 · Diagram · Hormonal changes in pregnancy*
 
@@ -387,7 +387,7 @@ flowchart TD
 
 *Lecture Slides Photos, R6 · Mammary gland structure and milk ejection, RLS p. 10*
 
-![[Repro/Other/Media/3rd Party/R6/Normal breast - Diagram and Histology.jpg|420]]
+![[Repro/Other/Media/3rd Party/R6/Normal breast - Diagram and Histology.webp|420]]
 
 *3rd Party, R6 · Diagram and histology · Normal breast*
 
@@ -477,7 +477,7 @@ flowchart TD
     - After several months, especially when the mother nurses only some of the time, the inhibition on the hypothalamus declines
     - GnRH release returns, followed by pituitary FSH and LH, and the cycle restarts even though nursing continues
 
-![[Repro/Other/Media/3rd Party/R6/Prolactin & amenorrhea - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R6/Prolactin & amenorrhea - Diagram.webp|420]]
 
 *3rd Party, R6 · Diagram · Prolactin and amenorrhea*
 

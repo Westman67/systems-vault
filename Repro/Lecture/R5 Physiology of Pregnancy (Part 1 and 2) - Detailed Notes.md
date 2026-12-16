@@ -190,7 +190,7 @@ cssclasses:
     - Without testosterone the Wolffian duct regresses because it depends only on testosterone stimulation
     - Without anti-Müllerian hormone the Müllerian duct develops into the uterus, the oviduct (fallopian tube), and the vagina
 
-![[Repro/Other/Media/3rd Party/R5/Androgen insensitivity syndrome - Diagram.jpg|360]]
+![[Repro/Other/Media/3rd Party/R5/Androgen insensitivity syndrome - Diagram.webp|360]]
 
 *3rd Party, R5 · Diagram · Androgen insensitivity syndrome*
 
@@ -198,7 +198,7 @@ cssclasses:
     - The male development figure labels the epididymis, testes, Wolffian duct (vas deferens), degenerated Müllerian duct, seminal vesicle, ejaculatory duct, prostate, urethra, urinary bladder, ureters, and metanephric kidneys
     - The female development figure labels the ovaries, Müllerian duct (oviduct), degenerated Wolffian duct, uterus, vagina, urethra, urinary bladder, ureters, and metanephric kidneys
 
-![[Repro/Other/Media/3rd Party/R5/Genital development - Diagram.jpg|440]]
+![[Repro/Other/Media/3rd Party/R5/Genital development - Diagram.webp|440]]
 
 *3rd Party, R5 · Diagram · Genital development*
 
@@ -448,7 +448,7 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Structure of the placental barrier*
 
-![[Repro/Other/Media/3rd Party/R5/Placental gas and nutrient exchange - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R5/Placental gas and nutrient exchange - Diagram.webp|640]]
 
 *3rd Party, R5 · Diagram · Placental gas and nutrient exchange*
 
@@ -679,7 +679,7 @@ flowchart TD
     - The gain is due to larger sexual organs, uterus and breasts, plus the fetus, placenta, amniotic fluid, fluid retention, and fat accumulation
     - The uterus grows from about 50 g and 10 cm thick to about 1,100 g and only 1 to 2 cm thick
 
-![[Repro/Other/Media/3rd Party/R5/Physiological changes in pregnancy - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R5/Physiological changes in pregnancy - Diagram.webp|640]]
 
 *3rd Party, R5 · Diagram · Physiological changes in pregnancy*
 
@@ -713,7 +713,7 @@ flowchart TD
         - The large uterus pushes the diaphragm upward and limits its excursion, so respiratory rate rises but breathing is shallow
     - The lecturer calls progesterone sensitivity the main reason for respiratory alkalosis in pregnancy
 
-![[Repro/Other/Media/3rd Party/R5/Renal adaptations during pregnancy - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R5/Renal adaptations during pregnancy - Diagram.webp|420]]
 
 *3rd Party, R5 · Diagram · Renal adaptations during pregnancy*
 
@@ -721,7 +721,7 @@ flowchart TD
 
 *3rd Party, R5 · Table · Pulmonary changes in pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Lung volume changes in pregnancy - Diagram.jpg|520]]
+![[Repro/Other/Media/3rd Party/R5/Lung volume changes in pregnancy - Diagram.webp|520]]
 
 *3rd Party, R5 · Diagram · Lung volume changes in pregnancy*
 
@@ -891,7 +891,7 @@ flowchart TD
         - The hormonal changes that prepare the uterus for labor can begin in this phase even though regular contractions have not started
     - The Lecture Notes say these changes prepare the body for activation of labor
 
-![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.jpg|520]]
+![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.webp|520]]
 
 *3rd Party, R5 · Diagram · Cervical effacement & dilation*
 
@@ -952,7 +952,7 @@ flowchart TD
 
 *Lecture Slides Photos, R5 · Mammary gland structure and milk ejection, RLS p. 33*
 
-![[Repro/Other/Media/3rd Party/R5/Normal breast - Diagram and Histology.jpg|420]]
+![[Repro/Other/Media/3rd Party/R5/Normal breast - Diagram and Histology.webp|420]]
 
 *3rd Party, R5 · Diagram and histology · Normal breast*
 

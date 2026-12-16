@@ -10,7 +10,7 @@ cssclasses:
 
 # Menstrual and Endocrine Disorders
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
 
 > [!info] How to use this note
 > Compare the menstrual, feedback, amenorrhea workup, and puberty conditions taught in R2, R3, R4, R13, R14.2, and R19 by what defines them and which part of the axis fails
@@ -278,7 +278,7 @@ flowchart TD
 
 *3rd Party, R3 · Table · Primary dysmenorrhea*
 
-![[Repro/Other/Media/3rd Party/R3/Adenomyosis vs fibroids - Diagram.jpg|460]]
+![[Repro/Other/Media/3rd Party/R3/Adenomyosis vs fibroids - Diagram.webp|460]]
 
 *3rd Party, R3 · Diagram · Adenomyosis vs fibroids*
 
@@ -303,11 +303,11 @@ flowchart TD
 | **Oophorectomy** | Loss of ovarian estradiol, progesterone, androgens, and inhibin | Rises | Rise, and stay high for life | There is no inhibin to control FSH |
 | **Polycystic ovarian syndrome** | The ovaries make high amounts of androgens | Not described | Not described | Listed as a cause of amenorrhea and oligomenorrhea |
 
-![[Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.jpg|360]]
+![[Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.webp|360]]
 
 *3rd Party, R3 · Diagram · Prolactin & amenorrhea*
 
-![[Repro/Other/Media/3rd Party/R3/Primary amenorrhea evaluation - Algorithm.jpg|540]]
+![[Repro/Other/Media/3rd Party/R3/Primary amenorrhea evaluation - Algorithm.webp|540]]
 
 *3rd Party, R3 · Algorithm · Primary amenorrhea evaluation*
 
@@ -504,7 +504,7 @@ flowchart TD
 
 ## Related
 
-- [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro - Condition Comparators|Condition Comparators hub]]
 - [[Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea Algorithm, Progestin Challenge, and FSH]]
 - [[Repro/Study Material/Concepts/GnRH Suppression Pathways|GnRH Suppression Pathways]]
 - [[Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG Axis Feedback and Pulsatility]]

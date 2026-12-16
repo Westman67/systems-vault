@@ -414,9 +414,9 @@ flowchart TD
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Cancer|Cancer Condition Comparator]]
-- [[Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions Comparator]]
-- [[Repro/Study Material/Conditions/Uterine and Ovarian Conditions|Uterine and Ovarian Conditions Comparator]]
+- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
+- [[Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions Comparator]]
+- [[Uterine and Ovarian Conditions|Uterine and Ovarian Conditions Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
 - [[Repro - Pathology|Pathology Topic]]
 - [[Repro - Clinical|Clinical Topic]]

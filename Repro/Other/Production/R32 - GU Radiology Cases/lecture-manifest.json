@@ -49,11 +49,11 @@
     "drugs": [],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md",
-      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
-      "Repro/Study Material/Conditions/Urogenital Malformations.md",
-      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
-      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+      "Repro/Study Material/Conditions/Comparator/Uterine and Ovarian Conditions.md",
+      "Repro/Study Material/Conditions/Comparator/Scrotal and Testicular Conditions.md",
+      "Repro/Study Material/Conditions/Comparator/Urogenital Malformations.md",
+      "Repro/Study Material/Conditions/Comparator/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R32 - GU Radiology Cases/lecturer-emphasis-ledger.json"
   },

@@ -244,11 +244,11 @@ flowchart TD
 
 *Sources RLS p. 10, Lecture Slides p. 10, transcript p. 3*
 
-![[Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.jpg|520]]
+![[Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.webp|520]]
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
-![[Repro/Other/Media/3rd Party/R4/Menopause clinical features - Diagram.jpg|620]]
+![[Repro/Other/Media/3rd Party/R4/Menopause clinical features - Diagram.webp|620]]
 
 *3rd Party, R4 · Diagram · Menopause clinical features*
 

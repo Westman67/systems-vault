@@ -62,8 +62,8 @@
     "drugs": [],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Cancer.md",
-      "Repro/Study Material/Conditions/Urogenital Malformations.md"
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md",
+      "Repro/Study Material/Conditions/Comparator/Urogenital Malformations.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R15 - GU Pathology I/lecturer-emphasis-ledger.json"
   },

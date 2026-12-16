@@ -57,7 +57,7 @@ cssclasses:
 
 *3rd Party, R5 · Table · Differences of sex development*
 
-![[Repro/Other/Media/3rd Party/R5/Androgen insensitivity syndrome - Diagram.jpg|360]]
+![[Repro/Other/Media/3rd Party/R5/Androgen insensitivity syndrome - Diagram.webp|360]]
 
 *3rd Party, R5 · Diagram · Androgen insensitivity syndrome*
 
@@ -65,7 +65,7 @@ cssclasses:
 
 *3rd Party, R5 · Table · Development of external genitalia*
 
-![[Repro/Other/Media/3rd Party/R5/Genital development - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R5/Genital development - Diagram.webp|420]]
 
 *3rd Party, R5 · Diagram · Genital development*
 

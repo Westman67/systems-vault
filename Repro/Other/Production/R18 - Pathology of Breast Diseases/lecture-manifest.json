@@ -70,8 +70,8 @@
     "drugs": [],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Cancer.md",
-      "Repro/Study Material/Conditions/Skin and Breast Development.md"
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md",
+      "Repro/Study Material/Conditions/Comparator/Skin and Breast Development.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R18 - Pathology of Breast Diseases/lecturer-emphasis-ledger.json"
   },

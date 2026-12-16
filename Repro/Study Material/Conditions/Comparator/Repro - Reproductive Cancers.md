@@ -10,7 +10,7 @@ cssclasses:
 
 # Cancer
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
 
 > [!info] Course comparison
 > Cervical, uterine, and ovarian pathology is taught in R12, bladder and penile cancers in R15, prostate and testicular cancers in R16, breast cancer in R18, ovarian and endometrial cancer in R27, and cervical, vulvar, and trophoblastic cancer in R28. Later oncology lectures may add more
@@ -277,20 +277,20 @@ flowchart TD
 | **Prostatic adenocarcinoma** | Peripheral zone cancer with a single luminal cell layer, PSA over 10, Gleason grading, and osteoblastic bone metastases | [[Repro/Lecture/R16 GU Pathology II - Detailed Notes\|R16 prostate]] | [[Repro/Lecture/R16 GU Pathology II - Detailed Notes\|R16]], [[Repro/Lecture/R29 GU and GI Diseases - Detailed Notes\|R29]] |
 | **Testicular germ cell tumors** | 95% of testicular tumors, malignant after puberty and highly curable, from seminoma to choriocarcinoma | [[Repro/Lecture/R16 GU Pathology II - Detailed Notes\|R16 testis]] | [[Repro/Lecture/R16 GU Pathology II - Detailed Notes\|R16]] |
 | **Leydig and Sertoli cell tumors** | Sex cord–stromal tumors that are usually benign, with Leydig tumors making hormones | [[Repro/Lecture/R16 GU Pathology II - Detailed Notes\|R16 testis]] | [[Repro/Lecture/R16 GU Pathology II - Detailed Notes\|R16]] |
-| **Breast carcinoma** | Over 95% adenocarcinoma, from DCIS or invasive ductal and lobular types, classified by ER, PR, and HER2 | [[Cancer#7. R18 breast cancers\|R18 breast cancers below]] | [[Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes\|R18]] |
-| **Ductal and lobular carcinoma in situ** | DCIS is the direct precursor with branching linear calcifications, and LCIS is a bilateral risk marker | [[Cancer#7. R18 breast cancers\|R18 breast cancers below]] | [[Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes\|R18]] |
-| **Paget disease of the nipple** | DCIS extending up the ducts into nipple skin, with HER2 staining | [[Cancer#7. R18 breast cancers\|R18 breast cancers below]] | [[Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes\|R18]] |
-| **Prostate cancer risk groups** | Low, intermediate, and high risk by PSA, stage, and Gleason score | [[Repro/Study Material/Conditions/Cancer#R22 prostate cancer risk groups\|R22 prostate risk groups below]] | [[Repro/Lecture/R22 Clinical GU I - Detailed Notes\|R22]] |
-| **Breast cancer screening and treatment** | Mammography, BI-RADS, core biopsy, sentinel node surgery, and adjuvant therapy | [[Repro/Study Material/Conditions/Cancer#R26 breast cancer screening, staging, and treatment\|R26 breast cancer below]] | [[Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes\|R26]] |
-| **Ovarian germ cell and sex cord–stromal tumors** | Marker-defined germ cell tumors (LDH, AFP, hCG) and hormone-producing granulosa and Sertoli-Leydig tumors | [[Cancer#8. R27 ovarian and endometrial cancers\|R27 ovarian tumors below]] | [[Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes\|R27]] |
-| **Hereditary ovarian and endometrial cancer** | BRCA1 and BRCA2 raise ovarian and breast risk and Lynch syndrome raises endometrial and colon risk | [[Cancer#8. R27 ovarian and endometrial cancers\|R27 BRCA and Lynch below]] | [[Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes\|R27]] |
-| **Endometrial intraepithelial neoplasia and uterine carcinosarcoma** | EIN precedes endometrioid cancer and carcinosarcoma is a high-risk biphasic tumor | [[Cancer#8. R27 ovarian and endometrial cancers\|R27 endometrial cancers below]] | [[Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes\|R27]] |
-| **Cervical cancer staging and chemoradiation** | HPV, dysplasia, histology, and stage IIIC1r treated without surgery | [[Cancer#9. R28 cervical, vulvar, and gestational trophoblastic cancers\|R28 cervical cancer below]] | [[Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes\|R28]] |
-| **Vulvar squamous cell carcinoma and Paget disease** | HPV-associated and HPV-independent pathways, groin evaluation, wide local excision | [[Cancer#9. R28 cervical, vulvar, and gestational trophoblastic cancers\|R28 vulvar cancer below]] | [[Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes\|R28]] |
-| **Gestational trophoblastic neoplasia** | GTN clues, mole pathology, and postmolar surveillance | [[Cancer#9. R28 cervical, vulvar, and gestational trophoblastic cancers\|R28 GTN below]] | [[Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes\|R28]] |
-| **Ovarian, prostate, and bladder cancer case review** | Müllerian immunoprofile, BPH versus adenocarcinoma stains, and bladder cancer work-up and treatment | [[Cancer#10. R29 case review of ovarian, prostate, and bladder cancers\|R29 case review below]] | [[Repro/Lecture/R29 GU and GI Diseases - Detailed Notes\|R29]] |
+| **Breast carcinoma** | Over 95% adenocarcinoma, from DCIS or invasive ductal and lobular types, classified by ER, PR, and HER2 | [[Repro - Reproductive Cancers#7. R18 breast cancers\|R18 breast cancers below]] | [[Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes\|R18]] |
+| **Ductal and lobular carcinoma in situ** | DCIS is the direct precursor with branching linear calcifications, and LCIS is a bilateral risk marker | [[Repro - Reproductive Cancers#7. R18 breast cancers\|R18 breast cancers below]] | [[Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes\|R18]] |
+| **Paget disease of the nipple** | DCIS extending up the ducts into nipple skin, with HER2 staining | [[Repro - Reproductive Cancers#7. R18 breast cancers\|R18 breast cancers below]] | [[Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes\|R18]] |
+| **Prostate cancer risk groups** | Low, intermediate, and high risk by PSA, stage, and Gleason score | [[Repro - Reproductive Cancers#R22 prostate cancer risk groups\|R22 prostate risk groups below]] | [[Repro/Lecture/R22 Clinical GU I - Detailed Notes\|R22]] |
+| **Breast cancer screening and treatment** | Mammography, BI-RADS, core biopsy, sentinel node surgery, and adjuvant therapy | [[Repro - Reproductive Cancers#R26 breast cancer screening, staging, and treatment\|R26 breast cancer below]] | [[Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes\|R26]] |
+| **Ovarian germ cell and sex cord–stromal tumors** | Marker-defined germ cell tumors (LDH, AFP, hCG) and hormone-producing granulosa and Sertoli-Leydig tumors | [[Repro - Reproductive Cancers#8. R27 ovarian and endometrial cancers\|R27 ovarian tumors below]] | [[Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes\|R27]] |
+| **Hereditary ovarian and endometrial cancer** | BRCA1 and BRCA2 raise ovarian and breast risk and Lynch syndrome raises endometrial and colon risk | [[Repro - Reproductive Cancers#8. R27 ovarian and endometrial cancers\|R27 BRCA and Lynch below]] | [[Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes\|R27]] |
+| **Endometrial intraepithelial neoplasia and uterine carcinosarcoma** | EIN precedes endometrioid cancer and carcinosarcoma is a high-risk biphasic tumor | [[Repro - Reproductive Cancers#8. R27 ovarian and endometrial cancers\|R27 endometrial cancers below]] | [[Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes\|R27]] |
+| **Cervical cancer staging and chemoradiation** | HPV, dysplasia, histology, and stage IIIC1r treated without surgery | [[Repro - Reproductive Cancers#9. R28 cervical, vulvar, and gestational trophoblastic cancers\|R28 cervical cancer below]] | [[Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes\|R28]] |
+| **Vulvar squamous cell carcinoma and Paget disease** | HPV-associated and HPV-independent pathways, groin evaluation, wide local excision | [[Repro - Reproductive Cancers#9. R28 cervical, vulvar, and gestational trophoblastic cancers\|R28 vulvar cancer below]] | [[Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes\|R28]] |
+| **Gestational trophoblastic neoplasia** | GTN clues, mole pathology, and postmolar surveillance | [[Repro - Reproductive Cancers#9. R28 cervical, vulvar, and gestational trophoblastic cancers\|R28 GTN below]] | [[Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes\|R28]] |
+| **Ovarian, prostate, and bladder cancer case review** | Müllerian immunoprofile, BPH versus adenocarcinoma stains, and bladder cancer work-up and treatment | [[Repro - Reproductive Cancers#10. R29 case review of ovarian, prostate, and bladder cancers\|R29 case review below]] | [[Repro/Lecture/R29 GU and GI Diseases - Detailed Notes\|R29]] |
 
-For every mutation, immunostain, serum marker, and virus in one place, see [[Repro/Study Material/Conditions/Cancer Molecular Markers Chart|Cancer Molecular Markers Chart]]
+For every mutation, immunostain, serum marker, and virus in one place, see [[Repro - Cancer Molecular Markers Chart|Repro - Cancer Molecular Markers Chart]]
 
 *Sources R8 Urogenital reading pp. 264 and 284, R10 RLS pp. 49–56 and 61–63, R11 RLS pp. 22–23 and 40–42, R12 RLS pp. 9–31, 42–53, and 66–68, R15 RLS pp. 21–42 and 48–49, R16 RLS pp. 10–24 and 33–58, R18 RLS pp. 42–72, R27 RLS pp. 8–44, R28 RLS pp. 3–28, and R29 Case packet pp. 2–12*
 
@@ -756,7 +756,7 @@ The R0 orientation names further Step 1 and clerkship targets. R12 has taught ce
 
 ## Related
 
-- [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro - Condition Comparators|Condition Comparators hub]]
 - [[Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|Urothelial Carcinoma Grade Pathway and Invasion]]
 - [[Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary Gynecologic Cancer BRCA and Lynch]]
 - [[Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Ovarian Tumor Markers and Eponymous Histology]]

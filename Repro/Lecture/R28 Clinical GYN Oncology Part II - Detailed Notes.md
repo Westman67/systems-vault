@@ -391,9 +391,9 @@ cssclasses:
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Cancer|Cancer Condition Comparator]]
-- [[Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions Comparator]]
-- [[Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy Comparator]]
+- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
+- [[Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions Comparator]]
+- [[Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
 - [[Repro - Pathology|Pathology Topic]]
 - [[Repro - Clinical|Clinical Topic]]

@@ -107,8 +107,8 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R5 - Physiology of Pregnancy (Part 1 and 2)/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
-      "Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy.md"
+      "Repro/Study Material/Conditions/Comparator/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Comparator/Gestational Trophoblastic Disease and Early Pregnancy.md"
     ]
   },
   "validation": {

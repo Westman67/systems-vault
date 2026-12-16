@@ -692,7 +692,7 @@ cssclasses:
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Cancer|Cancer Condition Comparator]]
+- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
 - [[Skin and Breast Development|Skin and Breast Development Condition Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
 - [[Repro - Pathology|Pathology Topic]]

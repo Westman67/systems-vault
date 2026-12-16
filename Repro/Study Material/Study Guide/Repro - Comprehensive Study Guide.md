@@ -382,7 +382,7 @@ flowchart TD
 
 *Lecture Slides Photos, R3 · Thyroid axis feedback loop, RLS p. 22*
 
-![[Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.webp|420]]
 
 *3rd Party, R3 and R6 · Diagram · Prolactin and amenorrhea*
 
@@ -596,7 +596,7 @@ flowchart TD
 
 *3rd Party, R5 · Pearl · Default sex in sexual development*
 
-![[Repro/Other/Media/3rd Party/R2/Descent of testes - Diagram.jpg|480]]
+![[Repro/Other/Media/3rd Party/R2/Descent of testes - Diagram.webp|480]]
 
 *3rd Party, R2 · Diagram · Descent of testes*
 
@@ -671,7 +671,7 @@ flowchart TD
 
 *3rd Party, R5 and R7 · Pearl · Umbilical artery vs vein oxygenation*
 
-![[Repro/Other/Media/3rd Party/R5/Placental gas and nutrient exchange - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R5/Placental gas and nutrient exchange - Diagram.webp|640]]
 
 *3rd Party, R5 · Diagram · Placental gas and nutrient exchange*
 
@@ -716,7 +716,7 @@ flowchart TD
 
 *3rd Party, R5 · Pearl · Insulin therapy for diabetes in pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Physiological changes in pregnancy - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R5/Physiological changes in pregnancy - Diagram.webp|640]]
 
 *3rd Party, R5 · Diagram · Physiological changes in pregnancy*
 
@@ -787,11 +787,11 @@ flowchart TD
 
 *Lecture Slides Photos, R5 · Phases of parturition and stages of labor, RLS p. 27*
 
-![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.jpg|520]]
+![[Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.webp|520]]
 
 *3rd Party, R5 and R6 · Diagram · Cervical effacement and dilation*
 
-![[Repro/Other/Media/3rd Party/R6/Hypothalamic-pituitary axis- oxytocin - Diagram.jpg|420]]
+![[Repro/Other/Media/3rd Party/R6/Hypothalamic-pituitary axis- oxytocin - Diagram.webp|420]]
 
 *3rd Party, R6 · Diagram · Hypothalamic-pituitary axis, oxytocin*
 
@@ -822,7 +822,7 @@ flowchart TD
 
 *Lecture Slides Photos, R6 · Mammary gland structure and milk ejection, RLS p. 10*
 
-![[Repro/Other/Media/3rd Party/R6/Normal breast - Diagram and Histology.jpg|420]]
+![[Repro/Other/Media/3rd Party/R6/Normal breast - Diagram and Histology.webp|420]]
 
 *3rd Party, R5 and R6 · Diagram and histology · Normal breast*
 
@@ -972,7 +972,7 @@ flowchart TD
 
 *Lecture Slides Photos, R7 · Pulmonary surfactant and alveolar surface tension, RLS p. 8*
 
-![[Repro/Other/Media/3rd Party/R7/Stages of lung development - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R7/Stages of lung development - Diagram.webp|640]]
 
 *3rd Party, R7 · Diagram · Stages of lung development*
 
@@ -1880,7 +1880,7 @@ flowchart TD
 > - The lecturer calls the roadmap the most important entities, and says local extension, staging, the cytologist's high-grade role, FISH, the bladder base versus dome adenocarcinoma idea, and shish kebab equals Candida are the points to remember
 > - The lecturer says sterile pyuria and *S. saprophyticus* are favorite test items and that ischemic priapism is an emergency
 
-*Further reading:* [[Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|urothelial carcinoma grade, pathway, and invasion]] · [[Repro/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]] · [[Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]] · [[Repro/Study Material/Conditions/Urinary Tract Infection and Incontinence|comparator]] · [[Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Case Review Immunostains and Basal Cell Markers]] · [[R15 GU Pathology I - Detailed Notes|R15 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
+*Further reading:* [[Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|urothelial carcinoma grade, pathway, and invasion]] · [[Repro/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]] · [[Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]] · [[Urinary Tract Infection and Incontinence|comparator]] · [[Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Case Review Immunostains and Basal Cell Markers]] · [[R15 GU Pathology I - Detailed Notes|R15 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
 
 ## 32. Urologic pharmacology
 

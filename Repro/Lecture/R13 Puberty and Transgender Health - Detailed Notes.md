@@ -866,7 +866,7 @@ flowchart TD
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]]
+- [[Repro - Condition Comparators|Condition Comparators]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
 - [[Repro - Physiology|Physiology Topic]]

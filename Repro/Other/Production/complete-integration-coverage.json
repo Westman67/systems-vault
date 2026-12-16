@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "system": "Repro",
+  "layer": "Integration",
+  "input_notes": [
+    {
+      "path": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "sha256": "97b65612e91c3dc0e1cfbfb0f4870b4e0a8c3a1906098b576090446cba604c07"
+    },
+    {
+      "path": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "sha256": "6336bc3c9b6fefcfb4f47c403eaeca8da9e807c06b969a872f01eb49997999e6"
+    },
+    {
+      "path": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "sha256": "2a7afb098070eea2febd934d0c6f70545d319c8e1f8638b8564d3e2bcf4a5be8"
+    },
+    {
+      "path": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "sha256": "d110dd5ab42b0fa229d954ce43ed7ced664dd0f41573b63b7d5d009844200b9a"
+    },
+    {
+      "path": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "sha256": "0566af43cbf6165ce8881301235233adc937fce81adf29aad9d4e5dbe24614d2"
+    },
+    {
+      "path": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "sha256": "0408113af50739a134ea5c6258829c7220c951d27323de96839e50741c6516ab"
+    }
+  ],
+  "output_path": "Repro/Study Material/Integration/Completed/Repro Integration - Completed.md",
+  "output_sha256": "00093dcfaa22f0dfccafcf4dffdf4fdd175b01a8571a9f2f4bd038d3af198053",
+  "source_visuals": [],
+  "items": [
+    {
+      "id": "Integration-hpo-amenorrhea-01",
+      "source_note": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. HPO axis, amenorrhea, and menstrual-menopause workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hpo-amenorrhea-02",
+      "source_note": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "1. HPO axis, amenorrhea, and menstrual-menopause workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hpo-amenorrhea-03",
+      "source_note": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "1. HPO axis, amenorrhea, and menstrual-menopause workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hpo-amenorrhea-04",
+      "source_note": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "1. HPO axis, amenorrhea, and menstrual-menopause workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hpo-amenorrhea-05",
+      "source_note": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "1. HPO axis, amenorrhea, and menstrual-menopause workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hpo-amenorrhea-06",
+      "source_note": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "1. HPO axis, amenorrhea, and menstrual-menopause workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hpo-amenorrhea-07",
+      "source_note": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "1. HPO axis, amenorrhea, and menstrual-menopause workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hpo-amenorrhea-08",
+      "source_note": "Repro/Study Material/Integration/HPO Axis, Amenorrhea, and Menstrual-Menopause Workup.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "1. HPO axis, amenorrhea, and menstrual-menopause workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dsd-puberty-01",
+      "source_note": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Sex differentiation, DSD, and puberty pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dsd-puberty-02",
+      "source_note": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "2. Sex differentiation, DSD, and puberty pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dsd-puberty-03",
+      "source_note": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "2. Sex differentiation, DSD, and puberty pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dsd-puberty-04",
+      "source_note": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "2. Sex differentiation, DSD, and puberty pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dsd-puberty-05",
+      "source_note": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "2. Sex differentiation, DSD, and puberty pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dsd-puberty-06",
+      "source_note": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "2. Sex differentiation, DSD, and puberty pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dsd-puberty-07",
+      "source_note": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "2. Sex differentiation, DSD, and puberty pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dsd-puberty-08",
+      "source_note": "Repro/Study Material/Integration/Sex Differentiation, DSD, and Puberty Pathways.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "2. Sex differentiation, DSD, and puberty pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-pregnancy-gtd-htn-01",
+      "source_note": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Pregnancy physiology, placental pathology, GTD, and hypertensive disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-pregnancy-gtd-htn-02",
+      "source_note": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "3. Pregnancy physiology, placental pathology, GTD, and hypertensive disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-pregnancy-gtd-htn-03",
+      "source_note": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "3. Pregnancy physiology, placental pathology, GTD, and hypertensive disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-pregnancy-gtd-htn-04",
+      "source_note": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "3. Pregnancy physiology, placental pathology, GTD, and hypertensive disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-pregnancy-gtd-htn-05",
+      "source_note": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "3. Pregnancy physiology, placental pathology, GTD, and hypertensive disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-pregnancy-gtd-htn-06",
+      "source_note": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "3. Pregnancy physiology, placental pathology, GTD, and hypertensive disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-pregnancy-gtd-htn-07",
+      "source_note": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "3. Pregnancy physiology, placental pathology, GTD, and hypertensive disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-pregnancy-gtd-htn-08",
+      "source_note": "Repro/Study Material/Integration/Pregnancy Physiology, Placental Pathology, GTD, and Hypertensive Disorders.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "3. Pregnancy physiology, placental pathology, GTD, and hypertensive disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-gyn-oncology-01",
+      "source_note": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Vulvovaginal infections, uterine-ovarian pathology, and GYN oncology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-gyn-oncology-02",
+      "source_note": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "4. Vulvovaginal infections, uterine-ovarian pathology, and GYN oncology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-gyn-oncology-03",
+      "source_note": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "4. Vulvovaginal infections, uterine-ovarian pathology, and GYN oncology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-gyn-oncology-04",
+      "source_note": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "4. Vulvovaginal infections, uterine-ovarian pathology, and GYN oncology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-gyn-oncology-05",
+      "source_note": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "4. Vulvovaginal infections, uterine-ovarian pathology, and GYN oncology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-gyn-oncology-06",
+      "source_note": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "4. Vulvovaginal infections, uterine-ovarian pathology, and GYN oncology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-gyn-oncology-07",
+      "source_note": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "4. Vulvovaginal infections, uterine-ovarian pathology, and GYN oncology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-gyn-oncology-08",
+      "source_note": "Repro/Study Material/Integration/Vulvovaginal Infections, Uterine-Ovarian Pathology, and GYN Oncology.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "4. Vulvovaginal infections, uterine-ovarian pathology, and GYN oncology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-breast-pathology-01",
+      "source_note": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "5. Breast pathology, risk stratification, and surgical-hormonal therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-breast-pathology-02",
+      "source_note": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "5. Breast pathology, risk stratification, and surgical-hormonal therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-breast-pathology-03",
+      "source_note": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "5. Breast pathology, risk stratification, and surgical-hormonal therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-breast-pathology-04",
+      "source_note": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "5. Breast pathology, risk stratification, and surgical-hormonal therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-breast-pathology-05",
+      "source_note": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "5. Breast pathology, risk stratification, and surgical-hormonal therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-breast-pathology-06",
+      "source_note": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "5. Breast pathology, risk stratification, and surgical-hormonal therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-breast-pathology-07",
+      "source_note": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "5. Breast pathology, risk stratification, and surgical-hormonal therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-breast-pathology-08",
+      "source_note": "Repro/Study Material/Integration/Breast Pathology, Risk Stratification, and Surgical-Hormonal Therapy.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "5. Breast pathology, risk stratification, and surgical-hormonal therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-male-gu-lut-01",
+      "source_note": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Male GU pathology, testicular-prostate neoplasia, and lower urinary tract pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-male-gu-lut-02",
+      "source_note": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "6. Male GU pathology, testicular-prostate neoplasia, and lower urinary tract pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-male-gu-lut-03",
+      "source_note": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "6. Male GU pathology, testicular-prostate neoplasia, and lower urinary tract pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-male-gu-lut-04",
+      "source_note": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "6. Male GU pathology, testicular-prostate neoplasia, and lower urinary tract pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-male-gu-lut-05",
+      "source_note": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "6. Male GU pathology, testicular-prostate neoplasia, and lower urinary tract pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-male-gu-lut-06",
+      "source_note": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "6. Male GU pathology, testicular-prostate neoplasia, and lower urinary tract pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-male-gu-lut-07",
+      "source_note": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. Male GU pathology, testicular-prostate neoplasia, and lower urinary tract pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-male-gu-lut-08",
+      "source_note": "Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "6. Male GU pathology, testicular-prostate neoplasia, and lower urinary tract pharmacology",
+      "status": "mapped"
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": true,
+  "validation_timestamp_utc": "2026-12-16T19:34:57Z"
+}

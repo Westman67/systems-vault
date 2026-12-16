@@ -56,10 +56,10 @@
     "drugs": [],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Cancer.md",
-      "Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions.md",
-      "Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy.md",
-      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+      "Repro/Study Material/Conditions/Comparator/Repro - Reproductive Cancers.md",
+      "Repro/Study Material/Conditions/Comparator/Vulvovaginal Infections and Lesions.md",
+      "Repro/Study Material/Conditions/Comparator/Gestational Trophoblastic Disease and Early Pregnancy.md",
+      "Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R28 - Clinical GYN Oncology Part II/lecturer-emphasis-ledger.json"
   },

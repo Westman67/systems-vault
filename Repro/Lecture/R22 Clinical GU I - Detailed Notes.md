@@ -517,8 +517,8 @@ cssclasses:
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Conditions/Cancer|Cancer Condition Comparator]]
-- [[Repro/Study Material/Conditions/Scrotal and Testicular Conditions|Scrotal and Testicular Conditions Comparator]]
+- [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
+- [[Scrotal and Testicular Conditions|Scrotal and Testicular Conditions Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
 - [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]

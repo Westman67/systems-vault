@@ -10,7 +10,7 @@ cssclasses:
 
 # Scrotal and Testicular Conditions
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
 
 > [!info] How to use this note
 > Compare the testicular and scrotal conditions taught in R2, R8, R9, R11, and R22 by the structure that failed to close, attach, or descend
@@ -374,7 +374,7 @@ flowchart TD
 
 ## Related
 
-- [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators hub]]
+- [[Repro - Condition Comparators|Condition Comparators hub]]
 - [[Repro/Study Material/Concepts/Testicular Descent and Torsion|Testicular Descent and Torsion]]
 - [[Disorders of Sex Development|Disorders of Sex Development]] for AIS and 5α-reductase deficiency
 - [[Repro - Clinical|Clinical Topic]]

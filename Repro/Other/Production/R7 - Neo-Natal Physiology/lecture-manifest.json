@@ -88,7 +88,7 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R7 - Neo-Natal Physiology/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Neonatal and Menopausal Conditions.md"
+      "Repro/Study Material/Conditions/Comparator/Neonatal and Menopausal Conditions.md"
     ]
   },
   "validation": {

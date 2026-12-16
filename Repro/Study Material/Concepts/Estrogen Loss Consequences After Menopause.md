@@ -26,7 +26,7 @@ cssclasses:
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.jpg|500]]
+![[Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.webp|500]]
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 

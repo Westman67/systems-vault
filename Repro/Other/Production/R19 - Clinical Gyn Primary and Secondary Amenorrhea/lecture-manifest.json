@@ -69,9 +69,9 @@
     "drugs": [],
     "integration": [],
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
-      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
-      "Repro/Study Material/Conditions/Urogenital Malformations.md"
+      "Repro/Study Material/Conditions/Comparator/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Comparator/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Comparator/Urogenital Malformations.md"
     ],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R19 - Clinical Gyn Primary and Secondary Amenorrhea/lecturer-emphasis-ledger.json"
   },

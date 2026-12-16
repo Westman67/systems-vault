@@ -119,7 +119,7 @@ flowchart TD
 
 *Taught in [[Repro/Lecture/R1 Female Physiology - Detailed Notes|R1]] and [[Repro/Lecture/R2 Male Physiology - Detailed Notes|R2]]*
 
-![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg|640]]
+![[Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp|640]]
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis, which also shows drugs the lectures do not teach such as clomiphene, SERMs, and aromatase inhibitors*
 

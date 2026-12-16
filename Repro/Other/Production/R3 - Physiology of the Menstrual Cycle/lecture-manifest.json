@@ -62,8 +62,8 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R3 - Physiology of the Menstrual Cycle/lecturer-emphasis-ledger.json",
     "condition_comparators": [
-      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
-      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md"
+      "Repro/Study Material/Conditions/Comparator/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Comparator/Uterine and Ovarian Conditions.md"
     ]
   },
   "validation": {
