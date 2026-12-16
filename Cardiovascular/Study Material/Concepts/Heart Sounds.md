@@ -50,7 +50,7 @@ pressure → more venous return → greater RV end-diastolic volume → by
 time**, delaying pulmonic valve closure.
 
 
-![[Splitting of S2.png]]
+![[Splitting of S2.webp]]
 *Physiologic vs. pathologic splitting — widened (delayed P2: pulmonic stenosis, pulmonary HTN, ASD,
 RBBB), narrowed, and paradoxical (delayed A2: aortic stenosis, LBBB, HCM) patterns, inspiration vs.
 expiration.*
@@ -64,16 +64,16 @@ The extra heart sounds localize the failure type: **S3** (early diastolic) with 
 failure (HFrEF)**; **S4** (late diastolic) with a **stiff, non-compliant ventricle (HFpEF, LVH)**. See
 [[Heart Failure]].
 
-![[Pathologic S2 Splitting.png]]
+![[Pathologic S2 Splitting.webp]]
 *Patterns of S2 splitting*
 
-![[S3.png]]
+![[S3.webp]]
 *The S3 gallop (early diastolic)*
 
-![[Extra Heart Sounds.png]]
+![[Extra Heart Sounds.webp]]
 *S3 and S4 — features and the disorders each is associated with.*
 
-![[Extra Heart Sounds S3 Explanation.png]]
+![[Extra Heart Sounds S3 Explanation.webp]]
 *A worked S3 case: heart failure with rapid ventricular filling.*
 
 ## In Clinical Cardiology (C13)
@@ -97,9 +97,9 @@ Bedside additions to the splitting mechanism above:
   [[Mitral Valve Prolapse|mitral valve prolapse]]** (chordae tendineae snapping taut as the leaflet
   everts).
 
-![[clincard-murmur-timing.png]]
+![[clincard-murmur-timing.webp]]
 
-![[Cardiac auscultatory locations.png]]
+![[Cardiac auscultatory locations.webp]]
 *The five auscultation areas (aortic, pulmonic, tricuspid, mitral, left midsternal border) and which lesion's murmur is loudest at each.*
 *Timing of S1, S2, S3 and S4 across two cardiac cycles.*
 
@@ -108,16 +108,16 @@ Bedside additions to the splitting mechanism above:
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Splitting of S2 copy.png|900]]
+![[Splitting of S2 copy.webp|900]]
 *Physiologic, wide, fixed, and paradoxical splitting of S2.*
 
-![[Extra heart sounds (gallops).png|900]]
+![[Extra heart sounds (gallops).webp|900]]
 *Course-aligned supplemental visual — Extra heart sounds (gallops).*
 
-![[Normal heart sounds.png|900]]
+![[Normal heart sounds.webp|900]]
 *Course-aligned supplemental visual — Normal heart sounds.*
 
-![[Splitting of heart sounds.png|900]]
+![[Splitting of heart sounds.webp|900]]
 *Course-aligned supplemental visual — Splitting of heart sounds.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -126,7 +126,7 @@ Bedside additions to the splitting mechanism above:
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Splitting of S2 chart.png|900]]
+![[Splitting of S2 chart.webp|900]]
 *Supplemental Cardio Picture: Splitting of S2 chart.*
 
 <!-- cardio-pictures-2026-08-12:end -->

@@ -1,0 +1,109 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.inFolder("Systems Vault")'
+
+properties:
+  note.system:
+    displayName: System
+  note.type:
+    displayName: Type
+  note.exam_unit:
+    displayName: Exam Unit
+  note.exam_priority:
+    displayName: Priority
+  note.status:
+    displayName: Status
+  file.mtime:
+    displayName: Updated
+
+views:
+  - type: table
+    name: Hubs and Study Guides
+    filters:
+      or:
+        - 'type == "system-hub"'
+        - 'type == "comprehensive-study-guide"'
+        - 'type == "study-guide"'
+        - 'type == "study-map"'
+    order:
+      - system
+      - type
+      - file.name
+      - status
+      - file.mtime
+    groupBy:
+      property: system
+      direction: ASC
+    sort:
+      - property: system
+        direction: ASC
+      - property: type
+        direction: ASC
+
+  - type: table
+    name: Comparators and Quick HY
+    filters:
+      or:
+        - 'type == "condition-comparator"'
+        - 'type == "comparator"'
+        - 'file.name.contains("Comparator")'
+        - 'file.name.contains("Quick HY")'
+    order:
+      - system
+      - file.name
+      - exam_unit
+      - status
+      - file.mtime
+    groupBy:
+      property: system
+      direction: ASC
+    sort:
+      - property: system
+        direction: ASC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Integration Pathways
+    filters:
+      and:
+        - 'type == "integration"'
+    order:
+      - system
+      - file.name
+      - exam_unit
+      - exam_priority
+      - status
+    groupBy:
+      property: system
+      direction: ASC
+    sort:
+      - property: system
+        direction: ASC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Drugs and Concepts
+    filters:
+      or:
+        - 'type == "drug"'
+        - 'type == "drug-reference"'
+        - 'type == "concept"'
+    order:
+      - system
+      - type
+      - file.name
+      - exam_priority
+      - status
+    groupBy:
+      property: system
+      direction: ASC
+    sort:
+      - property: system
+        direction: ASC
+      - property: type
+        direction: ASC
+      - property: file.name
+        direction: ASC

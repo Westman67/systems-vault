@@ -29,7 +29,7 @@ recording — the practice questions use it that way.
 
 **First Aid:** p. 292
 
-![[Cardiac Pressure Curve-Normal.png]]
+![[Cardiac Pressure Curve-Normal.webp]]
 *The normal aortic pressure tracing, showing the dicrotic notch at aortic-valve closure.*
 
 ## Appears in

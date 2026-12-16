@@ -48,7 +48,7 @@ cssclasses:
     - Mitoses that extend into more superficial layers raise concern for abnormal proliferation
     - The proliferative endometrium is an example where mitotic activity is physiologically expected
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Normal vs Abnormal Histological Patterns - Histology.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Normal vs Abnormal Histological Patterns - Histology.webp|440]]
 
 *Lecture Slides Photos, R9 · Prostate basal cell immunostaining and gland profiles, RLS p. 3*
 
@@ -77,7 +77,7 @@ cssclasses:
     - Folliculogenesis is the growth and maturation of ovarian follicles
     - Ovarian follicular maturation drives hormonal changes that regulate the endometrium
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Female Reproductive Tract Regions - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Female Reproductive Tract Regions - Diagram.webp|520]]
 
 *Lecture Slides Photos, R9 · Female reproductive tract regions to review, RLS p. 5*
 
@@ -90,7 +90,7 @@ cssclasses:
 
 - The labeled ovary shows ovarian cortex, antral follicle, Graafian follicle, corpus albicans, corpus luteum, and stromal medulla
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Ovary Structures Labeled - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Ovary Structures Labeled - Diagram.webp|560]]
 
 *Lecture Slides Photos, R9 · Ovary with follicle stages and corpus luteum, RLS p. 6*
 
@@ -108,11 +108,11 @@ cssclasses:
 
 - The diagram stresses the spatial separation between follicular development in the cortex and the supporting structures of the medulla
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Zones of the Ovary Cortex and Medulla - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Zones of the Ovary Cortex and Medulla - Diagram.webp|520]]
 
 *Lecture Slides Photos, R9 · Germinal epithelium, tunica albuginea, cortex, and medulla, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Ovary Medulla Contents - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Ovary Medulla Contents - Diagram.webp|520]]
 
 *Lecture Slides Photos, R9 · The medulla holds stroma, vessels, and nerves with no follicles, RLS p. 9*
 
@@ -133,11 +133,11 @@ cssclasses:
     - Exam questions may give terminology alone, labeled histological images, or unlabeled images that need independent identification
     - Students are expected to identify these cells on histological sections and not rely only on memorized terminology
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Labeled - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Labeled - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · Labeled Graafian follicle for the testing example, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Lettered for Testing - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Lettered for Testing - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · The same follicle with lettered unlabeled structures, RLS p. 7*
 
@@ -157,7 +157,7 @@ cssclasses:
     - A basal lamina (a thin supporting layer) separates the follicular cells from the ovarian stroma
     - Small cohorts are recruited continuously throughout reproductive life
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Primordial Primary and Secondary Follicles - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Primordial Primary and Secondary Follicles - Diagram.webp|420]]
 
 *Lecture Slides Photos, R9 · Primordial, primary, and secondary follicles, RLS p. 11*
 
@@ -165,7 +165,7 @@ cssclasses:
     - Unlike the male, where germ cell mitosis continues after birth, ovarian germ cell mitosis is completed during gestation
     - Primordial follicles are numerous small structures with a quiescent oocyte surrounded by flattened follicular cells, and their small size and abundance set them apart from developing follicles
 
-![[Repro/Other/Media/3rd Party/R9/Oogenesis and meiotic arrest - Diagram.png|560]]
+![[Repro/Other/Media/3rd Party/R9/Oogenesis and meiotic arrest - Diagram.webp|560]]
 
 *3rd Party, R9 · Diagram · Oogenesis and meiotic arrest, adds chromatid counts and polar bodies beyond R9*
 
@@ -187,7 +187,7 @@ cssclasses:
     - It has a well-developed granulosa cell layer and a distinct theca interna
     - It ruptures at ovulation to release the oocyte and corona radiata as the cumulus-oocyte complex
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Mature Graafian Follicle - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Mature Graafian Follicle - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · Mature Graafian follicle with theca, granulosa, oocyte, and antrum labeled, RLS p. 12*
 
@@ -204,7 +204,7 @@ cssclasses:
 - Multiple follicles may progress toward maturity, but usually only one becomes dominant and the others undergo atresia
     - Follicular selection involves assessment of oocyte quality, including chromatin organization, cytoplasmic granularity, and zona pellucida thickness
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Mural Granulosa and Cumulus Oocyte Complex - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Mural Granulosa and Cumulus Oocyte Complex - Diagram.webp|420]]
 
 *Lecture Slides Photos, R9 · Mural granulosa cells and the cumulus-oocyte complex, RLS p. 13, International J Developmental Biology 2012*
 
@@ -222,7 +222,7 @@ cssclasses:
     - Mural and cumulus granulosa cells share a cellular identity, but the mural granulosa cells are mainly responsible for estrogen synthesis
     - Theca interna cells arise from surrounding stromal connective tissue and lie outside the granulosa basement membrane
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Two Cell Two Gonadotropin Hypothesis - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Two Cell Two Gonadotropin Hypothesis - Diagram.webp|520]]
 
 *Lecture Slides Photos, R9 · Two cell, two gonadotrophin hypothesis, RLS p. 13, from Dr. Eisenberg's lecture*
 
@@ -259,7 +259,7 @@ flowchart TD
 - Brown immunohistochemical staining marks inhibin-expressing ovarian follicular spaces against a mostly blue stroma
     - **Because granulosa cells express inhibin, inhibin immunostaining can help show granulosa cell origin when evaluating pathology**
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Inhibin Staining of Granulosa Cells - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Inhibin Staining of Granulosa Cells - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · Normal ovary with inhibin immunostaining, RLS p. 15, Reproduction 2004*
 
@@ -275,7 +275,7 @@ flowchart TD
 - The slide is an annotated drawing across days 5, 14, 28, and 1 with the stratum functionalis, stratum basalis, and myometrium labeled
     - The glossary defines E2 as estradiol and P4 as progesterone
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Follicular Phase Ovary Endometrium Connection - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Follicular Phase Ovary Endometrium Connection - Diagram.webp|520]]
 
 *Lecture Slides Photos, R9 · Follicular phase estrogen and the proliferating endometrium, RLS p. 16*
 
@@ -296,7 +296,7 @@ flowchart TD
 - The diagram times the process, with the compact COC at the gonadotropin surge at 0 hours, an expanding COC at 4 to 10 hours, and ovulation at 12 to 14 hours
     - The photo labels the polar body, perivitelline space, cytoplasm, and zona pellucida
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Ovulation and Cumulus Oocyte Complex - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Ovulation and Cumulus Oocyte Complex - Diagram.webp|520]]
 
 *Lecture Slides Photos, R9 · Ovulation, expanding COC, and fertilization in the oviduct, RLS p. 17*
 
@@ -318,15 +318,15 @@ flowchart TD
 | **Granulosa lutein cells** | Large and pale staining, derived from granulosa cells<br>Foamy cytoplasm from lipid droplets linked to steroid synthesis<br>Secrete progesterone and a small amount of estrogen |
 | **Theca lutein cells** | Small and darker staining, derived from theca interna<br>Interspersed among granulosa lutein cells<br>Secrete progesterone and a small amount of estrogen |
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Corpus Luteum - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Corpus Luteum - Histology.webp|380]]
 
 *Lecture Slides Photos, R9 · Corpus luteum with the follicle expulsion question, RLS p. 18*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Mature Corpus Luteum - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Mature Corpus Luteum - Diagram.webp|420]]
 
 *Lecture Slides Photos, R9 · Mature corpus luteum with granulosa and theca lutein cells, RLS p. 18*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Corpus Luteum Granulosa Lutein Cells - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Corpus Luteum Granulosa Lutein Cells - Histology.webp|380]]
 
 *Lecture Slides Photos, R9 · Granulosa lutein cells, RLS p. 19, NYMC Digital Histology slide 70*
 
@@ -340,7 +340,7 @@ flowchart TD
     - Without pregnancy the corpus luteum degenerates, estrogen and progesterone fall, and the stratum functionalis is shed in menstruation
     - The stratum basalis stays and supports regeneration in the next cycle
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Luteal Phase Ovary Endometrium Connection - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Luteal Phase Ovary Endometrium Connection - Diagram.webp|520]]
 
 *Lecture Slides Photos, R9 · Luteal phase progesterone and the secretory endometrium, RLS p. 20*
 
@@ -363,7 +363,7 @@ flowchart TD
     - They show degeneration of the oocyte and granulosa cells
     - A prominent, thickened, glassy-looking basement membrane persists as a hyalinized (glassy) remnant that marks follicles degenerating in the stroma
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Atretic Follicles - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Atretic Follicles - Histology.webp|380]]
 
 *Lecture Slides Photos, R9 · Atretic follicles in ovarian stroma, RLS p. 21*
 
@@ -390,11 +390,11 @@ flowchart TD
 
 - Clinical correlation is that many high-grade serous ovarian carcinomas (an aggressive ovarian cancer type) are thought to start in fimbrial secretory cells of the uterine tube
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Uterine Tube Morphology full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Uterine Tube Morphology full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R9 · Uterine tube morphology and features, RLS p. 22*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Ampulla of the Fallopian Tube Secretory Peg Cells - Histology.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Ampulla of the Fallopian Tube Secretory Peg Cells - Histology.webp|520]]
 
 *Lecture Slides Photos, R9 · Ampulla with secretory peg cells, RLS p. 22, NYMC Digital Histology slide 71C*
 
@@ -448,15 +448,15 @@ flowchart TD
     - The lecturer highlights this as an important recognition feature, and it helps stage the endometrium within the secretory phase
     - The inset shows nuclei uniformly arranged away from the basement membrane and was provided by Dr. Miceli
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Endometrial Lining Phase Changes - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Endometrial Lining Phase Changes - Diagram.webp|560]]
 
 *Lecture Slides Photos, R9 · Endometrial phases across the cycle, RLS p. 24*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Proliferative vs Secretory vs Premenstrual Endometrium - Histology.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Proliferative vs Secretory vs Premenstrual Endometrium - Histology.webp|600]]
 
 *Lecture Slides Photos, R9 · Proliferative, secretory, and premenstrual endometrium, RLS p. 25*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Early Secretory Endometrium Subnuclear Vacuoles - Histology.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Early Secretory Endometrium Subnuclear Vacuoles - Histology.webp|520]]
 
 *Lecture Slides Photos, R9 · Early secretory endometrium with subnuclear vacuoles, RLS p. 26, inset by Dr. Miceli*
 
@@ -474,14 +474,14 @@ flowchart TD
     - Unlike the endometrium, the cervical lining does not undergo cyclical menstrual change
     - The lecturer explicitly emphasizes understanding the SCJ as the interface between endocervical and ectocervical epithelia, especially because it keeps remodeling
 
-![[Repro/Other/Media/Lecture Pearls/R9/Cervical junctions - Lecture Pearl.png|620]]
+![[Repro/Other/Media/Lecture Pearls/R9/Cervical junctions - Lecture Pearl.webp|620]]
 
 *Lecture-derived student pearl, R9 · Cervical junctions · RLS pp. 28–29*
 
 - The figure labels the endocervical glands, stroma, SCJ and transformation zone, and the basal, parabasal, intermediate, and superficial layers of the ectocervix
     - Its key lists intermediate, superficial, basal, and parabasal squamous cells, columnar cells, immature squamous cells, and reserve cells
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Cervix Endocervix to Ectocervix - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Cervix Endocervix to Ectocervix - Diagram.webp|560]]
 
 *Lecture Slides Photos, R9 · Endocervix to ectocervix with epithelial cell key, RLS p. 28*
 
@@ -499,7 +499,7 @@ flowchart TD
     - **This makes a new SCJ closer to the cervical canal and leaves the transformation zone between the original and new junctions**
     - The lecturer emphasizes this remodeling region as a site susceptible to HPV infection
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Cervical Transformation Zone Over Life - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Cervical Transformation Zone Over Life - Diagram.webp|620]]
 
 *Lecture Slides Photos, R9 · Cervical transformation zone at birth, in the young adult, and in the adult, RLS p. 29*
 
@@ -515,7 +515,7 @@ flowchart TD
     - p21 is an inhibitor of cyclin-dependent kinases (enzymes that drive the cell cycle)
     - The lecturer ties HPV infection and its cancers to these molecular regulators and stresses familiarity with the nomenclature
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Cervical Squamocolumnar Junction Metaplasia - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Cervical Squamocolumnar Junction Metaplasia - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · Columnar glandular cells, squamocolumnar junction, and squamous metaplasia, RLS p. 30, Robbins Fig 22.12*
 
@@ -530,7 +530,7 @@ flowchart TD
 
 - The lecturer emphasizes evaluating nuclear size and staining and recognizing abnormal changes in intermediate and superficial cells
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Ectocervical Epithelium Cell Layers and Pap Smear - Histology.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Ectocervical Epithelium Cell Layers and Pap Smear - Histology.webp|520]]
 
 *Lecture Slides Photos, R9 · Ectocervical epithelium layers and a Pap smear, RLS p. 31, NYMC digitized slide collection and Acta Cytologica 2020*
 
@@ -550,11 +550,11 @@ flowchart TD
 
 - The vaginal wall has no glands, so cervical gland secretions supply lubrication
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Vagina - Histology.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Vagina - Histology.webp|520]]
 
 *Lecture Slides Photos, R9 · Vaginal wall epithelium, RLS p. 32*
 
-![[Repro/Other/Media/3rd Party/R9/Female reproductive epithelial histology table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R9/Female reproductive epithelial histology table - Diagram.webp|620]]
 
 *3rd Party, R9 · Table · Female reproductive epithelial histology*
 
@@ -567,7 +567,7 @@ flowchart TD
     - Lobules are tubuloalveolar glands (glands with tube and sac-shaped parts) embedded in loose connective tissue, and the interlobular stroma is dense fibrous connective tissue with adipocytes (fat cells)
     - A lobe is multiple lobules draining into a single lactiferous duct
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Breast Lobe Lobule and Duct Anatomy - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Breast Lobe Lobule and Duct Anatomy - Diagram.webp|420]]
 
 *Lecture Slides Photos, R9 · Breast lobe, lobule, duct, and lactiferous sinuses, RLS p. 33*
 
@@ -575,7 +575,7 @@ flowchart TD
     - Small ducts are lined by epithelial cells and basal myoepithelial cells
     - Lobules hold mostly ductal structures
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Mammary Gland full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Mammary Gland full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R9 · Mammary gland features with lobule histology, RLS p. 33*
 
@@ -590,7 +590,7 @@ flowchart TD
     - Smooth muscle actin immunostaining highlights the myoepithelial cells around glands and secretory units
     - These cells have smooth muscle features that allow contraction and epithelial features including keratin expression
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Mammary Gland Stroma and Stains full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Mammary Gland Stroma and Stains full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R9 · H&E and smooth muscle actin of the mammary gland, RLS p. 34*
 
@@ -606,7 +606,7 @@ flowchart TD
 - Sperm travel from the seminiferous tubules through the rete testis and efferent ductules into the head, body, and tail of the epididymis before the ductus deferens
     - The tail of the epididymis stores sperm
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Testis and Epididymis Numbered Structures - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Testis and Epididymis Numbered Structures - Diagram.webp|520]]
 
 *Lecture Slides Photos, R9 · Numbered testis and epididymis structures, RLS p. 36*
 
@@ -634,14 +634,14 @@ flowchart TD
     - As spermatogonia become spermatocytes they cross into the compartment protected by the blood-testis barrier, where newly expressed antigens (immune-recognizable molecules) are shielded from immune recognition
     - Disrupting these junctions can expose germ cell antigens to the immune system and contribute to infertility
 
-![[Repro/Other/Media/3rd Party/R9/Seminiferous tubule adluminal and basal compartments - Histology.png|420]]
+![[Repro/Other/Media/3rd Party/R9/Seminiferous tubule adluminal and basal compartments - Histology.webp|420]]
 
 *3rd Party, R9 · Histology · Seminiferous tubule adluminal and basal compartments*
 
 - Sertoli cells are recognized by prominent nucleoli and are functionally like ovarian granulosa cells
     - Testosterone-producing Leydig cells resemble theca interna cells
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Seminiferous Tubule Spermatogenesis - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Seminiferous Tubule Spermatogenesis - Diagram.webp|560]]
 
 *Lecture Slides Photos, R9 · Seminiferous tubule with germ cell stages, RLS p. 37*
 
@@ -652,7 +652,7 @@ flowchart TD
     - In testicular atrophy the germ cell population is markedly reduced and spermatogenic activity is diminished
     - **The key visual distinction is loss of the normal cellular complexity of the seminiferous epithelium**
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Normal vs Atrophic Seminiferous Tubules - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Normal vs Atrophic Seminiferous Tubules - Histology.webp|560]]
 
 *Lecture Slides Photos, R9 · Normal tubule and testicular atrophy, RLS p. 39, Robbins and Cotran 7th edition Figure 21-20*
 
@@ -675,11 +675,11 @@ flowchart TD
 - Clinical correlate is that **loss of basal cells may be a suspicious feature**
     - Loss of basal cell staining warrants further diagnostic evaluation and does not establish a diagnosis alone
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Zones of the Prostate Gland - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Zones of the Prostate Gland - Diagram.webp|420]]
 
 *Lecture Slides Photos, R9 · Zones of the prostate gland, RLS p. 40, Robbins and Cotran 7th edition Figure 21-30*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Histological Features of the Prostate Gland full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Histological Features of the Prostate Gland full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R9 · Histological features of the prostate gland, RLS p. 41*
 
@@ -693,19 +693,19 @@ flowchart TD
     - The p63 stain highlights basal cells around some glands, but the smaller crowded glands lack it
     - The lecturer emphasizes recognizing this contrast and using the absence of basal cell staining to find areas needing further pathological evaluation
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate Glands - Histology.png|320]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate Glands - Histology.webp|320]]
 
 *Lecture Slides Photos, R9 · First case on H&E, RLS p. 42*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate p63 Immunostain - Histology.png|320]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate p63 Immunostain - Histology.webp|320]]
 
 *Lecture Slides Photos, R9 · First case with anti-p63 immunostain, RLS p. 42*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Prostate Glands Second Case - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Prostate Glands Second Case - Histology.webp|380]]
 
 *Lecture Slides Photos, R9 · Second case on H&E, RLS p. 43*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Prostate Glands Second Case p63 Immunostain - Histology.png|320]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Prostate Glands Second Case p63 Immunostain - Histology.webp|320]]
 
 *Lecture Slides Photos, R9 · Second case with anti-p63 immunostain, RLS p. 43*
 
@@ -725,7 +725,7 @@ flowchart TD
 - As the bladder distends the rounded superficial umbrella cells flatten and look squamous
     - In the relaxed bladder these cells bulge into the lumen
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Bladder Histology and Features - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Bladder Histology and Features - Diagram.webp|620]]
 
 *Lecture Slides Photos, R9 · Bladder uroepithelium, lamina propria, and muscularis, RLS p. 44*
 

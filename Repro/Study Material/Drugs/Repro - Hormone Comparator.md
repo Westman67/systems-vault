@@ -111,11 +111,11 @@ flowchart TD
 
 *Taught in [[Repro/Lecture/R1 Female Physiology - Detailed Notes|R1]], [[Repro/Lecture/R2 Male Physiology - Detailed Notes|R2]], [[Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]], and [[Repro/Lecture/R9 Reproductive Histology - Detailed Notes|R9]]*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Ovarian steroid synthesis pathway, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.png|340]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.webp|340]]
 
 *Lecture Slides Photos, R5 · Steroid synthesis from cholesterol to estriol, RLS p. 19*
 
@@ -156,7 +156,7 @@ flowchart TD
 
 *Taught in [[Repro/Lecture/R1 Female Physiology - Detailed Notes|R1]] and [[Repro/Lecture/R9 Reproductive Histology - Detailed Notes|R9]]*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.webp|600]]
 
 *Lecture Slides Photos, R1 · Two-cell, two-gonadotropin hypothesis, RLS p. 22*
 
@@ -219,7 +219,7 @@ flowchart LR
 
 *Taught in [[Repro/Lecture/R2 Male Physiology - Detailed Notes|R2]]*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Sex hormone synthesis pathways in the testes, RLS p. 20*
 
@@ -266,7 +266,7 @@ flowchart TD
 
 *Taught in [[Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]]*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.webp|440]]
 
 *Lecture Slides Photos, R5 · Placental progesterone and estriol synthesis across mother, placenta, and fetus, RLS p. 19*
 

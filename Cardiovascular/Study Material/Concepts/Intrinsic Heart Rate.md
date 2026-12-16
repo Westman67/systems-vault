@@ -87,7 +87,7 @@ denervated heart** sits near the intrinsic rate and responds only slowly, via ci
 (β₁) and the Frank-Starling mechanism. This is why the baroreflex's fastest lever for a falling BP is
 **withdrawing parasympathetic tone**. See [[Autonomic Control of Heart Rate]].
 
-![[elec-pacemaker-potential.png]]
+![[elec-pacemaker-potential.webp]]
 *The pacemaker potential — the SA node's own rate before autonomic modulation.*
 
 ## Appears in

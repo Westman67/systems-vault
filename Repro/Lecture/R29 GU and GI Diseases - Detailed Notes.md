@@ -42,11 +42,11 @@ cssclasses:
     - **The cytology is abnormal, with a cellular fluid of obviously malignant cells (high nuclear to cytoplasmic ratio, prominent nucleoli, somewhat irregular nuclear contours) on a background of much smaller lymphocytes and macrophages**
     - A cluster in image 2 has a papillary configuration
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 1 Pleural Fluid Cytology A - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 1 Pleural Fluid Cytology A - Histology.webp|380]]
 
 *Lecture Slides Photos, R29 · Case 1 pleural fluid cytology with malignant cells, Case packet p. 2*
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 1 Pleural Fluid Cytology B - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 1 Pleural Fluid Cytology B - Histology.webp|380]]
 
 *Lecture Slides Photos, R29 · Case 1 papillary-like cluster, Case packet p. 2*
 
@@ -103,7 +103,7 @@ cssclasses:
     - ***Trichomonas* is a flagellated protozoan parasite, infections are usually symptomatic in women and asymptomatic in men, and spread is by direct contact, typically intercourse**
     - Features are itching, burning, redness or soreness, dysuria, and a greenish malodorous (fishy) discharge
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Cervix - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Cervix - Gross.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 2 strawberry cervix, Case packet p. 3*
 
@@ -112,15 +112,15 @@ cssclasses:
     - Perinuclear halos in infected squamous cells are much smaller than the koilocytic halos of HPV in condyloma, so they should not be confused
     - A wet mount would show wobbling and rotating motility
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Pap Smear 1 - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Pap Smear 1 - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 2 Pap smear microscopic image 1, Case packet p. 4*
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Pap Smear 2 - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Pap Smear 2 - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 2 Pap smear microscopic image 2 with ghost-like organisms over squamous cells, Case packet p. 4*
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Pap Smear 3 - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Pap Smear 3 - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 2 Pap smear microscopic image 3 with two ovoid organisms, Case packet p. 5*
 
@@ -172,15 +172,15 @@ cssclasses:
     - It is most often around the uterus, including ovary and tube, but can occur elsewhere, and it is usually a disorder of reproductive years, most commonly in the 3rd and 4th decades
     - The pathogenesis is unknown, and lesions can cycle with the menstrual cycle
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 3 Vaginal Biopsy Low Power - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 3 Vaginal Biopsy Low Power - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 3 vaginal biopsy low power with cyst-like spaces, Case packet p. 6*
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 3 Vaginal Biopsy Medium Power - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 3 Vaginal Biopsy Medium Power - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 3 vaginal biopsy medium power with hemorrhage and stroma, Case packet p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 3 Vaginal Biopsy High Power - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 3 Vaginal Biopsy High Power - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 3 vaginal biopsy high power with columnar lining, Case packet p. 7*
 
@@ -201,11 +201,11 @@ cssclasses:
     - Rectal exam shows an enlarged prostate, PSA is 6 ng/mL, and medical therapy failed so he had a TURP (transurethral resection of the prostate) with symptom improvement
     - Excised prostate tissue is shown at low and high power
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 4 Prostate Low Power - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 4 Prostate Low Power - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 4 hyperplastic prostatic nodules, Case packet p. 9*
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 4 Prostate High Power - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 4 Prostate High Power - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 4 small crowded glands, Case packet p. 9*
 
@@ -246,7 +246,7 @@ cssclasses:
     - **Urine cytology shows a poorly cohesive cluster of malignant cells with high N:C ratio, prominent nucleoli, and irregular nuclear contours shed into the urine, and invasion cannot be assessed from urine cytology**
     - Background cells give a size reference
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Urine Cytology - Urine Microscopy.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Urine Cytology - Urine Microscopy.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 5 urine cytology, Case packet p. 10*
 
@@ -257,11 +257,11 @@ cssclasses:
 
 - **The biopsy shows invasion of the bladder wall muscle layer**
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 1 - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 1 - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 5 bladder biopsy, Case packet p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 2 - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 2 - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 5 bladder biopsy with muscle invasion, Case packet p. 11*
 

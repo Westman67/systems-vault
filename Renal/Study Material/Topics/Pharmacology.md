@@ -138,7 +138,7 @@ The source teaches hypokalemia and metabolic alkalosis as potential loop/thiazid
 
 R26 adds lithium's higher CaSR threshold, cinacalcet's increased CaSR sensitivity, PPI-linked reduced intestinal Mg uptake, anti-EGFR/calcineurin-inhibitor renal Mg loss, and amiloride's Mg-sparing effect. Source-described emergency correction categories belong in the detailed note rather than a universal treatment algorithm. [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26 source note]]
 
-Related drug notes: [[Cinacalcet|Cinacalcet]], [[Lithium|Lithium]], [[Furosemide|Furosemide]], [[Hydrochlorothiazide|Hydrochlorothiazide]], [[Amiloride|Amiloride]].
+Related drug notes: [[Cinacalcet|Cinacalcet]], [[Lithium|Lithium]], [[Furosemide|Furosemide]], [[Renal/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]], [[Amiloride|Amiloride]].
 <!-- lecture:R26:end -->
 
 

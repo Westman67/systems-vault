@@ -41,7 +41,7 @@ cssclasses:
     - ADH and aldosterone are secreted together in the body fluid conservation response, but the secretion of the two is not necessarily coupled
     - The kidneys do not make water or sodium and only recover what is filtered, so replacement comes from the diet
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamus and Pituitary Hormone Overview - Diagram.png|560]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamus and Pituitary Hormone Overview - Diagram.webp|560]]
 
 *Lecture Slides Photos, E4 · Hypothalamus and pituitary hormones with their targets, the Medicalook watermark is part of the source image, RLS p. 3*
 
@@ -67,7 +67,7 @@ cssclasses:
     - **It takes part in feed-forward regulation, a response in anticipation of a disturbance, such as putting on a coat before going out or a rising heart rate at the starting line**
     - Feed-forward regulation is part of central command, which also acts in cardiovascular function and temperature control
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Posterior Pituitary Hormone Release - Diagram.png|420]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Posterior Pituitary Hormone Release - Diagram.webp|420]]
 
 *Lecture Slides Photos, E4 · Posterior pituitary hormone release, RLS p. 5*
 
@@ -88,7 +88,7 @@ cssclasses:
     - Pulsatility must be maintained
     - Peer-shared answer (Sharing Answers item 1) applies this to treatment, where continuous GnRH analogues are used for precocious puberty, prostate cancer, endometriosis, and IVF protocols because the lack of pulsatility downregulates the hypothalamic-pituitary-gonadal axis and stops estrogen and testosterone production
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Anterior Pituitary Portal Circulation - Diagram.png|420]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Anterior Pituitary Portal Circulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E4 · Anterior pituitary portal circulation, RLS p. 6*
 
@@ -125,7 +125,7 @@ cssclasses:
     - Endorphins bind opioid receptors, and their link to exercise euphoria or feats of strength is proposed and not established
     - The focus here is ACTH and adrenal control, with endorphins and other POMC derivatives covered little
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Glycoprotein Hormone Subunits and Receptors - Diagram.png|520]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Glycoprotein Hormone Subunits and Receptors - Diagram.webp|520]]
 
 *Lecture Slides Photos, E4 · Shared alpha subunit with hormone-specific beta subunits and receptors, RLS p. 9*
 
@@ -143,7 +143,7 @@ cssclasses:
     - Primary hyperparathyroidism is an example of an excess from a primary peripheral gland disturbance
     - The thyroid is the classic organ in which this classification was worked out
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Primary Secondary Tertiary Endocrine Disease - Diagram.png|520]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Primary Secondary Tertiary Endocrine Disease - Diagram.webp|520]]
 
 *Lecture Slides Photos, E4 · Primary, secondary, and tertiary endocrine disease with long and short loops, RLS p. 10*
 
@@ -180,11 +180,11 @@ cssclasses:
 - GH is under dual hypothalamic regulation, with GHRH dominant and somatostatin inhibitory
 - **A TRH challenge is used clinically, since TSH and prolactin should rise and failure to do so points to a pituitary problem**
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamic Factors Controlling Pituitary - Diagram.png|560]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamic Factors Controlling Pituitary - Diagram.webp|560]]
 
 *Lecture Slides Photos, E4 · Hypothalamic factors controlling the anterior pituitary, RLS p. 13*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Clinically Administered Hypothalamic Factors - Diagram.png|620]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Clinically Administered Hypothalamic Factors - Diagram.webp|620]]
 
 *Lecture Slides Photos, E4 · Clinically administered hypothalamic factors with GRH, somatostatin, TRH, PRF, PIH, GnRH, and CRH, RLS p. 14*
 
@@ -196,7 +196,7 @@ cssclasses:
     - Environmental factors such as stress can raise or lower hypothalamic release, so first-time mothers often have lactation trouble from stress affecting prolactin or oxytocin
     - CRH sensitivity of the pituitary rises when vasopressin is co-secreted, which marks a higher level of stress
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Environmental Integration of Pituitary Control - Diagram.png|520]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Environmental Integration of Pituitary Control - Diagram.webp|520]]
 
 *Lecture Slides Photos, E4 · Environmental integration of anterior pituitary control, RLS p. 16*
 
@@ -261,11 +261,11 @@ cssclasses:
     - **Prolactinomas are the most common pituitary adenomas and cause breast development (gynecomastia) and infertility in both sexes through lower GnRH**
     - The slide pathway adds that dopamine antagonists such as antipsychotics raise prolactin and dopamine agonists such as bromocriptine lower it, and galactorrhea is pathologic milk production
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Regulation by TRH and Dopamine - Diagram.png|440]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Regulation by TRH and Dopamine - Diagram.webp|440]]
 
 *Lecture Slides Photos, E4 · Prolactin regulation by TRH and dopamine with suckling, RLS p. 29*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Physiological Function - Diagram.png|560]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Physiological Function - Diagram.webp|560]]
 
 *Lecture Slides Photos, E4 · Prolactin physiologic function with GnRH inhibition, milk production, and drug effects, RLS p. 30*
 

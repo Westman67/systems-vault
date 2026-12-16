@@ -241,7 +241,7 @@ flowchart TD
 
 - Other ciliopathies are Bardet–Biedl syndrome with renal cysts, obesity, intellectual disability, and limb defects, and Meckel–Gruber syndrome with renal cysts, hydrocephalus, microphthalmia, cleft palate, and polydactyly
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Fetal Polycystic Kidney Disease - Gross.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Fetal Polycystic Kidney Disease - Gross.webp|520]]
 
 *Textbook figure, fetal polycystic kidneys. Source: R8 Urogenital System textbook PDF, PDF p. 6; crop recorded in the R8 extraction index.*
 
@@ -276,11 +276,11 @@ flowchart TD
 
 *Course study map of kidney ascent errors and ureter duplication*
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Horseshoe Kidney - Gross.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Horseshoe Kidney - Gross.webp|520]]
 
 *Textbook figure, horseshoe kidney. Source: R8 Urogenital System textbook PDF, PDF p. 9; crop recorded in the R8 extraction index.*
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Complete and Partial Double Ureter - Gross.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Complete and Partial Double Ureter - Gross.webp|520]]
 
 *Textbook figure, complete and partial ureter duplication. Source: R8 Urogenital System textbook PDF, PDF p. 7; crop recorded in the R8 extraction index.*
 
@@ -348,15 +348,15 @@ flowchart TD
 | Hypospadias | Incomplete fusion of the urethral folds | Openings near the glans, along the shaft, or near the base |
 | Epispadias | Described with bladder exstrophy and abnormal ventral body wall closure | Meatus on the dorsum of the penis |
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Exstrophy of the Bladder - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Exstrophy of the Bladder - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, bladder exstrophy. Source: R8 Urogenital System textbook PDF, PDF p. 12; crop recorded in the R8 extraction index.*
 
-![[Repro/Other/Media/3rd Party/R8/Urachal anomalies - Diagram.png|600]]
+![[Repro/Other/Media/3rd Party/R8/Urachal anomalies - Diagram.webp|600]]
 
 *3rd Party, R8 · Diagram · Urachal anomalies, adds vesicourachal diverticulum, which R8 does not teach*
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Glandular Hypospadias - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Glandular Hypospadias - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, glandular hypospadias. Source: R8 Urogenital System textbook PDF, PDF p. 24; crop recorded in the R8 extraction index.*
 
@@ -372,7 +372,7 @@ flowchart TD
 | **Bladder diverticula** | Acquired ones follow outlet obstruction, usually BPH, in males over 50 | Stasis, infection, calculi, and reflux |
 | **Vesicoureteral reflux** | Congenital in children and acquired in adults | Intractable infections |
 
-![[Repro/Other/Media/Lecture Slides Photos/R15/Urachal Fistula Cyst and Sinus full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R15/Urachal Fistula Cyst and Sinus full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R15 · Urachal remnants with the fistula, cyst, and sinus diagram, RLS p. 13*
 
@@ -424,15 +424,15 @@ flowchart TD
 - Factor V Leiden, antiphospholipid antibodies, and protein C antibodies can also cause first trimester losses
 - Other structural errors in R8 include a rudimentary horn with an obstructed lumen in bicornis unicollis, cervical atresia from atresia of both ducts, a double vagina when the sinovaginal bulbs fail to fuse, and vaginal atresia when they fail to develop
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R11 · Müllerian duct anomalies of the uterus, RLS p. 30*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Septated vs Bicornuate Uterus full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Septated vs Bicornuate Uterus full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R11 · Septated against bicornuate uterus, RLS p. 32*
 
-![[Repro/Other/Media/3rd Party/R11/Septate and bicornuate uterus hysterosalpingograms - Radiograph.png|560]]
+![[Repro/Other/Media/3rd Party/R11/Septate and bicornuate uterus hysterosalpingograms - Radiograph.webp|560]]
 
 *3rd Party, R11 · Radiograph · Septate and bicornuate uterus hysterosalpingograms*
 
@@ -446,7 +446,7 @@ flowchart TD
 | **Imperforate hymen** | The most common obstructive lesion at 1 in 1000, with hematocolpos or urinary retention | Surgical resection by hymenectomy or hymenotomy |
 | **Transverse vaginal septum** | Does not bulge with Valsalva and presents with amenorrhea and pelvic pain after puberty | MRI helps and the septum is removed |
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Mullerian Agenesis MRI Absent Uterus and Vagina with caption - Radiograph.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Mullerian Agenesis MRI Absent Uterus and Vagina with caption - Radiograph.webp|520]]
 
 *Lecture Slides Photos, R19 · Müllerian agenesis MRI showing absent uterus and vagina, RLS p. 148*
 

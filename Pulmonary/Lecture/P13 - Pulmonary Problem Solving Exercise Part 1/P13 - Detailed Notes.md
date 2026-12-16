@@ -80,10 +80,10 @@ Colonel Cleary's worsening exertional dyspnea and dry cough, fine basal end-insp
 > [!info] Pulmonary Pictures supplement
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-![[physical-exam-findings-in-lung-disease.png|1000]]
+![[physical-exam-findings-in-lung-disease.webp|1000]]
 *Compares symptoms, fremitus, percussion, breath sounds, and tracheal deviation across major causes of dyspnea.*
 
-![[Pulmonary/Lecture/P13 - Pulmonary Problem Solving Exercise Part 1/Media/common-pathologies-breath-sounds-percussion.png|1000]]
+![[Pulmonary/Lecture/P13 - Pulmonary Problem Solving Exercise Part 1/Media/common-pathologies-breath-sounds-percussion.webp|1000]]
 *Concise pattern table linking common acute pulmonary disorders to breath sounds, percussion, and tracheal deviation.*
 
 ## Emphasized Exam Content
@@ -97,7 +97,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 ## Related
 
 - [[Pulmonary - Running Study Guide#P13|Running Study Guide — P13]]
-- Topic contributions: [[Clinical#P13|Clinical — P13]] · [[Diagnostics#P13|Diagnostics — P13]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Clinical#P13|Clinical — P13]] · [[Pulmonary/Study Material/Topics/Diagnostics#P13|Diagnostics — P13]]
 - Concepts: [[How progressive dyspnea with fine crackles points to interstitial lung disease|How progressive dyspnea with fine crackles points to interstitial lung disease]]
 - Integration: [[How history examination and initial tests localize pulmonary dyspnea|How history examination and initial tests localize pulmonary dyspnea]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
@@ -106,5 +106,5 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - [[Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary/Study Material/Topics/Completed/Clinical - Completed|Clinical — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics — Completed]]
 - [[Pulmonary - Running Study Guide#P13 Pulmonary Problem Solving Exercise Part 1|Running Study Guide P13]]
-- [[Clinical#P13 Pulmonary Problem Solving Exercise Part 1|Clinical]]
-- [[Diagnostics#P13 Pulmonary Problem Solving Exercise Part 1|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Clinical#P13 Pulmonary Problem Solving Exercise Part 1|Clinical]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P13 Pulmonary Problem Solving Exercise Part 1|Diagnostics]]

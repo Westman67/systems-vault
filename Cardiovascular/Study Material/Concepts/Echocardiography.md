@@ -31,7 +31,7 @@ maternal abdomen).
 Built on [[Ultrasound Physics]] and the [[Ultrasound Transducer and Piezoelectric Effect|piezoelectric transducer]];
 read through [[Echocardiographic Views|standard views]] and [[Doppler Echocardiography|Doppler]].
 
-![[echo-transducer.png]]
+![[echo-transducer.webp]]
 *The transducer: piezoelectric crystals behind the matching/backing layers.*
 
 ## Appears in

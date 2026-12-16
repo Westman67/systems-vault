@@ -58,7 +58,7 @@ risk of ventricular fibrillation.
 
 ### Clinical correlation — reentrant vs automatic tachyarrhythmias (C11)
 
-![[Mechanisms of tachyarrhythmia.png]]
+![[Mechanisms of tachyarrhythmia.webp]]
 *How this mechanism maps to the named arrhythmias: microreentry (AVNRT, most VT) and macroreentry (AVRT, atrial flutter) are reentrant; MAT, atrial fibrillation and some VT arise from increased automaticity instead; torsades de pointes is triggered activity — a third mechanism distinct from both. See [[Supraventricular Rhythms and Arrhythmias]] and [[Ventricular Arrhythmias]] for the EKG appearance of each.*
 
 ## Cardio Pictures visual atlas

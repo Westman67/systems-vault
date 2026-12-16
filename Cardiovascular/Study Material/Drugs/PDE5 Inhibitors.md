@@ -34,7 +34,7 @@ functions against remodelling — see [[Superoxide and Oxidant Stress]].
 By contrast **nitroglycerin**, which also works through cGMP, appears to target the **venous** side of
 the circulation selectively — probably related to how it is metabolised to activate the cGMP mechanism.
 
-![[vsm-cgmp-signaling.png]]
+![[vsm-cgmp-signaling.webp]]
 *The cGMP pathway PDE5 inhibitors act on, by blocking cGMP breakdown.*
 
 ## Appears in

@@ -38,10 +38,10 @@ status: active
 hyperkalemia (tall peaked)**; **QT ← ischemia and many drugs** (long QT → [[Ventricular Arrhythmias|torsades]]).
 Paper: 1 mm = 0.04 s, 1 big box = 0.20 s; 10 mm = 1 mV. Extends the C2 [[Electrocardiogram]].
 
-![[ekg-waves-intervals.png]]
+![[ekg-waves-intervals.webp]]
 *The waves, segments and intervals — P, PR, QRS, ST, T, and QT.*
 
-![[Causes of QT-interval prolongation.png]]
+![[Causes of QT-interval prolongation.webp]]
 *Acquired (drugs — macrolides/fluoroquinolones, antiemetics, azoles, antipsychotics/TCAs/SSRIs,
 methadone, Class Ia/III antiarrhythmics; electrolyte ↓Mg/↓K/↓Ca) vs. congenital (Romano-Ward,
 Jervell and Lange-Nielsen) causes of long QT — the substrate for torsades de pointes.*
@@ -51,13 +51,13 @@ Jervell and Lange-Nielsen) causes of long QT — the substrate for torsades de p
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Abnormalities of the PR interval .png|900]]
+![[Abnormalities of the PR interval .webp|900]]
 *Course-aligned supplemental visual — Abnormalities of the PR interval.*
 
-![[EKG Intervals.png|900]]
+![[EKG Intervals.webp|900]]
 *Course-aligned supplemental visual — EKG Intervals.*
 
-![[QT interval abnormalities.png|900]]
+![[QT interval abnormalities.webp|900]]
 *Course-aligned supplemental visual — QT interval abnormalities.*
 
 

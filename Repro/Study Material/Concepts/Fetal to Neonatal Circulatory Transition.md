@@ -44,23 +44,23 @@ status: active
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.webp|620]]
 
 *3rd Party, R7 · Table · Postnatal adaptation of fetal circulation*
 
-![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.webp|520]]
 
 *3rd Party, R7 · Diagram · Fetal circulatory shunts*
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Ductus arteriosus mnemonic*
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Ductus arteriosus patency and prostaglandins (FEEtal)*
 
-![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Right vs left heart pressure in fetal circulation*
 

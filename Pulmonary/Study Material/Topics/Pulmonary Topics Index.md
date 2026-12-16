@@ -11,11 +11,11 @@ status: active
 
 Lecture-ordered source and audit surfaces:
 
-- [[Physiology|Physiology]]
-- [[Pathology|Pathology]]
-- [[Pharmacology|Pharmacology]]
-- [[Diagnostics|Diagnostics]]
-- [[Clinical|Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]]
+- [[Pulmonary/Study Material/Topics/Pathology|Pathology]]
+- [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 
 ## Lecturer exam guidance
 

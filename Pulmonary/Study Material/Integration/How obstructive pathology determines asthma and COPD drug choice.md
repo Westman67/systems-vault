@@ -36,7 +36,7 @@ flowchart TD
     G --> G1[Improve symptoms; drugs cannot rebuild alveoli]
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Obstructive Disease Pathology to Drug Strategy Flow.png|Obstructive disease pathology-to-drug flow]]*
+*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Obstructive Disease Pathology to Drug Strategy Flow.webp|Obstructive disease pathology-to-drug flow]]*
 
 | Pathologic problem | Mechanistic consequence | Drug strategy |
 |---|---|---|
@@ -50,7 +50,7 @@ This map explains why a preserved or reduced DLCO helps characterize obstruction
 
 **Lectures:** [[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes.md|P19]] · [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23]]
 
-**Detailed notes:** [[How asthma and COPD drug strategies differ|Asthma versus COPD strategy]] · [[Pathology|Pathology]] · [[Pharmacology|Pharmacology]]
+**Detailed notes:** [[How asthma and COPD drug strategies differ|Asthma versus COPD strategy]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
 
 <!-- lecture:P34:start -->
 ## P34 clinical application

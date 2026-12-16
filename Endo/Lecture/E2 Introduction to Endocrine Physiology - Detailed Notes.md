@@ -41,7 +41,7 @@ cssclasses:
 
 *Sources RLS pp. 3–4, Notes p. 4, Lecture Slides pp. 2–3, Tran pp. 1–2*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Endocrine paracrine and autocrine signaling - Diagram.png|440]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Endocrine paracrine and autocrine signaling - Diagram.webp|440]]
 
 *Lecture Slides Photos, E2 · Endocrine, paracrine, and autocrine signaling, RLS p. 4*
 
@@ -155,7 +155,7 @@ cssclasses:
     - Oxytocin is present in both sexes and may help parent-offspring bonding
     - Evidence for this behavioral role is stronger in rodents than in humans
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Classical endocrine system - Diagram.png|420]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Classical endocrine system - Diagram.webp|420]]
 
 *Lecture Slides Photos, E2 · Classical endocrine system with hypothalamic and pituitary hormones, RLS p. 10*
 
@@ -167,11 +167,11 @@ cssclasses:
     - Pancreatic exocrine function and digestion belong to the GI module
 - The ovary makes estrogen and progesterone and the menstrual cycle, and the testis makes testosterone and supports spermatogenesis, as covered in Repro
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Peripheral endocrine organs - Diagram.png|420]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Peripheral endocrine organs - Diagram.webp|420]]
 
 *Lecture Slides Photos, E2 · Peripheral endocrine organs, RLS p. 11*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Hormones produced by the endocrine system - Diagram.png|440]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Hormones produced by the endocrine system - Diagram.webp|440]]
 
 *Lecture Slides Photos, E2 · Hormones produced by the endocrine system, RLS p. 13*
 
@@ -273,7 +273,7 @@ cssclasses:
     - Suckling-induced prolactin release is open loop because prolactin does not stop the infant from suckling
     - Pathology can arise when a normally closed loop becomes functionally open
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Negative feedback control - Diagram.png|380]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Negative feedback control - Diagram.webp|380]]
 
 *Lecture Slides Photos, E2 · Physiological response-driven negative feedback, RLS p. 20*
 
@@ -282,7 +282,7 @@ cssclasses:
     - Feedback from the peripheral hormone coordinates activity across the hypothalamic-pituitary-peripheral gland axis
     - Notes also describe short-loop feedback, where the target tissue response feeds back directly through the stimulus
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Long loop feedback control - Diagram.png|340]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Long loop feedback control - Diagram.webp|340]]
 
 *Lecture Slides Photos, E2 · Endocrine axis-driven negative feedback, RLS p. 21, with a green arrow decoration cut off by the slide edge in the source*
 
@@ -303,7 +303,7 @@ cssclasses:
     - Seasonal rhythms are less obvious in humans partly because indoor heating reduces exposure to seasonal change
     - Developmental regulation, such as puberty, happens once but is still coordinated
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.png|300]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.webp|300]]
 
 *Lecture Slides Photos, E2 · Plasma growth hormone, ACTH, and melatonin profiles over 24 hours, RLS p. 22*
 
@@ -319,7 +319,7 @@ cssclasses:
     - Neural integration of the light-dark cycle and sleep-wake pattern synchronizes endocrine and metabolic activity with daily change
     - Neuroscience covers the clock generators
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Circadian rhythm pathway - Diagram.png|400]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Circadian rhythm pathway - Diagram.webp|400]]
 
 *Lecture Slides Photos, E2 · Circadian rhythm pathway, RLS p. 23*
 
@@ -365,7 +365,7 @@ cssclasses:
     - **The cascade amplifies the signal, so a few receptor events can produce a large cellular response**
     - Second messenger production is the example the notes give, with cAMP as the classic one
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Peptide hormone cAMP action - Diagram.png|560]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Peptide hormone cAMP action - Diagram.webp|560]]
 
 *Lecture Slides Photos, E2 · Typical peptide hormone action through cAMP, RLS p. 26*
 
@@ -397,7 +397,7 @@ cssclasses:
     - A lower absolute response therefore does not by itself mean lower sensitivity
     - Maximum response occurs only when all receptors are occupied
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with no spare receptors - Diagram.png|420]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with no spare receptors - Diagram.webp|420]]
 
 *Lecture Slides Photos, E2 · Dose response with no spare receptors and downregulation, RLS p. 29*
 
@@ -409,7 +409,7 @@ cssclasses:
     - **Once the receptor reserve is used up, more downregulation also lowers the maximum response**
     - Changing receptor number can come from inserting more receptors, from hypertrophy that adds membrane area, or from hyperplasia that adds cells, and sensitivity rises when more receptors are activated at a given concentration
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with spare receptors and down regulation - Diagram.png|440]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with spare receptors and down regulation - Diagram.webp|440]]
 
 *Lecture Slides Photos, E2 · Dose response with spare receptors and downregulation, RLS p. 30*
 

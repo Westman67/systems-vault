@@ -55,8 +55,8 @@ cssclasses:
 - Causes besides calculi include urinary retention from BPH or urethral stricture, intrinsic ureteral stricture, clots, and masses such as prostate, bladder, upper-tract urothelial, urethral, cervical or uterine cancer, lymphoma, sarcoma or leiomyoma
 - External hematoma compression is discussed in the Q&A. (RLS pp. 7, 30–31 · Lecture Slides pp. 4, 17–18 · transcript pp. 2, 5–6, 14)
 
-![[Renal/Other/Media/R33/R33 RLS p006.png|720]]
-![[Renal/Other/Media/R33/R33 RLS p011.png|720]]
+![[Renal/Other/Media/R33/R33 RLS p006.webp|720]]
+![[Renal/Other/Media/R33/R33 RLS p011.webp|720]]
 
 ### Infected obstruction is a drainage emergency
 
@@ -68,7 +68,7 @@ cssclasses:
 - He notes that even a very small obstructing stone can cause this emergency
 - Stents are temporary because symptoms and encrustation can develop. (RLS pp. 28, 31–33 · Lecture Slides pp. 15–20 · transcript pp. 5–7)
 
-![[Renal/Other/Media/R33/R33 RLS p032.png|720]]
+![[Renal/Other/Media/R33/R33 RLS p032.webp|720]]
 
 ## Stone procedures and post-procedure issues
 
@@ -84,8 +84,8 @@ cssclasses:
 - Symptom control discussed includes ketorolac/other NSAIDs when appropriate, anti-nausea treatment, and tamsulosin for some ureteral stones
 - Stents can cause renal discomfort and bladder frequency/urgency · the course names tamsulosin, anticholinergics, β₃ agonists and urinary analgesics for symptoms. (RLS pp. 9, 12–27, 29, 33 · Lecture Slides pp. 7–14, 16, 20 · transcript pp. 3–7)
 
-![[Renal/Other/Media/R33/R33 RLS p014.png|720]]
-![[Renal/Other/Media/R33/R33 RLS p018.png|720]]
+![[Renal/Other/Media/R33/R33 RLS p014.webp|720]]
+![[Renal/Other/Media/R33/R33 RLS p018.webp|720]]
 
 ## Identify the actual stone before choosing prevention
 
@@ -108,10 +108,10 @@ cssclasses:
 - Uric-acid stones relate especially to pH rather than only urinary uric-acid amount
 - Cystinuria is explicitly identified as a repeatedly tested rare condition. (RLS pp. 38, 43–46 · Lecture Slides pp. 24, 27–29 · transcript pp. 9, 11–12)
 
-![[Renal/Other/Media/R33/R33 RLS p036.png|720]]
-![[Renal/Other/Media/R33/R33 RLS p043.png|720]]
-![[Renal/Other/Media/R33/R33 RLS p046.png|720]]
-![[Renal/Other/Media/R33/R33 RLS p047.png|720]]
+![[Renal/Other/Media/R33/R33 RLS p036.webp|720]]
+![[Renal/Other/Media/R33/R33 RLS p043.webp|720]]
+![[Renal/Other/Media/R33/R33 RLS p046.webp|720]]
+![[Renal/Other/Media/R33/R33 RLS p047.webp|720]]
 
 ## Three closing urology cautions and an imaging example
 

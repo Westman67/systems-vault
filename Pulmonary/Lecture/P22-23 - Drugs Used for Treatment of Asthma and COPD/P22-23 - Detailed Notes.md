@@ -113,7 +113,7 @@ For COPD, tiotropium is the lecture's preferred initial maintenance answer. LAMA
 > [!info] Pulmonary Pictures supplement
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-![[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/Media/P386_COPD_and_Asthma_-_Medication_Overview.png|1000]]
+![[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/Media/P386_COPD_and_Asthma_-_Medication_Overview.webp|1000]]
 *Compact class tree connects the major asthma and COPD drug classes to the exemplar generic drugs emphasized in the lecture.*
 
 ![[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/Media/Mechanism of action- asthma medication.jpg|1000]]
@@ -152,7 +152,7 @@ For COPD, tiotropium is the lecture's preferred initial maintenance answer. LAMA
 ## Related
 
 - [[Pulmonary - Running Study Guide#P22-23|Running Study Guide — P22-23]]
-- Topic contributions: [[Pharmacology#P22-23|Pharmacology — P22-23]] · [[Pathology#P22-23|Pathology — P22-23]] · [[Physiology#P22-23|Physiology — P22-23]] · [[Clinical#P22-23|Clinical — P22-23]] · [[Diagnostics#P22-23|Diagnostics — P22-23]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Pharmacology#P22-23|Pharmacology — P22-23]] · [[Pulmonary/Study Material/Topics/Pathology#P22-23|Pathology — P22-23]] · [[Pulmonary/Study Material/Topics/Physiology#P22-23|Physiology — P22-23]] · [[Pulmonary/Study Material/Topics/Clinical#P22-23|Clinical — P22-23]] · [[Pulmonary/Study Material/Topics/Diagnostics#P22-23|Diagnostics — P22-23]]
 - Concepts: [[How inhaled corticosteroids and beta2 agonists reinforce each other|How inhaled corticosteroids and beta2 agonists reinforce each other]] · [[How asthma and COPD drug strategies differ|How asthma and COPD drug strategies differ]]
 - Drugs: [[Albuterol|Albuterol]] · [[Salmeterol|Salmeterol]] · [[Formoterol|Formoterol]] · [[Ipratropium|Ipratropium]] · [[Tiotropium|Tiotropium]] · [[Budesonide|Budesonide]] · [[Prednisone|Prednisone]] · [[Montelukast|Montelukast]] · [[Zileuton|Zileuton]] · [[Theophylline|Theophylline]] · [[Roflumilast|Roflumilast]] · [[Omalizumab|Omalizumab]] · [[Mepolizumab|Mepolizumab]] · [[Benralizumab|Benralizumab]] · [[Dupilumab|Dupilumab]]
 - Integration: [[How obstructive pathology determines asthma and COPD drug choice|How obstructive pathology determines asthma and COPD drug choice]]

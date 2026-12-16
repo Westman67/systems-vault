@@ -30,25 +30,25 @@ arterial switch with coronary reimplantation.
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Intracardiac shunt in the transposition of the great vessels.png|900]]
+![[Intracardiac shunt in the transposition of the great vessels.webp|900]]
 *Supplemental Cardio Picture: Intracardiac shunt in the transposition of the great vessels.*
 
-![[Parallel circulation in transposition of the great arteries.png|900]]
+![[Parallel circulation in transposition of the great arteries.webp|900]]
 *Supplemental Cardio Picture: Parallel circulation in transposition of the great arteries.*
 
-![[Transposition of the great arteries (2).png|900]]
+![[Transposition of the great arteries (2).webp|900]]
 *Supplemental Cardio Picture: Transposition of the great arteries (2).*
 
-![[Transposition of the great arteries (3).png|900]]
+![[Transposition of the great arteries (3).webp|900]]
 *Supplemental Cardio Picture: Transposition of the great arteries (3).*
 
-![[Transposition of the great arteries.png|900]]
+![[Transposition of the great arteries.webp|900]]
 *Supplemental Cardio Picture: Transposition of the great arteries.*
 
-![[Transposition of the great vessels (TGV).png|900]]
+![[Transposition of the great vessels (TGV).webp|900]]
 *Supplemental Cardio Picture: Transposition of the great vessels (TGV).*
 
-![[Transposition of the great vessels.png|900]]
+![[Transposition of the great vessels.webp|900]]
 *Supplemental Cardio Picture: Transposition of the great vessels.*
 
 <!-- cardio-pictures-2026-08-12:end -->

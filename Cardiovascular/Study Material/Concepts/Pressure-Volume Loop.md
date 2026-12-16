@@ -50,7 +50,7 @@ without aortic stenosis* · **[[Stroke Volume]]** (loop width) · **[[Ejection F
 
 ![[PV Loop Normal.jpeg]]
 
-![[Cardiac chamber pressures.png]]
+![[Cardiac chamber pressures.webp]]
 *Normal systolic/diastolic pressures in every chamber and great vessel at once — the numeric baseline every PV loop and pressure tracing in this module is read against.*
 *The normal left-ventricular PV loop*
 
@@ -59,13 +59,13 @@ without aortic stenosis* · **[[Stroke Volume]]** (loop width) · **[[Ejection F
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[PV Systolic vs Diastolic.png|900]]
+![[PV Systolic vs Diastolic.webp|900]]
 *Pressure-volume patterns contrasting systolic contractile failure with diastolic loss of compliance.*
 
-![[Pressure-volume loops and cardiac cycle.png|900]]
+![[Pressure-volume loops and cardiac cycle.webp|900]]
 *Cardiac-cycle phases and preload, afterload, and contractility shifts on the pressure-volume loop.*
 
-![[Pressure-volume loops and valvular disease.png|900]]
+![[Pressure-volume loops and valvular disease.webp|900]]
 *Pressure-volume changes in aortic stenosis/regurgitation and mitral stenosis/regurgitation.*
 
 ![[Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.jpg|900]]

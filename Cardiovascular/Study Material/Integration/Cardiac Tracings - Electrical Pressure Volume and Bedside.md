@@ -42,7 +42,7 @@ Read every tracing with the same questions:
 | **T wave** | Relaxation begins | Aortic closes when aorta > LV | Pressure falls rapidly at fixed ESV | Vertical downstroke | **S2** and dicrotic notch |
 | Electrical diastole | Rapid filling → diastasis | Mitral opens when LA > LV | Volume rises at low pressure | Rightward filling limb | JVP y descent; S3 with rapid volume loading |
 
-![[clincard-wiggers-jvp-heartsounds.png]]
+![[clincard-wiggers-jvp-heartsounds.webp]]
 *Wiggers, JVP, and heart sounds share one time axis; the pressure crossings explain the valves and sounds.*
 
 ## Valve logic generates the whole cycle
@@ -78,7 +78,7 @@ reverses. The ECG therefore precedes the mechanical event it initiates.
 | **v wave** | Venous filling of a closed tricuspid valve | Large/merged cv wave in tricuspid regurgitation |
 | **y descent** | Tricuspid opening and RV filling | Represents early diastolic emptying of the atrium |
 
-![[clincard-jvp-waveform-labeled.png]]
+![[clincard-jvp-waveform-labeled.webp]]
 *The a–c–x–v–y sequence can be derived from atrial pressure and tricuspid valve state.*
 
 ## Arterial, PA, and wedge tracings
@@ -91,7 +91,7 @@ reverses. The ECG therefore precedes the mechanical event it initiates.
 | **PA pressure** | Pulmonary arterial load | **15–30 / 8–15 mmHg**; mean ~10–20 | Dicrotic notch from pulmonic closure |
 | **PCWP** | Pulmonary venous/left-atrial filling-pressure surrogate | **~6–12 mmHg** | High wedge = left-sided congestion; large systolic V wave suggests MR |
 
-![[Pulmonary artery Catheter Waveform.png]]
+![[Pulmonary artery Catheter Waveform.webp]]
 *Sequential catheter waveforms reflect the chamber and vessel the catheter tip occupies.*
 
 ## Wedge pressure converts congestion into mechanism
@@ -148,70 +148,70 @@ The C15 worked cases make the rule concrete:
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Complete Wiggers.png|900]]
+![[Complete Wiggers.webp|900]]
 *Complete Wiggers integration of pressure, volume, ECG, sounds, and JVP.*
 
-![[Jugular venous pressure tracings.png|900]]
+![[Jugular venous pressure tracings.webp|900]]
 *JVP waveform pattern comparison.*
 
-![[Pressure-volume loops and valvular disease.png|900]]
+![[Pressure-volume loops and valvular disease.webp|900]]
 *Valvular-disease pressure-volume patterns.*
 
-![[ECG localization of STEMI.png|900]]
+![[ECG localization of STEMI.webp|900]]
 *Lead-to-territory STEMI localization.*
 
-![[Abnormalities of the PR interval .png|900]]
+![[Abnormalities of the PR interval .webp|900]]
 *Course-aligned supplemental visual — Abnormalities of the PR interval.*
 
-![[Abnormalities of the ST segment.png|900]]
+![[Abnormalities of the ST segment.webp|900]]
 *Course-aligned supplemental visual — Abnormalities of the ST segment.*
 
-![[Auscultation in valvular defects.png|900]]
+![[Auscultation in valvular defects.webp|900]]
 *Course-aligned supplemental visual — Auscultation in valvular defects.*
 
-![[Deviation of the cardiac axis.png|900]]
+![[Deviation of the cardiac axis.webp|900]]
 *Course-aligned supplemental visual — Deviation of the cardiac axis.*
 
-![[ECG interpretation algorithm EKG.png|900]]
+![[ECG interpretation algorithm EKG.webp|900]]
 *Course-aligned supplemental visual — ECG interpretation algorithm.*
 
-![[EKG Intervals.png|900]]
+![[EKG Intervals.webp|900]]
 *Course-aligned supplemental visual — EKG Intervals.*
 
-![[Extra heart sounds (gallops).png|900]]
+![[Extra heart sounds (gallops).webp|900]]
 *Course-aligned supplemental visual — Extra heart sounds (gallops).*
 
-![[Grading of murmur intensity.png|900]]
+![[Grading of murmur intensity.webp|900]]
 *Course-aligned supplemental visual — Grading of murmur intensity.*
 
-![[JVD changes.png|900]]
+![[JVD changes.webp|900]]
 *Course-aligned supplemental visual — JVD changes.*
 
-![[JVP waves and abnormalities.png|900]]
+![[JVP waves and abnormalities.webp|900]]
 *Course-aligned supplemental visual — JVP waves and abnormalities.*
 
-![[Normal heart sounds.png|900]]
+![[Normal heart sounds.webp|900]]
 *Course-aligned supplemental visual — Normal heart sounds.*
 
-![[Phonocardiogram of diastolic murmurs.png|900]]
+![[Phonocardiogram of diastolic murmurs.webp|900]]
 *Course-aligned supplemental visual — Phonocardiogram of diastolic murmurs.*
 
-![[Phonocardiogram of systolic heart murmurs.png|900]]
+![[Phonocardiogram of systolic heart murmurs.webp|900]]
 *Course-aligned supplemental visual — Phonocardiogram of systolic heart murmurs.*
 
-![[Premature beats EKG.png|900]]
+![[Premature beats EKG.webp|900]]
 *Course-aligned supplemental visual — Premature beats.*
 
-![[Right vs left bundle branch block EKG.png|900]]
+![[Right vs left bundle branch block EKG.webp|900]]
 *Course-aligned supplemental visual — RBBB vs LBBB.*
 
-![[Splitting of heart sounds.png|900]]
+![[Splitting of heart sounds.webp|900]]
 *Course-aligned supplemental visual — Splitting of heart sounds.*
 
-![[T Wave variations EKG.png|900]]
+![[T Wave variations EKG.webp|900]]
 *Course-aligned supplemental visual — T Wave variations.*
 
-![[Timing of heart murmurs.png|900]]
+![[Timing of heart murmurs.webp|900]]
 *Course-aligned supplemental visual — Timing of heart murmurs.*
 
 ## Retrieval prompts

@@ -35,10 +35,10 @@ shortest RR during) quantifies **parasympathetic function** (e.g. diabetic auton
 
 Tests the [[Baroreceptor Reflex]]; compare the tilt-table test for [[Orthostatic Hypotension]].
 
-![[bp-valsalva-tilt.png]]
+![[bp-valsalva-tilt.webp]]
 *The Valsalva maneuver as a bedside probe of autonomic (parasympathetic) function.*
 
-![[Valsalva 2.png]]
+![[Valsalva 2.webp]]
 *The four phases of the Valsalva maneuver and their physiological effects.*
 
 ![[Valsalva Actual.jpg]]
@@ -47,13 +47,13 @@ Tests the [[Baroreceptor Reflex]]; compare the tilt-table test for [[Orthostatic
 ![[Valsalva Key.jpeg]]
 *MAP and HR across the maneuver — the overshoot and reflex bradycardia on release.*
 
-![[Valsalva Manuever Hemodynamic.png]]
+![[Valsalva Manuever Hemodynamic.webp]]
 *Blood pressure and heart rate hemodynamics staged across the four phases.*
 
-![[Valsalva Recorded.png]]
+![[Valsalva Recorded.webp]]
 *The detailed mechanism: strain-phase pressor response, release-phase depressor response.*
 
-![[Valvalva Phase 2.png]]
+![[Valvalva Phase 2.webp]]
 *A concise phases I–IV summary of the aortic pressure and HR response.*
 
 ## In Clinical Cardiology (C13)

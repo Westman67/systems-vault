@@ -160,7 +160,7 @@ flowchart TD
 | Effect when patent | Right heart failure may come first | Pulmonary hypertension, higher right heart afterload, right heart failure | Toxins bypass the liver |
 | Treatment point | Not taught | Prostaglandin inhibitors close it | Possibly surgery |
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.webp|640]]
 
 *Lecture Slides Photos, R7 · Summary of the transition from fetal to neonatal circulation, RLS p. 9*
 
@@ -178,15 +178,15 @@ flowchart TD
 | Treatment | Phototherapy turns unconjugated bilirubin into less toxic water-soluble photoisomers | Needs medical intervention |
 | Danger | Mild | Kernicterus, irreversible brain damage |
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Pulmonary surfactant and alveolar surface tension, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, R7 · Jaundiced newborn, RLS p. 15*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.webp|440]]
 
 *Lecture Slides Photos, R7 · Unconjugated versus conjugated bilirubin, RLS p. 14*
 
@@ -203,11 +203,11 @@ flowchart TD
 | Short term | Hot flashes, vaginal dryness and itching, mood swings, urinary incontinence, dyspareunia |
 | Long term | Osteoporosis and cardiovascular disease |
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/HAVOCS Symptoms of Menopause - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/HAVOCS Symptoms of Menopause - Diagram.webp|560]]
 
 *Lecture Slides Photos, R4 · HAVOCS and the timing of menopausal symptoms, RLS p. 10*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause leads to osteoporosis, RLS p. 17, source Cecil Essentials of Medicine ch. 75, the source slide clips some edge labels*
 
@@ -242,7 +242,7 @@ flowchart TD
 | **Hodgkin lymphoma or TB** | Drenching night sweats, weight loss, nodes | Not taught |
 | **Drugs** | GnRH agonist, clomiphene, tamoxifen, antidepressants | Medication history |
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Hot Flash Thermoregulatory Physiology - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Hot Flash Thermoregulatory Physiology - Diagram.webp|560]]
 
 *Lecture Slides Photos, R30 · Hot flash physiology with a narrowed thermoneutral zone, RLS p. 49*
 
@@ -255,7 +255,7 @@ flowchart TD
 - Cardiovascular risk rises as estrogen protection is lost, with total cholesterol, LDL, and triglycerides up and HDL down
 - Hormone therapy is for intolerable symptoms only, with a progestogen if the uterus is present and a favorable benefit-risk ratio under age 60 or within 10 years of menopause
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Vaginal Epithelium Premenopausal vs Postmenopausal - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Vaginal Epithelium Premenopausal vs Postmenopausal - Diagram.webp|420]]
 
 *Lecture Slides Photos, R30 · Vaginal epithelium in a well-estrogenized and a low-estrogen state, RLS p. 54*
 

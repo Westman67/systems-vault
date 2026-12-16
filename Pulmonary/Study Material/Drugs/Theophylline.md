@@ -45,7 +45,7 @@ Compared with roflumilast it is nonselective, more bronchodilating, and more int
 
 ## Related links
 - [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 retains theophylline among methylxanthine bronchodilators; it is not a preferred centerpiece of the displayed modern COPD algorithms.

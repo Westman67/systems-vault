@@ -155,11 +155,11 @@ flowchart TD
 
 *Study map, non-neoplastic thyroid disease clues*
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Causes of Hyperthyroidism Summary - Diagram.png|620]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Causes of Hyperthyroidism Summary - Diagram.webp|620]]
 
 *Lecture Slides Photos, E12 · Causes of hyperthyroidism by type with RAIU and TSH, RLS p. 18*
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.png|620]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.webp|620]]
 
 *Lecture Slides Photos, E12 · Thyroid autoantibody targets, disease, and function, RLS p. 29*
 

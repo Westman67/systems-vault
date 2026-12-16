@@ -18,7 +18,7 @@ The oral algorithm gives 10 mg, rechecks at 20 minutes, gives 20 mg then 40 mg i
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Calcium Channel Blockers Mechanism - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Calcium Channel Blockers Mechanism - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Calcium channel blocker mechanism, RLS p. 74*
 

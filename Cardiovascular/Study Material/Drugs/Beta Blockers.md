@@ -28,16 +28,16 @@ these drugs act on.
 ## In Cardiovascular Pharmacology (C18)
 
 
-![[Mechanism of action of beta-blockers.png]]
+![[Mechanism of action of beta-blockers.webp]]
 *Core mechanism — competitive antagonism at beta-adrenergic receptors, with the beta-1/beta-2/alpha-1 selectivity table that determines each agent's side-effect profile.*
 
-![[B-Receptor antagonists.png]]
+![[B-Receptor antagonists.webp]]
 *Beta blockers by selectivity class — selective beta-1, nonselective beta, and mixed alpha-1/nonselective-beta agents, with their major indications and adverse effects.*
 
-![[Beta blocker toxicity.png]]
+![[Beta blocker toxicity.webp]]
 *Toxicity — beta-1 effects (bradycardia, hypotension, cerebral hypoperfusion) and beta-2 effects (bronchospasm, hypoglycemia) with glucagon as the mechanism-specific antidote.*
 
-![[Medications that cause hypotension & bradycardia.png]]
+![[Medications that cause hypotension & bradycardia.webp]]
 *Beta blockers in the broader hypotension/bradycardia differential — alongside CCBs, digoxin, clonidine, cholinergics, and magnesium, each with its own distinguishing feature.*
 - **First choice for prevention of exertional angina and unstable angina.**
 - **Only antianginal drug class with proven prognostic (mortality) benefit** in CAD.
@@ -100,28 +100,28 @@ remodeling, and more filling time. The survival-benefit agents named are **metop
 **bisoprolol**, and **carvedilol**. This explains the apparent paradox that acute blockade is
 negatively inotropic while chronic low-dose therapy preserves function and survival.
 
-![[c22-beta-blockade-remodeling.png]]
+![[c22-beta-blockade-remodeling.webp]]
 *C22's sympathetic-hyperactivation and remodeling cascade.*
 
 ## Cardio Pictures visual atlas
 
-![[Beta Blockers Pacemaker Graph Effect.png|900]]
+![[Beta Blockers Pacemaker Graph Effect.webp|900]]
 *Supplemental nodal-action-potential map — class II beta blockade decreases pacemaker slope, heart rate and conduction velocity and prolongs the PR interval. Use C10/C32 for receptor and phase mechanisms.*
 
-![[Characteristics of beta blockers.png|900]]
-![[Contraindications to beta blockers.png|900]]
-![[Overview of ß-adrenergic blockade.png|900]]
+![[Characteristics of beta blockers.webp|900]]
+![[Contraindications to beta blockers.webp|900]]
+![[Overview of ß-adrenergic blockade.webp|900]]
 *Supplemental comparison set — agent characteristics, contraindications and organ-level beta blockade.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Mechanism of action of beta-blockers copy.png|900]]
+![[Mechanism of action of beta-blockers copy.webp|900]]
 *Mechanism of action of beta-blockers copy.*
 
-![[Beta Blockers Hemodynamic Effects .png|900]]
+![[Beta Blockers Hemodynamic Effects .webp|900]]
 *Beta-blocker hemodynamic summary across pressure, output, resistance, and LVEDP.*
 
-![[Beta blocker notes.png|900]]
+![[Beta blocker notes.webp|900]]
 *Timing and interpretation notes for beta-blocker effects on cardiac output, TPR, renin, and heart failure.*
 
 ## Retrieval prompts

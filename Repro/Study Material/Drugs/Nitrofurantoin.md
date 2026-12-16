@@ -18,7 +18,7 @@ It is oral, well tolerated, and listed as safe in pregnancy, although the annota
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.webp|480]]
 
 *Lecture Slides Photos, R24 · Antimicrobials for uncomplicated lower UTI, RLS p. 7*
 

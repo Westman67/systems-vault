@@ -40,10 +40,10 @@ aorta**, and run over the **epicardium** before penetrating the wall **subepicar
 ### Additional anatomy references (Cardio Pictures)
 
 
-![[Coronary Arteries of the Heart.png]]
+![[Coronary Arteries of the Heart.webp]]
 *Anterior and posterior views with full branch labeling (marginal, diagonal, posterior interventricular, SA-nodal branches).*
 
-![[Coronary Arteries Anterior View.png]]
+![[Coronary Arteries Anterior View.webp]]
 *Coronary arteries, anterior view — SA nodal branch, left main, circumflex, anterior descending
 (LAD), right coronary artery (RCA), right marginal branch, interventricular septal branches.*
 
@@ -60,7 +60,7 @@ anterior descending (right ventricle, left ventricle, interventricular septum), 
 ### Coronary dominance
 
 
-![[Coronary Artery Distribution.png]]
+![[Coronary Artery Distribution.webp]]
 *All three dominance patterns side by side, including the less-often-discussed 7% codominant pattern.*
 **"Dominance" refers to which artery gives rise to the posterior descending artery** supplying the
 inferior wall and posterior interventricular septum — **not** which artery is anatomically larger.
@@ -73,11 +73,11 @@ In both patterns, the **LAD supplies roughly half of the total LV myocardium** (
 territory is substantially larger than the inferior-wall territory in three dimensions) —
 dominance describes the *inferior/posterior* territory only, not overall LV supply.
 
-![[Heart Circulation Dominance .png]]
+![[Heart Circulation Dominance .webp]]
 *Right- vs. left-dominant coronary circulation — which artery gives rise to the posterior
 descending artery.*
 
-![[Right dominant posterior coronary blood supply.png]]
+![[Right dominant posterior coronary blood supply.webp]]
 *Right-dominant circulation, posterior view — right coronary artery giving the AV nodal branch,
 right marginal branch, and posterior descending (interventricular) branch with its septal
 branches.*
@@ -111,7 +111,7 @@ arteriosinusoidal and arterioluminal vessels drain the subendocardium *directly 
 > coronary blood flow"*, and hence **coronary blood flow can increase 4–5-fold** at most.
 > See [[Coronary Flow Reserve]].
 
-![[Venous O2 Extraction.png]]
+![[Venous O2 Extraction.webp]]
 *High baseline myocardial oxygen extraction — coronary sinus PO₂ (~25 mmHg) is far lower than
 mixed systemic venous PO₂ (~40 mmHg), leaving almost no extraction reserve; the heart's only lever
 against rising demand is flow.*
@@ -145,7 +145,7 @@ them, the vessels collapse and limit flow.**"*
 **Most important mechanism controlling coronary vasodilation?** → **Metabolic vasodilation.**
 **Effect of sympathetic stimulation?** → **Increases coronary blood flow** — indirectly.
 
-![[Coronary Autoregulation Post-Stenosis.png]]
+![[Coronary Autoregulation Post-Stenosis.webp]]
 *Autoregulation in action — arteriolar vasodilation distal to a flow-limiting stenosis keeps resting flow unchanged, at the cost of consuming reserve.*
 
 ### [[Collateral Circulation|Collateral circulation]]
@@ -162,7 +162,7 @@ EKG **localizes infarcts to the culprit artery**: inferior **II/III/aVF → RCA*
 septal **V1–V3 → LAD**; lateral **I/aVL/V5–V6 → circumflex**; true posterior inferred from reciprocal
 anterior changes. See [[Myocardial Ischemia and Infarction]].
 
-![[Coronary Venous Drainage.png]]
+![[Coronary Venous Drainage.webp]]
 *Coronary arterial territories and venous drainage*
 
 ## Cardio Pictures visual atlas
@@ -170,13 +170,13 @@ anterior changes. See [[Myocardial Ischemia and Infarction]].
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Coronary blood supply diagram.png|900]]
+![[Coronary blood supply diagram.webp|900]]
 *Coronary arterial territories in anterior and posterior views.*
 
-![[Coronary blood supply.png|900]]
+![[Coronary blood supply.webp|900]]
 *Coronary branches, dominance, perfusion territory, and nodal supply summary.*
 
-![[Heart dominance.png|900]]
+![[Heart dominance.webp|900]]
 *Course-aligned supplemental visual — Heart dominance.*
 
 ## Appears in

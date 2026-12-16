@@ -177,7 +177,7 @@ flowchart TD
 
 ### Polycystic kidney disease and ciliopathies
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Fetal Polycystic Kidney Disease - Gross.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Fetal Polycystic Kidney Disease - Gross.webp|520]]
 
 *Textbook figure, fetal polycystic kidneys. Source: R8 Urogenital System textbook PDF, PDF p. 6; crop recorded in the R8 extraction index.*
 
@@ -202,7 +202,7 @@ flowchart TD
 
 ### Ureter duplication and ectopic ureters
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Complete and Partial Double Ureter - Gross.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Complete and Partial Double Ureter - Gross.webp|520]]
 
 *Textbook figure, complete and partial ureter duplication. Source: R8 Urogenital System textbook PDF, PDF p. 7; crop recorded in the R8 extraction index.*
 
@@ -239,7 +239,7 @@ flowchart TD
 
 ### Abnormal kidney location and vessels
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Horseshoe Kidney - Gross.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Horseshoe Kidney - Gross.webp|520]]
 
 *Textbook figure, horseshoe kidney. Source: R8 Urogenital System textbook PDF, PDF p. 9; crop recorded in the R8 extraction index.*
 
@@ -274,7 +274,7 @@ flowchart TD
     - When the allantois lumen is obliterated a thick fibrous cord, the **urachus**, connects the apex of the bladder to the umbilicus
     - In the adult the urachus is the median umbilical ligament
 
-![[Repro/Other/Media/3rd Party/R8/Umbilical cord vessels and allantois - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R8/Umbilical cord vessels and allantois - Diagram.webp|520]]
 
 *3rd Party, R8 · Diagram · Umbilical cord vessels and allantois*
 
@@ -298,7 +298,7 @@ flowchart TD
 
 ### Bladder defects
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Exstrophy of the Bladder - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Exstrophy of the Bladder - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, bladder exstrophy. Source: R8 Urogenital System textbook PDF, PDF p. 12; crop recorded in the R8 extraction index.*
 
@@ -309,7 +309,7 @@ flowchart TD
 - A **urachal sinus** forms when the lumen in the upper part persists
     - It is usually continuous with the urinary bladder and may or may not communicate openly with it
 
-![[Repro/Other/Media/3rd Party/R8/Urachal anomalies - Diagram.png|600]]
+![[Repro/Other/Media/3rd Party/R8/Urachal anomalies - Diagram.webp|600]]
 
 *3rd Party, R8 · Diagram · Urachal anomalies, adds vesicourachal diverticulum, which R8 does not teach*
 
@@ -405,7 +405,7 @@ flowchart TD
 
 ### Male genital ducts
 
-![[Repro/Other/Media/3rd Party/R8/Genital embryology (male) - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R8/Genital embryology (male) - Diagram.webp|520]]
 
 *Third-party diagram, male genital duct development. Source image: 3rd Party.*
 
@@ -428,7 +428,7 @@ flowchart TD
 
 ### Female genital ducts
 
-![[Repro/Other/Media/3rd Party/R8/Genital embryology (female) - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R8/Genital embryology (female) - Diagram.webp|520]]
 
 *Third-party diagram, female genital duct development. Source image: 3rd Party.*
 
@@ -451,7 +451,7 @@ flowchart TD
 
 - Without testosterone the mesonephric ducts in the female degenerate
 
-![[Repro/Other/Media/3rd Party/R8/Male and female genital duct embryology - Diagram.png|560]]
+![[Repro/Other/Media/3rd Party/R8/Male and female genital duct embryology - Diagram.webp|560]]
 
 *3rd Party, R8 · Diagram · Male and female genital duct embryology, calls anti-Müllerian hormone MIF*
 
@@ -532,7 +532,7 @@ flowchart LR
     - **Uterus arcuatus** is the least severe form with only a slight central indentation
     - **Uterus bicornis** has two horns entering a common vagina and is normal in many mammals below the primates
 
-![[Repro/Other/Media/3rd Party/R8/Mullerian duct anomalies normal septate bicornuate didelphys - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R8/Mullerian duct anomalies normal septate bicornuate didelphys - Diagram.webp|620]]
 
 *3rd Party, R8 · Diagram · Mullerian duct anomalies normal septate bicornuate didelphys, shows a septate uterus, which R8 does not name*
 
@@ -549,7 +549,7 @@ flowchart LR
 
 ### Indifferent external genitalia
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/External Genitalia at the Indifferent Stage - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/External Genitalia at the Indifferent Stage - EM.webp|520]]
 
 *Textbook figure, indifferent external genitalia. Source: R8 Urogenital System textbook PDF, PDF p. 21; crop recorded in the R8 extraction index.*
 
@@ -566,7 +566,7 @@ flowchart LR
 
 ### Male external genitalia
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Male vs Female External Genitalia Development - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Male vs Female External Genitalia Development - EM.webp|520]]
 
 *Textbook figure, male and female external genitalia. Source: R8 Urogenital System textbook PDF, PDF p. 22; crop recorded in the R8 extraction index.*
 
@@ -609,7 +609,7 @@ flowchart LR
 
 - The summary names the analogous structures as penis and clitoris and scrotum and labia majora
 
-![[Repro/Other/Media/3rd Party/R8/Male and female genital homologs - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R8/Male and female genital homologs - Diagram.webp|640]]
 
 *3rd Party, R8 · Diagram · Male and female genital homologs, adds the Bartholin and Skene gland homologs*
 
@@ -630,11 +630,11 @@ flowchart LR
 
 - Errors in production of or sensitivity to testis hormones leave a predominance of female characteristics under the influence of maternal and placental estrogens
 
-![[Repro/Other/Media/Lecture Pearls/R8/Three hormone jobs - Lecture Pearl.png|620]]
+![[Repro/Other/Media/Lecture Pearls/R8/Three hormone jobs - Lecture Pearl.webp|620]]
 
 *Lecture-derived student pearl, R8 · Three hormone jobs · Urogenital pp. 274, 288*
 
-![[Repro/Other/Media/3rd Party/R8/Sexual differentiation pathways - Diagram.png|600]]
+![[Repro/Other/Media/3rd Party/R8/Sexual differentiation pathways - Diagram.webp|600]]
 
 *3rd Party, R8 · Diagram · Sexual differentiation pathways, calls anti-Müllerian hormone MIF*
 
@@ -671,7 +671,7 @@ flowchart LR
 
 ### Male genital defects
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Glandular Hypospadias - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Glandular Hypospadias - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, glandular hypospadias. Source: R8 Urogenital System textbook PDF, PDF p. 24; crop recorded in the R8 extraction index.*
 
@@ -690,7 +690,7 @@ flowchart LR
 
 - **A bifid or double penis may occur if the genital tubercle splits**
 
-![[Repro/Other/Media/3rd Party/R8/Congenital penile abnormalities table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R8/Congenital penile abnormalities table - Diagram.webp|620]]
 
 *3rd Party, R8 · Table · Congenital penile abnormalities, adds associations that R8 does not teach*
 
@@ -713,7 +713,7 @@ flowchart LR
 
 - **46,XY DSD is a male with undermasculinized ambiguous genitalia from low circulating androgens**
 
-![[Repro/Other/Media/3rd Party/R8/Other disorders of sex development table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R8/Other disorders of sex development table - Diagram.webp|620]]
 
 *3rd Party, R8 · Table · Other disorders of sex development*
 
@@ -762,7 +762,7 @@ flowchart TD
 
 ### 46,XY disorders of sex development
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/46 XY Infant with Ambiguous Genitalia - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/46 XY Infant with Ambiguous Genitalia - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, ambiguous genitalia in a 46,XY infant. Source: R8 Urogenital System textbook PDF, PDF p. 25; crop recorded in the R8 extraction index.*
 
@@ -783,7 +783,7 @@ flowchart TD
 
 - **Partial AIS (PAIS)** may give ambiguous genitalia with clitoromegaly (enlarged clitoris) or a small penis with hypospadias and usually undescended testes
 
-![[Repro/Other/Media/3rd Party/R8/Androgen insensitivity syndrome table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R8/Androgen insensitivity syndrome table - Diagram.webp|620]]
 
 *3rd Party, R8 · Table · Androgen insensitivity syndrome, adds hormone-level and gonad-removal detail beyond R8*
 
@@ -809,7 +809,7 @@ flowchart TD
 - **Turner syndrome (45,X) also involves gonadal dysgenesis**
     - Features are short stature, high-arched palate, webbed neck, shield-like chest, cardiac and renal anomalies, and inverted nipples
 
-![[Repro/Other/Media/3rd Party/R8/Sex chromosome disorders table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R8/Sex chromosome disorders table - Diagram.webp|620]]
 
 *3rd Party, R8 · Table · Sex chromosome disorders, adds 47,XYY and clinical detail beyond R8*
 
@@ -830,7 +830,7 @@ flowchart TD
     - As the testis nears the internal ring an extra-abdominal portion grows toward the scrotal swellings
     - The gubernaculum forms in females too but stays rudimentary in normal cases
 
-![[Repro/Other/Media/3rd Party/R8/Descent of testes and ovaries table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R8/Descent of testes and ovaries table - Diagram.webp|620]]
 
 *3rd Party, R8 · Table · Descent of testes and ovaries*
 
@@ -900,7 +900,7 @@ flowchart TD
     - Undescended testes fail to produce mature spermatozoa
     - It is associated with a 3% to 5% incidence of renal anomalies
 
-![[Repro/Other/Media/3rd Party/R8/Cryptorchidism - Clinical Photo.png|460]]
+![[Repro/Other/Media/3rd Party/R8/Cryptorchidism - Clinical Photo.webp|460]]
 
 *3rd Party, R8 · Clinical photo · Cryptorchidism*
 
@@ -981,7 +981,7 @@ flowchart TD
 
 ### Pigmentary and keratinization disorders
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Harlequin Ichthyosis - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Harlequin Ichthyosis - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, harlequin ichthyosis. Source: R8 Integumentary System textbook PDF, PDF p. 2; crop recorded in the R8 extraction index.*
 
@@ -1015,7 +1015,7 @@ flowchart TD
 
 ### Hair and sebaceous glands
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Hypertrichosis - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Hypertrichosis - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, hypertrichosis. Source: R8 Integumentary System textbook PDF, PDF p. 4; crop recorded in the R8 extraction index.*
 
@@ -1086,7 +1086,7 @@ flowchart TD
 
 ### Mammary gland abnormalities
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Bilateral Polythelia - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Bilateral Polythelia - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, bilateral polythelia. Source: R8 Integumentary System textbook PDF, PDF p. 5; crop recorded in the R8 extraction index.*
 

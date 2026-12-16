@@ -30,7 +30,7 @@ Warfarin indirectly reduces coagulation by inhibiting vitamin K epoxide reductas
 
 ![[c23-professor-slide-10.jpg|1400]]
 
-![[Vitamin K.png]]
+![[Vitamin K.webp]]
 *Where warfarin acts — blocking epoxide reductase prevents vitamin K recycling, which is what the liver needs to carboxylate (activate) factors II, VII, IX, and X.*
 *C23 — vitamin K recycling and warfarin's molecular target.*
 

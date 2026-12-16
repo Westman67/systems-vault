@@ -53,7 +53,7 @@ cssclasses:
     - Dorsal bud agenesis causes reduced insulin secretion and early-onset diabetes mellitus even without other risk factors
     - Failure of the dorsal and ventral buds to fuse causes pancreatic divisum, and abnormal rotation of the ventral bud causes annular pancreas
 
-![[Endo/Other/Media/E13 - Quiz 1 Review/Dorsal and Ventral Pancreatic Bud Development - Diagram.png|560]]
+![[Endo/Other/Media/E13 - Quiz 1 Review/Dorsal and Ventral Pancreatic Bud Development - Diagram.webp|560]]
 
 *Lecture Slides Photos, E13 · Dorsal and ventral pancreatic buds from the foregut and their fusion, with the clinical relevance caption of divisum, annular pancreas, and dorsal bud agenesis, RLS p. 3*
 
@@ -181,7 +181,7 @@ cssclasses:
 - **Question 21 asks which characteristic goes with a peptide hormone, and the answer is water solubility and rapid onset of action**
     - The slide table gives solubility, receptor location, mechanism of action, and response time for peptide and steroid hormones
 
-![[Endo/Other/Media/E13 - Quiz 1 Review/Peptide and Steroid Hormone Comparison Table - Diagram.png|440]]
+![[Endo/Other/Media/E13 - Quiz 1 Review/Peptide and Steroid Hormone Comparison Table - Diagram.webp|440]]
 
 *Lecture Slides Photos, E13 · Solubility, receptor location, mechanism, and response time of peptide and steroid hormones, RLS p. 24*
 
@@ -229,7 +229,7 @@ cssclasses:
     - Because all curves reach the same maximal response, the four hormones have the same efficacy, and curves to the left are more potent
     - The printed graph does not match that stem sentence, because curve D plateaus near 0.8 and its half-maximal line is drawn at 0.40, so use this figure for potency and not for an efficacy comparison
 
-![[Endo/Other/Media/E13 - Quiz 1 Review/Dose-Response Curves for Four Hormones - Diagram.png|420]]
+![[Endo/Other/Media/E13 - Quiz 1 Review/Dose-Response Curves for Four Hormones - Diagram.webp|420]]
 
 *Lecture Slides Photos, E13 · Curves A, B, C, and D with the 0.50 response line on a log concentration axis, RLS p. 21*
 

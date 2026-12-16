@@ -63,11 +63,11 @@ flowchart TD
 | **Chemical assay** | **Slow and insensitive** | Specific and accurate |
 | **Radioimmunoassay (RIA)** | Rapid and sensitive | Reasonably specific binding assay measuring native concentration<br>Requires quality control and validated antibody specificity |
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Primary Secondary Tertiary Endocrine Disease - Diagram.png|520]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Primary Secondary Tertiary Endocrine Disease - Diagram.webp|520]]
 
 *Lecture Slides, E4 · Primary, secondary, and tertiary localization across the control chain*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.png|340]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.webp|340]]
 
 *Lecture Slides, E2 · Circadian and pulsatile hormone rhythms guiding timed sampling*
 
@@ -86,11 +86,11 @@ flowchart TD
 | **Urinary VMA and HVA** | Mark **neuroblastoma** (paired with MIBG imaging) |
 | **Calcitonin and metanephrines** | Elevated calcitonin (with hypocalcemia in some cases) and urinary/plasma metanephrines mark **medullary thyroid carcinoma and pheochromocytoma** in **MEN 2A and MEN 2B**<br>MEN 2B shows elevated calcitonin, elevated plasma metanephrines, and normal calcium |
 
-![[Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.webp|520]]
 
 *Lecture Slides, E1 · Proinsulin cleavage into insulin and 1:1 C-peptide*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Preprovasopressin cleavage into equimolar AVP and copeptin*
 
@@ -144,23 +144,23 @@ flowchart TD
     - **Reticulin stain** separates **hyperplasia** (intact reticulin framework) from **neoplasia** (disrupted reticulin)
     - **Immunohistochemistry for PIT1, TPIT, and SF1** assigns adenoma transcription-factor lineage
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hyperprolactinemia Workup Algorithm - Algorithm.png|560]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hyperprolactinemia Workup Algorithm - Algorithm.webp|560]]
 
 *Lecture Slides, E5 · Hyperprolactinemia diagnostic algorithm*
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram.png|440]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram.webp|440]]
 
 *Lecture Slides, E11 · Serum prolactin concentration ranges showing overlap below 200 ng/mL*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET MRI Microadenoma Macroadenoma Giant Adenoma - Radiograph.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET MRI Microadenoma Macroadenoma Giant Adenoma - Radiograph.webp|620]]
 
 *Lecture Slides, E5 · Pituitary MRI classification into microadenoma and macroadenoma*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.png|520]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.webp|520]]
 
 *Lecture Slides, E5 · Reticulin stain separating pituitary hyperplasia from neoplasia*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Incidentaloma Evaluation and Management Algorithm - Algorithm.png|640]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Incidentaloma Evaluation and Management Algorithm - Algorithm.webp|640]]
 
 *Lecture Slides, E5 · Evaluation and management algorithm for a pituitary incidentaloma*
 
@@ -219,11 +219,11 @@ $$\text{Free-water deficit (L)} = 0.6 \times \text{lean body weight (kg)} \times
 - **Correction guardrail**
     - Assess volume status first and lower chronic hypernatremia **no faster than 0.5 mmol/L per hour** because idiogenic osmoles trigger cerebral edema with rapid correction
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water Deprivation Test Protocol - Diagram.png|600]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water Deprivation Test Protocol - Diagram.webp|600]]
 
 *Lecture Slides, E7 · Monitored water deprivation sampling schedule and stopping rules*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Urine Osmolality vs Serum Osmolality in AVP Deficiency full slide - Diagram.png|620]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Urine Osmolality vs Serum Osmolality in AVP Deficiency full slide - Diagram.webp|620]]
 
 *Lecture Slides, E7 · Urine osmolality versus serum osmolality in normal hydration, primary polydipsia, and DI*
 
@@ -295,15 +295,15 @@ flowchart TD
 | **Iodine deficiency** | **Low uptake** (listed in practice question bank) | Endemic colloid goiter context |
 | **Exogenous thyroid hormone** | **Low or absent uptake** | Low TSH, **low serum thyroglobulin** |
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.png|620]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.webp|620]]
 
 *Lecture Slides, E12 · Summary of anti-TPO, TSH-receptor, and anti-thyroglobulin antibody testing*
 
-![[Endo/Other/Media/EX.6 - All About the Thyroid/RAIU scan patterns.png|560]]
+![[Endo/Other/Media/EX.6 - All About the Thyroid/RAIU scan patterns.webp|560]]
 
 *Brick, EX.6 · Radioactive iodine uptake scan patterns separating Graves, toxic nodules, and low-uptake causes*
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter RAIU Patchy Uptake - Radiograph.png\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.png\|300]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter RAIU Patchy Uptake - Radiograph.webp\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.webp\|300]] |
 |:--:|:--:|
 | *Lecture Slides, E12 · Patchy RAIU uptake in multinodular goiter* | *Lecture Slides, E12 · Focal hot nodules in toxic multinodular goiter* |
 
@@ -320,23 +320,23 @@ flowchart TD
     - **AJCC TNM staging predicts mortality (death)**
     - **ATA risk stratification predicts recurrence or persistence**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.webp|560]]
 
 *Lecture Slides, E18 · Stepwise diagnostic approach to a thyroid nodule*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Radionuclide Scanning in Thyroid Nodules - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Radionuclide Scanning in Thyroid Nodules - Diagram.webp|560]]
 
 *Lecture Slides, E18 · Hot versus cold nodule interpretation on radionuclide scanning*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.webp|420]]
 
 *Lecture Slides, E18 · Papillary carcinoma nuclear grooves, optically clear nuclei, pseudoinclusions, and psammoma bodies*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.webp|420]]
 
 *Lecture Slides, E18 · Capsular vascular invasion required on surgical histology to diagnose follicular carcinoma*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/AJCC TNM Staging and ATA Recurrence Risk - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/AJCC TNM Staging and ATA Recurrence Risk - Diagram.webp|560]]
 
 *Lecture Slides, E18 · AJCC mortality staging versus ATA recurrence risk*
 
@@ -392,11 +392,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
         - **Correcting significant acidosis such as DKA can unmask hypocalcemia**
     - **Acute alkalemia lowers ionized calcium** despite normal total calcium
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.png|440]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.webp|440]]
 
 *Brick, EX.7 · Total serum calcium split into ionized, protein-bound, and complexed fractions*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram.png|420]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram.webp|420]]
 
 *Lecture Slides, E16 · H⁺ competition on albumin raising ionized calcium in acidemia and lowering it in alkalemia*
 
@@ -420,23 +420,23 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
 | **Pemberton sign** | Arm elevation causes SVC facial congestion (**substernal goiter**) |
 | **Von Graefe sign** | Upper eyelid lag on downward gaze (**Graves disease**) |
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.png|420]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.webp|420]]
 
 *Lecture Slides, E16 · Diagnostic quadrants plotting intact PTH against concurrent serum calcium*
 
-![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Hypercalcemia Diagnostic Testing - Algorithm.png|620]]
+![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Hypercalcemia Diagnostic Testing - Algorithm.webp|620]]
 
 *Lecture Slides, E23 · Stepwise vs concurrent hypercalcemia testing algorithm*
 
-| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.png\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.png\|220]] |
+| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.webp\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.webp\|220]] |
 |:--:|:--:|
 | *Lecture Slides, E16 · Trousseau sign carpal spasm* | *Lecture Slides, E16 · Chvostek sign facial twitch* |
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.png|520]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.webp|520]]
 
 *Lecture Slides, E16 · Hypocalcemia ECG showing QT interval prolongation*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.png|420]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.webp|420]]
 
 *Lecture Slides, E16 · Hypercalcemia ECG showing QT interval shortening and ST changes*
 
@@ -452,15 +452,15 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
     - **Osteoporosis** is diagnosed at a **DXA T-score ≤ −2.5** (or fragility fracture)
     - **Osteopenia** is a **DXA T-score below −1.0 and above −2.5**
 
-![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.png|420]]
+![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.webp|420]]
 
 *Lecture Slides, E17 · Unequivocal thyroid invasion proving parathyroid carcinoma*
 
-![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Gene Testing Approach in Primary Hyperparathyroidism - Algorithm.png|460]]
+![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Gene Testing Approach in Primary Hyperparathyroidism - Algorithm.webp|460]]
 
 *Lecture Slides, E17 · Algorithm for genetic counseling and germline testing in primary hyperparathyroidism*
 
-![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/DXA BMD Example - Diagram.png|560]]
+![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/DXA BMD Example - Diagram.webp|560]]
 
 *Lecture Slides, E23 · DXA printout showing young-adult T-score and age-matched Z-score*
 
@@ -530,7 +530,7 @@ flowchart TD
 | **Blood pressure and K⁺** | Hypotension, **hyperkalemia**, salt craving, hyponatremia | **Hypertension**, hypokalemia (excess cortisol saturates 11β-HSD2) |
 | **Metabolic and body clues** | Weight loss, anorexia, hypoglycemia | **Central obesity, wide purple striae, hyperglycemia**, proximal weakness |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency Diagnostic Workup - Algorithm.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency Diagnostic Workup - Algorithm.webp|640]]
 
 *Lecture Slides, E25 · Diagnostic workup algorithm for suspected adrenal insufficiency*
 
@@ -545,7 +545,7 @@ flowchart TD
     - **Plasma ACTH < 5 pg/mL** → **ACTH-independent** (adrenal CT)
     - **Plasma ACTH > 29 pg/mL** (or > 20 pg/mL in case studies) → **ACTH-dependent** → **pituitary MRI**, **high-dose (8 mg) dexamethasone suppression**, and **inferior petrosal sinus sampling (IPSS)**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Diagnostic Workup - Algorithm.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Diagnostic Workup - Algorithm.webp|640]]
 
 *Lecture Slides, E25 · Screening and ACTH-based localization algorithm for Cushing syndrome*
 
@@ -559,7 +559,7 @@ flowchart TD
 - **Screen hypertensive patients** (especially young or resistant hypertension) with **morning aldosterone, plasma renin, and the aldosterone-to-renin ratio (ARR)**
 - **Confirmatory suppression tests** demonstrate autonomous aldosterone when levels fail to suppress after **captopril**, **oral or IV saline loading**, or **fludrocortisone suppression**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Primary Aldosteronism Diagnostic Criteria - Algorithm.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Primary Aldosteronism Diagnostic Criteria - Algorithm.webp|640]]
 
 *Lecture Slides, E25 · Primary aldosteronism screening and confirmatory criteria*
 
@@ -574,7 +574,7 @@ flowchart TD
 | **11β-hydroxylase** | **Low** | **High BP (DOC), low K⁺** | **High** (virilization) | **11-deoxycortisol and DOC** |
 | **17α-hydroxylase** | **Low** | **High BP (DOC), low K⁺** | **Low** (no puberty) | **DOC and corticosterone** |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/CAH Newborn Screening - Algorithm.png|620]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/CAH Newborn Screening - Algorithm.webp|620]]
 
 *Lecture Slides, E25 · Newborn screening and cosyntropin stimulation algorithm for CAH*
 
@@ -585,11 +585,11 @@ flowchart TD
 - **Pheochromocytoma testing** pairs **plasma free or 24-hour urinary metanephrines** (and **urinary VMA**) with **CT/MRI**, reserving **MIBG** imaging for extra-adrenal or metastatic localization
 - **Neuroblastoma testing** pairs **urinary VMA and HVA** with **MIBG** imaging
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.webp|560]]
 
 *Lecture Slides, E25 · Biochemical screening, imaging, and MIBG localization for suspected pheochromocytoma*
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides, E25 · Benign adrenal adenoma on CT* | *Lecture Slides, E25 · Heterogeneous adrenocortical carcinoma on CT* | *Lecture Slides, E25 · Bright T2/T1 pheochromocytoma on MRI* |
 
@@ -625,15 +625,15 @@ $$\mathrm{BMI}\ (\mathrm{kg/m^2}) = \dfrac{\text{weight (kg)}}{\text{height (m)}
     - **Basic labs** include **CBC, CMP, lipid profile, hemoglobin A1c, and TSH**
 - **Metabolic syndrome** is diagnosed by **any three of five** criteria (waist circumference, triglycerides, HDL, blood pressure, and fasting glucose)
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Waist Circumference Measurement - Diagram.png|480]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Waist Circumference Measurement - Diagram.webp|480]]
 
 *Lecture Slides, E21 · Measuring waist circumference at the iliac crest at the end of normal expiration*
 
-![[Endo/Other/Media/E22 - Body Weight Control/BMI as Screen for Body Fat Table - Diagram.png|640]]
+![[Endo/Other/Media/E22 - Body Weight Control/BMI as Screen for Body Fat Table - Diagram.webp|640]]
 
 *Lecture Slides, E22 · Sensitivity and specificity of BMI at 25 and 30 as a screen for body fat*
 
-![[Endo/Other/Media/E22 - Body Weight Control/Abdominal Fat MRI Obese Woman vs Man - Radiograph.png|600]]
+![[Endo/Other/Media/E22 - Body Weight Control/Abdominal Fat MRI Obese Woman vs Man - Radiograph.webp|600]]
 
 *Lecture Slides, E22 · Axial MRI showing subcutaneous versus visceral fat distribution*
 
@@ -686,15 +686,15 @@ $$\mathrm{BMI}\ (\mathrm{kg/m^2}) = \dfrac{\text{weight (kg)}}{\text{height (m)}
         - Confirm with **at least two more samples over 3–6 months**
     - **A routine urine dipstick misses microalbuminuria**
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Diagnostic Test Thresholds Table - Diagram.png|640]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Diagnostic Test Thresholds Table - Diagram.webp|640]]
 
 *Lecture Slides, E31 · Normal, prediabetes, and diabetes diagnostic thresholds*
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Albuminuria Classification Table - Diagram.png|600]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Albuminuria Classification Table - Diagram.webp|600]]
 
 *Lecture Slides, E31 · Spot albumin-to-creatinine ratio categories for diabetic nephropathy screening*
 
-| ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.png\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.png\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.png\|220]] |
+| ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.webp\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.webp\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides, E31 · Nonproliferative diabetic retinopathy* | *Lecture Slides, E31 · Proliferative retinopathy with disc neovascularization* | *Lecture Slides, E31 · Diabetic traction retinal detachment* |
 
@@ -730,7 +730,7 @@ $$\text{Anion gap (mEq/L)} = [\mathrm{Na^+}] - \left([\mathrm{Cl^-}] + [\mathrm{
 - **Course HHS contrast** confirms nonketotic hyperosmolality
     - **Glucose 842 mg/dL**, **serum osmolality 340 mOsm/kg**, **bicarbonate 23 mEq/L**, **ketones 2.3 mg/dL**, **BUN 57 mg/dL**, and **creatinine 2.4 mg/dL**
 
-![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png|600]]
+![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).webp|600]]
 
 *Brick, EX.11 · Laboratory and clinical comparison of diabetic ketoacidosis and hyperosmolar hyperglycemic state*
 

@@ -39,7 +39,7 @@ The process is reversed by [[Myosin Light Chain Phosphatase|MLC phosphatase]].
 site**, inhibiting the binding of Ca²⁺–calmodulin to it — one route to
 [[Smooth Muscle Relaxation|relaxation]].
 
-![[vsm-mlck-mlcp-contraction.png]]
+![[vsm-mlck-mlcp-contraction.webp]]
 *Ca²⁺–calmodulin → MLCK phosphorylates myosin light chains → contraction.*
 
 ## Appears in

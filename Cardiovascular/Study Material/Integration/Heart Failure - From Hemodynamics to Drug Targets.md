@@ -41,7 +41,7 @@ The same compensation that temporarily maintains pressure and perfusion therefor
 failure when sustained. This explains why long-term treatment often blocks a response that was
 initially helpful.
 
-![[Heart Failure CV Fucntion.png]]
+![[Heart Failure CV Fucntion.webp]]
 *As cardiac function declines, adequate output requires progressively higher filling pressure.*
 
 ## Master synthesis — identify the dominant problem before choosing the lever
@@ -64,10 +64,10 @@ initially helpful.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Left-sided heart failure.png|900]]
+![[Left-sided heart failure.webp|900]]
 *Supplemental Cardio Picture — Left-sided heart failure.*
 
-![[Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.png|900]]
+![[Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.webp|900]]
 *Supplemental Cardio Picture — Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.*
 
 ## From compensatory mechanism to therapeutic interruption
@@ -80,7 +80,7 @@ initially helpful.
 | **Hypertrophy/remodeling** | Initially normalizes wall stress or preserves ejection | Stiffness, fibrosis, ischemia, lusitropic failure or progressive dilation | RAAS/SNS blockade and the C22 disease-modifying regimen | Slower progression rather than immediate inotropic rescue |
 | **Natriuretic-peptide release** | Opposes volume/pressure overload through cGMP, vasodilation and natriuresis | Endogenous response may be insufficient; recombinant BNP lacked survival benefit in C22 | Neprilysin inhibition within ARNI prolongs endogenous peptide action | ↑natriuretic-peptide signaling plus AT₁ blockade |
 
-![[c22-beta-blockade-remodeling.png]]
+![[c22-beta-blockade-remodeling.webp]]
 *The chronic beta-blocker paradox: blocking excessive stimulation preserves rather than simply suppresses long-term function.*
 
 ## Drug effects by physiologic axis
@@ -118,19 +118,19 @@ dose, timing, or patient state.
 > HFmrEF **41–49%**, and HFpEF **≥50%**. These are different source frameworks, not numbers to
 > average or silently normalize.
 
-![[path-hf-systolic-pvloop.png]]
+![[path-hf-systolic-pvloop.webp]]
 *HFrEF: reduced contractility shifts the end-systolic relation and increases residual volume.*
 
-![[path-hf-diastolic-pvloop.png]]
+![[path-hf-diastolic-pvloop.webp]]
 *HFpEF: reduced compliance raises diastolic pressure at a given volume.*
 
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Indications for cardiac resynchronization therapy in patients with heart failure.png|900]]
+![[Indications for cardiac resynchronization therapy in patients with heart failure.webp|900]]
 *Supplemental Cardio Picture — Indications for cardiac resynchronization therapy in patients with heart failure.*
 
-![[Indications for implantable cardioverter-defibrillator placement.png|900]]
+![[Indications for implantable cardioverter-defibrillator placement.webp|900]]
 *Supplemental Cardio Picture — Indications for implantable cardioverter-defibrillator placement.*
 
 ## Common confusions and exceptions
@@ -156,28 +156,28 @@ dose, timing, or patient state.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Heart Failure Treatment Pathway.png|900]]
+![[Heart Failure Treatment Pathway.webp|900]]
 *Acute-to-chronic heart-failure treatment pathway.*
 
-![[Heart Failure BNP.png|900]]
+![[Heart Failure BNP.webp|900]]
 *Natriuretic peptides versus RAAS in heart failure.*
 
-![[Starling Curves.png|900]]
+![[Starling Curves.webp|900]]
 *Starling-curve shifts with contractility and failure.*
 
-![[Stress response.png|900]]
+![[Stress response.webp|900]]
 *Neurohormonal compensation and remodeling loop.*
 
-![[ACC:AHA stages of heart failure.png|900]]
+![[ACC:AHA stages of heart failure.webp|900]]
 *Course-aligned supplemental visual — ACC:AHA stages of heart failure.*
 
-![[Initial pharmacotherapy for HErEF.png|900]]
+![[Initial pharmacotherapy for HErEF.webp|900]]
 *Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
 ![[Mechanism of action- drugs used in heart failure .jpg|900]]
 *Course-aligned supplemental visual — Mechanism of action- drugs used in heart failure.*
 
-![[NYHA functional classification.png|900]]
+![[NYHA functional classification.webp|900]]
 *Course-aligned supplemental visual — NYHA functional classification.*
 
 ![[Pathophysiology of heart failure.jpg|900]]

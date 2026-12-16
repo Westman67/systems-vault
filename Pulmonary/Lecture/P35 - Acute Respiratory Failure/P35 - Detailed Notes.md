@@ -199,7 +199,7 @@ Controller failure may reflect:
 
 ## Related
 - [[Pulmonary - Running Study Guide|Running Study Guide]]
-- [[Physiology|Physiology]] · [[Pathology|Pathology]] · [[Diagnostics|Diagnostics]] · [[Clinical|Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 - [[How alveolar ventilation determines PaCO2|Alveolar ventilation and PaCO₂]]
 - [[How the respiratory equation of motion separates resistive and elastic loads|Equation of motion]]
 - [[How positive pressure ventilation changes lung pressures|Positive-pressure ventilation]]

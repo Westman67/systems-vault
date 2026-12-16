@@ -93,7 +93,7 @@ cssclasses:
     - The lecturer joked that a needle can itself be a stress for a 10-year-old and put the sample partway up a pulse
     - Hypoglycemia is a major stimulus
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Peripheral and Central Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Peripheral and Central Regulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · GH regulation by GHRH, somatostatin, IGF-1, ghrelin, and stress, RLS p. 5*
 
@@ -110,7 +110,7 @@ cssclasses:
     - It links growth to physiological state and is created by the interaction of hypothalamic signals with peripheral signals
     - A Lecture Slides annotation notes that continuous exposure causes downregulation while intermittent secretion preserves responsiveness
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Pulsatility in Males and Females - Diagram.png|360]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Pulsatility in Males and Females - Diagram.webp|360]]
 
 *Lecture Slides Photos, E8 · 24 hour GH profiles in males and females, RLS p. 6*
 
@@ -130,7 +130,7 @@ cssclasses:
     - Thyroid hormone also enhances GH and IGF-1 secretion to support bone growth and maturation
     - Puberty gives the growth spurt of about 3 inches in 6 months, earlier in females, and males get about two extra years of growth, which helps explain their greater average height
     - After puberty and sex steroids fall, GH is a little lower than prepubertal but still high
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Across the Lifespan - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Across the Lifespan - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · GH secretion from birth through senescence, RLS p. 7*
 
@@ -181,15 +181,15 @@ cssclasses:
     - The indirect anabolic effects through liver IGF-1 shift the body toward less fat and more muscle
 - GH acts directly on most tissues by decreasing glucose use and on adipose tissue by releasing fatty acids, and indirectly through liver IGF-1 on cartilage, bone, muscle, and other organs
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Target Tissue Responses to GH - Diagram.png|520]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Target Tissue Responses to GH - Diagram.webp|520]]
 
 *Lecture Slides Photos, E8 · Target tissue responses to GH in bone, linear growth, adipose tissue, and muscle, RLS p. 9*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Receptor JAK STAT Signaling - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Receptor JAK STAT Signaling - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · GH receptor JAK2, STAT, and ERK signaling to IGF-1 transcription, RLS p. 10*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Major Actions of GH Direct and Indirect - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Major Actions of GH Direct and Indirect - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · Direct and indirect effects of GH, the Indirect Effect label sits outside the embedded image in the source, RLS p. 11*
 
@@ -209,7 +209,7 @@ cssclasses:
 - **Nutrition and other hormones are absolutely required for normal growth, so GH and IGF-1 alone are not enough**
     - The lecturer said that with poor nutrition a child will not grow normally even with all the GH wanted
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Effects on Bone Growth - Diagram.png|400]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Effects on Bone Growth - Diagram.webp|400]]
 
 *Lecture Slides Photos, E8 · GH and IGF-1 at the liver and bone with the liver IGF-1 knockout, RLS p. 12*
 
@@ -278,15 +278,15 @@ $$H_{boy} = \frac{H_{father} + H_{mother} + 5}{2} \qquad H_{girl} = \frac{H_{fat
 | **Chondrocytes** | Amino acid uptake, protein, RNA, and DNA synthesis, collagen, chondroitin sulfate, cell size and number up, linear growth up | None |
 | **Kidney, pancreas, intestine, islets, parathyroids, skin, connective tissue, bone, heart, lung** | Protein, RNA, and DNA synthesis, cell size and number, organ size and function up | None |
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Actions in Fed vs Fasting States - Diagram.png|480]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Actions in Fed vs Fasting States - Diagram.webp|480]]
 
 *Lecture Slides Photos, E8 · GH and IGF-1 effects in adipose tissue, liver, and muscle in fed versus fasted states, RLS p. 16*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Insulin and IGF-1 Interactions - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Insulin and IGF-1 Interactions - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · GH, IGF-1, and insulin with protein intake, carbohydrate intake, and fasting, RLS p. 18*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Physiological Actions of IGF-1 - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Physiological Actions of IGF-1 - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · Other physiological actions of IGF-1 across organ systems, RLS p. 17*
 
@@ -346,7 +346,7 @@ flowchart TD
 
 *Study map, suckling reflex for prolactin and milk ejection, RLS pp. 28–29 and 23, where the suckling to oxytocin release link comes from E4 and is not stated in the E8 sources*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Control of Prolactin Secretion and Milk Letdown - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Control of Prolactin Secretion and Milk Letdown - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · Suckling reflex with dopamine, prolactin, and the hypothalamus, RLS p. 28*
 
@@ -379,7 +379,7 @@ flowchart TD
     - Pregnancy dissociates the trophic and metabolic actions of prolactin, which lets the breast mature without the high energy cost of milk before birth
     - Progestin-only birth control during lactation avoids the low milk volume seen with estrogen pills, and estrogen also affects GnRH from the hypothalamus
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Release in Response to Nursing - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Release in Response to Nursing - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · Prolactin release to nursing at 8 to 41 versus 63 to 194 days postpartum, the 160 tick label is cut off in the source image, RLS p. 26*
 
@@ -412,15 +412,15 @@ flowchart TD
     - Myoepithelial cells around the alveolus form a contractile unit and are the oxytocin target, and oxytocin contracts them to raise pressure and drive flow into the lactiferous sinuses and toward the nipple
 - Prolactin actions are trophic on the breast, with sex steroid interaction in pregnancy, and milk synthesis for initiation and maintenance of lactation
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Hormonal Control of Breast Development - Diagram.png|560]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Hormonal Control of Breast Development - Diagram.webp|560]]
 
 *Lecture Slides Photos, E8 · Estrogen, progesterone, and prolactin steps in breast development, RLS p. 25*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Mammary Alveolus Cell Types - Diagram.png|360]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Mammary Alveolus Cell Types - Diagram.webp|360]]
 
 *Lecture Slides Photos, E8 · Alveolus with secretory epithelial and myoepithelial cells, RLS p. 24*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin in Pregnancy and Lactation - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin in Pregnancy and Lactation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · Placental estrogen and progesterone, PIH, and permissive hormones for the breast, RLS p. 30*
 
@@ -438,7 +438,7 @@ flowchart TD
     - Galactorrhea is the pathologic form of milk production, and normal lactation is the physiologic form
 - The sensory input from suckling lowers dopamine and TRH stimulates prolactin, as the slide flow chart with stimulate and inhibit signs shows
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Actions and Hypothalamic Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Actions and Hypothalamic Regulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E8 · Prolactin regulation by dopamine and TRH with GnRH inhibition and milk production, RLS p. 31*
 

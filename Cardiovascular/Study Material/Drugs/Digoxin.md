@@ -30,13 +30,13 @@ vagomimetic action slows AV nodal conduction.
 - Narrow therapeutic index: nausea/vomiting, confusion, yellow halos, K⁺ disturbance, and many
   atrial/ventricular arrhythmias or AV blocks. Acute severe toxicity is treated with digoxin immune Fab.
 
-![[c22-digoxin-mechanism.png]]
+![[c22-digoxin-mechanism.webp]]
 *Na⁺/K⁺-ATPase inhibition links digoxin to increased intracellular Ca²⁺ and inotropy.*
 
-![[Digoxin ECG effect.png]]
+![[Digoxin ECG effect.webp]]
 *Therapeutic-level digoxin effect — PR lengthening, scooped ST depression, and QT shortening (distinct from toxic-level arrhythmias).*
 
-![[Digoxin Toxicity.png]]
+![[Digoxin Toxicity.webp]]
 *Toxicity by system, its classic risk factors (hypokalemia, hypomagnesemia, hypercalcemia, renal insufficiency, P-glycoprotein inhibitors), and the DigiFab antidote.*
 
 **First Aid:** p. 326
@@ -46,16 +46,16 @@ vagomimetic action slows AV nodal conduction.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Digoxin mechanism of action.png|900]]
+![[Digoxin mechanism of action.webp|900]]
 *Digoxin mechanism of action.*
 
-![[Clinical manifestations of digoxin toxicity.png|900]]
+![[Clinical manifestations of digoxin toxicity.webp|900]]
 *Clinical manifestations of digoxin toxicity.*
 
-![[Digoxin Mechanism.png|900]]
+![[Digoxin Mechanism.webp|900]]
 *Digoxin mechanism linking Na+/K+-ATPase inhibition to increased intracellular calcium and AV-nodal slowing.*
 
-![[Digoxin.png|900]]
+![[Digoxin.webp|900]]
 *Digoxin mechanism, uses, toxicity, risk factors, and antidote overview.*
 
 ## Retrieval prompts

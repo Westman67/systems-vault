@@ -45,7 +45,7 @@ flowchart LR
 
 *Schematic · ADH–V₂–cAMP–AQP2 pathway*
 
-![[Renal/Other/Media/Solute Handling/R8 Slide 009 - Antidiuretic Hormone Mechanism in Principal Cells.png|620]]
+![[Renal/Other/Media/Solute Handling/R8 Slide 009 - Antidiuretic Hormone Mechanism in Principal Cells.webp|620]]
 
 *Lecture Slides Photos, R8 · Antidiuretic hormone mechanism in principal cells*
 

@@ -32,7 +32,7 @@ prostaglandin less effectively, so persistent ductal patency is more likely.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Transition from fetal to neonatal circulation.png|900]]
+![[Transition from fetal to neonatal circulation.webp|900]]
 *Supplemental Cardio Picture — Transition from fetal to neonatal circulation.*
 
 ## Map each lesion by the overloaded chamber
@@ -48,10 +48,10 @@ prostaglandin less effectively, so persistent ductal patency is more likely.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Hemodynamic effects of common congenital heart defects.png|900]]
+![[Hemodynamic effects of common congenital heart defects.webp|900]]
 *Supplemental Cardio Picture — Hemodynamic effects of common congenital heart defects.*
 
-![[Cardiac shunts & the development of Eisenmenger syndrome.png|900]]
+![[Cardiac shunts & the development of Eisenmenger syndrome.webp|900]]
 *Supplemental Cardio Picture — Cardiac shunts & the development of Eisenmenger syndrome.*
 
 ## Treatment is a circuit intervention
@@ -68,10 +68,10 @@ prostaglandin less effectively, so persistent ductal patency is more likely.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Tet spell in TOF - Knee-to-chest positioning.png|900]]
+![[Tet spell in TOF - Knee-to-chest positioning.webp|900]]
 *Supplemental Cardio Picture — Tet spell in TOF - Knee-to-chest positioning.*
 
-![[Parallel circulation in transposition of the great arteries.png|900]]
+![[Parallel circulation in transposition of the great arteries.webp|900]]
 *Supplemental Cardio Picture — Parallel circulation in transposition of the great arteries.*
 
 ## Cyanosis is not saturation alone

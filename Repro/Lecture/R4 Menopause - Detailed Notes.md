@@ -42,7 +42,7 @@ cssclasses:
     - At puberty there are about **400,000**
     - Atresia (follicle degeneration) causes a large loss of follicles and oocytes (immature egg cells)
 
-![[Repro/Other/Media/3rd Party/R4/Primary oocytes as ovarian reserve - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Primary oocytes as ovarian reserve - Pearl.webp|620]]
 
 *3rd Party, R4 · Pearl · Primary oocytes as ovarian reserve*
 
@@ -65,7 +65,7 @@ cssclasses:
     - Menopause is the end of menstrual cycles
     - Postmenopause begins after **one full year** without a menstrual cycle
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Phases of Menopause - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Phases of Menopause - Diagram.webp|600]]
 
 *Lecture Slides Photos, R4 · Phases of menopause, RLS p. 4*
 
@@ -99,7 +99,7 @@ cssclasses:
     - FSH rises, giving earlier follicle recruitment and a shorter follicular phase
     - Cycles shorten, and **shorter cycles accelerate follicular depletion**
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Transition - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Transition - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause transition, RLS p. 6, source Lentz Comprehensive Gynecology 6E and Te Velde et al. 1998*
 
@@ -175,7 +175,7 @@ flowchart TD
     - The graph axis is estrogens excreted in urine in micrograms per 24 hours, from 0 to 400, against age in years
     - Overall estrogen levels remain substantially reduced after menopause
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Estrone Excretion Across Lifespan - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Estrone Excretion Across Lifespan - Diagram.webp|560]]
 
 *Lecture Slides Photos, R4 · Estrone as the major estrogen across the lifespan, RLS p. 7*
 
@@ -195,7 +195,7 @@ flowchart TD
 
 - Urine concentrations of both hormones are higher during menopause
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Hormone Levels LH and FSH - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Hormone Levels LH and FSH - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause hormone levels for LH and FSH, RLS p. 8*
 
@@ -211,7 +211,7 @@ flowchart TD
 | **Fallopian tubes** | Shrinkage in length<br>Loss of ciliated epithelia and mucosa contributes to loss of fertility |
 | **Vagina** | Loss of elasticity and shortening in length<br>Reduced vaginal secretions and thinning of the epithelial lining<br>These raise the risk of tears, bleeding, and infection |
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Physiological Changes in Female Reproductive Tract - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Physiological Changes in Female Reproductive Tract - Diagram.webp|620]]
 
 *Lecture Slides Photos, R4 · Physiological changes in the female reproductive tract, RLS p. 9*
 
@@ -238,7 +238,7 @@ flowchart TD
 
 - Collectively these symptoms substantially reduce quality of life
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/HAVOCS Symptoms of Menopause - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/HAVOCS Symptoms of Menopause - Diagram.webp|560]]
 
 *Lecture Slides Photos, R4 · HAVOCS and the timing of menopausal symptoms, RLS p. 10*
 
@@ -252,11 +252,11 @@ flowchart TD
 
 *3rd Party, R4 · Diagram · Menopause clinical features*
 
-![[Repro/Other/Media/3rd Party/R4/Menopause - Table.png|520]]
+![[Repro/Other/Media/3rd Party/R4/Menopause - Table.webp|520]]
 
 *3rd Party, R4 · Table · Menopause*
 
-![[Repro/Other/Media/3rd Party/R4/Menopausal symptoms mnemonic (HAVOCS) - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Menopausal symptoms mnemonic (HAVOCS) - Pearl.webp|620]]
 
 *3rd Party, R4 · Pearl · Menopausal symptoms mnemonic (HAVOCS)*
 
@@ -271,7 +271,7 @@ flowchart TD
     - The medial preoptic area (a temperature-regulating hypothalamic region) holds a **thermoneutral zone**
     - The zone is the range of core temperatures that does not trigger sweating or shivering
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Hot Flash Thermoregulation Medial Preoptic Area - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Hot Flash Thermoregulation Medial Preoptic Area - Diagram.webp|600]]
 
 *Lecture Slides Photos, R4 · Thermoneutral zone narrowing in peri and postmenopausal hot flashes, RLS p. 11*
 
@@ -283,7 +283,7 @@ flowchart TD
     - Circulating serotonin (a mood neurotransmitter) declines while serotonin receptors increase
     - Activation of central alpha-2 receptors (adrenergic receptors) rises, which narrows the zone further
 
-![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.webp|620]]
 
 *3rd Party, R4 · Table · Underlying physiology of menopause symptoms*
 
@@ -377,7 +377,7 @@ flowchart TD
 
 - **Hormone therapy is not effective in treating cardiovascular disease or dementia**
 
-![[Repro/Other/Media/3rd Party/R4/Hormone replacement therapy table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Hormone replacement therapy table - Diagram.webp|620]]
 
 *3rd Party, R4 · Table · Hormone replacement therapy, adds cardiovascular risk wording beyond R4*
 
@@ -387,11 +387,11 @@ flowchart TD
 
 *Sources RLS p. 16, Lecture Slides p. 16, transcript p. 6*
 
-![[Repro/Other/Media/3rd Party/R4/Treatment of menopause - Algorithm.png|440]]
+![[Repro/Other/Media/3rd Party/R4/Treatment of menopause - Algorithm.webp|440]]
 
 *3rd Party, R4 · Algorithm · Treatment of menopause*
 
-![[Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.webp|620]]
 
 *3rd Party, R4 · Pearl · Estrogen and thrombosis risk*
 
@@ -407,7 +407,7 @@ flowchart TD
     - With menopause there is less estrogen, so less stimulus for bone formation
     - Osteoclasts still break bone down
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause leads to osteoporosis, RLS p. 17, source Cecil Essentials of Medicine ch. 75, the source slide clips some edge labels*
 

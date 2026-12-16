@@ -36,7 +36,7 @@ pronounced phase 1 than others.
 > early phase of repolarization. The subscripts on the slide are small; confirm against the embedded
 > PDF if you need them exactly.
 
-![[elec-ionic-currents-ap.png]]
+![[elec-ionic-currents-ap.webp]]
 *The ionic currents that build each phase of the ventricular action potential, including Ito.*
 
 ## Appears in

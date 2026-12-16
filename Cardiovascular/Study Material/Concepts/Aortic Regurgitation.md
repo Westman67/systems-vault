@@ -53,12 +53,12 @@ during diastole. Murmur: **diastolic**, decrescendo.
 
 **First Aid:** pp. 293, 296
 
-![[cycle-aortic-regurgitation.png]]
+![[cycle-aortic-regurgitation.webp]]
 *Aortic regurgitation — the aortic and LV pressure traces, with the diastolic murmur.*
 
-![[Aortic Regurgitation BP Time Graph.png]]
+![[Aortic Regurgitation BP Time Graph.webp]]
 
-![[Aortic Regurgitation BP Time Graph vs Normal.png]]
+![[Aortic Regurgitation BP Time Graph vs Normal.webp]]
 *Same tracing set beside the normal cycle — the diastolic aorta-to-LV pressure gap (the regurgitant driving pressure) is visible only in the comparison.*
 *Aortic regurgitation pressure trace — wide pulse pressure, low diastolic pressure.*
 
@@ -81,7 +81,7 @@ aortic regurgitation is louder on **expiration**, pulmonic regurgitation on **in
 ### The chronic time course, in one diagram
 
 
-![[Coronary perfusion in severe aortic regurgitation.png]]
+![[Coronary perfusion in severe aortic regurgitation.webp]]
 *Why severe AR causes angina despite normal coronaries — the low aortic diastolic pressure collapses the coronary perfusion pressure (aortic − LV diastolic pressure), worse still with bradycardia's longer diastole.*
 Chronic AR splits into an early **compensated** phase and a later **decompensated** phase: the
 regurgitant volume raises LV end-diastolic volume, driving **eccentric hypertrophy** — initially a
@@ -89,7 +89,7 @@ compensatory **↑stroke volume** (via Frank-Starling) that produces the widened
 hyperdynamic circulation, but which over time gives way to **LV dysfunction and heart failure** as
 the chronically volume-overloaded ventricle decompensates.
 
-![[Pathophysiology of chronic aortic regurgitation.png]]
+![[Pathophysiology of chronic aortic regurgitation.webp]]
 *Pathophysiology of chronic aortic regurgitation — from ↑LVEDV and eccentric hypertrophy through
 compensated widened pulse pressure to eventual LV dysfunction and heart failure.*
 
@@ -132,7 +132,7 @@ discussion and the Austin Flint murmur mechanism.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Pathophysiology of chronic aortic regurgitation.png|900]]
+![[Pathophysiology of chronic aortic regurgitation.webp|900]]
 *Pathophysiology of chronic aortic regurgitation.*
 
 ## Retrieval prompts

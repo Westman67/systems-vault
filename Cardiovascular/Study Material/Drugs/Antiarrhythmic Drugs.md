@@ -40,26 +40,26 @@ a curable circuit dominates.
 ![[Overview of antiarrhythmic drug classes.jpg|900]]
 *Supplemental overview — Vaughan Williams classes aligned to ventricular and pacemaker action potentials.*
 
-![[Antiarrhythmics— sodium channel blockers (class I).png|900]]
-![[Antiarrhythmics— sodium channel blockers (class IA).png|900]]
-![[Antiarrhythmics— sodium channel blockers (class IB).png|900]]
-![[Antiarrhythmics— sodium channel blockers (class IC).png|900]]
+![[Antiarrhythmics— sodium channel blockers (class I).webp|900]]
+![[Antiarrhythmics— sodium channel blockers (class IA).webp|900]]
+![[Antiarrhythmics— sodium channel blockers (class IB).webp|900]]
+![[Antiarrhythmics— sodium channel blockers (class IC).webp|900]]
 *Supplemental Class I family and subclass comparison.*
 
-![[Antiarrhythmics—B blockers (class II).png|900]]
-![[Antiarrhythmics— potassium channel blockers (class III).png|900]]
-![[Antiarrhythmics— calcium channel blockers (class IV).png|900]]
+![[Antiarrhythmics—B blockers (class II).webp|900]]
+![[Antiarrhythmics— potassium channel blockers (class III).webp|900]]
+![[Antiarrhythmics— calcium channel blockers (class IV).webp|900]]
 *Supplemental Class II–IV mechanism, use and adverse-effect summaries.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Common indications for select antiarrhythmic drugs.png|900]]
+![[Common indications for select antiarrhythmic drugs.webp|900]]
 *Common indications for select antiarrhythmic drugs.*
 
-![[Class IB antiarrhythmic effects on action potential.png|900]]
+![[Class IB antiarrhythmic effects on action potential.webp|900]]
 *Class IB antiarrhythmic effects on action potential.*
 
-![[Antiarrhythmic drug Vaughan Williams classification.png|900]]
+![[Antiarrhythmic drug Vaughan Williams classification.webp|900]]
 *Antiarrhythmic drug Vaughan Williams classification.*
 
 | Supplemental class/agent | PR | QRS | QT |
@@ -73,54 +73,54 @@ a curable circuit dominates.
 | Other III — dofetilide | — | — | ↑ |
 | IV — verapamil | ↑ | — | — |
 
-Source visual: [[EKG effects of antiarrhythmic drugs.png]]
+Source visual: [[EKG effects of antiarrhythmic drugs.webp]]
 
 
-![[Class I antiarrhythmics (Na* channel blockers).png|900]]
+![[Class I antiarrhythmics (Na* channel blockers).webp|900]]
 *Class I antiarrhythmics (Na* channel blockers).*
 
-![[ECG effects of antiarrhythmic drugs.png|900]]
+![[ECG effects of antiarrhythmic drugs.webp|900]]
 *ECG effects of antiarrhythmic drugs.*
 
-![[Class IA antiarrhythmic effects on action potential.png|900]]
+![[Class IA antiarrhythmic effects on action potential.webp|900]]
 *Class IA antiarrhythmic effects on action potential.*
 
-![[Proarrhythmic adverse effects of antiarrhythmic drugs.png|900]]
+![[Proarrhythmic adverse effects of antiarrhythmic drugs.webp|900]]
 *Proarrhythmic adverse effects of antiarrhythmic drugs.*
 
-![[Management of adult tachycardia with a pulse (ACLS guidelines).png|900]]
+![[Management of adult tachycardia with a pulse (ACLS guidelines).webp|900]]
 *Management of adult tachycardia with a pulse (ACLS guidelines).*
 
-![[Class IC antiarrhythmic effects on action potential.png|900]]
+![[Class IC antiarrhythmic effects on action potential.webp|900]]
 *Class IC antiarrhythmic effects on action potential.*
 
-![[Class antiarrhythmic binding curve.png|900]]
+![[Class antiarrhythmic binding curve.webp|900]]
 *Class antiarrhythmic binding curve.*
 
-![[Antiarrhythmics-sodium channel blockers (class I).png|900]]
+![[Antiarrhythmics-sodium channel blockers (class I).webp|900]]
 *Class I sodium-channel blocker subclasses compared by action-potential effects, uses, and adverse effects.*
 
-![[Antiarrhythmics—B-blockers (class II).png|900]]
+![[Antiarrhythmics—B-blockers (class II).webp|900]]
 *Class II beta-blocker mechanism, clinical uses, cautions, and nodal action-potential effect.*
 
-![[Antiarrhythmics—calcium channel blockers (class IV).png|900]]
+![[Antiarrhythmics—calcium channel blockers (class IV).webp|900]]
 *Class IV calcium-channel blocker mechanism, uses, adverse effects, and nodal action-potential effect.*
 
-![[Antiarrhythmics—potassium channel blockers (class III).png|900]]
+![[Antiarrhythmics—potassium channel blockers (class III).webp|900]]
 *Class III potassium-channel blocker overview with prolonged repolarization.*
 
-![[Other antiarrhythmics.png|900]]
+![[Other antiarrhythmics.webp|900]]
 *Other antiarrhythmics summary for adenosine and magnesium.*
 
 ### Supplemental Class I and QT-risk mechanism cards
 
-![[EKG RAPID REVIEW One page.png|900]]
+![[EKG RAPID REVIEW One page.webp|900]]
 *Class I subclass fingerprint: IA prolongs AP/ERP, IB shortens AP/ERP, and IC mainly slows conduction.*
 
-![[K Channel Blockade Torsades EGK.png|900]]
+![[K Channel Blockade Torsades EGK.webp|900]]
 *Potassium-channel block prolongs repolarization and QT, creating a torsades substrate.*
 
-![[Torsades AA QT elongation risk EKG.png|900]]
+![[Torsades AA QT elongation risk EKG.webp|900]]
 *Optional redundant reinforcement of the IA/III → QT prolongation → torsades relationship; the C32 professor material and tables above remain controlling.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -129,7 +129,7 @@ Source visual: [[EKG effects of antiarrhythmic drugs.png]]
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[EKG RAPID REVIEW One page.png|900]]
+![[EKG RAPID REVIEW One page.webp|900]]
 *Despite the filename, the visible panel compares class IA, IB, and IC effects on the ventricular action potential.*
 
 

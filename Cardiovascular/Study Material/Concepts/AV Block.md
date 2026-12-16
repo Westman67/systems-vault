@@ -44,25 +44,25 @@ cause of a fixed regular bradycardia indistinguishable at the bedside from sinus
 > an infranodal location or differential progression risk. See the same flag in
 > C11-2 - Introduction to EKG - Rhythms, Ectopy and AV Block.
 
-![[AV Blocks Degrees.png]]
+![[AV Blocks Degrees.webp]]
 *The degrees of AV block: first, second (Wenckebach, Mobitz II), and third (complete).*
 
-![[AV Block Comp.png|950]]
+![[AV Block Comp.webp|950]]
 *Supplemental rapid comparison — use PR behavior, P-to-QRS coupling, and escape-QRS width/site to separate the four major AV-block patterns.*
 
-![[First-degree atrioventricular (AV) block EKG.png]]
+![[First-degree atrioventricular (AV) block EKG.webp]]
 *First-degree AV block — constant, prolonged PR interval (> 200 ms), every P conducted.*
 
-![[Mobitz type I second degree AV block (Wenckebach) EKG.png]]
+![[Mobitz type I second degree AV block (Wenckebach) EKG.webp]]
 *Mobitz I (Wenckebach) — progressive PR lengthening then a dropped QRS; the post-drop PR resets shorter.*
 
-![[Mobitz type II second-degree AV block EKG.png]]
+![[Mobitz type II second-degree AV block EKG.webp]]
 *Mobitz II — constant PR interval with a sudden, unpredicted dropped QRS.*
 
-![[Third-degree (complete) atrioventricular block EKG.png]]
+![[Third-degree (complete) atrioventricular block EKG.webp]]
 *Third-degree (complete) block — P waves and QRS complexes march independently (AV dissociation); ventricles paced by a lower escape rhythm.*
 
-![[Management of symptomatic bradycardia.png]]
+![[Management of symptomatic bradycardia.webp]]
 *Management of symptomatic bradycardia (of which advanced AV block is one cause) — atropine first for hemodynamic instability, escalating to transcutaneous/transvenous pacing.*
 
 ## Cardio Pictures visual atlas
@@ -70,10 +70,10 @@ cause of a fixed regular bradycardia indistinguishable at the bedside from sinus
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Second-degree atrioventricular block distinguishing features.png|900]]
+![[Second-degree atrioventricular block distinguishing features.webp|900]]
 *Second-degree atrioventricular block distinguishing features.*
 
-![[Atrioventricular block.png|900]]
+![[Atrioventricular block.webp|900]]
 *Atrioventricular block.*
 
 **Supplemental symptomatic-bradycardia pathway:** stabilize and monitor → identify unstable features → atropine 1 mg IV every 3–5 minutes (3 mg maximum) when unstable → if ineffective, pace or use dopamine/epinephrine infusion → identify reversible causes and obtain cardiology guidance for long-term pacing decisions.
@@ -85,12 +85,12 @@ Source visual: [[Management of bradycardia.jpg]]
 > [!info]
 > These cards restate patterns already controlled by C11/C20/C37. They are retained as optional visual explanations rather than a second diagnostic source.
 
-![[First-degree atrioventricular block EKG description.png|650]]
-![[Second-degree atrioventricular block EKG description.png|500]]
-![[Second-degree atrioventricular block Mobitz I:Wenckebach EKG description.png|650]]
-![[Mobitz type II second-degree atrioventricular block and bifascicular block EKG description.png|500]]
-![[Third-degree atrioventricular block (complete heart block) EKG description.png|500]]
-![[Third-degree atrioventricular block EKG description.png|650]]
+![[First-degree atrioventricular block EKG description.webp|650]]
+![[Second-degree atrioventricular block EKG description.webp|500]]
+![[Second-degree atrioventricular block Mobitz I:Wenckebach EKG description.webp|650]]
+![[Mobitz type II second-degree atrioventricular block and bifascicular block EKG description.webp|500]]
+![[Third-degree atrioventricular block (complete heart block) EKG description.webp|500]]
+![[Third-degree atrioventricular block EKG description.webp|650]]
 *Use PR behavior, P-to-QRS coupling, and escape morphology. The bifascicular detail on one supplemental card is not used to expand the module lecture scope.*
 
 ## Retrieval prompts

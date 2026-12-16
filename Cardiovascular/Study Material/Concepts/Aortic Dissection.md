@@ -67,7 +67,7 @@ blood track between the medial layers, forming a false lumen.
 
 ![[path-aortic-dissection-double-barrel.jpg]]
 
-![[Effects of anti-impulse therapy for aortic dissection.png]]
+![[Effects of anti-impulse therapy for aortic dissection.webp]]
 *Anti-impulse (beta-blocker) therapy's rationale — reducing both the magnitude and frequency of arterial shear stress on the weakened wall.*
 *Double-barrel aorta — true and false lumens after dissection.*
 
@@ -76,7 +76,7 @@ blood track between the medial layers, forming a false lumen.
 > [!info]
 > Supplemental visual; the C37 RLS and transcript remain authoritative.
 
-![[Aortic dissection.png|900]]
+![[Aortic dissection.webp|900]]
 *Stanford and DeBakey patterns shown beside a false-lumen CT example.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -85,7 +85,7 @@ blood track between the medial layers, forming a false lumen.
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Aortic dissection copy.png|900]]
+![[Aortic dissection copy.webp|900]]
 *Supplemental Cardio Picture: Aortic dissection.*
 
 <!-- cardio-pictures-2026-08-12:end -->

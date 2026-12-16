@@ -34,7 +34,7 @@ cssclasses:
 - Do not infer that all diarrhea is isotonic
 - The lecturer warns not to call any contraction "dehydration" without specifying the mechanism
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.png|660]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.webp|660]]
 
 *Lecture Slides Photos, R2 · Compartment shifts after adding fluids of different tonicities*
 

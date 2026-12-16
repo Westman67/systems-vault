@@ -132,23 +132,23 @@ $$
 | **Hyaline casts** | Interpreted with the others, not diagnostic alone |
 | **Broad casts with small kidneys, anemia, and mineral abnormalities** | Long-standing CKD |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 96.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 96.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · RBC cast on urine microscopy (arrow)* | *Lecture Slides Photos, R15 · Eumorphic red cells in non-glomerular hematuria* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 94.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 94.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Fatty cast with oval fat body (OFB)* | *Lecture Slides Photos, R15 · Coarsely granular (muddy brown) casts* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 97.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 98.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 97.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 98.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Calcium oxalate crystals (envelope shape)* | *Lecture Slides Photos, R15 · Struvite crystals (coffin-lid shape)* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 99.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 100.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 99.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 100.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Cystine crystals (hexagonal)* | *Lecture Slides Photos, R15 · Uric acid crystals (rhomboid)* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 101.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 102.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 101.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 102.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Drug crystals (indinavir and acyclovir)* | *Lecture Slides Photos, R15 · Sulfa crystals (needle sheaves)* |
 
@@ -243,11 +243,11 @@ $$
     - Measure renin and aldosterone together, since 0.28 ng/mL/h with 35 ng/dL is the **low–high primary pattern**
     - Renal-artery hypoperfusion should give high–high and Liddle syndrome low–low
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R12 - Guide photo 21.png|700]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R12 - Guide photo 21.webp|700]]
 
 *Lecture Slides Photos, R12 · Course flowchart for classifying an acid–base disorder*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 51.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 51.webp|380]]
 
 *Lecture Slides Photos, R30 · Course categories of renal tubular acidosis*
 
@@ -405,79 +405,79 @@ flowchart LR
 
 #### Nephritic and immune-complex patterns
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 60.png|440]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 60.webp|440]]
 
 *Lecture Slides Photos, R18 · Subepithelial hump-like electron-dense deposit on EM in infection-associated GN*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 61.png|330]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 61.webp|330]]
 
 *Lecture Slides Photos, R18 · Endocapillary proliferation with neutrophils in capillary loops in infection-associated GN*
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 62.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 63.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 62.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 63.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Granular immunofluorescence pattern of immune complexes* | *Lecture Slides Photos, R18 · Linear immunofluorescence pattern along the GBM* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 64.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 65.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 64.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 65.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Cellular crescent (extracapillary proliferation)* | *Lecture Slides Photos, R18 · Linear IgG staining along the GBM in anti-GBM disease* |
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 66.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 66.webp|620]]
 
 *Lecture Slides Photos, R18 · Intramembranous deposits of dense deposit disease versus subepithelial hump-like deposits of C3 GN on EM*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 67.png|440]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 67.webp|440]]
 
 *Lecture Slides Photos, R18 · Membranoproliferative pattern with a "tram track" GBM on silver stain*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 68.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 68.webp|620]]
 
 *Lecture Slides Photos, R18 · Lupus nephritis immunofluorescence for IgG, IgM, and IgA*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 69.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 69.webp|620]]
 
 *Lecture Slides Photos, R18 · Lupus nephritis immunofluorescence for C3 and C1q*
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 70.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 71.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 70.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 71.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Alport syndrome GBM on EM* | *Lecture Slides Photos, R18 · Thin basement membrane lesion on EM with measured GBM thickness* |
 
 #### Nephrotic and sclerosing patterns
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 72.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 73.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 72.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 73.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Membranous nephropathy on PAS with thickened capillary loops* | *Lecture Slides Photos, R18 · Membranous nephropathy with granular IgG staining along capillary loops* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 74.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 75.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 74.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 75.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Minimal change disease with a nearly normal glomerulus* | *Lecture Slides Photos, R18 · Primary FSGS with segmental sclerosis* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 76.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 77.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 76.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 77.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Collapsing glomerulopathy* | *Lecture Slides Photos, R18 · Podocyte injury (podocytopathy) on EM* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 78.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R19 - Guide photo 79.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 78.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R19 - Guide photo 79.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Kimmelstiel-Wilson nodule in diabetic nephropathy on Jones silver stain* | *Lecture Slides Photos, R19 · Amyloid in a glomerulus on Jones silver stain* |
 
 #### Tubulointerstitial and vascular patterns
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 82.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 83.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 82.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 83.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R20 · Candida in the kidney* | *Lecture Slides Photos, R20 · Xanthogranulomatous pyelonephritis* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 84.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 85.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 84.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 85.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R20 · Light chain casts with acute tubular injury and inflammation* | *Lecture Slides Photos, R20 · Casts positive for kappa light chain by immunofluorescence* |
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 86.png|440]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 86.webp|440]]
 
 *Lecture Slides Photos, R20 · Acute tubulointerstitial nephritis with interstitial eosinophils*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 87.png|330]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 87.webp|330]]
 
 *Lecture Slides Photos, R21 · Acute thrombotic angiopathy with mural fibrinoid necrosis and a fibrin thrombus*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 88.png|330]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 88.webp|330]]
 
 *Lecture Slides Photos, R21 · Atheroembolic disease with cholesterol clefts*
 
@@ -525,31 +525,31 @@ flowchart LR
 - **Sestamibi uptake** may support oncocytoma but is not definitive histology
 - The **R.E.N.A.L. nephrometry** image shows why a small central lesion can be more complex than a larger peripheral one
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 36.png\|230]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 35.png\|150]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 37.png\|220]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 36.webp\|230]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 35.webp\|150]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 37.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides Photos, R22 · Horseshoe kidney on coronal imaging* | *Lecture Slides Photos, R22 · CT image of enlarged bilateral cystic kidneys* | *Lecture Slides Photos, R25 · Bilateral collecting-system dilation labeled hydronephrosis* |
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 106.png|660]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 106.webp|660]]
 
 *Lecture Slides Photos, R25 · Renal CT phases correlated with histology*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 105.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 105.webp|620]]
 
 *Lecture Slides Photos, R25 · Radionuclide renal scan with normal-function criteria*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 103.png|460]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 103.webp|460]]
 
 *Lecture Slides Photos, R25 · Voiding cystourethrogram of posterior urethral valves*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 104.png|400]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 104.webp|400]]
 
 *Lecture Slides Photos, R25 · Voiding cystourethrogram with high-grade vesicoureteral reflux and a trabeculated bladder*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R28 - Guide photo 38.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R28 - Guide photo 38.webp|620]]
 
 *Lecture Slides Photos, R28 · Renal mass with labeled renal-vein and IVC involvement*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R29 - Guide photo 40.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R29 - Guide photo 40.webp|600]]
 
 *Lecture Slides Photos, R29 · Staghorn calculus slide with CT examples*
 

@@ -37,18 +37,18 @@ size, location and thickness matter.
 worse prognosis; **inferior** → conduction abnormalities, RV involvement. Follows
 [[Myocardial Infarction Pathology]]. **First Aid:** pp. 307–308
 
-![[path-mi-aneurysm.png]]
+![[path-mi-aneurysm.webp]]
 
-![[Post-myocardial infarction ACE inhibition.png]]
+![[Post-myocardial infarction ACE inhibition.webp]]
 *Why ACE inhibitors are started post-MI — blocking angiotensin II-driven remodeling limits infarct-zone ballooning and preserves contractile function.*
 *Ventricular aneurysm — a late mechanical complication, often with persistent ST elevation.*
 
 
-![[Etiologies of pericarditis.png]]
+![[Etiologies of pericarditis.webp]]
 *Pericarditis etiologies broadly — infection (viral, most common), iatrogenic, connective tissue
 disease, **cardiac (Dressler syndrome, 1–6 weeks post-MI)**, uremic, and malignancy.*
 
-![[Differentiating acute pericarditis from myocardial infarction EKG.png]]
+![[Differentiating acute pericarditis from myocardial infarction EKG.webp]]
 *The bedside EKG distinction that matters when a post-MI patient develops new chest pain —
 pericarditis’s diffuse, concave (“smiley”) ST elevation vs. STEMI’s convex (“frowny”), territorial
 elevation.*
@@ -114,7 +114,7 @@ correlated against this gross image.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Myocardial infarction complications.png|900]]
+![[Myocardial infarction complications.webp|900]]
 *Post-infarction complications organized by timing, presentation, and pathology.*
 
 ![[ECG findings in complications of acute myocardial infarction.jpg|900]]
@@ -129,7 +129,7 @@ correlated against this gross image.
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Mechanical complications of acute myocardial infarction.png|900]]
+![[Mechanical complications of acute myocardial infarction.webp|900]]
 *Supplemental Cardio Picture: Mechanical complications of acute myocardial infarction.*
 
 <!-- cardio-pictures-2026-08-12:end -->

@@ -64,7 +64,7 @@ cssclasses:
     - **The resorption pit that the osteoclast digs is necessary because it provides the surface that recruits osteoblasts to lay down new osteoid and mineral**
     - The slide figure shows the resorption pit at about pH 4 beneath a ruffled border, where an H+ ATPase and chloride channel supply acid, carbonic anhydrase and a chloride–bicarbonate exchanger support it, citric acid and cathepsin K are secreted, and bone salt dissolution and matrix degradation release calcium, phosphate, and collagen fragments
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoblast RANKL Osteoclast Differentiation - Diagram.png|520]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoblast RANKL Osteoclast Differentiation - Diagram.webp|520]]
 
 *Lecture Slides Photos, E19 · Osteoblast RANKL signaling to the osteoclast precursor with OPG as a decoy receptor, RLS p. 7*
 
@@ -79,7 +79,7 @@ cssclasses:
     - The phases are resting, activation, resorption, reversal, formation, mineralization, and rest, and the lecturer says memorizing the stages is not required and that no discussion question will use the diagram
     - Resorption is relatively quick and replacement is slow, so bone is a metabolically active tissue despite its rigid appearance
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Remodeling Cycle - Diagram.png|520]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Remodeling Cycle - Diagram.webp|520]]
 
 *Lecture Slides Photos, E19 · Bone remodeling cycle from resorption through reversal to formation and mineralization with RANKL, OPG, and denosumab sites, RLS p. 8*
 
@@ -108,7 +108,7 @@ cssclasses:
     - This progressively thins and weakens cancellous bone, and orchiectomy or drug suppression of gonadal hormones can cause it in men
     - **Spinal compression fractures, with loss of height and kyphosis, and hip fractures are the most common osteoporotic fractures**
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram.png|520]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram.webp|520]]
 
 *Lecture Slides Photos, E19 · Normal bone compared with osteoporotic bone with enlarged spaces and thinned trabeculae, RLS p. 10*
 
@@ -133,7 +133,7 @@ cssclasses:
     - Pamidronate and alendronate differ from etidronate by nitrogen-containing side chains, and alendronate was an important step because it could be given orally
     - Osteomalacia is defective mineralization of osteoid, while osteoporosis is reduced bone quantity
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Structures - Diagram.png|420]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Structures - Diagram.webp|420]]
 
 *Lecture Slides Photos, E19 · Structures of pyrophosphoric acid, etidronate, pamidronate, and alendronate, RLS p. 12*
 
@@ -141,7 +141,7 @@ cssclasses:
     - FPPS sits downstream of HMG-CoA reductase, and the lecturer says the bisphosphonate acts as a poison that sickens the osteoclast
     - Unlike denosumab, which blocks RANKL-mediated recruitment, nitrogen bisphosphonates act inside the cell after uptake from the bone surface, and both end in less osteoclast resorption
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.png|420]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.webp|420]]
 
 *Lecture Slides Photos, E19 · Mevalonate pathway with FPPS inhibition by nitrogen bisphosphonates and osteoclast uptake from bone, RLS p. 13*
 
@@ -161,7 +161,7 @@ cssclasses:
 | **Denosumab (Xgeva)** | Bone metastases | 120 mg every 4 weeks | Subcutaneous |
 | **Denosumab (Prolia)** | Osteoporosis | 60 mg every 6 months | Subcutaneous |
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Antiresorptive Preparations in the United States Table - Diagram.png|520]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Antiresorptive Preparations in the United States Table - Diagram.webp|520]]
 
 *Lecture Slides Photos, E19 · Antiresorptive preparations commonly used in the United States with indication, dose, and route, RLS p. 22*
 
@@ -191,11 +191,11 @@ cssclasses:
 - The prevalence graph shows ONJ rising with duration of oral bisphosphonate use, especially after about 4 years
     - Read approximately from the graph, prevalence is near 0% at 1 to 1.9 years, about 0.05% at 2 to 3.9 years, and about 0.2% at 4 or more years
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteonecrosis of the Jaw - Clinical Photo.png|420]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteonecrosis of the Jaw - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, E19 · Osteonecrosis of the jaw near a tooth extraction site in a patient on a bisphosphonate, RLS p. 14*
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/ONJ Prevalence by Oral Bisphosphonate Duration - Diagram.png|300]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/ONJ Prevalence by Oral Bisphosphonate Duration - Diagram.webp|300]]
 
 *Lecture Slides Photos, E19 · Prevalence of osteonecrosis of the jaw by duration of oral bisphosphonate use, RLS p. 22*
 
@@ -242,7 +242,7 @@ cssclasses:
 - Strontium, a nonradioactive heavy metal analog used in Europe, is incorporated into bone and inhibits the remodeling cycle, and it appears on the graph with the formation-raising agents
 - Read approximately from the 5-year graph, vitamin D, PTH, and strontium raise bone mineral density by about 40%, estrogen, denosumab, calcitonin, or a bisphosphonate by about 10% with a plateau, and no treatment loses more than 10%
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.png|420]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.webp|420]]
 
 *Lecture Slides Photos, E19 · Percent change in bone mineral density over 5 years with PTH, antiresorptives, and no treatment, RLS p. 21*
 

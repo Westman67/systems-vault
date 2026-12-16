@@ -45,7 +45,7 @@ Unlike omalizumab it targets IL-5 rather than IgE. Unlike benralizumab it binds 
 
 ## Related links
 - [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 identifies mepolizumab/Nucala as anti-IL-5 therapy for severe eosinophilic asthma and also displays it as a selected 2026 COPD biologic option after triple therapy.

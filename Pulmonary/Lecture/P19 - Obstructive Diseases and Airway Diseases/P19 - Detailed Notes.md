@@ -119,7 +119,7 @@ Severe asthma traps air dynamically and can progress to respiratory failure. Chr
 > [!info] Pulmonary Pictures supplement
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-![[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/Media/obstructive-lung-diseases.png|1000]]
+![[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/Media/obstructive-lung-diseases.webp|1000]]
 *Compact pathology overview linking asthma, chronic bronchitis, emphysema, bronchiectasis, cystic fibrosis, and bronchiolitis to representative visuals.*
 
 ![[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/Media/flow-volume-loop-for-small-airway-obstructive-lung-disease.jpg|1000]]
@@ -163,7 +163,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary - Running Study Guide#P19|Running Study Guide — P19]]
-- Topic contributions: [[Pathology#P19|Pathology — P19]] · [[Physiology#P19|Physiology — P19]] · [[Diagnostics#P19|Diagnostics — P19]] · [[Clinical#P19|Clinical — P19]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Pathology#P19|Pathology — P19]] · [[Pulmonary/Study Material/Topics/Physiology#P19|Physiology — P19]] · [[Pulmonary/Study Material/Topics/Diagnostics#P19|Diagnostics — P19]] · [[Pulmonary/Study Material/Topics/Clinical#P19|Clinical — P19]]
 - Concepts: [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|How pathology separates asthma emphysema chronic bronchitis and bronchiectasis]]
 - Integration: [[How pathology explains obstructive pulmonary function patterns|How pathology explains obstructive pulmonary function patterns]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]

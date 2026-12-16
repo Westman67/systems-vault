@@ -104,7 +104,7 @@ cssclasses:
 - Finerenone appears in the transcript and user-authored slides as a nonsteroidal MR antagonist with kidney/heart antifibrotic and anti-inflammatory framing and a labeled CKD-related risk-reduction discussion
 - The lecturer says the finerenone slide was assembled immediately before class · retain that context rather than promoting its wording to current drug-label guidance. (RLS pp. 17–19 · Lecture Slides pp. 17–19 · transcript pp. 10–12)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.webp|600]]
 
 *Lecture Slides Photos, R17 · Mineralocorticoid-receptor signaling and ENaC expression*
 
@@ -146,4 +146,4 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]] · [[Hydrochlorothiazide|Hydrochlorothiazide]] · [[Amiloride|Amiloride]] · [[Renal/Study Material/Drugs/Spironolactone|spironolactone]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]]
+- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]] · [[Renal/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]] · [[Amiloride|Amiloride]] · [[Renal/Study Material/Drugs/Spironolactone|spironolactone]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]]

@@ -41,5 +41,5 @@ The P34 cases make the physiology concrete. Case 1 improves FEV1 by 60%, normali
 - [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34 cases]]
 - [[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes|P19 pathology]]
 - [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis]]
-- [[Physiology]] · [[Pathology]] · [[Diagnostics]] · [[Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 

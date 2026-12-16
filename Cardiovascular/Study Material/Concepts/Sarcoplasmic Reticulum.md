@@ -29,7 +29,7 @@ The internal membrane network that serves as the cell's **intracellular Ca²⁺ 
 triggers [[Store-Operated Calcium Entry|capacitive Ca²⁺ entry]]. Reuptake there is also by SERCA,
 stimulated by cAMP or cGMP.
 
-![[muscle-ec-coupling.png]]
+![[muscle-ec-coupling.webp]]
 *Cardiac E-C coupling, showing SR Ca²⁺ release into the cytosol.*
 
 ## Appears in

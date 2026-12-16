@@ -61,7 +61,7 @@ system: Cardiovascular
 | Peripheral pulses/ABI | Arterial flow limitation and pressure transmission | A vascular exam does not replace anatomic imaging when intervention is considered |
 | Edema/orthopnea | Elevated hydrostatic/filling-pressure context | Edema is not specific to left-sided systolic failure |
 
-![[Cardiac auscultatory locations.png|900]]
+![[Cardiac auscultatory locations.webp|900]]
 *Supplemental Cardio Pictures map of auscultatory locations.*
 
 ## Hemodynamic profiles: treat the pattern, not one number
@@ -74,7 +74,7 @@ system: Cardiovascular
 | Low pressure + malperfusion | Shock physiology | Stabilize perfusion and identify the pump, rhythm or structural cause urgently |
 | Large wedge V wave | Marked systolic LA pressure transmission in the supplied MR case | A waveform abnormality can identify a structural mechanism behind “low output” |
 
-![[Pulmonary artery Catheter Waveform.png|900]]
+![[Pulmonary artery Catheter Waveform.webp|900]]
 *Supplemental Cardio Pictures sequence of right-heart catheter waveforms.*
 
 ## Chest pain: separate four clinical questions
@@ -87,7 +87,7 @@ system: Cardiovascular
 Use [[Ischemic Heart Disease - Supply Demand to Reperfusion]] for the causal chain and
 [[Antithrombotic Therapy - Clot Biology to Drug Target and Reversal]] for clot-target decisions.
 
-![[Normal Cardiac X-Ray Points.png|900]]
+![[Normal Cardiac X-Ray Points.webp|900]]
 *Supplemental Cardio Pictures chest-radiograph orientation; radiography is one structural clue, not a complete hemodynamic diagnosis.*
 
 ## Pericardial disease: distinguish inflammation, fluid and external constraint
@@ -124,10 +124,10 @@ remain tolerated.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Characteristics of cardiac tamponade.png|900]]
+![[Characteristics of cardiac tamponade.webp|900]]
 *Supplemental Cardio Picture — Characteristics of cardiac tamponade.*
 
-![[Cardiac tamponade JVP waveform.png|900]]
+![[Cardiac tamponade JVP waveform.webp|900]]
 *Supplemental Cardio Picture — Cardiac tamponade JVP waveform.*
 
 ## Acute aortic syndrome: anatomy changes the endpoint
@@ -186,10 +186,10 @@ plan. See C37.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Pacemaker types overview.png|900]]
+![[Pacemaker types overview.webp|900]]
 *Supplemental Cardio Picture — Pacemaker types overview.*
 
-![[Indications for implantable cardioverter-defibrillator placement.png|900]]
+![[Indications for implantable cardioverter-defibrillator placement.webp|900]]
 *Supplemental Cardio Picture — Indications for implantable cardioverter-defibrillator placement.*
 
 ## Valve disease: anatomy, hemodynamics and timing
@@ -216,13 +216,13 @@ repair/replacement/TAVR decision**
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Hemodynamic effects of common congenital heart defects.png|900]]
+![[Hemodynamic effects of common congenital heart defects.webp|900]]
 *Supplemental Cardio Picture — Hemodynamic effects of common congenital heart defects.*
 
-![[Tet spell in TOF - Knee-to-chest positioning.png|900]]
+![[Tet spell in TOF - Knee-to-chest positioning.webp|900]]
 *Supplemental Cardio Picture — Tet spell in TOF - Knee-to-chest positioning.*
 
-![[Parallel circulation in transposition of the great arteries.png|900]]
+![[Parallel circulation in transposition of the great arteries.webp|900]]
 *Supplemental Cardio Picture — Parallel circulation in transposition of the great arteries.*
 
 ## Framework differences and limits
@@ -249,19 +249,19 @@ repair/replacement/TAVR decision**
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Auscultation of the heart.png|900]]
+![[Auscultation of the heart.webp|900]]
 *Auscultation locations and associated lesions.*
 
-![[Manuever effects.png|900]]
+![[Manuever effects.webp|900]]
 *Maneuver-driven murmur changes.*
 
-![[Heart Failure Signs.png|900]]
+![[Heart Failure Signs.webp|900]]
 *Forward-failure bedside findings.*
 
-![[Normal resting cardiac pressures.png|900]]
+![[Normal resting cardiac pressures.webp|900]]
 *Normal invasive pressure reference.*
 
-![[Classification of acute heart failure.png|900]]
+![[Classification of acute heart failure.webp|900]]
 *Course-aligned supplemental visual — Classification of acute heart failure.*
 
 ![[Classification of shock.jpg|900]]
@@ -270,22 +270,22 @@ repair/replacement/TAVR decision**
 ![[Clinical features of infective endocarditis.jpg|900]]
 *Course-aligned supplemental visual — Clinical features of infective endocarditis.*
 
-![[Clinical features of shock.png|900]]
+![[Clinical features of shock.webp|900]]
 *Course-aligned supplemental visual — Clinical features of shock.*
 
 ![[Features of arterial, venous, and neuropathic ulcers.jpg|900]]
 *Course-aligned supplemental visual — Features of arterial, venous, and neuropathic ulcers.*
 
-![[Management of cardiogenic shock.png|900]]
+![[Management of cardiogenic shock.webp|900]]
 *Course-aligned supplemental visual — Management of cardiogenic shock.*
 
-![[Overview of prosthetic heart valve replacement options.png|900]]
+![[Overview of prosthetic heart valve replacement options.webp|900]]
 *Supplemental reference — Overview of prosthetic heart valve replacement options.*
 
-![[Palpation of the arterial pulse.png|900]]
+![[Palpation of the arterial pulse.webp|900]]
 *Course-aligned supplemental visual — Palpation of the arterial pulse.*
 
-![[Typical hemodynamic parameters of types of shock.png|900]]
+![[Typical hemodynamic parameters of types of shock.webp|900]]
 *Course-aligned supplemental visual — Typical hemodynamic parameters of types of shock.*
 
 ## Retrieval prompts

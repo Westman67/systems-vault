@@ -38,16 +38,16 @@ parasympathetic efferents → SA/AV nodes, myocardium, arterioles, venules.
 
 **First Aid:** pp. 299–300
 
-![[Baroreceptor Reflex Pathway.png]]
+![[Baroreceptor Reflex Pathway.webp]]
 *The reflex arc: receptors → NTS → autonomic efferents*
 
-![[Baroreceptor Reflex.png]]
+![[Baroreceptor Reflex.webp]]
 *The baroreceptor reflex arc — carotid/aortic baroreceptors, afferents, cardioregulatory center, efferents.*
 
-![[Decreased BP Baroreceptor.png]]
+![[Decreased BP Baroreceptor.webp]]
 *Reflex response to decreased BP — ↑firing loss → ↑HR/contractility, vasoconstriction (pressor).*
 
-![[Increased BP Baroreceptor.png]]
+![[Increased BP Baroreceptor.webp]]
 *Reflex response to increased BP — ↑firing → ↓HR/contractility, vasodilation (depressor).*
 
 ## Cardio Pictures visual atlas
@@ -55,10 +55,10 @@ parasympathetic efferents → SA/AV nodes, myocardium, arterioles, venules.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Baroreceptors and chemoreceptors.png|900]]
+![[Baroreceptors and chemoreceptors.webp|900]]
 *Integrated baroreceptor and chemoreceptor afferent pathways to brainstem autonomic output.*
 
-![[Barp and chemor.png|900]]
+![[Barp and chemor.webp|900]]
 *Course-aligned supplemental visual — Barp and chemor.*
 
 ## Retrieval prompts

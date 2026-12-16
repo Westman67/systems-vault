@@ -62,7 +62,7 @@ Ca²⁺ → [[Calmodulin]] → [[Myosin Light Chain Kinase|MLCK]] → MLC phosph
 Its Ca²⁺ comes mainly from [[Receptor-Dependent Calcium Release|IP₃-mediated SR release]] rather than
 CICR. See [[Smooth Muscle Contractile Apparatus]].
 
-![[muscle-ec-coupling.png]]
+![[muscle-ec-coupling.webp]]
 *Cardiac E-C coupling — Ca²⁺-induced Ca²⁺ release linking the AP to the contractile machinery.*
 
 ## Appears in

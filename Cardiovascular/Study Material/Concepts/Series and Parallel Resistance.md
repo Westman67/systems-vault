@@ -72,7 +72,7 @@ used interchangeably; conductance rises when a vessel dilates (practice-bank Q23
 **First Aid:** p. **291** — series **R<sub>total</sub> = R₁ + R₂ + R₃**; parallel **1/R<sub>total</sub> = 1/R₁ + 1/R₂ + …**,
 stated exactly.
 
-![[hemo-series-parallel.png]]
+![[hemo-series-parallel.webp]]
 *Series vs. parallel resistances — organs in parallel lower total peripheral resistance.*
 
 ## Appears in

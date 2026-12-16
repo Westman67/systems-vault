@@ -42,7 +42,7 @@ given for [[Aortic Stenosis]], [[Mitral Stenosis]], [[Aortic Regurgitation]] and
 
 **First Aid:** p. 292
 
-![[Cardiac Pressure Curve-Normal.png]]
+![[Cardiac Pressure Curve-Normal.webp]]
 *The normal aligned pressure tracing*
 
 ## Cardio Pictures visual atlas
@@ -50,7 +50,7 @@ given for [[Aortic Stenosis]], [[Mitral Stenosis]], [[Aortic Regurgitation]] and
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Complete Wiggers.png|900]]
+![[Complete Wiggers.webp|900]]
 *Complete Wiggers diagram integrating pressures, volume, ECG, heart sounds, and jugular venous pulse.*
 
 ## Appears in

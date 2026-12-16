@@ -28,7 +28,7 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
-- [[Physiology#P8 — Control of Ventilation|Physiology — P8]]
-- [[Clinical#P8 — Control of Ventilation|Clinical — P8]]
+- [[Pulmonary/Study Material/Topics/Physiology#P8 — Control of Ventilation|Physiology — P8]]
+- [[Pulmonary/Study Material/Topics/Clinical#P8 — Control of Ventilation|Clinical — P8]]
 - [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia]]
 - [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes|Lecture note]]

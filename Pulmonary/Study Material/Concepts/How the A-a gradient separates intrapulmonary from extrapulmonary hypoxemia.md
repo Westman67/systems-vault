@@ -26,6 +26,6 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Diagnostics#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Diagnostics — P7]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Diagnostics — P7]]
 - [[How the alveolar gas equation predicts alveolar oxygen|How the alveolar gas equation predicts alveolar oxygen]]
 - [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes|Lecture note]]

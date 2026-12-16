@@ -39,7 +39,7 @@ cssclasses:
 
 - **The pituitary is called the master gland, and the slide shows the anterior pituitary releasing ACTH, GH, prolactin, gonadotropins (FSH and LH), MSH, and TSH to the adrenal cortex, bone and muscle, breast, ovary and testis, skin, and thyroid, and the posterior pituitary releasing ADH to the kidney and oxytocin to the breast**
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Pituitary Master Gland and Target Organs - Diagram.png|420]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Pituitary Master Gland and Target Organs - Diagram.webp|420]]
 
 *Lecture Slides Photos, E11 · The pituitary master gland with its hormones and target organs, RLS p. 3*
 
@@ -49,19 +49,19 @@ cssclasses:
     - In the slide dopamine inhibits prolactin and somatostatin inhibits GH, and the other hypothalamic hormones stimulate
     - TRH is drawn twice, stimulating both TSH and prolactin
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Hypothalamic-Pituitary Axes - Diagram.png|440]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Hypothalamic-Pituitary Axes - Diagram.webp|440]]
 
 *Lecture Slides Photos, E11 · Hypothalamic hormones, anterior pituitary hormones, target organs, and target organ hormones, RLS p. 4*
 
 - **The hypothalamus and anterior pituitary are linked by portal circulation with two capillary beds, so hypothalamic trophic hormone-secreting cells release into the superior hypophyseal artery and long portal vessels that supply the anterior pituitary, and the inferior hypophyseal artery and short portal vessel supply the posterior pituitary**
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Hypothalamic-Pituitary Anatomy and Portal Circulation - Diagram.png|380]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Hypothalamic-Pituitary Anatomy and Portal Circulation - Diagram.webp|380]]
 
 *Lecture Slides Photos, E11 · Hypothalamus, stalk, portal vessels, and anterior and posterior pituitary, RLS p. 5*
 
 - **Feedback loops run from the hypothalamic releasing factors to the pituitary trophic hormones to the gonads, thyroid, and adrenal, with the target organ hormones feeding back to inhibit the hypothalamus and pituitary**
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Hypothalamic-Pituitary Feedback Loops - Diagram.png|300]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Hypothalamic-Pituitary Feedback Loops - Diagram.webp|300]]
 
 *Lecture Slides Photos, E11 · Releasing factors, trophic hormones, and feedback inhibition, RLS p. 6*
 
@@ -135,15 +135,15 @@ cssclasses:
 
 *Sources RLS p. 13, CS pp. 1–2*
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Pituitary Sagittal Anatomy - Diagram.png|320]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Pituitary Sagittal Anatomy - Diagram.webp|320]]
 
 *Lecture Slides Photos, E11 · Sagittal view with the optic chiasm, hypothalamus, infundibulum, sella turcica, and anterior and posterior pituitary, RLS p. 14*
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Normal Pituitary Coronal MRI - MRI.png|420]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Normal Pituitary Coronal MRI - MRI.webp|420]]
 
 *Lecture Slides Photos, E11 · Normal coronal MRI with the pituitary stalk, cavernous sinus, and sphenoidal sinus, RLS p. 15*
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Large Sellar Mass Gadolinium MRI - MRI.png|380]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Large Sellar Mass Gadolinium MRI - MRI.webp|380]]
 
 *Lecture Slides Photos, E11 · Large gonadotroph adenoma on gadolinium MRI, with the optic chiasm elevated by the mass, RLS p. 16*
 
@@ -153,11 +153,11 @@ cssclasses:
     - Optic tract, complete optic radiation, and complete visual cortex lesions give contralateral homonymous hemianopsia, with macular sparing when the posterior cerebral artery is occluded
     - The figure pairs contralateral superior quadrantanopia with the lower (temporal) radiation or lower bank of the calcarine fissure, and contralateral inferior quadrantanopia with the upper radiation or upper bank
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Peripheral Vision Loss with Optic Chiasm Compression - Diagram.png|360]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Peripheral Vision Loss with Optic Chiasm Compression - Diagram.webp|360]]
 
 *Lecture Slides Photos, E11 · Normal peripheral vision above and loss of peripheral vision with optic chiasm compression below, RLS p. 17*
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Visual Field Defects - Diagram.png|440]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Visual Field Defects - Diagram.webp|440]]
 
 *Lecture Slides Photos, E11 · Visual field defects at each site of the visual pathway, RLS p. 17*
 
@@ -171,7 +171,7 @@ cssclasses:
 | **Cysts** | Rathke cleft, arachnoid, dermoid |
 | **Other** | Pituitary abscess, lymphocytic hypophysitis, carotid arteriovenous fistula |
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Causes of Sellar Masses - Diagram.png|300]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Causes of Sellar Masses - Diagram.webp|300]]
 
 *Lecture Slides Photos, E11 · Causes of sellar masses, UpToDate table, RLS p. 18*
 
@@ -186,7 +186,7 @@ cssclasses:
     - Hormonal hypersecretion causes its own symptoms, and compression of the pituitary stalk causes hyperprolactinemia
 - **The take-home message is that a nonfunctioning adenoma compressing the optic chiasm causes bitemporal hemianopsia and is treated by transsphenoidal resection**
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Transsphenoidal Resection of a Pituitary Adenoma - Diagram.png|320]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Transsphenoidal Resection of a Pituitary Adenoma - Diagram.webp|320]]
 
 *Lecture Slides Photos, E11 · Transsphenoidal approach through the nose to the sella, RLS p. 21*
 
@@ -224,7 +224,7 @@ cssclasses:
     - Suprasellar and infundibular lesions interrupt the dopamine delivery through the stalk
     - **A prolactinoma and some growth hormone-secreting adenomas make prolactin directly, estrogen raises it, and renal insufficiency or failure lowers its clearance**
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Hyperprolactinemia Mechanisms by Level - Diagram.png|340]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Hyperprolactinemia Mechanisms by Level - Diagram.webp|340]]
 
 *Lecture Slides Photos, E11 · Causes of hyperprolactinemia by level from TRH, dopamine, stalk, adenoma, estrogen, and renal clearance, RLS p. 25*
 
@@ -242,7 +242,7 @@ cssclasses:
     - Verapamil may inhibit calcium influx in tuberoinfundibular dopaminergic neurons, methyldopa reduces conversion of L-dopa to dopamine and suppresses dopamine synthesis, and most other antihypertensives including other calcium channel blockers do not raise prolactin
     - The opioid effect is potentially indirect through mu receptor activation
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Medications That Cause Hyperprolactinemia - Diagram.png|420]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Medications That Cause Hyperprolactinemia - Diagram.webp|420]]
 
 *Lecture Slides Photos, E11 · Medications that cause hyperprolactinemia with frequency of elevation and mechanism, RLS p. 26*
 
@@ -250,14 +250,14 @@ cssclasses:
     - The figure compares lactotroph macroadenoma, lactotroph microadenoma, other pituitary and hypothalamic disease, pregnancy, stress, and drugs on a log scale to 10,000 ng/mL
     - Read approximately from the graph, macroadenoma runs from about 200 ng/mL to above 10,000, microadenoma, other pituitary or hypothalamic disease, and drugs run about 20 to 200, pregnancy about 40 to 600, and stress stays below about 40
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram.png|340]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram.webp|340]]
 
 *Lecture Slides Photos, E11 · Ranges of serum prolactin concentration in several causes of hyperprolactinemia, RLS p. 27*
 
 - **The treatment of a prolactin-secreting adenoma is medical with a dopamine agonist and not surgical**
     - The slide shows a 37-year-old man with headaches, an enormous sellar mass, and prolactin 7248 ng/mL whose prolactin fell to 745 ng/mL after 2 months of cabergoline with marked shrinkage, and to 9.2 ng/mL after 12 months with further shrinkage
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png|420]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.webp|420]]
 
 *Lecture Slides Photos, E11 · Shrinkage of a lactotroph macroadenoma on cabergoline at baseline, 2 months, and 12 months, RLS p. 28*
 
@@ -272,7 +272,7 @@ cssclasses:
 
 - **The physical features of acromegaly are jaw enlargement (macrognathia) and projection (prognathism), coarsened facial features with an enlarged nose and frontal bones, tooth separation, mandibular overgrowth and malocclusion, an enlarged tongue (macroglossia), a deepened voice with enlarged pharyngeal and laryngeal soft tissues, acral enlargement and swelling of the hands and feet, and thickened skin with skin tags**
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Facial Features of Acromegaly - Clinical Photo.png|400]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Facial Features of Acromegaly - Clinical Photo.webp|400]]
 
 *Lecture Slides Photos, E11 · Widened nose, prominent cheekbones, forehead bulging, thick lips, and prognathism in acromegaly, RLS p. 31*
 
@@ -281,7 +281,7 @@ cssclasses:
     - Excessive sweating 48%, arthralgias 46%, headache 40%, and hypogonadal symptoms 38%
     - Visual deficit 26%, fatigue 26%, weight gain 18%, and galactorrhea 9%
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Presenting Clinical Features of Acromegaly - Diagram.png|300]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Presenting Clinical Features of Acromegaly - Diagram.webp|300]]
 
 *Lecture Slides Photos, E11 · Presenting clinical features of acromegaly in percent, RLS p. 32*
 

@@ -36,7 +36,7 @@ Depends on the [[Cerebral Circulation]] (CPP = MABP − ICP) and the [[Chemorece
 > [!note] Off Dr. Sun's CV exam
 > Detailed mechanism flagged in the notes as **not required** for the CV exams.
 
-![[bp-vasovagal-cushing.png]]
+![[bp-vasovagal-cushing.webp]]
 *The Cushing reflex/triad (↑BP, bradycardia, irregular breathing) with rising ICP.*
 
 ## Appears in

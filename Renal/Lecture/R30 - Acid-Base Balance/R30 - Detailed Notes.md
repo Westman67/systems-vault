@@ -41,7 +41,7 @@ cssclasses:
 - The kidney reclaims the much larger filtered bicarbonate load shown as **140 L/day × 24 mEq/L = 3,360 mEq/day**, then regenerates the roughly 1 mmol/kg/day consumed by fixed acid
 - Reclamation prevents loss of existing base · generation of **new** base requires net acid excretion. (RLS pp. 5–6 · annotated slides pp. 10–11 · transcript pp. 2–3)
 
-![[Renal/Other/Media/R30/R30 RLS p03.png|680]]
+![[Renal/Other/Media/R30/R30 RLS p03.webp|680]]
 
 ## From filtered bicarbonate to new bicarbonate
 
@@ -51,18 +51,18 @@ cssclasses:
 - H⁺ cycles to the lumen and HCO₃⁻ leaves basolaterally with sodium
 - Because the secreted H⁺ neutralized **filtered** bicarbonate, this is reclamation, not a net acid-excretion event. (RLS pp. 7–8 · annotated slides pp. 12–13 · transcript pp. 3–4)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.webp|600]]
 
 *Lecture Slides Photos, R30 · Proximal bicarbonate reclamation schematic*
 
-![[Renal/Other/Media/R30/R30 RLS p12.png|680]]
+![[Renal/Other/Media/R30/R30 RLS p12.webp|680]]
 
 - In distal α-intercalated cells, H⁺-ATPase and H⁺/K⁺-ATPase secrete H⁺ while basolateral Cl⁻/HCO₃⁻ exchange returns newly formed bicarbonate to blood
 - Unbuffered, “naked” H⁺ elimination is constrained by the urine's minimum pH, illustrated near **4.2**, and contributes **<15 mmol/day**
 - Binding secreted H⁺ to filtered phosphate produces **titratable acid**, roughly **20–30 mmol/day**, limited by phosphate delivery
 - HPO₄²⁻ takes H⁺ to become H₂PO₄⁻ in urine · the paired intracellular bicarbonate returns to blood. (RLS pp. 9–17 · annotated slides pp. 14–21 · transcript pp. 3–5)
 
-![[Renal/Other/Media/R30/R30 RLS p20.png|680]]
+![[Renal/Other/Media/R30/R30 RLS p20.webp|680]]
 
 - The most adjustable route is **NH₄⁺**
 - Proximal-tubule glutamine metabolism via glutaminase yields ammonium and new bicarbonate · the teaching diagram shows **two NH₄⁺ and two HCO₃⁻ per glutamine** through glutamate/α-ketoglutarate intermediates
@@ -71,11 +71,11 @@ cssclasses:
 - Hyperkalemia impairs glutaminase/ammonia production · aldosterone and acidosis stimulate it
 - This is why hyperkalemia can cause acidemia despite acidic urine. (RLS pp. 18–22 · annotated slides pp. 23–27 · transcript pp. 5–7)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 50.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 50.webp|600]]
 
 *Lecture Slides Photos, R30 · Proximal ammonium generation from glutamine*
 
-![[Renal/Other/Media/R30/R30 RLS p18.png|680]]
+![[Renal/Other/Media/R30/R30 RLS p18.webp|680]]
 
 - The slide's **net acid excretion** equation is **titratable acid + urinary NH₄⁺ − urinary HCO₃⁻**
 - The small free-H⁺ term is conventionally omitted
@@ -83,7 +83,7 @@ cssclasses:
 - Principal-cell ENaC-mediated Na⁺ uptake leaves a negative tubular lumen that favors distal K⁺ and H⁺ secretion · aldosterone promotes these processes
 - The lecturer's diagram labels “Principle Cell,” but the physiologic cell is the principal cell. (RLS pp. 23–27 · annotated slides pp. 28–32 · transcript pp. 7–9)
 
-![[Renal/Other/Media/R30/R30 RLS p22.png|680]]
+![[Renal/Other/Media/R30/R30 RLS p22.webp|680]]
 
 ## Interpret an acid–base panel in sequence
 
@@ -118,7 +118,7 @@ cssclasses:
 - An appropriately increased NH₄Cl excretion drives urinary Cl⁻ high and UAG negative, favoring extrarenal bicarbonate loss
 - A strongly positive gap with low Cl⁻ suggests low NH₄⁺ excretion and renal acidification failure · it is an imperfect indirect test, not a direct NH₄⁺ assay. (RLS pp. 36, 42 · annotated slides pp. 41, 47 · transcript pp. 12–14)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 51.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 51.webp|600]]
 
 *Lecture Slides Photos, R30 · Course categories of renal tubular acidosis*
 
@@ -128,12 +128,12 @@ cssclasses:
 | Type 1, distal | α-intercalated-cell pump defect or lumen-negative-voltage defect<br>classic pump failure often low K⁺, voltage variant may raise K⁺ | Cannot acidify urine appropriately despite systemic acidosis<br>RLS states persistently **>6.0**, workshop/annotated table **≥5.5**. UAG positive and NH₄⁺ reduced. ENaC blockade, poor distal Na⁺ delivery and toxins appear in voltage discussion | RLS pp. 39–40, 43<br>pre-lecture pp. 8–10<br>annotated slides pp. 44–49 |
 | Type 4 | Hyperkalemia with deficient renin/aldosterone effect<br>hyperK suppresses glutaminase/NH₃ | NH₄⁺ excretion falls, UAG positive<br>urine may still be **<5.5** because free H⁺ without NH₃ buffer can lower pH. Type 4 is not defined by alkaline urine | RLS pp. 41–43<br>pre-lecture pp. 10–11<br>annotated slides pp. 46–49 |
 
-![[Renal/Other/Media/R30/R30 RLS p43.png|680]]
+![[Renal/Other/Media/R30/R30 RLS p43.webp|680]]
 
 - The slide discusses ENaC blockade by **amiloride** in the voltage-mediated setting · this is an example of a drug disrupting distal electrogenic sodium uptake, not synonymous with all classic distal pump defects
 - Hyporeninemic hypoaldosteronism, often in diabetes in this lecture, is the typical type-4 context. (RLS pp. 40–43 · annotated slides pp. 45–49 · transcript pp. 13–15)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 23.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 23.webp|600]]
 
 *Lecture Slides Photos, R30 · Distal acid-secretion pump and voltage-defect schematic*
 
@@ -148,7 +148,7 @@ cssclasses:
 - Normally gastric HCl secretion is offset downstream by pancreatic HCO₃⁻ secretion
 - Vomiting removes H⁺ and interrupts that balance, retaining bicarbonate · early bicarbonaturia can drag Na⁺ into urine even while urinary Cl⁻ is low, and later volume depletion increases proximal HCO₃⁻ reabsorption. (RLS pp. 47–49 · annotated slides pp. 53–55 · transcript pp. 16–18)
 
-![[Renal/Other/Media/R30/R30 RLS p47.png|680]]
+![[Renal/Other/Media/R30/R30 RLS p47.webp|680]]
 
 ## Conditions Mentioned
 

@@ -238,27 +238,27 @@ flowchart TD
 
 *Sources R10 RLS pp. 5–35 and transcript pp. 1–7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Candida Shish Kebab Pap Smear - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Candida Shish Kebab Pap Smear - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Shish kebab pattern on Pap smear, RLS p. 13*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Clue Cells Wet Prep - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Clue Cells Wet Prep - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Clue cells and cells that are not clue cells on wet prep, RLS p. 21*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Trichomonas Pap Smear with Arrows - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Trichomonas Pap Smear with Arrows - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Ghost-like Trichomonas marked by an arrow, RLS p. 28*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/HSV Multinucleated Cell Molding - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/HSV Multinucleated Cell Molding - Histology.webp|380]]
 
 *Lecture Slides Photos, R10 · Multinucleation, molding, and margination, RLS p. 35*
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Trichomonas Strawberry Cervix - Clinical Photo.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Trichomonas Strawberry Cervix - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, RX · Trichomonas infection with a strawberry cervix, Stanford Medicine 25 pelvic exam page capture*
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Yeast Vulvovaginitis - Clinical Photo.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Yeast Vulvovaginitis - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, RX · Yeast vulvovaginitis, Stanford Medicine 25 pelvic exam page capture*
 
@@ -277,7 +277,7 @@ flowchart TD
 | **Bacterial vaginosis** | Uncertain | Medical follow-up |
 | ***Candida albicans*** | Unlikely | Medical follow-up |
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Cervix - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 2 Cervix - Gross.webp|420]]
 
 *Lecture Slides Photos, R29 · Strawberry cervix in a 9-year-old, Case packet p. 3*
 
@@ -307,15 +307,15 @@ flowchart TD
 
 *Sources R10 RLS pp. 45–48 and transcript pp. 8–9*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Vulvar Lichen Sclerosus - Clinical Photo.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Vulvar Lichen Sclerosus - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, R10 · Vulvar lichen sclerosus, RLS p. 42*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Squamous Hyperplasia - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Squamous Hyperplasia - Histology.webp|460]]
 
 *Lecture Slides Photos, R10 · Squamous hyperplasia, RLS p. 43*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Condyloma Koilocytes - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Condyloma Koilocytes - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Koilocytic atypia with perinuclear halos, RLS p. 47*
 
@@ -354,7 +354,7 @@ flowchart TD
 | **Invasive tumor** | Basaloid or warty squamous cell carcinoma | Keratinizing squamous cell carcinoma |
 | **Behavior** | Like CIN in the cervix | More aggressive with a worse prognosis |
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.webp|620]]
 
 *Lecture Slides Photos, R28 · HPV-associated and HPV-independent vulvar progression, RLS p. 19*
 
@@ -371,7 +371,7 @@ flowchart TD
 - Perianal Paget disease means look for anorectal cancer, and mammary Paget disease usually has underlying breast carcinoma in over 90 percent
 - R28 calls topical imiquimod an alternative and not first line
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Lymphatic Drainage - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Lymphatic Drainage - Diagram.webp|420]]
 
 *Lecture Slides Photos, R28 · Vulvar lymphatic drainage, RLS p. 18*
 
@@ -383,7 +383,7 @@ flowchart TD
 - **Clear cell carcinoma is a rare tumor usually from in utero exposure to DES, and the lecturer says it appears in questions**
 - Secondary carcinoma is more common than primary, so a vaginal squamous carcinoma sends you looking for a primary elsewhere
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Vaginal Intraepithelial Neoplasia p16 Immunostain - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Vaginal Intraepithelial Neoplasia p16 Immunostain - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · p16 block positivity in VAIN, RLS p. 61*
 

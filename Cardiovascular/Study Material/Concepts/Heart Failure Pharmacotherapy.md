@@ -28,9 +28,9 @@ provide selected **inotropic support**.
 | Rate/rhythm | Beta blockers, [[Ivabradine]], low-dose [[Digoxin]], selected antiarrhythmics | Increase filling time and control tachyarrhythmia |
 | Contractility | [[Digoxin]], [[Positive Inotropes in Heart Failure]] | Selected symptom relief or short-term rescue; not routine disease modification |
 
-![[c22-chronic-systolic-hf-treatment.png]]
+![[c22-chronic-systolic-hf-treatment.webp]]
 
-![[Pharmacotherapy for chronic heart failure with reduced ejection fraction.png]]
+![[Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp]]
 *The same regimen restated as an initial-therapy/step-2/step-3/supplementary ladder, with each drug's mortality/hospitalization/symptom benefit called out individually.*
 *The C22 chronic systolic-HF combination organized by volume, remodeling, vascular load, and rhythm.*
 
@@ -39,13 +39,13 @@ provide selected **inotropic support**.
 The four-pillar regimen above is the *what*; this session adds the *when/next* — a staged pathway
 from diagnosis through device therapy to advanced/end-stage options.
 
-![[c27-hfref-additional-therapies.png]]
+![[c27-hfref-additional-therapies.webp]]
 *Additional HFrEF therapies once GDMT is optimized: ivabradine (NYHA II–III, sinus rhythm, HR ≥ 70
 on a maximally-tolerated beta blocker), vericiguat (NYHA II–IV, EF < 45%, a recent HF
 hospitalization or IV diuretics, elevated natriuretic peptides), digoxin, PUFA, and potassium
 binders — each matched to the patient scenario that triggers it.*
 
-![[c27-gdmt-staged-algorithm.png]]
+![[c27-gdmt-staged-algorithm.webp]]
 *The full staged pathway: Step 1 establishes the HFrEF diagnosis and starts GDMT (ARNi/ACEi/ARB,
 beta blocker, MRA, SGLT2i); Step 2 titrates to target; Step 3 checks for patient scenarios adding
 hydralazine-nitrates, an ICD, or CRT-D; Step 4 implements that therapy; Step 5 reassesses; Step 6
@@ -60,16 +60,16 @@ C27-1 - Clinical Cardiology - Cardiology Case Discussion 1 for the worked Stage-
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Pharmacotherapy for chronic heart failure with reduced ejection fraction.png|900]]
+![[Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp|900]]
 *Pharmacotherapy for chronic heart failure with reduced ejection.*
 
-![[Heart Failure Treatment Pathway.png|900]]
+![[Heart Failure Treatment Pathway.webp|900]]
 *Treatment pathway distinguishing acute therapy from chronic systolic and diastolic heart-failure management.*
 
-![[Additional pharmacotherapy for HErEF.png|900]]
+![[Additional pharmacotherapy for HErEF.webp|900]]
 *Course-aligned supplemental visual — Additional pharmacotherapy for HErEF.*
 
-![[Initial pharmacotherapy for HErEF.png|900]]
+![[Initial pharmacotherapy for HErEF.webp|900]]
 *Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
 ![[Mechanism of action- drugs used in heart failure .jpg|900]]

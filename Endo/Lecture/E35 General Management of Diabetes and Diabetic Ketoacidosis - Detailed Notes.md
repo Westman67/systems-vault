@@ -82,7 +82,7 @@ flowchart TD
 - **Inadequate insulin and acute illness are the major precipitants**
 - Nausea and vomiting are given as the most common presenting symptoms
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Versus Counter-Regulatory Hormones - Diagram.png|520]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Versus Counter-Regulatory Hormones - Diagram.webp|520]]
 *Lecture Slides Photos, E35 · Insulin outweighed by glucagon, growth hormone, cortisol, and epinephrine · RLS p. 4*
 
 *Sources Filled pp. 1, 3, RLS pp. 3–4*
@@ -186,7 +186,7 @@ flowchart TD
     - DKA triggers
 - **Prevention matters because high glucose damages vessels silently and damaged tissue does not recover**
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Hypoglycemia Rescue Supplies and Medical ID - Diagram.png|600]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Hypoglycemia Rescue Supplies and Medical ID - Diagram.webp|600]]
 *Lecture Slides Photos, E35 · Oral glucose sources, medical ID, continuous monitor, and glucagon products · RLS p. 6*
 
 *Sources Filled pp. 2–3, RLS p. 6*
@@ -243,7 +243,7 @@ flowchart TD
 - The figure adds that action depends on insulin type, crystal size, zinc, protamine, and buffer, and that products are standardized to 100 U/mL with some higher concentrations
     - Its curves reflect an average dose of 0.2–0.3 U/kg, and regular and NPH last much longer at higher doses
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Preparation Time-Action Curves - Diagram.png|560]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Preparation Time-Action Curves - Diagram.webp|560]]
 *Lecture Slides Photos, E35 · Time-action curves of rapid, regular, NPH, detemir, degludec, and glargine insulin · RLS p. 9*
 
 *Sources Filled p. 4, RLS p. 9*
@@ -282,7 +282,7 @@ $$
 - Exercise raises insulin-independent GLUT4 uptake and may lower insulin need
 - Illness or omitted insulin raises glucose and can bring on DKA
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Physiologic 24-Hour Insulin and Glucose Profile - Diagram.png|560]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Physiologic 24-Hour Insulin and Glucose Profile - Diagram.webp|560]]
 *Lecture Slides Photos, E35 · Basal and mealtime insulin and glucose over 24 hours, Joslin Diabetes Center · RLS p. 11*
 
 *Sources Filled pp. 5–6, RLS pp. 11–12*
@@ -325,7 +325,7 @@ $$
     - Normal is given as 4.0–5.6%
     - Checking it weekly tells nothing new
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/ADA Glycemic Goals for Nonpregnant Adults - Diagram.png|560]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/ADA Glycemic Goals for Nonpregnant Adults - Diagram.webp|560]]
 *Lecture Slides Photos, E35 · ADA Table 6.3 glycemic goals · RLS p. 13*
 
 *Sources Filled p. 6, RLS p. 13*
@@ -382,7 +382,7 @@ $$
 - **Type 2 is insidious, so silent infarction, nephropathy, retinopathy, or neuropathy may already be present**
 - Check eGFR for kidney function and drug dosing, a baseline EKG, and liver tests for fatty liver and drug handling
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Albuminuria Classification Table - Diagram.png|560]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Albuminuria Classification Table - Diagram.webp|560]]
 *Lecture Slides Photos, E35 · Albuminuria categories by 24-hour excretion and spot ratio · RLS p. 15*
 
 *Sources Filled p. 7, RLS p. 15*
@@ -431,7 +431,7 @@ flowchart TD
 - **Symptoms of metformin lactic acidosis** are muscle pain or weakness, cold or numb limbs, trouble breathing, dizziness or marked fatigue, stomach pain with nausea and vomiting, and a slow or uneven heartbeat
 - The figure also shows how eGFR falls with age, with 24.6% of adults 70 or older between 30 and 59
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.png|620]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.webp|620]]
 *Lecture Slides Photos, E35 · Metformin dosing by eGFR, lactic acidosis symptoms, and drug use by kidney stage · RLS p. 16*
 
 *Sources Filled p. 8, RLS p. 16*

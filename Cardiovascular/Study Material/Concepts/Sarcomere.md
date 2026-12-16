@@ -30,7 +30,7 @@ overlap), and optimal in between.
 Vascular smooth muscle has **no sarcomeres** — its thin filaments anchor to [[Dense Bodies]] instead.
 See [[Smooth Muscle Contractile Apparatus]].
 
-![[muscle-sarcomere.png]]
+![[muscle-sarcomere.webp]]
 *The sarcomere — thick (myosin) and thin (actin) filament overlap between Z-lines.*
 
 ## Appears in

@@ -107,7 +107,7 @@ cssclasses:
 - The RLS contrasts congenital lesions and reflux taught here with tumors and stones reserved for Part 2
 - Its tumor list specifically names urothelial carcinoma, benign prostatic hyperplasia/prostate carcinoma, and cervical carcinoma as possible obstructing lesions · this lecture does not teach their separate imaging features (RLS pp. 34–35 · transcript p. 11)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 104.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 104.webp|600]]
 
 *Lecture Slides Photos, R25 · Voiding cystourethrogram with high-grade vesicoureteral reflux and a trabeculated bladder*
 
@@ -122,7 +122,7 @@ cssclasses:
 - The lecture's visual challenge compares the central, communicating dilation of UPJ obstruction with peripheral, separate-appearing cysts of MCDK · neither should be identified from “multiple dark circles” alone
 - A severe obstructed upper-pole unit in duplication was assessed by nuclear function and treated with heminephrectomy in the example (RLS pp. 37, 40 · transcript pp. 12–13)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 103.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 103.webp|600]]
 
 *Lecture Slides Photos, R25 · Voiding cystourethrogram of posterior urethral valves*
 

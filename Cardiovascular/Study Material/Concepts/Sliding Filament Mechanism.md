@@ -29,7 +29,7 @@ The same actin–myosin sliding and ATP-consuming power strokes operate in **vas
 even though it has no sarcomeres and switches the interaction on by a different route
 ([[Myosin Light Chain Kinase|MLCK]] rather than [[Troponin Complex|troponin]]).
 
-![[muscle-sarcomere.png]]
+![[muscle-sarcomere.webp]]
 *The sarcomere — filaments slide past each other, lengths unchanged.*
 
 ## Appears in

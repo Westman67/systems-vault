@@ -66,7 +66,7 @@ flowchart LR
 - **Macula densa cells do not themselves secrete renin**
 - Afferent NO and prostaglandins counter AngII's local constrictor effect, leaving the efferent side relatively responsive
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.png|640]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.webp|640]]
 
 *Lecture Slides Photos, R5 · Juxtaglomerular apparatus cells and their anatomic positions*
 

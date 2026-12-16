@@ -73,7 +73,7 @@ lung volume** for respiration, resulting in **dyspnea**."*
 **First Aid:** p. **301** (*capillary fluid exchange, edema*); p. **316** (*heart failure* — left-sided
 features: pulmonary congestion, orthopnoea, paroxysmal nocturnal dyspnoea).
 
-![[lymph-edema-types.png]]
+![[lymph-edema-types.webp]]
 *The CHF pathway to pulmonary edema — ↓LV function → ↑LAP → ↑pulmonary capillary pressure → filtration.*
 
 ## Appears in

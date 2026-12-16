@@ -124,19 +124,19 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Leydig and Sertoli cell roles*
 
-![[Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Leydig cells mnemonic (Leydigs Love Testosterone)*
 
-![[Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Sertoli cell S-rule mnemonic*
 
-![[Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Sertoli cells and blood-testis barrier mnemonic*
 
@@ -239,11 +239,11 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Default sex in sexual development*
 
-![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.webp|620]]
 
 *3rd Party, R5 · Table · Differences of sex development*
 
@@ -251,7 +251,7 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 *3rd Party, R5 · Diagram · Androgen insensitivity syndrome*
 
-![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.webp|600]]
 
 *3rd Party, R5 · Table · Development of external genitalia*
 
@@ -503,7 +503,7 @@ Falling estrogen acts on the hypothalamus, genital tract, bone, and CNS, and it 
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
-![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.webp|620]]
 
 *3rd Party, R4 · Table · Underlying physiology of menopause symptoms*
 
@@ -732,7 +732,7 @@ Falling estrogen acts on the hypothalamus, genital tract, bone, and CNS, and it 
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Unconjugated estriol in prenatal screening*
 
@@ -1066,15 +1066,15 @@ R17 adds that p57 is lost in complete mole and retained in partial mole, that a 
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.webp|620]]
 
 *3rd Party, R5 · Diagram · Milk production*
 
-![[Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Breast milk passive immunity*
 
-![[Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Acidophil hormones (PiG on Acid)*
 
@@ -1110,23 +1110,23 @@ R17 adds that p57 is lost in complete mole and retained in partial mole, that a 
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.webp|620]]
 
 *3rd Party, R7 · Table · Postnatal adaptation of fetal circulation*
 
-![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.webp|520]]
 
 *3rd Party, R7 · Diagram · Fetal circulatory shunts*
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Ductus arteriosus mnemonic*
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Ductus arteriosus patency and prostaglandins (FEEtal)*
 
-![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Right vs left heart pressure in fetal circulation*
 
@@ -1157,7 +1157,7 @@ R17 adds that p57 is lost in complete mole and retained in partial mole, that a 
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R7/Types of neonatal jaundice.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Types of neonatal jaundice.webp|620]]
 
 *3rd Party, R7 · Table · Types of neonatal jaundice*
 
@@ -1189,7 +1189,7 @@ R17 adds that p57 is lost in complete mole and retained in partial mole, that a 
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Newborn protection against cooling*
 

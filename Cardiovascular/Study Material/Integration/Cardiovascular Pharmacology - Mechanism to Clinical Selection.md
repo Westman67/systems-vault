@@ -55,7 +55,7 @@ one hemodynamic state and hazardous in another because it changes more than one 
 | **Platelet activity** | Aspirin, P2Y12, GPIIb/IIIa inhibitors | N/A | Platelet-rich arterial biology is not identical to venous coagulation biology |
 | **Coagulation/fibrin** | Warfarin, direct thrombin/Xa inhibitors, heparin-class agents | Antifibrinolytics preserve fibrin when excessive lysis drives bleeding | Anticoagulation prevents propagation; thrombolysis removes existing fibrin |
 
-![[Pharmacotherapy for chronic heart failure with reduced ejection fraction.png|900]]
+![[Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp|900]]
 *Supplemental Cardio Pictures map of chronic HFrEF pharmacotherapy.*
 
 ## Toxicity clusters predict monitoring
@@ -70,7 +70,7 @@ one hemodynamic state and hazardous in another because it changes more than one 
 | **QRS/QT/PR change** | Antiarrhythmic classes and nodal agents | Which tissue/current is targeted and which ECG interval reports the effect |
 | **Increased oxygen demand** | Adrenergic agonists and positive inotropes | Is the immediate perfusion benefit worth ischemia/arrhythmia risk? |
 
-![[ECG effects of antiarrhythmic drugs.png|900]]
+![[ECG effects of antiarrhythmic drugs.webp|900]]
 *Supplemental Cardio Pictures table connecting antiarrhythmic mechanisms to ECG monitoring.*
 
 ## Drug-family decision frameworks
@@ -81,7 +81,7 @@ Use [[RAAS Blockade - Integrated Drug Comparison]] to separate ACE inhibition, A
 mineralocorticoid-receptor blockade and direct renin inhibition. All can converge on hyperkalemia,
 but cough/angioedema, renin activity and endocrine adverse effects remain class-specific.
 
-![[Renin-angiotensin-aldosterone system & antihypertensives.png|900]]
+![[Renin-angiotensin-aldosterone system & antihypertensives.webp|900]]
 *Supplemental Cardio Pictures pathway map for target location within RAAS.*
 
 ### Antithrombotic therapy
@@ -90,7 +90,7 @@ Use [[Antithrombotic Therapy - Clot Biology to Drug Target and Reversal]] to mov
 target, monitoring and reversal. The core separation is **platelet inhibition vs anticoagulation vs
 fibrinolysis**.
 
-![[Anticoagulants mechanisms of action.png|900]]
+![[Anticoagulants mechanisms of action.webp|900]]
 *Supplemental Cardio Pictures map of anticoagulant target locations.*
 
 ### Rhythm pharmacology
@@ -99,16 +99,16 @@ Use [[Arrhythmia - Tracing to Drug and Device]] to decide stability and rhythm m
 choosing a drug. Medication can modify conduction or refractoriness; it cannot replace the distinct
 questions answered by cardioversion, ablation, pacing, ICD or CRT.
 
-![[Antiarrhythmic drug Vaughan Williams classification.png|900]]
+![[Antiarrhythmic drug Vaughan Williams classification.webp|900]]
 *Supplemental Cardio Pictures Vaughan Williams overview.*
 
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[EKG effects of antiarrhythmic drugs.png|900]]
+![[EKG effects of antiarrhythmic drugs.webp|900]]
 *Supplemental Cardio Picture — EKG effects of antiarrhythmic drugs.*
 
-![[Effects and indications of lipid-lowering treatments.png|900]]
+![[Effects and indications of lipid-lowering treatments.webp|900]]
 *Supplemental Cardio Picture — Effects and indications of lipid-lowering treatments.*
 
 ## Endpoint discipline
@@ -137,31 +137,31 @@ questions answered by cardioversion, ablation, pacing, ICD or CRT.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Cardiovascular agents and molecular targets.png|900]]
+![[Cardiovascular agents and molecular targets.webp|900]]
 *Cardiovascular molecular targets across vascular smooth muscle and endothelium.*
 
-![[Heart Failure Treatment Pathway.png|900]]
+![[Heart Failure Treatment Pathway.webp|900]]
 *Heart-failure therapy organized by clinical state.*
 
-![[Lipid-lowering agents.png|900]]
+![[Lipid-lowering agents.webp|900]]
 *Lipid-lowering class comparison.*
 
-![[Antiarrhythmics—potassium channel blockers (class III).png|900]]
+![[Antiarrhythmics—potassium channel blockers (class III).webp|900]]
 *Class III antiarrhythmic mechanism and toxicity summary.*
 
-![[Additional pharmacotherapy for HErEF.png|900]]
+![[Additional pharmacotherapy for HErEF.webp|900]]
 *Course-aligned supplemental visual — Additional pharmacotherapy for HErEF.*
 
-![[Inoconstrictor drugs.png|900]]
+![[Inoconstrictor drugs.webp|900]]
 *Supplemental reference — Inoconstrictor drugs.*
 
-![[Inodilator drugs.png|900]]
+![[Inodilator drugs.webp|900]]
 *Supplemental reference — Inodilator drugs.*
 
-![[Physiologic effects of Beta blockers and Nitrates.png|900]]
+![[Physiologic effects of Beta blockers and Nitrates.webp|900]]
 *Course-aligned supplemental visual — Physiologic effects of Beta blockers and Nitrates.*
 
-![[Pure vasoconstrictor drugs.png|900]]
+![[Pure vasoconstrictor drugs.webp|900]]
 *Supplemental reference — Pure vasoconstrictor drugs.*
 
 ## Retrieval prompts

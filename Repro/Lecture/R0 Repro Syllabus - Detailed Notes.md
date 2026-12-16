@@ -69,7 +69,7 @@ cssclasses:
     - Independent study covers GU, Gyn, and Breast anatomy and embryology review
     - Live in Cooke on Oct 30 are Reproductive Histology, Gyn Pathology 1, and GU/Gyn Anatomy and Physiology through Imaging
 
-![[Repro/Other/Media/Lecture Slides Photos/R0/Week 1 Schedule - Table.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R0/Week 1 Schedule - Table.webp|700]]
 
 *Lecture Slides Photos, R0 · Week 1 schedule, RLS p. 6*
 
@@ -80,7 +80,7 @@ cssclasses:
     - Nov 5 has the graded physiology quiz, then clinical lectures on primary and secondary amenorrhea and on hypertension in pregnancy, and Sex Hormones pharmacology 1 and 2
     - Nov 6 has Clinical GU 1 and 2, Pharmacology Therapy for GU disorders, and the Mystery Illness introduction video
 
-![[Repro/Other/Media/Lecture Slides Photos/R0/Week 2 Schedule - Table.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R0/Week 2 Schedule - Table.webp|700]]
 
 *Lecture Slides Photos, R0 · Week 2 schedule, RLS p. 7*
 
@@ -91,7 +91,7 @@ cssclasses:
     - Nov 12 has the ungraded NBME assessment, the optional GU/Gyn gross specimen review, and radiology on GU/Gyn pathology through imaging
     - Nov 13 has the mandatory OB/Gynecology clinical cases session
 
-![[Repro/Other/Media/Lecture Slides Photos/R0/Week 3 Schedule - Table.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R0/Week 3 Schedule - Table.webp|700]]
 
 *Lecture Slides Photos, R0 · Week 3 schedule with the Mystery Illness and gross specimen review arrows, RLS p. 8*
 
@@ -110,7 +110,7 @@ cssclasses:
     - Later learning is framed around pathology and pathophysiology, presentation, assessment, and treatment
     - The actual session schedule and session-level objectives are in LEO rather than the syllabus PDF
 
-![[Repro/Other/Media/Lecture Slides Photos/R0/Week 4 Schedule - Table.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R0/Week 4 Schedule - Table.webp|700]]
 
 *Lecture Slides Photos, R0 · Week 4 schedule, RLS p. 10*
 
@@ -144,7 +144,7 @@ cssclasses:
 - The syllabus requires a **minimum of 65% on the cumulative final exam**
     - A pass in the Reproductive Medical Knowledge domain is also required to pass the RRE course
 
-![[Repro/Other/Media/Lecture Slides Photos/R0/Course Grade Determination - Table.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R0/Course Grade Determination - Table.webp|620]]
 
 *Lecture Slides Photos, R0 · Determination of the final numerical course grade, RLS p. 12*
 

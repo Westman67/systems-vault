@@ -40,7 +40,7 @@ cssclasses:
     - A symptom such as shortness of breath or belly pain needs a wide differential of at least 10 possibilities
     - The history of present illness narrows it to about 5, the exam to 3 or 4, and tests then separate the top few, as a detective would
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/HPO Axis and Reproductive Tract Levels - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/HPO Axis and Reproductive Tract Levels - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Levels of the HPO axis and reproductive tract, RLS p. 27*
 
@@ -101,7 +101,7 @@ cssclasses:
     - A genital outflow tract
     - The Lecture Slides annotation adds that follicles must contain oocytes able to mature and release, and that blood must exit an unobstructed tract
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/HPO Axis Feedback Regulation - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/HPO Axis Feedback Regulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · HPO axis feedback regulation, RLS p. 21*
 
@@ -112,7 +112,7 @@ cssclasses:
     - The corpus luteum then makes progesterone, estrogen is high in the first half and progesterone in the second, and the endometrium becomes secretory
     - Progesterone lasts only about 12 days, and **withdrawal of progesterone makes the lining destabilize and shed**
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Menstrual Cycle Hormones Ovary and Endometrium - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Menstrual Cycle Hormones Ovary and Endometrium - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · Menstrual cycle hormones with the ovary and endometrium, RLS p. 22*
 
@@ -149,7 +149,7 @@ cssclasses:
     - Bone mineral density is evaluated, athletes generally have higher BMD, and a Z-score below −1.0 needs evaluation
     - Without estrogen, 18 to 20 year olds can have osteoporosis, so watch their bone density
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/RED-S Low Energy Availability Health Effects - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/RED-S Low Energy Availability Health Effects - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · RED-S low energy availability and its health effects, RLS p. 30*
 
@@ -157,7 +157,7 @@ cssclasses:
     - The lecturer does not know how stress is quantified or how the diagnosis is made
     - Functional hypothalamic amenorrhea is a diagnosis of exclusion that the history and exam help rule out
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Functional Hypothalamic Amenorrhea HPO Axis - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Functional Hypothalamic Amenorrhea HPO Axis - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Functional hypothalamic amenorrhea along the HPO axis, RLS p. 32*
 
@@ -170,7 +170,7 @@ cssclasses:
 - **Pregnancy is the number one cause of secondary amenorrhea, so order a urine or blood beta-hCG**
     - The Lecture Slides annotation says this is the first step even though hypothalamic causes were discussed first
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Pituitary Causes of Amenorrhea Table - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Pituitary Causes of Amenorrhea Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, R19 · Pituitary causes of amenorrhea, RLS p. 39*
 
@@ -179,7 +179,7 @@ cssclasses:
     - The Lecture Slides annotation notes nonfunctioning tumors cause amenorrhea by compressing or destroying normal pituitary tissue
     - Empty sella is an enlarged, partly CSF-filled sella with a flattened pituitary
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Pituitary Branch - Algorithm.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Pituitary Branch - Algorithm.webp|420]]
 
 *Lecture Slides Photos, R19 · Secondary amenorrhea algorithm, pituitary branch, RLS p. 40*
 
@@ -205,7 +205,7 @@ cssclasses:
 - A midline pituitary lesion compresses the optic chiasm and causes bitemporal hemianopia (loss of both outer visual fields)
     - The Lecture Slides annotation explains that crossing fibers from the nasal retinas carry the temporal fields
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Visual Pathway Lesions and Field Defects - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Visual Pathway Lesions and Field Defects - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · Visual pathway lesions and field defects, RLS p. 44*
 
@@ -213,7 +213,7 @@ cssclasses:
     - The Lecture Slides annotation says this is not an absolute lower threshold
     - The MRI figure shows an 8 mm microadenoma in a 14-year-old female, a macroadenoma in a 15-year-old male before treatment, and empty sella after treatment in the same patient
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Pituitary Microadenoma Macroadenoma and Empty Sella MRI with caption - Radiograph.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Pituitary Microadenoma Macroadenoma and Empty Sella MRI with caption - Radiograph.webp|560]]
 
 *Lecture Slides Photos, R19 · Prolactinoma MRI, microadenoma, macroadenoma, and empty sella after treatment, RLS p. 46*
 
@@ -239,11 +239,11 @@ cssclasses:
 
 - After pregnancy, anorexia, stress, excessive exercise, prolactinoma, and hypothyroidism are ruled out, the working theory of anovulation must be tested
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Hypothyroidism Branch - Algorithm.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Hypothyroidism Branch - Algorithm.webp|560]]
 
 *Lecture Slides Photos, R19 · Secondary amenorrhea algorithm, hypothyroidism branch, RLS p. 50*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Hypothyroidism Hyperprolactinemia and Anovulation Mechanism - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Hypothyroidism Hyperprolactinemia and Anovulation Mechanism - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Hypothyroidism, prolactin, and anovulation mechanism, RLS p. 52*
 
@@ -260,7 +260,7 @@ cssclasses:
     - The lecturer contrasts a postmenopausal woman, who does not bleed because nothing is there to shed
     - The annotation says a positive challenge supports anovulation but does not by itself establish PCOS
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Withdrawal Bleed to PMOS - Algorithm.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Withdrawal Bleed to PMOS - Algorithm.webp|560]]
 
 *Lecture Slides Photos, R19 · Secondary amenorrhea algorithm, withdrawal bleed leading to PMOS, RLS p. 56*
 
@@ -278,7 +278,7 @@ cssclasses:
     - A normal ovary makes eggs, estrogen and progesterone from the follicle, and testosterone from the stroma
     - The Lecture Slides annotation corrects that substantial progesterone comes from the corpus luteum after ovulation
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Normal vs Polycystic Ovary Follicle Development - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Normal vs Polycystic Ovary Follicle Development - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · Normal versus polycystic ovary follicle development, RLS p. 62*
 
@@ -288,7 +288,7 @@ cssclasses:
     - The laparoscopic ovaries are about four times the normal walnut size, and ultrasound shows many cysts that are unruptured follicles
     - The Lecture Slides annotation notes these findings are suggestive and not required for diagnosis
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/PCOS Laparoscopic View of Ovaries - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/PCOS Laparoscopic View of Ovaries - Gross.webp|420]]
 
 *Lecture Slides Photos, R19 · Laparoscopic view of enlarged polycystic ovaries, RLS p. 63*
 
@@ -298,7 +298,7 @@ cssclasses:
     - Hirsutism is mild facial hair, whereas virilism with male-pattern baldness is much more serious and points to a testosterone-secreting tumor
     - The annotation notes androgenic alopecia can also occur in PMOS, so baldness alone does not establish a tumor
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Polycystic Ovary Pelvic Ultrasound - Radiograph.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Polycystic Ovary Pelvic Ultrasound - Radiograph.webp|420]]
 
 *Lecture Slides Photos, R19 · Polycystic ovary on pelvic ultrasound, RLS p. 63*
 
@@ -307,7 +307,7 @@ cssclasses:
     - There is also reduced postprandial thermogenesis and reduced basal metabolic rate
     - The annotation notes insulin resistance can occur without elevated BMI
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Rotterdam Criteria for PCOS - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Rotterdam Criteria for PCOS - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · Rotterdam criteria for PCOS, RLS p. 68*
 
@@ -317,7 +317,7 @@ cssclasses:
     - Other etiologies are excluded
     - The annotation says AMH can substitute for ultrasound morphology in adults but is not a fourth criterion
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/PCOS Diagnosis 2023 Guideline Table - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/PCOS Diagnosis 2023 Guideline Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · PCOS and PMOS diagnosis by the 2023 International Guidelines, RLS p. 69*
 
@@ -326,7 +326,7 @@ cssclasses:
     - At least 75% fulfill criteria for insulin resistance syndrome
     - Insulin resistance lowers SHBG (sex hormone-binding globulin) from the liver, which raises active testosterone, and it affects FSH and LH and causes anovulation
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Insulin Resistance Pathway to PCOS - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Insulin Resistance Pathway to PCOS - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Insulin resistance pathway to PCOS, RLS p. 72*
 
@@ -339,7 +339,7 @@ cssclasses:
     - Cardiovascular disease, obstructive sleep apnea (OSA), and nonalcoholic fatty liver disease (NAFLD)
     - Endometrial cancer
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/PMOS Morbidities Across the Lifespan - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/PMOS Morbidities Across the Lifespan - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · PMOS morbidities across the lifespan, RLS p. 76*
 
@@ -366,7 +366,7 @@ cssclasses:
     - Still no bleed after giving the uterus everything it needs means an acquired uterine problem, which is Asherman syndrome
     - The annotation says a negative combined challenge is not by itself diagnostic, and could also reflect an outflow tract obstruction
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm No Withdrawal Bleed to Asherman - Algorithm.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm No Withdrawal Bleed to Asherman - Algorithm.webp|560]]
 
 *Lecture Slides Photos, R19 · Secondary amenorrhea algorithm, no withdrawal bleed leading to Asherman syndrome, RLS p. 80*
 
@@ -383,11 +383,11 @@ cssclasses:
     - The traditional idea is an over-aggressive sharp curettage that removes the endometrium so the walls stick together as dense scar
     - The Lecture Slides annotation says injury to the basal layer prevents regeneration and that adhesions can also form after otherwise routine instrumentation
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Dilation and Curettage - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Dilation and Curettage - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Dilation and curettage with dilator and curette, RLS p. 86*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Sharp Curettage Causing Asherman Syndrome - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Sharp Curettage Causing Asherman Syndrome - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · Overly aggressive sharp curettage resulting in Asherman syndrome, RLS p. 87*
 
@@ -395,7 +395,7 @@ cssclasses:
     - The risk factor table gives miscarriage curettage 66.7%, postpartum curettage 21.5%, Müllerian duct malformation 16%, genital tuberculosis infection 4%, caesarean section 2%, diagnostic curettage 1.6%, abdominal myomectomy 1.3%, and trophoblastic disease evacuation 0.6%
     - The pregnant endometrium is more susceptible, so suction curettage is used and not a sharp curette
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Asherman Syndrome Risk Factors Table - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Asherman Syndrome Risk Factors Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, R19 · Asherman syndrome risk factors, RLS p. 88*
 
@@ -406,23 +406,23 @@ cssclasses:
     - The Lecture Slides annotation says HSG findings are suggestive and not definitive
     - Hysteroscopy puts a scope into the uterus, usually in the OR, and shows tubal ostia in a normal cavity and occlusions in Asherman syndrome
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Normal Uterus vs Asherman Syndrome - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Normal Uterus vs Asherman Syndrome - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Normal uterus versus Asherman syndrome, RLS p. 89*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Normal Hysterosalpingogram with caption - Radiograph.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Normal Hysterosalpingogram with caption - Radiograph.webp|420]]
 
 *Lecture Slides Photos, R19 · Normal hysterosalpingogram, RLS p. 91*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Asherman Syndrome HSG Filling Defects with caption - Radiograph.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Asherman Syndrome HSG Filling Defects with caption - Radiograph.webp|420]]
 
 *Lecture Slides Photos, R19 · Asherman syndrome HSG with multiple filling defects, RLS p. 92*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Hysteroscopy - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Hysteroscopy - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Hysteroscopy, RLS p. 93*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Normal Intrauterine Cavity Hysteroscopy with caption - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Normal Intrauterine Cavity Hysteroscopy with caption - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R19 · Normal intrauterine cavity on hysteroscopy, RLS p. 94*
 
@@ -433,7 +433,7 @@ cssclasses:
     - An IUD is placed so the walls cannot stick back together, then IV estrogen and high-dose oral estrogen for regrowth, and the IUD is later removed
     - It works most of the time and is not 100%
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Asherman Syndrome Cavity Hysteroscopy with caption - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Asherman Syndrome Cavity Hysteroscopy with caption - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R19 · Cavity in Asherman syndrome on hysteroscopy, RLS p. 95*
 
@@ -447,7 +447,7 @@ cssclasses:
     - **An FSH over 30 mIU/mL (the slide says above 35–40 confirms) means hypergonadotropic hypogonadism, which is ovarian failure**
     - Hypogonadism is low estrogen from the ovary and hypergonadotropic is high FSH and LH
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Hypergonadotropic Branch - Algorithm.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Hypergonadotropic Branch - Algorithm.webp|560]]
 
 *Lecture Slides Photos, R19 · Secondary amenorrhea algorithm, hypergonadotropic branch, RLS p. 99*
 
@@ -456,7 +456,7 @@ cssclasses:
     - **Low estradiol feeds back to the pituitary, which makes more gonadotropin and so high FSH**
     - Most cases are idiopathic, and the causes to rule out are genetic aberrations (X chromosome abnormalities, fragile X), autoimmune ovarian damage, iatrogenic factors (radiation, chemotherapy), infections, toxins, and environmental factors
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Premature Ovarian Failure Workup - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Premature Ovarian Failure Workup - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · Premature ovarian failure workup with genetic and autoimmune causes, RLS p. 104*
 
@@ -488,7 +488,7 @@ cssclasses:
     - No CNS lesion points to severe hypothalamic dysfunction such as drugs (Depo-Provera), malnutrition, stress, weight loss, and exercise
     - **The lecturer says a lot of test questions use this, and that the words hypogonadotropic and hypergonadotropic might be thrown at students**
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Hypogonadotropic Branch - Algorithm.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Secondary Amenorrhea Algorithm Hypogonadotropic Branch - Algorithm.webp|560]]
 
 *Lecture Slides Photos, R19 · Secondary amenorrhea algorithm, hypogonadotropic branch, RLS p. 110*
 
@@ -499,7 +499,7 @@ cssclasses:
     - Dysfunction varies, with GH and prolactin affected in 90–100% and cortisol, gonadotropin, and TSH deficiencies in 50–100%
     - It can be limited to prolactin and FSH and LH cells or be more widespread, including GH and thyroid hormone
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Sheehan Syndrome Anterior Pituitary Infarction - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Sheehan Syndrome Anterior Pituitary Infarction - Diagram.webp|560]]
 
 *Lecture Slides Photos, R19 · Anterior pituitary infarction in Sheehan syndrome, RLS p. 115*
 
@@ -507,7 +507,7 @@ cssclasses:
     - **Asherman and Sheehan both follow postpartum hemorrhage, one as injury to the uterus and one as pituitary infarction, and the question that separates them is whether she could breastfeed or make milk**
     - Asherman patients have a normal pituitary and can breastfeed, and Sheehan patients cannot make milk
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Sheehan Syndrome Pathophysiology - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Sheehan Syndrome Pathophysiology - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Pathophysiology of Sheehan syndrome, RLS p. 116*
 
@@ -522,7 +522,7 @@ cssclasses:
     - Uterus lists Asherman syndrome 7
     - Other lists late-onset adrenal hyperplasia, hypothyroidism or hyperthyroidism, and ovarian tumors each under 1
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Common Causes of Secondary Amenorrhea Table - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Common Causes of Secondary Amenorrhea Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, R19 · Common causes of secondary amenorrhea, RLS p. 118*
 
@@ -550,7 +550,7 @@ cssclasses:
     - A hypothetical test presentation is a young girl in the ER with urinary retention, since a large hematocolpos presses on the urethra, which the lecturer says could be a test question
     - Treatment is surgical resection by hymenectomy or hymenotomy, with a cruciate incision and removal of the clotted blood
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Imperforate Hymen - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Imperforate Hymen - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Imperforate hymen with hematocolpos, RLS p. 130*
 
@@ -561,7 +561,7 @@ cssclasses:
     - A short vagina on pinky exam is a clue, and MRI helps
     - It is also an isolated birth defect that can be removed
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Transverse Vaginal Septum Frontal View - Diagram.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Transverse Vaginal Septum Frontal View - Diagram.webp|380]]
 
 *Lecture Slides Photos, R19 · Transverse vaginal septum, RLS p. 132*
 
@@ -575,7 +575,7 @@ cssclasses:
     - If there is no uterus there are two possibilities and a serum karyotype distinguishes them
     - The karyotype is the third one in these algorithms, after the Turner mosaic and FMR1 testing
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm Absent Uterus - Algorithm.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm Absent Uterus - Algorithm.webp|420]]
 
 *Lecture Slides Photos, R19 · Primary amenorrhea algorithm, absent uterus branch, RLS p. 144*
 
@@ -596,7 +596,7 @@ cssclasses:
     - The lecturer's examples are a very young ballet dancer or gymnast, where everything happens before the first period
     - If the primary workup finds no cause it is a very early onset of secondary amenorrhea
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.webp|700]]
 
 *Lecture Slides Photos, R19 · Full primary amenorrhea algorithm, RLS p. 171*
 
@@ -609,7 +609,7 @@ cssclasses:
     - It is X-linked recessive, and affected sons are genetically male and phenotypically female, with carrier daughters who do not express it
     - Incidence is 1/60,000–100,000 although it is 9% of primary amenorrhea causes on the slide (9–10% in the transcript)
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Androgen Insensitivity X Linked Inheritance - Diagram.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Androgen Insensitivity X Linked Inheritance - Diagram.webp|380]]
 
 *Lecture Slides Photos, R19 · X-linked inheritance of androgen insensitivity, RLS p. 140*
 
@@ -638,11 +638,11 @@ cssclasses:
 - **One third have concurrent urinary tract anomalies such as ectopic, pelvic, or horseshoe kidney or renal agenesis, and 12% have skeletal anomalies such as spinal anomalies or absent digits, so an abdominal CT or renal workup is needed**
     - MRI shows the absent uterus and vagina
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Mullerian Agenesis Vaginal Dimple with caption - Clinical Photo.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Mullerian Agenesis Vaginal Dimple with caption - Clinical Photo.webp|560]]
 
 *Lecture Slides Photos, R19 · Complete Müllerian agenesis with vaginal dimple, RLS p. 146*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Mullerian Agenesis MRI Absent Uterus and Vagina with caption - Radiograph.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Mullerian Agenesis MRI Absent Uterus and Vagina with caption - Radiograph.webp|560]]
 
 *Lecture Slides Photos, R19 · Müllerian agenesis MRI showing absent uterus and vagina, RLS p. 148*
 
@@ -655,7 +655,7 @@ cssclasses:
     - Gonadal dysgenesis is congenital loss or underdevelopment of germ cells during organogenesis
     - The gonads contain only fibrous tissue and are called streak gonads
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Streak Gonads with caption - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Streak Gonads with caption - Gross.webp|420]]
 
 *Lecture Slides Photos, R19 · Streak gonads, RLS p. 161*
 
@@ -665,7 +665,7 @@ cssclasses:
     - Many lose all germ cells before birth and fewer than 15% have enough to start puberty
     - The streak gonad is tiny connective tissue with no eggs or hormones
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Turner Syndrome Features - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Turner Syndrome Features - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Features of Turner syndrome, RLS p. 163*
 
@@ -696,7 +696,7 @@ cssclasses:
 - **The most common causes of primary amenorrhea are chromosomal abnormalities 50%, hypothalamic hypogonadism 20%, Müllerian agenesis 15%, transverse vaginal septum or imperforate hymen 5%, pituitary disease 5%, and other 5%**
     - Other causes are androgen insensitivity, CAH (congenital adrenal hyperplasia), and PCOS
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Kallmann Syndrome Hormones and Effects - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Kallmann Syndrome Hormones and Effects - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Hormones and effects in Kallmann syndrome, RLS p. 187*
 
@@ -755,11 +755,11 @@ cssclasses:
 
 - The slide case is a dysgerminoma in an adolescent patient with Swyer syndrome
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Dysgerminoma Pelvic MRI in Swyer Syndrome - Radiograph.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Dysgerminoma Pelvic MRI in Swyer Syndrome - Radiograph.webp|420]]
 
 *Lecture Slides Photos, R19 · Pelvic MRI of a dysgerminoma in Swyer syndrome, RLS p. 185*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Dysgerminoma Histology in Swyer Syndrome - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Dysgerminoma Histology in Swyer Syndrome - Histology.webp|420]]
 
 *Lecture Slides Photos, R19 · Dysgerminoma histology in Swyer syndrome, RLS p. 185*
 

@@ -88,7 +88,7 @@ cssclasses:
 | δ | **Somatostatin** | think inhibitor |
 | F (PP) | Pancreatic polypeptide | role poorly understood |
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Pancreatic Islet Panels - Histology.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Pancreatic Islet Panels - Histology.webp|520]]
 *Lecture Slides Photos, E28 · Pancreatic islet among exocrine acini with immunostained panels, a figure the slide labels as rat islets · RLS p. 4*
 
 - **In human islets α and β cells are interspersed, which allows paracrine (cell-to-neighbor) crosstalk**
@@ -96,7 +96,7 @@ cssclasses:
     - The notes describe insulin and glucagon cells as continuous three-dimensional networks spanning the islet
     - Insulin from β cells diffuses to α cells and changes glucagon secretion, and glucagon acts back on insulin secretion
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Human Pancreatic Islet - Immunofluorescence.png|460]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Human Pancreatic Islet - Immunofluorescence.webp|460]]
 *Lecture Slides Photos, E28 · Human islet with insulin red, glucagon green, and nuclei blue · RLS p. 4*
 
 - **Somatostatin inhibits both insulin and glucagon cells**
@@ -119,7 +119,7 @@ cssclasses:
     - Converting enzymes in the Golgi and secretory granule clip it out
     - **Insulin and C-peptide are packaged together and secreted together**
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Proinsulin Processing to Insulin and C-peptide full slide - Diagram.png|560]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Proinsulin Processing to Insulin and C-peptide full slide - Diagram.webp|560]]
 *Lecture Slides Photos, E28 · Proinsulin folding and processing in endoplasmic reticulum, Golgi, and secretory granule · RLS p. 6*
 
 - **C-peptide is the diagnostic index of the body's own insulin production**
@@ -131,7 +131,7 @@ cssclasses:
     - Perhaps as much as half is extracted and degraded on one pass
     - The lecturer linked this to internalization of the insulin and receptor complex with insulin receptor substrate 1 (IRS-1)
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin and C-peptide Kinetics - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin and C-peptide Kinetics - Diagram.webp|520]]
 *Lecture Slides Photos, E28 · Hepatic extraction reshapes plasma insulin kinetics while C-peptide largely passes through · RLS p. 7*
 
 - **Monomers are the active form, and monomers and dimers predominate in the circulation**
@@ -158,7 +158,7 @@ cssclasses:
 - Because glucose entry does not need insulin, the β cell is a good monitor of plasma glucose
 - Sulfonylureas act on the same KATP channel to enhance secretion
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Beta Cell Glucose-Stimulated Insulin Secretion - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Beta Cell Glucose-Stimulated Insulin Secretion - Diagram.webp|520]]
 *Lecture Slides Photos, E28 · KATP-dependent and KATP-independent pathways with reserve, docked, readily releasable, and immediately releasable granules · RLS p. 8*
 
 - **A second set of pathways is independent of the KATP channel** and helps move granules into place
@@ -181,7 +181,7 @@ cssclasses:
     - DPP-4 inhibitors block this breakdown
     - DPP-4-resistant GLP-1 analogs act at the receptor
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Incretin Stimulation of Beta Cell - Diagram.png|620]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Incretin Stimulation of Beta Cell - Diagram.webp|620]]
 *Lecture Slides Photos, E28 · Seven steps of glucose stimulation with the GLP-1 receptor pathway and drug targets · RLS p. 9*
 
 - **Oral glucose releases far more insulin than the same glucose level given intravenously**
@@ -190,13 +190,13 @@ cssclasses:
     - C-peptide rose in parallel, near 3.2 versus 1.4 nmol/L
     - The lecturer described the oral glucose tolerance test as the usual way to check pancreatic response
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.png|620]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.webp|620]]
 *Lecture Slides Photos, E28 · Matched plasma glucose with larger insulin and C-peptide responses after oral glucose · RLS p. 12*
 
 - **GIP and GLP-1 rise after oral but not intravenous glucose**
     - In 10 healthy volunteers GIP peaked near 65 pmol/L and GLP-1 near 32 pmol/L after the oral load
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose GIP and GLP-1 Response - Diagram.png|420]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose GIP and GLP-1 Response - Diagram.webp|420]]
 *Lecture Slides Photos, E28 · Incretin levels after oral and isoglycemic intravenous glucose · RLS p. 13*
 
 *Sources Notes pp. 10–11, RLS pp. 9, 12–13, 15, Tran pp. 4–6*
@@ -208,7 +208,7 @@ cssclasses:
     - The slower second phase reflects new insulin synthesis and secretion, needs protein synthesis, and lasts as long as the stimulus
     - After a meal the plasma curve is a smooth rise because incretins and amino acids add to the early burst
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Biphasic Insulin Secretion full slide - Diagram.png|620]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Biphasic Insulin Secretion full slide - Diagram.webp|620]]
 *Lecture Slides Photos, E28 · Biphasic response to a square wave of glucose versus the smooth rise after a meal, with the final axis label clipped on the source slide · RLS p. 14*
 
 | Point on the glucose dose-response curve | Plasma glucose |
@@ -223,12 +223,12 @@ cssclasses:
     - Glucose feeds back negatively on insulin release as insulin lowers it
     - Potentiators raise secretion at any given glucose level
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Potentiator Insulin Secretion Curve - Diagram.png|420]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Potentiator Insulin Secretion Curve - Diagram.webp|420]]
 *Lecture Slides Photos, E28 · Glucose alone versus glucose plus potentiator · RLS p. 15*
 
 - Isolated human and rat islet cells show very similar glucose responses despite their different islet anatomy
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Isolated Islet Insulin Secretion Curve full slide - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Isolated Islet Insulin Secretion Curve full slide - Diagram.webp|520]]
 *Lecture Slides Photos, E28 · Isolated islet secretion rate against glucose, with the final axis label clipped on the source slide · RLS p. 16*
 
 *Sources Notes pp. 9–10, RLS pp. 14–16, Tran p. 6*
@@ -258,7 +258,7 @@ cssclasses:
 - Many hormones act indirectly by interfering with peripheral insulin action, including glucocorticoids, glucagon, thyroid hormone, estrogen, growth hormone, and progesterone
 - **Removing anabolic insulin action during stress lets catabolic actions proceed**
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Secondary Insulin Secretagogue Pathways - Diagram.png|560]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Secondary Insulin Secretagogue Pathways - Diagram.webp|560]]
 *Lecture Slides Photos, E28 · Receptor pathways for amino acid, parasympathetic, and sympathetic control of the β cell · RLS p. 10*
 
 - **When insulin is released, catabolic enzymes are inhibited and anabolic enzymes are stimulated**
@@ -266,7 +266,7 @@ cssclasses:
     - Glucagon secretion is inhibited
     - Falling glucose and amino acids close the negative feedback loop
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Insulin Secretion - Diagram.png|560]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Insulin Secretion - Diagram.webp|560]]
 *Lecture Slides Photos, E28 · Integrated stimulators, inhibitor, and downstream effects of insulin secretion · RLS p. 11*
 
 *Sources Notes pp. 10–11, RLS pp. 10–11, 17, Tran pp. 4–5*
@@ -283,7 +283,7 @@ cssclasses:
     - People who lack insulin responses can struggle to control potassium, and high potassium can cause arrhythmias
     - The lecturer's understanding was that an emergency department gives a large glucose bolus (D50) and monitors closely, so that the patient's own insulin moves potassium without a hypoglycemic coma, and checks first for diabetes because the approach would probably fail then
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Actions of Insulin Stop and Go full slide - Diagram.png|560]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Actions of Insulin Stop and Go full slide - Diagram.webp|560]]
 *Lecture Slides Photos, E28 · Pathways insulin stops and starts, with ion uptake highlighted · RLS p. 19*
 
 *Sources Notes p. 12, RLS pp. 18–19, Tran pp. 6–7*
@@ -331,7 +331,7 @@ cssclasses:
     - Glycerol release is used as an index of lipolysis
 - Free fatty acids are a major ketone source, so insulin lowers plasma ketones
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Adipose Lipid Storage and Insulin - Diagram.png|560]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Adipose Lipid Storage and Insulin - Diagram.webp|560]]
 *Lecture Slides Photos, E28 · Capillary LPL, GLUT4, FAT/CD36, and hormone-sensitive lipase in fat storage · RLS p. 23*
 
 - **Protein metabolism is net anabolic with positive nitrogen balance**
@@ -390,7 +390,7 @@ cssclasses:
 - **Hyperkalemia** occurs because potassium is not moved into cells
 - The notes add that high glucose lowers measured sodium as plasma stays iso-osmotic
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin Deficiency Metabolic Flowchart - Diagram.png|460]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin Deficiency Metabolic Flowchart - Diagram.webp|460]]
 *Lecture Slides Photos, E28 · Muscle, fat, and liver consequences of insulin deficiency leading to osmotic diuresis and acidosis · RLS p. 25*
 
 - **HbA1c (glycated hemoglobin) reflects average glucose over the past 2–3 months**
@@ -405,7 +405,7 @@ cssclasses:
     - The slide pathway runs through mitochondrial reactive oxygen species, oxidative stress, NF-κB, p38 MAPK, and JNK/SAPK
     - Downstream are sorbitol, advanced glycation end products with their receptor RAGE, diacylglycerol with protein kinase C, and cytokines and prostanoids
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Prolonged Insulin Deficiency Complications - Diagram.png|620]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Prolonged Insulin Deficiency Complications - Diagram.webp|620]]
 *Lecture Slides Photos, E28 · Oxidative stress pathway from free fatty acids and hyperglycemia to complications · RLS p. 26*
 
 - **Weight loss** reflects inactive lipoprotein lipase and uninhibited hormone-sensitive lipase
@@ -416,14 +416,14 @@ cssclasses:
     - Kidney disease is probably vascular, and the lecturer described the kidney as one big capillary bed
 - **Neuropathy** is progressive peripheral and autonomic nerve damage, the most common cause of nontraumatic amputation and autonomic failure in the source
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Chronic Hyperglycemia Neuropathy Pathway - Diagram.png|420]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Chronic Hyperglycemia Neuropathy Pathway - Diagram.webp|420]]
 *Lecture Slides Photos, E28 · Hyperglycemia pathways to reduced nerve blood flow and axonal degradation · RLS p. 27*
 
 - **Obesity links to diabetes because excess fat stores alter pancreatic insulin release**
     - The model joins energy homeostasis and glucose homeostasis through insulin
     - In the figure insulin raises muscle glucose uptake and lowers liver glucose output, and the brain it acts on raises energy expenditure, lowers intake, and lowers liver output
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin Energy and Glucose Homeostasis Model - Diagram.png|560]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin Energy and Glucose Homeostasis Model - Diagram.webp|560]]
 *Lecture Slides Photos, E28 · Model linking obesity and diabetes through insulin action on brain, muscle, and liver · RLS p. 28*
 
 - **Regular physical activity reduces type 2 diabetes prevalence** in adolescents and adults, with or without body composition change
@@ -442,7 +442,7 @@ cssclasses:
 - **The insulin-to-glucagon ratio in the liver sets fuel metabolism**
 - It signals through membrane receptors, cAMP, and protein phosphorylation
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucagon and Insulin Blood Glucose Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucagon and Insulin Blood Glucose Regulation - Diagram.webp|420]]
 *Lecture Slides Photos, E28 · Negative feedback control of blood glucose by insulin, glucagon, and catecholamines · RLS p. 31*
 
 | Fuel | Glucagon action |
@@ -459,7 +459,7 @@ cssclasses:
     - The lecturer described ketoacids as two-carbon units derived from free fatty acids
 - The digestive phase turns excess amino acids to glycogen and dietary fatty acids to triglyceride, and fasting breaks glycogen down and makes new glucose
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Hepatic Glucagon Metabolic Pathways - Diagram.png|620]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Hepatic Glucagon Metabolic Pathways - Diagram.webp|620]]
 *Lecture Slides Photos, E28 · Hepatocyte pathways in digestive and fasting phases, with some labels hidden by arrows on the source slide · RLS p. 34*
 
 - **Free fatty acids cannot be converted to glucose**, because acetyl-CoA cannot become the pyruvate needed for gluconeogenesis
@@ -467,7 +467,7 @@ cssclasses:
     - The slide states they activate gluconeogenic enzymes
     - **Their release spares glucose** by giving other tissues an alternative fuel
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucagon and FFA Effects on Liver - Diagram.png|420]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucagon and FFA Effects on Liver - Diagram.webp|420]]
 *Lecture Slides Photos, E28 · Free fatty acid and glycerol delivery to liver, with uncertain steps marked by question marks · RLS p. 33*
 
 - **Glucagon increases insulin secretion**
@@ -501,10 +501,10 @@ cssclasses:
     - Paracrine inhibition may be an important overall control of the α cell
 - Parasympathetic stimulation probably serves meals rich in amino acids that will be stored
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Glucagon Secretion - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Glucagon Secretion - Diagram.webp|520]]
 *Lecture Slides Photos, E28 · Integrated stimulators, inhibitors, and effects of glucagon secretion · RLS p. 37*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin and Glucagon Counter-Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin and Glucagon Counter-Regulation - Diagram.webp|420]]
 *Lecture Slides Photos, E28 · Opposite control of α and β cells by glucose and nerves, with GLP-1 acting on β cells · RLS p. 39*
 
 - **The α cell has the same KATP channel but fires differently from the β cell**
@@ -514,7 +514,7 @@ cssclasses:
     - The notes state the exact mechanism is not completely known
     - The slide figure is a mouse α cell taking up glucose through SLC2A1
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Alpha Cell Glucagon Secretion Model full slide - Diagram.png|620]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Alpha Cell Glucagon Secretion Model full slide - Diagram.webp|620]]
 *Lecture Slides Photos, E28 · Glucose-dependent channel model of glucagon secretion in the mouse α cell · RLS p. 36*
 
 *Sources Notes pp. 18–19, RLS pp. 36–37, 39–41, Tran pp. 11*

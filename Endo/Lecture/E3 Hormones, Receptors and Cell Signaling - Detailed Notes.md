@@ -36,7 +36,7 @@ cssclasses:
     - **Paracrine signaling reaches only the neighborhood and affects nearby cells**
     - **Autocrine signaling acts on the cell that secreted the molecule**
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Modes of cell cell signaling - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Modes of cell cell signaling - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · Direct, endocrine, paracrine, and autocrine signaling, RLS p. 2*
 
@@ -58,7 +58,7 @@ cssclasses:
     - Cellular responsiveness depends on receptor expression, so even when a ligand reaches several tissues only cells with the right receptor respond, which allows selective regulation
     - **Errors in signaling underlie many diseases, such as cancer, autoimmune disorders, and diabetes**
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/General model of receptor signaling - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/General model of receptor signaling - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · Ligand, receptor with ligand-binding, transmembrane, and effector domains, and downstream effects, RLS p. 3*
 
@@ -82,11 +82,11 @@ cssclasses:
     - Small hydrophobic ligands use intracellular receptors
     - Nitric oxide and carbon monoxide are gaseous signaling molecules that can act as neurotransmitters and activate the cGMP and PKG pathway
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Classification of receptors - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Classification of receptors - Diagram.webp|620]]
 
 *Lecture Slides Photos, E3 · Classification of receptors by class, signaling route, time, and example, RLS p. 4*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor classes signal transduction overview - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor classes signal transduction overview - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · Overview of receptor classes and signal transduction, with NO and CO as neurotransmitters, RLS p. 15*
 
@@ -102,7 +102,7 @@ cssclasses:
 - **Ligand-gated channels open from chemical messenger binding, whereas voltage-gated channels open from changes in membrane potential**
     - Voltage-gated channels matter for neuronal signaling and are different from this class
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Ligand gated ion channel - Diagram.png|440]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Ligand gated ion channel - Diagram.webp|440]]
 
 *Lecture Slides Photos, E3 · Closed and open ligand-gated channel with ions, RLS p. 5*
 
@@ -123,7 +123,7 @@ cssclasses:
     - **How long signaling lasts depends partly on how fast Gα hydrolyzes GTP, so faster hydrolysis shortens signaling and slower hydrolysis prolongs it**
     - Reversibility is a fundamental property of regulated receptor signaling
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/GPCR activation cycle - Diagram.png|440]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/GPCR activation cycle - Diagram.webp|440]]
 
 *Lecture Slides Photos, E3 · GPCR activation cycle with Gα-GDP, Gα-GTP, and GTPase inactivation, RLS p. 6*
 
@@ -138,7 +138,7 @@ cssclasses:
     - Inhibition of adenylyl cyclase decreases cAMP, reduces PKA activation, and so decreases PKA-mediated protein phosphorylation
     - The annotation corrects the final box of the Gαi diagram, which reads as increased protein phosphorylation
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Major classes of GPCR effectors - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Major classes of GPCR effectors - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · GPCR effector pathways for Gαs, Gαq, and Gαi, RLS p. 7*
 
@@ -151,7 +151,7 @@ cssclasses:
     - **PDE breakdown of cAMP terminates PKA activation independently of lower cAMP synthesis**
     - The lecturer named CREB as a transcription factor for the regulation of gene expression
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/cAMP PKA signaling pathway - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/cAMP PKA signaling pathway - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · cAMP and PKA signaling pathway with AC activation and inhibition and PDE, RLS p. 8*
 
@@ -163,7 +163,7 @@ cssclasses:
 - **The Gαq pathway shows signal amplification, since PLCβ produces DAG and IP3 and both reinforce substrate phosphorylation**
     - Amplification more generally occurs when one activated signaling molecule generates several downstream signaling molecules
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/IP3 DAG signaling pathway - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/IP3 DAG signaling pathway - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · Phosphatidylinositol IP3 and DAG pathway with Ca²⁺ release and PKC, RLS p. 9*
 
@@ -183,7 +183,7 @@ cssclasses:
 - **Feedback regulation by GNRP and GAP controls the strength and duration of RTK activation**
     - SOS promotes GDP release and then GTP binding, and GAP accelerates inactivation
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor tyrosine kinase signaling - Diagram.png|440]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor tyrosine kinase signaling - Diagram.webp|440]]
 
 *Lecture Slides Photos, E3 · RTK signaling through adaptor, GNRP, Ras, Raf, MEK, ERK, with GAP feedback, RLS p. 10*
 
@@ -223,7 +223,7 @@ flowchart TD
 
 *Course study map, insulin and IGF receptor branches, RLS p. 11*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Insulin and IGF signaling pathway - Diagram.png|520]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Insulin and IGF signaling pathway - Diagram.webp|520]]
 
 *Lecture Slides Photos, E3 · Insulin and IGF signaling with the PI3K and MAPK pathways, Griffeth et al 2014, RLS p. 11*
 
@@ -241,7 +241,7 @@ flowchart TD
     - Beyond immune regulation, the pathway takes part in fetal bone development and late mammary gland development
     - Major outcomes on the slide are proliferation, survival, differentiation, immune response, and inflammation
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT pathway - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT pathway - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · JAK-STAT signaling pathway, RLS p. 12*
 
@@ -251,7 +251,7 @@ flowchart TD
     - Activation involves cooperation between two different receptor types and not phosphorylation between identical monomers
     - The functional receptor complex contains two type I and two type II subunits, with type II phosphorylating and activating type I
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Serine threonine kinase receptor signaling - Diagram.png|520]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Serine threonine kinase receptor signaling - Diagram.webp|520]]
 
 *Lecture Slides Photos, E3 · TGF-β and activin or BMP receptor signaling through Smads, RLS p. 13*
 
@@ -269,7 +269,7 @@ flowchart TD
 - **Other major nuclear receptors are the estrogen receptor (ER), progesterone receptor (PR), and androgen receptor (AR), which have important developmental functions and are implicated in cancer when their signaling is dysregulated**
     - These receptors are frequently mutated in cancers
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Intracellular glucocorticoid receptor model - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Intracellular glucocorticoid receptor model - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · Model for the glucocorticoid receptor, RLS p. 14*
 
@@ -287,7 +287,7 @@ flowchart TD
     - **Phosphorylation does not always activate its target, as glycogen synthase inhibition shows**
 - In the heart example adrenaline signals through Gαs and ACh through Gαi, and PKA drives rapid relaxation by phospholamban and sequestration of Ca²⁺ in the sarcoplasmic reticulum
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor signaling integration amplification and feedback - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor signaling integration amplification and feedback - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · Integration, amplification, and feedback in cardiac GPCR signaling, RLS p. 16*
 
@@ -302,7 +302,7 @@ flowchart TD
     - Seven-pass transmembrane receptors need accurate folding and trafficking to reach the plasma membrane with correct orientation, so mutations in these regions tend to cause mislocalization or misfolding
     - Loss of function acts through three mechanisms, disrupting folding and trafficking, impairing ligand recognition, or preventing downstream signal transduction despite ligand binding
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Loss of function receptor mutations - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Loss of function receptor mutations - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · Inactivating and misfolding mutations in FSHR and LHCGR, Ulloa-Aguirre et al 2021, RLS p. 17*
 
@@ -314,7 +314,7 @@ flowchart TD
     - It is an important driver for certain cancers
     - Constitutive activation sustains proliferative signaling without normal extracellular stimulation, and reduced sensitivity to antagonism adds to therapy resistance
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.webp|560]]
 
 *Lecture Slides Photos, E3 · Endocrine therapy-sensitive and resistant ERα Y537S, Huggins and Greene 2023, RLS p. 18*
 
@@ -332,7 +332,7 @@ flowchart TD
 | **Adagrasib** | KRAS G12C, switching the constitutively active mutant off | KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer |
 | **Mirvetuximab soravtansine** | Folate receptor alpha | FRα-positive platinum-resistant epithelial ovarian, fallopian tube, or primary peritoneal cancer |
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Drugs targeting receptor signaling table - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Drugs targeting receptor signaling table - Diagram.webp|620]]
 
 *Lecture Slides Photos, E3 · Examples of drugs that target receptor signaling pathways, Su et al 2024, RLS p. 19*
 
@@ -343,7 +343,7 @@ flowchart TD
     - The approaches separate inhibiting an existing signaling protein, reducing its production, and preventing its interaction with target DNA
     - The diagram shows potential strategies and does not say every approach is clinically approved
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT therapeutic targets - Diagram.png|520]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT therapeutic targets - Diagram.webp|520]]
 
 *Lecture Slides Photos, E3 · Therapeutic targets of the JAK-STAT pathway, Hu et al 2021, RLS p. 20*
 

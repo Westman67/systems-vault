@@ -79,7 +79,7 @@ Note that **feed arteries**, lying outside the muscle and beyond the reach of mu
 
 **First Aid:** p. **299** (*baroreceptors and chemoreceptors*).
 
-![[micro-arteriolar-tone.png]]
+![[micro-arteriolar-tone.webp]]
 *Arteriolar tone as a dynamic balance, with sympathetic neurogenic tone as one input.*
 
 ## Appears in

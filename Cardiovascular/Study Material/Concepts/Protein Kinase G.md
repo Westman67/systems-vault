@@ -27,7 +27,7 @@ PKG is one of the cyclic-nucleotide-dependent protein kinases that **lower the C
 the contractile apparatus, phosphorylating [[Myosin Light Chain Kinase|MLCK]] on a site that inhibits
 Ca²⁺–calmodulin binding. See [[Calcium Sensitization]].
 
-![[vsm-cgmp-signaling.png]]
+![[vsm-cgmp-signaling.webp]]
 *cGMP's effector: PKG lowers Ca²⁺, activates MLCP, opens K⁺ channels.*
 
 ## Appears in

@@ -276,7 +276,7 @@ No named fungal genus or species receives organism-specific teaching in the revi
 
 - Scope: C1–C39 curated cardiovascular course materials.
 - Exact evidence ledger: `Cardiovascular/Other/Production/organism-evidence.json`
-- Rendered diagram exports: [[Infective Endocarditis Organism Retrieval Flow.png|infective-endocarditis retrieval]], [[Infective versus Rheumatic Vegetations Flow.png|infective versus rheumatic vegetations]], and [[Infectious Myocarditis to Cardiomyopathy Flow.png|infectious myocarditis to cardiomyopathy]].
+- Rendered diagram exports: [[Infective Endocarditis Organism Retrieval Flow.webp|infective-endocarditis retrieval]], [[Infective versus Rheumatic Vegetations Flow.webp|infective versus rheumatic vegetations]], and [[Infectious Myocarditis to Cardiomyopathy Flow.webp|infectious myocarditis to cardiomyopathy]].
 - Supporting internal synthesis: [[Cardiovascular Pathology - Lesion to Hemodynamics and Complication|Cardiovascular Pathology — Lesion to Hemodynamics and Complication]], [[Rheumatic Fever|Rheumatic Fever]], and [[Cardiomyopathies|Cardiomyopathies]].
 - Future lecture processing should merge new organism-specific teaching into these profiles and comparison tables rather than append visible lecture-by-lecture blocks.
 - No individual organism notes are maintained.

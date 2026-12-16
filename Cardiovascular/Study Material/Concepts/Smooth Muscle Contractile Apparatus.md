@@ -38,7 +38,7 @@ criss-crossed by intermediate filaments of the cytoskeleton.
 > and the Ca²⁺ target is a **kinase** on the **thick** filament rather than a thin-filament switch.
 > Tested in Vascular Smooth Muscle Practice Questions Q5 and Q6.
 
-![[vsm-mlck-mlcp-contraction.png]]
+![[vsm-mlck-mlcp-contraction.webp]]
 *The MLCK/MLCP switch that governs the smooth-muscle contractile apparatus.*
 
 ## Appears in

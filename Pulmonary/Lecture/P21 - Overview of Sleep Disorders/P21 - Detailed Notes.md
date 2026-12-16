@@ -120,7 +120,7 @@ Insomnia requires daytime impairment and is treated first with CBT-I. OSA risk r
 ## Related
 
 - [[Pulmonary - Running Study Guide#P21|Running Study Guide — P21]]
-- Topic contributions: [[Physiology#P21|Physiology — P21]] · [[Diagnostics#P21|Diagnostics — P21]] · [[Clinical#P21|Clinical — P21]] · [[Pathology#P21|Pathology — P21]] · [[Pharmacology#P21|Pharmacology — P21]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P21|Physiology — P21]] · [[Pulmonary/Study Material/Topics/Diagnostics#P21|Diagnostics — P21]] · [[Pulmonary/Study Material/Topics/Clinical#P21|Clinical — P21]] · [[Pulmonary/Study Material/Topics/Pathology#P21|Pathology — P21]] · [[Pulmonary/Study Material/Topics/Pharmacology#P21|Pharmacology — P21]]
 - Concepts: [[How obstructive and central sleep apnea differ|How obstructive and central sleep apnea differ]] · [[How the two-process model determines sleep timing|How the two-process model determines sleep timing]]
 - Integration: [[How sleep-disordered breathing connects airway anatomy to ventilatory control|How sleep-disordered breathing connects airway anatomy to ventilatory control]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]

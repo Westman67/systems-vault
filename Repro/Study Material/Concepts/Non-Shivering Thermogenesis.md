@@ -41,7 +41,7 @@ status: active
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Newborn protection against cooling*
 

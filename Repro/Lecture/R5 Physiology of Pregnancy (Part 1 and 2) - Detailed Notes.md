@@ -129,7 +129,7 @@ cssclasses:
     - The differentiation of the male phenotype is determined by the presence of testes and two hormones
     - The differentiation of the female phenotype is independent of the presence of ovaries and dependent on the absence of testes and two hormones
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Sexual Differentiation Pathway - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Sexual Differentiation Pathway - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Sexual differentiation pathway from indifferent gonad to phenotypic sex, RLS p. 5*
 
@@ -137,7 +137,7 @@ cssclasses:
     - The X chromosome contains no ovary-determining gene
     - The Lecture Notes name the testis-determining gene as the SRY gene (sex-determining region Y)
 
-![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.webp|620]]
 
 *3rd Party, R5 · Pearl · Default sex in sexual development*
 
@@ -145,7 +145,7 @@ cssclasses:
     - Leydig cells make testosterone and Sertoli cells make anti-Müllerian hormone
     - Presence of these two hormones forms the male genital tract and external genitalia
 
-![[Repro/Other/Media/3rd Party/R5/Leydig and Sertoli cell roles - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Leydig and Sertoli cell roles - Pearl.webp|620]]
 
 *3rd Party, R5 · Pearl · Leydig and Sertoli cell roles*
 
@@ -167,18 +167,18 @@ cssclasses:
     - It has two ducts, the paramesonephric (Müllerian) duct and the mesonephric (Wolffian) duct
     - The figure also labels the gonads, mesonephros (temporary embryonic kidney), metanephros (precursor of the permanent kidney), ureter, urogenital sinus (developing bladder), and uterovaginal primordium
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Sexually Indifferent Duct System - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Sexually Indifferent Duct System - Diagram.webp|600]]
 
 *Lecture Slides Photos, R5 · Sexually indifferent duct system, RLS p. 6*
 
 - Each phenotypic sex develops from only one duct while the other regresses
     - Which duct regresses depends on the kind of gonad
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Male and Female Genital Tract Development - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Male and Female Genital Tract Development - Diagram.webp|640]]
 
 *Lecture Slides Photos, R5 · Male and female genital tract development from the Wolffian and Müllerian ducts, RLS p. 7*
 
-![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.webp|620]]
 
 *3rd Party, R5 · Table · Differences of sex development*
 
@@ -204,14 +204,14 @@ cssclasses:
 
 - The Lecture Notes add that testosterone from Leydig cells also masculinizes the external genitalia and promotes male secondary sexual characteristics
 
-![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.webp|620]]
 
 *3rd Party, R5 · Table · Development of external genitalia*
 
 - **Answer to the question, phenotypic sex is determined by the presence (male phenotype) or absence (female phenotype) of testes and the two hormones**
     - The two hormones are testosterone and anti-Müllerian hormone
 
-![[Repro/Other/Media/3rd Party/R5/Sexual differentiation pathways - Diagram.png|600]]
+![[Repro/Other/Media/3rd Party/R5/Sexual differentiation pathways - Diagram.webp|600]]
 
 *3rd Party, R5 · Diagram · Sexual differentiation pathways, calls anti-Müllerian hormone MIF*
 
@@ -269,7 +269,7 @@ flowchart TD
     - It happens soon after both the sperm and the ovum enter the ampulla, and the fertilized egg becomes a zygote
     - The lecture places this at about 3 days after ovulation in its heading
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Fertilization to Blastocyst Implantation - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Fertilization to Blastocyst Implantation - Diagram.webp|460]]
 
 *Lecture Slides Photos, R5 · Fertilization to blastocyst implantation, RLS p. 11*
 
@@ -277,14 +277,14 @@ flowchart TD
     - The division is mitosis, not meiosis, from one cell to two, four, eight, and on
     - The blastocyst has about **100 cells**
 
-![[Repro/Other/Media/3rd Party/R5/Cleavage to blastocyst - Diagram.png|380]]
+![[Repro/Other/Media/3rd Party/R5/Cleavage to blastocyst - Diagram.webp|380]]
 
 *3rd Party, R5 · Diagram · Cleavage to blastocyst*
 
 - When the blastocyst reaches the uterus it stays in the uterine cavity for another 1 to 2 days before implanting
     - It implants about 5 to 7 days after ovulation
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Trophoblast Development and Implantation - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Trophoblast Development and Implantation - Diagram.webp|560]]
 
 *Lecture Slides Photos, R5 · Trophoblast development and implantation across days 5 to 12, RLS p. 12*
 
@@ -308,7 +308,7 @@ flowchart TD
 
 - The figure on the slide labels fertilization (day 1), cell division, zygote, fallopian tube, blastocyst, ovum, ovary, blastocyst reaches uterus (days 4–5), and blastocyst implants (days 5–7)
 
-![[Repro/Other/Media/3rd Party/R5/Fertilization steps - Diagram.png|480]]
+![[Repro/Other/Media/3rd Party/R5/Fertilization steps - Diagram.webp|480]]
 
 *3rd Party, R5 · Diagram · Fertilization steps*
 
@@ -342,13 +342,13 @@ flowchart TD
 
 - The implantation figure labels amniotic cavity, cytotrophoblasts, and syncytiotrophoblast cells invading endometrium
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Implantation Cytotrophoblast and Syncytiotrophoblast - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Implantation Cytotrophoblast and Syncytiotrophoblast - Diagram.webp|420]]
 
 *Lecture Slides Photos, R5 · Cytotrophoblast and syncytiotrophoblast at implantation, RLS p. 13*
 
 *Sources RLS p. 13, Lecture Slides p. 13, Lecture Notes p. 3, Part 2 transcript p. 2*
 
-![[Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.webp|620]]
 
 *3rd Party, R5 · Pearl · Cytotrophoblast vs syncytiotrophoblast mnemonic*
 
@@ -364,7 +364,7 @@ flowchart TD
     - This maintains the implanted embryo in the first trimester, before the placenta is fully functional
     - **Syncytiotrophoblast hCG rescues the corpus luteum from regression, and otherwise the pregnancy would be terminated**
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/HCG Rescue of Corpus Luteum Hormone Levels - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/HCG Rescue of Corpus Luteum Hormone Levels - Diagram.webp|440]]
 
 *Lecture Slides Photos, R5 · Cycle hormone graph shown on the hCG rescue slide, RLS p. 14*
 
@@ -382,7 +382,7 @@ flowchart TD
 - hCG is the basis of the early pregnancy test
     - It is detectable in urine about **9 days after ovulation**
 
-![[Repro/Other/Media/3rd Party/R5/Human chorionic gonadotropin table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Human chorionic gonadotropin table - Diagram.webp|620]]
 
 *3rd Party, R5 · Table · Human chorionic gonadotropin, adds thyroid and disease associations that R5 does not teach*
 
@@ -426,7 +426,7 @@ flowchart TD
     - It is filled with maternal blood from the maternal artery and drains into the maternal vein
     - It is the **maternal placental capillary**
 
-![[Repro/Other/Media/3rd Party/R5/Placental structure and maternal fetal circulation - Diagram.png|600]]
+![[Repro/Other/Media/3rd Party/R5/Placental structure and maternal fetal circulation - Diagram.webp|600]]
 
 *3rd Party, R5 · Diagram · Placental structure and maternal fetal circulation*
 
@@ -438,13 +438,13 @@ flowchart TD
 
 - The unit figure labels myometrium, chorionic villus, maternal vein, maternal artery, fetal arteriole, fetal venule, maternal portion of placenta, decidual cells (maternal), intervillous space, mature chorionic villus, chorionic plate, umbilical arteries, umbilical vein, and flow from and to the mother and fetus
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Maternal Placental Fetal Unit - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Maternal Placental Fetal Unit - Diagram.webp|620]]
 
 *Lecture Slides Photos, R5 · Maternal–placental–fetal unit, RLS p. 15*
 
 *Sources RLS p. 15, Lecture Slides p. 15, Lecture Notes p. 4, Part 2 transcript pp. 3–4*
 
-![[Repro/Other/Media/3rd Party/R5/Structure of the placental barrier - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R5/Structure of the placental barrier - Diagram.webp|640]]
 
 *3rd Party, R5 · Diagram · Structure of the placental barrier*
 
@@ -452,7 +452,7 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Placental gas and nutrient exchange*
 
-![[Repro/Other/Media/3rd Party/R5/Mature placenta 2 - Histology.png|600]]
+![[Repro/Other/Media/3rd Party/R5/Mature placenta 2 - Histology.webp|600]]
 
 *3rd Party, R5 · Histology · Mature placenta 2*
 
@@ -477,11 +477,11 @@ flowchart TD
 
 *Sources RLS p. 16, Lecture Slides p. 16, Lecture Notes p. 4, Part 2 transcript pp. 3–4*
 
-![[Repro/Other/Media/3rd Party/R5/Cross section of umbilical cord - Histology.png|480]]
+![[Repro/Other/Media/3rd Party/R5/Cross section of umbilical cord - Histology.webp|480]]
 
 *3rd Party, R5 · Histology · Cross section of umbilical cord*
 
-![[Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.webp|620]]
 
 *3rd Party, R5 · Pearl · Umbilical vein and artery blood flow direction*
 
@@ -538,7 +538,7 @@ flowchart TD
     - The Lecture Notes describe hPL as similar in structure and function to growth hormone and prolactin
     - The Lecture Slides annotation states that mild maternal hyperglycemia facilitates fetal glucose uptake, while excessive insulin resistance can produce gestational diabetes and excessive fetal growth that may complicate delivery
 
-![[Repro/Other/Media/3rd Party/R5/Human placental lactogen table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Human placental lactogen table - Diagram.webp|620]]
 
 *3rd Party, R5 · Table · Human placental lactogen*
 
@@ -551,7 +551,7 @@ flowchart TD
     - Estrogen has the opposite effect and favors contraction, but progesterone dominates during pregnancy
     - Both circulating hormones stay high through gestation
 
-![[Repro/Other/Media/3rd Party/R5/Progesterone table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Progesterone table - Diagram.webp|620]]
 
 *3rd Party, R5 · Table · Progesterone, adds details beyond R5*
 
@@ -571,7 +571,7 @@ flowchart TD
     - Aromatase is the enzyme that converts androgens to estrogens
     - 16α-hydroxylase converts them to estriol (E3)
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.png|340]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.webp|340]]
 
 *Lecture Slides Photos, R5 · Steroid synthesis from cholesterol to estriol, RLS p. 19*
 
@@ -586,7 +586,7 @@ flowchart TD
     - The diagram shows pregnenolone entering the fetus, becoming DHEA-sulfate (an adrenal androgen precursor) in the fetal adrenal gland and 16-OH DHEA-sulfate in the fetal liver, and returning to the placenta, where sulfatase (an enzyme that removes sulfate) and aromatase give estriol (E3)
     - Estriol then passes to the mother
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.webp|440]]
 
 *Lecture Slides Photos, R5 · Placental progesterone and estriol synthesis across mother, placenta, and fetus, RLS p. 19*
 
@@ -624,7 +624,7 @@ flowchart TD
 - Progesterone and estrogen both rise throughout pregnancy, but progesterone stays higher
     - Progesterone suppresses uterine smooth muscle contraction and so maintains the pregnancy
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Hormones of Pregnancy - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Hormones of Pregnancy - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Hormones of pregnancy across weeks, RLS p. 20*
 
@@ -640,7 +640,7 @@ flowchart TD
     - hCG peaks early at about week 10 and then declines, while progesterone, estriol, and prolactin keep increasing
     - The bar above the graph marks corpus luteum early and placenta later
 
-![[Repro/Other/Media/3rd Party/R5/Hormone levels across gestation - Diagram.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Hormone levels across gestation - Diagram.webp|560]]
 
 *3rd Party, R5 · Diagram · Hormone levels across gestation, plots hPL and estrogens where the R5 slide plots estriol*
 
@@ -697,11 +697,11 @@ flowchart TD
         - Without extra cells the blood would be diluted, which the lecturer likens to anemia
     - The Lecture Slides annotation states that inadequate matching red cell expansion can cause hemodilution (dilution of the blood) and physiological anemia
 
-![[Repro/Other/Media/3rd Party/R5/Maternal cardiopulmonary adaptations to pregnancy - Table.png|480]]
+![[Repro/Other/Media/3rd Party/R5/Maternal cardiopulmonary adaptations to pregnancy - Table.webp|480]]
 
 *3rd Party, R5 · Table · Maternal cardiopulmonary adaptations to pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Hematologic changes of pregnancy - Table.png|340]]
+![[Repro/Other/Media/3rd Party/R5/Hematologic changes of pregnancy - Table.webp|340]]
 
 *3rd Party, R5 · Table · Hematologic changes of pregnancy*
 
@@ -717,7 +717,7 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Renal adaptations during pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Pulmonary changes in pregnancy - Table.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Pulmonary changes in pregnancy - Table.webp|560]]
 
 *3rd Party, R5 · Table · Pulmonary changes in pregnancy*
 
@@ -729,7 +729,7 @@ flowchart TD
     - Tubular reabsorption of Na+, Cl−, and water rises by about 50%, with the same rise in glomerular filtration, which keeps water balance
     - The Lecture Notes add that renal blood flow rises along with glomerular filtration
 
-![[Repro/Other/Media/3rd Party/R5/Renal & urinary changes in normal pregnancy - Table.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Renal & urinary changes in normal pregnancy - Table.webp|560]]
 
 *3rd Party, R5 · Table · Renal & urinary changes in normal pregnancy*
 
@@ -765,7 +765,7 @@ flowchart TD
     - They describe the ratio change as time dependent
     - Progesterone normally suppresses uterine smooth muscle contraction to maintain pregnancy, and functional progesterone withdrawal means its activity falls even though circulating levels stay high
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Hormone Levels During Pregnancy - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Hormone Levels During Pregnancy - Diagram.webp|560]]
 
 *Lecture Slides Photos, R5 · hCG, estrogens, and progesterone across pregnancy to parturition, RLS p. 24*
 
@@ -786,7 +786,7 @@ flowchart TD
     - ACTH also stimulates the placenta to release estrogen
     - Both actions raise the E/P ratio
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Fetal hypothalamic–pituitary–adrenal axis, RLS p. 25, the source slide clips the right edge*
 
@@ -821,7 +821,7 @@ flowchart TD
 
 - Hormones and mechanical forces together form a positive feedback cycle that ends with completion of parturition
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Cervical Stretch Oxytocin Positive Feedback - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Cervical Stretch Oxytocin Positive Feedback - Diagram.webp|520]]
 
 *Lecture Slides Photos, R5 · Cervical stretch and oxytocin positive feedback, RLS p. 26*
 
@@ -867,7 +867,7 @@ flowchart TD
     - These stages do not accurately describe the underlying hormonal changes
     - The four phases give a physiological framework that relates hormonal changes to observable clinical events
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Phases of Parturition and Stages of Labor full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Phases of Parturition and Stages of Labor full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R5 · Phases of parturition and stages of labor, RLS p. 27*
 
@@ -936,7 +936,7 @@ flowchart TD
 
 - Question practice names estrogen and progesterone as the main inhibitors of prolactin's lactogenic effect in pregnancy
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Lactation full slide - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Lactation full slide - Diagram.webp|600]]
 
 *Lecture Slides Photos, R5 · Lactation is blocked in pregnancy and starts after delivery, RLS p. 32*
 
@@ -948,7 +948,7 @@ flowchart TD
     - The ducts merge into the lactiferous sinus just before the nipple
     - The figure labels pectoralis major, adipose tissue, lobules and alveoli, lactiferous sinus (ampulla), lactiferous duct, nipple, areola, lobule, and alveoli
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Mammary Gland Structure and Milk Ejection - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Mammary Gland Structure and Milk Ejection - Diagram.webp|700]]
 
 *Lecture Slides Photos, R5 · Mammary gland structure and milk ejection, RLS p. 33*
 
@@ -970,7 +970,7 @@ flowchart TD
         - They contract to eject milk from the alveolar lumen into the ductule or lactiferous ducts, which is milk let-down
     - The alveolar diagram separates milk synthesis and secretion into the lumen by inner epithelial cells from milk ejection by the surrounding myoepithelial cells
 
-![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.webp|640]]
 
 *3rd Party, R5 · Diagram · Milk production*
 
@@ -986,7 +986,7 @@ flowchart TD
     - **Oxytocin is responsible for milk ejection (let-down)** from the alveolar lumen to the ductules by contracting myoepithelial cells that carry oxytocin receptors
     - **Baby suckling connects the two and starts a positive feedback loop**, as neurogenic signaling increases pituitary release of prolactin and oxytocin during nursing
 
-![[Repro/Other/Media/3rd Party/R5/Lactation table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Lactation table - Diagram.webp|620]]
 
 *3rd Party, R5 · Table · Lactation, adds breast milk detail beyond R5*
 

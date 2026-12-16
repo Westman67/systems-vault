@@ -36,7 +36,7 @@ cssclasses:
 - **Ureter** is folded transitional epithelium around a stellate lumen
 - **Bladder** shows dome-shaped, sometimes binucleate umbrella cells and interwoven muscle with dense irregular connective tissue
 
-![[Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png|520]]
+![[Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.webp|520]]
 
 *R1 · Normal anatomy of nephrons and vasa recta*
 

@@ -47,7 +47,7 @@ cssclasses:
     - The receptors sit mainly on the parathyroid chief cell surface, which is the most important site, and are also in the thick ascending limb of the loop of Henle and the distal convoluted tubule
     - In the kidney they help regulate calcium reabsorption and urinary calcium excretion
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Calcium Regulation by PTH Feedback - Diagram.png|380]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Calcium Regulation by PTH Feedback - Diagram.webp|380]]
 
 *Lecture Slides Photos, E16 · Low serum calcium acts through CaSR to raise PTH, which raises calcitriol, intestinal calcium absorption, renal calcium reabsorption, renal phosphate excretion, and bone resorption, RLS p. 3*
 
@@ -62,7 +62,7 @@ cssclasses:
 
 *Sources RLS p. 3, Lecture Slides p. 2, Tran p. 1*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/FGF23 Effects on Kidney and Intestine - Diagram.png|340]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/FGF23 Effects on Kidney and Intestine - Diagram.webp|340]]
 
 *Lecture Slides Photos, E16 · FGF23 from bone lowers the renal sodium-phosphate cotransporters NaPi-2a and NaPi-2c and lowers 1-alpha hydroxylase and calcitriol, so phosphate excretion rises, phosphate absorption falls, and serum phosphate falls, RLS p. 5*
 
@@ -89,7 +89,7 @@ cssclasses:
 - **Impaired renal function alters phosphate handling and FGF23 signaling**
     - **Chronic kidney disease can therefore give phosphate retention, reduced calcitriol production, decreased intestinal calcium absorption, and compensatory secondary hyperparathyroidism**
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vitamin D Homeostasis - Diagram.png|440]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vitamin D Homeostasis - Diagram.webp|440]]
 
 *Lecture Slides Photos, E16 · Vitamin D homeostasis with skin synthesis, liver CYP2R1, kidney CYP27B1 stimulated by PTH and inhibited by FGF23, and the vitamin D receptor in the gut, RLS p. 4*
 
@@ -113,7 +113,7 @@ cssclasses:
     - **Most laboratories report total serum calcium and not ionized calcium, and because total calcium includes bound and unbound fractions, abnormal protein levels can give an apparently abnormal calcium despite normal active calcium**
     - An abnormal total calcium does not by itself mean a true disturbance of calcium homeostasis
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Total Serum Calcium Fractions - Diagram.png|340]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Total Serum Calcium Fractions - Diagram.webp|340]]
 
 *Lecture Slides Photos, E16 · Total serum calcium as ionized 50%, protein-bound 41%, and anion-complexed 9%, RLS p. 6*
 
@@ -121,7 +121,7 @@ cssclasses:
     - **In acidemia hydrogen ions occupy more sites and displace calcium, so ionized calcium rises, and in alkalemia more binding sites are open, so ionized calcium falls without a necessary change in total calcium**
     - **Acute hyperventilation, which causes respiratory alkalosis, can therefore cause perioral paresthesias, muscle spasms, and tetany despite a normal total calcium**
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram.png|420]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram.webp|420]]
 
 *Lecture Slides Photos, E16 · Albumin binding of H+ and Ca2+ in acidemia, which raises ionized calcium, and in alkalemia, which lowers it, RLS p. 7*
 
@@ -212,7 +212,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 
 *Sources RLS pp. 10–11, Lecture Slides pp. 8–9, Tran p. 5*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.png|230]] ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.png|230]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.webp|230]] ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.webp|230]]
 
 
 *Lecture Slides Photos, E16 · Trousseau sign on the left and Chvostek sign on the right, RLS p. 12*
@@ -224,7 +224,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - **Hypocalcemia prolongs the QT interval and hypercalcemia shortens it**
     - Unrecognized QT prolongation can raise the risk of arrhythmia in severe hypocalcemia
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.png|440]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.webp|440]]
 
 *Lecture Slides Photos, E16 · ECG of hypocalcemia with a prolonged QT interval, RLS p. 12*
 
@@ -241,7 +241,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - It is named after Swiss surgeon Emil Looser, and the Milkman name honors the American radiologist Louis Arthur Milkman, who described the findings in 1930 and 1934
     - It represents unmineralized osteoid deposited at sites of stress or along nutrient vessels
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vit D Deficiency Shoulder Radiograph - Radiograph.png|300]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vit D Deficiency Shoulder Radiograph - Radiograph.webp|300]]
 
 *Lecture Slides Photos, E16 · Shoulder radiograph with an arrow on a Looser zone, RLS p. 13*
 
@@ -251,12 +251,12 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - **A rachitic rosary is bead-like enlargement of the costochondral junctions from impaired mineralization and overgrowth of cartilage, caused by severe deficiency of vitamin D and calcium**
     - Weak, poorly mineralized bone bows under weight-bearing, and unmineralized cartilage at the growth plates explains their radiographic widening
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Bowed Legs - Clinical Photo.png|200]] ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Knee Radiograph - Radiograph.png|200]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Bowed Legs - Clinical Photo.webp|200]] ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Knee Radiograph - Radiograph.webp|200]]
 
 
 *Lecture Slides Photos, E16 · Bowed legs and a knee radiograph with cupping, fraying, and splaying, RLS p. 14*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Wrist Radiograph - Radiograph.png|420]] ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Hand Photo - Clinical Photo.png|240]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Wrist Radiograph - Radiograph.webp|420]] ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Hand Photo - Clinical Photo.webp|240]]
 
 *Lecture Slides Photos, E16 · Wrist radiograph with growth plate widening, irregular fraying, cupping, and splaying, and a clinical wrist, RLS p. 14*
 
@@ -311,7 +311,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 
 *Sources RLS p. 18, Lecture Slides p. 16, Tran pp. 6, 9*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.png|360]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.webp|360]]
 
 *Lecture Slides Photos, E16 · Plasma PTH against serum ionized calcium with secondary hyperparathyroidism at upper left, primary hyperparathyroidism at upper right, primary hypoparathyroidism at lower left, and PTH-independent hypercalcemia at lower right, RLS p. 18*
 
@@ -320,7 +320,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - The plot comes from a calcium citrate infusion protocol in 38 normal subjects for the sigmoid curve
     - **The key principle is deciding whether the PTH response is appropriate for the concurrent calcium**
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Serum PTH versus Total Calcium Scatter Plot - Diagram.png|340]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Serum PTH versus Total Calcium Scatter Plot - Diagram.webp|340]]
 
 *Lecture Slides Photos, E16 · Serum PTH against total calcium with normal, hypoparathyroid, primary hyperparathyroid, and malignancy groups, RLS p. 19*
 
@@ -342,7 +342,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - Other findings are mild PR prolongation, QRS widening, and J waves (Osborn waves, a deflection at the junction of the QRS complex and ST segment)
     - **The lecturer emphasizes that hypercalcemia can mimic myocardial infarction on ECG through ST-T abnormalities, so assess the QT interval, the distribution of changes, and cardiac biomarkers**
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.png|480]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.webp|480]]
 
 *Lecture Slides Photos, E16 · ST-segment elevation and shortening, QT shortening, biphasic or widened T waves, and J waves, RLS p. 21*
 
@@ -396,7 +396,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - It does not make sense to order PTHrP in parathyroid-mediated hypercalcemia
 - **Hypercalcemia of malignancy usually rises rapidly, is more symptomatic, and reaches higher calcium values, and values above 13 mg/dL are unusual in PHPT and more common in malignancy**
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia of Malignancy Mechanisms - Diagram.png|440]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia of Malignancy Mechanisms - Diagram.webp|440]]
 
 *Lecture Slides Photos, E16 · Mechanisms of hypercalcemia of malignancy with PTHrP, PTH, 1,25-dihydroxyvitamin D, and osteolysis and their frequencies and tumor types, RLS p. 24*
 
@@ -418,7 +418,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - **The lecture also says to get the calcium back to normal before treating the underlying cause**
 - Disease-specific treatment is parathyroidectomy or monitoring for hyperparathyroidism, a low-calcium diet with glucocorticoids and treatment of the disease for granulomatous disease, and no treatment for FHH
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Calcium Homeostasis Feedback Cycle - Diagram.png|340]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Calcium Homeostasis Feedback Cycle - Diagram.webp|340]]
 
 *Lecture Slides Photos, E16 · Closing calcium homeostasis cycle with PTH and calcitonin, RLS p. 27*
 

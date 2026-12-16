@@ -45,15 +45,15 @@ cssclasses:
 - Internal tract structures include epididymis (coiled duct where sperm mature), vas deferens (duct carrying sperm onward), seminal vesicles (glands adding fluid to semen), ejaculatory duct, prostate, and bulbourethral glands (small glands adding a lubricating fluid)
     - Penis and scrotum are external
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Reproductive System Genetic Gonadal Phenotypic Sex - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Reproductive System Genetic Gonadal Phenotypic Sex - Diagram.webp|600]]
 
 *Lecture Slides Photos, R2 · Genetic, gonadal, and phenotypic sex, RLS p. 3*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Male Reproductive System Sagittal Section - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Male Reproductive System Sagittal Section - Diagram.webp|560]]
 
 *Lecture Slides Photos, R2 · Male reproductive system sagittal section, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Testis and Epididymis Structure - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Testis and Epididymis Structure - Diagram.webp|460]]
 
 *Lecture Slides Photos, R2 · Testis and epididymis structure, RLS p. 6*
 
@@ -77,15 +77,15 @@ cssclasses:
 
 - The annotated slides state 46 chromosomes for diploid and 23 for haploid germ cells
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Seminiferous Tubules Site of Spermatogenesis - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Seminiferous Tubules Site of Spermatogenesis - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Seminiferous tubules as the site of spermatogenesis, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Spermatogenesis Germ Cell Stages - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Spermatogenesis Germ Cell Stages - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Spermatogenesis germ cell stages, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Leydig Cells and Seminiferous Tubules - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Leydig Cells and Seminiferous Tubules - Histology.webp|460]]
 
 *Lecture Slides Photos, R2 · Leydig cells and seminiferous tubules, RLS p. 9, image credited to Brian Bich, Lake Superior College on the source slide*
 
@@ -112,15 +112,15 @@ flowchart TD
 
 *Sources RLS pp. 7–9, Lecture Slides p. 8, transcript pp. 2–3*
 
-![[Repro/Other/Media/3rd Party/R2/Page 649 - Spermatogenesis and Spermiogenesis - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R2/Page 649 - Spermatogenesis and Spermiogenesis - Diagram.webp|640]]
 
 *3rd Party, R2 · Diagram · Spermatogenesis and Spermiogenesis*
 
-![[Repro/Other/Media/3rd Party/R2/Spermiogenesis - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Spermiogenesis - Diagram.webp|520]]
 
 *3rd Party, R2 · Diagram · Spermiogenesis*
 
-![[Repro/Other/Media/3rd Party/R2/Convoluted seminiferous tubule - Histology.png|640]]
+![[Repro/Other/Media/3rd Party/R2/Convoluted seminiferous tubule - Histology.webp|640]]
 
 *3rd Party, R2 · Histology · Convoluted seminiferous tubule*
 
@@ -137,13 +137,13 @@ flowchart TD
 - The Lecture Notes say sperm spend about a month in the epididymis
     - They may be stored in the tail and vas deferens for several months
 
-![[Repro/Other/Media/3rd Party/R2/Sperm production pathway - Diagram.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Sperm production pathway - Diagram.webp|560]]
 
 *3rd Party, R2 · Diagram · Sperm production pathway*
 
 - **The Lecture Notes give an average sperm-count range of 60–100 million/mL**
 
-![[Repro/Other/Media/3rd Party/R2/Efferent duct of the epididymis - Histology.png|640]]
+![[Repro/Other/Media/3rd Party/R2/Efferent duct of the epididymis - Histology.webp|640]]
 
 *3rd Party, R2 · Histology · Efferent duct of the epididymis*
 
@@ -151,7 +151,7 @@ flowchart TD
     - They contribute fructose (a critical nutrient for sperm) and semenogelin (a protein that promotes coagulation of semen into a gel-like coagulum)
     - Semenogelin helps form a post-ejaculatory coagulum (the gel-like clot semen forms immediately after ejaculation)
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Seminal Vesicle Sagittal Section - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Seminal Vesicle Sagittal Section - Diagram.webp|560]]
 
 *Lecture Slides Photos, R2 · Seminal vesicle and neighboring accessory glands, RLS p. 14*
 
@@ -165,7 +165,7 @@ flowchart TD
 - Emission empties the vas deferens and accessory glands into the urethra
     - Ejaculation propels semen outward
 
-![[Repro/Other/Media/3rd Party/R2/Ejaculatory pathway mnemonic (SEVEN UP) - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R2/Ejaculatory pathway mnemonic (SEVEN UP) - Pearl.webp|620]]
 
 *3rd Party, R2 · Pearl · Ejaculatory pathway mnemonic (SEVEN UP)*
 
@@ -187,11 +187,11 @@ flowchart TD
 
 - The transcript mentions phosphodiesterase inhibition (blocking the enzyme that breaks down cGMP) as a way of prolonging cGMP action
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Penis Sagittal and Cross Section - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Penis Sagittal and Cross Section - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Penis sagittal and cross section, RLS p. 17*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Mechanism of Penile Erection - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Mechanism of Penile Erection - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Mechanism of penile erection, RLS p. 18*
 
@@ -220,7 +220,7 @@ flowchart TD
 
 *Sources RLS pp. 17–18, Lecture Notes p. 3, transcript pp. 5–6*
 
-![[Repro/Other/Media/3rd Party/R2/Male sexual response innervation mnemonic (Point, Squeeze, Shoot) - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R2/Male sexual response innervation mnemonic (Point, Squeeze, Shoot) - Pearl.webp|620]]
 
 *3rd Party, R2 · Pearl · Male sexual response innervation mnemonic (Point, Squeeze, Shoot)*
 
@@ -243,17 +243,17 @@ flowchart TD
 - **Inhibin B selectively suppresses pituitary FSH, not LH**
     - Inhibin B is a peptide hormone made by Sertoli cells
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Sertoli Cells in Seminiferous Tubule - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Sertoli Cells in Seminiferous Tubule - Diagram.webp|460]]
 
 *Lecture Slides Photos, R2 · Sertoli cells, Leydig cells, and seminiferous tubules, RLS p. 11*
 
 *Sources RLS pp. 4, 9, 11–12, and 29, Lecture Slides pp. 11–12, Lecture Notes pp. 1, 3–4, and 7, PQ answered pp. 2–3*
 
-![[Repro/Other/Media/3rd Party/R2/Page 648 - Seminiferous Tubule Regulation - Diagram.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Page 648 - Seminiferous Tubule Regulation - Diagram.webp|560]]
 
 *3rd Party, R2 · Diagram · Seminiferous Tubule Regulation*
 
-![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.webp|620]]
 
 *3rd Party, R2 · Pearl · Leydig and Sertoli cell roles*
 
@@ -263,7 +263,7 @@ flowchart TD
 
 - The lecture starts from cholesterol and depicts progesterone → androstenedione → testosterone
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Sex hormone synthesis pathways in the testes, RLS p. 20*
 
@@ -281,7 +281,7 @@ flowchart TD
     - Androstenedione is a weak androgen, described as roughly one-tenth the potency of testosterone
     - DHT is roughly three times as potent as testosterone
 
-![[Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.webp|600]]
 
 *3rd Party, R2 · Table · Overview of androgens*
 
@@ -341,13 +341,13 @@ flowchart TD
     - They assign Müllerian-duct regression to Sertoli anti-Müllerian hormone
     - They direct full sexual-differentiation detail to a later lecture
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Androgenic Effects of Testosterone - Diagram.png|660]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Androgenic Effects of Testosterone - Diagram.webp|660]]
 
 *Lecture Slides Photos, R2 · Androgenic effects of testosterone, RLS p. 10*
 
 *Sources RLS pp. 10 and 21, PQ answered p. 1*
 
-![[Repro/Other/Media/3rd Party/R2/5-alpha reductase deficiency - Table.png|520]]
+![[Repro/Other/Media/3rd Party/R2/5-alpha reductase deficiency - Table.webp|520]]
 
 *3rd Party, R2 · Table · 5-alpha reductase deficiency*
 
@@ -357,7 +357,7 @@ flowchart TD
 
 - Exogenous testosterone can maintain peripheral androgenic effects while suppressing the HPG axis and sperm production
 
-![[Repro/Other/Media/3rd Party/R2/Testosterone, methyltestosterone table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R2/Testosterone, methyltestosterone table - Diagram.webp|620]]
 
 *3rd Party, R2 · Table · Testosterone, methyltestosterone, adds methyltestosterone beyond R2*
 
@@ -390,11 +390,11 @@ flowchart TD
 
 - It describes a lower FSH/LH ratio later in adulthood rather than as the initiating pubertal event
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Testosterone and Gonadotropins Across Lifespan - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Testosterone and Gonadotropins Across Lifespan - Diagram.webp|620]]
 
 *Lecture Slides Photos, R2 · Testosterone and gonadotropins across the lifespan, RLS p. 28*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Events of Male Puberty - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Events of Male Puberty - Diagram.webp|520]]
 
 *Lecture Slides Photos, R2 · Events of male puberty, RLS p. 25*
 
@@ -407,7 +407,7 @@ flowchart TD
 
 - Excessive activation is linked to central precocious puberty (puberty caused by premature activation of the HPG axis)
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.webp|380]]
 
 *Lecture Slides Photos, R2 · Kisspeptin and GnRH neuron pathway, RLS p. 27*
 
@@ -441,7 +441,7 @@ flowchart TD
 
 - Loss of testosterone feedback in aging helps explain rising LH/FSH despite lower sperm production
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Negative Feedback Control of HPT Axis - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Negative Feedback Control of HPT Axis - Diagram.webp|600]]
 
 *Lecture Slides Photos, R2 · Negative feedback control of the hypothalamic-pituitary-testis axis, RLS p. 29*
 
@@ -501,7 +501,7 @@ flowchart TD
 
 - Continuous GnRH agonist exposure ultimately lowers LH/FSH and testicular testosterone
 
-![[Repro/Other/Media/3rd Party/R2/Gonadotropin-releasing hormone analogs table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R2/Gonadotropin-releasing hormone analogs table - Diagram.webp|620]]
 
 *3rd Party, R2 · Table · Gonadotropin-releasing hormone analogs, adds other agonists and clinical uses that R2 does not teach*
 
@@ -515,7 +515,7 @@ flowchart TD
     - Intratesticular testosterone and Sertoli support fall
     - Subfertility or infertility can result despite high circulating androgen
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Clinical Significance of HPG Feedback Control - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Clinical Significance of HPG Feedback Control - Diagram.webp|700]]
 
 *Lecture Slides Photos, R2 · Clinical significance of HPG feedback control with exogenous testosterone, RLS p. 32*
 

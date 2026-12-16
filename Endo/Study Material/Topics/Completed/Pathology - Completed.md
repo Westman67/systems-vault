@@ -77,11 +77,11 @@ flowchart LR
     - Arrested thyroid descent from the foramen cecum leaves functional tissue at the base of the tongue
     - Incomplete obliteration of the thyroglossal duct forms a **midline cyst** that elevates on swallowing or tongue protrusion
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroglossal duct cyst.png|580]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroglossal duct cyst.webp|580]]
 
 *Brick, EX.1 · Midline thyroglossal duct cyst moving on swallowing or tongue protrusion*
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Ectopic thyroid tissue.png|380]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Ectopic thyroid tissue.webp|380]]
 
 *Brick, EX.1 · Lingual ectopic thyroid tissue at the tongue base*
 
@@ -99,11 +99,11 @@ flowchart LR
 - **Hormone resistance** presents with **normal or elevated hormone levels alongside failed target-tissue action** because receptor loss or uncoupling opens the feedback loop
 - **JAK-STAT dysregulation** links directly to hematologic and solid tumors, and signaling errors broadly underlie **cancer, autoimmune disorders, and diabetes**
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Laron syndrome and short stature.png|600]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Laron syndrome and short stature.webp|600]]
 
 *Brick, EX.3 · GH deficiency versus Laron syndrome GH receptor resistance*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.webp|560]]
 
 *Lecture Slides, E3 · Constitutively active ERα Y537S mutation and endocrine therapy resistance*
 
@@ -179,11 +179,11 @@ flowchart TD
     - **Hypothalamic or stalk lesions sever tonic dopamine inhibition and raise prolactin** while lowering other anterior pituitary hormones
     - **Intrinsic pituitary destruction lowers prolactin** alongside other anterior hormones
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Mass Bitemporal Hemianopia Visual Pathway - Diagram.png|520]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Mass Bitemporal Hemianopia Visual Pathway - Diagram.webp|520]]
 
 *Lecture Slides, E5 · Optic chiasm compression producing bitemporal hemianopia*
 
-| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Adenoma Gross Brain - Gross.png\|330]] | ![[Endo/Other/Media/E11 - Pituitary Diseases/Large Sellar Mass Gadolinium MRI - MRI.png\|330]] |
+| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Adenoma Gross Brain - Gross.webp\|330]] | ![[Endo/Other/Media/E11 - Pituitary Diseases/Large Sellar Mass Gadolinium MRI - MRI.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E5 · Large sellar pituitary adenoma at the skull base* | *Lecture Slides, E11 · Large sellar mass with chiasmal compression on MRI* |
 
@@ -205,19 +205,19 @@ flowchart TD
     - **Ventromedial hypothalamic injury (e.g., stroke)** causes **insatiable appetite and hyperphagia**
     - **Lateral hypothalamic injury** causes **anorexia**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Aplasia Hypoplasia Stalk Interruption Types - Diagram.png|480]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Aplasia Hypoplasia Stalk Interruption Types - Diagram.webp|480]]
 
 *Lecture Slides, E5 · Congenital pituitary hypoplasia, ectopic posterior pituitary, and stalk interruption*
 
-| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Rathke Cleft Cyst MRI - Radiograph.png\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Rathke Cleft Cyst Histology - Histology.png\|330]] |
+| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Rathke Cleft Cyst MRI - Radiograph.webp\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Rathke Cleft Cyst Histology - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E5 · Cystic sellar Rathke cleft cyst on sagittal MRI* | *Lecture Slides, E5 · Rathke cleft cyst ciliated epithelium* |
 
-| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis MRI - Radiograph.png\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis Histology - Histology.png\|330]] |
+| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis MRI - Radiograph.webp\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis Histology - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E5 · Lymphocytic hypophysitis mimicking PitNET on MRI* | *Lecture Slides, E5 · Lymphocytic infiltrate in hypophysitis* |
 
-![[Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.png|480]]
+![[Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.webp|480]]
 
 *Brick, EX.12 · Lateral versus ventromedial hypothalamic lesion syndromes*
 
@@ -240,15 +240,15 @@ flowchart TD
     - **Gonadotroph adenoma is the most common nonfunctioning PitNET**, almost always without clinical hypergonadism
     - **Corticotroph adenoma** drives Cushing disease (Section 5), and **thyrotroph adenoma** is a rare cause of TSH-driven hyperthyroidism (Section 3)
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.png|560]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.webp|560]]
 
 *Lecture Slides, E5 · Intact reticulin in hyperplasia versus disrupted reticulin in PitNET*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Histology and IHC Panels by Subtype - Histology.png|640]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Histology and IHC Panels by Subtype - Histology.webp|640]]
 
 *Lecture Slides, E5 · PitNET histology and immunohistochemistry lineage panels*
 
-| ![[Endo/Other/Media/E11 - Pituitary Diseases/Facial Features of Acromegaly - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png\|330]] |
+| ![[Endo/Other/Media/E11 - Pituitary Diseases/Facial Features of Acromegaly - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E11 · Coarsened facial and jaw features of acromegaly* | *Lecture Slides, E11 · Lactotroph macroadenoma shrinkage on cabergoline* |
 
@@ -261,11 +261,11 @@ flowchart TD
 | **Genetics** | **CTNNB1** (beta-catenin) mutation | **BRAF V600E** mutation |
 | **Cysts and imaging** | **Calcified cysts with cholesterol-rich machinery-oil fluid** | Typically **solid or non-calcified** |
 
-| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Adamantinomatous Craniopharyngioma Histology - Histology.png\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Papillary Craniopharyngioma Histology - Histology.png\|330]] |
+| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Adamantinomatous Craniopharyngioma Histology - Histology.webp\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Papillary Craniopharyngioma Histology - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E5 · Adamantinomatous craniopharyngioma with wet keratin* | *Lecture Slides, E5 · Papillary craniopharyngioma squamous papillae* |
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Craniopharyngioma MRI and CT - Radiograph.png|560]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Craniopharyngioma MRI and CT - Radiograph.webp|560]]
 
 *Lecture Slides, E5 · Calcified childhood adamantinomatous versus non-calcified adult papillary craniopharyngioma*
 
@@ -368,27 +368,27 @@ flowchart LR
 | **Riedel thyroiditis** | Rock-hard fixed neck mass, **IgG4-related**, may compress parathyroids | Low or variable | **Dense fibrosis extending OUTSIDE capsule** |
 | **Exogenous thyrotoxicosis** | Surreptitious or over-replaced thyroid hormone, low thyroglobulin | **Low / absent** | **Atrophic gland** |
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.png|600]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.webp|600]]
 
 *Lecture Slides, E12 · Thyroid autoantibody targets and clinical disease links*
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Gross - Gross.png\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Microscopic Panel 1 - Histology.png\|330]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Gross - Gross.webp\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Microscopic Panel 1 - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E12 · Beefy-red Graves thyroid gland* | *Lecture Slides, E12 · Tall columnar cells, papillary infoldings, and scalloped colloid* |
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Gross - Gross.png\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 2 - Histology.png\|330]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Gross - Gross.webp\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 2 - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E12 · Pale fish-flesh Hashimoto thyroid* | *Lecture Slides, E12 · Lymphoid follicles with germinal centers* |
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 3 - Histology.png\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/De Quervain Thyroiditis Microscopic - Histology.png\|330]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 3 - Histology.webp\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/De Quervain Thyroiditis Microscopic - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E12 · Hürthle cell metaplasia with lymphocytes* | *Lecture Slides, E12 · Granulomas with giant cells in de Quervain thyroiditis* |
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Gross - Gross.png\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Microscopic High Power - Histology.png\|330]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Gross - Gross.webp\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Microscopic High Power - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E12 · Firm extracapsular fibrotic mass in Riedel thyroiditis* | *Lecture Slides, E12 · Dense hyalinized fibrosis without Hürthle cells* |
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.png|380]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.webp|380]]
 
 *Lecture Slides, E12 · Infiltrative ophthalmopathy (exophthalmos) in Graves disease*
 
@@ -412,15 +412,15 @@ flowchart LR
     - Expanding nodules compress neighbors to cause **ischemia, hemorrhage, fibrosis, and calcification**
     - Autonomous nodules cause **toxic multinodular goiter (Plummer disease)**, and **coexisting cancer must be excluded** in asymmetric or dominant nodules
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Colloid Goiter Iodine Deficiency - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Diffuse Colloid Goiter - Histology.png\|330]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Colloid Goiter Iodine Deficiency - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Diffuse Colloid Goiter - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E12 · Diffuse colloid goiter from iodine deficiency* | *Lecture Slides, E12 · Dilated colloid-filled follicles with flattened epithelium* |
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Gross Specimen - Gross.png\|330]] | ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Gross Specimen - Gross.webp\|330]] | ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E12 · Multinodular goiter gross cut surface* | *Lecture Slides, E10 · Untreated congenital hypothyroidism (cretinism)* |
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Microscopic Labeled - Histology.png|480]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Microscopic Labeled - Histology.webp|480]]
 
 *Lecture Slides, E12 · Multinodular goiter showing variable follicle sizes, fibrosis, and cystic change*
 
@@ -497,35 +497,35 @@ flowchart TD
     - **TSH is the first test** in a thyroid nodule, **calcitonin and CEA** evaluate medullary carcinoma, **germline RET testing** is performed in every medullary patient, and **thyroglobulin is a post-treatment surveillance marker rather than a new-nodule diagnostic test**
     - **AJCC staging predicts mortality**, whereas **ATA recurrence risk predicts persistent or recurrent disease**, and both guide management
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Classification of Thyroid Tumors by Cellular Origin - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Classification of Thyroid Tumors by Cellular Origin - Diagram.webp|560]]
 
 *Lecture Slides, E18 · Classification of thyroid tumors by cellular origin*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.png|460]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.webp|460]]
 
 *Lecture Slides, E18 · Papillary thyroid carcinoma showing Orphan Annie nuclei, grooves, pseudoinclusions, and psammoma bodies*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.webp|560]]
 
 *Lecture Slides, E18 · Follicular thyroid carcinoma proven by vascular invasion within the capsule*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Oncocytic Thyroid Carcinoma - Histology.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Oncocytic Thyroid Carcinoma - Histology.webp|560]]
 
 *Lecture Slides, E18 · Oncocytic (Hürthle cell) thyroid carcinoma morphology*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Thyroid Carcinoma - Histology.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Thyroid Carcinoma - Histology.webp|560]]
 
 *Lecture Slides, E18 · Medullary thyroid carcinoma nests with extracellular amyloid and stippled chromatin*
 
-| ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Giant Cell - Histology.png\|330]] | ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Giant Cell - Histology.webp\|330]] | ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E18 · Pleomorphic giant-cell anaplastic carcinoma* | *Lecture Slides, E18 · Rapidly enlarging hard neck mass in anaplastic carcinoma* |
 
-| ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Tracheal Compression - CT.png\|330]] | ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.png\|330]] |
+| ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Tracheal Compression - CT.webp\|330]] | ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E18 · Tracheal compression on CT in primary thyroid lymphoma* | *Lecture Slides, E18 · Dense B-cell lymphocytic infiltration in thyroid lymphoma* |
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.webp|560]]
 
 *Lecture Slides, E18 · Diagnostic work-up of a thyroid nodule*
 
@@ -567,11 +567,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - **Tetany, Trousseau sign, Chvostek sign, seizures**, and a **prolonged QT interval (>440 ms reference)**
     - **Chronic hypocalcemia** produces **basal ganglia calcification and cataracts**
 
-| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.png\|260]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.png\|260]] |
+| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.webp\|260]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.webp\|260]] |
 |:--|:--:|
 | *Lecture Slides, E16 · Trousseau carpal spasm on cuff inflation* | *Lecture Slides, E16 · Chvostek facial nerve twitch* |
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.png|520]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.webp|520]]
 
 *Lecture Slides, E16 · Prolonged QT interval in hypocalcemia*
 
@@ -627,11 +627,11 @@ flowchart TD
 
 - **ECG caution** — **hypercalcemia shortens the QT interval** and can **mimic myocardial infarction** through ST-T changes
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.png|480]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.webp|480]]
 
 *Lecture Slides, E16 · Diagnostic quadrants of PTH versus serum calcium*
 
-| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia of Malignancy Mechanisms - Diagram.png\|420]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.png\|330]] |
+| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia of Malignancy Mechanisms - Diagram.webp\|420]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E16 · Humoral PTHrP versus osteolytic hypercalcemia of malignancy* | *Lecture Slides, E16 · Shortened QT and ST-T changes mimicking infarction* |
 
@@ -653,19 +653,19 @@ flowchart TD
 | **Parathyroid hyperplasia** | **10 to 15%** | **Multiglandular, often asymmetric, nodular more than diffuse**, **increased cellularity, decreased stromal fat**, altered cords, **negligible compression** | Requires multigland management |
 | **Parathyroid carcinoma** | **Under 1%** | **Unequivocal vascular, lymphatic, perineural, or adjacent-structure invasion or metastasis** required<br>**CDC73** (70 to 100%), **CCND1** (~90%) | Peaks at **40 to 50 years**, **markedly high PTH and calcium**, **recurs after 2 to 4 years** (~25% metastasize), **lifelong follow-up** |
 
-![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Primary Hyperparathyroidism Causes Overview - Diagram.png|640]]
+![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Primary Hyperparathyroidism Causes Overview - Diagram.webp|640]]
 
 *Lecture Slides, E17 · Frequency and features of primary hyperparathyroidism causes*
 
-| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Nodular Focal Hyperplasia - Histology.png\|330]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Adenoma Pathology 1 - Histology.png\|330]] |
+| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Nodular Focal Hyperplasia - Histology.webp\|330]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Adenoma Pathology 1 - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E17 · Nodular parathyroid hyperplasia lacking peripheral compression* | *Lecture Slides, E17 · Parathyroid adenoma with capsule and compressed normal rim* |
 
-| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Specimen - Gross.png\|330]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.png\|330]] |
+| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Specimen - Gross.webp\|330]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E17 · Parathyroid carcinoma gross specimen* | *Lecture Slides, E17 · Parathyroid carcinoma invading thyroid parenchyma* |
 
-| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Vessel Invasion - Histology.png\|330]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/HPT-JT Skull Reconstruction - CT.png\|330]] |
+| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Vessel Invasion - Histology.webp\|330]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/HPT-JT Skull Reconstruction - CT.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E17 · Vascular invasion diagnostic of parathyroid carcinoma* | *Lecture Slides, E17 · Jaw ossifying fibroma and brown tumor pattern in HPT-JT* |
 
@@ -690,11 +690,11 @@ flowchart TD
 - **Osteonecrosis of the jaw (ONJ)**
     - Rare complication of **antiresorptive drugs**, particularly at **high cancer doses** and **after dental extraction**
 
-| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vit D Deficiency Shoulder Radiograph - Radiograph.png\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Knee Radiograph - Radiograph.png\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Bowed Legs - Clinical Photo.png\|220]] |
+| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vit D Deficiency Shoulder Radiograph - Radiograph.webp\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Knee Radiograph - Radiograph.webp\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Bowed Legs - Clinical Photo.webp\|220]] |
 |:--|:--:|:--:|
 | *Lecture Slides, E16 · Looser zone pseudofracture* | *Lecture Slides, E16 · Cupping, fraying, and splaying in rickets* | *Lecture Slides, E16 · Bowed legs in rickets* |
 
-| ![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram.png\|440]] | ![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteonecrosis of the Jaw - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram.webp\|440]] | ![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteonecrosis of the Jaw - Clinical Photo.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E19 · Trabecular thinning in osteoporotic versus normal bone* | *Lecture Slides, E19 · Exposed necrotic bone in osteonecrosis of the jaw* |
 
@@ -756,15 +756,15 @@ flowchart TD
 
 - **Crooke hyaline change** in pituitary corticotrophs marks high circulating glucocorticoid feedback
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Hyperaldosteronism Morphology Comparison - Diagram.png\|640]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Hyperaldosteronism Morphology Comparison - Diagram.webp\|640]] |
 |:--:|
 | *Lecture Slides, E25 · Primary aldosteronism adenoma, bilateral hyperplasia, and spironolactone bodies* |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Morphology Comparison - Diagram.png\|640]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Morphology Comparison - Diagram.webp\|640]] |
 |:--:|
 | *Lecture Slides, E25 · Cushing syndrome adrenal atrophy versus hyperplasia and Crooke hyaline change* |
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.png|330]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.webp|330]]
 
 *Lecture Slides, E24 · Wide purple abdominal striae in Cushing syndrome*
 
@@ -807,11 +807,11 @@ flowchart TD
 
 - Contrast CAH enzyme blocks with **3β-HSD deficiency**, **aromatase deficiency**, **androgen insensitivity**, and **5α-reductase deficiency**
 
-![[Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.png|640]]
+![[Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.webp|640]]
 
 *Brick, EX.8 · Adrenal steroidogenesis blocks and CAH enzyme table*
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Congenital Adrenal Hyperplasia - CT.png\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Gross Patterns Labeled - Diagram.png\|330]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Congenital Adrenal Hyperplasia - CT.webp\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Gross Patterns Labeled - Diagram.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E25 · Bilateral cerebriform adrenal enlargement in CAH* | *Lecture Slides, E25 · Diffuse, macronodular, and pigmented micronodular hyperplasia* |
 
@@ -830,15 +830,15 @@ flowchart TD
     - **Tuberculosis causes caseating granulomas** and **metastases enlarge the gland** (most commonly from lung and breast)
 - **Waterhouse-Friderichsen syndrome** — **bilateral adrenal hemorrhage in meningococcemia** causing fulminant adrenal crisis, shock, DIC, and petechial rash
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Addison Disease Hand Hyperpigmentation - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Glands Cut Section in Addison Disease - Gross.png\|330]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Addison Disease Hand Hyperpigmentation - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Glands Cut Section in Addison Disease - Gross.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E25 · Palmar crease hyperpigmentation in Addison disease* | *Lecture Slides, E25 · Atrophic adrenals in autoimmune Addison disease* |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Caseating Granuloma of Adrenal - Gross.png\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.png\|330]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Caseating Granuloma of Adrenal - Gross.webp\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E25 · Caseating granuloma destroying the adrenal gland* | *Lecture Slides, E25 · Bilateral hemorrhagic adrenal necrosis in Waterhouse-Friderichsen* |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Syndrome Adrenal - Histology.png\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Syndrome Adrenal - Histology.webp\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E25 · Diffuse adrenal parenchymal hemorrhage on histology* | *Lecture Slides, E25 · Petechial purpura in meningococcemia* |
 
@@ -851,23 +851,23 @@ flowchart TD
 | **Pheochromocytoma** | Vascular brown-red medullary mass, bright T2/MRI | **Zellballen cell nests** with **sustentacular cells** and dense-core **neurosecretory granules** on EM | **Proven malignant ONLY by metastasis to non-chromaffin sites**<br>**30 to 40% genetic (RET first identified)**, paroxysmal hypertension |
 | **Neuroblastoma** | **Lobulated cut surface**, **midline-crossing abdominal mass** on CT | **Small round blue cells with Homer-Wright pseudorosettes** | Children <5, **raccoon eyes**, opsoclonus-myoclonus<br>**MYCN amplification unfavorable**, **↑ urinary VMA and HVA** |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Gross.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Histology.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Gross.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Histology.webp\|220]] |
 |:--|:--:|:--:|
 | *Lecture Slides, E25 · Homogeneous small adrenal adenoma on CT* | *Lecture Slides, E25 · Circumscribed yellow adrenocortical adenoma* | *Lecture Slides, E25 · Pseudoencapsulated lipid-rich adenoma* |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Cut Surface - Gross.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma High Power - Histology.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Cut Surface - Gross.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma High Power - Histology.webp\|220]] |
 |:--|:--:|:--:|
 | *Lecture Slides, E25 · Large heterogeneous adrenocortical carcinoma on CT* | *Lecture Slides, E25 · Hemorrhagic necrotic carcinoma cut surface* | *Lecture Slides, E25 · Pleomorphic mitotic carcinoma cells* |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cut Surface - Gross.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Neurosecretory Granules - EM.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cut Surface - Gross.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Neurosecretory Granules - EM.webp\|220]] |
 |:--|:--:|:--:|
 | *Lecture Slides, E25 · Pheochromocytoma on MRI* | *Lecture Slides, E25 · Pheochromocytoma cut surface* | *Lecture Slides, E25 · Dense-core neurosecretory granules on EM* |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cell Nests Labeled - Histology.png|480]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cell Nests Labeled - Histology.webp|480]]
 
 *Lecture Slides, E25 · Zellballen nests surrounded by sustentacular cells in pheochromocytoma*
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Abdomen - CT.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Cut Surface - Gross.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Homer-Wright Pseudorosettes - Histology.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Abdomen - CT.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Cut Surface - Gross.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Homer-Wright Pseudorosettes - Histology.webp\|220]] |
 |:--|:--:|:--:|
 | *Lecture Slides, E25 · Neuroblastoma crossing the abdominal midline* | *Lecture Slides, E25 · Lobulated hemorrhagic neuroblastoma* | *Lecture Slides, E25 · Small round blue cells and Homer-Wright pseudorosettes* |
 
@@ -916,11 +916,11 @@ flowchart TD
 
 - **FMTC** carries an activating **RET** mutation presenting with familial medullary thyroid carcinoma alone
 
-![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/MEN Types 1 2A and 2B Summary - Diagram.png|640]]
+![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/MEN Types 1 2A and 2B Summary - Diagram.webp|640]]
 
 *Lecture Slides, E17 · Classic endocrine and mucosal features of MEN 1, MEN 2A, and MEN 2B*
 
-| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/MEN1 Parathyroid Lesions - Histology.png\|330]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/MEN4 Parathyroid Lesion - Histology.png\|330]] |
+| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/MEN1 Parathyroid Lesions - Histology.webp\|330]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/MEN4 Parathyroid Lesion - Histology.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E17 · Multiglandular nodular parathyroid lesion in MEN1* | *Lecture Slides, E17 · Parathyroid tumor in MEN4* |
 
@@ -987,11 +987,11 @@ flowchart TD
     - **Prader-Willi syndrome (paternal chromosome 15 deletion)** causes **elevated ghrelin, childhood hyperphagia, and obesity** (contrasted with chr 3 VHL/RCC, chr 7 Williams/CF, chr 13 trisomy 13/retinoblastoma, chr 21 Down syndrome)
     - Other secondary causes include **MC4R and leptin deficiency**, **Cushing syndrome**, **hypothyroidism**, **male hypogonadism**, **estrogen deficiency**, **PCOS**, **growth hormone deficiency**, and **weight-promoting drugs**
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.png|640]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.webp|640]]
 
 *Lecture Slides, E21 · Preclinical versus clinical obesity diagnostic criteria*
 
-| ![[Endo/Other/Media/E22 - Body Weight Control/Abdominal Fat MRI Obese Woman vs Man - Radiograph.png\|420]] | ![[Endo/Other/Media/E21 - Obesity Medicine/Acanthosis Nigricans of the Neck - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E22 - Body Weight Control/Abdominal Fat MRI Obese Woman vs Man - Radiograph.webp\|420]] | ![[Endo/Other/Media/E21 - Obesity Medicine/Acanthosis Nigricans of the Neck - Clinical Photo.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E22 · Visceral versus subcutaneous fat distribution on abdominal MRI* | *Lecture Slides, E21 · Acanthosis nigricans marking insulin resistance* |
 
@@ -1014,11 +1014,11 @@ flowchart TD
     - **Pancreatic disease or surgery** (**alpha cells also lost**, causing **brittle glucose with severe hypoglycemia**; e.g., dorsal pancreatic bud agenesis, chronic pancreatitis, hemochromatosis)
     - **Counter-regulatory hormone excess** (Cushing syndrome, acromegaly, pheochromocytoma, glucagonoma, somatostatinoma), **drug-induced**, and **gestational diabetes**
 
-| ![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Pancreatic Islet Panels - Histology.png\|330]] | ![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Human Pancreatic Islet - Immunofluorescence.png\|330]] |
+| ![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Pancreatic Islet Panels - Histology.webp\|330]] | ![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Human Pancreatic Islet - Immunofluorescence.webp\|330]] |
 |:--|:--:|
 | *Lecture Slides, E28 · Normal pancreatic islet among exocrine acini* | *Lecture Slides, E28 · Interspersed beta (insulin) and alpha (glucagon) cells* |
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 Diabetes Progression Stages - Diagram.png|600]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 Diabetes Progression Stages - Diagram.webp|600]]
 
 *Lecture Slides, E31 · Stages 1 through 3 in autoimmune type 1 diabetes*
 
@@ -1064,7 +1064,7 @@ flowchart TD
 | **Glucose and urine** | High serum and urine glucose (>240 mg/dL) | **Extreme hyperglycemia**, high urine glucose, **serum osmolality >300** |
 | **Ketones and acid-base** | **High urine ketones** and **high-anion-gap metabolic acidosis** | **Absent or mild ketones**, **no ketoacidosis** |
 
-![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png|600]]
+![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).webp|600]]
 
 *Brick, EX.11 · Comparison of DKA and HHS*
 
@@ -1076,7 +1076,7 @@ flowchart TD
     - **Neuropathy** — **distal symmetric stocking-glove sensory loss** and **autonomic neuropathy**
     - **Macrovascular disease** — accelerated atherosclerosis making **diabetes a coronary artery disease equivalent**
 
-| ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.png\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.png\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.png\|220]] |
+| ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.webp\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.webp\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.webp\|220]] |
 |:--|:--:|:--:|
 | *Lecture Slides, E31 · Nonproliferative diabetic retinopathy* | *Lecture Slides, E31 · Proliferative neovascularization at the disc* | *Lecture Slides, E31 · Traction retinal detachment* |
 

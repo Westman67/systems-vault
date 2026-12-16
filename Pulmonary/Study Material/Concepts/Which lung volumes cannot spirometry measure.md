@@ -25,7 +25,7 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P2 — Structure and Volumes|Running Study Guide — P2]]
-- [[Physiology#P2 — Structure and Volumes|Physiology — P2]]
+- [[Pulmonary/Study Material/Topics/Physiology#P2 — Structure and Volumes|Physiology — P2]]
 - [[Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes|Lecture note]]
 
 <!-- lecture:P37:start -->

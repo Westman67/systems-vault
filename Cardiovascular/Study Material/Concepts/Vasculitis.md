@@ -76,41 +76,41 @@ Aid's **Immunology** chapter, not Cardiovascular.
 ![[path-buerger-disease-micro.jpg]]
 *Thromboangiitis obliterans — an inflamed artery and its accompanying vein both involved.*
 
-![[Giant cell arteritis clinical manifestations.png]]
+![[Giant cell arteritis clinical manifestations.webp]]
 *Giant cell arteritis — localized symptoms (jaw claudication is the most specific), visual
 symptoms (amaurosis fugax, AION), and the glucocorticoid-dose escalation for vision loss.*
 
-![[Giant cell arteritis histology.png]]
+![[Giant cell arteritis histology.webp]]
 *Giant cell arteritis histology — transmural inflammation with multinucleated giant cells,
 lymphocytes, and macrophages destroying the vessel wall.*
 
-![[Takayasu arteritis.png]]
+![[Takayasu arteritis.webp]]
 *Takayasu arteritis — risk factors, exam findings (BP discrepancies, pulse deficits, bruits), and
 imaging findings summarized.*
 
-![[Takayasu arteritis imaging.png]]
+![[Takayasu arteritis imaging.webp]]
 *Takayasu arteritis on CT — circumferential wall thickening causing descending-aortic stenosis.*
 
-![[Polyarteritis nodosa.png]]
+![[Polyarteritis nodosa.webp]]
 *Polyarteritis nodosa — hepatitis B/C association, fibrinoid necrosis mechanism, and the organ-by-organ clinical picture.*
 
-![[Polyarteritis nodosa echo.png]]
+![[Polyarteritis nodosa echo.webp]]
 *PAN's mechanism illustrated — transmural inflammation narrows the lumen (ischemia) or damages the elastic lamina (microaneurysm), giving the classic "beads on a string" angiographic pattern.*
 
-![[Polyarteritis nodosa histo.png]]
+![[Polyarteritis nodosa histo.webp]]
 *PAN histology — fibrinoid necrosis of the vessel wall with a dense inflammatory infiltrate.*
 
-![[Granulomatosis with polyangiitis.png]]
+![[Granulomatosis with polyangiitis.webp]]
 *Granulomatosis with polyangiitis — the upper/lower respiratory and renal triad, PR3-ANCA
 (~70%), and the three biopsy sites used to confirm it.*
 
-![[Kawasaki disease.png]]
+![[Kawasaki disease.webp]]
 *Kawasaki disease — the fever-plus-four diagnostic criteria, lab findings, and IVIG/aspirin treatment.*
 
-![[Thromboangiitis obliterans (Buerger disease).png]]
+![[Thromboangiitis obliterans (Buerger disease).webp]]
 *Thromboangiitis obliterans — ischemic digital ulcerations from nonatherosclerotic small/medium-vessel occlusion in a young smoker.*
 
-![[Thromboangiitis obliterans (Buerger disease) chart.png]]
+![[Thromboangiitis obliterans (Buerger disease) chart.webp]]
 *Buerger disease — clinical features, evaluation, and smoking cessation as definitive treatment.*
 
 ## Cardio Pictures visual atlas
@@ -118,16 +118,16 @@ imaging findings summarized.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Giant cell arteritis.png|900]]
+![[Giant cell arteritis.webp|900]]
 *Giant cell arteritis.*
 
-![[Overview of ANCA-associated small-vessel vasculitides.png|900]]
+![[Overview of ANCA-associated small-vessel vasculitides.webp|900]]
 *Course-aligned supplemental visual — Overview of ANCA-associated small-vessel vasculitides.*
 
-![[Overview of large-vessel vasculitides.png|900]]
+![[Overview of large-vessel vasculitides.webp|900]]
 *Course-aligned supplemental visual — Overview of large-vessel vasculitides.*
 
-![[Overview of medium-vessel vasculitides.png|900]]
+![[Overview of medium-vessel vasculitides.webp|900]]
 *Course-aligned supplemental visual — Overview of medium-vessel vasculitides.*
 
 ![[Types of vasculitis.jpg|900]]
@@ -139,7 +139,7 @@ imaging findings summarized.*
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Kawasaki disease copy.png|900]]
+![[Kawasaki disease copy.webp|900]]
 *Supplemental Cardio Picture: Kawasaki disease.*
 
 <!-- cardio-pictures-2026-08-12:end -->
@@ -166,7 +166,7 @@ imaging findings summarized.*
 
 ### ANCA-associated small-vessel vasculitis
 
-![[anca-vasculitis-comparison-table.png|1100]]
+![[anca-vasculitis-comparison-table.webp|1100]]
 *Supplemental GPA/EGPA/MPA comparison.*
 
 | GPA c-ANCA | MPA p-ANCA | GPA/MPA chest radiograph examples |
@@ -177,7 +177,7 @@ imaging findings summarized.*
 |---|---|
 | ![[Cardiovascular/Media/bootcamp-egpa-histology-crop.jpg|500]] | ![[Cardiovascular/Media/egpa-histology-eosinophilic-vasculitis-CC-BY-SA-Bonert.jpg|700]] |
 
-![[egpa-three-phase-clinical-features-table.png|1000]]
+![[egpa-three-phase-clinical-features-table.webp|1000]]
 *Supplemental EGPA phase table; use the course-controlled C14/C33 text above as first-line.*
 
 

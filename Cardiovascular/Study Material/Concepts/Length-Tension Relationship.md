@@ -60,7 +60,7 @@ for the ventricle is the basis of the [[Frank-Starling Law of the Heart|Frank-St
 The [[Pressure-Volume Loop|PV loop]]'s lower border, traced during [[Ventricular Filling|filling]], is the
 **passive (diastolic) limb** of that relationship.
 
-![[muscle-length-tension-active.png]]
+![[muscle-length-tension-active.webp]]
 *The length-tension relationship — active tension peaks at optimal filament overlap.*
 
 ## Appears in

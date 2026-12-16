@@ -42,7 +42,7 @@ cssclasses:
     - **The kidney conserves calcium and excretes phosphate, so PTH separates calcium from phosphate**
     - The lecturer says that if one hormone and one site had to be picked, it is PTH acting on the kidney, with vitamin D a minor supporting role
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Hormones and Organs of Calcium and Phosphate Regulation - Diagram.png|520]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Hormones and Organs of Calcium and Phosphate Regulation - Diagram.webp|520]]
 
 *Lecture Slides Photos, E14 · Hormones and organs of calcium and phosphate regulation, Berne and Levy Fig. 40.1, RLS p. 5*
 
@@ -76,11 +76,11 @@ cssclasses:
     - On the sigmoidal graph PTH is near maximal at a free calcium of about 1.0 mM, about half maximal near 1.2 mM, and low but not zero above about 1.3 mM
     - On the paired graph PTH secretion falls and calcitonin secretion rises with plasma calcium, and the two lines cross near 10 to 11 mg/dL
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Secretion Versus Free Calcium Curve - Diagram.png|440]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Secretion Versus Free Calcium Curve - Diagram.webp|440]]
 
 *Lecture Slides Photos, E14 · PTH secretion against free calcium, Berne and Levy Fig. 40.3, RLS p. 9*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.png|520]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.webp|520]]
 
 *Lecture Slides Photos, E14 · Opposing PTH and calcitonin secretion curves against plasma calcium, RLS p. 10*
 
@@ -122,15 +122,15 @@ cssclasses:
     - Low phosphate therefore corrects hypophosphatemia without PTH, because calcitriol raises intestinal phosphate absorption and PTH would otherwise waste phosphate in the urine
     - Dietary fortification in milk and bread means deficiency is rare in Western countries, and the lecturer says people on boats without UV exposure first showed the need for dietary vitamin D
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Vitamin D Synthesis Pathway - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Vitamin D Synthesis Pathway - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Vitamin D synthesis from 7-dehydrocholesterol to calcitriol, RLS p. 34*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Promotes Active Vitamin D Formation - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Promotes Active Vitamin D Formation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · PTH drives active vitamin D formation, Hollis and Wagner, RLS p. 33*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Low Phosphate Activates Vit D in the Absence of PTH - Diagram.png|400]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Low Phosphate Activates Vit D in the Absence of PTH - Diagram.webp|400]]
 
 *Lecture Slides Photos, E14 · Low phosphate lowers FGF23 and activates 1-alpha hydroxylase, RLS p. 20*
 
@@ -150,15 +150,15 @@ cssclasses:
     - A Notes graph compares six young and six old subjects, with intestinal calcium absorption rising with luminal calcium concentration in both
     - Young subjects absorb clearly more after a low-calcium diet than after a high-calcium diet, about 0.6 against 0.4 mmol per 60 cm per hour at the highest concentration, while the difference in old subjects is not significant
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Vitamin D Actions in Target Tissues - Diagram.png|520]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Vitamin D Actions in Target Tissues - Diagram.webp|520]]
 
 *Lecture Slides Photos, E14 · Endocrine, paracrine, and intracrine functions of vitamin D, Hollis and Wagner, RLS p. 16*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Gastrointestinal Calcium and Phosphorus Absorption Pathways - Diagram.png|520]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Gastrointestinal Calcium and Phosphorus Absorption Pathways - Diagram.webp|520]]
 
 *Lecture Slides Photos, E14 · Intestinal calcium and phosphate absorption pathways, Blaine et al., RLS p. 18*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/GI Calcium Uptake Versus Ca Load and Vit D - Diagram.png|400]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/GI Calcium Uptake Versus Ca Load and Vit D - Diagram.webp|400]]
 
 *Lecture Slides Photos, E14 · Fractional calcium uptake against calcium load with and without added vitamin D, RLS p. 19*
 
@@ -185,7 +185,7 @@ cssclasses:
     - Beta-adrenergic and histamine receptors stimulate PTH release, but the physiological role is unclear, and the lecturer notes that a beta agonist could stimulate PTH
     - The Notes add that a rise in intracellular calcium inhibits PTH secretion, which they call unusual
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Decreases PTH Secretion Pathway - Diagram.png|440]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Decreases PTH Secretion Pathway - Diagram.webp|440]]
 
 *Lecture Slides Photos, E14 · Calcium-sensing receptor signaling that suppresses PTH secretion and gene expression, RLS p. 27*
 
@@ -205,15 +205,15 @@ cssclasses:
 - Because filtered volume is about 180 L a day and most reabsorption is proximal, the capacity of the kidney to excrete phosphate is large
 - **The integrated response to a fall in calcium is more PTH, then more bone resorption, more active vitamin D, more gut absorption, calcium retention and phosphate loss in the kidney, so plasma calcium recovers and PTH is no longer stimulated**
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Regulation From PTH Multi-Organ Effects - Diagram.png|440]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Regulation From PTH Multi-Organ Effects - Diagram.webp|440]]
 
 *Lecture Slides Photos, E14 · Multi-organ negative feedback response to PTH, RLS p. 29*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Proximal Tubule Phosphate Excretion - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Proximal Tubule Phosphate Excretion - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · PTH reduces proximal tubule phosphate reabsorption, RLS p. 31*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Distal Tubule Calcium Reabsorption - Diagram.png|440]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Distal Tubule Calcium Reabsorption - Diagram.webp|440]]
 
 *Lecture Slides Photos, E14 · PTH increases distal tubule calcium reabsorption, RLS p. 32*
 
@@ -235,23 +235,23 @@ cssclasses:
     - Once-daily PTH lowers osteoblast apoptosis, activates bone lining cells, and raises Cbfa1 in pre-osteoblasts, while continuous PTH raises RANKL, lowers OPG, and raises serum calcium
     - **Teriparatide, a recombinant PTH fragment, uses the intermittent effect to build bone in osteoporosis, and the lecturer notes that new bone formation is harder to achieve than blocking resorption**
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Structure - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Structure - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Bone structure with osteon, Haversian canal, and osteocyte, RLS p. 37*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Remodeling Cycle - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Remodeling Cycle - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Bone remodeling cycle with catabolic and anabolic PTH phases, RLS p. 38*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Resorption RANK RANKL OPG Pathway - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Resorption RANK RANKL OPG Pathway - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Osteoblast and osteoclast signaling through RANKL, RANK, and OPG, RLS p. 39*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Intermittent Low-Dose PTH Increases Bone Formation - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Intermittent Low-Dose PTH Increases Bone Formation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Intermittent low-dose PTH raises osteoblast differentiation and survival, RLS p. 41*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Once-daily and continuous PTH pathways to bone formation and resorption, RLS p. 43*
 
@@ -275,15 +275,15 @@ cssclasses:
     - It stimulates resorption and renal calcium reabsorption, and bone resorption releases TGF-beta, which raises tumor PTHrP in a positive feedback loop
     - The lecturer says he knows little about its significance beyond this
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/FGF-23 Mediated Secondary Hyperparathyroidism - Diagram.png|460]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/FGF-23 Mediated Secondary Hyperparathyroidism - Diagram.webp|460]]
 
 *Lecture Slides Photos, E14 · FGF23 pathway in early chronic kidney disease, RLS p. 21*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Pathogenesis of Secondary Hyperparathyroidism in CKD - Diagram.png|400]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Pathogenesis of Secondary Hyperparathyroidism in CKD - Diagram.webp|400]]
 
 *Lecture Slides Photos, E14 · Pathogenesis of secondary hyperparathyroidism in chronic kidney disease, RLS p. 45*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTHrP Released by Cancer Cells - Diagram.png|500]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTHrP Released by Cancer Cells - Diagram.webp|500]]
 
 *Lecture Slides Photos, E14 · PTHrP from tumor cells with a TGF-beta positive feedback loop, RLS p. 46*
 
@@ -297,15 +297,15 @@ cssclasses:
     - **Low calcitriol lowers gut absorption and calcium and phosphate, PTH rises, bone resorption increases, and the kidney retains calcium and loses phosphate, but mineralization remains poor**
     - The distinguishing feature is renal handling, with hypocalcemia favoring calcium retention and phosphate loss and isolated hypophosphatemia favoring phosphate retention and calcium loss
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium and Phosphate Regulation A - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium and Phosphate Regulation A - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Integrated response to hypocalcemia, Berne and Levy Fig. 40.10 A, RLS p. 47*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium and Phosphate Regulation B (Low Phosphate) - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium and Phosphate Regulation B (Low Phosphate) - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Integrated response to hypophosphatemia, Fig. 40.10 B, RLS p. 48*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium and Phosphate Regulation C (Low Vitamin D) - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium and Phosphate Regulation C (Low Vitamin D) - Diagram.webp|420]]
 
 *Lecture Slides Photos, E14 · Integrated response to low vitamin D, Fig. 40.10 C, RLS p. 49*
 
@@ -325,7 +325,7 @@ cssclasses:
     - Late slow loss in women comes from lower calcium absorption and renal tubular calcium reabsorption causing calcium wasting and secondary hyperparathyroidism, plus lower osteoblast function, and affects cortical more than cancellous bone
     - Men lose bone continuously through the same late pathway as estrogen and testosterone fall slowly
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Balance Resorption and Synthesis - Diagram.png|500]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Balance Resorption and Synthesis - Diagram.webp|500]]
 
 *Lecture Slides Photos, E14 · Calcium balance between resorption and synthesis and the factors that shift it, RLS p. 50*
 
@@ -337,7 +337,7 @@ cssclasses:
     - The lecturer does not know why risk peaks and declines, and says to ask Dr. Powers
     - The Lecture Slides notes record a strategy of using hormone therapy early to prevent bone loss and then bisphosphonates to maintain bone
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/WHI Hormone Replacement Outcomes Table - Diagram.png|560]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/WHI Hormone Replacement Outcomes Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, E14 · Women's Health Initiative outcomes by randomization assignment, JAMA 2002, RLS p. 51*
 
@@ -417,7 +417,7 @@ cssclasses:
 - Plasma calcium fractions
     - The slides and Notes give about 50% free ionized, 10% ultrafiltrable but bound, and 40% bound to macromolecules, while E16 gives 50%, 41%, and 9% on its slide and different spoken figures, and EX.7 gives 50%, 45%, and 5%
     - The note records each lecture's figures as taught
-    - *Sources RLS p. 7, Notes p. 6, [[Endo/Lecture/E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH - Detailed Notes|E16]]*
+    - *Sources RLS p. 7, Notes p. 6, [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16]]*
 - Annual bone turnover
     - The slides and Notes give a normal turnover of 15% a year in the opening summary and the Notes later say about 10% of bone turns over in a year with some bones at 25%
     - The note records both
@@ -604,7 +604,7 @@ cssclasses:
 - [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
 - [[Calcium and Bone Disorders|Calcium and Bone Disorders Comparator]]
 - [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
-- [[Endo/Lecture/E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH - Detailed Notes|E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH]]
+- [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH]]
 - [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 Calcium and Phosphate Metabolism]]
 - [[Endo/Lecture/Lecture Index|Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

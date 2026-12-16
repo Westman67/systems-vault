@@ -79,15 +79,15 @@ cssclasses: [renal-guide]
     - **Low SHBG raises free testosterone**
     - **TBG shifts move total T4 while leaving free T4 unchanged**
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone chemical classes.png|520]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone chemical classes.webp|520]]
 
 *Brick, EX.3 · Hormone chemical classes*
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone transport and receptor binding.png|520]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone transport and receptor binding.webp|520]]
 
 *Brick, EX.3 · Hormone transport and receptor binding*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Endocrine paracrine and autocrine signaling - Diagram.png|420]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Endocrine paracrine and autocrine signaling - Diagram.webp|420]]
 
 *Lecture Slides, E2 · Endocrine, paracrine, and autocrine signaling*
 
@@ -132,31 +132,31 @@ flowchart LR
 
 *Schematic · receptor classes and intracellular effector cascades*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Classification of receptors - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Classification of receptors - Diagram.webp|620]]
 
 *Lecture Slides, E3 · Classification of receptors*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/GPCR activation cycle - Diagram.png|440]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/GPCR activation cycle - Diagram.webp|440]]
 
 *Lecture Slides, E3 · GPCR activation cycle, with Gα GTPase ending the signal*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/cAMP PKA signaling pathway - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/cAMP PKA signaling pathway - Diagram.webp|620]]
 
 *Lecture Slides, E3 · cAMP and PKA signaling*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/IP3 DAG signaling pathway - Diagram.png|600]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/IP3 DAG signaling pathway - Diagram.webp|600]]
 
 *Lecture Slides, E3 · IP3 and DAG signaling*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Insulin and IGF signaling pathway - Diagram.png|540]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Insulin and IGF signaling pathway - Diagram.webp|540]]
 
 *Lecture Slides, E3 · Insulin and IGF signaling*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT pathway - Diagram.png|540]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT pathway - Diagram.webp|540]]
 
 *Lecture Slides, E3 · JAK-STAT pathway*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor signaling integration amplification and feedback - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor signaling integration amplification and feedback - Diagram.webp|620]]
 
 *Lecture Slides, E3 · Integration, amplification, and feedback*
 
@@ -201,15 +201,15 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 | **No spare receptors** | **Maximum response falls** | Unchanged | Unchanged (read against each curve's own max) |
 | **Spare receptors** | Unchanged until reserve is exhausted | Unchanged | **$EC_{50}$ rises** (sensitivity falls first) |
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with no spare receptors - Diagram.png|500]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with no spare receptors - Diagram.webp|500]]
 
 *Lecture Slides, E2 · Dose response with no spare receptors*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with spare receptors and down regulation - Diagram.png|560]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with spare receptors and down regulation - Diagram.webp|560]]
 
 *Lecture Slides, E2 · Dose response with spare receptors and downregulation*
 
-![[Endo/Other/Media/E13 - Quiz 1 Review/Dose-Response Curves for Four Hormones - Diagram.png|540]]
+![[Endo/Other/Media/E13 - Quiz 1 Review/Dose-Response Curves for Four Hormones - Diagram.webp|540]]
 
 *Lecture Slides, E13 · Dose-response curves comparing potency by EC50 across hormones A through D*
 
@@ -220,15 +220,15 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 - **An open loop signals pathology** or specialized uncoupled physiological drives (such as suckling-induced prolactin or the pubertal growth spurt)
 - Hormone secretion follows **pulsatile** peptide bursts layered onto **ultradian, circadian** (cortisol morning peak, GH early-sleep surge), **infradian**, and **developmental** rhythms
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Negative feedback control - Diagram.png|440]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Negative feedback control - Diagram.webp|440]]
 
 *Lecture Slides, E2 · Negative feedback control*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Long loop feedback control - Diagram.png|400]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Long loop feedback control - Diagram.webp|400]]
 
 *Lecture Slides, E2 · Long loop feedback control*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.png|360]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.webp|360]]
 
 *Lecture Slides, E2 · Plasma GH, ACTH, and melatonin profiles*
 
@@ -256,19 +256,19 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 | **Adrenal cortex, gonadal stroma, Leydig cells, Müllerian ducts** | **Mesoderm** | Adult cortical zonation matures over early childhood as fetal zone involutes |
 | **Adrenal medulla chromaffin cells and melanocytes** | **Neural crest (ectoderm)** | Modified postganglionic sympathetic neurons innervated by **preganglionic sympathetic ACh** |
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Pituitary development.png|580]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Pituitary development.webp|580]]
 
 *Brick, EX.1 · Pituitary development from Rathke's pouch and the diencephalon*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid embryology - Diagram.png|360]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid embryology - Diagram.webp|360]]
 
 *Lecture Slides, E1 · Parathyroid embryology from the third and fourth pouches*
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Adrenal gland development.png|560]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Adrenal gland development.webp|560]]
 
 *Brick, EX.1 · Adrenal cortex mesodermal zonation and neural crest medullary origin*
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Pancreatic bud development.png|560]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Pancreatic bud development.webp|560]]
 
 *Brick, EX.1 · Dorsal and ventral pancreatic bud development*
 
@@ -295,31 +295,31 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 - **Adrenal cortex** cells are **granule-free steroid secretors** packed with smooth ER, tubular-cristae mitochondria, and LDL-derived lipid droplets, arranged as **zona glomerulosa (aldosterone)**, **zona fasciculata (cortisol)**, and **zona reticularis (DHEA, testosterone)** over the **chromaffin medulla**
 - **Pancreatic islets** contain interspersed **β cells (~60%)**, **α cells (~30%)**, **δ cells (~10%)**, and **PP cells** permitting local paracrine crosstalk
 
-| ![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Anterior pituitary histology.png\|330]] | ![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary H&E - Histology.png\|330]] |
+| ![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Anterior pituitary histology.webp\|330]] | ![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary H&E - Histology.webp\|330]] |
 |:--:|:--:|
 | *Brick, EX.2 · Anterior pituitary acidophils, basophils, and chromophobes* | *Lecture Slides, E1 · Posterior pituitary pale neural tissue beside anterior lobe* |
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary cell types H&E - Histology.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary cell types H&E - Histology.webp|520]]
 
 *Lecture Slides, E1 · Anterior pituitary cell types with chromophobe about 50%, acidophilic about 40%, and basophilic about 10%*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Pituicytes and Herring bodies - Diagram.png|500]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Pituicytes and Herring bodies - Diagram.webp|500]]
 
 *Lecture Slides, E1 · Pituicytes retracting processes around Herring bodies and fenestrated capillaries*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cells H&E - Histology.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cells H&E - Histology.webp|560]]
 
 *Lecture Slides, E1 · Thyroid follicular cell polarity with apical colloid and basal vasculature*
 
-| ![[Endo/Other/Media/E1 - Endocrine Histology/Parafollicular cells calcitonin IHC and H&E - Histology.png\|330]] | ![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid chief cells and oxyphils - Histology.png\|330]] |
+| ![[Endo/Other/Media/E1 - Endocrine Histology/Parafollicular cells calcitonin IHC and H&E - Histology.webp\|330]] | ![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid chief cells and oxyphils - Histology.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E1 · Parafollicular C cells on calcitonin IHC and H&E* | *Lecture Slides, E1 · Parathyroid chief cells and oxyphils* |
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Steroid secreting cell - EM.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Steroid secreting cell - EM.webp|560]]
 
 *Lecture Slides, E1 · Steroid-secreting adrenocortical cell electron micrograph showing SER, mitochondria, and LDL lipid droplets*
 
-| ![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal cortex zones H&E - Histology.png\|330]] | ![[Endo/Other/Media/E1 - Endocrine Histology/Islet H&E IHC and IF - Histology.png\|330]] |
+| ![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal cortex zones H&E - Histology.webp\|330]] | ![[Endo/Other/Media/E1 - Endocrine Histology/Islet H&E IHC and IF - Histology.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E1 · Adrenal cortex zones, capsule, and medulla* | *Lecture Slides, E1 · Islet by H&E, insulin IHC, and immunofluorescence* |
 
@@ -385,27 +385,27 @@ flowchart LR
 
 *Schematic · hypothalamic-pituitary portal control, long-loop feedback, and the stalk-transection effect*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Hypothalamus and pituitary parts - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Hypothalamus and pituitary parts - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Hypothalamus and pituitary parts*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Anterior Pituitary Portal Circulation - Diagram.png|480]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Anterior Pituitary Portal Circulation - Diagram.webp|480]]
 
 *Lecture Slides, E4 · Anterior pituitary portal circulation*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamic Factors Controlling Pituitary - Diagram.png|620]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamic Factors Controlling Pituitary - Diagram.webp|620]]
 
 *Lecture Slides, E4 · Hypothalamic factors controlling the pituitary*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Glycoprotein Hormone Subunits and Receptors - Diagram.png|580]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Glycoprotein Hormone Subunits and Receptors - Diagram.webp|580]]
 
 *Lecture Slides, E4 · Glycoprotein hormone subunits and receptors*
 
-![[Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Negative feedback in the axis.png|500]]
+![[Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Negative feedback in the axis.webp|500]]
 
 *Brick, EX.4 · Negative feedback in the axis*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/POMC processing - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/POMC processing - Diagram.webp|520]]
 
 *Lecture Slides, E1 · POMC processing*
 
@@ -447,19 +447,19 @@ flowchart LR
 | **Primary GH deficiency** | Lack of GH or GHRH | **Proportionate short stature** | **Normal** |
 | **Cretinism** | Congenital thyroid hormone deficiency | **Disproportionate short stature** | **Impaired** without newborn screening and treatment |
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Peripheral and Central Regulation - Diagram.png|560]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Peripheral and Central Regulation - Diagram.webp|560]]
 
 *Lecture Slides, E8 · GH secretion, peripheral and central regulation*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Major Actions of GH Direct and Indirect - Diagram.png|620]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Major Actions of GH Direct and Indirect - Diagram.webp|620]]
 
 *Lecture Slides, E8 · Major direct and indirect actions of GH*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Actions in Fed vs Fasting States - Diagram.png|620]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Actions in Fed vs Fasting States - Diagram.webp|620]]
 
 *Lecture Slides, E8 · GH and IGF-1 actions in the fed and fasting states*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Effects on Bone Growth - Diagram.png|360]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Effects on Bone Growth - Diagram.webp|360]]
 
 *Lecture Slides, E8 · GH and IGF-1 effects on bone growth*
 
@@ -478,23 +478,23 @@ flowchart LR
     - **Suckling lowers hypothalamic dopamine** in an **open loop**, driving **prolactin to synthesize milk for the next feeding**, while **oxytocin contracts myoepithelial cells to eject milk**
 - **Excess prolactin binds receptors on hypothalamic Kiss1 neurons** to suppress kisspeptin and **inhibit GnRH**, causing hypogonadotropic hypogonadism
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Regulation by TRH and Dopamine - Diagram.png|560]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Regulation by TRH and Dopamine - Diagram.webp|560]]
 
 *Lecture Slides, E4 · Prolactin regulation by TRH and dopamine*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Actions and Hypothalamic Regulation - Diagram.png|600]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Actions and Hypothalamic Regulation - Diagram.webp|600]]
 
 *Lecture Slides, E8 · Prolactin actions and hypothalamic regulation*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Hormonal Control of Breast Development - Diagram.png|440]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Hormonal Control of Breast Development - Diagram.webp|440]]
 
 *Lecture Slides, E8 · Hormonal control of breast development*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin in Pregnancy and Lactation - Diagram.png|560]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin in Pregnancy and Lactation - Diagram.webp|560]]
 
 *Lecture Slides, E8 · Prolactin in pregnancy and lactation*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Control of Prolactin Secretion and Milk Letdown - Diagram.png|400]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Control of Prolactin Secretion and Milk Letdown - Diagram.webp|400]]
 
 *Lecture Slides, E8 · Control of prolactin secretion and milk letdown*
 
@@ -522,15 +522,15 @@ flowchart LR
 - **Parvocellular PVN neurons** project AVP to the **median eminence** to co-stimulate **ACTH release alongside CRH**
 - **Hypothalamic nuclei specificity** separates water balance from homeostatic and motor centers (**SON/PVN** for ADH/oxytocin vs **anterior/posterior nuclei** for cooling/heating, **subthalamic nucleus** for basal ganglia movement, and **vestibular** for balance)
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary nuclei and tract - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary nuclei and tract - Diagram.webp|520]]
 
 *Lecture Slides, E1 · Posterior pituitary nuclei and tract*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Prohormone processing of vasopressin and copeptin*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Posterior Pituitary Hormone Release - Diagram.png|500]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Posterior Pituitary Hormone Release - Diagram.webp|500]]
 
 *Lecture Slides, E4 · Posterior pituitary hormone release*
 
@@ -556,19 +556,19 @@ $$\text{Free-water deficit (L)} = 0.6 \times \text{lean body weight (kg)} \times
 
 - Worked check for a 70 kg lean patient with serum sodium 154 mmol/L gives $0.6 \times 70 \times \frac{154 - 140}{140} = 4.2\text{ L}$
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Inputs to Vasopressin Secretion - Diagram.png|560]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Inputs to Vasopressin Secretion - Diagram.webp|560]]
 
 *Lecture Slides, E7 · Inputs to vasopressin secretion*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion and Thirst Thresholds - Diagram.png|540]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion and Thirst Thresholds - Diagram.webp|540]]
 
 *Lecture Slides, E7 · AVP secretion and thirst thresholds*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion Osmolar vs Hemodynamic Stimuli - Diagram.png|500]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion Osmolar vs Hemodynamic Stimuli - Diagram.webp|500]]
 
 *Lecture Slides, E7 · Osmolar versus hemodynamic stimuli of AVP secretion*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Thirst and AVP Feedback Loop - Diagram.png|560]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Thirst and AVP Feedback Loop - Diagram.webp|560]]
 
 *Lecture Slides, E7 · Thirst and AVP feedback loop*
 
@@ -612,19 +612,19 @@ flowchart TD
 
 *Mechanism · vasopressin release, V1A versus V2 signaling, and collecting-duct water conservation*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin Receptors Table - Diagram.png|600]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin Receptors Table - Diagram.webp|600]]
 
 *Lecture Slides, E7 · Vasopressin receptors*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Molecular Actions of AVP - Diagram.png|600]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Molecular Actions of AVP - Diagram.webp|600]]
 
 *Lecture Slides, E7 · Molecular actions of AVP*
 
-![[Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/ADH action on the principal cell.png|560]]
+![[Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/ADH action on the principal cell.webp|560]]
 
 *Brick, EX.5 · ADH action on the principal cell*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Nephron Water Handling with Vasopressin Off - Diagram.png|540]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Nephron Water Handling with Vasopressin Off - Diagram.webp|540]]
 
 *Lecture Slides, E7 · Nephron water handling with vasopressin off*
 
@@ -652,7 +652,7 @@ flowchart TD
 - **Follicular functional state**: **resting follicles** have low cuboidal cells and **dense fractured colloid**, whereas **hyperfunctioning follicles** have tall cells and **pale scalloped colloid**
 - **Parafollicular C cells** lie outside the HPT axis and secrete **calcitonin**, which **inhibits osteoclast-mediated bone resorption** and lowers blood calcium (serum calcitonin also serves as a marker for medullary thyroid carcinoma)
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Normal Thyroid Histology - Histology.png|560]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Normal Thyroid Histology - Histology.webp|560]]
 
 *Lecture Slides, E12 · Normal resting thyroid follicles showing cuboidal cells and fractured dense colloid*
 
@@ -710,15 +710,15 @@ flowchart LR
 
 *Mechanism · seven-step thyroid hormone biosynthesis and points of physiologic or pharmacologic block*
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png|640]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.webp|640]]
 
 *Lecture Slides, E10 · Seven steps of thyroid hormone synthesis, storage, endocytosis, and proteolysis*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cell actions - Diagram.png|620]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cell actions - Diagram.webp|620]]
 
 *Lecture Slides, E1 · Thyroid follicular cell actions*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroglobulin synthesis and iodide transport - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroglobulin synthesis and iodide transport - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Thyroglobulin synthesis and iodide transport*
 
@@ -744,23 +744,23 @@ flowchart LR
     - Essential for **linear bone growth** and **fetal/neonatal brain maturation**, so **congenital deficiency produces cretinism** (`E10-EMPH-04`)
 - **Negative feedback**: circulating **T3 and T4 inhibit hypothalamic TRH and pituitary TSH**
 
-![[Endo/Other/Media/E1 - Endocrine Histology/T4 to T3 conversion and gene regulation - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/T4 to T3 conversion and gene regulation - Diagram.webp|560]]
 
 *Lecture Slides, E1 · T4 to T3 conversion and gene regulation*
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Action Within the Cell - Diagram.png|540]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Action Within the Cell - Diagram.webp|540]]
 
 *Lecture Slides, E10 · Thyroid hormone actions in a low-D2 and a high-D2 cell*
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Direct and Indirect Effects on Cardiac Output - Diagram.png|580]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Direct and Indirect Effects on Cardiac Output - Diagram.webp|580]]
 
 *Lecture Slides, E10 · Direct and indirect effects of thyroid hormone on cardiac output*
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothalamic Pituitary Thyroid Axis Feedback - Diagram.png|520]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothalamic Pituitary Thyroid Axis Feedback - Diagram.webp|520]]
 
 *Lecture Slides, E10 · Hypothalamus, pituitary, thyroid, and peripheral feedback*
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.png|340]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.webp|340]]
 
 *Lecture Slides, E10 · Individuals with cretinism*
 
@@ -795,11 +795,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 
 - Variables are laboratory total serum calcium (mg/dL) and measured serum albumin (g/dL); a patient with total calcium 7.6 mg/dL and albumin 2.2 g/dL corrects to $7.6 + 0.8 \times (4.0 - 2.2) = 9.04\text{ mg/dL}$ (displayed as `9.0 mg/dL`)
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.png|440]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.webp|440]]
 
 *Brick, EX.7 · Calcium fractions in blood*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Acidemia and alkalemia on ionized calcium.png|440]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Acidemia and alkalemia on ionized calcium.webp|440]]
 
 *Brick, EX.7 · Acidemia and alkalemia and ionized calcium*
 
@@ -856,31 +856,31 @@ flowchart TD
 
 *Mechanism · how PTH uses the kidney to separate calcium retention from phosphate excretion*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Chief cell calcium sensing - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Chief cell calcium sensing - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Chief cell calcium sensing*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.png|540]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.webp|540]]
 
 *Lecture Slides, E14 · Reciprocal PTH and calcitonin secretion across plasma calcium concentrations*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.png|560]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.webp|560]]
 
 *Brick, EX.7 · PTH release and actions*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Proximal Tubule Phosphate Excretion - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Proximal Tubule Phosphate Excretion - Diagram.webp|420]]
 
 *Lecture Slides, E14 · PTH lowers proximal tubule phosphate reabsorption*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Distal Tubule Calcium Reabsorption - Diagram.png|440]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Distal Tubule Calcium Reabsorption - Diagram.webp|440]]
 
 *Lecture Slides, E14 · PTH raises distal tubule calcium reabsorption*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.png|560]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.webp|560]]
 
 *Brick, EX.7 · Vitamin D activation*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vitamin D Homeostasis - Diagram.png|500]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vitamin D Homeostasis - Diagram.webp|500]]
 
 *Lecture Slides, E16 · Vitamin D homeostasis with FGF23 and the vitamin D receptor*
 
@@ -903,19 +903,19 @@ flowchart TD
 - **Intermittent versus continuous PTH** (`E14-EMPH-03`): brief daily PTH activates osteoblasts before recruiting osteoclasts (**anabolic**), whereas sustained elevation shifts the **RANKL to OPG ratio upward** (**catabolic resorption**)
 - **Estrogen** (`E14-EMPH-04`) raises osteoblast **OPG** and restrains osteoclasts, whereas **peripheral aromatase** mediates **epiphyseal fusion**; **glucocorticoids** increase resorption and inhibit formation
 
-![[Endo/Other/Media/E1 - Endocrine Histology/PTH action on osteoclasts - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/PTH action on osteoclasts - Diagram.webp|560]]
 
 *Lecture Slides, E1 · PTH action on osteoclasts*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Resorption RANK RANKL OPG Pathway - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Resorption RANK RANKL OPG Pathway - Diagram.webp|420]]
 
 *Lecture Slides, E14 · Osteoblast and osteoclast signaling through RANKL, RANK, and OPG*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.webp|420]]
 
 *Lecture Slides, E14 · Once-daily and continuous PTH pathways to bone formation and resorption*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Balance Resorption and Synthesis - Diagram.png|500]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Balance Resorption and Synthesis - Diagram.webp|500]]
 
 *Lecture Slides, E14 · Calcium balance between resorption and synthesis and the factors that shift it*
 
@@ -988,23 +988,23 @@ flowchart TD
 
 *Mechanism · adrenal cortex steroidogenesis compartmentalized by zone and subcellular organelle*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Zones and Hormones Released - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Zones and Hormones Released - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Zones and their hormones*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/ACTH Signaling in Adrenocortical Cell full slide - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/ACTH Signaling in Adrenocortical Cell full slide - Diagram.webp|700]]
 
 *Lecture Slides, E24 · ACTH signaling and cholesterol supply*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Cortex Steroidogenesis Pathway - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Cortex Steroidogenesis Pathway - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Steroidogenesis by zone*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Steroidogenesis Enzyme Table full slide - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Steroidogenesis Enzyme Table full slide - Diagram.webp|640]]
 
 *Lecture Slides, E24 · Enzyme genes and cellular locations*
 
-![[Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.png|640]]
+![[Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.webp|640]]
 
 *Brick, EX.8 · CAH pathway and enzyme deficiency*
 
@@ -1026,15 +1026,15 @@ flowchart TD
 - **Aldosterone actions** increase **ENaC, Na⁺/K⁺ ATPase, ROMK, and NCC**, driving sodium/water retention alongside **potassium and hydrogen excretion**
 - **Renal 11β-HSD2 protection**: cortisol binds the mineralocorticoid receptor as strongly as aldosterone, so **renal 11β-HSD2 converts cortisol into inactive cortisone** to prevent glucocorticoid-driven mineralocorticoid excess
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Renin Angiotensin Aldosterone System - Diagram.png|540]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Renin Angiotensin Aldosterone System - Diagram.webp|540]]
 
 *Lecture Slides, E24 · Renin-angiotensin-aldosterone system regulating zona glomerulosa output*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Hyperkalemia Mechanism of Aldosterone Release - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Hyperkalemia Mechanism of Aldosterone Release - Diagram.webp|640]]
 
 *Lecture Slides, E24 · How hyperkalemia releases aldosterone*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.png|560]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.webp|560]]
 
 *Lecture Slides, E24 · 11β-HSD2 protects the mineralocorticoid receptor*
 
@@ -1060,15 +1060,15 @@ flowchart TD
     - Cardiovascular and renal: **upregulates vascular α1-adrenergic receptors**, indirectly activates **RAAS**, and suppresses ADH
     - Skeletal and central: promotes **bone loss** and maintains **circadian regulation**
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Circadian Rhythm of Cortisol and ACTH - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Circadian Rhythm of Cortisol and ACTH - Diagram.webp|640]]
 
 *Lecture Slides, E24 · Circadian and pulsatile cortisol and ACTH*
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/ACTH and Cortisol Negative Feedback Loop - Diagram.png|480]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/ACTH and Cortisol Negative Feedback Loop - Diagram.webp|480]]
 
 *Lecture Slides, E9 · ACTH and cortisol negative feedback loop*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cortisol Actions by Organ System - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cortisol Actions by Organ System - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Cortisol actions with the items to know in red*
 
@@ -1098,19 +1098,19 @@ flowchart TD
 | **β2** | **Bronchodilation, vascular smooth muscle relaxation, skeletal muscle glycogenolysis** (prefers epinephrine) |
 | **β3** | Lipolysis and bladder detrusor relaxation |
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Blood Flow Within the Adrenal Gland - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Blood Flow Within the Adrenal Gland - Diagram.webp|640]]
 
 *Lecture Slides, E24 · Cortex-to-medulla blood flow*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla blood supply and catecholamine synthesis - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla blood supply and catecholamine synthesis - Diagram.webp|520]]
 
 *Lecture Slides, E1 · Adrenal medulla blood supply and catecholamine synthesis*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Catecholamine Synthesis Pathway - Diagram.png|480]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Catecholamine Synthesis Pathway - Diagram.webp|480]]
 
 *Lecture Slides, E24 · Catecholamine synthesis from tyrosine*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenergic Receptor Actions - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenergic Receptor Actions - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Adrenergic receptor actions*
 
@@ -1147,11 +1147,11 @@ flowchart TD
     - **48-hour and prolonged fast**: **glucagon inhibits acetyl-CoA carboxylase (ACC)** -> **lowers malonyl-CoA** -> unlocks **mitochondrial fatty acid oxidation and hepatic ketogenesis**
     - **Brain and red blood cells require glucose**; acutely the brain cannot readily rely on ketones, but **over several days of prolonged fasting the brain adapts to use ketones** alongside glucose
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Glucose Utilization in the Digestive Phase - Diagram.png|480]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Glucose Utilization in the Digestive Phase - Diagram.webp|480]]
 
 *Lecture Slides, E20 · Glucose utilization in the digestive phase*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Utilization in the Fasting Phase - Diagram.png|480]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Utilization in the Fasting Phase - Diagram.webp|480]]
 
 *Lecture Slides, E20 · Energy utilization in the fasting phase*
 
@@ -1207,19 +1207,19 @@ flowchart LR
 
 *Schematic · coordinated hormone switching across fed, fasting, sprint, and prolonged exercise states*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Hormone Interactions on Blood Glucose - Diagram.png|480]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Hormone Interactions on Blood Glucose - Diagram.webp|480]]
 
 *Lecture Slides, E20 · Blood glucose with cortisol, glucagon, epinephrine, pairs, and all three*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise at 50 Percent VO2 max - Diagram.png|360]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise at 50 Percent VO2 max - Diagram.webp|360]]
 
 *Lecture Slides, E20 · Steady plasma glucose in exercise*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.png|360]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.webp|360]]
 
 *Lecture Slides, E20 · Falling plasma insulin in exercise*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.webp|420]]
 
 *Lecture Slides, E20 · Falling respiratory quotient in prolonged exercise*
 
@@ -1259,19 +1259,19 @@ $$\text{Daily deficit (kcal)} = \frac{\text{target loss per week (lb)} \times 35
     - **Adiponectin** activates **AMPK** to increase skeletal muscle and liver glucose uptake and fatty acid oxidation while inhibiting gluconeogenesis
     - **Nuclei**: **ventromedial nucleus (satiety)**, **lateral nucleus (hunger)**, **anterior/posterior (cooling/heating)**, **suprachiasmatic (circadian rhythms)**
 
-![[Endo/Other/Media/E22 - Body Weight Control/Experimental Set-Point Energy Expenditure vs Body Weight - Diagram.png|480]]
+![[Endo/Other/Media/E22 - Body Weight Control/Experimental Set-Point Energy Expenditure vs Body Weight - Diagram.webp|480]]
 
 *Lecture Slides, E22 · Energy expenditure moves more than predicted when weight is forced up or down*
 
-![[Endo/Other/Media/E22 - Body Weight Control/Peripheral Control of Appetite - Diagram.png|600]]
+![[Endo/Other/Media/E22 - Body Weight Control/Peripheral Control of Appetite - Diagram.webp|600]]
 
 *Lecture Slides, E22 · Adiposity signals and gut hormones acting on the brain*
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.png|700]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.webp|700]]
 
 *Lecture Slides, E21 · Neurohormonal changes that favor regain*
 
-![[Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.png|480]]
+![[Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.webp|480]]
 
 *Brick, EX.12 · Hypothalamic lesion syndromes*
 
@@ -1298,11 +1298,11 @@ $$\text{Daily deficit (kcal)} = \frac{\text{target loss per week (lb)} \times 35
     - Preproinsulin -> proinsulin -> **equimolar insulin and C-peptide** cleaved in the Golgi and co-secreted
     - The **liver removes ~50% of insulin on first pass** (half-life ~10 min), whereas **C-peptide escapes hepatic extraction**, making **high insulin with high C-peptide** diagnostic of **endogenous hyperinsulinism (such as insulinoma)** rather than exogenous insulin
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Proinsulin Processing to Insulin and C-peptide full slide - Diagram.png|600]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Proinsulin Processing to Insulin and C-peptide full slide - Diagram.webp|600]]
 
 *Lecture Slides, E28 · Proinsulin processing to insulin and C-peptide*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.webp|520]]
 
 *Lecture Slides, E1 · C-peptide and proinsulin processing*
 
@@ -1351,27 +1351,27 @@ flowchart TD
 
 *Mechanism · beta-cell glucose triggering and glucose-dependent incretin amplification*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Beta Cell Glucose-Stimulated Insulin Secretion - Diagram.png|560]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Beta Cell Glucose-Stimulated Insulin Secretion - Diagram.webp|560]]
 
 *Lecture Slides, E28 · Glucose-stimulated insulin secretion via ATP-sensitive potassium channels and calcium influx*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Incretin Stimulation of Beta Cell - Diagram.png|700]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Incretin Stimulation of Beta Cell - Diagram.webp|700]]
 
 *Lecture Slides, E28 · Glucose and GLP-1 stimulation of the beta cell*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.png|640]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.webp|640]]
 
 *Lecture Slides, E28 · Incretin effect with matched plasma glucose*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Biphasic Insulin Secretion full slide - Diagram.png|600]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Biphasic Insulin Secretion full slide - Diagram.webp|600]]
 
 *Lecture Slides, E28 · Biphasic insulin secretion*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Insulin Secretion - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Insulin Secretion - Diagram.webp|520]]
 
 *Lecture Slides, E28 · Integrated control of insulin secretion*
 
-![[Endo/Other/Media/E32 - Interactive Case-Based Diabetes Review/Physiologic 24-Hour Insulin and Glucose Profile - Diagram.png|560]]
+![[Endo/Other/Media/E32 - Interactive Case-Based Diabetes Review/Physiologic 24-Hour Insulin and Glucose Profile - Diagram.webp|560]]
 
 *Lecture Slides, E32 · Physiologic 24-hour insulin and glucose peaks around meals over basal secretion*
 
@@ -1420,19 +1420,19 @@ flowchart TD
     - **Hepatic insulin-to-glucagon ratio** dictates net glucose storage versus release and shifts strongly toward glucagon during prolonged exercise (`E28-EMPH-09`)
 - **Insulin resistance and counter-regulation** (`E32-EMPH-04`, `E32-EMPH-05`): **obesity** demands much higher compensatory insulin secretion to hold blood glucose normal, while **counter-regulatory excess** (pregnancy, Cushing disease, acromegaly, catecholamines) antagonizes insulin signaling
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Actions of Insulin Stop and Go full slide - Diagram.png|600]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Actions of Insulin Stop and Go full slide - Diagram.webp|600]]
 
 *Lecture Slides, E28 · Pathways insulin stops and starts*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Adipose Lipid Storage and Insulin - Diagram.png|600]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Adipose Lipid Storage and Insulin - Diagram.webp|600]]
 
 *Lecture Slides, E28 · Lipoprotein lipase and hormone-sensitive lipase under insulin*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Glucagon Secretion - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Glucagon Secretion - Diagram.webp|520]]
 
 *Lecture Slides, E28 · Integrated control of glucagon secretion*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Hepatic Glucagon Metabolic Pathways - Diagram.png|640]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Hepatic Glucagon Metabolic Pathways - Diagram.webp|640]]
 
 *Lecture Slides, E28 · Liver pathways in the fed and fasting phases*
 

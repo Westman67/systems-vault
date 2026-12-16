@@ -167,23 +167,23 @@ flowchart TD
 - Moles have a bimodal age pattern, in the very young and the very old
 - Beta hCG can reach 500,000 to a million against a usual peak of about 125,000 to 200,000
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Complete and Partial Mole Genetics Table - Table.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Complete and Partial Mole Genetics Table - Table.webp|700]]
 
 *Lecture Slides Photos, R11 · Genetic makeup, fetal tissue, and malignancy risk, RLS p. 43*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Mole Gross - Gross.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Mole Gross - Gross.webp|300]]
 
 *Lecture Slides Photos, R11 · Complete mole with grape-like villi, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Partial Mole Gross - Gross.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Partial Mole Gross - Gross.webp|300]]
 
 *Lecture Slides Photos, R11 · Partial mole with a non-viable fetus, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Mole Ultrasound Snowstorm - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Mole Ultrasound Snowstorm - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Complete mole on ultrasound, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Partial Mole Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Partial Mole Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Partial mole on ultrasound, RLS p. 44*
 
@@ -201,11 +201,11 @@ flowchart TD
 | Ectopic pregnancy | 2 percent |
 | Normal term pregnancy | 20 to 30 percent |
 
-![[Repro/Other/Media/3rd Party/R11/Choriocarcinoma - Histology.png|460]]
+![[Repro/Other/Media/3rd Party/R11/Choriocarcinoma - Histology.webp|460]]
 
 *3rd Party, R11 · Histology · Choriocarcinoma*
 
-![[Repro/Other/Media/3rd Party/R11/Choriocarcinoma cannonball lung metastases - Radiograph.png|460]]
+![[Repro/Other/Media/3rd Party/R11/Choriocarcinoma cannonball lung metastases - Radiograph.webp|460]]
 
 *3rd Party, R11 · Radiograph · Choriocarcinoma cannonball lung metastases, lung metastases are not taught in R11*
 
@@ -233,7 +233,7 @@ flowchart TD
 | **p57** | Lost | Retained | Not taught | Not taught |
 | **Follow-up** | β-hCG to zero for 6 to 12 months | β-hCG, 5 to 10% persistent | Persistent hCG | hCG marker and metastatic scan |
 
-![[Repro/Other/Media/Lecture Slides Photos/R17/Complete Mole Histology - Histology.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R17/Complete Mole Histology - Histology.webp|520]]
 
 *Lecture Slides Photos, R17 · Complete mole, large edematous avascular villi, RLS p. 21*
 
@@ -255,7 +255,7 @@ flowchart TD
 - R28 management is suction D&C as soon as safely possible, hysterectomy if childbearing is complete, TSH and the pre-op panel, ultrasound guidance, and reliable contraception during follow-up
 - A plateau or rise in hCG after evacuation means postmolar GTN, and the lecturer says detailed GTN staging is beyond the lecture
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/GTD Classification - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/GTD Classification - Diagram.webp|460]]
 
 *Lecture Slides Photos, R28 · GTD classification, RLS p. 26*
 

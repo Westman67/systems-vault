@@ -29,20 +29,20 @@ fluid volume, venous return, filling pressure, and congestion.
 - Too much diuresis impairs filling and lowers stroke volume. Loop/thiazide therapy risks
   hypokalemia; K⁺-sparing drugs plus ACEI/ARB risk hyperkalemia.
 
-![[c22-diuretic-sites.png]]
+![[c22-diuretic-sites.webp]]
 *Renal sites and targets of the diuretics compared in C22.*
 
 ## Cardio Pictures visual atlas
 
-![[Diuretic effect overview.png|900]]
-![[Overview of diuretic agents.png|900]]
-![[Overview of diuretics diagram.png|900]]
+![[Diuretic effect overview.webp|900]]
+![[Overview of diuretic agents.webp|900]]
+![[Overview of diuretics diagram.webp|900]]
 ![[Mechanism of action- potassium-sparing diuretics.jpg|900]]
 *Supplemental comparison set — electrolyte effects, nephron sites and potassium-sparing mechanisms.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Loop Diuretics.png|900]]
+![[Loop Diuretics.webp|900]]
 *Loop-diuretic hemodynamic effects on filling pressure, output, resistance, and blood pressure.*
 
 ## Retrieval prompts

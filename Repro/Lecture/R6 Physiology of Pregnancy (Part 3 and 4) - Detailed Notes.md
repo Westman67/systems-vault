@@ -94,7 +94,7 @@ cssclasses:
     - Estrogen stimulates PG production
     - Estrogen upregulates oxytocin receptor and PG receptor expression
 
-![[Repro/Other/Media/Lecture Slides Photos/R6/Hormone Levels Across Pregnancy to Parturition - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R6/Hormone Levels Across Pregnancy to Parturition - Diagram.webp|560]]
 
 *Lecture Slides Photos, R6 · hCG, estrogens, and progesterone across pregnancy to parturition, RLS p. 1*
 
@@ -154,7 +154,7 @@ cssclasses:
     - It shows fetus, placenta, hypothalamus and CRH, fetal pituitary, ACTH, fetal adrenal gland, cortisol, DHEA-S, and estrogens and progesterone
     - The source slide clips the right edge of this picture
 
-![[Repro/Other/Media/Lecture Slides Photos/R6/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R6/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.webp|480]]
 
 *Lecture Slides Photos, R6 · Fetal hypothalamic–pituitary–adrenal axis, RLS p. 2, the source slide clips the right edge*
 
@@ -168,7 +168,7 @@ cssclasses:
     - The posterior pituitary releases more oxytocin, which enhances contraction
     - Stronger contraction stretches the cervix further, and the cycle repeats until the baby comes out
 
-![[Repro/Other/Media/Lecture Slides Photos/R6/Cervical Stretch Oxytocin Positive Feedback - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R6/Cervical Stretch Oxytocin Positive Feedback - Diagram.webp|520]]
 
 *Lecture Slides Photos, R6 · Cervical stretch and oxytocin positive feedback, RLS p. 3*
 
@@ -188,7 +188,7 @@ cssclasses:
 - The hormones potentiate one another to create a positive feedback cycle, and increased mechanical force intensifies it
     - The two systemic factors combined lead to completion of parturition
 
-![[Repro/Other/Media/3rd Party/R6/Hormones of the posterior pituitary gland - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R6/Hormones of the posterior pituitary gland - Table.webp|620]]
 
 *3rd Party, R6 · Table · Hormones of the posterior pituitary gland, the antidiuretic hormone row is outside this lecture*
 
@@ -226,7 +226,7 @@ flowchart TD
     - Clinical stages less accurately reflect the hormonal changes in each stage
     - The phase of parturition describes the major hormonal changes and correlates them with the clinical observations
 
-![[Repro/Other/Media/Lecture Slides Photos/R6/Phases of Parturition and Stages of Labor full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R6/Phases of Parturition and Stages of Labor full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R6 · Phases of parturition and stages of labor, RLS p. 4*
 
@@ -354,7 +354,7 @@ flowchart TD
     - Estrogen and progesterone block the action of prolactin in the breasts
     - Prolactin inhibitory hormone (PIH), which is hypothalamus-derived dopamine, also holds prolactin action down
 
-![[Repro/Other/Media/Lecture Slides Photos/R6/Hormones of Pregnancy Graph - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R6/Hormones of Pregnancy Graph - Diagram.webp|480]]
 
 *Lecture Slides Photos, R6 · Hormones of pregnancy with HCG, prolactin, progesterone, and estriol, RLS p. 9*
 
@@ -383,7 +383,7 @@ flowchart TD
     - The lactiferous duct opens just before the nipple
     - The RLS figure labels pectoralis major, adipose tissue, lobules and alveoli, lactiferous sinus (ampulla), lactiferous duct, nipple, areola, lobule, and alveoli
 
-![[Repro/Other/Media/Lecture Slides Photos/R6/Mammary Gland Structure and Milk Ejection full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R6/Mammary Gland Structure and Milk Ejection full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R6 · Mammary gland structure and milk ejection, RLS p. 10*
 
@@ -404,7 +404,7 @@ flowchart TD
     - **Myoepithelial cells** (contractile cells) cover the outside of the alveolus and carry oxytocin receptors, so they are the oxytocin targets
         - They contract like smooth muscle to eject milk from the lumen into the ductule and duct system, which is **milk let-down**
 
-![[Repro/Other/Media/3rd Party/R6/Milk production - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R6/Milk production - Diagram.webp|640]]
 
 *3rd Party, R6 · Diagram · Milk production*
 
@@ -420,7 +420,7 @@ flowchart TD
     - **Oxytocin is responsible for milk ejection (let-down)** from the alveolar lumen to the ductule by contracting myoepithelial cells that carry oxytocin receptors
     - **Baby suckling connects the two and starts a positive feedback loop** by sending a neurogenic signal that raises pituitary release of prolactin and oxytocin during nursing
 
-![[Repro/Other/Media/3rd Party/R6/Lactation table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R6/Lactation table - Diagram.webp|620]]
 
 *3rd Party, R6 · Table · Lactation, adds breast milk detail beyond R6*
 
@@ -457,11 +457,11 @@ flowchart TD
 
 *Course study map of the lactation feedback loop as taught*
 
-![[Repro/Other/Media/3rd Party/R6/Prolactin function - Diagram.png|560]]
+![[Repro/Other/Media/3rd Party/R6/Prolactin function - Diagram.webp|560]]
 
 *3rd Party, R6 · Diagram · Prolactin function*
 
-![[Repro/Other/Media/3rd Party/R6/Stimulation of milk production and ejection - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R6/Stimulation of milk production and ejection - Diagram.webp|620]]
 
 *3rd Party, R6 · Diagram · Stimulation of milk production and ejection*
 
@@ -492,7 +492,7 @@ flowchart TD
     - If prolactin inhibition predominates, milk production is mainly inhibited
     - If oxytocin release is inhibited, milk ejection is inhibited
 
-![[Repro/Other/Media/Lecture Pearls/R6/Stress and lactation - Lecture Pearl.png|620]]
+![[Repro/Other/Media/Lecture Pearls/R6/Stress and lactation - Lecture Pearl.webp|620]]
 
 *Lecture-derived clinical pearl, R6 · Stress and lactation · RLS p. 11; transcript p. 6*
 

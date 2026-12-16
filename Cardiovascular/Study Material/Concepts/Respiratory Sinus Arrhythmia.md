@@ -31,7 +31,7 @@ Produced by the **[[Bainbridge Reflex]] and [[Baroreceptor Reflex]] acting toget
 Reflects a genuine **beat-to-beat imbalance of right vs. left cardiac output** across the respiratory cycle.
 Related: [[Respiratory Effects on Venous Return]].
 
-![[bp-hr-regulation-rsa.png]]
+![[bp-hr-regulation-rsa.webp]]
 *The Bainbridge and baroreflex together producing respiratory sinus arrhythmia.*
 
 ## Appears in

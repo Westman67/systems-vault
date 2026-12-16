@@ -138,7 +138,7 @@ Wall stress **σ = P·r / 2h** is the hinge of pathology: it drives **[[Myocardi
 (↑afterload, ↑chamber size), and hypertrophy/remodeling in [[Heart Failure]] is the heart's attempt to lower
 it by raising wall thickness *h*.
 
-![[path-hf-concentric-lvh.png]]
+![[path-hf-concentric-lvh.webp]]
 *Concentric LVH — the heart's Laplace-driven response to chronic pressure overload.*
 
 ## Retrieval prompts

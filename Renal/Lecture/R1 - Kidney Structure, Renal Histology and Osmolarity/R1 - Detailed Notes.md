@@ -92,7 +92,7 @@ cssclasses:
 - Do not substitute the renal vein for this urinary drainage route
 - S5 p. 2, S6 p. 3
 
-![[Renal/Other/Media/R1 - Kidney Anatomy - Diagram.png|650]]
+![[Renal/Other/Media/R1 - Kidney Anatomy - Diagram.webp|650]]
 
 - Kidney regions and collecting route
 - Existing master-library image, used only to anchor the anatomy taught in S6 pp. 2–3
@@ -117,7 +117,7 @@ cssclasses:
 - Preserve that introductory comparison without interpreting it as two glomerular filtering beds
 - S2 pp. 1–2, S6 p. 5, S1 pp. 2–4
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.webp|600]]
 
 *Lecture Slides Photos, R1 · Nephron vessels and the second capillary bed*
 
@@ -147,7 +147,7 @@ cssclasses:
 - Both types still have cortical glomeruli
 - S1 p. 4
 
-![[Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png|650]]
+![[Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.webp|650]]
 
 - Cortical versus juxtamedullary nephron positions and loop lengths
 - Existing UWorld-labeled library illustration, aligned to S1 p. 4
@@ -410,7 +410,7 @@ cssclasses:
 - Existing master-library image, aligned to S9 pp. 12–13
 - The comparison assumes the relevant solutes remain effective across the illustrated membrane
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.webp|600]]
 
 *Lecture Slides Photos, R1 · Hypertonic, hypotonic, and isotonic effects on a cell*
 

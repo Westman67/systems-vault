@@ -47,11 +47,11 @@ cssclasses:
     - The follicles contain homogeneous pink-staining colloid (the stored protein material) surrounded by follicular cells
     - Endothelial cells of adjacent blood vessels deliver the hormones into the circulation
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Gland Anatomy - Diagram.png|400]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Gland Anatomy - Diagram.webp|400]]
 
 *Lecture Slides Photos, E10 · Thyroid gland relative to the trachea, laryngeal cartilages, and vessels, Figure 42.1, RLS p. 5*
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Follicle and Colloid - Histology.png|360]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Follicle and Colloid - Histology.webp|360]]
 
 *Lecture Slides Photos, E10 · H&E thyroid at low and high magnification showing follicle and colloid, Figure 42.2, RLS p. 5*
 
@@ -69,11 +69,11 @@ cssclasses:
 | **Hypothyroidism** | Enlarged | Too little hormone made |
 | **Hyperthyroidism** | Enlarged | Too much hormone made |
 
-| ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothyroidism Patient 1 - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothyroidism Patient 2 - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothyroidism Patient 1 - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothyroidism Patient 2 - Clinical Photo.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Hypothyroidism, treated example, RLS p. 6* | *Lecture Slides Photos, E10 · Hypothyroidism, untreated with goiter, RLS p. 6* |
 
-| ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hyperthyroidism Patient 1 - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hyperthyroidism Patient 2 Neck - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hyperthyroidism Patient 1 - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hyperthyroidism Patient 2 Neck - Clinical Photo.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Hyperthyroidism, treated example, RLS p. 7* | *Lecture Slides Photos, E10 · Hyperthyroidism, untreated with goiter, RLS p. 7* |
 
@@ -107,7 +107,7 @@ cssclasses:
 | **D2** | Heart, skeletal muscle, fat, pituitary, central nervous system | T3 from T4 |
 | **D3** | Location not given | Reverse T3, inactive |
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Structures of T4 T3 and Reverse T3 - Diagram.png|600]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Structures of T4 T3 and Reverse T3 - Diagram.webp|600]]
 
 *Lecture Slides Photos, E10 · Structures of T4, T3, and reverse T3 from the tyrosine backbone, Figure 42.3, RLS p. 8*
 
@@ -152,7 +152,7 @@ flowchart LR
     - Uncoupled MIT and DIT are deiodinated so the iodine can be recycled inside the cell
     - The main function of thyroglobulin is to help produce the hormones, and it also stores them in the gland
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png|600]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.webp|600]]
 
 *Lecture Slides Photos, E10 · Key steps of thyroid hormone synthesis in the follicular cell, Figure 42.5, RLS p. 12*
 
@@ -199,7 +199,7 @@ flowchart LR
 | **Low D2** | Little or none | Unliganded TR-RXR with corepressors | Repressed |
 | **High D2** | High | T3 bound to TR-RXR | Activated |
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Action Within the Cell - Diagram.png|540]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Action Within the Cell - Diagram.webp|540]]
 
 *Lecture Slides Photos, E10 · Thyroid hormone actions within a low-D2 and a high-D2 cell, Figure 42.13, RLS p. 18*
 
@@ -219,7 +219,7 @@ flowchart LR
     - Directly, changes in cardiac contractile proteins (including the myosin heavy chain ratio), ion transport (Na+, K+-ATPase and the sarcoplasmic reticulum Ca2+-ATPase), and beta-adrenergic signaling enhance ventricular contractility
     - **Together with increased blood volume these raise heart rate and cardiac output and lower systemic vascular resistance, so the heart works harder**
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Direct and Indirect Effects on Cardiac Output - Diagram.png|580]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Direct and Indirect Effects on Cardiac Output - Diagram.webp|580]]
 
 *Lecture Slides Photos, E10 · Indirect and direct effects of thyroid hormone on cardiac rate and output, Figure 42.11, RLS p. 20*
 
@@ -251,7 +251,7 @@ flowchart LR
 - The cretinism photograph from Medscape shows four people about 23 years old
     - The person standing behind has normal thyroid hormone levels, and the three in front show the profound impairment of linear growth and the increased abdominal subcutaneous fat of severe developmental hypothyroidism
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.png|340]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.webp|340]]
 
 *Lecture Slides Photos, E10 · Individuals with cretinism, with a person of normal thyroid status standing behind, RLS p. 24*
 
@@ -268,7 +268,7 @@ flowchart LR
     - Growth abnormalities may be partly reversible, while neurological impairment from prolonged early deficiency can be permanent
     - **The lecturer emphasizes measuring thyroid hormone in every newborn, because early treatment prevents irreversible intellectual disability**
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Deficient Child Developmental Age Graph - Diagram.png|420]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Deficient Child Developmental Age Graph - Diagram.webp|420]]
 
 *Lecture Slides Photos, E10 · Developmental age against chronologic age in a child with congenital hypothyroidism treated from 4.5 years, Figure 7, RLS p. 26*
 
@@ -277,7 +277,7 @@ flowchart LR
     - Compared with the right radiograph there is markedly reduced ossification of the carpal bones and epiphyses
     - **Thyroid hormone is essential for normal bone development**
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hand Radiographs A and B - Radiograph.png|540]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hand Radiographs A and B - Radiograph.webp|540]]
 
 *Lecture Slides Photos, E10 · Hand radiographs, delayed skeletal maturation in a hypothyroid child on the left, Figure 8, RLS p. 27*
 
@@ -298,7 +298,7 @@ flowchart LR
     - Elevated circulating hormone suppresses TRH and TSH, and reduced hormone removes the inhibition so the gland is stimulated more when the axis is intact
     - The amount of T4 and T3 in peripheral tissues provides the feedback that supports or suppresses TSH and TRH
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothalamic Pituitary Thyroid Axis Feedback - Diagram.png|520]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothalamic Pituitary Thyroid Axis Feedback - Diagram.webp|520]]
 
 *Lecture Slides Photos, E10 · Hypothalamus, pituitary, thyroid, and peripheral tissues with T3 and T4 feedback, RLS p. 29*
 
@@ -346,7 +346,7 @@ flowchart LR
 | **T3 and T4** | Low | **High** |
 | **Gland** | Painless goiter | Enlarged, with exophthalmos |
 
-| ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Graves Disease Exophthalmos Patient 1 - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Graves Disease Exophthalmos Patient 2 - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Graves Disease Exophthalmos Patient 1 - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Graves Disease Exophthalmos Patient 2 - Clinical Photo.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Graves disease exophthalmos, patient 1, RLS p. 35* | *Lecture Slides Photos, E10 · Graves disease exophthalmos, patient 2, RLS p. 35* |
 
@@ -400,7 +400,7 @@ flowchart LR
     - Reduced TSH lowers thyroidal T4 secretion, yet serum T4 stays unchanged because T4 degradation by D1 and D2 also decreases
     - **The inactive metabolite reverse T3 rises with age, which the lecturer attributes to increased type 3 deiodinase activity, although the diagram also shows reduced reverse T3 degradation**
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Deiodination in the Elderly - Diagram.png|420]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Deiodination in the Elderly - Diagram.webp|420]]
 
 *Lecture Slides Photos, E10 · Age-related changes in TRH, TSH, T4, and deiodinase activity, RLS p. 40*
 
@@ -411,7 +411,7 @@ flowchart LR
 - The closing slide is a table from the NIH website that integrates the multisystem consequences of abnormal thyroid hormone levels
     - **The lecturer emphasizes familiarity with the major clinical manifestations of hypothyroidism and hyperthyroidism covered throughout the lecture, but the whole table does not have to be memorized**
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Clinical Manifestations of Thyroid Hormone Deficiency and Excess - Diagram.png|640]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Clinical Manifestations of Thyroid Hormone Deficiency and Excess - Diagram.webp|640]]
 
 *Lecture Slides Photos, E10 · Manifestations of thyroid hormone deficiency and excess by organ system, RLS p. 41*
 

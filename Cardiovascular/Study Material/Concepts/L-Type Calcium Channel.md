@@ -38,7 +38,7 @@ stimulation]] increases channel open-time and enlarges I<sub>Ca</sub>, so the tr
 > nifedipine and the rest of the dihydropyridine/non-dihydropyridine class) are covered
 > pharmacologically in [[Calcium Channel Blockers]].
 
-![[Calcium Channel Blockers MoA.png]]
+![[Calcium Channel Blockers MoA.webp]]
 *Calcium-channel-blocker mechanism of action*
 
 ## Appears in

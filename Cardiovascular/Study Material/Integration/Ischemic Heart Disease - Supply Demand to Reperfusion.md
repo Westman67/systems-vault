@@ -51,7 +51,7 @@ Because the myocardium already extracts oxygen heavily at rest, increased work m
 **increased coronary flow**. The left ventricular subendocardium is especially vulnerable because
 systolic compression limits flow and uses part of its reserve even under baseline conditions.
 
-![[micro-phasic-coronary-flow.png]]
+![[micro-phasic-coronary-flow.webp]]
 *Left coronary flow is predominantly diastolic; systolic compression makes tachycardia a supply problem as well as a demand problem.*
 
 ## Fixed stenosis — reserve fails before resting flow
@@ -67,7 +67,7 @@ The distal arterioles compensate for a proximal stenosis by dilating. That prese
 leaves less ability to respond to exercise. Raising aortic pressure is not a clean solution: it also
 raises afterload and myocardial demand.
 
-![[path-cfr-stenosis.png]]
+![[path-cfr-stenosis.webp]]
 *Coronary flow reserve is consumed before resting flow fails.*
 
 ## From plaque phenotype to clinical syndrome
@@ -80,7 +80,7 @@ raises afterload and myocardial demand.
 | **NSTEMI** | Partial/non-occlusive thrombus or global supply failure | ACS or type-2 supply–demand mismatch | ST depression/T-wave inversion may occur; **troponin positive** | Subendocardial necrosis; does not reliably localize |
 | **STEMI** | Usually complete epicardial occlusion | Persistent acute occlusion | Territorial ST elevation with reciprocal change; troponin positive | Transmural injury pattern; localizes by leads |
 
-![[path-ischemic-spectrum.png]]
+![[path-ischemic-spectrum.webp]]
 *Fixed stenosis, acute plaque disruption, and thrombus create different points on the ischemic spectrum.*
 
 ## Why plaque rupture changes the problem
@@ -91,7 +91,7 @@ This is no longer merely a hydraulic narrowing. It is an **inflammatory and thro
 anti-ischemic therapy alone is insufficient. The clinical question becomes whether the thrombus is
 partial or complete, whether necrosis is present, and how urgently flow must be restored.
 
-![[clincard-pathogenesis-acs.png]]
+![[clincard-pathogenesis-acs.webp]]
 *Acute coronary syndrome links plaque inflammation to platelet activation, fibrin, vasoconstriction, and downstream ischemia.*
 
 ## Time converts reversible injury into infarction
@@ -108,7 +108,7 @@ partial or complete, whether necrosis is present, and how urgently flow must be 
 | **7–14 days** | Granulation tissue | Repair is underway but incomplete |
 | **4–8 weeks** | Collagenous scar | Permanent loss of contractile tissue; remodeling consequences remain |
 
-![[path-mi-timeline-table.png]]
+![[path-mi-timeline-table.webp]]
 *The pathology timeline predicts when electrical, inflammatory, and mechanical complications dominate.*
 
 ## Treatment map — identify which problem is being solved
@@ -126,10 +126,10 @@ partial or complete, whether necrosis is present, and how urgently flow must be 
 | Statin, BP control, smoking cessation, diet/exercise | Future plaque events | Modifies the atherosclerotic substrate and risk environment | Prevention is distinct from immediate symptom relief |
 
 
-![[Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.png]]
+![[Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.webp]]
 *Secondary prevention bundle — lifestyle plus BP/LDL/antiplatelet targets, once ASCVD is established.*
 
-![[Indications for statin therapy in the prevention of ASCVD.png]]
+![[Indications for statin therapy in the prevention of ASCVD.webp]]
 *Where statin intensity comes from — established ASCVD (secondary prevention) vs the primary-prevention thresholds (LDL, diabetes, 10-year risk).*
 ### The nitrate–beta blocker complement
 
@@ -146,7 +146,7 @@ redirect flow away from the threatened territory. Lowering demand or improving c
 flow follows different logic.
 
 
-![[Coronary Steal with Adenosine.png]]
+![[Coronary Steal with Adenosine.webp]]
 *Coronary steal made concrete — adenosine dilates the already-maximally-dilated post-stenotic bed no further, but preferentially dilates the healthy territory, redirecting flow away from the ischemic zone.*
 ## Stable CAD and ACS require different revascularization reasoning
 
@@ -178,28 +178,28 @@ flow follows different logic.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[NSTEMI vs STEMI vs stable and unstable Angina.png|900]]
+![[NSTEMI vs STEMI vs stable and unstable Angina.webp|900]]
 *Clinical, biomarker, depth, and ECG comparison across ischemic syndromes.*
 
-![[ECG localization of STEMI.png|900]]
+![[ECG localization of STEMI.webp|900]]
 *STEMI localization by lead and artery.*
 
-![[Myocardial infarction complications.png|900]]
+![[Myocardial infarction complications.webp|900]]
 *Complications organized by post-infarction timing.*
 
-![[Antianginal therapy.png|900]]
+![[Antianginal therapy.webp|900]]
 *Antianginal effects on myocardial oxygen demand.*
 
 ![[ECG findings in complications of acute myocardial infarction.jpg|900]]
 *Course-aligned supplemental visual — ECG findings in complications of acute myocardial infarction.*
 
-![[Heart dominance.png|900]]
+![[Heart dominance.webp|900]]
 *Course-aligned supplemental visual — Heart dominance.*
 
-![[Management of STEMI.png|900]]
+![[Management of STEMI.webp|900]]
 *Course-aligned supplemental visual — Management of STEMI.*
 
-![[Overview of acute coronary syndrome (ACS).png|900]]
+![[Overview of acute coronary syndrome (ACS).webp|900]]
 *Course-aligned supplemental visual — Overview of acute coronary syndrome (ACS).*
 
 ![[Subendocardial and transmural myocardial infarction.jpg|900]]

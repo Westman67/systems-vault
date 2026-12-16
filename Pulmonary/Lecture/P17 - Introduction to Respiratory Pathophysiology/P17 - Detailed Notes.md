@@ -91,10 +91,10 @@ The A-a gradient separates low inspired oxygen or extrapulmonary hypoventilation
 > [!info] Pulmonary Pictures supplement
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-![[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/Media/hypoxia-causes-overview-diagram.png|1000]]
+![[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/Media/hypoxia-causes-overview-diagram.webp|1000]]
 *Integrates major hypoxemia and tissue-hypoxia mechanisms with the expected A-a gradient response.*
 
-![[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/Media/P227_A-a_Gradient.png|1000]]
+![[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/Media/P227_A-a_Gradient.webp|1000]]
 *Shows the core alveolar gas relationship used to calculate the A-a oxygen gradient emphasized in the lecture.*
 
 ## Organisms Mentioned
@@ -135,7 +135,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary - Running Study Guide#P17|Running Study Guide — P17]]
-- Topic contributions: [[Physiology#P17|Physiology — P17]] · [[Pathology#P17|Pathology — P17]] · [[Diagnostics#P17|Diagnostics — P17]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P17|Physiology — P17]] · [[Pulmonary/Study Material/Topics/Pathology#P17|Pathology — P17]] · [[Pulmonary/Study Material/Topics/Diagnostics#P17|Diagnostics — P17]]
 - Concepts: [[How type II pneumocytes repair alveolar injury|How type II pneumocytes repair alveolar injury]] · [[How radiographic patterns localize pulmonary pathology|How radiographic patterns localize pulmonary pathology]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
@@ -144,7 +144,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - [[Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary/Study Material/Topics/Completed/Physiology - Completed|Physiology — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Pathology - Completed|Pathology — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics — Completed]]
 - [[Pulmonary - Running Study Guide#P17 Introduction to Respiratory Pathophysiology|Running Study Guide P17]]
-- [[Physiology#P17 Introduction to Respiratory Pathophysiology|Physiology]]
-- [[Pathology#P17 Introduction to Respiratory Pathophysiology|Pathology]]
-- [[Diagnostics#P17 Introduction to Respiratory Pathophysiology|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Physiology#P17 Introduction to Respiratory Pathophysiology|Physiology]]
+- [[Pulmonary/Study Material/Topics/Pathology#P17 Introduction to Respiratory Pathophysiology|Pathology]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P17 Introduction to Respiratory Pathophysiology|Diagnostics]]
 - [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia]]

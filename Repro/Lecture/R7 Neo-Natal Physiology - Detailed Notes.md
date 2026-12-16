@@ -51,7 +51,7 @@ cssclasses:
 - Dr. Virginia Apgar developed the scoring system in 1952 for rapid evaluation of a newborn's clinical status at **1 and 5 minutes of age**
     - It gives a standard assessment of the infant at delivery
 
-![[Repro/Other/Media/3rd Party/R7/Calculation of the Apgar score - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Calculation of the Apgar score - Table.webp|620]]
 
 *3rd Party, R7 · Table · Calculation of the Apgar score*
 
@@ -60,7 +60,7 @@ cssclasses:
 
 - The letters stand for appearance, pulse, grimace, activity, and respiration
 
-![[Repro/Other/Media/3rd Party/R7/APGAR mnemonic - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R7/APGAR mnemonic - Pearl.webp|620]]
 
 *3rd Party, R7 · Pearl · APGAR mnemonic*
 
@@ -105,7 +105,7 @@ cssclasses:
     - Hyperplasia predominates in the embryonic and fetal phases
     - After birth, once the cell number reaches a set level, growth shifts to hypertrophy driven by higher cardiac workload
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Overview of Functional Cardiac Development full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Overview of Functional Cardiac Development full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R7 · Overview of functional cardiac development, RLS p. 4*
 
@@ -141,14 +141,14 @@ cssclasses:
     - The **ductus arteriosus (DA)** connects the pulmonary artery to the proximal descending aorta, after the pulmonary bifurcation
         - It drains pulmonary artery blood directly into the aorta, a right-to-left shunt
 
-![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.webp|560]]
 
 *3rd Party, R7 · Diagram · Fetal circulatory shunts*
 
 
 - The foramen ovale and ductus arteriosus both bypass the pulmonary circulation
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.webp|620]]
 
 *3rd Party, R7 · Pearl · Ductus arteriosus mnemonic*
 
@@ -165,7 +165,7 @@ cssclasses:
 
 - The lecturer stresses that students need to know how high pulmonary resistance raises right heart pressure and low placental resistance lowers left heart pressure
 
-![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.webp|620]]
 
 *3rd Party, R7 · Pearl · Right vs left heart pressure in fetal circulation*
 
@@ -189,13 +189,13 @@ cssclasses:
 
 - The Lecture Slides annotation says this arrangement gives preferential oxygen delivery to the heart and brain
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Fetal Circulation - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Fetal Circulation - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Fetal circulation, RLS p. 5*
 
 *Sources RLS p. 5, Lecture Slides p. 5, Lecture Notes p. 3, transcript pp. 3–4*
 
-![[Repro/Other/Media/3rd Party/R7/Umbilical vein and artery blood flow direction - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Umbilical vein and artery blood flow direction - Pearl.webp|620]]
 
 *3rd Party, R7 · Pearl · Umbilical vein and artery blood flow direction*
 
@@ -214,7 +214,7 @@ cssclasses:
 - The slide graph plots pulmonary vascular resistance in arbitrary units
     - It falls steeply from the fetus, above 200, to the newborn, well under 100, and keeps declining through infant and adult
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Vascular Resistance Fetus to Adult - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Vascular Resistance Fetus to Adult - Diagram.webp|440]]
 
 *Lecture Slides Photos, R7 · Pulmonary vascular resistance from fetus to adult, RLS p. 6, source Cabral and Belik 2013*
 
@@ -273,7 +273,7 @@ cssclasses:
 
 - **Foramen ovale closes functionally by the one-way valve pattern within 24 to 48 hours, and its anatomic closure is not otherwise timed in the sources**
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Transition to Neonatal Circulation full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Transition to Neonatal Circulation full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R7 · Transition to the neonatal circulation after cord clamping, RLS p. 7, source Josephsen and Strand 2017*
 
@@ -289,7 +289,7 @@ cssclasses:
     - Deoxygenated blood goes from the tissues to the right atrium and right ventricle, then to the low-resistance lungs by the pulmonary artery
     - Oxygenated blood returns by the pulmonary vein to the left atrium, left ventricle, and aorta
 
-![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.webp|620]]
 
 *3rd Party, R7 · Table · Postnatal adaptation of fetal circulation*
 
@@ -311,7 +311,7 @@ cssclasses:
 
 - The higher left than right heart pressure ends the right-to-left shunt and completes the neonatal circulation
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.webp|640]]
 
 *Lecture Slides Photos, R7 · Summary of the transition from fetal to neonatal circulation, RLS p. 9*
 
@@ -325,7 +325,7 @@ cssclasses:
     - Type II alveolar cells (cuboidal cells) make it at **24 to 28 weeks** of gestation, in the second trimester
     - It decreases alveolar surface tension, prevents alveolar collapse, and allows lung expansion
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Pulmonary surfactant and alveolar surface tension, RLS p. 8*
 
@@ -422,7 +422,7 @@ $$
 
 - BAT is brown-red because it is rich in mitochondria with pigment and has a rich blood supply, and it has sympathetic nerve fibers
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Thermoregulation Control Pathways in Neonates - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Thermoregulation Control Pathways in Neonates - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Control of heat production and heat loss, RLS p. 12*
 
@@ -439,7 +439,7 @@ $$
 
 - Three deiodinase isoforms exist, DIO1, DIO2, and DIO3, and DIO2 predominates in BAT
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Non-Shivering Thermogenesis via BAT full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Non-Shivering Thermogenesis via BAT full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R7 · Non-shivering thermogenesis through brown adipose tissue, RLS p. 13*
 
@@ -467,7 +467,7 @@ $$
     - Hepatic UGT1A1, uridine diphosphate-glucuronyl transferase 1A1, conjugates it with glucuronic acid using UDP glucuronate
     - Conjugated bilirubin goes by bile to the gastrointestinal tract and stool, and reabsorbed urobilinogen (a bilirubin breakdown product) goes to urine
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Bilirubin Metabolism - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Bilirubin Metabolism - Diagram.webp|520]]
 
 *Lecture Slides Photos, R7 · Bilirubin metabolism in adults, RLS p. 14*
 
@@ -477,7 +477,7 @@ $$
 
 - **Conjugated bilirubin is conjugated with glucuronic acid, water soluble, excreted in urine and stool, and not toxic**
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.webp|440]]
 
 *Lecture Slides Photos, R7 · Unconjugated versus conjugated bilirubin, RLS p. 14*
 
@@ -513,13 +513,13 @@ $$
 
 - The Lecture Notes add that pathological jaundice is persistent or severe unconjugated hyperbilirubinemia needing medical intervention, and that kernicterus is irreversible brain damage from bilirubin toxicity
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, R7 · Jaundiced newborn, RLS p. 15*
 
 *Sources RLS pp. 14–15, Lecture Slides pp. 14–15, Lecture Notes pp. 9–10, transcript pp. 12–13*
 
-![[Repro/Other/Media/3rd Party/R7/Types of neonatal jaundice.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Types of neonatal jaundice.webp|620]]
 
 *3rd Party, R7 · Diagram · Types of neonatal jaundice*
 

@@ -35,11 +35,11 @@ cssclasses:
 | **Alkalemia / respiratory alkalosis** (Q3, Q6) | **Normal** | **Decreased** | Fewer H+ ions leave more negative albumin sites open to bind free Ca2+ (e.g., hyperventilation RR 30 at high altitude) |
 | **Acidemia / acidosis** (Q3, Q6) | **Normal** | **Increased** | Extra serum H+ displaces Ca2+ from negatively charged sites on albumin |
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.png|460]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.webp|460]]
 
 *Scholar Rx Brick, EX.7 · Protein-bound, complexed, and free ionized calcium fractions*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Acidemia and alkalemia on ionized calcium.png|560]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Acidemia and alkalemia on ionized calcium.webp|560]]
 
 *Scholar Rx Brick, EX.7 · Effect of acidemia and alkalemia on free ionized calcium*
 
@@ -59,15 +59,15 @@ cssclasses:
     - **Aromatase** (granulosa, Leydig, germ, adipose, placenta): Converts testosterone/androstenedione into estradiol/estrone; high aromatase causes early growth spurt and premature epiphyseal plate fusion (lower adult height); **aromatase inhibitors** are used in some pediatric short-stature or precocious-puberty settings
     - **Tyrosine hydroxylase** (adrenal medulla, sympathetic neurons): Rate-limiting step tyrosine → L-DOPA in catecholamine synthesis (with DBH); serves as a functional IHC biomarker in **pheochromocytoma** and **paraganglioma (PPGLs)**
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.png|520]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.webp|520]]
 
 *Scholar Rx Brick, EX.7 · Parathyroid hormone feedback and renal/bone/gut actions*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.png|560]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.webp|560]]
 
 *Scholar Rx Brick, EX.7 · Hepatic 25-hydroxylation and renal 1-alpha-hydroxylation of vitamin D*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium regulation loop.png|480]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium regulation loop.webp|480]]
 
 *Scholar Rx Brick, EX.7 · Reciprocal PTH and calcitonin calcium feedback loop*
 

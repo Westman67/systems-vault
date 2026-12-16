@@ -39,7 +39,7 @@ $$
     - Efferent constriction raises FF initially, with the excessive-constriction caveat
     - Efferent dilation lowers FF
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.png|680]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.webp|680]]
 
 *Lecture Slides Photos, R4 · Direction of RPF, glomerular pressure, GFR, and FF after arteriole changes*
 
@@ -51,7 +51,7 @@ $$
 - The figure's GFR fixed at 120 while varying RPF is deliberately hypothetical
 - Kf changes can separately alter filtration but are not the course's typical regulatory mechanism
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 09.png|520]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 09.webp|520]]
 
 *Lecture Slides Photos, R4 · Oncotic-pressure profiles along the glomerular capillary at different RPF*
 

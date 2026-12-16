@@ -72,7 +72,7 @@ Review with [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vi
 - The primary hyperparathyroidism region lists hyperplasia, adenoma, carcinoma and genetic/CaSR causes. The primary hypoparathyroidism region lists surgical resection and autoimmunity
 - The PTH-independent region lists excess calcium intake, cancer and increased vitamin D
 
-![[Endo/Other/Media/E36 - Quiz 2/Calcium and PTH Pattern Graph.png|720]]
+![[Endo/Other/Media/E36 - Quiz 2/Calcium and PTH Pattern Graph.webp|720]]
 *Source E36 split PDF p. 2 · The supplied graph has clipped peripheral tick labels. Its labeled regions and the keyed question are readable*
 
 *Sources split PDF 2 · handout 1*
@@ -217,7 +217,7 @@ Review with [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detail
     - D · A TSH-secreting adenoma is very rare and causes high TSH with high T4. Keep it in the differential when TSH is not suppressed
     - E · A TPO mutation occurs in congenital hypothyroidism. The case is acquired autoimmune disease
 
-![[Endo/Other/Media/E36 - Quiz 2/Hashimoto Alternatives.png|720]]
+![[Endo/Other/Media/E36 - Quiz 2/Hashimoto Alternatives.webp|720]]
 *Source E36 split PDF p. 14 · Q13 explanations for the five source choices*
 
 *Sources split PDF 13, 14 · handout 7*
@@ -421,7 +421,7 @@ Review with [[Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes|
 - **Marked answer C · Thyroid peroxidase oxidizes iodide and catalyzes iodination of tyrosine residues on thyroglobulin**
 - Thyroid peroxidase supports oxidation of iodide, organification of tyrosines on thyroglobulin into MIT and DIT, and coupling (MIT + DIT → T3. DIT + DIT → T4). The explanation slide flags this as a Step exam concept and notes that methimazole and PTU inhibit TPO, blocking organification and coupling
 
-![[Endo/Other/Media/E36 - Quiz 2/Thyroid Peroxidase Reactions.png|720]]
+![[Endo/Other/Media/E36 - Quiz 2/Thyroid Peroxidase Reactions.webp|720]]
 *Source E36 split PDF p. 29 · TPO oxidation, organification and coupling in the Q25 explanation*
 
 *Sources split PDF 28, 29 · handout 15*
@@ -524,7 +524,7 @@ Review with [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vi
 - **Glucagon** promotes glycogen breakdown during fasting and low fuel availability, including the hypoglycemia review context
 - The slide points back to Dr. Thompson’s energy balance and pancreas teaching
 
-![[Endo/Other/Media/E36 - Quiz 2/Diabetes and Endocrine Pancreas.png|720]]
+![[Endo/Other/Media/E36 - Quiz 2/Diabetes and Endocrine Pancreas.webp|720]]
 *Source E36 split PDF p. 35 · Diabetes summary with insulin actions and the stimulus-secretion sequence*
 
 Review with [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20]], [[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28]], [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29]], [[Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31]], [[Endo/Lecture/E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35]]
@@ -541,7 +541,7 @@ Review with [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of
 - The clue list groups RET, menin, Congo red and Orphan Annie. Use the Q22 papillary nuclear clue separately from the medullary carcinoma and MEN comparison
 - The pharmacology recap points to diabetes, obesity and osteoporosis drugs and to corticosteroid physiology, muscle wasting, diabetogenic effects, adrenal suppression, adverse effects and stress dosing
 
-![[Endo/Other/Media/E36 - Quiz 2/Adrenal and MEN Review.png|720]]
+![[Endo/Other/Media/E36 - Quiz 2/Adrenal and MEN Review.webp|720]]
 *Source E36 split PDF p. 36 · Adrenal comparisons beside the MEN syndrome diagram*
 
 Review with [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17]], [[Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes|E18]], [[Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes|E24]], [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25]], [[Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes|E27]], [[Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes|E30]]

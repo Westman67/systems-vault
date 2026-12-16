@@ -39,11 +39,11 @@ cssclasses:
 - Use the absence of p63 basal cell staining around prostate glands to identify areas needing further pathological evaluation. [R9 Lecture Slides p. 27] <!-- emphasis-id:R9-EMPH-11 -->
 <!-- exam-guidance:R9:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Proliferative vs Secretory vs Premenstrual Endometrium - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Proliferative vs Secretory vs Premenstrual Endometrium - Histology.webp|560]]
 
 *Lecture Slides Photos, R9 · Proliferative, secretory, and premenstrual endometrium, RLS p. 25*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate p63 Immunostain - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate p63 Immunostain - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · First case with anti-p63 immunostain, RLS p. 42*
 
@@ -65,11 +65,11 @@ cssclasses:
 - CAIS has testes that carry **seminoma** risk after puberty but supply hormones for body shape and bone mass
 - Unilateral renal agenesis accompanies Müllerian anomalies such as the bicornuate uterus
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R11 · Müllerian duct anomalies of the uterus, RLS p. 30*
 
-![[Repro/Other/Media/Lecture Slides Photos/R32/CAIS Blind Ending Vaginal Pouch MRI - Radiograph.png|330]] ![[Repro/Other/Media/Lecture Slides Photos/R32/CAIS Undescended Testes MRI - Radiograph.png|330]]
+![[Repro/Other/Media/Lecture Slides Photos/R32/CAIS Blind Ending Vaginal Pouch MRI - Radiograph.webp|330]] ![[Repro/Other/Media/Lecture Slides Photos/R32/CAIS Undescended Testes MRI - Radiograph.webp|330]]
 
 *Lecture Slides Photos, R32 · CAIS sagittal MRI with blind-ending vaginal pouch (left) and axial MRI with undescended testes (right), RLS p. 2*
 
@@ -113,15 +113,15 @@ cssclasses:
 - When vaginal squamous cell carcinoma is diagnosed, look for a primary tumor elsewhere, especially the cervix. [R10 Transcript p. 13, Lecture Slides p. 61] <!-- emphasis-id:R10-EMPH-17 -->
 <!-- exam-guidance:R10:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Candida Shish Kebab Pap Smear - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Candida Shish Kebab Pap Smear - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Shish kebab pattern on Pap smear, RLS p. 13*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Clue Cells Wet Prep - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Clue Cells Wet Prep - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Clue cells and cells that are not clue cells on wet prep, RLS p. 21*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Classic vs Differentiated VIN full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Classic vs Differentiated VIN full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R10 · Classic against differentiated VIN with their carcinomas, RLS p. 55*
 
@@ -182,11 +182,11 @@ cssclasses:
 - The detailed GTN staging and scoring system is above the expected level for the lecture. [R28 Transcript p. 7, RLS p. 28] <!-- emphasis-id:R28-EMPH-03 -->
 <!-- exam-guidance:R28:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · Spectrum of CIN from normal epithelium to CIN III, RLS p. 26*
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.webp|620]]
 
 *Lecture Slides Photos, R28 · HPV-associated and HPV-independent vulvar progression, RLS p. 19*
 
@@ -206,7 +206,7 @@ cssclasses:
 
 - Adenomyosis is endometrial tissue in the junctional zone
 
-![[Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.webp|460]]
 
 *Lecture Slides Photos, R27 · Panels A to D from proliferative endometrium to EIN, RLS p. 41, slide credits Palmer 2011*
 
@@ -275,15 +275,15 @@ cssclasses:
 - The minority-women percentages before age 50 (127%, 72%, and 58%) do not need to be memorized. [R31 Transcript p. 4, Lecture Slides p. 12] <!-- emphasis-id:R31-EMPH-06 -->
 <!-- exam-guidance:R31:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Granulosa cell tumor with Call-Exner bodies, RLS p. 103*
 
-![[Repro/Other/Media/Lecture Slides Photos/R31/Germ Cell Tumor Classification Flowchart - Algorithm.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R31/Germ Cell Tumor Classification Flowchart - Algorithm.webp|620]]
 
 *Lecture Slides Photos, R31 · Germ cell tumor classification flowchart, RLS p. 23*
 
-![[Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma Gross - Gross.png|330]] ![[Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma CT - CT.png|330]]
+![[Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma Gross - Gross.webp|330]] ![[Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma CT - CT.webp|330]]
 
 *Lecture Slides Photos, R31 · Mature teratoma gross specimen (left) and CT with fat and calcification (right), RLS p. 25*
 
@@ -342,11 +342,11 @@ cssclasses:
 - p57 staining is lost in complete mole and retained in partial mole and normal villi, which the lecturer wants everyone to know although it is not in the lecture. [R17 Transcript p. 9, Lecture Slides p. 20] <!-- emphasis-id:R17-EMPH-05 -->
 <!-- exam-guidance:R17:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R17/Origin of Complete and Partial Moles Diagram with Legend - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R17/Origin of Complete and Partial Moles Diagram with Legend - Diagram.webp|560]]
 
 *Lecture Slides Photos, R17 · Origin of complete and partial hydatidiform moles, RLS p. 15*
 
-![[Repro/Other/Media/Lecture Slides Photos/R17/Complete Mole Vesicles Gross - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R17/Complete Mole Vesicles Gross - Gross.webp|420]]
 
 *Lecture Slides Photos, R17 · Complete mole vesicles, RLS p. 20*
 
@@ -378,11 +378,11 @@ cssclasses:
 - A tumor with only 1% or 5% ER positivity should not be discarded because it is still positive and may respond to hormonal therapy. [R18 Transcript p. 14, Lecture Slides p. 72] <!-- emphasis-id:R18-EMPH-07 -->
 <!-- exam-guidance:R18:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Major pathways of breast cancer development, RLS p. 47*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.webp|420]]
 
 *Lecture Slides Photos, R18 · Spiculated invasive carcinoma on mammography, RLS p. 56*
 
@@ -431,11 +431,11 @@ cssclasses:
 - Meigs syndrome, an ovarian fibroma with ascites and pleural effusion, is loved on Step 1 though it is actually quite rare. [R32 Transcript p. 8, RLS p. 15] <!-- emphasis-id:R32-EMPH-02 -->
 <!-- exam-guidance:R32:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R16/Testicular GCT Histogenesis - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R16/Testicular GCT Histogenesis - Diagram.webp|620]]
 
 *Lecture Slides Photos, R16 · Histogenesis of testicular germ cell tumors, RLS p. 37*
 
-![[Repro/Other/Media/Lecture Slides Photos/R16/Seminoma Gross Cut Surface with caption - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R16/Seminoma Gross Cut Surface with caption - Gross.webp|420]]
 
 *Lecture Slides Photos, R16 · Seminoma gross cut surface, RLS p. 38*
 
@@ -469,11 +469,11 @@ cssclasses:
 - Shish kebab equals Candida, so remember the diagnosis and not only the food comparison. [R15 Transcript p. 10, RLS Extra p. 6] <!-- emphasis-id:R15-EMPH-07 -->
 <!-- exam-guidance:R15:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.webp|620]]
 
 *Lecture Slides Photos, R15 · Classification of urothelial lesions, RLS p. 22*
 
-![[Repro/Other/Media/Lecture Slides Photos/R15/Low Grade Papillary Urothelial Carcinoma Histology with caption - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R15/Low Grade Papillary Urothelial Carcinoma Histology with caption - Histology.webp|420]]
 
 *Lecture Slides Photos, R15 · Low-grade papillary urothelial carcinoma, RLS p. 28*
 

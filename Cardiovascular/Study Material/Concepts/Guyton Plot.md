@@ -103,13 +103,13 @@ C8 uses the plot to show that **↑TPR shifts both curves downward**:
 The exam trap: accounting only for afterload. You must also count the fall in PVP-driven venous return.
 
 
-![[CV Function Curve Increased Contractility.png]]
+![[CV Function Curve Increased Contractility.webp]]
 *Increased contractility shifts the cardiac function curve, moving the intersection with the venous return curve.*
 
-![[CV Function Curve Decreasing Venous Return.png]]
+![[CV Function Curve Decreasing Venous Return.webp]]
 *A new equilibrium point after ↓venous return (e.g. nitroglycerin: ↑venous capacitance/venodilation).*
 
-![[CV Function Curve Normal.png]]
+![[CV Function Curve Normal.webp]]
 *The normal baseline Guyton plot — cardiac and vascular function curves crossing at the operating point.*
 
 ## Cardio Pictures visual atlas
@@ -117,7 +117,7 @@ The exam trap: accounting only for afterload. You must also count the fall in PV
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Cardiac and vascular function curves.png|900]]
+![[Cardiac and vascular function curves.webp|900]]
 *Cardiac and vascular function curves showing shifts with inotropy, volume/venous tone, and TPR.*
 
 ## Retrieval prompts

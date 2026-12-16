@@ -142,7 +142,7 @@ On the [[Guyton Plot|Guyton plot]] **↑TPR shifts *both* curves down**: the car
 Note this **RVR ≠ TPR** — see [[Resistance to Venous Return]].
 
 
-![[micro-arteriolar-tone.png]]
+![[micro-arteriolar-tone.webp]]
 *Arteriolar tone — the dominant determinant of total peripheral resistance.*
 
 ## Retrieval prompts

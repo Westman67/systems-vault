@@ -39,12 +39,12 @@ adult.
 
 **First Aid:** pp. 293, 296
 
-![[cycle-mitral-regurgitation.png]]
+![[cycle-mitral-regurgitation.webp]]
 *Mitral regurgitation — the pressure traces and systolic murmur.*
 
-![[Mitral Insufficency BP Time Graph.png]]
+![[Mitral Insufficency BP Time Graph.webp]]
 
-![[Mitral Regurgitation BP Time Graph vs Normal.png]]
+![[Mitral Regurgitation BP Time Graph vs Normal.webp]]
 *Same regurgitant tracing beside the normal cycle, isolating the systolic LA v-wave that's easy to miss without the side-by-side comparison.*
 *Mitral regurgitation pressure trace, showing the systolic V wave in the left atrium.*
 
@@ -57,7 +57,7 @@ diagnosis. See [[Heart Sounds]].
 **Maneuvers:** a backward-flow (insufficiency) murmur — **handgrip increases** it.
 
 
-![[Chronic mitral regurgitation.png]]
+![[Chronic mitral regurgitation.webp]]
 *Chronic MR by etiology (myxomatous/MVP being most common), clinical progression to LV dilation, and afterload-reduction-based management.*
 **Distinguishing from [[Tricuspid Regurgitation|tricuspid regurgitation]]:** both holosystolic;
 mitral regurgitation is louder on **expiration**, tricuspid regurgitation on **inspiration**
@@ -65,12 +65,12 @@ mitral regurgitation is louder on **expiration**, tricuspid regurgitation on **i
 
 ## In Cardiovascular Pathology (C28)
 
-![[Causes of mitral regurgitation.png]]
+![[Causes of mitral regurgitation.webp]]
 *MR by structural category — leaflet (rheumatic, endocarditis, myxomatous), annular (calcification,
 LV-dilation-driven enlargement), chordal rupture, and papillary muscle rupture/displacement — matching
 the etiology breakdown above.*
 
-![[Regurgitant fraction in mitral regurgitation (MR).png]]
+![[Regurgitant fraction in mitral regurgitation (MR).webp]]
 *Regurgitant fraction = regurgitant volume ÷ total stroke volume; severe MR when ≥ 50%.*
 
 **Etiology, by structural category:**
@@ -89,7 +89,7 @@ usually well tolerated (Frank-Starling compensation) unless severe. Chronic MR p
 LV dilation** — LA dilation carries the same thrombus/AFib risk as in mitral stenosis; LV dilation adds
 its own (more dangerous) **LV thrombus risk**, a single heartbeat from the systemic circulation.
 
-![[path-c28-mr-pressure-tracing.png]]
+![[path-c28-mr-pressure-tracing.webp]]
 *LA pressure during systole — a tall systolic v-wave from regurgitant flow, distinct from mitral
 stenosis’s diastolic gradient.*
 

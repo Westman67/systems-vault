@@ -173,4 +173,4 @@ flowchart TD
 - [[How Light criteria distinguish exudative from transudative pleural effusions|Light criteria]]
 - [[How parapneumonic fluid determines whether drainage is required|Pleural-fluid source control]]
 - [[How radiology and microbiology converge on pulmonary infection|Radiology and microbiology integration]]
-- [[Pathology|Pathology]] · [[Diagnostics|Diagnostics]] · [[Clinical|Clinical]] · [[Pharmacology|Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]

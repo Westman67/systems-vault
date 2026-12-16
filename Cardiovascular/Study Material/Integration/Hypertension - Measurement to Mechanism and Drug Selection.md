@@ -69,7 +69,7 @@ rather than escalating one mechanism indefinitely.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Laboratory evaluation of hypertension.png|900]]
+![[Laboratory evaluation of hypertension.webp|900]]
 *Supplemental Cardio Picture — Laboratory evaluation of hypertension.*
 
 ## Source-framework differences to preserve
@@ -88,10 +88,10 @@ treat demographic labeling as a mechanism by itself.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Hyaline arteriolosclerosis.png|900]]
+![[Hyaline arteriolosclerosis.webp|900]]
 *Supplemental Cardio Picture — Hyaline arteriolosclerosis.*
 
-![[Hyperplastic arteriolosclerosis.png|900]]
+![[Hyperplastic arteriolosclerosis.webp|900]]
 *Supplemental Cardio Picture — Hyperplastic arteriolosclerosis.*
 
 ## Common confusions
@@ -111,31 +111,31 @@ treat demographic labeling as a mechanism by itself.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[ACE Inhibitors and ARBs Hemodynamic Effects.png|900]]
+![[ACE Inhibitors and ARBs Hemodynamic Effects.webp|900]]
 *ACE-inhibitor/ARB hemodynamic effects.*
 
-![[Beta Blockers Hemodynamic Effects .png|900]]
+![[Beta Blockers Hemodynamic Effects .webp|900]]
 *Beta-blocker hemodynamic effects.*
 
-![[Hypertension treatment.png|900]]
+![[Hypertension treatment.webp|900]]
 *Comorbidity-based treatment matrix.*
 
-![[Hypertensive emergency.png|900]]
+![[Hypertensive emergency.webp|900]]
 *Hypertensive-emergency drug summary.*
 
-![[Classification of hypertension in adults.png|900]]
+![[Classification of hypertension in adults.webp|900]]
 *Supplemental reference — Classification of hypertension in adults.*
 
-![[First-line antihypertensive medications.png|900]]
+![[First-line antihypertensive medications.webp|900]]
 *Course-aligned supplemental visual — First-line antihypertensive medications.*
 
-![[Interpretation of blood pressure readings.png|900]]
+![[Interpretation of blood pressure readings.webp|900]]
 *Course-aligned supplemental visual — Interpretation of blood pressure readings.*
 
-![[Lifestyle changes for managing hypertension.png|900]]
+![[Lifestyle changes for managing hypertension.webp|900]]
 *Course-aligned supplemental visual — Lifestyle changes for managing hypertension.*
 
-![[Second-line antihypertensive medications .png|900]]
+![[Second-line antihypertensive medications .webp|900]]
 *Course-aligned supplemental visual — Second-line antihypertensive medications.*
 
 ![[String of beads sign in fibromuscular dysplasia.jpg|900]]

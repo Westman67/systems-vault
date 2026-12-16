@@ -28,7 +28,7 @@ routine long-term use.
   can cause atrial/ventricular tachyarrhythmias, and carried increased mortality in the cited data.
 - **[[Digoxin]]:** oral chronic option for selected symptom/hospitalization benefit without mortality benefit.
 
-![[c22-beta-agonist-inotropes.png]]
+![[c22-beta-agonist-inotropes.webp]]
 *The C22 comparison of short-term IV adrenergic inotropes.*
 
 ## Cardio Pictures visual atlas
@@ -38,31 +38,31 @@ routine long-term use.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Dobutamine pharmacology.png|900]]
+![[Dobutamine pharmacology.webp|900]]
 *Dobutamine pharmacology.*
 
-![[Vasopressors and inotropes.png|900]]
+![[Vasopressors and inotropes.webp|900]]
 *Vasopressors and inotropes.*
 
-![[Milrinone pharmacology.png|900]]
+![[Milrinone pharmacology.webp|900]]
 *Milrinone pharmacology.*
 
-![[Inotropes Dobutamine.png|900]]
+![[Inotropes Dobutamine.webp|900]]
 *Dobutamine hemodynamic profile and beta-adrenergic effects.*
 
-![[Inotropes Dopamine.png|900]]
+![[Inotropes Dopamine.webp|900]]
 *Dose-dependent dopamine receptor, beta-1, and alpha effects.*
 
-![[Inotropes Epinephrine.png|900]]
+![[Inotropes Epinephrine.webp|900]]
 *Dose-dependent beta and alpha effects of epinephrine.*
 
-![[Inotropes Milrinone.png|900]]
+![[Inotropes Milrinone.webp|900]]
 *Milrinone as a PDE3 inhibitor producing inotropy and vasodilation.*
 
-![[Inoconstrictor drugs.png|900]]
+![[Inoconstrictor drugs.webp|900]]
 *Supplemental reference — Inoconstrictor drugs.*
 
-![[Inodilator drugs.png|900]]
+![[Inodilator drugs.webp|900]]
 *Supplemental reference — Inodilator drugs.*
 
 ## Retrieval prompts

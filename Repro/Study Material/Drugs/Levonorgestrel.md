@@ -20,7 +20,7 @@ This note preserves the supplied lecture's teaching. It has not been checked aga
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R1/Emergency contraception - Table.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Emergency contraception - Table.webp|560]]
 
 *3rd Party, R1 · Table · Emergency contraception*
 

@@ -88,7 +88,7 @@ balance fails.
 
 **First Aid:** p. **301** (*capillary fluid exchange*).
 
-![[micro-starling-nfp.png]]
+![[micro-starling-nfp.webp]]
 *The four Starling forces and how net filtration pressure changes along the capillary.*
 
 ## Appears in

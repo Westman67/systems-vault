@@ -78,7 +78,7 @@ cssclasses:
 - High cholesterol or myeloma protein is an example, not proof from visual blood inspection
 - The slide annotations mention direct sodium measurement as confirmation. (RLS p. 15 · transcript pp. 4–5 · Lecture Slides p. 9 · PQs pp. 1, 3)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R24 - Guide photo 43.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R24 - Guide photo 43.webp|600]]
 
 *Lecture Slides Photos, R24 · Pseudohyponatremia diagram with elevated plasma solids*
 

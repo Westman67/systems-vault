@@ -26,7 +26,7 @@ cssclasses:
 - The RLS and Notes use "target ENaC" as pathway shorthand, and the annotated slide distinguishes direct amiloride blockade
 - In **Liddle syndrome** the activated ENaC is aldosterone independent, so amiloride is favored instead
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.png|560]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.webp|560]]
 
 *Lecture Slides Photos, R17 · Mineralocorticoid-receptor signaling and ENaC expression*
 

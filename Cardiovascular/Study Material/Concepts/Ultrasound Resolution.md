@@ -29,7 +29,7 @@ status: active
 
 The core trade-off in choosing a transducer; rests on [[Ultrasound Physics]].
 
-![[echo-axial-lateral-resolution.png]]
+![[echo-axial-lateral-resolution.webp]]
 *Axial resolution improves with frequency; lateral resolution is best in the near field.*
 
 ## Appears in

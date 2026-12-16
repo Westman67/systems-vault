@@ -42,7 +42,7 @@ the autonomic nervous system uses on heart rate: **acetylcholine reduces I<sub>f
 > hyperpolarize the cell and prolong the time to threshold, *reducing* rate; I<sub>Na</sub> has nothing
 > to do with the pacemaker potential.
 
-![[elec-pacemaker-potential.png]]
+![[elec-pacemaker-potential.webp]]
 *The pacemaker potential driven by If, ICa-T and decaying IK.*
 
 ## Appears in

@@ -42,7 +42,7 @@ cssclasses:
     - The PVN mainly makes oxytocin for uterine contraction and milk letdown
     - The SON mainly makes ADH, which conserves free water in the kidney, covered in the renal module
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Hypothalamic and Pituitary Hormones Overview - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Hypothalamic and Pituitary Hormones Overview - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · Hypothalamic and pituitary hormones with DT and D markers, RLS p. 2*
 
@@ -156,7 +156,7 @@ cssclasses:
         - *Sources Tran 1 p. 7, Lecture Slides p. 9*
     - **Toxicity is hemorrhage from uterine rupture or cervical laceration, trauma to the neonate, and raised blood pressure from residual V1 activity**
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Vasopressin and Oxytocin Peptide Sequence Table - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Vasopressin and Oxytocin Peptide Sequence Table - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · Peptide sequences with V2 antidiuretic and V1 pressor activity, RLS p. 8*
 
@@ -192,7 +192,7 @@ cssclasses:
 | Source | Peptides produced in liver and cartilage<br>Name came from a liver-derived growth factor |
 | Actions | Skeletal growth, amino acid transport, protein synthesis<br>Nucleic acid synthesis and cell proliferation |
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Human Growth Hormone Structure and Actions - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Human Growth Hormone Structure and Actions - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · GH structure with direct fat and indirect liver IGF-1 effects, RLS p. 11*
 
@@ -240,7 +240,7 @@ cssclasses:
     - The structure figure shows somatostatin as a 14 residue chain closed by a disulfide bond and octreotide as a shorter disulfide ring given as the acetate
         - *Sources RLS p. 13*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Somatostatin Peptides and Octreotide full slide - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Somatostatin Peptides and Octreotide full slide - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · Somatostatin and octreotide structures with therapeutic uses, RLS p. 13*
 
@@ -273,7 +273,7 @@ cssclasses:
 |---|---|
 | Leukocyte accumulation<br>Decreased leukocyte function<br>Monocytopenia and eosinopenia<br>Decreased complement components<br>Decreased histamine-mediated reactions | Decreased lymphocyte and monocyte function<br>Lymphocytopenia and monocytopenia<br>Decreased complement levels |
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Corticosteroid Anti-inflammatory and Immunosuppressive Effects - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Corticosteroid Anti-inflammatory and Immunosuppressive Effects - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · Anti-inflammatory and immunosuppressive effects of corticosteroids, RLS p. 14*
 
@@ -293,7 +293,7 @@ cssclasses:
     - FSH has 203 amino acids in both subunits and hCG has 237
     - The colored regions of the structure illustrations mark the alpha and beta subunits
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/FSH Protein Structure - Diagram.png|300]] ![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/hCG Protein Structure - Diagram.png|300]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/FSH Protein Structure - Diagram.webp|300]] ![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/hCG Protein Structure - Diagram.webp|300]]
 
 *Lecture Slides Photos, E6 · FSH and hCG ribbon structures, the subunit label text above them is not included, RLS p. 16*
 
@@ -368,7 +368,7 @@ cssclasses:
     - Pulsatile gonadorelin tries to reproduce the physiological signal, whereas long-acting superagonists disrupt it
         - *Sources Lecture Slides p. 21*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/GnRH and Leuprolide Peptide Sequence - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/GnRH and Leuprolide Peptide Sequence - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · GnRH and leuprolide sequence, the right edge is hidden by the slide in the source, RLS p. 20*
 
@@ -417,7 +417,7 @@ cssclasses:
     - Antagonist names end in -relix and superagonist names generally end in -relin, with leuprolide as an exception
     - Leuprolide is still widely used because of long experience and good outcomes
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Degarelix vs Leuprolide Testosterone Response - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Degarelix vs Leuprolide Testosterone Response - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · Degarelix versus leuprolide testosterone change over 28 days, RLS p. 23*
 
@@ -428,7 +428,7 @@ cssclasses:
     - The comparison chart plots median change in testosterone over 28 days, marks the leuprolide surge near day 3, and reports P below .001 for both degarelix doses versus leuprolide
     - The depot chart shows testosterone rising to about 600 ng/dL right after the first injection, about 125 ng/dL at week 2, and under 50 ng/dL by week 4, with the second injection at week 24
         - *Sources RLS p. 23, Lecture Slides p. 24*
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Leuprolide Depot Serum Testosterone Over Time - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Leuprolide Depot Serum Testosterone Over Time - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · Leuprolide depot serum testosterone over 48 weeks, RLS p. 23*
 
@@ -475,14 +475,14 @@ flowchart TD
     - The slide caption says the luteal phase is supported with progesterone injections
         - *Sources RLS p. 25, Lecture Slides p. 26*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Controlled Ovarian Stimulation IVF Protocol Timeline - Diagram.png|520]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Controlled Ovarian Stimulation IVF Protocol Timeline - Diagram.webp|520]]
 
 *Lecture Slides Photos, E6 · Controlled ovarian stimulation timeline across luteal, follicular, and luteal phases, RLS p. 25*
 
 - **Gonadotropin injections, an FSH analog, begin about 2 days after menses and stimulate follicle development, and the poll question used 3 days after the onset of menses**
     - Follicular maturation is monitored by blood estrogen (estradiol) and ultrasound measurement of follicle size
     - Estradiol rises across the days of stimulation, reaching about 3,000 pg/mL by day 10 when hCG is given
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Estradiol Rise During IVF Stimulation - Diagram.png|420]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Estradiol Rise During IVF Stimulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E6 · Blood estradiol by day of stimulation, RLS p. 26*
 
@@ -491,7 +491,7 @@ flowchart TD
     - Oocytes are retrieved by ultrasound-guided aspiration before spontaneous follicular rupture
     - Each dark fluid-filled compartment on the transvaginal ultrasound is a follicle, and an aspiration needle on the probe punctures follicles and suctions out the oocytes
     - About 15 follicles may be mature in one cycle
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Transvaginal Oocyte Retrieval Illustration - Diagram.png|400]] ![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Ovarian Follicles Transvaginal Ultrasound - Echo.png|400]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Transvaginal Oocyte Retrieval Illustration - Diagram.webp|400]] ![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Ovarian Follicles Transvaginal Ultrasound - Echo.webp|400]]
 
 *Lecture Slides Photos, E6 · Transvaginal oocyte retrieval and ovarian follicles on ultrasound, the device readout text is part of the source image, RLS p. 26*
 
@@ -503,7 +503,7 @@ flowchart TD
     - Hormones from the resulting uteroplacental unit suffice for normal embryonic and fetal development, and exogenous support can then stop
     - The lecturer's aim was to show which options exist and not to give a course on IVF
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/In Vitro Fertilization Steps and Embryo Transfer - Diagram.png|480]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/In Vitro Fertilization Steps and Embryo Transfer - Diagram.webp|480]]
 
 *Lecture Slides Photos, E6 · IVF steps from oocyte retrieval to embryo transfer, RLS p. 27*
 
@@ -539,7 +539,7 @@ flowchart TD
     - Partial success meant two menstrual cycles without evidence of ovulation or only one ovulatory cycle
     - Hyperprolactinemia impairs fertility by suppressing reproductive hormone signaling and ovulation, so cabergoline can both control the tumor-related hyperprolactinemia and restore reproductive function
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Cabergoline Trial Prolactin and Ovulation Response - Diagram.png|560]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Cabergoline Trial Prolactin and Ovulation Response - Diagram.webp|560]]
 
 *Lecture Slides Photos, E6 · Cabergoline trial prolactin and ovulation response, RLS p. 29*
 

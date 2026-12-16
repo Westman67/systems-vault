@@ -33,10 +33,10 @@ status: active
 - **R-on-T** — a PVC landing on the preceding T wave (relative-refractory vulnerable period) can trigger
   [[Ventricular Arrhythmias|VT/VF]]. See [[Refractory Period]] and [[Automaticity]].
 
-![[ekg-premature-beats.png]]
+![[ekg-premature-beats.webp]]
 *Premature beats — PAC/PJC (narrow) and PVC (wide, compensatory pause).*
 
-![[ekg-escape-beats.png]]
+![[ekg-escape-beats.webp]]
 *Escape beats — atrial, junctional and ventricular escape when a higher pacemaker fails.*
 
 ## Cardio Pictures visual atlas
@@ -46,7 +46,7 @@ status: active
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Premature beats EKG.png|900]]
+![[Premature beats EKG.webp|900]]
 *Course-aligned supplemental visual — Premature beats.*
 
 

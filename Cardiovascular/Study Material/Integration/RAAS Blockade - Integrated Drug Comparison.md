@@ -26,7 +26,7 @@ $$\text{Angiotensinogen} \xrightarrow{\text{renin}} \text{Ang I}
 \xrightarrow{\text{ACE}} \text{Ang II} \xrightarrow{AT_1} \text{aldosterone}
 \xrightarrow{MR} \uparrow ENaC \rightarrow \uparrow Na^+/H_2O,\ \uparrow K^+\text{ secretion}$$
 
-![[c19-raas-drug-targets.png]]
+![[c19-raas-drug-targets.webp]]
 *Each class interrupts a different point in the same pressure–volume–potassium pathway.*
 
 ## Master comparison
@@ -48,7 +48,7 @@ Blocking RAAS at any level reduces this aldosterone–MR–ENaC drive:
 
 **↓aldosterone formation/action → ↓ENaC-mediated Na⁺ reabsorption → less lumen-negative potential → ↓K⁺ secretion → hyperkalemia**.
 
-![[c19-raas-hyperkalemia-pathway.png]]
+![[c19-raas-hyperkalemia-pathway.webp]]
 *The shared collecting-duct mechanism, including upstream renin modifiers and direct ENaC blockers.*
 
 ## Class-specific reasoning

@@ -55,11 +55,11 @@ cssclasses:
     - **Absent urine eosinophils makes AIN less likely but does not rule it out**
     - SG 1.030 and modest measured osmolality should be read together
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 96.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 96.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · RBC cast on urine microscopy (arrow)* | *Lecture Slides Photos, R15 · Eumorphic red cells in non-glomerular hematuria* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 94.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 94.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Fatty cast with oval fat body (OFB)* | *Lecture Slides Photos, R15 · Coarsely granular (muddy brown) casts* |
 

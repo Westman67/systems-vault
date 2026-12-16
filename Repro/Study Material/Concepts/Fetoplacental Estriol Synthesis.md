@@ -42,7 +42,7 @@ status: active
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Unconjugated estriol in prenatal screening*
 

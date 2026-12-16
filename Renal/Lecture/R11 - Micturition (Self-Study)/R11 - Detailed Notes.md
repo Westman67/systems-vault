@@ -74,7 +74,7 @@ cssclasses:
 - Contraction itself increases stretch-receptor and posterior-urethral input, which reinforces contraction in a **self-regenerative** positive-feedback loop until emptying is permitted or the reflex subsides
 - These are course teaching values, not universal thresholds. (Self-Study Guide p. 5 · user visual review pp. 8–10)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.webp|600]]
 
 *Lecture Slides Photos, R11 · Cystometrogram showing filling pressure and micturition contractions*
 
@@ -94,7 +94,7 @@ cssclasses:
 - Whether urine flows depends on this inhibition overcoming the voluntary constrictor signal
 - The guide’s term **reflex arc** refers to continuing stretch afference through the pelvic nerve to the sacral cord and pelvic motor output back to the contracting detrusor during emptying, with coordinated external outlet opening. (Self-Study Guide pp. 4–6)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.webp|600]]
 
 *Lecture Slides Photos, R11 · Pontine storage and voiding control centers*
 

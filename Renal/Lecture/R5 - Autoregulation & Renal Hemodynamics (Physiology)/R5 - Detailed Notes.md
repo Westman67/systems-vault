@@ -80,7 +80,7 @@ cssclasses:
 - The transcript distinguishes *intraglomerular* mesangial cells, which support capillaries and clear debris, from *extraglomerular* cells at the vascular pole
 - These two roles should not be conflated. (RLS pp. 9–10 · Notes pp. 4–5 · transcript Part 2 pp. 2–3 · Lecture Slides p. 6.)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.webp|600]]
 
 *Lecture Slides Photos, R5 · Juxtaglomerular apparatus cells and their anatomic positions*
 

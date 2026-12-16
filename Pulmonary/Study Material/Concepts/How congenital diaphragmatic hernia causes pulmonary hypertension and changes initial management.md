@@ -41,5 +41,5 @@ Clues include left posterolateral Bochdalek location, bowel in the chest, an ent
 
 ## Related
 - [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
-- [[Physiology]] · [[Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 - [[How the five pulmonary hypertension groups organize the differential]]

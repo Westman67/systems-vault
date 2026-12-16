@@ -41,7 +41,7 @@ cssclasses:
         - **5α-Reductase deficiency:** High testosterone, low DHT; ambiguous genitalia at birth with male internal reproductive organs and virilization at puberty (Q5)
 - **Question 8 `[Unkeyed in supplied Brick PDF]`:** 10-day-old full-term infant with vomiting, lethargy, HR 182, BP 68/48, depressed fontanelle, clitoral enlargement, fused labia, Na 129, K 5.9 — options include decreased DHEA, decreased renin, elevated 11-deoxycorticosterone, elevated cortisol, and **elevated serum 17-hydroxyprogesterone** (no marked key or displayed explanation in supplied PDF)
 
-![[Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.png|760]]
+![[Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.webp|760]]
 
 *Scholar Rx Brick, EX.8 · Adrenal steroid synthesis pathway and CAH enzyme deficiency comparison*
 

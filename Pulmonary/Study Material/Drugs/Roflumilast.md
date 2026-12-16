@@ -45,7 +45,7 @@ Unlike theophylline it is PDE4-selective, used for COPD, and functions more as a
 
 ## Related links
 - [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 places roflumilast on the persistent-exacerbation branch after triple therapy, especially when FEV1 is <50% predicted and chronic bronchitis is present.

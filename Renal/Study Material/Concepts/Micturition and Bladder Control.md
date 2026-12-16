@@ -38,7 +38,7 @@ cssclasses:
 
 *Schematic · neural control of bladder storage and voiding*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.webp|380]]
 
 *Lecture Slides Photos, R11 · Pontine storage and voiding control centers*
 
@@ -70,7 +70,7 @@ cssclasses:
 - These are different landmarks, not a single full-bladder cutoff
 - Higher centers and the pudendal external sphincter can suppress or interrupt voiding, and abdominal pressure can recruit the reflex even at lower volume
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.png|520]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.webp|520]]
 
 *Lecture Slides Photos, R11 · Cystometrogram showing filling pressure and micturition contractions*
 

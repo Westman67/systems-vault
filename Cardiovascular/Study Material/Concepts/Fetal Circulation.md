@@ -24,7 +24,7 @@ therefore decompensate only after birth; PGE₁/Prostin preserves ductal flow un
 
 ## Cardio Pictures supplement
 
-![[Fetal circulation.png|900]]
+![[Fetal circulation.webp|900]]
 *Supplemental fetal-circulation overview; the C39 professor slide above remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -33,28 +33,28 @@ therefore decompensate only after birth; PGE₁/Prostin preserves ductal flow un
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Aortic (pharyngeal) arch arteries & derivatives.png|900]]
+![[Aortic (pharyngeal) arch arteries & derivatives.webp|900]]
 *Supplemental Cardio Picture: Aortic (pharyngeal) arch arteries & derivatives.*
 
-![[Atrial septation.png|900]]
+![[Atrial septation.webp|900]]
 *Supplemental Cardio Picture: Atrial septation.*
 
-![[Fetal and postnatal circulation.png|900]]
+![[Fetal and postnatal circulation.webp|900]]
 *Supplemental Cardio Picture: Fetal and postnatal circulation.*
 
-![[Fetal circulation copy.png|900]]
+![[Fetal circulation copy.webp|900]]
 *Supplemental Cardio Picture: Fetal circulation.*
 
-![[Foramen ovale.png|900]]
+![[Foramen ovale.webp|900]]
 *Supplemental Cardio Picture: Foramen ovale.*
 
-![[Formation of the aorta & pulmonary trunk.png|900]]
+![[Formation of the aorta & pulmonary trunk.webp|900]]
 *Supplemental Cardio Picture: Formation of the aorta & pulmonary trunk.*
 
-![[Primitive heart folding.png|900]]
+![[Primitive heart folding.webp|900]]
 *Supplemental Cardio Picture: Primitive heart folding.*
 
-![[Transition from fetal to neonatal circulation.png|900]]
+![[Transition from fetal to neonatal circulation.webp|900]]
 *Supplemental Cardio Picture: Transition from fetal to neonatal circulation.*
 
 <!-- cardio-pictures-2026-08-12:end -->

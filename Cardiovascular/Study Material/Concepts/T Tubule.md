@@ -25,7 +25,7 @@ sarcolemma and **down into the t-tubule**, where depolarisation opens
 [[Sarcoplasmic Reticulum|SR]] terminal cisternae — the physical arrangement that makes
 [[Calcium-Induced Calcium Release|CICR]] possible.
 
-![[muscle-cardiac-structure.png]]
+![[muscle-cardiac-structure.webp]]
 *Cardiac muscle ultrastructure, including the T-tubule system.*
 
 ## Appears in

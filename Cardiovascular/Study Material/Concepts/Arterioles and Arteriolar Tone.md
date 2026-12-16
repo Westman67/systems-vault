@@ -119,7 +119,7 @@ C5 supplies the **physics** behind arteriolar control: **[[Poiseuilles Law|Poise
 > Terminal arterioles also have the **highest smooth-muscle content** of any vessel (C5-1), which is what
 > makes this diameter control possible.
 
-![[micro-arteriolar-tone.png]]
+![[micro-arteriolar-tone.webp]]
 *Arteriolar tone as a dynamic balance between distending and constricting/dilating influences.*
 
 ## Appears in

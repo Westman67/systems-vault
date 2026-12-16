@@ -18,7 +18,7 @@ The brand named in R23 is Betmiga. The adverse effect is hypertension, a concern
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Mirabegron and Botulinum Toxin - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Mirabegron and Botulinum Toxin - Diagram.webp|480]]
 
 *Lecture Slides Photos, R24 · Mirabegron and botulinum toxin A, RLS p. 15*
 

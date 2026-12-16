@@ -65,7 +65,7 @@ presented as ways to limit progressive aortic-matrix deterioration in Marfan/bic
 
 ## Cardio Pictures visual atlas
 
-![[Aortic aneurysm.png|900]]
+![[Aortic aneurysm.webp|900]]
 *Supplemental Cardio Pictures visual — thoracic and abdominal aortic aneurysm patterns; C37 professor thresholds remain first-line.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.

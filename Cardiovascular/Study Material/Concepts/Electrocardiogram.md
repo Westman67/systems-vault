@@ -108,17 +108,17 @@ QRS/ST/T/QT), **[[EKG Rate Determination]]** (300-150-100-75-60-50), the rhythms
 [[Myocardial Ischemia and Infarction]]. Systematic read: **rhythm → rate → axis → intervals → ischemia by
 territory.**
 
-![[Normal EKG.png]]
+![[Normal EKG.webp]]
 *A normal 12-lead EKG.*
 
-![[Rhythm characteristics of common arrhythmias EKG chart.png]]
+![[Rhythm characteristics of common arrhythmias EKG chart.webp]]
 *Cross-reference table — atrial rhythm, ventricular rhythm and AV-contraction ratio for every major arrhythmia covered in this module, from sinus tach/brady through AV block.*
 
 ![[Cardiac Action Potential vs EKG Graph.webp]]
 *How each EKG deflection lines up with the ventricular action potential — phase 0 to the QRS, plateau to the ST segment, phase 3 to the T wave.*
 
 
-![[ECG manifestations of cardiac action potentials.png]]
+![[ECG manifestations of cardiac action potentials.webp]]
 *A fuller version separating the two AP types this vault already distinguishes — SA/AV node
 (pacemaker) AP driving the PR interval vs. ventricular myocyte AP driving QRS/ST/QT — with each
 ionic current phase labeled.*
@@ -133,13 +133,13 @@ ionic current phase labeled.*
 ![[EKG Cheat Sheet.jpg|900]]
 *EKG Cheat Sheet.*
 
-![[Electrocardiogram.png|900]]
+![[Electrocardiogram.webp|900]]
 *Conduction pathway, pacemaker hierarchy, ECG waves, intervals, and segments in one overview.*
 
-![[ECG interpretation algorithm EKG.png|900]]
+![[ECG interpretation algorithm EKG.webp|900]]
 *Course-aligned supplemental visual — ECG interpretation algorithm.*
 
-![[EKG All.png|900]]
+![[EKG All.webp|900]]
 *Supplemental reference — EKG All.*
 
 ![[Tachycardia differential.jpg|900]]
@@ -147,7 +147,7 @@ ionic current phase labeled.*
 
 ## Supplemental normal-EKG description card
 
-![[Schematic of normal ECG EKG description.png|650]]
+![[Schematic of normal ECG EKG description.webp|650]]
 *Supplemental normal-EKG checklist; the C11 calibration, intervals, lead orientation, and normal tracing remain the complete foundation.*
 
 ## Retrieval prompts

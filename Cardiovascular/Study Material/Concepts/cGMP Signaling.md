@@ -64,10 +64,10 @@ relaxation.**
 Whether the endothelium is required depends on **where the NO comes from**, not on the messenger — see
 [[Endothelium-Dependent and Independent Vasodilation]].
 
-![[vsm-cgmp-signaling.png]]
+![[vsm-cgmp-signaling.webp]]
 *Control of cGMP signalling in smooth muscle — NO → sGC → cGMP → PKG.*
 
-![[Endothelium Dependent Vasodilation.png]]
+![[Endothelium Dependent Vasodilation.webp]]
 *NO activates guanylate cyclase to raise cGMP, relaxing vascular smooth muscle.*
 
 ## Appears in

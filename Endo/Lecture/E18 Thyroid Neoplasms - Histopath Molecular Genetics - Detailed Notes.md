@@ -41,7 +41,7 @@ cssclasses:
     - Ultrasound, history, and size determine malignancy risk, and a small stable nodule is a very different situation from a rapidly enlarging mass that causes breathing difficulty
     - Initial evaluation asks about symptoms, prior radiation exposure, family history, and cervical lymph nodes
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Thyroid Neoplasm Gross Specimen - Gross.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Thyroid Neoplasm Gross Specimen - Gross.webp|420]]
 
 *Lecture Slides Photos, E18 · Thyroid gross specimen with a nodular tumor, RLS p. 1*
 
@@ -52,7 +52,7 @@ cssclasses:
     - **Thyroglobulin is useful in following many follicular-derived cancers, and tumor cells keep the functional traits of their cell of origin**
     - The lecturer notes thyroid tumors arise from both endodermal and neural crest origin
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Classification of Thyroid Tumors by Cellular Origin - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Classification of Thyroid Tumors by Cellular Origin - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · Classification of thyroid tumors by follicular, C cell, and lymphoid origin, RLS p. 4*
 
@@ -86,7 +86,7 @@ cssclasses:
 - **A mutation changes the DNA sequence while a gene fusion joins portions of separate genes**
 - **Molecular testing helps interpret indeterminate biopsies and choose drugs in advanced cancer, but it complements and does not replace pathologic evaluation**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Molecular Drivers in Thyroid Neoplasm - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Molecular Drivers in Thyroid Neoplasm - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · Molecular drivers of PTC, FTC, ATC, and MTC, RLS p. 8*
 
@@ -111,7 +111,7 @@ cssclasses:
     - Regional node involvement may raise recurrence risk without raising mortality much, particularly in younger patients
     - **The exam emphasis is on connecting the characteristic nuclear morphology with papillary carcinoma and its lymphatic spread**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.png|420]] ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma High Power Inset - Histology.png|260]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.webp|420]] ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma High Power Inset - Histology.webp|260]]
 
 *Lecture Slides Photos, E18 · Papillary carcinoma histology with papillae, nuclear features, and psammoma bodies, High power inset of papillary carcinoma nuclei, RLS p. 9*
 
@@ -126,7 +126,7 @@ cssclasses:
     - The image shows tumor cells protruding into a vessel with red blood cells inside the fibrous capsule
     - **If one comparison is remembered, papillary carcinoma is recognized mainly by its nuclei and follicular carcinoma requires evidence of invasion**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.webp|420]]
 
 *Lecture Slides Photos, E18 · Follicular carcinoma with vascular invasion beside the tumor capsule, RLS p. 10*
 
@@ -137,7 +137,7 @@ cssclasses:
     - **Radioiodine uptake is often reduced but variable, so treatment is individualized**
     - The lecturer says to remember the appearance of the cells, their follicular origin, and the importance of showing invasion in all three of these cancers
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Oncocytic Thyroid Carcinoma - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Oncocytic Thyroid Carcinoma - Histology.webp|420]]
 
 *Lecture Slides Photos, E18 · Oncocytic carcinoma with large granular eosinophilic cells, RLS p. 11*
 
@@ -151,7 +151,7 @@ cssclasses:
     - **Loss of normal follicular cell function prevents effective iodine uptake, so radioactive iodine is generally ineffective, and dedifferentiation goes with rapid growth, limited treatment options, and poor prognosis**
     - The lecturer says to recognize this link and not to memorize every microscopic pattern
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Giant Cell - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Giant Cell - Histology.webp|420]]
 
 *Lecture Slides Photos, E18 · Anaplastic carcinoma with pleomorphic giant cells, RLS p. 12*
 
@@ -162,7 +162,7 @@ cssclasses:
     - **The lecturer says the message is to recognize the emergency and not only to name the tumor**
     - Urgent multidisciplinary care and BRAF V600E testing follow
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo.png|520]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo.webp|520]]
 
 *Lecture Slides Photos, E18 · Large anterior neck mass and an advanced destructive neck mass with a visible airway device in anaplastic carcinoma, RLS p. 13*
 
@@ -176,7 +176,7 @@ cssclasses:
     - **About 25% of cases are hereditary, often with MEN2, so germline RET testing is offered to every newly diagnosed patient even without a family history**
     - **C cells do not take up iodine the way follicular cells do, so radioactive iodine does not treat it, and the lecturer says the key words are C cells, calcitonin, amyloid, and RET mutation**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Thyroid Carcinoma - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Thyroid Carcinoma - Histology.webp|420]]
 
 *Lecture Slides Photos, E18 · Medullary carcinoma with nests of tumor cells, amyloid, and salt-and-pepper chromatin, RLS p. 14*
 
@@ -186,7 +186,7 @@ cssclasses:
     - Persistently high or rising calcitonin and CEA after surgery may mean residual or recurrent disease
     - The proximity of the thyroid to the recurrent laryngeal nerves, esophagus, and trachea explains hoarseness, dysphagia, and dyspnea with local invasion, as in anaplastic carcinoma
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Carcinoma Anatomy and Local Invasion - Diagram.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Carcinoma Anatomy and Local Invasion - Diagram.webp|420]]
 
 *Lecture Slides Photos, E18 · Medullary carcinoma invading toward the larynx, trachea, esophagus, and recurrent laryngeal nerves, RLS p. 15*
 
@@ -198,7 +198,7 @@ cssclasses:
     - **Screening uses plasma free or urinary fractionated metanephrines, and RET testing identifies relatives who may need surveillance or preventive treatment**
     - Unlike a somatic mutation confined to tumor cells, a germline mutation gives an inherited predisposition to neoplasia in several tissues
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/MEN2 RET-associated Key Outline - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/MEN2 RET-associated Key Outline - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · MEN2 key outline with MEN2A, MEN2B, and the pheochromocytoma safety point, RLS p. 16*
 
@@ -212,11 +212,11 @@ cssclasses:
     - **A core needle biopsy can give more information than FNA because it preserves tissue architecture, and an adequate biopsy guides lymphoma-specific therapy**
     - **Treatment is lymphoma-directed systemic therapy and sometimes radiotherapy and not routine thyroid removal**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Neck Mass - Clinical Photo.png|300]] ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Tracheal Compression - CT.png|300]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Neck Mass - Clinical Photo.webp|300]] ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Tracheal Compression - CT.webp|300]]
 
 *Lecture Slides Photos, E18 · A, rapidly enlarging thyroid mass, B, CT with tracheal compression, RLS p. 17*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Enlarged Gland - Gross.png|300]] ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.png|300]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Enlarged Gland - Gross.webp|300]] ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.webp|300]]
 
 *Lecture Slides Photos, E18 · C, grossly enlarged thyroid gland, D, lymphocytic infiltration replacing thyroid tissue, RLS p. 17*
 
@@ -238,7 +238,7 @@ cssclasses:
     - The management step on the slide is to monitor a benign nodule, to use surgery with or without radioactive iodine by tumor type for a suspicious or malignant one, and to treat by the confirmed diagnosis and risk
     - The same figure lists thyroglobulin or calcitonin and CT or MRI as additional tests for select cases
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.webp|560]]
 
 *Lecture Slides Photos, E18 · Five-step diagnostic approach from clinical assessment to management, RLS p. 18*
 
@@ -250,7 +250,7 @@ cssclasses:
     - **No single sign proves cancer, so the findings are integrated, and dyspnea or stridor is an airway emergency and not just another risk factor**
     - **The faculty emphasized linking punctate microcalcifications on ultrasound with the concentrically laminated psammoma bodies of papillary carcinoma**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Rare Thyroid Symptoms Infographic - Diagram.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Rare Thyroid Symptoms Infographic - Diagram.webp|420]]
 
 *Lecture Slides Photos, E18 · Infographic of rare thyroid symptoms such as neck pain, difficulty swallowing, difficulty breathing, and persistent cough, RLS p. 19*
 
@@ -271,7 +271,7 @@ cssclasses:
     - **Calcitonin and CEA are used when MTC is diagnosed or suspected and in follow-up, RET testing is recommended in all MTC patients, and metanephrine testing in MEN2 detects pheochromocytoma before surgery**
     - **Serum thyroglobulin is not used to diagnose a new nodule, because normal thyroid follicular cells also make it, so a high level in a patient who still has a thyroid does not prove cancer**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Laboratory Investigations in Thyroid Nodules - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Laboratory Investigations in Thyroid Nodules - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · Laboratory tests in thyroid nodules, TSH, calcitonin and CEA, RET testing, and thyroglobulin, RLS p. 22*
 
@@ -286,7 +286,7 @@ cssclasses:
     - Ultrasound risk features and nodule size, and not cold status alone, guide the decision to biopsy
     - **The diagnostic scan, using iodine-123 or technetium-99m, assesses function, while radioactive iodine treatment destroys iodine-concentrating tissue after surgery in selected patients, so the two have different purposes**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Radionuclide Scanning in Thyroid Nodules - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Radionuclide Scanning in Thyroid Nodules - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · Hot and cold nodules on radionuclide scanning with the key points, RLS p. 25*
 
@@ -310,7 +310,7 @@ cssclasses:
     - **Dynamic risk assessment after treatment refines follow-up using clinical findings, thyroglobulin levels, and imaging, and it sets the intensity of further treatment**
     - **The key message is that AJCC staging predicts mortality and ATA risk predicts persistent or recurrent disease**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/AJCC TNM Staging and ATA Recurrence Risk - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/AJCC TNM Staging and ATA Recurrence Risk - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · AJCC TNM staging and the four ATA recurrence risk groups with dynamic risk assessment, RLS p. 26*
 
@@ -328,7 +328,7 @@ cssclasses:
     - **Levothyroxine replaces hormone and may suppress TSH to reduce stimulation of residual tumor cells, using negative feedback, with individualized TSH targets, and targeted therapy is for selected advanced or refractory disease**
     - Long-term follow-up is neck ultrasound and thyroglobulin with anti-thyroglobulin antibodies when appropriate
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Risk-Adapted Management of Differentiated Thyroid Cancer - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Risk-Adapted Management of Differentiated Thyroid Cancer - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · Risk-adapted management with surveillance, surgery, radioactive iodine, medical therapy, and follow-up, RLS p. 27*
 
@@ -345,7 +345,7 @@ cssclasses:
     - Patients who are not candidates may need radiotherapy, surgery when feasible, other systemic treatment, or symptom-focused care, and the tumor type sets the overall strategy
 - **Both medullary and anaplastic carcinoma generally fail to respond to radioactive iodine but for different reasons, medullary because C cells never concentrate iodine, and anaplastic because follicular cells lost the function through dedifferentiation**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary and Anaplastic Cancer Treatment - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary and Anaplastic Cancer Treatment - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · Medullary and anaplastic cancer treatment with surgery, metanephrine screening, RET inhibitors, and dabrafenib plus trametinib, RLS p. 28*
 
@@ -355,7 +355,7 @@ cssclasses:
     - **The lecturer says to understand persistent growth signaling and its therapeutic inhibition and not to memorize every arrow**
     - Dabrafenib inhibits BRAF and trametinib inhibits downstream MEK, so together they inhibit the same proliferative pathway at two points
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Targeted Therapy Pathways RET RAS BRAF - Diagram.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Targeted Therapy Pathways RET RAS BRAF - Diagram.webp|420]]
 
 *Lecture Slides Photos, E18 · Targeted therapy pathways from the receptor tyrosine kinase through RAS, BRAF, MEK, and ERK and through PI3K, AKT, and mTOR, RLS p. 29*
 
@@ -370,7 +370,7 @@ cssclasses:
     - **Redifferentiation tries to restore lost follicular function, so that iodine-refractory differentiated cancers take up iodine again and radioactive iodine becomes possible**
     - The lecturer says a treatment seen in a research paper is not automatically proven for routine use, and these approaches are promising but not standard for every patient
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Emerging Approaches in Thyroid Cancers - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Emerging Approaches in Thyroid Cancers - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · Emerging approaches with immunotherapy, BRAF and MEK therapy, and redifferentiation, RLS p. 31*
 
@@ -380,7 +380,7 @@ cssclasses:
 
 - **The lecturer says to combine origin, histology, spread, and the molecular markers to reach the correct diagnosis, which decides treatment, and the slide pairs each tumor with its key feature**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Key Take-home Messages Thyroid Neoplasms - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Key Take-home Messages Thyroid Neoplasms - Diagram.webp|560]]
 
 *Lecture Slides Photos, E18 · Take-home messages for papillary, follicular, medullary, and anaplastic carcinoma, RLS p. 32*
 

@@ -65,7 +65,7 @@ plaque rupture ([[Vulnerable Plaque]]) → thrombosis → **coagulative necrosis
 ([[Myocardial Infarction Pathology]]) → **[[Complications of Myocardial Infarction|complications]]**.
 Transmural = STEMI (Q-wave, localizes); subendocardial = NSTEMI. Diagnosis adds **troponin**.
 
-![[path-mi-transmural-subendo.png]]
+![[path-mi-transmural-subendo.webp]]
 *Transmural (STEMI, Q-wave) vs. subendocardial (NSTEMI) infarction.*
 
 ## In Clinical Cardiology (C17)
@@ -84,36 +84,36 @@ depression while every other lead is elevated). **Pericarditis mimics but is not
 diffuse ST elevation not confined to one vascular territory, concave-up ("happy face") rather
 than concave-down ("unhappy face"), often younger patients with severe positional pain.
 
-![[clincard-stemi-ecg-evolution.png]]
+![[clincard-stemi-ecg-evolution.webp]]
 *Evolution of a STEMI over time — hyperacute changes through Q-wave formation to the chronic scar.*
 
-![[clincard-pericarditis-vs-stemi-ecg.png]]
+![[clincard-pericarditis-vs-stemi-ecg.webp]]
 *Pericarditis vs. STEMI — diffuse, non-territorial ST elevation distinguishes pericarditis.*
 
-![[ST-elevation myocardial infarction STEMI EKG.png]]
+![[ST-elevation myocardial infarction STEMI EKG.webp]]
 *STEMI — ST elevation in ≥2 contiguous leads with reciprocal depression; the involved leads localize the infarct.*
 
-![[Inferior ST-segment elevation myocardial infarction EKG.png]]
+![[Inferior ST-segment elevation myocardial infarction EKG.webp]]
 *Inferior STEMI — ST elevation in II, III, aVF (usually RCA), reciprocal depression in aVL.*
 
-![[Anterolateral ST-elevation myocardial infarction EKG.png]]
+![[Anterolateral ST-elevation myocardial infarction EKG.webp]]
 *Anterolateral STEMI — ST elevation in I, aVL, V1–V5 (LAD), reciprocal depression in II, III, aVF.*
 
 ![[NSTEMI EKG.jpg]]
 *NSTEMI — a partially occluding thrombus produces subendocardial, non-transmural ischemia (ST depression, no Q wave), distinct from STEMI's fully-occlusive transmural picture.*
 
 
-![[NSTEMI EKG Features.png]]
+![[NSTEMI EKG Features.webp]]
 *A full 12-lead NSTEMI example — ST depressions across multiple leads that, unlike STEMI, don’t
 correlate with a single vascular territory.*
 
-![[Subendocardial (NSTEMI) vs transmural (STEMI) infarct.png]]
+![[Subendocardial (NSTEMI) vs transmural (STEMI) infarct.webp]]
 *Anatomic basis of the EKG distinction — partial thrombotic obstruction confines injury to the vulnerable subendocardium (NSTEMI); total obstruction produces a full-thickness transmural infarct (STEMI).*
 
 ![[ST Elevations EKG.jpeg]]
 *Distinguishing ischemic ST elevation (convex or straight) from benign non-ischemic elevation (concave) — relevant to the pericarditis-vs-STEMI distinction above.*
 
-![[Comparison of left ventricular & right ventricular myocardial infarction.png]]
+![[Comparison of left ventricular & right ventricular myocardial infarction.webp]]
 *LV vs RV infarct — RV infarct gives clear lungs with JVD and marked hypotension (preload-dependent), the opposite management logic from LV infarct's pulmonary edema.*
 
 ## Cardio Pictures visual atlas
@@ -130,8 +130,8 @@ correlate with a single vascular territory.*
 > [!info]
 > Supplemental text cards from `Other/Cardio Pictures`; the module lectures and professor tracings remain first-line.
 
-![[Acute anterior ST-elevation myocardial infarction (STEMI) EKG description.png|500]]
-![[Acute inferior ST-segment elevation myocardial infarction (STEMI) EKG description.png|650]]
+![[Acute anterior ST-elevation myocardial infarction (STEMI) EKG description.webp|500]]
+![[Acute inferior ST-segment elevation myocardial infarction (STEMI) EKG description.webp|650]]
 *Focused descriptions of anterior and inferior STEMI examples; use the full course territory and reciprocal-change framework.*
 
 ## Retrieval prompts

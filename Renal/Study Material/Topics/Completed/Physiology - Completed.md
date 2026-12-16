@@ -51,7 +51,7 @@ cssclasses:
 - Use [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] for the mechanism and graph interpretation
 - Histological recognition belongs in [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] and [[Renal/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]]
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.webp|620]]
 
 *Lecture Slides Photos, R1 · Nephron vessels and the second capillary bed*
 
@@ -80,7 +80,7 @@ cssclasses:
 - This doubles charge equivalents relative to a monovalent ion at the same molar concentration, not osmotic particle count
 - The complete examples and denominator caveat appear in [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]] and [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1 detailed notes]], S9 pp. 8–15
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.webp|380]]
 
 *Lecture Slides Photos, R1 · Hypertonic, hypotonic, and isotonic effects on a cell*
 
@@ -132,7 +132,7 @@ cssclasses:
 - Kf changes separately affect GFR, though the professor describes RPF/Pgc regulation as typical
 - See [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]]. [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes|R4 detailed notes]], RLS pp. 15–25 · Notes pp. 6–8
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.webp|620]]
 
 *Lecture Slides Photos, R4 · Direction of RPF, glomerular pressure, GFR, and FF after arteriole changes*
 
@@ -164,7 +164,7 @@ cssclasses:
 - Mild AngII efferent action can preserve GFR with a small RPF reduction · severe afferent/preglomerular SNS, catecholamine, or endothelin constriction decreases both RPF and GFR
 - NO/prostaglandins counter basal constriction · ANP increases GFR during volume expansion while reducing Na⁺ reabsorption. [[Renal/Study Material/Concepts/Vasoactive Control of Renal Filtration|Vasoactive Control of Renal Filtration]]. [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5 detailed notes]], RLS pp. 17–29 · Notes pp. 9–12
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.webp|620]]
 
 *Lecture Slides Photos, R5 · Juxtaglomerular apparatus cells and their anatomic positions*
 
@@ -201,7 +201,7 @@ cssclasses:
 - Splay reflects differing nephron transporter capacity · retained glucose creates osmotic diuresis
 - See [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]] for the complete transporter mechanism. [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes|R6 detailed notes]], RLS pp. 27–28
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R6 - Guide photo 12.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R6 - Guide photo 12.webp|380]]
 
 *Lecture Slides Photos, R6 · Proximal SGLT and GLUT glucose transport*
 
@@ -299,7 +299,7 @@ cssclasses:
 - A *lost* hypotonic solution has the opposite effect on the remaining ECF: serum sodium rises and water shifts from cells
 - Use [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] for the EABV implications. [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes|R2 detailed notes]], RLS pp. 20–26, 43–49 · transcript Parts 4–6. The Lecture Notes pp. 13 and 16 add a worked solute-only shift example (calculations not to memorize) and distinguish Gibbs–Donnan plasma/interstitial effects from the active transport driving ICF/ECF ion asymmetry
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.webp|620]]
 
 *Lecture Slides Photos, R2 · Compartment shifts after adding fluids of different tonicities*
 
@@ -328,7 +328,7 @@ cssclasses:
 - Upstream TAL/NCC salt loss raises downstream flow and **ENaC**-mediated K⁺ loss, linking the Bartter/Gitelman and loop/thiazide examples to hypokalemia and alkalosis
 - Liddle is an **ENaC**-gain contrast. [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]] · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7 detailed notes]], RLS pp. 11–19 · Lecture Slides pp. 10–14
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 15.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 15.webp|620]]
 
 *Lecture Slides Photos, R7 · Countercurrent flow and the corticomedullary osmotic gradient*
 
@@ -365,7 +365,7 @@ cssclasses:
 - Insulin, epinephrine, and aldosterone move meal K⁺ into cells rapidly, but renal excretion removes it from the body
 - R8 RLS p. 16 · Notes p. 9 · transcript Part 4
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 16.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 16.webp|620]]
 
 *Lecture Slides Photos, R7 · Principal-cell K⁺ secretion and intercalated-cell H⁺ secretion*
 
@@ -405,7 +405,7 @@ cssclasses:
 - Low dietary osmoles cap absolute water excretion even when ADH is suppressed
 - See [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24 detailed notes]] (RLS pp. 5–8, 12–25, 40–44 · Quick Nugget pp. 2–5)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R24 - Guide photo 43.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R24 - Guide photo 43.webp|620]]
 
 *Lecture Slides Photos, R24 · Pseudohyponatremia diagram with elevated plasma solids*
 
@@ -452,7 +452,7 @@ cssclasses:
 
 - R9’s pH–K⁺ teaching links acidosis to reduced renal K⁺ excretion and extracellular shift, but explicitly excepts diarrhea-associated K⁺ loss · the user-annotated slide cautions that serum K⁺ in DKA does not equal total-body K⁺. [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]] · RLS p. 25 · Lecture Slides p. 28
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.webp|620]]
 
 *Lecture Slides Photos, R30 · Proximal bicarbonate reclamation schematic*
 
@@ -475,7 +475,7 @@ cssclasses:
 - This tends toward alkalosis, but lactate from severe hypoperfusion or bicarbonate loss in diarrhea may dominate
 - With acidosis, functioning nephrons increase H⁺, NH₄⁺ and titratable-acid excretion and conserve/generate HCO₃⁻. See [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12 detailed notes]]
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R12 - Guide photo 21.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R12 - Guide photo 21.webp|620]]
 
 *Lecture Slides Photos, R12 · Course flowchart for classifying an acid–base disorder*
 
@@ -494,7 +494,7 @@ cssclasses:
 
 *Further reading* [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30 detailed notes]]
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 50.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 50.webp|380]]
 
 *Lecture Slides Photos, R30 · Proximal ammonium generation from glutamine*
 
@@ -517,7 +517,7 @@ cssclasses:
 - Cerebral and pontine control decides whether pudendal closure holds or coordinated pelvic-driven detrusor contraction and outlet relaxation proceed
 - First sensation, strong urge, and extreme-fullness override are distinct volume landmarks. (Self-Study Guide pp. 4–6 · user visual review pp. 8–12) See [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.webp|380]]
 
 *Lecture Slides Photos, R11 · Pontine storage and voiding control centers*
 
@@ -584,7 +584,7 @@ cssclasses:
 - The lecture's proportional RBC-shrinkage model leaves Rick's hematocrit unchanged despite hemoconcentration · isosmotic diarrhea raises Mr
 - Krank's hematocrit. (RLS pp. 2–10, 22–23, 27–40 · transcript pp. 1–6, 18, 23–28) See [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13 detailed notes]] and [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]]
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.webp|620]]
 
 *Lecture Slides Photos, R11 · Cystometrogram showing filling pressure and micturition contractions*
 

@@ -20,7 +20,7 @@ system: Cardiovascular
 ## Master comparison
 
 
-![[Causes of nonvalvular heart failure.png]]
+![[Causes of nonvalvular heart failure.webp]]
 *The same three-way split restated as an etiology table — wall thickness, cavity size, contractile function, and diastolic function by cause, with ischemic/hypertensive disease added alongside the three primary cardiomyopathies.*
 | Axis | Dilated cardiomyopathy | Hypertrophic cardiomyopathy | Restrictive cardiomyopathy |
 |---|---|---|---|
@@ -66,10 +66,10 @@ because adequate filling requires abnormally high pressure.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Cardiac sarcoidosis.png|900]]
+![[Cardiac sarcoidosis.webp|900]]
 *Supplemental Cardio Picture — Cardiac sarcoidosis.*
 
-![[Takotsubo cardiomyopathy (text extract).png|900]]
+![[Takotsubo cardiomyopathy (text extract).webp|900]]
 *Supplemental Cardio Picture — Takotsubo cardiomyopathy (text extract).*
 
 ## HCM versus cardiac amyloid
@@ -95,7 +95,7 @@ because adequate filling requires abnormally high pressure.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Differential diagnosis of major cardiomyopathies.png|900]]
+![[Differential diagnosis of major cardiomyopathies.webp|900]]
 *Supplemental reference — Differential diagnosis of major cardiomyopathies.*
 
 ![[Overview of cardiomyopathies.jpg|900]]

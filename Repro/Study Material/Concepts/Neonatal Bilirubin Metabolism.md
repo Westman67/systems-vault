@@ -39,7 +39,7 @@ status: active
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R7/Types of neonatal jaundice.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Types of neonatal jaundice.webp|620]]
 
 *3rd Party, R7 · Table · Types of neonatal jaundice*
 

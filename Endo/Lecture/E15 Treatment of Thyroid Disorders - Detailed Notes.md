@@ -44,7 +44,7 @@ cssclasses:
     - Endemic goiter and cretinism have largely been eliminated from the developed world by iodized table salt and routine newborn screening, and salt without iodine can still be bought
     - Hypothyroidism from iodine deficiency can still arise in isolated communities with low iodine availability
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Endemic Goiter Patient - Clinical Photo.png|300]] ![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Cretinism Infant - Clinical Photo.png|300]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Endemic Goiter Patient - Clinical Photo.webp|300]] ![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Cretinism Infant - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, E15 · Endemic goiter, Cretinism in an infant, RLS p. 3*
 
@@ -69,7 +69,7 @@ cssclasses:
     - **The effect is slow because the large store of previously iodinated thyroglobulin in the colloid has to be depleted first, so inhibiting new synthesis does not resolve hyperthyroidism immediately**
     - Perchlorate and thiocyanate inhibit iodide transport but are not used clinically for this purpose
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png|560]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Hormone Synthesis in the Follicular Cell - Diagram.webp|560]]
 
 *Lecture Slides Photos, E15 · Thyroid hormone synthesis in the follicular cell with the metabolic steps A to F and their inhibitors, RLS p. 6*
 
@@ -98,7 +98,7 @@ cssclasses:
     - **Free T3 and T4 levels and actions can change in patients taking exogenous hormone, who lack this compensation, so a hypothyroid woman on levothyroxine may need a higher dose in pregnancy**
     - With an intact axis, extra TBG raises total T4 while free T4 and TSH return to normal, which is why free T4 is more informative than total T4 when binding proteins change
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Pharmacologic Properties of Levothyroxine and Liothyronine Table - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Pharmacologic Properties of Levothyroxine and Liothyronine Table - Diagram.webp|520]]
 
 *Lecture Slides Photos, E15 · Pharmacologic and pharmacokinetic properties of levothyroxine and liothyronine, RLS p. 7*
 
@@ -124,7 +124,7 @@ cssclasses:
     - Histone acetyltransferases (HATs) open DNA for transcription and histone deacetylases (HDACs) promote repression, and unlike receptors that bind DNA only after ligand activation, TRs are bound and silent beforehand
     - The lecturer says he does not want many exam questions on this and wants the focus on basic physiology and the pharmacology of the agents and their clinical use
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Hormone Receptor Gene Regulation Model - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Hormone Receptor Gene Regulation Model - Diagram.webp|520]]
 
 *Lecture Slides Photos, E15 · A model for gene regulation by the thyroid hormone receptor with and without T3, RLS p. 8*
 
@@ -155,7 +155,7 @@ cssclasses:
 - **Lithium, a mood stabilizer for bipolar disorder, inhibits T3 and T4 synthesis by suppressing TSH release and signaling, so periodic thyroid monitoring is warranted**
 - Amiodarone interferes with using the T4 reservoir, carbamazepine increases its depletion, and antacids decrease its replenishment, and although the mechanisms differ all can disrupt thyroid hormone homeostasis
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors Influencing Oral Levothyroxine Therapy Table - Diagram.png|420]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors Influencing Oral Levothyroxine Therapy Table - Diagram.webp|420]]
 
 *Lecture Slides Photos, E15 · Factors influencing oral levothyroxine therapy with the emphasized drugs marked by arrows, RLS p. 10*
 
@@ -166,7 +166,7 @@ cssclasses:
 | **Impaired T4 to T3 conversion** | **Amiodarone** |
 | **Mechanism uncertain or multifactorial** | Estrogen and pregnancy, ethionamide, tyrosine kinase inhibitors (imatinib, sunitinib), lovastatin, simvastatin |
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors That Alter Binding of Thyroxine to TBG Table - Diagram.png|440]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors That Alter Binding of Thyroxine to TBG Table - Diagram.webp|440]]
 
 *Lecture Slides Photos, E15 · Factors that alter binding of thyroxine to thyroxine-binding globulin, with lithium noted, RLS p. 10*
 
@@ -186,11 +186,11 @@ cssclasses:
     - Rare symptoms are deafness from a defect in auditory function, psychosis, and other CNS dysfunctions
     - Reduced stimulation of thermogenesis, lipid metabolism, CNS activity, and growth explains the cold intolerance, weight gain, lethargy, and impaired childhood development
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Hypothyroidism Common and Rare Symptoms - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Hypothyroidism Common and Rare Symptoms - Diagram.webp|520]]
 
 *Lecture Slides Photos, E15 · Symptoms of hypothyroidism from Hashimoto thyroiditis and iodine deficiency, RLS p. 11*
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Etiology and Pathogenesis of Hypothyroidism Table - Diagram.png|560]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Etiology and Pathogenesis of Hypothyroidism Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, E15 · Etiology and pathogenesis of hypothyroidism with goiter and degree of hypothyroidism, RLS p. 11*
 
@@ -248,7 +248,7 @@ cssclasses:
     - Symptoms are weight loss, lack of energy, heat intolerance, anxiety, sweating, increased thirst and appetite, and palpitations
     - Excess thyroid hormone enhances sympathetic responsiveness, which explains the tachycardia, tremor, palpitations, and anxiety, and increased thermogenesis explains heat intolerance and sweating
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Hyperthyroidism Signs and Symptoms - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Hyperthyroidism Signs and Symptoms - Diagram.webp|520]]
 
 *Lecture Slides Photos, E15 · Signs and symptoms of hyperthyroidism from Graves disease, toxic nodular goiter, and postpartum thyroiditis, RLS p. 15*
 
@@ -285,11 +285,11 @@ cssclasses:
     - The lecturer calls methimazole the clear favorite, and PTU has been losing popularity but is still fairly widely used
     - Some studies suggest methimazole may increase the risk of a rare birth defect while other studies do not support it
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thioamide Drug Structures - Diagram.png|420]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thioamide Drug Structures - Diagram.webp|420]]
 
 *Lecture Slides Photos, E15 · Structures of propylthiouracil, methimazole, and carbimazole, RLS p. 17*
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Selected Pharmacokinetic Features of Antithyroid Drugs Table - Diagram.png|420]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Selected Pharmacokinetic Features of Antithyroid Drugs Table - Diagram.webp|420]]
 
 *Lecture Slides Photos, E15 · Selected pharmacokinetic features of propylthiouracil and methimazole, RLS p. 17*
 
@@ -304,7 +304,7 @@ cssclasses:
 | **Dosing frequency** | 1 to 4 times daily | Once or twice daily |
 | **Transplacental passage and breast milk levels** | Low | Low |
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Methimazole and PTU Percent Euthyroid Over Time - Diagram.png|420]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Methimazole and PTU Percent Euthyroid Over Time - Diagram.webp|420]]
 
 *Lecture Slides Photos, E15 · Percent of patients euthyroid against weeks of therapy for methimazole and PTU, RLS p. 18*
 
@@ -349,7 +349,7 @@ cssclasses:
     - **Several mechanisms are treated at once, with thioamides blocking synthesis, potassium iodide blocking release, PTU and glucocorticoids reducing peripheral activation, and beta-blockers antagonizing adrenergic effects, and high-dose propranolol contributes to the last two**
     - Supportive care addresses hyperthermia, cardiovascular instability, and neurologic dysfunction
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.png|560]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, E15 · Thyroid storm signs and drugs and doses, from the 2016 American Thyroid Association guidelines, RLS p. 22*
 
@@ -377,11 +377,11 @@ cssclasses:
     - The same figure shows an autoimmune regulator driving thyroglobulin, TPO, NIS, and TSH receptor expression in the CD34-positive cells, with CD34-negative fibroblasts opposing it
     - Graves disease thus produces two distinct processes through TSH receptor antibodies, one in thyroid follicular cells raising hormone synthesis and one in orbital fibroblasts causing structural change, so treating the hyperthyroidism does not necessarily resolve the orbitopathy
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Graves Orbitopathy Bulging Eyes - Diagram.png|440]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Graves Orbitopathy Bulging Eyes - Diagram.webp|440]]
 
 *Lecture Slides Photos, E15 · Bulging eyes with eyelid retraction and redness in Graves orbitopathy, RLS p. 24*
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.webp|520]]
 
 *Lecture Slides Photos, E15 · Recruitment of fibrocytes and orbital fibroblast activation to hyaluronan and cytokine production, RLS p. 24*
 

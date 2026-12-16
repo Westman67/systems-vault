@@ -33,7 +33,7 @@ In smooth muscle the equivalent cycling is switched on at the **thick** filament
 [[Latch Mechanism]].
 
 > [!info] External reference figure — not from the lecture materials
-> ![[ext-cross-bridge-cycle.png]]
+> ![[ext-cross-bridge-cycle.webp]]
 > *Myosin heads bound to actin (top) vs. detached (bottom) — the attach/power-stroke/detach cycle.*
 > Source: Wikimedia Commons, *Actin-myosin.png* (Jeff16, 2017; based on Servier Medical Art), CC BY-SA 4.0.
 

@@ -35,7 +35,7 @@ cssclasses:
     - Decreased dopamine activity causes **hyperprolactinemia**, and **dopamine agonists** treat **prolactinoma**
     - **TRH** from the hypothalamus stimulates both **TSH** and **prolactin**; **oxytocin** and **vasopressin** come from the posterior pituitary
 
-![[Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Prolactin regulation.png|560]]
+![[Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Prolactin regulation.webp|560]]
 
 *Scholar Rx Brick, EX.4 · Hypothalamic dopamine inhibition and TRH/suckling prolactin regulation*
 
@@ -50,7 +50,7 @@ cssclasses:
 | **POMC & MSH** | **POMC** gives **ACTH, MSH, and β-endorphin**; **MSH** binds melanocortin receptors on melanocytes to raise melanin and **skin pigmentation**; elevated ACTH in **Addison disease** cross-activates melanocortin receptors to cause **hyperpigmentation** | Q4, Q6 |
 | **Hypothalamic MC4R** | Leptin stimulates **POMC neurons → α-MSH → MC4R** (a GPCR in the **paraventricular nucleus**) to cut appetite and raise energy expenditure; **MC4R/POMC mutations** cause hyperphagia and severe early-onset obesity; **setmelanotide** (MC4R agonist for POMC/LEPR deficiency) causes **skin hyperpigmentation** by stimulating melanocytes | Q7 |
 
-![[Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Negative feedback in the axis.png|600]]
+![[Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Negative feedback in the axis.webp|600]]
 
 *Scholar Rx Brick, EX.4 · Hypothalamic-pituitary axes and negative feedback loops*
 

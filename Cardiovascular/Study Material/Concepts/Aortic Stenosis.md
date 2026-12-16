@@ -42,15 +42,15 @@ Compare [[Aortic Regurgitation]]; a valve may be **both** stenotic and insuffici
 
 **First Aid:** pp. 293, 296
 
-![[PV Loop Aortic Stenosis.png]]
+![[PV Loop Aortic Stenosis.webp]]
 *Pressure-overload loop*
 
-![[Cardiac Pressure Curve-Aortic Stenosis.png]]
+![[Cardiac Pressure Curve-Aortic Stenosis.webp]]
 *LV–aortic systolic pressure gradient*
 
-![[Aortic Stenosis BP Time Graph.png]]
+![[Aortic Stenosis BP Time Graph.webp]]
 
-![[Aortic Stenosis BP Time Graph vs Normal.png]]
+![[Aortic Stenosis BP Time Graph vs Normal.webp]]
 *Same tracing beside the normal cycle — the shaded LV-aortic systolic pressure gradient is the stenosis signature, absent from the normal panel.*
 *Aortic stenosis pressure trace — high LV systolic pressure, low aortic pressure (gradient).*
 
@@ -68,20 +68,20 @@ sounds are louder with inspiration).
 
 ## In Cardiovascular Pathology (C28)
 
-![[Bicuspid aortic valve disease.png]]
+![[Bicuspid aortic valve disease.webp]]
 *Normal tri-leaflet vs. bicuspid aortic valve — conjoined cusps, raphe, and single-cusp
 appearance, matching the gross-pathology raphe discussion above.*
 
-![[Aortic stenosis.png]]
+![[Aortic stenosis.webp]]
 *One-slide clinical summary — causes, manifestations, exam findings, and management.*
 
-![[Pathogenesis of calcific aortic valve disease.png]]
+![[Pathogenesis of calcific aortic valve disease.webp]]
 *A proposed active, atherosclerosis-like mechanism for calcific AS (endothelial dysfunction → oxidized
 LDL → macrophage/cytokine recruitment → osteoblast-like differentiation → calcification) — more granular
 than the lecture’s own “akin to atherosclerosis” framing, shown here as the general mechanism this
 research area proposes.*
 
-![[Transcatheter aortic valve implantation.png]]
+![[Transcatheter aortic valve implantation.webp]]
 *TAVR — catheter-delivered valve positioned across the diseased native valve, expanded in place.*
 
 **Etiology:** overwhelmingly **acquired** — **senile calcific AS** (most common; ages 70s–80s;
@@ -113,7 +113,7 @@ into systolic failure.
 emerge past a critical stenosis threshold; **heart failure carries the worst prognosis**. Surgical or
 transcatheter (**TAVR**) valve replacement, done before heart failure develops, can be life-saving.
 
-![[path-c28-as-natural-history-survival.png]]
+![[path-c28-as-natural-history-survival.webp]]
 *Survival vs. age — rapidly diverging curves once angina, syncope, or (worst) heart failure develop.*
 
 See C28-1 - Cardiovascular Pathology - Native Valve Disease for the full etiology/histology
@@ -125,7 +125,7 @@ discussion, including the HCM-vs-AS bedside distinction (Valsalva, not handgrip,
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Transcatheter aortic valve implantation copy.png|900]]
+![[Transcatheter aortic valve implantation copy.webp|900]]
 *Supplemental Cardio Picture: Transcatheter aortic valve implantation.*
 
 <!-- cardio-pictures-2026-08-12:end -->

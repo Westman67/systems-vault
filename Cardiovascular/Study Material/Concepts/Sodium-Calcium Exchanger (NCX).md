@@ -49,7 +49,7 @@ and loads the SR — which is exactly how **[[Cardiac Glycosides|cardiac glycosi
 positive inotropic effect, and one of the reasons faster heart rates do too
 ([[Staircase Phenomenon]]).
 
-![[muscle-ca-handling-proteins.png]]
+![[muscle-ca-handling-proteins.webp]]
 *The key Ca²⁺-handling proteins, including NCX.*
 
 ## Appears in

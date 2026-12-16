@@ -20,7 +20,7 @@ dissection in a younger patient.
 
 ## Cardio Pictures visual atlas
 
-![[Coarctation of the aorta.png|900]]
+![[Coarctation of the aorta.webp|900]]
 *Supplemental visual — narrowed aortic segment with the listed pressure, pulse, collateral and complication clues.*
 
 ## In Clinical Cardiology (C39)
@@ -41,31 +41,31 @@ flow and proceed to repair. Older anatomy may be treated surgically or by balloo
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Aortic coarctation (2).png|900]]
+![[Aortic coarctation (2).webp|900]]
 *Supplemental Cardio Picture: Aortic coarctation (2).*
 
-![[Aortic coarctation.png|900]]
+![[Aortic coarctation.webp|900]]
 *Supplemental Cardio Picture: Aortic coarctation.*
 
-![[Coarctation of the aorta (2) copy.png|900]]
+![[Coarctation of the aorta (2) copy.webp|900]]
 *Supplemental Cardio Picture: Coarctation of the aorta (2).*
 
-![[Coarctation of the aorta (2).png|900]]
+![[Coarctation of the aorta (2).webp|900]]
 *Supplemental Cardio Picture: Coarctation of the aorta (2).*
 
-![[Coarctation of the aorta copy 2.png|900]]
+![[Coarctation of the aorta copy 2.webp|900]]
 *Supplemental Cardio Picture: Coarctation of the aorta.*
 
-![[Coarctation of the aorta copy.png|900]]
+![[Coarctation of the aorta copy.webp|900]]
 *Supplemental Cardio Picture: Coarctation of the aorta.*
 
-![[Collateral circulation in aortic coarctation.png|900]]
+![[Collateral circulation in aortic coarctation.webp|900]]
 *Supplemental Cardio Picture: Collateral circulation in aortic coarctation.*
 
-![[Congenital coarctation of the aorta.png|900]]
+![[Congenital coarctation of the aorta.webp|900]]
 *Supplemental Cardio Picture: Congenital coarctation of the aorta.*
 
-![[Differential cyanosis in the newborn.png|900]]
+![[Differential cyanosis in the newborn.webp|900]]
 *Supplemental Cardio Picture: Differential cyanosis in the newborn.*
 
 <!-- cardio-pictures-2026-08-12:end -->

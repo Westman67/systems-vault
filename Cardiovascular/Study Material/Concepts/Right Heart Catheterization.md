@@ -27,7 +27,7 @@ filling pressures and cardiac output directly, and permitting provocative hemody
 catheter** is the classic device — a "plain old PA cath" (VIP swan) allows a manual PA-saturation
 draw and thermodilution-CO injection; a continuous-cardiac-output swan tracks CO/CI continuously.
 
-![[clincard-swan-ganz-catheter.png]]
+![[clincard-swan-ganz-catheter.webp]]
 *Swan-Ganz catheters — manual (VIP) and continuous-cardiac-output variants.*
 
 ### Normal resting pressures
@@ -100,7 +100,7 @@ C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Normal resting cardiac pressures.png|900]]
+![[Normal resting cardiac pressures.webp|900]]
 *Normal chamber and great-vessel pressures with the PCWP relationship to left-sided filling pressure.*
 
 ## Retrieval prompts

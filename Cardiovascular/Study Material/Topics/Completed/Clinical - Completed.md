@@ -47,13 +47,13 @@ source_scope: C1-C39
 | Handgrip | ↑Afterload | MR/AR/VSD become louder; forward AS often softens |
 | Inspiration | ↑Right-sided filling | Right-sided murmurs generally increase |
 
-![[Manuever effects.png|1050]]
+![[Manuever effects.webp|1050]]
 *[SUPPLEMENTAL] Cardio Pictures maneuver matrix. Predict the preload/afterload change first, then use
 the image to check which murmurs rise or fall.*
 
-![[Diastolic Murmor Flowchart.png|900]]
-![[Systolic Murmur Hyperdynamic and Stenosis Flowchart.png|900]]
-![[Systolic Murmur Incompetent Valve and Other Flowchart.png|900]]
+![[Diastolic Murmor Flowchart.webp|900]]
+![[Systolic Murmur Hyperdynamic and Stenosis Flowchart.webp|900]]
+![[Systolic Murmur Incompetent Valve and Other Flowchart.webp|900]]
 *[SUPPLEMENTAL] Timing-first murmur organizers. Retrieve the C13/C31 timing, radiation, maneuver and
 intervention framework before using these as a visual check.*
 
@@ -67,7 +67,7 @@ intervention framework before using these as a visual check.*
 | Unstable angina/NSTEMI | Is there ongoing ischemia/necrosis and how high is risk? | Antithrombotic therapy and early invasive strategy according to risk/context |
 | STEMI | Where is the occlusion and can flow be restored immediately? | Primary PCI when timely; lysis when PCI delay and contraindications fit the course pathway |
 
-![[clincard-pathogenesis-acs.png|1050]]
+![[clincard-pathogenesis-acs.webp|1050]]
 *Professor-derived C17 visual: plaque disruption → platelet activation → thrombin/fibrin →
 coronary thrombus → ischemic syndrome.*
 
@@ -88,13 +88,13 @@ and the course's 90-/120-/30-minute decision thresholds.*
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Classic features of stable anginal chest pain.png|900]]
+![[Classic features of stable anginal chest pain.webp|900]]
 *Supplemental Cardio Pictures — Classic stable-angina symptom pattern.*
 
-![[Acute management of acute coronary syndrome.png|900]]
+![[Acute management of acute coronary syndrome.webp|900]]
 *Supplemental Cardio Pictures — Acute coronary-syndrome management overview.*
 
-![[Chest Discomfort Flowchart.png|900]]
+![[Chest Discomfort Flowchart.webp|900]]
 *[SUPPLEMENTAL] Cardiovascular chest-discomfort branch. The C17/C27 differential and acute testing
 pathway above are broader and remain first-line.*
 
@@ -107,7 +107,7 @@ pathway above are broader and remain first-line.*
 | Low output + high filling pressure | Congested pump/rate/structural failure | Decongest and correct the limiting pump/rate/valve mechanism |
 | Hypotension + malperfusion | Shock | Support perfusion and identify rhythm, pump, ischemic, or mechanical cause urgently |
 
-![[c24-cold-warm-wet-dry-table.png|1050]]
+![[c24-cold-warm-wet-dry-table.webp|1050]]
 *Professor-derived C24 bedside hemodynamic grid: congestion defines wet/dry and perfusion defines
 warm/cold.*
 
@@ -129,22 +129,22 @@ through RHC rather than treating a single CO value.
 - An inotrope/pressor or mechanical support is a bridge to correction, not proof that contractility was
   the only original problem.
 
-![[clincard-scai-shock-classification.png|1050]]
+![[clincard-scai-shock-classification.webp|1050]]
 *Professor-derived C15 visual: SCAI stages organize shock progression from risk through refractory
 circulatory collapse.*
 
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Initial management of acute decompensated heart failure.png|900]]
+![[Initial management of acute decompensated heart failure.webp|900]]
 *Supplemental Cardio Pictures — Initial management framework for acute decompensated heart failure.*
 
-![[Left-Sided Heart Failure Flowchart.png|900]]
-![[Isolated Right-Sided Heart Failure Flowchart.png|900]]
+![[Left-Sided Heart Failure Flowchart.webp|900]]
+![[Isolated Right-Sided Heart Failure Flowchart.webp|900]]
 *[SUPPLEMENTAL] Congestion organizers for left-sided and isolated right-sided failure. Start with the
 course hemodynamic profile; for isolated right failure, explicitly exclude left-heart disease.*
 
-![[Shock Flowchart.png|900]]
+![[Shock Flowchart.webp|900]]
 *[SUPPLEMENTAL] Temperature/JVP shock organizer. Confirm the branch with perfusion, filling-pressure
 and output data because bedside findings are not perfectly specific.*
 
@@ -172,20 +172,20 @@ and output data because bedside findings are not perfectly specific.*
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Atrial fibrillation with rapid ventricular response EKG.png|900]]
+![[Atrial fibrillation with rapid ventricular response EKG.webp|900]]
 *Supplemental Cardio Pictures — Representative atrial fibrillation with rapid ventricular response.*
 
-![[Types of Arrhythmia Flowchart.png|900]]
+![[Types of Arrhythmia Flowchart.webp|900]]
 *[SUPPLEMENTAL] Rate–QRS width–regularity organizer. The C30 stable/unstable decision remains the
 first branch in an acute patient.*
 
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Left-sided heart failure.png|900]]
+![[Left-sided heart failure.webp|900]]
 *Supplemental Cardio Picture — Left-sided heart failure.*
 
-![[Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.png|900]]
+![[Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.webp|900]]
 *Supplemental Cardio Picture — Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.*
 
 ## Hypertension
@@ -208,11 +208,11 @@ first branch in an acute patient.*
   perfusion can fall if pressure is reduced too quickly.
 - **[LECTURER]** C35 emphasizes nocturnal dipping as a favorable physiologic pattern; absent dipping adds risk/context.
 
-![[Hypertension treatment.png|1000]]
+![[Hypertension treatment.webp|1000]]
 *[SUPPLEMENTAL] Cardio Pictures treatment overview. Apply it only after confirming the lecture's
 measurement framework, comorbidity, secondary causes, and time-stamped BP target above.*
 
-![[Hypertension Flowchart.png|900]]
+![[Hypertension Flowchart.webp|900]]
 *[SUPPLEMENTAL] Etiology organizer for primary versus secondary hypertension; it does not supply the
 course's diagnostic thresholds or treatment sequence.*
 
@@ -282,13 +282,13 @@ PVR; beta blockade and calming/morphine reduce catecholamine-driven dynamic RVOT
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Hemodynamic effects of common congenital heart defects.png|900]]
+![[Hemodynamic effects of common congenital heart defects.webp|900]]
 *Supplemental Cardio Picture — Hemodynamic effects of common congenital heart defects.*
 
-![[Tet spell in TOF - Knee-to-chest positioning.png|900]]
+![[Tet spell in TOF - Knee-to-chest positioning.webp|900]]
 *Supplemental Cardio Picture — Tet spell in TOF - Knee-to-chest positioning.*
 
-![[Parallel circulation in transposition of the great arteries.png|900]]
+![[Parallel circulation in transposition of the great arteries.webp|900]]
 *Supplemental Cardio Picture — Parallel circulation in transposition of the great arteries.*
 
 ## Prevention and nutrition
@@ -318,12 +318,12 @@ PVR; beta blockade and calming/morphine reduce catecholamine-driven dynamic RVOT
 ![[clinical-c37-slide-10.jpg|1050]]
 *Professor-derived C37 treatment/threshold slide. These are course-source values; preserve them rather than substituting another guideline.*
 
-![[Aortic dissection.png|1000]]
+![[Aortic dissection.webp|1000]]
 *[SUPPLEMENTAL] Cardio Pictures Stanford/DeBakey and CT-flap comparison; the professor figures and
 C37 wording above remain authoritative.*
 
-![[Syncope All Flowchart.png|900]]
-![[Syncope Cardiac Flowchart.png|900]]
+![[Syncope All Flowchart.webp|900]]
+![[Syncope Cardiac Flowchart.webp|900]]
 *[SUPPLEMENTAL] Begin with the broad syncope differential, then escalate structural/arrhythmic concern
 for exertional events, abnormal ECG, structural disease, family history, older age or absent benign
 prodrome. C37's history-first framework remains first-line.*
@@ -378,7 +378,7 @@ abnormal when it exceeds 10 mmHg.*
 *Professor-derived C38 mechanism: inspiratory RV filling in a fixed total volume shifts the septum
 left and reduces LV filling/output.*
 
-![[Constrictive pericarditis JVP waveform.png|900]]
+![[Constrictive pericarditis JVP waveform.webp|900]]
 *[SUPPLEMENTAL] Cardio Pictures constrictive waveform aid; use the professor C38 JVP figure first.*
 
 Pericardiocentesis is both diagnostic and therapeutic. Recurrence is possible if the underlying
@@ -388,16 +388,16 @@ weigh the indication against bleeding into the pericardial space.
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Differentiating acute pericarditis from myocardial infarction EKG.png|900]]
+![[Differentiating acute pericarditis from myocardial infarction EKG.webp|900]]
 *Supplemental Cardio Pictures — ECG features distinguishing pericarditis from myocardial infarction.*
 
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Characteristics of cardiac tamponade.png|900]]
+![[Characteristics of cardiac tamponade.webp|900]]
 *Supplemental Cardio Picture — Characteristics of cardiac tamponade.*
 
-![[Pacemaker types overview.png|900]]
+![[Pacemaker types overview.webp|900]]
 *Supplemental Cardio Picture — Pacemaker types overview.*
 
 ## Retrieval prompts

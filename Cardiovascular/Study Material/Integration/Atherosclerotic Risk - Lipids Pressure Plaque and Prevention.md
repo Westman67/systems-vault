@@ -104,7 +104,7 @@ mechanism of the chosen drug.
 ![[Pathogenesis of atherosclerosis.jpg|900]]
 *Course-aligned supplemental visual — Pathogenesis of atherosclerosis.*
 
-![[Secondary causes of dyslipidemia.png|900]]
+![[Secondary causes of dyslipidemia.webp|900]]
 *Course-aligned supplemental visual — Secondary causes of dyslipidemia.*
 
 

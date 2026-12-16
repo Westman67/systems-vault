@@ -52,7 +52,7 @@ activate those channels at that time.
 
 How this potential is modulated: [[Autonomic Control of Heart Rate]].
 
-![[Pacemaker Action Potential.png]]
+![[Pacemaker Action Potential.webp]]
 *The SA/AV nodal (slow-response) action potential*
 
 ## Cardio Pictures visual atlas
@@ -60,7 +60,7 @@ How this potential is modulated: [[Autonomic Control of Heart Rate]].
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Pacemaker action potential copy.png|900]]
+![[Pacemaker action potential copy.webp|900]]
 *Pacemaker action-potential phases, funny current, calcium currents, and potassium repolarization.*
 
 ## Appears in

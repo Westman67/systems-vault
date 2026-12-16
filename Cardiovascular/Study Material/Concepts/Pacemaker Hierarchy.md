@@ -53,7 +53,7 @@ See also [[Ectopic Pacemaker]].
 > the answer key give **100–120 bpm (≈110)**. The answer key alone quotes AV nodal rate as **~85 bpm**
 > rather than ~80.
 
-![[ekg-escape-beats.png]]
+![[ekg-escape-beats.webp]]
 *Escape beats — atrial, junctional and ventricular escape when a higher pacemaker fails.*
 
 ## Appears in

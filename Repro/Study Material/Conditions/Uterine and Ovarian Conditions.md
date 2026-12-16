@@ -190,11 +190,11 @@ flowchart TD
 
 *Sources R27 RLS pp. 40–41 and transcript p. 12*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Hyperplasia Without Atypia with caption - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Hyperplasia Without Atypia with caption - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Endometrial hyperplasia without atypia, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Atypical Hyperplasia - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Atypical Hyperplasia - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Atypical endometrial hyperplasia, RLS p. 45*
 
@@ -213,27 +213,27 @@ flowchart TD
 | Micro | Regular spindle cells with hyalinization | Irregular hyperchromatic nuclei, numerous mitoses | Glands and stroma between muscle fascicles | Gland, stroma, and recent hemorrhage, two of three diagnose |
 | Symptoms | Often none, or menorrhagia | Not taught | Not taught | Dysmenorrhea, pelvic pain, infertility |
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyoma Gross and Histology - Gross.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyoma Gross and Histology - Gross.webp|560]]
 
 *Lecture Slides Photos, R12 · Leiomyomas, RLS p. 55*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyosarcoma - Gross.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyosarcoma - Gross.webp|300]]
 
 *Lecture Slides Photos, R12 · Leiomyosarcoma gross, RLS p. 57*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Adenomyosis - Gross.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Adenomyosis - Gross.webp|400]]
 
 *Lecture Slides Photos, R12 · Adenomyosis gross, RLS p. 58*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Endometriosis - Histology.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Endometriosis - Histology.webp|440]]
 
 *Lecture Slides Photos, R12 · Endometriosis, RLS p. 59*
 
-![[Repro/Other/Media/3rd Party/R12/Endometrioma chocolate cyst - Gross.png|440]]
+![[Repro/Other/Media/3rd Party/R12/Endometrioma chocolate cyst - Gross.webp|440]]
 
 *3rd Party, R12 · Boards and Beyond Gross · Endometrioma chocolate cyst*
 
-![[Repro/Other/Media/3rd Party/R12/Uterine conditions table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R12/Uterine conditions table - Diagram.webp|700]]
 
 *3rd Party, R12 · First Aid Table · Uterine conditions, adds exam findings and risk details beyond R12 and calls leiomyoma the most common gynecologic tumor*
 
@@ -243,7 +243,7 @@ flowchart TD
 - Complications are dysmenorrhea, dyspareunia, pelvic pain, infertility, uncommon cancer, and rare pneumothorax
 - **Catamenial pneumothorax is a recurrent pneumothorax with menses from pleural endometriosis, helped by VATS for diagnosis, with no specific treatment guidelines**
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 3 Vaginal Biopsy Medium Power - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 3 Vaginal Biopsy Medium Power - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Vaginal endometriosis with hemorrhage and stroma, Case packet p. 7*
 
@@ -261,23 +261,23 @@ flowchart TD
 | Complication or note | Rupture causes acute abdomen | Papillary form has papillae | Pseudomyxoma peritonei with an appendiceal tumor | Squamous carcinoma in about 1% |
 | Side | Not taught | Benign and borderline most common at 20 to 45 | Mainly middle adult life | 90% unilateral, more often right |
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Follicular Cysts - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Follicular Cysts - Gross.webp|420]]
 
 *Lecture Slides Photos, R12 · Follicular cysts with a corpus luteum and corpora albicantia, RLS p. 65*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Cystadenoma - Gross.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Cystadenoma - Gross.webp|360]]
 
 *Lecture Slides Photos, R12 · Serous cystadenoma gross, RLS p. 70*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Mucinous Cystadenoma Patient with caption - Clinical Photo.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Mucinous Cystadenoma Patient with caption - Clinical Photo.webp|620]]
 
 *Lecture Slides Photos, R12 · Mucinous cystadenoma beside mucinous cystadenocarcinoma, RLS p. 77, courtesy of Dr. Liane Deligdisch, Mount Sinai Hospital, NY*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Cystic Teratoma - Gross.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Cystic Teratoma - Gross.webp|380]]
 
 *Lecture Slides Photos, R12 · Mature cystic teratoma gross, RLS p. 92*
 
-![[Repro/Other/Media/3rd Party/R12/Dermoid cyst mature cystic teratoma - Ultrasound.png|440]]
+![[Repro/Other/Media/3rd Party/R12/Dermoid cyst mature cystic teratoma - Ultrasound.webp|440]]
 
 *3rd Party, R12 · Boards and Beyond Ultrasound · Dermoid cyst, adds an imaging view that R12 does not teach*
 
@@ -301,15 +301,15 @@ flowchart TD
 
 *Sources R27 RLS pp. 26 and 28–29 and transcript pp. 7–9*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Thecoma with caption - Histology.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Thecoma with caption - Histology.webp|620]]
 
 *Lecture Slides Photos, R12 · Thecoma, RLS p. 102*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.webp|360]]
 
 *Lecture Slides Photos, R12 · Granulosa cell tumor with Call-Exner bodies, RLS p. 103*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Virilization Sertoli-Leydig Cell Tumor - Clinical Photo.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Virilization Sertoli-Leydig Cell Tumor - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, R12 · Virilization from a Sertoli-Leydig cell tumor, RLS p. 106, the patient's eyes are masked on the slide*
 

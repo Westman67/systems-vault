@@ -45,7 +45,7 @@ cssclasses:
     - The pill's rate reflects missed doses, so patient education on daily use matters, and the rate improves with familiarity
     - A pill needs no planning before intercourse, which a condom does
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Contraceptive Methods with Initial Failure Rates - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Contraceptive Methods with Initial Failure Rates - Diagram.webp|560]]
 
 *Lecture Slides Photos, R20 · Contraceptive method use and initial failure rates, RLS p. 6*
 
@@ -67,7 +67,7 @@ cssclasses:
     - **The DNA binding domain C has two Cys4 zinc fingers that bind hormone response elements in target genes**
     - **The ligand-binding domain E has the ligand-activated AF-2 region that recruits co-activator and co-repressor proteins**
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Nuclear Receptor Domain Structure full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Nuclear Receptor Domain Structure full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R20 · Nuclear receptor structure and function, RLS p. 7*
 
@@ -77,7 +77,7 @@ cssclasses:
     - Acetylated histones with no methylase activity leave chromatin loose and genes on, whereas methylation and histone deacetylation condense DNA and silence genes
     - Target genes differ in which co-activators they need, giving organ selectivity
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Nuclear Receptor Coactivator and Mediator Complexes - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Nuclear Receptor Coactivator and Mediator Complexes - Diagram.webp|460]]
 
 *Lecture Slides Photos, R20 · Co-activator, mediator, and chromatin remodeling complexes, RLS p. 8*
 
@@ -121,7 +121,7 @@ flowchart TD
     - Ligand-independent activation through AF-1 produces relatively modest transcriptional effects
     - Sex hormone antagonists can also inhibit hormone-dependent cancers, and the prolonged effects of steroids are illustrated by the change from prepubertal to adult reproductive function
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Chromatin Remodeling and Transcription - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Chromatin Remodeling and Transcription - Diagram.webp|560]]
 
 *Lecture Slides Photos, R20 · Chromatin states that allow or impede transcription, RLS p. 9*
 
@@ -135,7 +135,7 @@ flowchart TD
     - Aromatase inhibitors suppress estrogen synthesis and do not antagonize the receptor directly
     - HER2 is a growth factor receptor with tyrosine kinase activity that starts phosphorylation cascades, and HER2 inhibitors interrupt them
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/ER Alpha Nuclear Immunostaining - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/ER Alpha Nuclear Immunostaining - Histology.webp|420]]
 
 *Lecture Slides Photos, R20 · Nuclear ER alpha staining in an ER-positive breast tumor, RLS p. 10*
 
@@ -158,7 +158,7 @@ flowchart TD
     - A high progesterone to estradiol ratio keeps the uterus quiet in pregnancy, and a falling ratio is thought to mark the start of parturition
     - Progesterone acts on estrogen-primed breast to make lobuloalveolar units that produce milk in response to prolactin
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Ovarian and Endometrial Cycle Phases - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Ovarian and Endometrial Cycle Phases - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · Ovarian follicle, corpus luteum, and endometrium through the cycle, RLS p. 12*
 
@@ -168,7 +168,7 @@ flowchart TD
     - Clomiphene, a SERM, blocks estrogen negative feedback and so triggers LH and FSH release and ovulation in some infertile women
     - The lecturer says the pattern of GnRH pulse timing and amplitude is all students need from the pulse figure
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Menstrual Cycle Hormones and HPO Feedback - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Menstrual Cycle Hormones and HPO Feedback - Diagram.webp|560]]
 
 *Lecture Slides Photos, R20 · Cycle hormones with the sites where contraceptives and clomiphene act, RLS p. 13*
 
@@ -181,7 +181,7 @@ flowchart TD
     - Progesterone raises basal body temperature, appetite, and weight, lowers GI motility with bloating, and has anti-aldosterone effects
     - CNS effects include libido, sexual and parental behaviors, and aggression
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/LH FSH Estradiol and GnRH Pulses - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/LH FSH Estradiol and GnRH Pulses - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · LH, FSH, estradiol, and GnRH pulse patterns, RLS p. 14*
 
@@ -204,7 +204,7 @@ flowchart TD
 
 - Steroidal estrogens all have an aromatic A ring
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Estradiol Structure with A Ring - Diagram.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Estradiol Structure with A Ring - Diagram.webp|360]]
 
 *Lecture Slides Photos, R20 · Estradiol with the aromatic A ring, RLS p. 16*
 
@@ -218,7 +218,7 @@ flowchart TD
     - Gut bacteria remove the sulfate and the lower GI tract absorbs estrone and equilin
     - They are inactivated by the liver, a little becomes estradiol, and they are the main oral therapy for postmenopausal women with milder effects
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Estrone Estrone Sulfate and Equilin Sulfate Structures - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Estrone Estrone Sulfate and Equilin Sulfate Structures - Diagram.webp|560]]
 
 *Lecture Slides Photos, R20 · Estrone and its sulfate forms, RLS p. 17*
 
@@ -234,7 +234,7 @@ flowchart TD
     - They release slowly, and a single dose delivers estradiol for 2 to 4 weeks with less hepatic effect than oral estrogens
     - Esterases release free estradiol, they can treat hypogonadism, and estradiol valerate is in some combination pills
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Esterified and Synthetic Estrogen Structures full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Esterified and Synthetic Estrogen Structures full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R20 · Esterified and synthetic estrogens, RLS p. 18*
 
@@ -247,7 +247,7 @@ flowchart TD
     - It is rarely used, in high palliative doses for advanced prostate or breast cancer after other treatment fails
     - It was once given to prevent miscarriage, and **female fetuses exposed in utero have a higher risk of reproductive tract cancers**
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Diethylstilbestrol Structure - Diagram.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Diethylstilbestrol Structure - Diagram.webp|360]]
 
 *Lecture Slides Photos, R20 · Diethylstilbestrol, RLS p. 19*
 
@@ -265,7 +265,7 @@ flowchart TD
     - Palliative treatment relieves pain and other symptoms and may modestly prolong survival without curing advanced cancer
     - DES was prescribed in pregnancy to prevent miscarriage, and reproductive tract cancers in exposed daughters showed the long-term cost of fetal estrogen exposure
 
-![[Repro/Other/Media/3rd Party/R20/Estrogen table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R20/Estrogen table - Diagram.webp|700]]
 
 *3rd Party, R20 · First Aid Table · Estrogen, adds estriol in pregnancy and the theca and granulosa two-cell synthesis, which R20 does not teach*
 
@@ -283,7 +283,7 @@ flowchart TD
     - **Hydroxyprogesterone caproate is a weekly intramuscular drug started at 16 to 20 weeks and continued to 36 weeks to lower preterm labor risk in women with prior spontaneous preterm birth**
     - The benefit is borderline, and the lecturer notes the FDA-approved product Makena cost 11,200 dollars per pregnancy
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/21 Carbon Progestin Structures - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/21 Carbon Progestin Structures - Diagram.webp|560]]
 
 *Lecture Slides Photos, R20 · 21-carbon progestins, RLS p. 20*
 
@@ -293,7 +293,7 @@ flowchart TD
     - Norethindrone and levonorgestrel have weak androgen and antiestrogen effects, norethynodrel is weakly estrogenic with no androgenic effect, desogestrel and norgestimate have neither, and dienogest is antiandrogenic without estrogenic effect
     - **The lecturer says not to memorize which progestin has which effect, only that they differ and that the difference matters to patient preference**
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/19 Nortestosterone Progestin Structures - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/19 Nortestosterone Progestin Structures - Diagram.webp|560]]
 
 *Lecture Slides Photos, R20 · 19-nortestosterone progestins, RLS p. 23*
 
@@ -301,13 +301,13 @@ flowchart TD
     - It has anti-mineralocorticoid and antiandrogenic activity, so it may cause less water retention and breast tenderness
     - Some users have more venous thromboembolism with ethinyl estradiol plus drospirenone
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Drospirenone Structure - Diagram.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Drospirenone Structure - Diagram.webp|360]]
 
 *Lecture Slides Photos, R20 · Drospirenone structure, RLS p. 24*
 
 - Ulipristal acetate is a selective progesterone receptor modulator (SPRM) with agonist and antagonist effects, used for emergency contraception
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Ulipristal Acetate Structure - Diagram.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Ulipristal Acetate Structure - Diagram.webp|360]]
 
 *Lecture Slides Photos, R20 · Ulipristal acetate structure, RLS p. 24*
 
@@ -330,7 +330,7 @@ flowchart TD
 - The Lecture Slides annotation says individual progestins differ in extra hormonal activity, which affects tolerability and patient preference
     - Only a general understanding that profiles differ is expected, and memorizing which progestin has androgenic, antiandrogenic, or estrogenic effects is not required
 
-![[Repro/Other/Media/3rd Party/R20/Progestins table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R20/Progestins table - Diagram.webp|700]]
 
 *3rd Party, R20 · First Aid Table · Progestins, adds the progestin challenge test beyond R20*
 
@@ -377,7 +377,7 @@ flowchart TD
 - Biphasic, triphasic, and four-phasic pills vary progestin or estrogen over the 21 days and can reduce breakthrough bleeding
     - Breakthrough bleeding reflects too little estrogen so the endometrium is fragile
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Progestin Content in Monophasic Biphasic Triphasic Pills - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Progestin Content in Monophasic Biphasic Triphasic Pills - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · Progestin content in monophasic, biphasic, and triphasic pills, RLS p. 26*
 
@@ -395,7 +395,7 @@ flowchart TD
     - Three have FDA approval for acne, Yaz (ethinyl estradiol with drospirenone), Ortho Tri-Cyclen (with norgestimate), and Estrostep (with norethindrone)
     - The lecturer says any of the four pairings in the poll could reduce acne, so the answer was all of the above
 
-![[Repro/Other/Media/3rd Party/R20/Combined contraception table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R20/Combined contraception table - Diagram.webp|700]]
 
 *3rd Party, R20 · First Aid Table · Combined contraception, adds migraine with aura, breast cancer, and liver disease as contraindications that R20 does not list*
 
@@ -429,7 +429,7 @@ flowchart TD
     - Copper causes an inflammatory reaction in the uterus that prevents implantation
     - Levonorgestrel acts locally on the uterus and systemically to prevent ovulation
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Intrauterine Devices - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Intrauterine Devices - Diagram.webp|560]]
 
 *Lecture Slides Photos, R20 · Levonorgestrel and copper IUDs, RLS p. 30*
 
@@ -439,7 +439,7 @@ flowchart TD
     - **Ulipristal acetate (Ella) is a prescription SPRM taken over 5 days, about 60% effective within 120 hours, and it prevents ovulation and impairs implantation**
     - Its side effects are headache, nausea, and dysmenorrhea
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Contraceptive Failure Rates Table - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Contraceptive Failure Rates Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, R20 · Twelve-month failure rates and continuation by method, RLS p. 32*
 
@@ -459,7 +459,7 @@ flowchart TD
 - The Lecture Slides annotation says modern IUDs have flexible arms that ease insertion and removal, and both hormonal and copper IUDs can have them
     - The illustration shows the device in the uterine cavity with strings through the cervix into the vagina
 
-![[Repro/Other/Media/3rd Party/R20/Copper intrauterine device table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R20/Copper intrauterine device table - Diagram.webp|700]]
 
 *3rd Party, R20 · First Aid Table · Copper intrauterine device, adds that it is the most effective emergency contraception and that insertion is contraindicated in active PID, beyond R20*
 
@@ -485,7 +485,7 @@ flowchart TD
     - Medroxyprogesterone acetate goes with it in women with a uterus to avoid uterine cancer
     - Bisphosphonates and other bone drugs are more effective than estrogens or SERMs for bone density and fractures
 
-![[Repro/Other/Media/3rd Party/R20/Hormone replacement therapy table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R20/Hormone replacement therapy table - Diagram.webp|700]]
 
 *3rd Party, R20 · First Aid Table · Hormone replacement therapy, adds possible increased cardiovascular risk beyond R20*
 
@@ -526,7 +526,7 @@ flowchart TD
 
 - **Routine factor V Leiden screening before pill use is not recommended unless there is a personal history of thromboembolism or other medical risk**
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Activated Protein C Pathway and Factor V Leiden - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Activated Protein C Pathway and Factor V Leiden - Diagram.webp|460]]
 
 *Lecture Slides Photos, R20 · Activated protein C pathway and factor V Leiden, RLS p. 41*
 
@@ -538,7 +538,7 @@ flowchart TD
     - Contraceptives modestly raise breast and cervical cancer risk and lower ovarian, uterine, and colorectal cancer risk, with very low absolute risks
     - Premenopausal women with a strong family history of breast cancer or known genetic risk should avoid estrogen-containing contraceptives
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · DVT rate with the pill and factor V Leiden, RLS p. 41*
 
@@ -559,7 +559,7 @@ flowchart TD
 - The Lecture Slides annotation says estrogen-containing pills modestly raise myocardial infarction risk on their own, and much more with extra cardiovascular risk factors
     - **Factor V Leiden does not raise MI risk comparably, reflecting different mechanisms for venous thromboembolism and arterial events**
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Oral Contraceptives and MI Risk Table - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Oral Contraceptives and MI Risk Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, R20 · Oral contraceptives, risk factors, and myocardial infarction odds ratios, RLS p. 43*
 
@@ -581,7 +581,7 @@ flowchart TD
     - Testosterone inhibits the estrogen sensitivity of breast tissue, so orchiectomy can leave men with gynecomastia from other estrogen sources
     - It feeds back to inhibit LH and FSH release
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Testosterone Structure - Diagram.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Testosterone Structure - Diagram.webp|300]]
 
 *Lecture Slides Photos, R20 · Testosterone, RLS p. 50*
 
@@ -589,7 +589,7 @@ flowchart TD
 
 - Parenteral androgens are testosterone enanthate and cypionate in oil, released over 2 to 4 weeks and cleaved by esterases to free testosterone, and they induce puberty in hypogonadal boys
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Testosterone Enanthate and Cypionate Structures - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Testosterone Enanthate and Cypionate Structures - Diagram.webp|460]]
 
 *Lecture Slides Photos, R20 · Testosterone esters, RLS p. 51*
 
@@ -597,11 +597,11 @@ flowchart TD
     - They are danazol, fluoxymesterone, methyltestosterone, oxandrolone, and stanozolol
     - Stanozolol was FDA approved in 1962 but no formulation is legally marketed in the US for humans, and it is common on the black market for bodybuilding
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Danazol and Fluoxymesterone Structures - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Danazol and Fluoxymesterone Structures - Diagram.webp|460]]
 
 *Lecture Slides Photos, R20 · Danazol and fluoxymesterone with doses, RLS p. 52*
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Methyltestosterone and Oxandrolone Structures - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Methyltestosterone and Oxandrolone Structures - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · Methyltestosterone and oxandrolone with doses, RLS p. 52*
 
@@ -616,7 +616,7 @@ flowchart TD
     - Danazol also treats hereditary angioedema, which is deficiency of complement C1 inhibitor, by raising C1 inhibitor through an action that is not androgenic but needs the 17-alkyl group
     - Low-dose oxandrolone with growth hormone improves growth in Turner syndrome
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Stanozolol Structure - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Stanozolol Structure - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · Stanozolol and its legal status, RLS p. 52*
 
@@ -625,7 +625,7 @@ flowchart TD
     - Exogenous androgens suppress LH, FSH, and testicular androgen synthesis, which alters the metabolite profile in a way that athlete blood testing can detect
     - **The practice question answer is that brain and testicular cancer risk from anabolic steroids is the false statement**
 
-![[Repro/Other/Media/3rd Party/R20/Androgens table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R20/Androgens table - Diagram.webp|700]]
 
 *3rd Party, R20 · First Aid Table · Androgens, adds DHT, 5α-reductase, and anabolic steroid effects beyond R20*
 
@@ -645,7 +645,7 @@ flowchart TD
     - Danazol raises C1 inhibitor through a mechanism separate from its androgen activity
     - In Turner syndrome low-dose oxandrolone can add to growth hormone-driven growth before estrogen-induced epiphyseal closure ends growth
 
-![[Repro/Other/Media/3rd Party/R20/Danazol table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R20/Danazol table - Diagram.webp|700]]
 
 *3rd Party, R20 · First Aid Table · Danazol, adds idiopathic intracranial hypertension beyond R20*
 

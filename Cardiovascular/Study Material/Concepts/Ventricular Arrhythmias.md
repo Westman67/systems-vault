@@ -34,33 +34,33 @@ status: active
 Wide QRS in general = below-AV-node origin (also BBB, PVC, pacemaker — see [[Bundle Branch Block]],
 [[Premature and Escape Beats]]). Long-QT risk ties back to [[EKG Waves and Intervals]] and [[Refractory Period]].
 
-![[ekg-rhythms-ventricular.png]]
+![[ekg-rhythms-ventricular.webp]]
 *Ventricular (wide QRS): idioventricular rhythm, ventricular tachycardia, ventricular fibrillation.*
 
-![[Monomorphic ventricular tachycardia (VT) EKG.png]]
+![[Monomorphic ventricular tachycardia (VT) EKG.webp]]
 *Monomorphic VT — regular wide-QRS (> 120 ms) rhythm, 100–240 bpm, P waves usually obscured; classically seen with structural heart disease (cardiomyopathy, ischemic heart disease).*
 
 
-![[Monomorphic nonsustained ventricular tachycardia EKG.png]]
+![[Monomorphic nonsustained ventricular tachycardia EKG.webp]]
 *Monomorphic **nonsustained** VT (≥3 beats, > 100/min, < 30 sec, spontaneous return to baseline) —
 distinct from sustained VT above by duration/self-termination, not morphology.*
 
-![[Monomorphic nonsustained ventricular tachycardia chart.png]]
+![[Monomorphic nonsustained ventricular tachycardia chart.webp]]
 *Predisposing conditions (HFrEF, ischemic heart disease, other cardiomyopathy incl. HCM) and
 precipitating factors (↓K/↓Mg, hypoxemia/ischemia, ↑sympathetic tone) for nonsustained VT.*
 
-![[Ventricular fibrillation EKG.png]]
+![[Ventricular fibrillation EKG.webp]]
 *VF — chaotic, varying-amplitude waveforms with no organized QRS; a nonperfusing rhythm causing
 cardiac arrest, often from VT degeneration.*
 
-![[Torsades de pointes EKG.png]]
+![[Torsades de pointes EKG.webp]]
 *Torsades de pointes — the twisting-axis polymorphic VT tied to long QT, as described above.*
 
-![[K Channel Blockade Torsades EGK.png|900]]
-![[Torsades AA QT elongation risk EKG.png|900]]
+![[K Channel Blockade Torsades EGK.webp|900]]
+![[Torsades AA QT elongation risk EKG.webp|900]]
 *Supplemental drug-to-tracing bridge: class IA/III repolarization delay can prolong QT and provoke torsades. The second card is redundant reinforcement, not a separate diagnostic source.*
 
-![[Types of beats in monomorphic ventricular tachycardia.png]]
+![[Types of beats in monomorphic ventricular tachycardia.webp]]
 *Ventricular, fusion, and capture beats — the ECG morphology distinguishing full ventricular
 capture from partial fusion with a competing sinus impulse, confirming AV dissociation.*
 
@@ -75,23 +75,23 @@ ablation from ICD/CRT assessment.
 
 ## Cardio Pictures visual atlas
 
-![[Wide complex tachycardia EKG.png|900]]
+![[Wide complex tachycardia EKG.webp|900]]
 *Supplemental wide-complex tachycardia comparison; professor C36/C37 tracings remain first-line.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Wide complex tachycardias EKG.png|900]]
+![[Wide complex tachycardias EKG.webp|900]]
 *Wide-complex tachycardias highlighting ventricular tachycardia, torsades, and ventricular fibrillation.*
 
-![[VT vs. SVT with aberrancy.png|900]]
+![[VT vs. SVT with aberrancy.webp|900]]
 *Course-aligned supplemental visual — VT vs. SVT with aberrancy.*
 
-![[Irregular Tachycardias (V Tach vs A Fib) EKG.png|900]]
+![[Irregular Tachycardias (V Tach vs A Fib) EKG.webp|900]]
 *Supplemental width-and-regularity comparison. Use atrial activity, pre-excitation, and the full C36 wide-complex differential before assigning a mechanism.*
 
 ## Supplemental VF description card
 
-![[Ventricular fibrillation description EKG description.png|650]]
+![[Ventricular fibrillation description EKG description.webp|650]]
 *Supplemental description of chaotic ventricular activity without discernible P, QRS, or T waves.*
 
 ## Retrieval prompts

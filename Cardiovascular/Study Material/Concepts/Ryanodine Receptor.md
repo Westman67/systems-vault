@@ -31,7 +31,7 @@ action potential and by how much Ca²⁺ the SR is holding.
 stimulation]] increases SR Ca²⁺ release, enlarging the [[Calcium Transient]] and raising
 [[Contractility|contractility]].
 
-![[muscle-ca-handling-proteins.png]]
+![[muscle-ca-handling-proteins.webp]]
 *The key Ca²⁺-handling proteins, including the ryanodine receptor.*
 
 ## Appears in

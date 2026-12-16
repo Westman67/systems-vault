@@ -49,22 +49,22 @@ Voltage is also raised by a thin chest wall/youth and lowered by effusion/obesit
 with hypertrophy.** Ties to [[EKG Leads and Electrical Axis]] and the pressure/volume overload of
 [[Myocardial Compensation]].
 
-![[ekg-lvh.png]]
+![[ekg-lvh.webp]]
 *Left ventricular hypertrophy — increased left-sided voltage with "strain" ST-T changes.*
 
-![[ekg-atrial-enlargement.png]]
+![[ekg-atrial-enlargement.webp]]
 *P-wave changes: peaked "P pulmonale" vs. notched "P mitrale".*
 
-![[ECG findings in left atrial & right atrial enlargement.png]]
+![[ECG findings in left atrial & right atrial enlargement.webp]]
 *Anatomic basis of P-wave changes — right atrial enlargement (P pulmonale, peaked P) vs left atrial enlargement (P mitrale, notched/biphasic P), across leads V1 and II.*
 
-![[Left ventricular hypertrophy EKG.png]]
+![[Left ventricular hypertrophy EKG.webp]]
 *Full 12-lead LVH example — high-voltage S in V1, high-voltage R in V5/V6.*
 
-![[Left ventricular hypertrophy EKG 2.png]]
+![[Left ventricular hypertrophy EKG 2.webp]]
 *A third example using the limb-lead voltage criterion instead — high S in V3, high R in aVL.*
 
-![[Right ventricular hypertrophy EKG.png]]
+![[Right ventricular hypertrophy EKG.webp]]
 *RVH — right axis deviation plus R > S in V1 (the mirror image of the LVH voltage pattern).*
 
 ## Cardio Pictures visual atlas
@@ -72,10 +72,10 @@ with hypertrophy.** Ties to [[EKG Leads and Electrical Axis]] and the pressure/v
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Concentric and eccentric left ventricular hypertrophy.png|900]]
+![[Concentric and eccentric left ventricular hypertrophy.webp|900]]
 *Concentric and eccentric left ventricular hypertrophy.*
 
-![[Left ventricular enlargement X Ray.png|900]]
+![[Left ventricular enlargement X Ray.webp|900]]
 *Supplemental reference — Left ventricular enlargement X Ray.*
 
 ## Appears in

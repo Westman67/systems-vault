@@ -89,7 +89,7 @@ and a decreased venous return.** Constricting *upstream* **protects** the capill
 
 **First Aid:** p. **301** (*capillary fluid exchange — Starling forces, edema*).
 
-![[micro-starling-nfp.png]]
+![[micro-starling-nfp.webp]]
 *The four Starling forces and how net filtration pressure changes along the capillary.*
 
 ## Cardio Pictures visual atlas
@@ -97,7 +97,7 @@ and a decreased venous return.** Constricting *upstream* **protects** the capill
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Capillary fluid exchange.png|900]]
+![[Capillary fluid exchange.webp|900]]
 *Capillary-fluid exchange diagram with hydrostatic, oncotic, and filtration terms.*
 
 ## Retrieval prompts

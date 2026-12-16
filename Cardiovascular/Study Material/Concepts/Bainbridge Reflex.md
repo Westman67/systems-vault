@@ -29,7 +29,7 @@ $$\uparrow \text{volume} \to \uparrow VR \to \uparrow RAP \to \text{atrial-recep
 - Elevated RAP also occurs in **right heart failure** and **pulmonary embolism** (↑RV afterload → RV failure
   → ↑RAP → Bainbridge-driven tachycardia).
 
-![[bp-bainbridge.png]]
+![[bp-bainbridge.webp]]
 *The Bainbridge reflex — atrial stretch from increased venous return raises heart rate.*
 
 ## Appears in

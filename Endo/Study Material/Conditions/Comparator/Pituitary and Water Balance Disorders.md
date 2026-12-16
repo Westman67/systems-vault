@@ -51,7 +51,7 @@ This page covers conditions that [[Endo/Lecture/E13 Quiz 1 Review - Detailed Not
 | **Septo-optic dysplasia** | Optic nerve hypoplasia, pituitary hypoplasia, midline defects | Developmental midline defect | Replace deficient hormones | [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes\|E5]] |
 
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Pituitary anatomy and adenoma effects - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Pituitary anatomy and adenoma effects - Diagram.webp|520]]
 
 *Lecture Slides Photos, E1 · Pituitary adenoma types with optic nerve, chiasm, and sella turcica, RLS p. 6*
 

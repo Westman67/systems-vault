@@ -18,7 +18,7 @@ It is oral, labeled for depression, anxiety, and chronic pain, and inhibits hepa
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/SUI Drug Treatments - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/SUI Drug Treatments - Diagram.webp|480]]
 
 *Lecture Slides Photos, R24 · Drug treatments for stress urinary incontinence, RLS p. 11*
 

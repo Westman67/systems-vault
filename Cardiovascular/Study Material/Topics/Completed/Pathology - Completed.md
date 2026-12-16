@@ -30,7 +30,7 @@ smooth-muscle migration/matrix → fibrofatty plaque**
 | Stable/fixed | Thick fibrous cap, smaller lipid/inflammatory core | Progressive stenosis and impaired reserve |
 | Vulnerable | Thin inflamed cap, large lipid core, macrophage/MMP activity | Rupture/erosion and acute thrombosis |
 
-![[path-vulnerable-plaque.png|1050]]
+![[path-vulnerable-plaque.webp|1050]]
 *Professor-derived C12 morphology: vulnerable-plaque architecture and the processes that weaken the
 fibrous cap.*
 
@@ -41,7 +41,7 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Formation of atheroma.png|900]]
+![[Formation of atheroma.webp|900]]
 *Supplemental Cardio Pictures — Stepwise development of an atheromatous plaque.*
 
 ## Ischemic syndromes and myocardial infarction
@@ -76,19 +76,19 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 
 **[LECTURER]** C34 stresses **serial troponin measurement and dynamic change**, not an isolated value.
 
-![[path-mi-timeline-table.png|1100]]
+![[path-mi-timeline-table.webp|1100]]
 *Professor-derived MI morphology timeline.*
 
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Morphologic Changes in Myocardial Infarction.png|900]]
+![[Morphologic Changes in Myocardial Infarction.webp|900]]
 *Supplemental Cardio Pictures — Time-linked morphologic changes after myocardial infarction.*
 
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Mechanical complications of acute myocardial infarction.png|900]]
+![[Mechanical complications of acute myocardial infarction.webp|900]]
 *Supplemental Cardio Picture — Mechanical complications of acute myocardial infarction.*
 
 ## Heart failure morphology
@@ -102,7 +102,7 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 
 | HFrEF pressure–volume phenotype | HFpEF pressure–volume phenotype |
 |---|---|
-| ![[Cardiovascular/Media/path-hf-systolic-pvloop.png|470]] | ![[Cardiovascular/Media/path-hf-diastolic-pvloop.png|470]] |
+| ![[Cardiovascular/Media/path-hf-systolic-pvloop.webp|470]] | ![[Cardiovascular/Media/path-hf-diastolic-pvloop.webp|470]] |
 
 *Professor-derived C12 comparison: depressed contractile function shifts the systolic relation,
 whereas reduced compliance shifts the diastolic relation upward/left.*
@@ -127,7 +127,7 @@ maladaptive through oxygen demand, afterload, congestion, fibrosis, apoptosis, a
 > course material highlights that **Valsalva—not handgrip—is the useful maneuver to distinguish the
 > HCM murmur from aortic stenosis** in its framework.
 
-![[Differential diagnosis of major cardiomyopathies.png|1050]]
+![[Differential diagnosis of major cardiomyopathies.webp|1050]]
 *[SUPPLEMENTAL] Cardio Pictures broad differential. Use the compact course matrix above for first-pass
 retrieval; use this larger reference only after you can separate dilated, hypertrophic, and restrictive
 phenotypes unaided.*
@@ -157,13 +157,13 @@ fusion and the classic fish-mouth mitral orifice.*
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Pathogenesis of calcific aortic valve disease.png|900]]
+![[Pathogenesis of calcific aortic valve disease.webp|900]]
 *Supplemental Cardio Pictures — Pathogenesis of calcific aortic-valve disease.*
 
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Acute rheumatic heart disease.png|900]]
+![[Acute rheumatic heart disease.webp|900]]
 *Supplemental Cardio Picture — Acute rheumatic heart disease.*
 
 ## Endocarditis and inflammatory disease
@@ -229,13 +229,13 @@ page-by-page exam emphasis. The disease selection comes from the course objectiv
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Hyaline arteriolosclerosis.png|900]]
+![[Hyaline arteriolosclerosis.webp|900]]
 *Supplemental Cardio Picture — Hyaline arteriolosclerosis.*
 
-![[Hyperplastic arteriolosclerosis.png|900]]
+![[Hyperplastic arteriolosclerosis.webp|900]]
 *Supplemental Cardio Picture — Hyperplastic arteriolosclerosis.*
 
-![[Aortic dissection copy.png|900]]
+![[Aortic dissection copy.webp|900]]
 *Supplemental Cardio Picture — Aortic dissection copy.*
 
 ## Cardiac and vascular neoplasms

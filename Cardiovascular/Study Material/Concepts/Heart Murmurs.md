@@ -47,7 +47,7 @@ slides also show **patent ductus arteriosus** as a *continuous* murmur, without 
 
 **First Aid:** pp. 295, 296
 
-![[Cardiac Auscultation.png]]
+![[Cardiac Auscultation.webp]]
 *Auscultation areas and murmur timing*
 
 ## In Clinical Cardiology (C13)
@@ -80,7 +80,7 @@ The bedside exam formalizes murmur description into **three necessary descriptor
 | **[[Valsalva Maneuver|Valsalva]]** | ↑intrathoracic pressure → ↓preload | **Increases** HOCM and mitral valve prolapse (chamber-size-dependent); **decreases** most other murmurs |
 
 
-![[Variation in intensity of cardiac murmurs.png]]
+![[Variation in intensity of cardiac murmurs.webp]]
 *The full maneuver table, including inspiration/expiration and passive leg raise alongside handgrip/Valsalva/squatting — MVP and HCM are the two lesions that invert the usual preload-intensity relationship.*
 ### Right- vs. left-sided lesions with the same shape
 
@@ -90,11 +90,11 @@ corollary**: right-sided sounds are louder on inspiration, left-sided on expirat
 **[[Aortic Regurgitation|aortic]]** from **[[Pulmonic Regurgitation|pulmonic]] regurgitation** —
 same shape, opposite respiratory behavior.
 
-![[clincard-systolic-murmurs-schematic.png]]
+![[clincard-systolic-murmurs-schematic.webp]]
 *Specific systolic murmurs — aortic/pulmonic stenosis (open-valve) vs. mitral/tricuspid
 regurgitation (closed-valve).*
 
-![[clincard-diastolic-murmurs-schematic.png]]
+![[clincard-diastolic-murmurs-schematic.webp]]
 *Specific diastolic murmurs — aortic/pulmonic regurgitation (closed-valve) vs. mitral/tricuspid
 stenosis (open-valve).*
 
@@ -103,36 +103,36 @@ stenosis (open-valve).*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Diastolic Murmor Flowchart.png|900]]
-![[Systolic Murmur Hyperdynamic and Stenosis Flowchart.png|900]]
-![[Systolic Murmur Incompetent Valve and Other Flowchart.png|900]]
+![[Diastolic Murmor Flowchart.webp|900]]
+![[Systolic Murmur Hyperdynamic and Stenosis Flowchart.webp|900]]
+![[Systolic Murmur Incompetent Valve and Other Flowchart.webp|900]]
 *Supplemental timing-first murmur organizers. Use the professor frameworks in C13 and C31 for examination wording, maneuvers and management thresholds.*
 
-![[Auscultation of the heart.png|900]]
+![[Auscultation of the heart.webp|900]]
 *Cardiac auscultation areas and the murmurs best heard at each location.*
 
-![[Diastolic Murmors.png|900]]
+![[Diastolic Murmors.webp|900]]
 *Diastolic murmur comparison for aortic regurgitation and mitral stenosis.*
 
-![[Manuever effects.png|900]]
+![[Manuever effects.webp|900]]
 *Bedside maneuvers compared by preload/afterload change and murmur response.*
 
-![[Systolic Murmors.png|900]]
+![[Systolic Murmors.webp|900]]
 *Systolic murmur comparison for aortic stenosis, AV-valve regurgitation, mitral valve prolapse, and VSD.*
 
-![[Auscultation in valvular defects.png|900]]
+![[Auscultation in valvular defects.webp|900]]
 *Course-aligned supplemental visual — Auscultation in valvular defects.*
 
-![[Grading of murmur intensity.png|900]]
+![[Grading of murmur intensity.webp|900]]
 *Course-aligned supplemental visual — Grading of murmur intensity.*
 
-![[Phonocardiogram of diastolic murmurs.png|900]]
+![[Phonocardiogram of diastolic murmurs.webp|900]]
 *Course-aligned supplemental visual — Phonocardiogram of diastolic murmurs.*
 
-![[Phonocardiogram of systolic heart murmurs.png|900]]
+![[Phonocardiogram of systolic heart murmurs.webp|900]]
 *Course-aligned supplemental visual — Phonocardiogram of systolic heart murmurs.*
 
-![[Timing of heart murmurs.png|900]]
+![[Timing of heart murmurs.webp|900]]
 *Course-aligned supplemental visual — Timing of heart murmurs.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -141,10 +141,10 @@ stenosis (open-valve).*
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Heart murmur in ventricular septal defect, mitral regurgitation, and tricuspid regurgitation.png|900]]
+![[Heart murmur in ventricular septal defect, mitral regurgitation, and tricuspid regurgitation.webp|900]]
 *Supplemental Cardio Picture: Heart murmur in ventricular septal defect, mitral regurgitation, and tricuspid regurgitation.*
 
-![[Variation in intensity of cardiac murmurs copy.png|900]]
+![[Variation in intensity of cardiac murmurs copy.webp|900]]
 *Supplemental Cardio Picture: Variation in intensity of cardiac murmurs.*
 
 <!-- cardio-pictures-2026-08-12:end -->

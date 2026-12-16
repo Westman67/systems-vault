@@ -61,7 +61,7 @@ cssclasses:
 - The glomerular barrier has fenestrated endothelium, basement membrane, and podocyte slit diaphragms
 - Small water, urea, electrolytes, glucose, and amino acids cross · large proteins and RBCs normally do not. (RLS p. 9 · Notes p. 3 · transcript Part 3 p. 1 · Lecture Slides p. 6.)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R3 - Guide photo 06.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R3 - Guide photo 06.webp|600]]
 
 *Lecture Slides Photos, R3 · Labeled glomerular corpuscle and vascular pole*
 

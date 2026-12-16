@@ -35,7 +35,7 @@ This page covers [[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Re
 | **Gestational diabetes** | First found in the second or third trimester, later type 2 risk | Pregnancy insulin resistance | Not taught in detail | [[Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes\|E31]] |
 | **Diabetes insipidus** | Polyuria and polydipsia with dilute urine, in contrast with diabetes mellitus | AVP lack or renal resistance | DDAVP for AVP deficiency | [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes\|E5]] |
 
-![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png|560]]
+![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).webp|560]]
 
 *Scholar Rx Brick, EX.11 · Table 1 DKA versus HHS*
 

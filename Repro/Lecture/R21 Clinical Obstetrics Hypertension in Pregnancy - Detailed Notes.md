@@ -41,19 +41,19 @@ cssclasses:
     - The steps table says to seat the patient quietly for 5 minutes with feet flat and back supported, take at least one more reading within 15 minutes, and use the highest reading
     - Automated cuffs record regardless of position, maternal movement, cuff problems, contractions, epidural, or pushing
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Pregnant Patient BP Measurement Clinical Photo - Clinical Photo.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Pregnant Patient BP Measurement Clinical Photo - Clinical Photo.webp|480]]
 
 *Lecture Slides Photos, R21 · Seated blood pressure measurement in pregnancy, RLS p. 4*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Cuff Size and Placement Arm Circumference Chart - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Cuff Size and Placement Arm Circumference Chart - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Cuff size by arm circumference and cuff placement, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/BP Measurement Steps Table - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/BP Measurement Steps Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · Steps for obtaining accurate blood pressure, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Automated BP Measurement Clinical Photo - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Automated BP Measurement Clinical Photo - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R21 · Automated cuff on a patient in a hospital bed, RLS p. 8*
 
@@ -64,14 +64,14 @@ cssclasses:
 - **Plasma volume rises by about 40 to 50% and red cell mass by less, so hematocrit falls and physiologic anemia results**
     - The practice answer says the expansion supports uteroplacental circulation and fetal growth
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Blood Volume Changes in Pregnancy Graph - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Blood Volume Changes in Pregnancy Graph - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Plasma volume, blood volume, red cell mass, and hematocrit across pregnancy, RLS p. 10*
 
 - **Cardiac output rises about 30 to 50% through higher stroke volume and heart rate**
     - The graph shows cardiac output reaching the high 40s as a percentage by late pregnancy, stroke volume about 25 to 30%, and heart rate about 15%
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Heart Rate Stroke Volume Cardiac Output in Pregnancy Graph - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Heart Rate Stroke Volume Cardiac Output in Pregnancy Graph - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Heart rate, stroke volume, and cardiac output change in pregnancy, RLS p. 11*
 
@@ -80,11 +80,11 @@ cssclasses:
     - Blood pressure therefore falls in the first and second trimesters despite the higher cardiac output and returns toward baseline later, which is the answer to practice question 1
     - The practice explanation attributes the vasodilation to progesterone and other factors, whereas the RLS credits estradiol-driven nitric oxide and prostacyclin
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Blood Pressure in Normal Pregnancy Graph - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Blood Pressure in Normal Pregnancy Graph - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Systolic and diastolic pressure across normal pregnancy, RLS p. 12*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Total Peripheral Resistance Across Gestation Graph - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Total Peripheral Resistance Across Gestation Graph - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Total peripheral vascular resistance across gestation, RLS p. 13*
 
@@ -96,18 +96,18 @@ cssclasses:
     - ACOG defines maternal mortality as death of a woman while pregnant or up to one year after, from a cause related to, aggravated by, or irrespective of the pregnancy
     - The graphs show US maternal deaths rising since 1990 while comparable countries fall, and New York State rising from 2001 to 2010
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/US Maternal Deaths Since 1990 by Country Graph - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/US Maternal Deaths Since 1990 by Country Graph - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Maternal deaths rising in the US since 1990, RLS p. 15*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Maternal Mortality Rate NYS 2001 to 2010 Graph - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Maternal Mortality Rate NYS 2001 to 2010 Graph - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Three-year maternal mortality in New York State, RLS p. 17*
 
 - The CDC table for 2006 to 2011 lists pregnancy-induced hypertension at 21 of 170 deaths (12.4%), starred on the slide
     - Hemorrhage was 17.6%, embolism 15.3%, and cardiac arrest 22.9%
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/CDC Cause of Death 2006 to 2011 Table - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/CDC Cause of Death 2006 to 2011 Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · CDC causes of maternal death, 2006 to 2011, RLS p. 18*
 
@@ -115,11 +115,11 @@ cssclasses:
     - Hemorrhage had a 69% strong or good chance to alter outcome, and thromboembolism 53%
     - Among the 25 preeclampsia deaths, stroke accounted for 64% (16 deaths, 87.5% of them hemorrhagic), liver failure 16%, and cardiac failure 8%, with hemorrhage and DIC, multi-organ failure, and ARDS 4% each
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/CA-PAMR Chance to Alter Outcome Table - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/CA-PAMR Chance to Alter Outcome Table - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Chance to alter outcome by cause of death, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Cause of Death in Preeclampsia CA-PAMR - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Cause of Death in Preeclampsia CA-PAMR - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · How women die of preeclampsia, RLS p. 66*
 
@@ -150,7 +150,7 @@ cssclasses:
 - Listed risk factors are nulliparity, multifetal gestation, family history, maternal age over 35, previous preeclampsia, chronic hypertension, pregestational diabetes, vascular and connective tissue disorders, nephropathy, antiphospholipid syndrome, obesity (with a question mark), and African American race
     - **The risk ratios are chronic hypertension 10:1, renal disease 20:1, antiphospholipid syndrome 10:1, nulliparity 3:1, age over 40 3:1, and African American 1.5:1**
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Preeclampsia Risk Factors Risk Ratio Table - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Preeclampsia Risk Factors Risk Ratio Table - Diagram.webp|420]]
 
 *Lecture Slides Photos, R21 · Preeclampsia risk ratios, RLS p. 27*
 
@@ -164,15 +164,15 @@ cssclasses:
     - Another theory is a disorder of immunity and inflammation, with particles shed from the syncytial surface triggering exaggerated inflammation
     - Endothelin, nitric oxide, oxidative stress, and heme oxygenase are also implicated
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · Vessel remodeling, VEGF, PlGF, and sFlt1 in normal pregnancy and preeclampsia, RLS p. 29*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Abnormal Placentation Current Theory - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Abnormal Placentation Current Theory - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · Fetal cytotrophoblasts fail to adopt an invasive phenotype, RLS p. 30*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Healthy Pregnancy vs Preeclampsia Placenta - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Healthy Pregnancy vs Preeclampsia Placenta - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Spiral artery invasion in healthy pregnancy and preeclampsia, RLS p. 31*
 
@@ -185,7 +185,7 @@ cssclasses:
 
 - **Systemic vasospasm affects the brain, liver, blood, kidney, placenta, and cardiovascular system**
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Preeclampsia Systemic Vasospasm Organs - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Preeclampsia Systemic Vasospasm Organs - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Systemic vasospasm of six organ systems, RLS p. 36*
 
@@ -198,7 +198,7 @@ cssclasses:
 | **Renal** | Reduced GFR, glomerular endotheliosis, proteinuria, oliguria, acute tubular necrosis |
 | **Fetal** | Placental abruption, growth restriction, oligohydramnios, fetal distress, higher perinatal morbidity and mortality |
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Preeclampsia Pathophysiology Organ Effects - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Preeclampsia Pathophysiology Organ Effects - Diagram.webp|420]]
 
 *Lecture Slides Photos, R21 · Preeclampsia mediators and organ effects, RLS p. 43*
 
@@ -210,7 +210,7 @@ cssclasses:
     - Without proteinuria, new-onset hypertension with thrombocytopenia (under 100,000), creatinine over 1.1 mg/dL or doubled, transaminases twice normal, pulmonary edema, or cerebral or visual symptoms also qualifies
     - Severe-range pressure of 160/110 or more can be confirmed within minutes to speed treatment
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Diagnostic Criteria for Preeclampsia Table - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Diagnostic Criteria for Preeclampsia Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · ACOG diagnostic criteria for preeclampsia, RLS p. 45*
 
@@ -247,7 +247,7 @@ cssclasses:
 - **With severe features the plan is delivery, with Pitocin to induce labor, magnesium sulfate, and antihypertensives as needed**
     - Oxytocin binds a myometrial cell receptor and raises calcium to cause contraction, and it also releases calcium from the sarcoplasmic reticulum
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Pitocin Mechanism of Action Myometrial Cell - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Pitocin Mechanism of Action Myometrial Cell - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Oxytocin mechanism of action in the myometrial cell, RLS p. 58*
 
@@ -258,7 +258,7 @@ cssclasses:
     - The figure shows magnesium raising the seizure threshold by antagonizing NMDA receptors, which limits glutamate-driven depolarization
     - The practice answer for the primary mechanism is antagonism of NMDA receptors and calcium channels in the central nervous system, and magnesium is not an antihypertensive
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Magnesium Sulfate Anticonvulsant Mechanism of Action - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Magnesium Sulfate Anticonvulsant Mechanism of Action - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · Anticonvulsant action of magnesium sulfate, RLS p. 61*
 
@@ -281,7 +281,7 @@ cssclasses:
     - Repeat BP in 10 minutes and give labetalol 40 mg then 80 mg, with hydralazine after the labetalol sequence, and obtain anesthesia or specialist consultation if still elevated
     - Magnesium sulfate boluses 4 g over 20 minutes and maintains 2 g per hour, and oral nifedipine 10 mg is the option when there is no IV access
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Severe Hypertension Treatment Algorithm - Algorithm.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Severe Hypertension Treatment Algorithm - Algorithm.webp|480]]
 
 *Lecture Slides Photos, R21 · Labetalol mechanism of action as shown on the severe hypertension drugs slide, RLS p. 69*
 
@@ -292,7 +292,7 @@ cssclasses:
 | **Oral labetalol** | If no IV access | Same | 200 mg, check BP in 30 minutes, repeat 200 mg if above threshold, then seek consultation |
 | **Oral nifedipine** | If no IV access | Same | 10 mg, recheck BP at 20 minutes, then 20 mg if still severe, recheck at 20 minutes, then 40 mg with emergency specialist consultation, and a text slide adds that the dose may repeat at 20-minute intervals for a maximum of 5 doses |
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Oral Nifedipine Algorithm - Algorithm.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Oral Nifedipine Algorithm - Algorithm.webp|560]]
 
 *Lecture Slides Photos, R21 · Oral nifedipine algorithm for severe hypertension, RLS p. 73*
 
@@ -309,7 +309,7 @@ cssclasses:
     - Magnesium continues 24 hours after the last seizure or delivery, whichever is later, with head imaging if neurologic injury is suspected, and delivery planning follows stabilization
     - **A patient with a tonic-clonic seizure in severe preeclampsia first receives IV magnesium sulfate, and diazepam, phenytoin, and emergent cesarean come later or not at all**
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Eclampsia Algorithm CMQCC - Algorithm.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Eclampsia Algorithm CMQCC - Algorithm.webp|480]]
 
 *Lecture Slides Photos, R21 · CMQCC eclampsia algorithm, RLS p. 75*
 
@@ -328,11 +328,11 @@ cssclasses:
 | **Methyldopa** | Taught only as an oral agent with safety data in offspring up to 7 years of age | 500 to 3,000 mg per day in two to four doses | May be less effective for severe hypertension, and sedation, depression, and dizziness limit use |
 | **Hydrochlorothiazide** | Taught only as an agent | 12.5 to 50 mg daily | Second or third line |
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Calcium Channel Blockers Mechanism - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Calcium Channel Blockers Mechanism - Diagram.webp|480]]
 
 *Lecture Slides Photos, R21 · Calcium channel blocker mechanism and drugs, RLS p. 74*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Common Oral Antihypertensive Agents in Pregnancy Table - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Common Oral Antihypertensive Agents in Pregnancy Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · Common oral antihypertensive agents in pregnancy, RLS p. 77*
 

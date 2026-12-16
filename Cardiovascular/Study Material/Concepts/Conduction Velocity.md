@@ -61,7 +61,7 @@ This is why [[Ischemia and Hyperkalemia in the Myocardium|ischemia]], which shri
 > [!tip] Mnemonic — "Park At Venture Avenue"
 > Fastest → slowest: **P**urkinje system → **At**rial muscle → **Ven**tricular muscle → **AV** node.
 
-![[Cardiac Tissue Conduction Velocity.png]]
+![[Cardiac Tissue Conduction Velocity.webp]]
 *Conduction velocity from fastest to slowest: Purkinje system → atrial muscle → ventricular muscle
 → AV node ("Park At Venture Avenue").*
 
@@ -77,7 +77,7 @@ This is why [[Ischemia and Hyperkalemia in the Myocardium|ischemia]], which shri
 Most of the SAN→His delay occurs **in the AV node**, allowing the atria to contract and complete
 ventricular filling before ventricular contraction begins. **PR is normally 120–200 ms.**
 
-![[elec-conduction-velocities.png]]
+![[elec-conduction-velocities.webp]]
 *Conduction velocities through the heart — slowest at the AV node, fastest in Purkinje.*
 
 ## Appears in

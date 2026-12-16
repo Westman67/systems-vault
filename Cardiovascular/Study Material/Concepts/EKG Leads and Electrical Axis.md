@@ -34,13 +34,13 @@ view it transversely.
 The lead geometry is what lets an EKG localize [[Myocardial Ischemia and Infarction|infarcts]] and
 [[Chamber Enlargement and Hypertrophy on EKG|hypertrophy]].
 
-![[ekg-electrical-axis.png]]
+![[ekg-electrical-axis.webp]]
 *The hexaxial reference and the normal-axis quadrant; left and right axis deviation.*
 
-![[ECG leads & corresponding cardiac anatomy.png]]
+![[ECG leads & corresponding cardiac anatomy.webp]]
 *Which lead views which cardiac territory — the anatomic basis for lead placement (limb leads aVR/aVL/aVF/I and precordial V1–V6).*
 
-![[Electrical axis can be determined by how QRS deflections (positive or negative) in lead I overlap with QRS deflections in leads II or aVF EKG.png]]
+![[Electrical axis can be determined by how QRS deflections (positive or negative) in lead I overlap with QRS deflections in leads II or aVF EKG.webp]]
 *Worked axis determination — reading the QRS deflection in leads I and II/aVF to place the axis in its quadrant (normal, left, right, or extreme deviation).*
 
 ### Precordial transition zone
@@ -62,10 +62,10 @@ progression teaching but does not independently establish a diagnosis.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[ECG localization of STEMI.png|900]]
+![[ECG localization of STEMI.webp|900]]
 *STEMI localization by lead pattern and coronary territory.*
 
-![[Deviation of the cardiac axis.png|900]]
+![[Deviation of the cardiac axis.webp|900]]
 *Course-aligned supplemental visual — Deviation of the cardiac axis.*
 
 ## Appears in

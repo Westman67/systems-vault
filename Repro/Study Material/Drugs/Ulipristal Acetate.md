@@ -18,7 +18,7 @@ A 5-day course is about 60% effective when begun within 120 hours of intercourse
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Ulipristal Acetate Structure - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Ulipristal Acetate Structure - Diagram.webp|560]]
 
 *Lecture Slides Photos, R20 · Ulipristal acetate, RLS p. 24*
 

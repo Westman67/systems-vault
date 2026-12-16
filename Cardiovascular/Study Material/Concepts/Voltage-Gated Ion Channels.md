@@ -48,7 +48,7 @@ delayed rectifier opens over tens of milliseconds).
 | I<sub>Kr</sub> | HERG | KCNH2 |
 | I<sub>Ks</sub> | K<sub>v</sub>LQT1 | KCNQ1 |
 
-![[elec-ionic-currents-ap.png]]
+![[elec-ionic-currents-ap.webp]]
 *The ionic currents that build each phase of the ventricular action potential.*
 
 ## Appears in

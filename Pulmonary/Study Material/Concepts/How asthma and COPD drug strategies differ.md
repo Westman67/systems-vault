@@ -36,5 +36,5 @@ The distinction is not that COPD never responds to β2 agonists or steroids. It 
 
 ## Connected notes
 - [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pharmacology]]
 - [[How obstructive pathology determines asthma and COPD drug choice|Pathology to drug choice]]

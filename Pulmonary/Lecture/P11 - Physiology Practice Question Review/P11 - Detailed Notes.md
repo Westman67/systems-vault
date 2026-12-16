@@ -96,7 +96,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 ## Related
 
 - [[Pulmonary - Running Study Guide#P11|Running Study Guide — P11]]
-- Topic contributions: [[Physiology#P11|Physiology — P11]] · [[Diagnostics#P11|Diagnostics — P11]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P11|Physiology — P11]] · [[Pulmonary/Study Material/Topics/Diagnostics#P11|Diagnostics — P11]]
 - Concepts: [[How spirometry separates obstructive from restrictive disease|How spirometry separates obstructive from restrictive disease]] · [[Why the oxygen-hemoglobin dissociation curve shifts right or left|Why the oxygen-hemoglobin dissociation curve shifts right or left]] · [[How gravity creates three ventilation-perfusion zones in the lung|How gravity creates three ventilation-perfusion zones in the lung]] · [[Why central and peripheral chemoreceptors detect different things|Why central and peripheral chemoreceptors detect different things]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
@@ -105,5 +105,5 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - [[Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary/Study Material/Topics/Completed/Physiology - Completed|Physiology — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics — Completed]]
 - [[Pulmonary - Running Study Guide#P11 Physiology Practice Question Review|Running Study Guide P11]]
-- [[Physiology#P11 Physiology Practice Question Review|Physiology]]
-- [[Diagnostics#P11 Physiology Practice Question Review|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Physiology#P11 Physiology Practice Question Review|Physiology]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P11 Physiology Practice Question Review|Diagnostics]]

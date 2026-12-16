@@ -40,5 +40,5 @@ Hybrid CPAM–sequestration lesions exist, so contrast-enhanced CT/CTA must iden
 
 ## Related
 - [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
-- [[Pathology]] · [[Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]]
 - [[How mediastinal shift distinguishes collapse effusion and tension pneumothorax]]

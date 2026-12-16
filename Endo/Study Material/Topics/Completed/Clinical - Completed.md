@@ -46,7 +46,7 @@ cssclasses: [renal-guide]
 | **Gonadal** | Low estradiol with unelevated FSH, or low testosterone with unelevated LH | Estrogen with progesterone, testosterone, or gonadotropins for fertility |
 | **Growth hormone** | Low **IGF-1** and abnormal stimulation test | Recombinant GH while growth plates remain open or for adult body composition |
 
-![[Endo/Other/Media/E34 - Endocrine Mystery Illness Exercise/Large Sellar Mass Gadolinium MRI with caption - Radiograph.png|560]]
+![[Endo/Other/Media/E34 - Endocrine Mystery Illness Exercise/Large Sellar Mass Gadolinium MRI with caption - Radiograph.webp|560]]
 
 *Lecture Slides, E34 · Coronal and sagittal gadolinium MRI of a large gonadotroph macroadenoma elevating the optic chiasm*
 
@@ -98,7 +98,7 @@ flowchart TD
     - **Stop cabergoline or bromocriptine once pregnancy is confirmed** and monitor pregnancy by **headaches and visual fields rather than serum prolactin**
     - Asymptomatic microprolactinomas with regular menses may be observed or treated with combined oral contraceptives, reserving **transsphenoidal surgery** for agonist-refractory or invasive macroadenomas
 
-![[Endo/Other/Media/E34 - Endocrine Mystery Illness Exercise/Lactotroph Macroadenoma Shrinkage with Cabergoline with caption - Radiograph.png|560]]
+![[Endo/Other/Media/E34 - Endocrine Mystery Illness Exercise/Lactotroph Macroadenoma Shrinkage with Cabergoline with caption - Radiograph.webp|560]]
 
 *Lecture Slides, E34 · Serial gadolinium MRI showing dramatic macroprolactinoma shrinkage and prolactin drop from 7248 to 9.2 ng/mL on cabergoline*
 
@@ -113,7 +113,7 @@ flowchart TD
 - **Monitor systemic complications** including **acromegalic cardiomyopathy**, **refractory arthropathy** (often persists despite GH control), **obstructive sleep apnea**, and **up to 40% risk of type 2 diabetes**
 - **Transsphenoidal surgery is first-line** (curing over 85% of microadenomas, 40–50% of macroadenomas, and ~20% with GH > 30 ng/mL or cavernous sinus invasion), with **octreotide**, **pegvisomant**, or dopamine agonists for residual disease
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Facial Features of Acromegaly - Clinical Photo.png|380]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Facial Features of Acromegaly - Clinical Photo.webp|380]]
 
 *Lecture Slides, E11 · Facial features of acromegaly showing thickened nose, prominent jaw, prognathism, and frontal bossing*
 
@@ -130,7 +130,7 @@ flowchart TD
     - **Phase 1 (0.5–2 days)** is transient DI from edema and vascular shock, **phase 2 (1–10 days)** is **SIADH** from stored AVP leaking from dying neurons, and **phase 3** is **permanent DI** if 80–90% of AVP neurons are lost
     - **Avoid long-acting desmopressin early postoperatively** because abrupt transition into phase 2 SIADH risks dangerous hyponatremia
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Triple Phase Response After Neurosurgery - Diagram.png|560]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Triple Phase Response After Neurosurgery - Diagram.webp|560]]
 
 *Lecture Slides, E7 · Triphasic water-balance response after pituitary surgery moving from early DI to SIADH to permanent DI*
 
@@ -153,7 +153,7 @@ flowchart TD
     - **Radioactive iodine** is contraindicated in pregnancy and can worsen **Graves orbitopathy**, which improves with **smoking cessation** and **teprotumumab**
 - **Thyroid storm** (fever, tachycardia/arrhythmias/heart failure, agitation/delirium/coma) is treated immediately with **a thioamide first, iodide (SSKI or Lugol solution) 1 hour later, propranolol, and IV hydrocortisone**
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.png|600]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.webp|600]]
 
 *Lecture Slides, E15 · Thyroid storm clinical features and sequence of antithyroid, beta-blocker, iodide, and hydrocortisone therapy*
 
@@ -167,7 +167,7 @@ flowchart TD
     - **Primary thyroid lymphoma** (linked to Hashimoto thyroiditis) also grows rapidly and is diagnosed by **core biopsy** for lymphoma therapy rather than routine thyroidectomy
 - **Medullary thyroid carcinoma** arises from C cells, is followed with **calcitonin and CEA**, requires **germline *RET* testing**, and mandates **excluding pheochromocytoma before thyroid surgery in MEN2**
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.png|640]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.webp|640]]
 
 *Lecture Slides, E18 · Stepwise clinical diagnostic approach to a thyroid nodule*
 
@@ -214,7 +214,7 @@ flowchart TD
     - Screen for hereditary syndromes (MEN1, MEN2A, MEN4, HPT-JT) when age is under 45, multiple glands are involved, parathyroid carcinoma is suspected, or family history is positive
 - **Severe hypercalcemia (>= 14 mg/dL or acute neuro/cardiac/renal symptoms)** requires simultaneous evaluation and treatment with **IV normal saline**, **subcutaneous calcitonin** (acts rapidly over 24–48 h before tachyphylaxis), and **IV zoledronic acid** (acts in 3–4 days), with dialysis as a last resort
 
-![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Asymptomatic PHPT Surgical Indications - Table.png|620]]
+![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Asymptomatic PHPT Surgical Indications - Table.webp|620]]
 
 *Lecture Slides, E23 · Surgical indications in asymptomatic primary hyperparathyroidism*
 
@@ -236,11 +236,11 @@ flowchart TD
     - For severe osteoporosis with fractures, build bone first with **teriparatide or abaloparatide** (up to 2 years) or **romosozumab** (anti-sclerostin, 12 months), then consolidate with an antiresorptive
     - **Paget disease** (men > 60 with elevated ALP) is treated with **bisphosphonates** and **not denosumab**
 
-| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.png\|260]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.png\|260]] |
+| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.webp\|260]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.webp\|260]] |
 |:--:|:--:|
 | *Lecture Slides, E16 · Trousseau sign with cuff-induced carpal spasm* | *Lecture Slides, E16 · Chvostek sign on facial nerve tapping* |
 
-![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Osteoporosis Pharmacotherapy Thresholds - Table.png|600]]
+![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Osteoporosis Pharmacotherapy Thresholds - Table.webp|600]]
 
 *Lecture Slides, E23 · Pharmacologic treatment thresholds in osteoporosis and osteopenia*
 
@@ -290,11 +290,11 @@ flowchart TD
         - **ACTH < 5 pg/mL** points to adrenal CT (ACTH-independent)
         - **ACTH > 20–29 pg/mL** points to pituitary MRI, high-dose 8 mg dexamethasone suppression, and inferior petrosal sinus sampling
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Addison Disease Hand Hyperpigmentation - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Addison Disease Hand Hyperpigmentation - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E25 · Hand hyperpigmentation in primary adrenal insufficiency* | *Lecture Slides, E24 · Wide purple abdominal striae in Cushing syndrome* |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.png\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.webp\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E25 · Bilateral hemorrhagic adrenal glands in Waterhouse-Friderichsen syndrome* | *Lecture Slides, E25 · Petechial rash of meningococcemia* |
 
@@ -345,11 +345,11 @@ flowchart TD
 - **Childhood neuroblastoma** presents with an **abdominal mass**, **opsoclonus-myoclonus**, **Horner syndrome**, or **raccoon eyes** (periorbital ecchymoses) and elevated urinary **HVA and VMA**
     - **Stage 4S neuroblastoma in an infant is observed** because it frequently **regresses spontaneously**, whereas *MYCN* amplification predicts poor prognosis
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.png\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.png\|330]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.webp\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E25 · Small circumscribed adrenal adenoma on CT* | *Lecture Slides, E25 · Large heterogeneous left adrenocortical carcinoma on CT* |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.png|600]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.webp|600]]
 
 *Lecture Slides, E25 · Evaluation and perioperative blockade pathway for suspected pheochromocytoma*
 
@@ -386,11 +386,11 @@ flowchart TD
     - **Comorbidities** and **family history** (explicitly ask about **medullary thyroid carcinoma** and MEN2 before prescribing GLP-1 therapies)
     - **Focused exam and baseline labs** (CBC, CMP, lipid profile, HbA1c, TSH)
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.png|620]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.webp|620]]
 
 *Lecture Slides, E21 · Preclinical versus clinical obesity staging criteria*
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Waist Circumference Measurement - Diagram.png|420]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Waist Circumference Measurement - Diagram.webp|420]]
 
 *Lecture Slides, E21 · Measuring waist circumference at the iliac crest at end-expiration*
 
@@ -432,11 +432,11 @@ $$\text{Daily energy deficit (kcal/day)} = \frac{\text{target weight loss per we
 
 - **Sympathomimetics** (phentermine) are Schedule IV for 3-month short-term use, **setmelanotide** treats rare genetic *POMC*/*PCSK1*/*LEPR* or Bardet-Biedl obesity, and **metformin is not an FDA-approved anti-obesity drug**
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.png|600]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.webp|600]]
 
 *Lecture Slides, E21 · Neurohormonal changes after weight loss that drive adaptive regain*
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.png|580]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.webp|580]]
 
 *Lecture Slides, E21 · Expected 1-year total body weight loss from baseline across behavioral, drug, and surgical treatments*
 
@@ -477,7 +477,7 @@ $$\text{Daily energy deficit (kcal/day)} = \frac{\text{target weight loss per we
     - Individualize **nutrition with a registered dietitian** (fiber, vegetables, sodium < 2,300 mg/day)
         - Counsel on delayed alcohol hypoglycemia and ketogenic-diet DKA risk on SGLT2 inhibitors
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Acanthosis Nigricans Neck - Clinical Photo.png|480]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Acanthosis Nigricans Neck - Clinical Photo.webp|480]]
 
 *Lecture Slides, E31 · Velvety acanthosis nigricans on the neck marking insulin resistance*
 
@@ -512,7 +512,7 @@ $$\text{Mealtime insulin (units)} = \frac{\text{carbohydrate eaten (g)}}{\text{c
 > - A **25-year-old woman (64 kg)** with type 1 diabetes since childhood transitions from Walmart insulin to basal-bolus analogs using a **1 unit per 15 g carbohydrate ratio** (**4 units** before each **60 g** meal)
 > - Equipped with **glucagon rescue**, **medical ID**, and **fingerstick logs** (premeal and 1–2 hours after meals)
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Hypoglycemia Rescue Supplies and Medical ID - Diagram.png|580]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Hypoglycemia Rescue Supplies and Medical ID - Diagram.webp|580]]
 
 *Lecture Slides, E35 · Fast oral glucose supplies, medical alert bracelet, CGM, and IM/intranasal glucagon rescue kits*
 
@@ -538,11 +538,11 @@ $$\text{Mealtime insulin (units)} = \frac{\text{carbohydrate eaten (g)}}{\text{c
 > - A **62-year-old woman** with type 2 diabetes has **BMI 36.6**, **BP 144/95**, **A1c 10.1%**, **LDL 176, triglycerides 302, HDL 37**, and **urine albumin-to-creatinine ratio 158 mg/g**
 > - Management pairs **heart- and kidney-protective glucose drugs** (GLP-1 RA and/or SGLT2 inhibitor, plus metformin if eGFR allows) with a **statin**, **ACE inhibitor or ARB**, **aspirin review**, and **yearly complication screening from diagnosis**
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.png|600]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.webp|600]]
 
 *Lecture Slides, E31 · Selecting type 2 diabetes medications by cardiovascular, heart failure, kidney, and weight goals*
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.png|600]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.webp|600]]
 
 *Lecture Slides, E35 · Metformin eGFR thresholds, lactic acidosis warning signs, and CKD usability chart*
 
@@ -633,11 +633,11 @@ flowchart TD
 > - **Age 50** after weight regain and lapsed follow-up presents with symptomatic **diabetes** (random glucose 295, urine glucose 3+, A1c 9.8%)
 > - **Ages 54–58** develop **neuropathy, proliferative retinopathy, rising albuminuria**, and a **foot infection precipitating HHS** (**glucose 842, osmolality 340, HCO₃⁻ 23, normal ketones**) complicated by **osteomyelitis**, treated with **IV fluids, IV insulin, antibiotics**, and infection control
 
-| ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.png\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.png\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.png\|220]] |
+| ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.webp\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.webp\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides, E31 · Nonproliferative retinopathy* | *Lecture Slides, E31 · Proliferative new disc vessels* | *Lecture Slides, E31 · Traction retinal detachment* |
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Foot Care Tips - Diagram.png|600]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Foot Care Tips - Diagram.webp|600]]
 
 *Lecture Slides, E31 · Daily diabetic foot care and ulcer-prevention habits*
 

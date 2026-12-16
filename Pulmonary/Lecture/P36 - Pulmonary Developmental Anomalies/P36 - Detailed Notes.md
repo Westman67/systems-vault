@@ -240,7 +240,7 @@ flowchart LR
     G --> H[Right-ventricular dysfunction]
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Congenital Diaphragmatic Hernia Physiology Flow.png|Congenital diaphragmatic hernia physiology flow]]*
+*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Congenital Diaphragmatic Hernia Physiology Flow.webp|Congenital diaphragmatic hernia physiology flow]]*
 
 Clinical clues are severe neonatal respiratory distress and cyanosis, bowel loops in the chest, an enteric tube curling into the thorax, reduced abdominal gas, and a **scaphoid abdomen** from loss of abdominal contents. CPAM and diaphragmatic eventration/paralysis are important imaging differentials. After surgical reduction, a very lucent ipsilateral hemithorax may temporarily reflect **ex vacuo space** before the hypoplastic lung expands rather than a new pneumothorax.
 
@@ -301,7 +301,7 @@ Causes include post-surgical or post-traumatic malunion, congenital premature fu
 
 ## Related
 - [[Pulmonary - Running Study Guide|Running Study Guide]]
-- [[Physiology|Physiology]] · [[Pathology|Pathology]] · [[Diagnostics|Diagnostics]] · [[Clinical|Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 - [[How developmental timing shapes congenital lung disease|Developmental timing]]
 - [[How CPAM sequestration and congenital lobar emphysema differ|Congenital lung lesion comparison]]
 - [[How congenital diaphragmatic hernia causes pulmonary hypertension and changes initial management|CDH physiology and management]]

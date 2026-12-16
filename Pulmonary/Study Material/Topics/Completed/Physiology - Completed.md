@@ -9,10 +9,10 @@ source: Pulmonary/Study Material/Topics/Physiology.md
 
 # Pulmonary Physiology — Completed
 
-Subject-organized deep review from the running [[Physiology|Physiology Topic]]. Use the [[Pulmonary - Comprehensive Study Guide|Comprehensive Study Guide]] for the integrated system pass and the detailed lecture notes for source chronology.
+Subject-organized deep review from the running [[Pulmonary/Study Material/Topics/Physiology|Physiology Topic]]. Use the [[Pulmonary - Comprehensive Study Guide|Comprehensive Study Guide]] for the integrated system pass and the detailed lecture notes for source chronology.
 
 > [!important] Lecturer guidance remains separate
-> Use [[Physiology#Emphasized Exam Content|Emphasized Exam Content]] · [[Physiology#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Study Material/Topics/Physiology#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary/Study Material/Topics/Physiology#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Structural gradient and alveolar function
 
@@ -103,7 +103,7 @@ True restriction requires low TLC. Intrinsic ILD usually lowers DLCO; extrapulmo
 
 ARDS combines permeability edema, surfactant dysfunction, collapse, low compliance, and shunt-like hypoxemia. Type 2 failure instead reflects inadequate $\dot V_A=f(V_T-V_D)$; distinguish pump effort from controller drive before choosing NIV or a guaranteed backup rate.
 
-![[24 - P32 Pulmonary Hypertension Hemodynamic and Grouping Flow.png]]
+![[24 - P32 Pulmonary Hypertension Hemodynamic and Grouping Flow.webp]]
 
 ## Developmental and cystic-fibrosis physiology
 

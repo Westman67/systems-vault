@@ -25,6 +25,6 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Physiology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Physiology — P7]]
+- [[Pulmonary/Study Material/Topics/Physiology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Physiology — P7]]
 - [[Why the oxygen-hemoglobin dissociation curve shifts right or left|Why the oxygen-hemoglobin dissociation curve shifts right or left]]
 - [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes|Lecture note]]

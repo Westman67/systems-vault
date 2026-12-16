@@ -46,7 +46,7 @@ negative to activate the channels at that time; they activate later, during phas
 Sympathetic stimulation increases I<sub>Ca</sub> and shifts the upstroke threshold more negative;
 acetylcholine does the reverse — see [[Autonomic Control of Heart Rate]].
 
-![[elec-ionic-currents-ap.png]]
+![[elec-ionic-currents-ap.webp]]
 *The ionic currents that build each phase of the ventricular action potential, including ICa.*
 
 ## Appears in

@@ -46,7 +46,7 @@ source_scope: C1-C39
 | DHP CCB | Arteriolar/coronary dilation | Afterload/vasospasm | Reflex tachycardia, flushing, **bilateral pedal edema** |
 | Ranolazine | Late Na⁺-current pathway in C18 | Later-line symptom control | Treat as a distinct cellular lever, not a substitute for risk/ACS care |
 
-![[pharm-angina-types-and-treatment.png|1050]]
+![[pharm-angina-types-and-treatment.webp|1050]]
 *Professor-derived C18 visual: match angina phenotype to its dominant supply/demand problem and then
 to the drug lever.*
 
@@ -62,7 +62,7 @@ Nitroglycerin undergoes extensive first-pass destruction and is not used as an o
 | ARB (`-sartan`) | AT₁ receptor | Ang II remains but AT₁ action blocked; less cough | Hyperkalemia, creatinine change, fetal toxicity |
 | MR antagonist | Mineralocorticoid receptor | Spironolactone endocrine effects; eplerenone more selective | Hyperkalemia/renal monitoring |
 
-![[c19-raas-drug-targets.png|1050]]
+![[c19-raas-drug-targets.webp|1050]]
 *Professor-derived C19 visual: renin, ACE, AT₁, and mineralocorticoid-receptor blockade placed on one
 RAAS pathway.*
 
@@ -72,7 +72,7 @@ Do not combine ACEI + ARB + direct renin inhibition reflexively.
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Renin-angiotensin-aldosterone system & antihypertensives.png|900]]
+![[Renin-angiotensin-aldosterone system & antihypertensives.webp|900]]
 *Supplemental Cardio Pictures — RAAS pathway with pharmacologic targets.*
 
 ## Heart failure pharmacology
@@ -97,14 +97,14 @@ Acute negative inotropy can worsen a low-output decompensated state. Chronic evi
 blockade reduces catecholamine toxicity, rate, remodeling, and mortality. The time scale and patient
 state resolve the apparent contradiction.
 
-![[c22-beta-blockade-remodeling.png|1050]]
+![[c22-beta-blockade-remodeling.webp|1050]]
 *Professor-derived C22 mechanism: chronic evidence-based β-blockade interrupts sympathetic toxicity
 and adverse remodeling despite its immediate negative-inotropic effect.*
 
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Pharmacotherapy for chronic heart failure with reduced ejection fraction.png|900]]
+![[Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp|900]]
 *Supplemental Cardio Pictures — Integrated chronic HFrEF pharmacotherapy map.*
 
 ## Antihypertensive strategy
@@ -161,7 +161,7 @@ monitoring and reversal from the course table above.*
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Anticoagulants mechanisms of action.png|900]]
+![[Anticoagulants mechanisms of action.webp|900]]
 *Supplemental Cardio Pictures — Anticoagulant targets across the coagulation pathway.*
 
 ## Lipid-lowering drugs
@@ -185,7 +185,7 @@ C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[Effects and indications of lipid-lowering treatments.png|900]]
+![[Effects and indications of lipid-lowering treatments.webp|900]]
 *Supplemental Cardio Picture — Effects and indications of lipid-lowering treatments.*
 
 ## Antiarrhythmics
@@ -212,8 +212,8 @@ electrophysiologic and surface-ECG consequences.*
 ![[Overview of antiarrhythmic drug classes.jpg|900]]
 *Supplemental Cardio Pictures — Vaughan Williams antiarrhythmic class overview.*
 
-![[Beta Blockers Pacemaker Graph Effect.png|900]]
-![[CCB Pacemaker Graph Effect.png|900]]
+![[Beta Blockers Pacemaker Graph Effect.webp|900]]
+![[CCB Pacemaker Graph Effect.webp|900]]
 *[SUPPLEMENTAL] Nodal-action-potential comparison: class II reduces sympathetic phase-4 drive;
 class IV verapamil/diltiazem reduce calcium-dependent nodal firing and conduction. Do not apply the
 class IV graph to vascular-selective dihydropyridines.*
@@ -221,7 +221,7 @@ class IV graph to vascular-selective dihydropyridines.*
 > [!info] Cardio Pictures supplement
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-![[EKG effects of antiarrhythmic drugs.png|900]]
+![[EKG effects of antiarrhythmic drugs.webp|900]]
 *Supplemental Cardio Picture — EKG effects of antiarrhythmic drugs.*
 
 ## Retrieval prompts

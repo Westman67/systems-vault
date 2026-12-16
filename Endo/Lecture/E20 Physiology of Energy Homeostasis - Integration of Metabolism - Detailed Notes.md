@@ -42,7 +42,7 @@ cssclasses:
     - **The body can never run on 100% non-carbohydrate fuel, and without dietary carbohydrate it synthesizes glucose**
     - Converting amino acids to a usable fuel costs energy before any is returned, so protein is broken down for fuel only in long-term stress, fasting, and starvation, as in the wasted muscle of a starving person
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Balance Overview of Energy Metabolism - Diagram.png|520]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Balance Overview of Energy Metabolism - Diagram.webp|520]]
 
 *Lecture Slides Photos, E20 · Overview of energy metabolism from input fuels through oxidation to ATP and heat, RLS p. 5*
 
@@ -66,7 +66,7 @@ cssclasses:
     - **Liver converts excess glucose to triglyceride, and glucose can be turned into fat but fat cannot be turned into glucose, so triglyceride is glucose sparing only because it is an alternative fuel**
     - **In adipose tissue glucose supplies the glycerol backbone for triglyceride, and because adipose cells cannot recycle glycerol they need glucose 6-phosphate to rebuild it, so insulin-driven glucose uptake is needed for fat storage**
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Glucose Utilization in the Digestive Phase - Diagram.png|520]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Glucose Utilization in the Digestive Phase - Diagram.webp|520]]
 
 *Lecture Slides Photos, E20 · Glucose utilization in the digestive phase by red cells, brain, skeletal muscle, liver, and adipose tissue, RLS p. 8*
 
@@ -80,7 +80,7 @@ cssclasses:
     - **In long-term severe starvation the kidney may supply 20 to 30% of glucose synthesis, as it makes ammonia from glutamine to handle ketoacidosis and releases alpha-ketoglutarate to the liver, and growth hormone promotes this glutamine breakdown**
     - Every time fat crosses a cell barrier it is broken down to free fatty acids and rebuilt as triglyceride, so entry into and release from adipose tissue both depend on hormone-controlled lipolysis
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Utilization in the Fasting Phase - Diagram.png|520]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Utilization in the Fasting Phase - Diagram.webp|520]]
 
 *Lecture Slides Photos, E20 · Energy utilization in the fasting phase with liver glucose release, amino acids from muscle, and free fatty acids from adipose tissue, RLS p. 9*
 
@@ -96,7 +96,7 @@ cssclasses:
     - **The lecturer says not to memorize the numbers, which only show that when a marathon runner runs out of energy the runner has not run out of fuel but of the right fuel, glucose**
     - **Glycogen alone would last only about an hour of marathon effort, so the runner must use other stores, and liver glycogen is a relatively small source**
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Nutrients Available to Meet Energy Demands Table - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Nutrients Available to Meet Energy Demands Table - Diagram.webp|420]]
 
 *Lecture Slides Photos, E20 · Fuel stores in grams and kilojoules with minutes of supply at walking and marathon rates, RLS p. 29*
 
@@ -111,7 +111,7 @@ cssclasses:
 - **The brain and red cells need glucose, protein can supply carbohydrate at a cost, and the kidney can become a significant glucose source in severe stress, so the balance of flow into and out of storage is the job of hormones**
 - **Leg glucose uptake rises quickly at the start of exercise, and about 50 to 60% of VO2 max is the most that can be sustained for hours, and in the first couple of minutes demand is met almost entirely from stores inside the muscle, while use of triglyceride takes time to rise and the rise in glucose uptake then slows as fat use rises**
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Leg Glucose Uptake by Exercise Intensity - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Leg Glucose Uptake by Exercise Intensity - Diagram.webp|420]]
 
 *Lecture Slides Photos, E20 · Leg glucose uptake over 40 minutes in mild, moderate, and heavy exercise, RLS p. 12*
 
@@ -123,11 +123,11 @@ cssclasses:
     - **A depleted athlete cannot sustain intensity, which falls to about 50% of maximum in the slides, while a loaded athlete holds a high intensity, so carbohydrate allows higher energy demand**
     - Read approximately over 120 minutes, serum fatty acids rise from about 500 to 1,600 µM when depleted and from about 200 to 500 µM when loaded, and 3-hydroxybutyrate reaches about 500 µM when depleted and stays near 100 µM when loaded
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise CHO-loaded vs CHO-depleted - Diagram.png|420]] ![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Serum Fatty Acids During Exercise CHO-loaded vs CHO-depleted - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise CHO-loaded vs CHO-depleted - Diagram.webp|420]] ![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Serum Fatty Acids During Exercise CHO-loaded vs CHO-depleted - Diagram.webp|420]]
 
 *Lecture Slides Photos, E20 · Plasma glucose during exercise in carbohydrate-loaded and carbohydrate-depleted states, Serum fatty acids during exercise in loaded and depleted states, RLS p. 13–14*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma 3-Hydroxybutyrate During Exercise CHO-loaded vs CHO-depleted - Diagram.png|420]] ![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Exercise Intensity CHO-loaded vs CHO-depleted - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma 3-Hydroxybutyrate During Exercise CHO-loaded vs CHO-depleted - Diagram.webp|420]] ![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Exercise Intensity CHO-loaded vs CHO-depleted - Diagram.webp|420]]
 
 *Lecture Slides Photos, E20 · Plasma 3-hydroxybutyrate during exercise in loaded and depleted states, Sustainable exercise intensity in loaded and depleted states, RLS p. 15–16*
 
@@ -144,7 +144,7 @@ cssclasses:
 - **Muscle glycogen use is fastest early in exercise, rises exponentially with intensity, and slows as glycogen falls**
     - In prolonged endurance exercise at 60 to 70% of VO2 max glycogen is used mainly by oxidative type I or IIa fibers, and rising intensity recruits type II fibers that rely on glycolysis, with type IIB almost entirely glycolytic and fit only for short efforts like a sprint
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.webp|420]]
 
 *Lecture Slides Photos, E20 · Falling respiratory quotient and rising fat share of energy over 6 hours of exercise, RLS p. 17*
 
@@ -193,7 +193,7 @@ cssclasses:
     - **Cortisol is a steroid that acts on the genome to make new proteins and enzymes, so it does not need to rise, it only must not disappear**
     - The lecturer says this coordination between the hormones is the real hormone role in meeting energy needs
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Hormone Interactions on Blood Glucose - Diagram.png|520]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Hormone Interactions on Blood Glucose - Diagram.webp|520]]
 
 *Lecture Slides Photos, E20 · Blood glucose over 5 hours with cortisol, glucagon, epinephrine, their pairs, and all three together, RLS p. 28*
 
@@ -217,7 +217,7 @@ Read approximately from the graph, blood glucose starts near 90 mg/dL, cortisol 
     - **Fat oxidation is slower than glycogen use, so burning fat alone supports only about 50% of maximum effort, and maximal power output is lower when fat is the source**
     - A marathon runner uses about 4 L of oxygen per minute and about 4 mmol of glucose per minute, so 150 minutes need about 600 mmol of glucose, which must be matched by release from stores to avoid hypoglycemia
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Expenditure During Physical Activities - Diagram.png|520]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Expenditure During Physical Activities - Diagram.webp|520]]
 
 *Lecture Slides Photos, E20 · Energy expenditure in kilocalories per minute for sports in males and females, RLS p. 30*
 
@@ -227,7 +227,7 @@ Read approximately from the graph, blood glucose starts near 90 mg/dL, cortisol 
     - **The same pathways that were inhibited to promote storage are now activated to release fats and glucose, and a decrease in a hormone can be as important as a rise**
     - In the figure plasma glucose holds near 5.5 mmol/L while plasma insulin falls from roughly 40 to 50 pmol/L to about 20 pmol/L by 90 minutes
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise at 50 Percent VO2 max - Diagram.png|420]] ![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise at 50 Percent VO2 max - Diagram.webp|420]] ![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.webp|420]]
 
 *Lecture Slides Photos, E20 · Plasma glucose steady in males and females during exercise at 50 percent of VO2 max, Plasma insulin falling in males and females during exercise at 50 percent of VO2 max, RLS p. 31*
 
@@ -237,7 +237,7 @@ Read approximately from the graph, blood glucose starts near 90 mg/dL, cortisol 
     - The figure shows recovery of intramuscular lipid and glycogen in trained and untrained subjects on high-fat or low-fat diets, and the lecturer says he does not know why the untrained low-fat group restored glycogen fastest and that the groups are probably not very different
     - By 30 hours intramuscular lipid exceeds the pre-exercise level on the high-fat diets and stays below it on the low-fat diets, while glycogen returns to about the pre-exercise level in all groups except the untrained low-fat group, which overshoots to about 150%
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Intramuscular Lipid and Glycogen Repletion in Trained vs Untrained Muscle - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Intramuscular Lipid and Glycogen Repletion in Trained vs Untrained Muscle - Diagram.webp|420]]
 
 *Lecture Slides Photos, E20 · Recovery of intramuscular lipid and glycogen after exercise in trained and untrained subjects on high-fat and low-fat diets, RLS p. 35*
 

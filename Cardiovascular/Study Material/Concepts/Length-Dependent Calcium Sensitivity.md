@@ -34,7 +34,7 @@ handout it is the **larger** of the two contributors.
 The lecture's own Key Points hedge: the mechanism **"is not fully understood but may involve regulatory
 proteins (troponin) and titin."**
 
-![[muscle-length-tension-active.png]]
+![[muscle-length-tension-active.webp]]
 *The length-tension relationship — the mechanical signature of length-dependent Ca²⁺ sensitivity.*
 
 ## Appears in

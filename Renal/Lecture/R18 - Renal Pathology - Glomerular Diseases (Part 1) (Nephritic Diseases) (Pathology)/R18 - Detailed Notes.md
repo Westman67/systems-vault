@@ -56,7 +56,7 @@ cssclasses:
 - IF identifies molecular content and distribution. Linear capillary-wall staining suggests antibody binding to intrinsic GBM · granular staining reflects deposits, which can be capillary-wall or mesangial. Heavy- and light-chain stains reveal immunoglobulins · C3/C1q reveal complement. Normal/nonimmune or pauci-immune lesions need not show immune deposits. The user-authored slides connect complement activation to immune-complex or self-antigen injury, including lupus and anti-GBM · the complement flowchart is conceptual, not a required pathway map. (RLS pp. 30–40 · Lecture Slides pp. 3–4 · transcript pp. 5–8)
 - EM places dense deposits on the epithelial/podocyte side (subepithelial), endothelial side (subendothelial), within mesangium, or within GBM · it also resolves podocyte effacement and inherited GBM defects. Deposit location alone is not a molecular diagnosis. (RLS pp. 30–40 · Lecture Slides p. 4)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 77.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 77.webp|600]]
 
 *Lecture Slides Photos, R18 · Podocyte injury (podocytopathy) on EM*
 
@@ -97,11 +97,11 @@ cssclasses:
 - EM distinguishes intramembranous dense ribbon/“sausage-link” deposits in DDD from C3GN, which may have subepithelial hump-like, mesangial, and subendothelial deposits
 - Postinfectious GN can also have humps, but its classic IF contains IgG plus C3. (RLS pp. 56–61 · transcript pp. 12–13)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 66.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 66.webp|600]]
 
 *Lecture Slides Photos, R18 · Intramembranous deposits of dense deposit disease versus subepithelial hump-like deposits of C3 GN on EM*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 67.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 67.webp|600]]
 
 *Lecture Slides Photos, R18 · Membranoproliferative pattern with a “tram track” GBM on silver stain*
 
@@ -147,11 +147,11 @@ cssclasses:
 - EM may show mesangial, subendothelial, or subepithelial deposits, fingerprint-like organization, and endothelial tubuloreticular inclusions
 - The latter are not lupus-specific and are also reported in HIV, other viral infections, and interferon exposure · the transcript additionally mentions COVID disease, without naming a specific virus. (RLS pp. 80–87 · Lecture Slides p. 52 · transcript pp. 16–17)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 68.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 68.webp|600]]
 
 *Lecture Slides Photos, R18 · Lupus nephritis immunofluorescence for IgG, IgM, and IgA*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 69.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 69.webp|600]]
 
 *Lecture Slides Photos, R18 · Lupus nephritis immunofluorescence for C3 and C1q*
 

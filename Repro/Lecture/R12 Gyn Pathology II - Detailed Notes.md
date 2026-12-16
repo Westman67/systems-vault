@@ -40,7 +40,7 @@ cssclasses:
     - **Do not overlook anything in this lecture, since some items matter more than others but all give the base knowledge**
 - Review normal anatomy, histology, and physiology first, then use the pathology map
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Gynecologic Pathology Overview - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Gynecologic Pathology Overview - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Gynecological pathology map by organ, RLS p. 3*
 
@@ -63,11 +63,11 @@ cssclasses:
     - HPV infection causes condyloma acuminatum (genital wart), cervical dysplasia (abnormal epithelial growth), and cervical carcinoma
     - HPV also causes vulvar carcinoma, penile carcinoma, and oropharyngeal (tonsillar) carcinoma
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Uterine Cervix Transformation Zone - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Uterine Cervix Transformation Zone - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Cervical epithelia and the transformation zone, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Squamocolumnar Junction Cervix - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Squamocolumnar Junction Cervix - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · Squamocolumnar junction from a hysterectomy specimen, RLS p. 32, the slide's viewer caption is partly clipped at the source*
 
@@ -86,11 +86,11 @@ cssclasses:
 - In the United States the 2026 American Cancer Society estimate is about 13,490 new invasive cases and about 4,200 deaths
     - The lecturer notes that the trends in this country are flat or falling
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Cervical Cancer Incidence World Map - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Cervical Cancer Incidence World Map - Diagram.webp|560]]
 
 *Lecture Slides Photos, R12 · Cervical cancer incidence and mortality worldwide, RLS p. 6*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Cancer Death Rates in Females Trends - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Cancer Death Rates in Females Trends - Diagram.webp|560]]
 
 *Lecture Slides Photos, R12 · Trends in cancer death rates among US females, 1930 to 2023, RLS p. 7*
 
@@ -112,11 +112,11 @@ cssclasses:
     - HPV 16 and 18 are found in about 70% of invasive cancers worldwide
 - Low-risk types cause benign cervical changes and genital warts, whereas high-risk types cause precancerous changes, cervical cancer, and anal and other cancers
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/HPV Virions - EM.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/HPV Virions - EM.webp|380]]
 
 *Lecture Slides Photos, R12 · HPV virions by electron microscopy, RLS p. 9*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Common HPV Types Oncogenic Risk - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Common HPV Types Oncogenic Risk - Diagram.webp|560]]
 
 *Lecture Slides Photos, R12 · HPV types grouped by oncogenic risk for cervical cancer, RLS p. 10, the full type lists are not required*
 
@@ -133,7 +133,7 @@ cssclasses:
 - Even some high-grade lesions clear the infection
 - **The long interval is good news because it gives time to find and treat the lesion**
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Natural History of HPV Infection - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Natural History of HPV Infection - Diagram.webp|620]]
 
 *Lecture Slides Photos, R12 · Natural history of HPV infection, RLS p. 11*
 
@@ -166,7 +166,7 @@ cssclasses:
     - The numbers 13 mm and 20 mm on the slide give the diameter of the cell spots
 - Conventional smears show overlapping cells and a muddled background, and liquid-based slides show a clean background with well-spread squamous cells
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Conventional and Liquid Based Pap with caption - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Conventional and Liquid Based Pap with caption - Histology.webp|700]]
 
 *Lecture Slides Photos, R12 · Conventional and liquid-based Pap smears, RLS p. 17*
 
@@ -174,11 +174,11 @@ cssclasses:
     - With maturation the nuclei get smaller and the cytoplasm becomes more abundant toward the surface
     - Cells shed from the surface as the drawing shows
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Squamous Epithelium Layers - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Squamous Epithelium Layers - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Layers of the squamous epithelium, RLS p. 18*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Vaginal Squamous Epithelium Layers Illustration - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Vaginal Squamous Epithelium Layers Illustration - Diagram.webp|560]]
 
 *Lecture Slides Photos, R12 · Layers of vaginal stratified squamous epithelium and how cells exfoliate, RLS p. 19*
 
@@ -191,7 +191,7 @@ cssclasses:
 - Parabasal and basal cells are uncommon on a slide unless the scraping was vigorous or the woman is menopausal or postmenopausal with atrophic epithelium
 - A high N/C ratio with darker nuclei is a reason to keep looking to rule out a high-grade lesion
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Pap Smear Cell Types full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Pap Smear Cell Types full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Superficial, intermediate, parabasal, and basal cells on a Pap smear, RLS p. 20*
 
@@ -217,7 +217,7 @@ cssclasses:
 | Severe dysplasia | CIN 3 | **High-grade SIL (HSIL)** |
 | Carcinoma in situ | CIN 3 | **High-grade SIL (HSIL)** |
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/CIN and SIL Terminology Table - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/CIN and SIL Terminology Table - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · CIN and SIL terminology, RLS p. 22*
 
@@ -227,7 +227,7 @@ cssclasses:
     - LSIL regresses in 60%, persists in 30%, and progresses to HSIL in 10%
     - HSIL regresses in 30%, persists in 60%, and progresses to carcinoma in 10% within 10 years
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/SIL Regress Persist Progress Table - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/SIL Regress Persist Progress Table - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Fate of LSIL and HSIL, RLS p. 22*
 
@@ -273,15 +273,15 @@ flowchart TD
     - **The perinuclear halo gives the diagnosis even at low power in cytology**
 - The HPV cytopathic effects are nuclear enlargement, pyknosis (shrunken dark nucleus) or hyperchromasia, anisocytosis (different cell sizes), multinucleation, and perinuclear cytoplasmic vacuolization
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/LSIL Koilocytes - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/LSIL Koilocytes - Histology.webp|380]]
 
 *Lecture Slides Photos, R12 · LSIL with koilocytes, RLS p. 23*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/LSIL Histologic Features - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/LSIL Histologic Features - Histology.webp|380]]
 
 *Lecture Slides Photos, R12 · LSIL histologic features, RLS p. 24, Wright, Kurman, and Ferenczy*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/LSIL Cytologic Features - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/LSIL Cytologic Features - Histology.webp|380]]
 
 *Lecture Slides Photos, R12 · LSIL cytologic features showing the HPV cytopathic effect, RLS p. 24, Wright, Kurman, and Ferenczy*
 
@@ -299,19 +299,19 @@ flowchart TD
 - On the lecturer's cytology panels, normal cells, LSIL koilocytes with multinucleation and halos, and HSIL groups of small cells with a high N/C ratio can be told apart
     - The cases shown as HSIL were read as CIN 2 and CIN 3
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/HSIL - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/HSIL - Histology.webp|380]]
 
 *Lecture Slides Photos, R12 · HSIL histology, RLS p. 25*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/HSIL Cytology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/HSIL Cytology - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · HSIL cytology with increased N/C ratio and irregular nuclear membranes, RLS p. 25*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.webp|700]]
 
 *Lecture Slides Photos, R12 · Spectrum of CIN from normal epithelium to CIN III, RLS p. 26*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/SIL Pap Cytology Panels - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/SIL Pap Cytology Panels - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · Pap smear panels A normal superficial cells, B LSIL koilocytes, C HSIL CIN II, D HSIL CIN III, RLS p. 27*
 
@@ -331,19 +331,19 @@ flowchart TD
     - The example is oriented with a suture at 12 o'clock on the ectocervix and measures 2.4 x 1.7 cm and up to 1.7 cm deep
     - The ectocervical mucosa border is inked blue and the deep margin is inked black
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Invasive SCC Cervix Fungating Mass - Gross.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Invasive SCC Cervix Fungating Mass - Gross.webp|400]]
 
 *Lecture Slides Photos, R12 · Fungating cervical mass, RLS p. 28*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Invasive SCC Cervix - Histology.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Invasive SCC Cervix - Histology.webp|400]]
 
 *Lecture Slides Photos, R12 · Invasive squamous cell carcinoma with keratin pearls, RLS p. 28*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Cervical Cone Biopsy - Gross.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Cervical Cone Biopsy - Gross.webp|380]]
 
 *Lecture Slides Photos, R12 · Cervical cone biopsy specimen with orientation suture, RLS p. 29*
 
-![[Repro/Other/Media/3rd Party/R12/Cervical pathology table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R12/Cervical pathology table - Diagram.webp|700]]
 
 *3rd Party, R12 · First Aid Table · Cervical pathology, adds E6 and E7 gene products, DES exposure, and hydronephrosis from lateral invasion beyond R12*
 
@@ -367,7 +367,7 @@ flowchart TD
     - 90% of genital warts in men and women
 - The lecturer notes that 90% is not 100%, so some chance remains
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/HPV Vaccine Impact full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/HPV Vaccine Impact full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R12 · Predicted impact of the HPV vaccine and the screening reminder, RLS p. 31*
 
@@ -386,15 +386,15 @@ flowchart TD
     - Endometrioid means similar to the glands of the endometrium
     - It shows the same changes as AIS, now invading the stroma
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Adenocarcinoma In Situ Cervix - Histology.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Adenocarcinoma In Situ Cervix - Histology.webp|400]]
 
 *Lecture Slides Photos, R12 · Adenocarcinoma in situ of the cervix, RLS p. 33*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Adenocarcinoma In Situ Cervix - Histology (2).png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Adenocarcinoma In Situ Cervix - Histology (2).webp|400]]
 
 *Lecture Slides Photos, R12 · Adenocarcinoma in situ of the cervix with arrow, RLS p. 33*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Cervical Adenocarcinoma - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Cervical Adenocarcinoma - Histology.webp|460]]
 
 *Lecture Slides Photos, R12 · Invasive cervical adenocarcinoma of the usual type, RLS p. 34*
 
@@ -409,7 +409,7 @@ flowchart TD
     - Pathologic states are distortion by benign tumors, neoplasia, or adenomyosis
 - The uterus lies between the urinary bladder in front and the rectosigmoid colon behind
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Uterine Size Changes full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Uterine Size Changes full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R12 · Uterine size changes in normal and pathologic states, RLS p. 36*
 
@@ -420,7 +420,7 @@ flowchart TD
     - The luteal phase stays constant at 14 days
 - The lecturer's mentor called the endometrium the smartest tissue in the body, because a pathologist can tell proliferative from secretory endometrium and sometimes the day of the cycle
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Menstrual Cycle full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Menstrual Cycle full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Menstrual cycle hormones, ovary, and endometrium, RLS p. 37*
 
@@ -430,7 +430,7 @@ flowchart TD
     - Late secretory endometrium shows secretory exhaustion and predecidual changes (stromal changes that prepare for pregnancy)
     - Menstrual endometrium shows stromal breakdown
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Menstrual Cycle Endometrium Phases - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Menstrual Cycle Endometrium Phases - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · Histology of the menstrual cycle, A proliferative with mitoses, B early secretory with subnuclear vacuoles, C late secretory with exhaustion and predecidual change, D menstrual with stromal breakdown, RLS p. 39*
 
@@ -443,11 +443,11 @@ flowchart TD
     - Are the glands round and dilated with luminal secretions
     - Do the glands have a sawtooth appearance
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Proliferative Endometrium Low Power - Histology.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Proliferative Endometrium Low Power - Histology.webp|400]]
 
 *Lecture Slides Photos, R12 · Proliferative endometrium at low power, RLS p. 40*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Secretory Endometrium Gland - Histology.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Secretory Endometrium Gland - Histology.webp|400]]
 
 *Lecture Slides Photos, R12 · Secretory endometrial gland, RLS p. 40*
 
@@ -464,7 +464,7 @@ flowchart TD
 - **Anovulatory cycles appear as a cause in almost every age group, and anatomic lesions are also a major cause**
 - Abnormal uterine bleeding is taught in more depth by clinicians in later sessions
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Abnormal Uterine Bleeding Causes by Age Table - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Abnormal Uterine Bleeding Causes by Age Table - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Causes of abnormal uterine bleeding by age group, RLS p. 41*
 
@@ -488,7 +488,7 @@ flowchart TD
 | Genetics | Low levels of somatic mutations in scattered glands | Similar to cancer with PAX2 inactivation and mutations in PTEN, KRAS, and CTNNB1 (beta-catenin) |
 | **Cancer risk** | **1–3%** | **25–50%** |
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Endometrial Hyperplasia Classification Table - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Endometrial Hyperplasia Classification Table - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Recent classification of endometrial hyperplasia, RLS p. 43*
 
@@ -499,11 +499,11 @@ flowchart TD
     - Eosinophilic macronucleoli (large pink nucleoli) are absent
 - Atypical hyperplasia shows severely crowded glands with nuclear stratification, loss of polarity, vesicular chromatin, and nucleoli
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Hyperplasia Without Atypia with caption - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Hyperplasia Without Atypia with caption - Histology.webp|460]]
 
 *Lecture Slides Photos, R12 · Endometrial hyperplasia without atypia, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Atypical Hyperplasia - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Atypical Hyperplasia - Histology.webp|460]]
 
 *Lecture Slides Photos, R12 · Atypical endometrial hyperplasia, RLS p. 45*
 
@@ -537,11 +537,11 @@ flowchart TD
     - PCOS
     - Hormone-producing tumors, such as the ovarian granulosa cell tumor taught later
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Endometrioid Carcinoma Pathogenesis - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Endometrioid Carcinoma Pathogenesis - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Stepwise development of endometrioid carcinoma, RLS p. 49*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Endometrial Carcinoma Pathogenesis - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Endometrial Carcinoma Pathogenesis - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Development of serous endometrial carcinoma, RLS p. 49*
 
@@ -580,7 +580,7 @@ flowchart TD
     - Grade 3 is poorly differentiated with predominantly solid growth
 - The Lecture Slides annotation adds that comparing grades 1 to 3 shows progressive loss of glandular differentiation as solid growth increases
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Endometrioid Adenocarcinoma Gross and Grades - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Endometrioid Adenocarcinoma Gross and Grades - Histology.webp|700]]
 
 *Lecture Slides Photos, R12 · Type I carcinoma, A fungating mass, B grade 1, C grade 2, D grade 3, RLS p. 50*
 
@@ -605,7 +605,7 @@ flowchart TD
     - **Serous carcinoma is the most common type 2 subtype and overlaps morphologically and biologically with ovarian serous carcinoma**
     - Clear cell carcinoma is a less common subtype
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Endometrial Serous Carcinoma and p53 IHC - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Endometrial Serous Carcinoma and p53 IHC - Histology.webp|700]]
 
 *Lecture Slides Photos, R12 · Type II carcinoma, A endometrial intraepithelial carcinoma, B p53, C serous carcinoma, D p53 accumulation, RLS p. 52*
 
@@ -615,11 +615,11 @@ flowchart TD
     - Most are carcinomas with sarcomatous differentiation
     - In a lymph node metastasis only the epithelial component is typically seen
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Carcinosarcoma MMMT - Histology.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Carcinosarcoma MMMT - Histology.webp|620]]
 
 *Lecture Slides Photos, R12 · MMMT, A malignant epithelial and stromal components, B lymph node metastasis with epithelium only, RLS p. 53*
 
-![[Repro/Other/Media/3rd Party/R12/Uterine conditions table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R12/Uterine conditions table - Diagram.webp|700]]
 
 *3rd Party, R12 · First Aid Table · Uterine conditions, adds exam findings and risk details beyond R12 and calls leiomyoma the most common gynecologic tumor*
 
@@ -639,7 +639,7 @@ flowchart TD
     - Microscopy shows well-differentiated regular spindle cells with hyalinization
     - A smooth muscle actin stain confirms smooth muscle
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyoma Gross and Histology - Gross.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyoma Gross and Histology - Gross.webp|620]]
 
 *Lecture Slides Photos, R12 · Leiomyomas, A multiple tumors and B regular spindle cells, RLS p. 55*
 
@@ -651,11 +651,11 @@ flowchart TD
 - Grossly a large hemorrhagic friable mass distends the lower uterus beside leiomyomas
     - **Microscopy shows irregular hyperchromatic nuclei and numerous mitoses, and mitotic count is part of the diagnostic criteria**
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyosarcoma - Gross.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyosarcoma - Gross.webp|300]]
 
 *Lecture Slides Photos, R12 · Leiomyosarcoma, A hemorrhagic mass, RLS p. 57*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyosarcoma - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Leiomyosarcoma - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Leiomyosarcoma, B nuclei with mitoses at the arrows, RLS p. 57*
 
@@ -679,19 +679,19 @@ flowchart TD
 - A diagnosis needs two of three criteria, gland, stroma, and recent hemorrhage
     - A CD10 stain highlights stroma when it is scant
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Adenomyosis - Gross.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Adenomyosis - Gross.webp|400]]
 
 *Lecture Slides Photos, R12 · Adenomyosis gross, RLS p. 58*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Adenomyosis - Histology.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Adenomyosis - Histology.webp|400]]
 
 *Lecture Slides Photos, R12 · Adenomyosis histology, RLS p. 58*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Endometriosis - Histology.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Endometriosis - Histology.webp|440]]
 
 *Lecture Slides Photos, R12 · Endometriosis with an endometrial-type gland surrounded by stroma and recent hemorrhage, RLS p. 59*
 
-![[Repro/Other/Media/3rd Party/R12/Endometrioma chocolate cyst - Gross.png|440]]
+![[Repro/Other/Media/3rd Party/R12/Endometrioma chocolate cyst - Gross.webp|440]]
 
 *3rd Party, R12 · Boards and Beyond Gross · Endometrioma chocolate cyst*
 
@@ -710,19 +710,19 @@ flowchart TD
     - FSH and LH govern the whole process
     - After ovulation the antrum fills with fibrin and debris and contracts into the corpus luteum
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Follicle Structures - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Follicle Structures - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · Ovarian follicle structures, RLS p. 60*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Normal Ovary - Gross.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Normal Ovary - Gross.webp|360]]
 
 *Lecture Slides Photos, R12 · Reproductive-age ovary with mild surface convolutions, RLS p. 63*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Stroma with Primary Follicle - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Stroma with Primary Follicle - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Ovarian stroma with a primary follicle at the arrow, RLS p. 63*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Follicle Development - Histology.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Follicle Development - Histology.webp|440]]
 
 *Lecture Slides Photos, R12 · Follicle development, A primordial and primary, B secondary, C early antral, D luteinized cells, RLS p. 64*
 
@@ -733,7 +733,7 @@ flowchart TD
     - A rupture causes intraperitoneal bleeding and peritoneal symptoms, called acute abdomen
 - The corpus luteum is yellow and the corpora albicantia are white
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Follicular Cysts - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Follicular Cysts - Gross.webp|420]]
 
 *Lecture Slides Photos, R12 · Follicular cysts in the ovarian cortex with a yellow corpus luteum and white corpora albicantia, RLS p. 65*
 
@@ -760,7 +760,7 @@ flowchart TD
 - **80% are diagnosed at stage III or IV with dismal survival, whereas diagnosis at stage I gives 92% survival**
 - There is no valid early detection system and no screening for sporadic ovarian cancer, because screening is not cost-effective and is often misleading
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Tumor Classification by Origin full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Tumor Classification by Origin full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Classification of primary ovarian tumors by origin, RLS p. 66*
 
@@ -790,7 +790,7 @@ flowchart LR
 
 *Course study map of ovarian tumors by cell of origin*
 
-![[Repro/Other/Media/3rd Party/R12/Ovarian tumors table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R12/Ovarian tumors table - Diagram.webp|700]]
 
 *3rd Party, R12 · First Aid Table · Ovarian tumors, adds CA 125 follow-up, risk factors such as BRCA and Lynch syndrome, and age and presentation details beyond R12*
 
@@ -810,7 +810,7 @@ flowchart LR
     - Progression is rapid and they are highly aggressive
 - The Lecture Slides annotation records that the lecturer particularly emphasizes the fallopian tube origin of many type 2 tumors through STIC
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Epithelial Tumor Pathogenesis - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Epithelial Tumor Pathogenesis - Diagram.webp|460]]
 
 *Lecture Slides Photos, R12 · Type I and type II pathogenesis of ovarian epithelial tumors, RLS p. 68*
 
@@ -857,15 +857,15 @@ flowchart TD
 - Papillary serous cystadenoma is a multiloculated cyst with stromal papillae lined by columnar epithelium
 - Papillary serous cystadenocarcinoma is a cystic mass with yellow tan cauliflower-like growth and invasion of the underlying stroma, with malignant epithelium
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Cystadenoma - Gross.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Cystadenoma - Gross.webp|360]]
 
 *Lecture Slides Photos, R12 · Serous cystadenoma gross, RLS p. 70*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Cystadenoma - Histology.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Cystadenoma - Histology.webp|300]]
 
 *Lecture Slides Photos, R12 · Serous cystadenoma histology, RLS p. 70*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Serous Papillary Tumors full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Serous Papillary Tumors full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Papillary serous cystadenoma at left and papillary serous cystadenocarcinoma at right, RLS p. 71, the slide titles are overlapped by the images at the source*
 
@@ -876,20 +876,20 @@ flowchart TD
     - Some are associated with breast carcinoma and BRCA mutations
     - Histology shows papillary structures and psammoma bodies (round calcified bodies)
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Serous Carcinoma - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Serous Carcinoma - Gross.webp|420]]
 
 *Lecture Slides Photos, R12 · Bilateral ovarian serous carcinoma distending both ovaries, RLS p. 72*
 - Spread into the abdomen can seed the omentum, the abdominal adipose tissue, which produces omental caking
     - Grossly the omentum is replaced by irregular whitish-yellow masses of tumor
     - Normal omentum is simple adipose tissue
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Omental Caking full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Omental Caking full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Omental caking gross and microscopy beside normal omentum, RLS p. 73*
 - High-grade serous carcinoma shows pleomorphic dark cells with prominent nucleoli that grow in solid nests with slit-like spaces
     - **Pavement-like cracks in the tissue tell you it is high-grade serous carcinoma even before high power**
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/High Grade Serous Carcinoma - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/High Grade Serous Carcinoma - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · High-grade serous carcinoma invading stroma with slit-like spaces at the arrow, RLS p. 74*
 - Low grade and high grade differ by architecture and by nuclei
@@ -898,7 +898,7 @@ flowchart TD
     - Low-grade nuclei are mostly uniform round or oval with evenly distributed chromatin and perhaps nucleoli
     - High-grade nuclei vary in size and shape with irregular chromatin and macronucleoli
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Carcinoma Low vs High Grade with caption - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Serous Carcinoma Low vs High Grade with caption - Histology.webp|700]]
 
 *Lecture Slides Photos, R12 · Low-grade and high-grade ovarian serous carcinoma, RLS p. 75*
 
@@ -914,13 +914,13 @@ flowchart TD
     - The fluid is sticky, gelatinous, and rich in glycoprotein, which is why they are called mucinous
     - They are potentially the largest ovarian tumors
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Giant Mucinous Ovarian Tumor - Clinical Photo.png|400]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Giant Mucinous Ovarian Tumor - Clinical Photo.webp|400]]
 
 *Lecture Slides Photos, R12 · A giant mucinous ovarian tumor, RLS p. 76*
 - Mucinous cystadenoma has benign mucinous epithelium, whereas mucinous cystadenocarcinoma has complex architecture, nuclear atypia, and stromal invasion
     - The cells have abundant gland-like or papillary growth resembling intestinal adenomas or endocervical epithelium
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Mucinous Cystadenoma Patient with caption - Clinical Photo.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Mucinous Cystadenoma Patient with caption - Clinical Photo.webp|700]]
 
 *Lecture Slides Photos, R12 · Mucinous cystadenoma beside mucinous cystadenocarcinoma, RLS p. 77, courtesy of Dr. Liane Deligdisch, Mount Sinai Hospital, NY*
 - Mucinous cystadenocarcinoma is an uncommon primary tumor and is usually metastatic from an appendiceal tumor
@@ -931,7 +931,7 @@ flowchart TD
     - A positive CK20 points to a gastrointestinal origin
     - **The stain pattern is not for memorization**
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/CK7 and CK20 Expression Profiles full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/CK7 and CK20 Expression Profiles full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R12 · CK7 and CK20 profile used for malignant mucinous cystadenocarcinoma, RLS p. 79*
 
@@ -954,19 +954,19 @@ flowchart TD
     - Immunostains are cytokeratin positive, EMA positive, and mostly CK7 positive and CK20 negative
 - **Two ovarian carcinomas are associated with endometriosis, clear cell carcinoma and endometrioid carcinoma, and this might come up in a question**
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Endometrioid Adenocarcinoma - Gross.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Endometrioid Adenocarcinoma - Gross.webp|380]]
 
 *Lecture Slides Photos, R12 · Ovarian endometrioid adenocarcinoma gross, RLS p. 80*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Endometrioid Adenocarcinoma - Histology (2).png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Endometrioid Adenocarcinoma - Histology (2).webp|380]]
 
 *Lecture Slides Photos, R12 · Ovarian endometrioid adenocarcinoma with glandular spaces at the arrows, RLS p. 82*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Clear Cell Carcinoma Solid Mural Nodule - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Clear Cell Carcinoma Solid Mural Nodule - Gross.webp|420]]
 
 *Lecture Slides Photos, R12 · Clear cell carcinoma with a solid mural nodule arising in an endometriotic cyst, RLS p. 83*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Clear Cell Carcinoma Hobnail Cells - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Clear Cell Carcinoma Hobnail Cells - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Clear cell carcinoma hobnail cells, RLS p. 84*
 
@@ -983,7 +983,7 @@ flowchart TD
 - The testicular counterparts are seminoma, embryonal carcinoma, yolk sac tumor, choriocarcinoma, and teratoma
 - **Germ cell tumors are unique because they involve both genders, are associated with gonadal development anomalies, and are completely responsive to chemotherapy**
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Germ Cell Tumor Classification - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Germ Cell Tumor Classification - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Classification of ovarian germ cell tumors, RLS p. 85*
 
@@ -1024,15 +1024,15 @@ flowchart TD
     - In the testis about 4% of teratomas are pure and most teratomatous elements are part of mixed germ cell tumors
     - Prepubertal teratomas are benign, whereas their morphologic counterparts in the postpubertal testis are malignant
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Testicular GCT Histogenesis full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Testicular GCT Histogenesis full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R12 · Testicular germ cell tumor histogenesis, RLS p. 86, covered in detail in the testicular lecture*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Pediatric Germ Cell Tumors and Teratomas - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Pediatric Germ Cell Tumors and Teratomas - Diagram.webp|620]]
 
 *Lecture Slides Photos, R12 · Pediatric germ cell tumors and teratomas in ovary versus testis, RLS p. 87*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Germ Cell Tumor Embryonic Differentiation - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Germ Cell Tumor Embryonic Differentiation - Diagram.webp|420]]
 
 *Lecture Slides Photos, R12 · Germ cell tumors attempt to differentiate toward structures of the normal human embryo, RLS p. 88*
 
@@ -1050,11 +1050,11 @@ flowchart TD
     - **Dysgerminomas are pure or associated with other germ cell elements**
 - Learning its microscopy gives the microscopy of the testicular seminoma
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Dysgerminoma - Gross.png|340]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Dysgerminoma - Gross.webp|340]]
 
 *Lecture Slides Photos, R12 · Dysgerminoma gross, RLS p. 90*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Dysgerminoma - Histology.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Dysgerminoma - Histology.webp|300]]
 
 *Lecture Slides Photos, R12 · Dysgerminoma histology, RLS p. 90*
 
@@ -1071,27 +1071,27 @@ flowchart TD
     - Microscopy can show thyroid follicles, cartilage, and skin with keratinized squamous epithelium and adnexal structures
 - The Lecture Slides annotation notes that these mature tissues show the diverse differentiation possible within one teratoma
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Teratoma - Gross.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Teratoma - Gross.webp|380]]
 
 *Lecture Slides Photos, R12 · Mature teratoma with hair, RLS p. 91*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Teratoma - Gross (2).png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Teratoma - Gross (2).webp|380]]
 
 *Lecture Slides Photos, R12 · Mature teratoma with teeth, RLS p. 91*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Cystic Teratoma - Gross.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Cystic Teratoma - Gross.webp|380]]
 
 *Lecture Slides Photos, R12 · Mature cystic teratoma gross, RLS p. 92*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Cystic Teratoma - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Cystic Teratoma - Histology.webp|380]]
 
 *Lecture Slides Photos, R12 · Mature cystic teratoma with cartilage and thyroid follicles, RLS p. 92*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Cystic Teratoma Gross and Histology - Gross.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Mature Cystic Teratoma Gross and Histology - Gross.webp|560]]
 
 *Lecture Slides Photos, R12 · Mature cystic teratoma, A cut surface and B skin with adnexal structures, RLS p. 92*
 
-![[Repro/Other/Media/3rd Party/R12/Dermoid cyst mature cystic teratoma - Ultrasound.png|440]]
+![[Repro/Other/Media/3rd Party/R12/Dermoid cyst mature cystic teratoma - Ultrasound.webp|440]]
 
 *3rd Party, R12 · Boards and Beyond Ultrasound · Dermoid cyst, adds an imaging view that R12 does not teach*
 
@@ -1104,7 +1104,7 @@ flowchart TD
     - Stage I tumors have an excellent prognosis and treatment is prophylactic chemotherapy
     - Most recurrences are within 2 years, and absence of disease beyond that gives an excellent chance of cure
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Immature Teratoma Neuroepithelium - Histology.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Immature Teratoma Neuroepithelium - Histology.webp|300]]
 
 *Lecture Slides Photos, R12 · Immature teratoma with primitive neuroepithelium, RLS p. 93*
 - Monodermal teratomas contain only one element
@@ -1112,7 +1112,7 @@ flowchart TD
     - Only carcinoid (neuroendocrine) elements form a unilateral mass that can cause carcinoid syndrome
     - A combination is strumal carcinoid, with thyroid tissue and carcinoid
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Struma Ovarii with caption - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Struma Ovarii with caption - Histology.webp|700]]
 
 *Lecture Slides Photos, R12 · Monodermal teratomas, struma ovarii and carcinoid, RLS p. 94*
 - A table of germ layers helps with teratoma contents
@@ -1120,7 +1120,7 @@ flowchart TD
     - Mesoderm gives supporting tissues, vascular system, urogenital system (not bladder), spleen, and adrenal cortex
     - Endoderm gives the epithelial lining of the GI and respiratory tracts, bladder, and tympanic cavity, and the parenchyma of thyroid, parathyroid, liver, and pancreas
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Embryonic Germ Layer Derivatives - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Embryonic Germ Layer Derivatives - Diagram.webp|620]]
 
 *Lecture Slides Photos, R12 · Derivatives of ectoderm, mesoderm, and endoderm, RLS p. 95*
 
@@ -1139,23 +1139,23 @@ flowchart TD
     - **Two features must be known, Schiller-Duval bodies (papillations with a central blood vessel) and hyaline PAS-positive bodies that contain AFP**
     - Immunostains are alpha-fetoprotein, glypican 3, SALL4, and cytokeratin positive
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Embryonal Carcinoma - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Embryonal Carcinoma - Gross.webp|420]]
 
 *Lecture Slides Photos, R12 · Embryonal carcinoma gross, RLS p. 96*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Embryonal Carcinoma - Histology.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Embryonal Carcinoma - Histology.webp|360]]
 
 *Lecture Slides Photos, R12 · Embryonal carcinoma histology, RLS p. 96*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Yolk Sac Tumor - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Yolk Sac Tumor - Histology.webp|380]]
 
 *Lecture Slides Photos, R12 · Yolk sac tumor patterns, RLS p. 97*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Yolk Sac Tumor Schiller-Duval Body - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Yolk Sac Tumor Schiller-Duval Body - Histology.webp|380]]
 
 *Lecture Slides Photos, R12 · Yolk sac tumor with a Schiller-Duval body, RLS p. 97*
 
-![[Repro/Other/Media/3rd Party/R12/Ovarian tumors continued table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R12/Ovarian tumors continued table - Diagram.webp|700]]
 
 *3rd Party, R12 · First Aid Table · Ovarian tumors continued, adds tumor markers such as hCG, LDH, and inhibin and age and presentation details beyond R12, and calls Sertoli-Leydig tumors benign where R12 stresses androgen secretion*
 
@@ -1178,15 +1178,15 @@ flowchart TD
     - Inhibin staining is positive
 - Fibrothecoma combines the two
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Fibroma - Gross (2).png|320]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Fibroma - Gross (2).webp|320]]
 
 *Lecture Slides Photos, R12 · Fibroma, a well-circumscribed tumor with a homogeneous white cut section, RLS p. 101*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Fibroma with caption - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Fibroma with caption - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Fibroma with short fascicles of bland spindle cells in a storiform arrangement, RLS p. 101*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Thecoma with caption - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Thecoma with caption - Histology.webp|700]]
 
 *Lecture Slides Photos, R12 · Thecoma, a glistening tan-yellow tumor of spindle to plump cells with pale vacuolated cytoplasm, RLS p. 102*
 
@@ -1199,15 +1199,15 @@ flowchart TD
 - **Estrogen from the tumor causes precocious sexual development in young girls, and in adults endometrial hyperplasia, cystic breast disease, and endometrial carcinoma in about 10%**
 - **Inhibin is elevated in tissue and serum, which helps in identifying and monitoring the tumor**
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor - Gross.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor - Gross.webp|360]]
 
 *Lecture Slides Photos, R12 · Granulosa cell tumor gross, RLS p. 103*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.webp|360]]
 
 *Lecture Slides Photos, R12 · Granulosa cell tumor with Call-Exner bodies, RLS p. 103*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor and Inhibin IHC with caption - Histology.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor and Inhibin IHC with caption - Histology.webp|620]]
 
 *Lecture Slides Photos, R12 · Granulosa cell tumor, A sheets with follicle-like structures and B strong inhibin staining, RLS p. 104*
 
@@ -1216,22 +1216,22 @@ flowchart TD
     - Sertoli-Leydig cell tumors are rare, average age 25, and androgenic, solid and cystic and yellow with necrosis and hemorrhage
     - Their tubules are lined by Sertoli-like cells and separated by Leydig-like cells that may hold Reinke crystalloids (rod-shaped crystals), which help the diagnosis but are not always seen
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Sertoli-Leydig Cell Tumor - Histology (2).png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Sertoli-Leydig Cell Tumor - Histology (2).webp|440]]
 
 *Lecture Slides Photos, R12 · Well-differentiated Sertoli-Leydig cell tumor with Sertoli tubules and Leydig cell clusters, RLS p. 106*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Reinke Crystalloids with caption - Histology.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Reinke Crystalloids with caption - Histology.webp|440]]
 
 *Lecture Slides Photos, R12 · Reinke crystalloids in Leydig cells, RLS p. 106*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Virilization Sertoli-Leydig Cell Tumor - Clinical Photo.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Virilization Sertoli-Leydig Cell Tumor - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, R12 · Virilization from a Sertoli-Leydig cell tumor, RLS p. 106, the patient's eyes are masked on the slide*
 
 - A marker table compares germ cell tumors, and a second table separates ovarian tumors with a tubular or trabecular pattern
     - **The lecturer says these immunostain panels are not for memorization and shows them only to show how markers help diagnosis**
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Tumor Marker Tables full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Tumor Marker Tables full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R12 · Marker tables for ovarian germ cell tumors and tubular or trabecular tumors, RLS p. 107, not required*
 
@@ -1254,27 +1254,27 @@ flowchart TD
 - A last slide lists markers used in the gynecologic tract, such as PAX8, p16, and WT1, and panels used for diagnosis
     - This is shown for curious students and is not required
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Metastatic Ovarian Cancer Intraoperative - Gross.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Metastatic Ovarian Cancer Intraoperative - Gross.webp|380]]
 
 *Lecture Slides Photos, R12 · Metastatic ovarian cancer at surgery, RLS p. 108*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Signet Ring Cells - Histology.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Signet Ring Cells - Histology.webp|380]]
 
 *Lecture Slides Photos, R12 · Signet ring cells, RLS p. 108*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Krukenberg Tumor - Gross.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Krukenberg Tumor - Gross.webp|360]]
 
 *Lecture Slides Photos, R12 · Krukenberg tumor gross, RLS p. 109*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Krukenberg Tumor Signet Ring Cells - Histology.png|360]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Krukenberg Tumor Signet Ring Cells - Histology.webp|360]]
 
 *Lecture Slides Photos, R12 · Krukenberg tumor signet ring cells, RLS p. 109*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Bilateral Krukenberg Tumors - Gross.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Bilateral Krukenberg Tumors - Gross.webp|460]]
 
 *Lecture Slides Photos, R12 · Bilateral Krukenberg tumors replacing both ovaries, RLS p. 110*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Metastasis from Breast Cancer - Histology (2).png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Ovarian Metastasis from Breast Cancer - Histology (2).webp|460]]
 
 *Lecture Slides Photos, R12 · Ovarian metastasis from breast cancer, RLS p. 111, the WebPathology credit and its comment text appear on the slide and go beyond the lecture*
 

@@ -34,7 +34,7 @@ Related, but distinct: an ectopic *pacemaker* firing a stray beat, versus a subs
 > because it propagates through slow ventricular muscle rather than the fast His-Purkinje system — and
 > produces a **wider-than-normal QRS**. See [[Conduction Velocity]].
 
-![[ekg-escape-beats.png]]
+![[ekg-escape-beats.webp]]
 *Escape beats — atrial, junctional and ventricular escape when a higher pacemaker fails.*
 
 ## Appears in

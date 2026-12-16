@@ -86,7 +86,7 @@ cssclasses:
     - The tape should be snug but should not compress the skin, and it should be parallel to the floor
     - **The reading is taken at the end of a normal expiration**
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Waist Circumference Measurement - Diagram.png|420]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Waist Circumference Measurement - Diagram.webp|420]]
 
 *Lecture Slides Photos, E21 · Measuring-tape position for waist (abdominal) circumference in adults, RLS p. 13*
 
@@ -104,7 +104,7 @@ cssclasses:
 - **BMI-based definition of obesity separates no obesity, meaning no excess fat mass as in athletes, from obesity, meaning excess fat mass**
     - Obesity splits into people with no ongoing illness and people with ongoing illness
 
-![[Endo/Other/Media/E21 - Obesity Medicine/BMI-Based Definition of Obesity - Diagram.png|520]]
+![[Endo/Other/Media/E21 - Obesity Medicine/BMI-Based Definition of Obesity - Diagram.webp|520]]
 
 *Lecture Slides Photos, E21 · BMI-based definition of obesity, RLS p. 15*
 
@@ -113,7 +113,7 @@ cssclasses:
     - **Clinical obesity has alterations of organ function that lead to end-organ damage, and the manifestations are signs and symptoms, limitations of daily activities, and complications**
     - Detection and diagnosis use anthropometrics, medical history, review of organ systems, and further diagnostic assessment as needed
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.png|620]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, E21 · Preclinical versus clinical obesity, RLS p. 16*
 
@@ -134,7 +134,7 @@ cssclasses:
 - **The two slide photos show wide hyperpigmented striae (stretch marks) in hypercortisolemia and acanthosis nigricans (dark velvety skin thickening) of the neck in insulin resistance**
     - The slide credits the striae photo to a case report of classic Cushing syndrome in a patient with adrenocortical carcinoma
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Abdominal Striae in Hypercortisolemia - Clinical Photo.png|300]] ![[Endo/Other/Media/E21 - Obesity Medicine/Acanthosis Nigricans of the Neck - Clinical Photo.png|380]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Abdominal Striae in Hypercortisolemia - Clinical Photo.webp|300]] ![[Endo/Other/Media/E21 - Obesity Medicine/Acanthosis Nigricans of the Neck - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, E21 · Abdominal striae in hypercortisolemia and acanthosis nigricans of the neck, RLS p. 17*
 
@@ -175,7 +175,7 @@ cssclasses:
     - The urinary system shows recurrent or chronic urinary incontinence, the musculoskeletal system shows chronic severe knee or hip pain with joint stiffness and reduced range of motion, and the lymphatic system shows lower limb lymphoedema
     - There are substantial age-adjusted limitations of daily activities
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Obesity Complications by Organ System - Diagram.png|620]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Obesity Complications by Organ System - Diagram.webp|620]]
 
 *Lecture Slides Photos, E21 · Complications of clinical obesity by organ system, RLS p. 25*
 
@@ -219,7 +219,7 @@ cssclasses:
     - Read approximately at 1 year after treatment, the combined group still holds about 10 kg of loss, the behavior group about 7 kg, and the VLCD group about 5 kg
     - Read from the graph, all three groups regain weight over the 5 years after treatment, and each is slightly above its starting weight by year 5
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Long-Term Weight Loss Non-Pharmacologic Treatment Graph - Diagram.png|520]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Long-Term Weight Loss Non-Pharmacologic Treatment Graph - Diagram.webp|520]]
 
 *Lecture Slides Photos, E21 · Weight change over 5 years after VLCD, BMOD, and combined treatment, RLS p. 31*
 
@@ -229,7 +229,7 @@ cssclasses:
     - In the paraventricular nucleus (PVN) TRH (thyrotropin-releasing hormone) and the MC4R signal both fall, and in the lateral hypothalamic area (LHA) MCH (melanin-concentrating hormone) rises
     - **The result is decreased energy expenditure and increased food intake, which restore fat cell mass**
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.png|560]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.webp|560]]
 
 *Lecture Slides Photos, E21 · Neurohormonal changes associated with diet-induced weight loss, RLS p. 32*
 
@@ -274,7 +274,7 @@ cssclasses:
     - GI events such as flatulence and anal leakage are related to increased fecal fat excretion
     - **Reductions in fat-soluble vitamin levels and absorption of some medications have been shown, and vitamin supplementation is recommended**
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Orlistat Pancreatic Lipase Inhibition - Diagram.png|520]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Orlistat Pancreatic Lipase Inhibition - Diagram.webp|520]]
 
 *Lecture Slides Photos, E21 · Orlistat blocking lipase so triglycerides are not broken into monoglycerides and fatty acids, RLS p. 37*
 
@@ -287,7 +287,7 @@ cssclasses:
     - The slide diagram shows an NPY/AgRP neuron and a POMC neuron with their receptors, including the μ opioid receptor on the POMC neuron
     - In the diagram the NPY/AgRP neuron carries leptin, Y2, MC3, and ghrelin (GHSR) receptors and releases NPY, GABA, and AgRP onto the POMC neuron, which also carries leptin, Y, MC3, and μ opioid receptors
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Naltrexone Bupropion Action on POMC Neurons - Diagram.png|420]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Naltrexone Bupropion Action on POMC Neurons - Diagram.webp|420]]
 
 *Lecture Slides Photos, E21 · NPY/AgRP and POMC neurons with receptors, RLS p. 38*
 
@@ -330,7 +330,7 @@ cssclasses:
     - The chart shows the three tirzepatide bars in increasing shades and a grey bar at the right of each group, and the slide does not print a legend
     - Values left to right are 85.1, 88.9, 90.9, and 34.5% for at least 5% loss, 68.5, 78.1, 83.5, and 18.8% for at least 10%, 48.0, 66.6, 70.6, and 8.8% for at least 15%, 30.0, 50.1, 56.7, and 3.1% for at least 20%, and 15.3, 32.3, 36.2, and 1.5% for at least 25%
 
-![[Endo/Other/Media/E21 - Obesity Medicine/SURMOUNT-1 Weight Reduction Targets Chart - Diagram.png|420]]
+![[Endo/Other/Media/E21 - Obesity Medicine/SURMOUNT-1 Weight Reduction Targets Chart - Diagram.webp|420]]
 
 *Lecture Slides Photos, E21 · SURMOUNT-1, participants who met weight-reduction targets, RLS p. 45*
 
@@ -339,7 +339,7 @@ cssclasses:
     - Diarrhea was 18.7, 21.2, and 23.0% versus 7.3%
     - Constipation was 16.8, 17.1, and 11.7% versus 5.8%
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Tirzepatide Adverse Events Chart - Diagram.png|420]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Tirzepatide Adverse Events Chart - Diagram.webp|420]]
 
 *Lecture Slides Photos, E21 · Adverse events in at least 5% of participants, RLS p. 46*
 
@@ -367,7 +367,7 @@ cssclasses:
 | **Orlistat** | 3.0% |
 | **Placebo** | 1.5% |
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.png|560]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.webp|560]]
 
 *Lecture Slides Photos, E21 · Expected weight loss with obesity treatments, RLS p. 48*
 

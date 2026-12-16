@@ -34,7 +34,7 @@ Relaxation signals interfere with exactly this step: cyclic-nucleotide-dependent
 phosphorylates MLCK **on a different site**, inhibiting the binding of Ca²⁺–calmodulin to it. See
 [[Calcium Sensitization]].
 
-![[vsm-mlck-mlcp-contraction.png]]
+![[vsm-mlck-mlcp-contraction.webp]]
 *Ca²⁺–calmodulin activates MLCK, the switch for smooth-muscle contraction.*
 
 ## Appears in

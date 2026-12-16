@@ -9,10 +9,10 @@ source: Pulmonary/Study Material/Topics/Diagnostics.md
 
 # Pulmonary Diagnostics — Completed
 
-Diagnostic-question-organized review from the running [[Diagnostics|Diagnostics Topic]].
+Diagnostic-question-organized review from the running [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics Topic]].
 
 > [!important] Lecturer guidance remains separate
-> Use [[Diagnostics#Emphasized Exam Content|Emphasized Exam Content]] · [[Diagnostics#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Study Material/Topics/Diagnostics#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary/Study Material/Topics/Diagnostics#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Start with history and bedside localization
 
@@ -96,13 +96,13 @@ Confirm restriction with TLC, then use DLCO and extrapulmonary context. HRCT dis
 
 Pretest probability plus D-dimer precedes CTPA in appropriate acute PE evaluation; use V/Q when contrast is unsuitable and as the sensitive CTEPH screen. Echo estimates PH probability and RV consequence, but RHC confirms mPAP, PAWP, output, PVR, and shunt. [[How hemodynamics distinguish PH PAH and pre-capillary from post-capillary disease|Do not label all PH as PAH]].
 
-![[11 - Pulmonary Embolism and Hypertension Diagnostic Flow.png]]
+![[11 - Pulmonary Embolism and Hypertension Diagnostic Flow.webp]]
 
 ## Pneumonia, pleural complications, and organism confirmation
 
 A compatible syndrome plus a new infiltrate establishes pneumonia even without fever or positive culture. Describe consolidation, interstitial/nodular pattern, cavitation, pleural fluid, and volume change before inferring cause. Use [[How acquisition setting and host factors narrow bacterial pneumonia|setting and host]], Gram stain/culture, antigen/PCR, and local susceptibility data. Ultrasound identifies dynamic air bronchograms and pleural loculations; [[How parapneumonic fluid determines whether drainage is required|pleural pH/glucose/LDH and loculation determine source control]].
 
-![[29 - Suspected Pneumonia Diagnostic and Disposition Flow.png]]
+![[29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp]]
 
 ## Airway, developmental, spirometry, and clinicopathologic diagnosis
 

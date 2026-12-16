@@ -169,7 +169,7 @@ flowchart LR
 
 *Schematic · consequences of NKCC2 blockade*
 
-![[Renal/Other/Media/Solute Handling/R16 RLS p22.png|560]]
+![[Renal/Other/Media/Solute Handling/R16 RLS p22.webp|560]]
 
 *RLS p. 22, R16 · Ion transport across the thick ascending limb cell (Katzung)*
 
@@ -217,7 +217,7 @@ flowchart LR
 | Drug | Contrast |
 |---|---|
 | [[Ethacrynic Acid\|Ethacrynic Acid]] | Non-sulfonamide loop |
-| [[Hydrochlorothiazide\|Hydrochlorothiazide]] | DCT NCC, lowers urine Ca²⁺ |
+| [[Renal/Study Material/Drugs/Hydrochlorothiazide\|Hydrochlorothiazide]] | DCT NCC, lowers urine Ca²⁺ |
 
 *Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 12, 23 · transcript Parts 3–4) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 20–25) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 3–6) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript pp. 1, 15–16 · Lecture Slides pp. 28, 30–31) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 9, 13, 27 · transcript pp. 6–7, 16–17) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 15, 22, 28 · transcript pp. 6, 12–13) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 5–7, 10–12 · transcript pp. 3–6) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (RLS pp. 12–13 · Lecture Slides pp. 10–11 · transcript pp. 10–12) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] (RLS pp. 4, 11, 24, 27 · transcript pp. 13–14) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
@@ -262,7 +262,7 @@ flowchart LR
 - Lower intracellular DCT Na⁺ favors **basolateral Na⁺/Ca²⁺ exchange**, so Ca²⁺ reabsorption rises and urine Ca²⁺ falls
 - Chlorothiazide is the other named class example, and no separate pharmacokinetics are taught here
 
-![[Renal/Other/Media/Solute Handling/R17 RLS p09.png|560]]
+![[Renal/Other/Media/Solute Handling/R17 RLS p09.webp|560]]
 
 *RLS p. 9, R17 · Ion transport across the distal convoluted tubule with PTH influence (Katzung)*
 
@@ -312,7 +312,7 @@ flowchart LR
 
 #### Mechanism and pharmacology
 
-- NCC-blocking pharmacology like [[Hydrochlorothiazide|Hydrochlorothiazide]]
+- NCC-blocking pharmacology like [[Renal/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]]
 - Long stated half-life and red-cell distribution contrast with shorter-acting thiazides
 
 #### Class effects and cautions
@@ -417,7 +417,7 @@ flowchart LR
 - The RLS and Notes use "target ENaC" as pathway shorthand, and the annotated slide distinguishes direct amiloride blockade
 - In **Liddle syndrome** the activated ENaC is aldosterone independent, so amiloride is favored instead
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.png|560]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.webp|560]]
 
 *Lecture Slides Photos, R17 · Mineralocorticoid-receptor signaling and ENaC expression*
 
@@ -718,7 +718,7 @@ flowchart LR
 - One option within a wider CKD strategy that also includes SGLT2 inhibitors, finerenone, and sparsentan
 - Not an individual treatment order
 
-![[Renal/Other/Media/R31/R31 RLS p12.png|600]]
+![[Renal/Other/Media/R31/R31 RLS p12.webp|600]]
 
 *RLS p. 12, R31 · Change in albuminuria versus hazard ratio for the renal end point and ESRD (RENAAL analysis)*
 
@@ -765,7 +765,7 @@ flowchart LR
 - Nutritional vitamin D3 (ergocalciferol) is a separate first intervention in the same pathway
 - One option within a wider CKD strategy, not an individual treatment order
 
-![[Renal/Other/Media/R31/R31 RLS p18.png|640]]
+![[Renal/Other/Media/R31/R31 RLS p18.webp|640]]
 
 *RLS p. 18, R31 · CKD mineral and bone pathway with the four listed interventions*
 

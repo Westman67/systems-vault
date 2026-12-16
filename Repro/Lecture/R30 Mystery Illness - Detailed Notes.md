@@ -160,14 +160,14 @@ flowchart TD
     - If 6 months pass and then a period occurs, the 12-month clock restarts
     - The average age of menopause is 51 and has not changed for hundreds of years, unlike menarche, which is getting younger, and women now spend about one third of life postmenopausal (the lecturer gives a US lifespan of about 80)
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Womans Lifetime Perimenopause and Menopause - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Womans Lifetime Perimenopause and Menopause - Diagram.webp|560]]
 
 *Lecture Slides Photos, R30 · Perimenopause and menopause across a woman's lifetime, RLS p. 31*
 
 - **The two key changes are loss of primary ovarian follicles and the resulting fall in serum and tissue estradiol**
     - The ovary fails (unlike PCOS, where the ovary is healthy but certain functions do not work), so follicles and the stroma that makes testosterone are lost
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Menopause Two Key Physiological Changes full slide - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Menopause Two Key Physiological Changes full slide - Diagram.webp|560]]
 
 *Lecture Slides Photos, R30 · Two key physiological changes of menopause, RLS p. 34*
 
@@ -187,13 +187,13 @@ flowchart TD
     - The best predictor of menopause age is the mother's age at menopause
     - The lecturer says IVF candidacy used to stop at FSH over 10 but older women now get IVF
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.webp|460]]
 
 *Lecture Slides Photos, R30 · FSH and estradiol around the final menstrual period, RLS p. 36*
 
 - **The origin of the change is the ovary, with no follicle, no ovulation, low estrogen, and low progesterone, and loss of sex steroid negative feedback on the hypothalamus gives high FSH and high LH (hypergonadotropic hypogonadism)**
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Hypothalamic Pituitary Ovarian Axis - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Hypothalamic Pituitary Ovarian Axis - Diagram.webp|420]]
 
 *Lecture Slides Photos, R30 · Hypothalamic pituitary ovarian axis, RLS p. 37*
 
@@ -215,7 +215,7 @@ flowchart TD
     - Core temperature, skin blood flow, and heart rate rise, then sweating peaks and the patient feels chilled, hence the repeated blanket removal
     - The lecturer gives a comfort range of about 65–75°F as an example
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Hot Flash Thermoregulatory Physiology - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Hot Flash Thermoregulatory Physiology - Diagram.webp|560]]
 
 *Lecture Slides Photos, R30 · Hot flash physiology, RLS p. 49*
 
@@ -228,13 +228,13 @@ flowchart TD
     - Treatments are regular sexual activity, lubricants and moisturizers, and local vaginal estrogen
     - A postmenopausal vaginal epithelium is thin, pale, and fragile and can tear with a speculum
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Vaginal Epithelium Premenopausal vs Postmenopausal - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Vaginal Epithelium Premenopausal vs Postmenopausal - Diagram.webp|420]]
 
 *Lecture Slides Photos, R30 · Vaginal epithelium in a well-estrogenized and a low-estrogen state, RLS p. 54*
 
 - Other systemic symptoms are fatigue, reduced sexual desire (partly from lost ovarian testosterone), anxiety, irritability and depression, cognitive difficulties during the transition, and backache and stiffness
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Menopause-related Symptoms Table - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Menopause-related Symptoms Table - Diagram.webp|560]]
 
 *Lecture Slides Photos, R30 · Vasomotor, genitourinary, and other systemic menopausal symptoms, RLS p. 55*
 
@@ -357,7 +357,7 @@ flowchart TD
     - Exam checks the thyroid, breasts for galactorrhea, and visual fields, and no BMI is given so energy availability cannot be shown from appearance
     - There is no blood test for hypothalamic amenorrhea, which is a clinical diagnosis, because GnRH pulsatility cannot be measured
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Functional Hypothalamic Amenorrhea Axis Changes - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Functional Hypothalamic Amenorrhea Axis Changes - Diagram.webp|420]]
 
 *Lecture Slides Photos, R30 · Functional hypothalamic amenorrhea axis changes, RLS p. 84, labels overlap the image on the slide*
 

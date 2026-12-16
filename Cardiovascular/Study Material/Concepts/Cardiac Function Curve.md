@@ -66,16 +66,16 @@ to CVP** — it is not purely a muscle property.
 
 **First Aid:** p. 291 (*cardiac and vascular function curves*); p. 290 (*Starling curves*).
 
-![[CV Function Curve Increased Contractility.png]]
+![[CV Function Curve Increased Contractility.webp]]
 *Increased contractility shifts the cardiac curve up*
 
-![[CV Function Curve Decreased Contractility.png]]
+![[CV Function Curve Decreased Contractility.webp]]
 *Decreased contractility shifts it down*
 
-![[CV Function Curve Decreased Contractility copy.png]]
+![[CV Function Curve Decreased Contractility copy.webp]]
 *Decreased contractility (negative inotrope) — the cardiac curve shifts down and right.*
 
-![[CV Function Curve Increased Contractility copy.png]]
+![[CV Function Curve Increased Contractility copy.webp]]
 *Increased contractility (positive inotrope) — the cardiac curve shifts up and left.*
 
 ## Appears in

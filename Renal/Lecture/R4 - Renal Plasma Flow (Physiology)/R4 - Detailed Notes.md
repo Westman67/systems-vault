@@ -117,7 +117,7 @@ cssclasses:
 - Their resistance changes alter total RPF and Pgc · a net increase in the sum of afferent plus efferent resistance lowers RPF, but moving the resistance to one side or the other has different effects on Pgc
 - The lecturer uses an approximate one-million-nephrons-per-kidney illustration and warns that “RPF” may describe whole-kidney flow or flow into individual glomeruli according to context. (RLS p. 15 · Notes pp. 5–6 · transcript Part 3 pp. 1–2 · Lecture Slides p. 8.)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.webp|600]]
 
 *Lecture Slides Photos, R4 · Direction of RPF, glomerular pressure, GFR, and FF after arteriole changes*
 
@@ -153,7 +153,7 @@ cssclasses:
 - The figure's blue curve is lower RPF with a faster πgc rise and possible mid-capillary equilibrium · the red curve is higher RPF with a slower rise · normal is between them
 - The capillary schematic's X marks indicate segments beyond the zero-net-force point. (RLS pp. 23–24 · Extra Slide p. 1 · Notes pp. 7–8 · transcript Part 4 pp. 1–3 · Lecture Slides pp. 13–14.)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 09.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 09.webp|600]]
 
 *Lecture Slides Photos, R4 · Oncotic-pressure profiles along the glomerular capillary at different RPF*
 

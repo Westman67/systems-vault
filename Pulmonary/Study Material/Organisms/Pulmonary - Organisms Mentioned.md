@@ -451,7 +451,7 @@ Use the comparison map above for *Histoplasma capsulatum*, *Coccidioides immitis
 ## Provenance and maintenance
 
 - Exact evidence ledger: `Pulmonary/Other/Production/organism-evidence.json`
-- Rendered diagram exports: [[Pulmonary/Study Material/Organisms/Diagrams/Pulmonary Organism Retrieval Flow.png|Pulmonary organism retrieval flow]] and [[Pulmonary/Study Material/Organisms/Diagrams/Endemic Dimorphic Fungi Retrieval Flow.png|endemic dimorphic-fungi flow]].
+- Rendered diagram exports: [[Pulmonary/Study Material/Organisms/Diagrams/Pulmonary Organism Retrieval Flow.webp|Pulmonary organism retrieval flow]] and [[Pulmonary/Study Material/Organisms/Diagrams/Endemic Dimorphic Fungi Retrieval Flow.webp|endemic dimorphic-fungi flow]].
 - The detailed lecture notes remain the canonical location for exact wording and page-level source locations.
 - A future lecture should update the evidence ledger and merge only new organism-specific teaching into the appropriate profile or comparison—not append another visible lecture-by-lecture inventory.
 - No individual organism notes are maintained.

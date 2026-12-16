@@ -36,14 +36,14 @@ coronaries, cerebral vessels) that progressively narrows the lumen.
 The substrate for [[Vulnerable Plaque|plaque rupture]] and [[Myocardial Ischemia and Infarction|IHD]].
 **First Aid:** p. 305
 
-![[path-atherosclerosis-pathogenesis.png]]
+![[path-atherosclerosis-pathogenesis.webp]]
 *Pathogenesis: endothelial injury → fatty streak → plaque progression → disruption.*
 
-![[path-atherogenesis-timecourse.png]]
-![[Formation of atheroma.png]]
+![[path-atherogenesis-timecourse.webp]]
+![[Formation of atheroma.webp]]
 *Endothelial dysfunction → LDL entry/oxidation → macrophage foam-cell formation → smooth-muscle migration and collagen synthesis — the full plaque-building sequence in one figure.*
 
-![[Foam cells.png]]
+![[Foam cells.webp]]
 *The histologic signature — macrophages with abundant foamy, lipid-laden cytoplasm within the intima.*
 *The decades-long time course from lesion initiation to symptomatic disease.*
 
@@ -59,7 +59,7 @@ fibrofatty plaque. The process is **reversible** while still a fatty streak/fibr
 (risk-factor removal + diet), but not once **complicated** (thrombosis, neovascularization,
 calcification, ulceration).
 
-![[path-atherogenesis-injury-to-plaque.png]]
+![[path-atherogenesis-injury-to-plaque.webp]]
 *The full response-to-injury sequence in one diagram — endothelial injury through fibrofatty plaque.*
 
 ![[path-macrophage-foam-cell-invasion.jpg]]
@@ -80,7 +80,7 @@ mechanism that converts rupture into sudden coronary thrombosis.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Atheroschlerosis mechanism.png|900]]
+![[Atheroschlerosis mechanism.webp|900]]
 *Progression from endothelial dysfunction through fatty streak to fibrous plaque formation.*
 
 ![[Foam cells.jpg|900]]

@@ -37,7 +37,7 @@ cssclasses:
 
 - Puberty is the transition from juvenile to adult reproductive function
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Female Reproductive System Sagittal Section - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Female Reproductive System Sagittal Section - Diagram.webp|560]]
 
 *Lecture Slides Photos, R1 · Female reproductive system sagittal section, RLS p. 4*
 
@@ -68,7 +68,7 @@ cssclasses:
 - Mature hypothalamic neurons release GnRH in pulses
     - Pituitary LH (luteinizing hormone) and FSH (follicle-stimulating hormone) pulses occur during REM sleep in the lecturer's account
 
-![[Repro/Other/Media/3rd Party/R1/Early menstrual cycles and HPG axis immaturity - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Early menstrual cycles and HPG axis immaturity - Pearl.webp|620]]
 
 *3rd Party, R1 · Pearl · Early menstrual cycles and HPG axis immaturity*
 
@@ -123,11 +123,11 @@ flowchart TD
 
 - Luteal cells (the hormone-secreting cells of the corpus luteum) produce progestins (progesterone and related progesterone-like steroids)
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/LH and FSH Secretion Throughout Life - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/LH and FSH Secretion Throughout Life - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · LH and FSH secretion throughout life, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Hypothalamic and Pituitary Hormones - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Hypothalamic and Pituitary Hormones - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Hypothalamic and pituitary hormone flow, RLS p. 9*
 
@@ -152,7 +152,7 @@ flowchart TD
 
 - The follicular phase can vary
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian and Endometrial Cycle Phases - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian and Endometrial Cycle Phases - Diagram.webp|560]]
 
 *Lecture Slides Photos, R1 · Ovarian and endometrial cycle phases, RLS p. 10*
 
@@ -165,14 +165,14 @@ flowchart TD
     - **Activin promotes FSH**
     - Inhibin and activin are peptide hormones made by granulosa cells
 
-![[Repro/Other/Media/3rd Party/R1/Steps of folliculogenesis - Table.png|640]]
+![[Repro/Other/Media/3rd Party/R1/Steps of folliculogenesis - Table.webp|640]]
 
 *3rd Party, R1 · Table · Steps of folliculogenesis*
 
 - With falling FSH, most recruited follicles undergo atresia (death of the ovum and degeneration of its follicle)
     - One dominant follicle (the follicle that dominates the other immature follicles) sustains estradiol production
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Hormonal Changes During Menstrual Cycle - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Hormonal Changes During Menstrual Cycle - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Hormonal changes during the menstrual cycle, RLS p. 15*
 
@@ -180,7 +180,7 @@ flowchart TD
     - The LH surge is the abrupt midcycle peak of LH
     - Ovulation (release of the oocyte from the follicle) follows about **36 hours later** in this lecture
 
-![[Repro/Other/Media/3rd Party/R1/Ovulation - Diagram.png|360]]
+![[Repro/Other/Media/3rd Party/R1/Ovulation - Diagram.webp|360]]
 
 *3rd Party, R1 · Diagram · Ovulation*
 
@@ -239,7 +239,7 @@ flowchart TD
 
 *Sources RLS p. 24*
 
-![[Repro/Other/Media/3rd Party/R1/Primary oocytes as ovarian reserve - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Primary oocytes as ovarian reserve - Pearl.webp|620]]
 
 *3rd Party, R1 · Pearl · Primary oocytes as ovarian reserve*
 
@@ -259,17 +259,17 @@ flowchart TD
     - The lecturer says plasma activin is relatively unchanged across the cycle
     - The lecturer puts more emphasis on inhibin changes
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Follicular Phase HPO Axis Feedback - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Follicular Phase HPO Axis Feedback - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Follicular phase HPO axis feedback, RLS p. 18*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Luteal Phase HPO Axis Feedback - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Luteal Phase HPO Axis Feedback - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Luteal phase HPO axis feedback, RLS p. 26*
 
 *Sources RLS pp. 15–18 and 26, transcript pp. 4–5 and 8*
 
-![[Repro/Other/Media/3rd Party/R1/Physiological effects of LH and FSH - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Physiological effects of LH and FSH - Table.webp|620]]
 
 *3rd Party, R1 · Table · Physiological effects of LH and FSH*
 
@@ -301,11 +301,11 @@ flowchart TD
 
 - In the luteal phase, increased vascular access supports progesterone synthesis in both luteinized cell types
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.webp|600]]
 
 *Lecture Slides Photos, R1 · Two-cell, two-gonadotropin hypothesis, RLS p. 22*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Synthesis of Ovarian Progesterone - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Synthesis of Ovarian Progesterone - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Synthesis of ovarian progesterone in the luteal phase, RLS p. 25*
 
@@ -346,7 +346,7 @@ flowchart TD
 - Pregnenolone is the first steroid made from cholesterol
     - Estrone, estradiol, and estriol are the three main estrogens
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Ovarian steroid synthesis pathway, RLS p. 20*
 
@@ -367,7 +367,7 @@ flowchart TD
 - Its major targets here are breast and uterus
     - Brain and dermal (skin) effects are also mentioned
 
-![[Repro/Other/Media/3rd Party/R1/Estrogen table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Estrogen table - Diagram.webp|620]]
 
 *3rd Party, R1 · Table · Estrogen, adds potency, pregnancy, and receptor detail beyond R1*
 
@@ -398,7 +398,7 @@ flowchart TD
 
 *Sources RLS p. 19 and transcript pp. 5–6*
 
-![[Repro/Other/Media/3rd Party/R1/Overview of female sex hormones - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Overview of female sex hormones - Table.webp|620]]
 
 *3rd Party, R1 · Table · Overview of female sex hormones*
 
@@ -418,17 +418,17 @@ flowchart TD
 
 - The RLS endometrial figure aligns menses, proliferation, ovulation, and secretion with the ovarian cycle
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Menstrual Cycle of the Uterine Endometrium - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Menstrual Cycle of the Uterine Endometrium - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Menstrual cycle of the uterine endometrium, RLS p. 30*
 
 *Sources RLS pp. 28–30 and transcript pp. 8–9*
 
-![[Repro/Other/Media/3rd Party/R1/Proliferative endometrium - Histology.png|320]]
+![[Repro/Other/Media/3rd Party/R1/Proliferative endometrium - Histology.webp|320]]
 
 *3rd Party, R1 · Histology · Proliferative endometrium*
 
-![[Repro/Other/Media/3rd Party/R1/Secretory endometrium - Histology.png|320]]
+![[Repro/Other/Media/3rd Party/R1/Secretory endometrium - Histology.webp|320]]
 
 *3rd Party, R1 · Histology · Secretory endometrium*
 
@@ -457,11 +457,11 @@ flowchart TD
     - injections and implants
     - hormonal or copper IUDs
 
-![[Repro/Other/Media/3rd Party/R1/Contraception methods & adverse effects - Table.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Contraception methods & adverse effects - Table.webp|560]]
 
 *3rd Party, R1 · Table · Contraception methods & adverse effects*
 
-![[Repro/Other/Media/3rd Party/R1/Overview of combined hormonal contraceptives - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Overview of combined hormonal contraceptives - Table.webp|620]]
 
 *3rd Party, R1 · Table · Overview of combined hormonal contraceptives*
 
@@ -471,7 +471,7 @@ flowchart TD
 
 - Combined estrogen–progestin pills are illustrated with **21 active days and 7 placebo days**
 
-![[Repro/Other/Media/3rd Party/R1/Contraindications for the use of combined hormonal contraceptives - Table.png|640]]
+![[Repro/Other/Media/3rd Party/R1/Contraindications for the use of combined hormonal contraceptives - Table.webp|640]]
 
 *3rd Party, R1 · Table · Contraindications for the use of combined hormonal contraceptives*
 
@@ -480,7 +480,7 @@ flowchart TD
 
 - The lecturer names thromboembolic disease (blood clots that form and travel through the circulation) and hypertension as examples where a progestin-only pill may be considered instead of estrogen-containing pills
 
-![[Repro/Other/Media/3rd Party/R1/Estrogen and thrombosis risk - Pearl.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Estrogen and thrombosis risk - Pearl.webp|620]]
 
 *3rd Party, R1 · Pearl · Estrogen and thrombosis risk*
 
@@ -518,7 +518,7 @@ flowchart TD
 
 *3rd Party, R1 · Diagram · Subdermal progestin implant*
 
-![[Repro/Other/Media/3rd Party/R1/Emergency contraception - Table.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Emergency contraception - Table.webp|560]]
 
 *3rd Party, R1 · Table · Emergency contraception*
 
@@ -527,7 +527,7 @@ flowchart TD
 - **Mifepristone competitively binds the intracellular progesterone receptor**
     - It was formerly RU-486 and is listed with the brand Mifeprex
 
-![[Repro/Other/Media/3rd Party/R1/Antiprogestins table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Antiprogestins table - Diagram.webp|620]]
 
 *3rd Party, R1 · Table · Antiprogestins, also names ulipristal, which R1 does not teach*
 

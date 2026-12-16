@@ -52,7 +52,7 @@ pressure.** The five BP categories on the slide are the **American Heart Associa
 
 **First Aid:** p. **290** (*cardiac output equations* — PP, MAP).
 
-![[Blood Pressure.png]]
+![[Blood Pressure.webp]]
 *The arterial pressure waveform and its components (systolic, diastolic, pulse pressure).*
 
 ## Appears in

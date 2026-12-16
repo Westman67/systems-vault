@@ -256,7 +256,7 @@ flowchart TD
 | Menorrhagia | More than 80 ml per cycle | Improper uterine muscle contraction |
 | Metrorrhagia | Between periods | Hormonal imbalance, lack of ovulation, fibroids, polyps, and other causes |
 
-![[Repro/Other/Media/3rd Party/R3/Abnormal uterine bleeding table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Abnormal uterine bleeding table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Abnormal uterine bleeding, uses the PALM-COEIN classification and calls menorrhagia and metrorrhagia outdated terms, which R3 still uses*
 
@@ -274,7 +274,7 @@ flowchart TD
 | Also causes | Secondary dysmenorrhea and menorrhagia | Secondary dysmenorrhea and heavy bleeding |
 | Treatment | Endometrial ablation or other surgery to remove the tissue | Surgical removal or a hysterectomy, depending on the patient's circumstances |
 
-![[Repro/Other/Media/3rd Party/R3/Primary dysmenorrhea table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Primary dysmenorrhea table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Primary dysmenorrhea*
 
@@ -282,7 +282,7 @@ flowchart TD
 
 *3rd Party, R3 · Diagram · Adenomyosis vs fibroids*
 
-![[Repro/Other/Media/3rd Party/R3/Slide 040 - Endometriosis - Sites and Laparoscopic Appearance.png|560]]
+![[Repro/Other/Media/3rd Party/R3/Slide 040 - Endometriosis - Sites and Laparoscopic Appearance.webp|560]]
 
 *3rd Party, R3 · Diagram · Endometriosis - Sites and Laparoscopic Appearance*
 
@@ -311,19 +311,19 @@ flowchart TD
 
 *3rd Party, R3 · Algorithm · Primary amenorrhea evaluation*
 
-![[Repro/Other/Media/3rd Party/R3/Functional hypothalamic amenorrhea table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Functional hypothalamic amenorrhea table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Functional hypothalamic amenorrhea, adds the female athlete triad, not taught in R3*
 
-![[Repro/Other/Media/3rd Party/R3/Most common causes of anovulation table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Most common causes of anovulation table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Most common causes of anovulation, lists causes beyond R3's amenorrhea list*
 
-![[Repro/Other/Media/3rd Party/R3/Polycystic ovarian syndrome - Ultrasound.png|460]]
+![[Repro/Other/Media/3rd Party/R3/Polycystic ovarian syndrome - Ultrasound.webp|460]]
 
 *3rd Party, R3 · Ultrasound · Polycystic ovarian syndrome, R3 names PCOS without showing this image*
 
-![[Repro/Other/Media/3rd Party/R3/Kallmann syndrome - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Kallmann syndrome - Diagram.webp|620]]
 
 *3rd Party, R3 · Diagram · Kallmann syndrome*
 
@@ -341,11 +341,11 @@ flowchart TD
 | Depends on GnRH | Yes, GnRH pulses are low | Yes | No |
 | GnRH agonist | Not taught | Suppresses it | Generally not effective |
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.webp|380]]
 
 *Lecture Slides Photos, R2 · Kisspeptin and GnRH neuron pathway, RLS p. 27*
 
-![[Repro/Other/Media/3rd Party/R3/Delayed puberty table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Delayed puberty table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Delayed puberty, adds causes beyond R3*
 
@@ -362,15 +362,15 @@ flowchart TD
 | Clue | Weight loss or illness, as in Emily | Family history and delayed bone age | Anosmia in Kallmann | Turner features or gonadal damage |
 | Outcome | Reverses with the cause | Catches up | Puberty never occurs | Most are infertile |
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Functional Hypogonadotropic Hypogonadism - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Functional Hypogonadotropic Hypogonadism - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Causes of functional hypogonadotropic hypogonadism, RLS p. 38*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Gonadal Insufficiency - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Gonadal Insufficiency - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Causes of gonadal insufficiency, RLS p. 42*
 
-![[Repro/Other/Media/3rd Party/R13/Delayed puberty table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R13/Delayed puberty table - Diagram.webp|700]]
 
 *3rd Party, R13 · First Aid Table · Delayed puberty, adds Klinefelter syndrome beyond R13*
 
@@ -378,11 +378,11 @@ flowchart TD
 
 - **Precocious puberty is breast or pubic hair before 8, testicular enlargement before 9, or menarche before 10, and GnRH agonists treat only the central form after puberty has begun**
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Precocious Puberty Central vs Peripheral - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Precocious Puberty Central vs Peripheral - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Central versus peripheral precocious puberty, RLS p. 52*
 
-![[Repro/Other/Media/3rd Party/R13/Precocious puberty table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R13/Precocious puberty table - Diagram.webp|700]]
 
 *3rd Party, R13 · First Aid Table · Precocious puberty, adds early growth plate closure beyond R13*
 
@@ -468,7 +468,7 @@ flowchart TD
 - **An energy deficit suppresses pulsatile GnRH, so LH is low, FSH is low or normal, estradiol and leptin are low, and the state mimics prepuberty**
 - Treatment restores cycles with education of athlete and coaches, CBT, dietary counseling, training changes, and estrogen plus progesterone to maintain bone mass, and recombinant leptin is not a recommendation
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/Functional Hypothalamic Amenorrhea Axis Changes - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/Functional Hypothalamic Amenorrhea Axis Changes - Diagram.webp|420]]
 
 *Lecture Slides Photos, R30 · Functional hypothalamic amenorrhea axis changes, RLS p. 84, labels overlap the image on the slide*
 

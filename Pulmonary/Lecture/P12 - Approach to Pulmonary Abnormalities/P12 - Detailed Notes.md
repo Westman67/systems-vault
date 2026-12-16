@@ -114,7 +114,7 @@ At the bedside, use the complete inspection, palpation, percussion, and ausculta
 ![[Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/Media/P038_Lung_Physical_Exam_Digital_Clubbing.jpeg|1000]]
 *Clear clinical photograph of digital clubbing, an emphasized general-appearance finding.*
 
-![[Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/Media/P102_Barrel_Chest.png|1000]]
+![[Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/Media/P102_Barrel_Chest.webp|1000]]
 *Focused normal-versus-barrel-chest comparison showing increased anteroposterior diameter in COPD.*
 
 ## Organisms Mentioned
@@ -149,7 +149,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary - Running Study Guide#P12|Running Study Guide — P12]]
-- Topic contributions: [[Diagnostics#P12|Diagnostics — P12]] · [[Clinical#P12|Clinical — P12]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Diagnostics#P12|Diagnostics — P12]] · [[Pulmonary/Study Material/Topics/Clinical#P12|Clinical — P12]]
 - Concepts: [[How fremitus and percussion distinguish pneumonia from pleural effusion|How fremitus and percussion distinguish pneumonia from pleural effusion]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]
@@ -157,5 +157,5 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - [[Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Clinical - Completed|Clinical — Completed]]
 - [[Pulmonary - Running Study Guide#P12 Approach to Pulmonary Abnormalities|Running Study Guide P12]]
-- [[Diagnostics#P12 Approach to Pulmonary Abnormalities|Diagnostics]]
-- [[Clinical#P12 Approach to Pulmonary Abnormalities|Clinical]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P12 Approach to Pulmonary Abnormalities|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Clinical#P12 Approach to Pulmonary Abnormalities|Clinical]]

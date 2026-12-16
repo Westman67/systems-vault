@@ -62,23 +62,23 @@ often combined with a β-blocker.
 effort exercise longer before reaching the same "double product" (HR × BP ÷ 100) — see the worked
 example in the lecture note.
 
-![[Calcium Channel Blockers MoA.png]]
+![[Calcium Channel Blockers MoA.webp]]
 
-![[Pharmacologic effects of calcium channel blockers.png]]
+![[Pharmacologic effects of calcium channel blockers.webp]]
 *Dihydropyridine vs nondihydropyridine at a glance — DHPs hit SVR hardest, non-DHPs hit conduction/contractility hardest, explaining why they aren't interchangeable.*
 *Calcium-channel-blocker mechanism of action.*
 
 ## Cardio Pictures visual atlas
 
-![[CCB Pacemaker Graph Effect.png|900]]
+![[CCB Pacemaker Graph Effect.webp|900]]
 *Supplemental nodal-action-potential map — verapamil and diltiazem decrease pacemaker slope and nodal conduction and prolong the PR interval; this does not describe vascular-selective dihydropyridines.*
 
-![[Overview of calcium channel blockers.png|900]]
+![[Overview of calcium channel blockers.webp|900]]
 *Supplemental dihydropyridine versus non-dihydropyridine comparison.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Calcium channel blockers.png|900]]
+![[Calcium channel blockers.webp|900]]
 *Dihydropyridine and non-dihydropyridine calcium-channel blockers compared by target, use, and adverse effects.*
 
 ## Retrieval prompts

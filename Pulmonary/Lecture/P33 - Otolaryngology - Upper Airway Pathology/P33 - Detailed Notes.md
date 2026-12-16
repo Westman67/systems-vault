@@ -225,4 +225,4 @@ No explicit “not tested” or “do not memorize” instruction was identified
 - [[How host status and vascular invasion distinguish invasive fungal sinusitis from pulmonary fungal disease|Invasive fungal integration]]
 - [[Pulmonary/Study Material/All Diagrams/Pulmonary Diagram Index.md|Pulmonary Diagram Index]]
 - [[Budesonide]] · [[Dupilumab]] · [[Epinephrine]] · [[Oxymetazoline]]
-- [[Physiology|Physiology]] · [[Pathology|Pathology]] · [[Diagnostics|Diagnostics]] · [[Clinical|Clinical]] · [[Pharmacology|Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]

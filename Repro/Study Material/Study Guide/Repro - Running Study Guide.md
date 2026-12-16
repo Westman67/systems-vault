@@ -67,23 +67,23 @@ The lecture compares combined estrogen–progestin methods with progestin-only c
 [[R1 Female Physiology - Detailed Notes|Detailed R1 teaching and source discrepancies]]
 **3rd Party pearls**
 
-![[Repro/Other/Media/3rd Party/R1/Early menstrual cycles and HPG axis immaturity - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Early menstrual cycles and HPG axis immaturity - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R1/Basophil hormones (B-FLAT) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Basophil hormones (B-FLAT) - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R1/Primary oocytes as ovarian reserve - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Primary oocytes as ovarian reserve - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R1/Timing of oocyte vs sperm production - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Timing of oocyte vs sperm production - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R1/Oocyte meiotic arrest mnemonic - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Oocyte meiotic arrest mnemonic - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R1/Testosterone and estrogen precursor synthesis - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Testosterone and estrogen precursor synthesis - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R1/Hydrophilic vs lipophilic hormone storage - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Hydrophilic vs lipophilic hormone storage - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R1/Estrogen and thrombosis risk - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Estrogen and thrombosis risk - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R1/Copper IUD heavy menstrual bleeding (caution) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R1/Copper IUD heavy menstrual bleeding (caution) - Pearl.webp|520]]
 
 <!-- lecture:R1:end -->
 
@@ -112,33 +112,33 @@ The lecturer specifically distinguishes spermiogenesis from spermatogenesis, hig
 [[R2 Male Physiology - Detailed Notes|Detailed R2 teaching and source discrepancies]]
 **3rd Party pearls**
 
-![[Repro/Other/Media/3rd Party/R2/Gametes produced per primordial germ cell - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Gametes produced per primordial germ cell - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Spermatogonium and spermatozoon mnemonic - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Spermatogonium and spermatozoon mnemonic - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Timing of oocyte vs sperm production - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Timing of oocyte vs sperm production - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Ejaculatory pathway mnemonic (SEVEN UP) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Ejaculatory pathway mnemonic (SEVEN UP) - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/PDE-5 inhibitors and erection - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/PDE-5 inhibitors and erection - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Male sexual response innervation mnemonic (Point, Squeeze, Shoot) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Male sexual response innervation mnemonic (Point, Squeeze, Shoot) - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/S2-S4 penile innervation mnemonic - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/S2-S4 penile innervation mnemonic - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Androstenedione and testosterone sources - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Androstenedione and testosterone sources - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Testosterone and estrogen precursor synthesis - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Testosterone and estrogen precursor synthesis - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R2/Basophil hormones (B-FLAT) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Basophil hormones (B-FLAT) - Pearl.webp|520]]
 
 <!-- lecture:R2:end -->
 
@@ -173,7 +173,7 @@ The lecturer asks students to become familiar with the menstrual disorders and t
 [[R3 Physiology of the Menstrual Cycle - Detailed Notes|Detailed R3 teaching and source discrepancies]]
 **3rd Party pearls**
 
-![[Repro/Other/Media/3rd Party/R3/Hymen atresia - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R3/Hymen atresia - Pearl.webp|520]]
 
 <!-- lecture:R3:end -->
 
@@ -207,17 +207,17 @@ The lecturer asks students to become familiar with the menstrual disorders and t
 [[R4 Menopause - Detailed Notes|Detailed R4 teaching and source discrepancies]]
 **3rd Party pearls**
 
-![[Repro/Other/Media/3rd Party/R4/Smoking and menopause onset - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R4/Smoking and menopause onset - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R4/Primary oocytes as ovarian reserve - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R4/Primary oocytes as ovarian reserve - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R4/Timing of oocyte vs sperm production - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R4/Timing of oocyte vs sperm production - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R4/Menopausal symptoms mnemonic (HAVOCS) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R4/Menopausal symptoms mnemonic (HAVOCS) - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R4/Estrogen and colon cancer risk - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R4/Estrogen and colon cancer risk - Pearl.webp|520]]
 
 <!-- lecture:R4:end -->
 
@@ -253,25 +253,25 @@ The lecturer says students need to know the umbilical flow direction and how car
 [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|Detailed R5 teaching and source discrepancies]]
 **3rd Party pearls**
 
-![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Leydig and Sertoli cell roles - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Leydig and Sertoli cell roles - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Insulin therapy for diabetes in pregnancy - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Insulin therapy for diabetes in pregnancy - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Hypercoagulability in pregnancy - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Hypercoagulability in pregnancy - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.webp|520]]
 
 <!-- lecture:R5:end -->
 
@@ -332,21 +332,21 @@ The lecturer says to focus on circulation and its transition and on the lung and
 [[R7 Neo-Natal Physiology - Detailed Notes|Detailed R7 teaching and source discrepancies]]
 **3rd Party pearls**
 
-![[Repro/Other/Media/3rd Party/R7/APGAR mnemonic - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R7/APGAR mnemonic - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R7/Umbilical vein and artery blood flow direction - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Umbilical vein and artery blood flow direction - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R7/Umbilical artery vs vein oxygenation - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Umbilical artery vs vein oxygenation - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R7/Antenatal glucocorticoids for fetal lung maturity - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Antenatal glucocorticoids for fetal lung maturity - Pearl.webp|520]]
 
-![[Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.webp|520]]
 
 <!-- lecture:R7:end -->
 
@@ -482,7 +482,7 @@ The lecturer says the menstrual cycle will be heavily tested, repeats Step 1 for
 | **Sex cord–stromal** | Granulosa cell tumor is estrogenic with Call-Exner bodies and inhibin<br>Sertoli-Leydig tumors are androgenic |
 | **Metastatic** | Bilateral surface nodules, Krukenberg tumor with signet ring cells |
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · Spectrum of CIN from normal epithelium to CIN III, RLS p. 26*
 
@@ -538,7 +538,7 @@ The lecturer says to know at least a minimum base for every tumor, to remember o
 | **Delayed puberty** | Functional hypogonadotropic hypogonadism, constitutional delay with delayed bone age, IHH or Kallmann, gonadal insufficiency with high gonadotropins |
 | **Precocious puberty** | Breast or pubic hair before 8, testes before 9, menarche before 10<br>Idiopathic central is most common and is treated with GnRH agonists |
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Pubertal Events by Sex - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Pubertal Events by Sex - Diagram.webp|560]]
 
 *Lecture Slides Photos, R13 · Sequence of pubertal events in males and females, RLS p. 26*
 
@@ -566,7 +566,7 @@ The lecturer says to store the HPG axis in your head and to record two Tanner st
 | **Exam** | Leopold maneuvers, fetal heart rate 110 to 150 with variability, dilation, effacement, station |
 | **Newborn** | APGAR appearance, pulse, grimace, activity, respiration<br>Surfactant lack causes respiratory distress syndrome |
 
-![[Repro/Other/Media/Lecture Slides Photos/R14.1/Labor Curve Phases and Stages - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R14.1/Labor Curve Phases and Stages - Diagram.webp|560]]
 
 *Lecture Slides Photos, R14.1 · Labor curve with latent and active phases and the three stages, RLS p. 29*
 
@@ -593,7 +593,7 @@ Concept notes are [[Repro/Study Material/Concepts/Labor Definition Cervical Chan
 | **Drug** | Leuprolide every 1, 3, or 6 months, effective equally |
 | **Monitoring** | LH, FSH, and sex steroids at baseline and on treatment, plus clinical response |
 
-![[Repro/Other/Media/Lecture Slides Photos/R14.2/SMR Female Breast and Pubic Hair Stages - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R14.2/SMR Female Breast and Pubic Hair Stages - Diagram.webp|420]]
 
 *Lecture Slides Photos, R14.2 · Female breast and pubic hair stages, RLS p. 10*
 
@@ -622,7 +622,7 @@ Concept notes are [[Repro/Study Material/Concepts/Tanner Staging and Pubertal Se
 | **Squamous bladder cancer** | Pure squamous is 2 to 7% with schistosomiasis, squamous differentiation in high-grade urothelial carcinoma is not pure squamous |
 | **Penis** | Hypospadias ventral, epispadias dorsal with exstrophy, paraphimosis is an emergency, PeIN goes to HPV 16 and 18 squamous carcinoma in about 10% |
 
-![[Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.webp|620]]
 
 *Lecture Slides Photos, R15 · Classification of urothelial lesions, RLS p. 22*
 
@@ -651,7 +651,7 @@ The lecturer calls the roadmap the most important entities, and says local exten
 | **POI** | Ovarian failure under 40 with high FSH, karyotype and FMR1 testing |
 | **Primary amenorrhea** | By 15 with normal development or by 13 with none, worked up from the feet up<br>Uterus, vagina, breasts, and FSH, with 46,XY CAIS versus 46,XX Müllerian agenesis |
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.webp|620]]
 
 *Lecture Slides Photos, R19 · Full primary amenorrhea algorithm, RLS p. 171*
 
@@ -680,7 +680,7 @@ The lecturer says secondary amenorrhea is much more clinically important, calls 
 | **Germ cell tumors** | Seminoma OCT3/4 and CD117, embryonal CD30, yolk sac AFP and Schiller-Duval, choriocarcinoma hCG and hemorrhage |
 | **Sex cord–stromal** | Leydig Reinke crystalloids and hormones, Sertoli a mass, 90% benign |
 
-![[Repro/Other/Media/Lecture Slides Photos/R16/Testicular GCT Histogenesis - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R16/Testicular GCT Histogenesis - Diagram.webp|620]]
 
 *Lecture Slides Photos, R16 · Histogenesis of testicular germ cell tumors, RLS p. 37*
 
@@ -709,7 +709,7 @@ The lecturer stresses the single luminal cell layer, the dominant Gleason patter
 | **Partial mole** | 69 chromosomes, two villus populations, fetal parts, p57 retained |
 | **Choriocarcinoma** | Hemorrhagic, hCG and keratin positive, no villi, early blood spread, chemosensitive |
 
-![[Repro/Other/Media/Lecture Slides Photos/R17/Origin of Complete and Partial Moles Diagram with Legend - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R17/Origin of Complete and Partial Moles Diagram with Legend - Diagram.webp|560]]
 
 *Lecture Slides Photos, R17 · Origin of complete and partial hydatidiform moles, RLS p. 15*
 
@@ -742,7 +742,7 @@ The lecturer says ectopic pregnancy is critical for the exam, wants the hemorrha
 | **Paget disease** | Eczema-like nipple from DCIS up the ducts, HER2 positive, 50% invasive |
 | **Male breast** | Gynecomastia is not a cancer risk, male carcinoma is rare, and Klinefelter raises risk |
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Major pathways of breast cancer development, RLS p. 47*
 
@@ -770,7 +770,7 @@ The lecturer says the TDLU is where cancer arises, that inflammatory carcinoma m
 | **Risks** | No routine factor V Leiden screening<br>Pills contraindicated in the first 21 days postpartum |
 | **Androgens** | Testosterone esters in oil, oral 17-alkylated drugs with liver toxicity<br>Danazol treats hereditary angioedema |
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · DVT rate with the pill and factor V Leiden, RLS p. 41*
 
@@ -803,7 +803,7 @@ The lecturer says the progestin-by-progestin differences and the conjugated estr
 | **Severe BP** | 160/110 persisting 15 minutes, treat within 60 minutes with labetalol 20, 40, 80 mg, hydralazine 5 or 10 mg, or oral nifedipine 10 mg |
 | **Chronic hypertension** | Oral labetalol, extended-release nifedipine, or methyldopa, with hydrochlorothiazide second or third line |
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · Vessel remodeling, VEGF, PlGF, and sFlt1 in normal pregnancy and preeclampsia, RLS p. 29*
 
@@ -834,7 +834,7 @@ No transcript or annotated slides were supplied, so no lecturer emphasis was rec
 | **Fournier gangrene** | Necrotizing fasciitis in older diabetic men, immediate debridement |
 | **Painless masses** | Hernia most common, hydrocele, left varicocele (infertility), testicular tumor aged 20 to 35 |
 
-![[Repro/Other/Media/Lecture Slides Photos/R22/Gleason Grade Score Group - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R22/Gleason Grade Score Group - Diagram.webp|560]]
 
 *Lecture Slides Photos, R22 · Gleason grade, score, and grade group, RLS p. 41*
 
@@ -866,7 +866,7 @@ The lecturer says to read PSA with the patient's age, that an elevated PSA needs
 | **Priapism** | Ischemic is painful, phenylephrine and shunt, high flow is non-ischemic |
 | **Voiding trial** | Pass if more out than in with residual not rising |
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.webp|560]]
 
 *Lecture Slides Photos, R23 · Nerve pathways in bladder control and the mode of action of OAB drugs, RLS p. 25*
 
@@ -897,7 +897,7 @@ The lecturer says sterile pyuria and *S. saprophyticus* are favorite test items 
 | **Mirabegron** | Beta-3 agonist, Gs, cAMP, hypertension |
 | **BPH** | Tamsulosin alpha-1A and 1D, finasteride and dutasteride 5-alpha reductase |
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.webp|560]]
 
 *Lecture Slides Photos, R24 · Antimicrobials for uncomplicated lower UTI, RLS p. 7*
 
@@ -926,7 +926,7 @@ The lecturer polls alpha-1 signaling, ceftriaxone and gyrase mechanisms, and nor
 | **Fulvestrant** | Pure ER antagonist for resistant disease |
 | **Abortion** | Mifepristone 600 micrograms, misoprostol 400 micrograms 2 days later, 95% effective in 7 weeks |
 
-![[Repro/Other/Media/Lecture Slides Photos/R25/Aromatase Inhibitors Mechanism - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R25/Aromatase Inhibitors Mechanism - Diagram.webp|560]]
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors and the androgen to estrogen conversion, RLS p. 66*
 
@@ -955,7 +955,7 @@ The lecturer says to remember the antagonist and aromatase inhibitor names, poll
 | **Adjuvant** | Radiation after lumpectomy, chemotherapy by biology, hormonal therapy 5 to 10 years |
 | **Future** | Genetic panels, PARP inhibitors, anti-HER2 drugs, pembrolizumab, neoadjuvant therapy |
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · BI-RADS categories, RLS p. 11*
 
@@ -984,7 +984,7 @@ The lecturer calls breast embryology and bloody discharge test questions and say
 | **Endometrial cancer** | Obesity, diabetes, unopposed estrogen, EIN precursor, endometrioid about 80%, serous about 40% of deaths |
 | **Treatment** | Hysterectomy with sentinel node mapping, adjuvant therapy by risk, recurrence at the vaginal cuff |
 
-![[Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.webp|460]]
 
 *Lecture Slides Photos, R27 · Panels A to D from proliferative endometrium to EIN, RLS p. 41*
 
@@ -1012,7 +1012,7 @@ The lecturer calls inhibin, the BRCA chromosome locations, SCTAT with Peutz-Jegh
 | **Moles** | Complete 46,XX p57 negative, partial triploid p57 positive |
 | **GTN** | Invasive mole, choriocarcinoma, PSTT, ETT, with hCG follow-up after suction D&C |
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.webp|620]]
 
 *Lecture Slides Photos, R28 · HPV-associated and HPV-independent vulvar progression, RLS p. 19*
 
@@ -1038,7 +1038,7 @@ Concept notes are [[Repro/Study Material/Concepts/Cervical Cancer Staging and Tr
 | **4 Prostate** | BPH dual layer versus cancer single layer, p63 lost, racemase positive, TURP transition zone |
 | **5 Hematuria** | Urine cytology cannot show invasion, cystoscopy is gold standard, BCG for high-risk NMIBC |
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 2 - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 2 - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 5 bladder biopsy with muscle invasion, Case packet p. 11*
 
@@ -1063,7 +1063,7 @@ The packet is a case exercise with no lecturer emphasis statements. Concept note
 | **Treatment** | Lifestyle first, hormones for intolerable symptoms, progestogen if uterus, under 60 or within 10 years |
 | **Athlete** | Energy deficit, low pulsatile GnRH, check pregnancy, TSH, prolactin |
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.webp|460]]
 
 *Lecture Slides Photos, R30 · FSH and estradiol around the final menstrual period, RLS p. 36*
 
@@ -1090,7 +1090,7 @@ Concept notes are [[Repro/Study Material/Concepts/Flushing Differential by Syste
 | **Prostate** | Peripheral zone 70–80% of cancers, central zone under 5% but aggressive, transition zone BPH |
 | **Urethra** | Male stricture from GC and tear from straddle injury, female diverticulum causes post-void dribbling |
 
-![[Repro/Other/Media/Lecture Slides Photos/R31/Germ Cell Tumor Classification Flowchart - Algorithm.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R31/Germ Cell Tumor Classification Flowchart - Algorithm.webp|560]]
 
 *Lecture Slides Photos, R31 · Germ cell tumor classification flowchart, RLS p. 23*
 
@@ -1118,7 +1118,7 @@ Concept notes are [[Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Ve
 | **9 Follicle** | Hemorrhagic follicle is physiologic with a low-resistance active ovary |
 | **10 Endometriosis** | Homogeneous endometrioma, adenomyosis in the junctional zone |
 
-![[Repro/Other/Media/Lecture Slides Photos/R32/Bell Clapper Deformity and Torsion Illustration - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R32/Bell Clapper Deformity and Torsion Illustration - Diagram.webp|460]]
 
 *Lecture Slides Photos, R32 · Normal anatomy, bell clapper deformity, and torsion, RLS p. 6*
 
@@ -1145,7 +1145,7 @@ Concept notes are [[Repro/Study Material/Concepts/Scrotal and Groin Swelling Ima
 | **Gestational diabetes** | Screen at 24–28 weeks, diet first, half the plate vegetables |
 | **Twins and lactation** | 300, 340, and 452 calories per baby, iron 60 mg later, lactation adds 330–400 kcal and iron falls to 9 mg |
 
-![[Repro/Other/Media/Lecture Slides Photos/R33/Neural Tube Defects Before and After Folic Acid Fortification - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R33/Neural Tube Defects Before and After Folic Acid Fortification - Diagram.webp|460]]
 
 *Lecture Slides Photos, R33 · Neural tube defects before and after folic acid fortification, RLS p. 7*
 

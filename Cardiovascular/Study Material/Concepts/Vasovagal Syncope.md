@@ -34,9 +34,9 @@ $$\text{stress} \to \text{CNS} \to \text{sympathetic withdrawal (vasodilation)} 
 > The detailed mechanism is stated in the notes as **not required** for the CV exams; the examinable core is
 > the CBV → VR → BP logic.
 
-![[bp-vasovagal-cushing.png]]
+![[bp-vasovagal-cushing.webp]]
 
-![[Reflex syncope.png]]
+![[Reflex syncope.webp]]
 *The broader reflex-syncope category — vasovagal, carotid-sinus, and situational triggers all converging on the same cardioregulatory-center pathway (↑parasympathetic/↓sympathetic → bradycardia + vasodilation → cerebral hypoperfusion).*
 *Vasovagal syncope — sympathetic withdrawal and vagal activation dropping BP and cerebral flow.*
 
@@ -53,8 +53,8 @@ evaluation for orthostatic, arrhythmic, structural cardiopulmonary and noncardio
 
 ## Cardio Pictures visual atlas
 
-![[Syncope All Flowchart.png|900]]
-![[Syncope Cardiac Flowchart.png|900]]
+![[Syncope All Flowchart.webp|900]]
+![[Syncope Cardiac Flowchart.webp|900]]
 *Supplemental sequence: begin with the broad syncope differential, then use structural, exertional, ECG and family-history clues to identify a potentially cardiac event. C37 remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -63,7 +63,7 @@ evaluation for orthostatic, arrhythmic, structural cardiopulmonary and noncardio
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Vasovagal & situational syncope.png|900]]
+![[Vasovagal & situational syncope.webp|900]]
 *Supplemental Cardio Picture: Vasovagal & situational syncope.*
 
 <!-- cardio-pictures-2026-08-12:end -->

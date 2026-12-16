@@ -47,11 +47,11 @@ flowchart LR
 - **Struvite** follows urease-positive infection that raises urine pH
     - Infection and residual stone fragments require clearance, not merely more citrate
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 97.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 98.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 97.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 98.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Calcium oxalate crystals (envelope shape)* | *Lecture Slides Photos, R15 · Struvite crystals (coffin-lid shape)* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 99.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 100.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 99.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 100.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Cystine crystals (hexagonal)* | *Lecture Slides Photos, R15 · Uric acid crystals (rhomboid)* |
 

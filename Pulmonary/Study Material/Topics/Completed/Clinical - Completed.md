@@ -9,10 +9,10 @@ source: Pulmonary/Study Material/Topics/Clinical.md
 
 # Pulmonary Clinical — Completed
 
-Presentation-, differential-, and management-organized review from the running [[Clinical|Clinical Topic]].
+Presentation-, differential-, and management-organized review from the running [[Pulmonary/Study Material/Topics/Clinical|Clinical Topic]].
 
 > [!important] Lecturer guidance remains separate
-> Use [[Clinical#Emphasized Exam Content|Emphasized Exam Content]] · [[Clinical#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Study Material/Topics/Clinical#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary/Study Material/Topics/Clinical#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Clinical approach to respiratory symptoms
 
@@ -105,7 +105,7 @@ Classify CAP versus HAP/VAP, aspiration, structural-lung disease, immune status,
 
 Airway stability precedes diagnostic completeness. Toxic drooling/tripod posture demands controlled epiglottitis airway management; barking cough/viral prodrome favors croup. Feeding-related cyanosis/dysphagia suggests extrinsic tracheal compression; immediate cough with oral intake suggests TEF. In CDH, intubate and decompress the stomach rather than bag-mask ventilating.
 
-![[30 - Dyspnea Stabilization and Localization Flow.png]]
+![[30 - Dyspnea Stabilization and Localization Flow.webp]]
 
 ## Obstructive cases and cystic fibrosis
 

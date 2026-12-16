@@ -33,7 +33,7 @@ Distribution refines the differential. Upper-lung disease favors processes such 
 ## Connected notes
 - [[Pulmonary/Lecture/P14 - Introduction to Pulmonary Pathophysiology/P14 - Detailed Notes.md|P14 lecture note]]
 - [[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes.md|P17 lecture note]]
-- [[Diagnostics#P17 Introduction to Respiratory Pathophysiology|Diagnostics P17]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P17 Introduction to Respiratory Pathophysiology|Diagnostics P17]]
 ## P18 technique and density refinement
 
 P18 adds a quality gate before the pattern map. Poor inspiration makes the heart and lung markings appear more prominent, underexposure makes the film too white, and overexposure makes it too dark. For unilateral opacity, mediastinal shift distinguishes volume loss from added pleural volume. For hyperlucency, a pleural line and absent peripheral markings distinguish pneumothorax from obstructive hyperinflation.

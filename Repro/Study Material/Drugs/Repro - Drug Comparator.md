@@ -183,7 +183,7 @@ flowchart TD
 | **Duration** | About 2 years in the lecturer's practice, then stop or add testosterone or estrogen |
 | **Indications taught** | Central precocious puberty and gender-affirming care, with the latter not on the exam |
 
-![[Repro/Other/Media/3rd Party/R14.2/Gonadotropin-releasing hormone analogs table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R14.2/Gonadotropin-releasing hormone analogs table - Diagram.webp|700]]
 
 *3rd Party, R14.2 · First Aid Table · Gonadotropin-releasing hormone analogs, adds nafarelin and histrelin and the pulsatile versus continuous rule beyond R14.2*
 
@@ -230,11 +230,11 @@ flowchart LR
 | **SPRM and SERMs** | Ulipristal, clomiphene, tamoxifen, raloxifene | Oral | Tissue-selective agonist and antagonist effects |
 | **Androgens** | Testosterone, danazol, methyltestosterone | Gel, ester depot, or 17-alkylated oral | Acne, hair loss, liver toxicity |
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/Estrone Estrone Sulfate and Equilin Sulfate Structures - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/Estrone Estrone Sulfate and Equilin Sulfate Structures - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · Estrone and its sulfate forms, RLS p. 17*
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/19 Nortestosterone Progestin Structures - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/19 Nortestosterone Progestin Structures - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · 19-nortestosterone progestins, RLS p. 23*
 
@@ -251,7 +251,7 @@ flowchart LR
 | **Emergency levonorgestrel** | Large progestin dose | About 80% within 72 hours | Over the counter |
 | **Emergency ulipristal** | SPRM prevents ovulation and impairs implantation | About 60% within 120 hours | Prescription |
 
-![[Repro/Other/Media/3rd Party/R20/Combined contraception table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R20/Combined contraception table - Diagram.webp|700]]
 
 *3rd Party, R20 · First Aid Table · Combined contraception, adds migraine with aura, breast cancer, and liver disease as contraindications that R20 does not list*
 
@@ -339,7 +339,7 @@ flowchart TD
 
 *Course study map of the hot flash pathway and the drugs that act on it*
 
-![[Repro/Other/Media/3rd Party/R4/Treatment of menopause - Algorithm.png|420]]
+![[Repro/Other/Media/3rd Party/R4/Treatment of menopause - Algorithm.webp|420]]
 
 *3rd Party, R4 · Algorithm · Treatment of menopause, a course-external decision aid whose branches the lecture does not teach as an algorithm*
 
@@ -352,7 +352,7 @@ flowchart TD
 | Paroxetine | SSRI antidepressant | Only nonhormonal drug FDA approved for vasomotor symptoms, for women who cannot or will not take hormones | R30 gives no head-to-head comparison with hormone therapy or the neurokinin blockers |
 | Venlafaxine | SNRI antidepressant | Not FDA approved but recommended for hot flashes in a woman taking tamoxifen | Taught without its own Drug note |
 
-![[Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.webp|560]]
 
 *3rd Party, R4 · Pearl · Estrogen and thrombosis risk*
 

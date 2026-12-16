@@ -45,7 +45,7 @@ family, and underlies [[Beta-Adrenergic Receptor Signaling]]. Drives the [[Sympa
 
 ![[Beta vs. Alpha Receptors.webp]]
 
-![[Autonomic nervous system effects.png]]
+![[Autonomic nervous system effects.webp]]
 *The full sympathetic/parasympathetic receptor map across every organ system, not just the cardiovascular one — useful for placing the heart's β1/M2 response in the broader autonomic pattern.*
 *α vs. β receptor distribution and effects*
 
@@ -54,25 +54,25 @@ family, and underlies [[Beta-Adrenergic Receptor Signaling]]. Drives the [[Sympa
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[a-2 receptor agonists.png|900]]
+![[a-2 receptor agonists.webp|900]]
 *a-2 receptor agonists.*
 
-![[a-1 receptor agonists.png|900]]
+![[a-1 receptor agonists.webp|900]]
 *a-1 receptor agonists.*
 
-![[Autonomic nervous system overview.png|900]]
+![[Autonomic nervous system overview.webp|900]]
 *Autonomic nervous system overview.*
 
-![[Hemodynamic effects of autonomic agonists.png|900]]
+![[Hemodynamic effects of autonomic agonists.webp|900]]
 *Hemodynamic effects of autonomic agonists.*
 
-![[Hemodynamic effects of autonomic antagonists (blockers).png|900]]
+![[Hemodynamic effects of autonomic antagonists (blockers).webp|900]]
 *Hemodynamic effects of autonomic antagonists (blockers).*
 
-![[Autonomic nervous system receptor characteristics.png|900]]
+![[Autonomic nervous system receptor characteristics.webp|900]]
 *Autonomic nervous system receptor characteristics.*
 
-![[Peripheral receptors in the autonomic nervous system.png|900]]
+![[Peripheral receptors in the autonomic nervous system.webp|900]]
 *Peripheral receptors in the autonomic nervous system.*
 
 ## Appears in

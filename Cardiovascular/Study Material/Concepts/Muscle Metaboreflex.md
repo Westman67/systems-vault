@@ -30,7 +30,7 @@ Consequences of the resulting ↑SNA: heart (↑SV, ↑HR → ↑CO), arterioles
 (venoconstriction → ↑VR), and adrenal medulla (epinephrine → β₁ cardiac, **β₂ muscle vasodilation**). See
 [[Skeletal Muscle Circulation]] and [[Catecholamines]].
 
-![[bp-exercise-co-bp.png]]
+![[bp-exercise-co-bp.webp]]
 *Central command + muscle metaboreflex driving ↑SNA on heart, vessels and adrenal medulla in exercise.*
 
 ## Appears in

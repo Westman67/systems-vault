@@ -28,7 +28,7 @@ status: active
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
-![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.webp|620]]
 
 *3rd Party, R4 · Table · Underlying physiology of menopause symptoms*
 

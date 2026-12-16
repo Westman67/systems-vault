@@ -44,7 +44,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
 - **Cells swell in extracellular hyponatremia (too much solvent outside) and shrink in hypernatremia or hyperglycemia (too much solute outside), because membranes are much more permeable to water than to NaCl**
     - Water moves toward the compartment with the higher effective solute concentration, tending to equalize osmolality
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water vs NaCl Permeability and Cell Volume - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water vs NaCl Permeability and Cell Volume - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Cell volume in normal, hyponatremia, and hypernatremia or hyperglycemia, RLS p. 2*
 
@@ -62,7 +62,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - Parvocellular AVP enters the hypophyseal portal circulation and acts with CRH on anterior pituitary corticotrophs to stimulate ACTH, a separate role that uses a different receptor
 - AVP is released with another peptide, copeptin
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Synthesis and Secretion Hypothalamus - Diagram.png|420]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Synthesis and Secretion Hypothalamus - Diagram.webp|420]]
 
 *Lecture Slides Photos, E7 · Parvocellular and magnocellular AVP neurons with portal and posterior pituitary release, RLS p. 4*
 
@@ -72,7 +72,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - **Copeptin is released in equimolar amounts with AVP, is more stable for assay, and serves as a surrogate marker of circulating AVP**
     - The slide shows chromosome 20, transcription, splicing, translation to preprovasopressin, cleavage and glycosylation to provasopressin, enzymatic cleavage, AVP and neurophysin complexes, and secretion at the axon terminal
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Neuron Synthesis and Secretion - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Neuron Synthesis and Secretion - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Steps of AVP synthesis from chromosome 20 to axon terminal release with copeptin, RLS p. 20*
 
@@ -85,7 +85,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - Together the two responses restore osmolality and circulating volume
     - The slide shows hyperosmolality, hypovolemia, and hypotension giving osmosensor and barosensor signals, then vasopressin secretion and renal water reabsorption, and thirst and drinking, until normal osmolality, volume, and tension return
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Thirst and AVP Feedback Loop - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Thirst and AVP Feedback Loop - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Feedback loop of osmosensor, vasopressin secretion, renal reabsorption, and thirst, RLS p. 5*
 
@@ -101,14 +101,14 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - An AVP infusion of 1.5 mU/kg/h (1 mU is about 2.5 ng) reaches about 10 pg/mL, which is double the concentration needed for maximum urine concentration
     - The lecturer recommended keeping this graph as a reference
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion and Thirst Thresholds - Diagram.png|420]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion and Thirst Thresholds - Diagram.webp|420]]
 
 *Lecture Slides Photos, E7 · Thresholds for AVP secretion and thirst and the urine osmolality response, RLS p. 7*
 
 - On the same nomogram, daily urine volume falls from about 24 L with AVP absent to about 1 L at maximal urine concentration
     - *Sources RLS p. 7*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP and Thirst vs Serum Sodium - Diagram.png|420]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP and Thirst vs Serum Sodium - Diagram.webp|420]]
 
 *Lecture Slides Photos, E7 · AVP and thirst versus serum sodium after Robertson, the citation is cut at the right edge of the source slide, RLS p. 6*
 
@@ -118,7 +118,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - The graph shows an early linear osmolality line that levels near 20 pg/mL, and volume and pressure curves that stay flat until about a 10% fall and then rise steeply
         - *Sources RLS p. 8*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion Osmolar vs Hemodynamic Stimuli - Diagram.png|420]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion Osmolar vs Hemodynamic Stimuli - Diagram.webp|420]]
 
 *Lecture Slides Photos, E7 · AVP response to percent change in osmolality versus pressure or volume, RLS p. 8*
 
@@ -126,7 +126,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - **These can release substantial AVP even without dehydration, which matters when evaluating sick children**
     - Inhibitors are corticosteroids, alcohol, and stretch receptors and baroreceptors activated by raised volume or pressure, which inhibit AVP through brainstem connections
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Inputs to Vasopressin Secretion - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Inputs to Vasopressin Secretion - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Inputs that stimulate or inhibit vasopressin secretion, RLS p. 9*
 
@@ -144,11 +144,11 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - The slide gives 180 L/d filtered at 290 mOsm, 36 L/d at 290 after the proximal tubule, 24 L/d at 60 in the collecting tubule region, and 1 L/d of final urine
 - **With AVP off the collecting duct has very low water permeability, water stays in the lumen, and dilute urine is excreted**
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Molecular Actions of AVP - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Molecular Actions of AVP - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · AVP binding the V2 receptor, cAMP, and AQP2 insertion in collecting duct principal cells, RLS p. 11*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Nephron Water Handling with Vasopressin Off - Diagram.png|420]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Nephron Water Handling with Vasopressin Off - Diagram.webp|420]]
 
 *Lecture Slides Photos, E7 · Water handling in the nephron with vasopressin off, RLS p. 10*
 
@@ -158,7 +158,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
 | **V2** | Distal tubule and collecting duct of the kidney | Aquaporin-2 mediated water reabsorption |
 | **V3 (V1b)** | Anterior pituitary corticotrophs | ACTH release |
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin Receptors Table - Diagram.png|420]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin Receptors Table - Diagram.webp|420]]
 
 *Lecture Slides Photos, E7 · Vasopressin receptors table, RLS p. 12*
 
@@ -199,7 +199,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
 - Uncontrolled diabetes mellitus can also cause polyuria and polydipsia through glucose-driven osmotic diuresis
 - Severe hypovolemia or shock needs isotonic fluid resuscitation before correcting the free-water deficit
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Hypernatremia Diagnostic Algorithm - Algorithm.png|560]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Hypernatremia Diagnostic Algorithm - Algorithm.webp|560]]
 
 *Lecture Slides Photos, E7 · Diagnostic and therapeutic algorithm for hypernatremia, RLS p. 16*
 
@@ -221,7 +221,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - **The goal is to lower sodium by no more than 0.5 mmol/L per hour, or no more than 10 to 12 mmol/L per day**
     - The captions and the algorithm slide both say raise, while the acute versus chronic slide and annotations say lower, and correction of hypernatremia lowers sodium
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Acute vs Chronic Hypernatremia Therapy - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Acute vs Chronic Hypernatremia Therapy - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Acute versus chronic hypernatremia and cell volume after water treatment, RLS p. 31*
 
@@ -249,7 +249,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - AVP neurons are spread throughout the hypothalamus, so extensive hypothalamic damage is needed, such as a large craniopharyngioma growing upward
     - **The pituitary stalk is the most vulnerable site because the axons converge into a small area, and germinomas, pinealomas nearby, sarcoidosis, and histiocytosis tend to affect it**
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Familial AVP Deficiency Gene Mutations - Diagram.png|420]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Familial AVP Deficiency Gene Mutations - Diagram.webp|420]]
 
 *Lecture Slides Photos, E7 · Familial AVP deficiency gene mutations along the precursor, RLS p. 19*
 
@@ -270,7 +270,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - With polyuria and polydipsia, exclude hypercalcemia, hypokalemia, and hyperglycemia before blaming a primary AVP disorder
     - The transcript captions say hypoglycemia, which the slides show is a caption error for hyperglycemia
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/V2 Receptor Structure and Mutations - Diagram.png|420]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/V2 Receptor Structure and Mutations - Diagram.webp|420]]
 
 *Lecture Slides Photos, E7 · Vasopressin type 2 receptor structure with mutation sites, RLS p. 23*
 
@@ -304,7 +304,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
     - Peer-shared answer (Sharing Answers item 2) ties this to AVP being made in the hypothalamus and stored in the posterior pituitary, so surgery for craniopharyngioma or other tumors, or trauma, that damages the pituitary stalk gives an initial ADH decrease, then a rise as stored ADH leaks from damaged neurons, then a permanent decrease when stores are depleted
     - The same answer raises the question that if the response is not suspected a patient could be discharged in the second phase, when ADH deficiency is absent, and decompensate at home
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Triple Phase Response After Neurosurgery - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Triple Phase Response After Neurosurgery - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Triple phase response with condition, cause, and duration, RLS p. 25*
 
@@ -329,7 +329,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
     - In a patient with diabetes insipidus the last vasopressin sample is taken before vasopressin is given
     - Stop when heart rate and other signs of volume change appear, and not on body weight change alone, since weight loss alone may not show an adequate osmotic stimulus in a child who drank excessively, though excessive weight loss remains a safety limit
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water Deprivation Test Protocol - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water Deprivation Test Protocol - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Water deprivation test sampling schedule and stopping rules, RLS p. 26*
 
@@ -343,7 +343,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - **Primary polydipsia** gives an intermediate concentrating response because habitual excess water intake washes out the medullary gradient, which is reversible over time, and **partial AVP deficiency** can look similar
     - The transcript lecturer self-corrected the serum and urine osmolality reading during this section
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Urine Osmolality vs Serum Osmolality in AVP Deficiency full slide - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Urine Osmolality vs Serum Osmolality in AVP Deficiency full slide - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Urine versus serum osmolality for normal, primary polydipsia, and diabetes insipidus with the aqueous vasopressin response, RLS p. 27*
 
@@ -379,7 +379,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
     - D-arginine makes it a selective V2 receptor agonist with minimal V1 vasoconstriction
     - It can be given orally, intranasally, or subcutaneously, and its antidiuretic effect lasts about 12 hours or longer
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin and Desmopressin Structure - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin and Desmopressin Structure - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Vasopressin and desmopressin structure with the half-life and selectivity changes, RLS p. 32*
 
@@ -415,7 +415,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 | **Major surgery or craniotomy with blood loss or fluid shifts** | No vasopressin, IV fluid 5% dextrose with 0.225% saline at 1 L/m² per day, replace urine losses hourly if over 40 mL/m² per hour (maximum 3 to 5 L/m² per day or 120 to 200 mL/m² per hour) |
 | **Postoperative DI after hypothalamic or pituitary injury** | Use the major procedure plan or the more major plan, and avoid long-acting dDAVP for the first 48 to 72 hours since it can worsen fluid overload if SIADH of the triple phase response develops |
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Perioperative Management of AVP Deficiency - Diagram.png|520]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Perioperative Management of AVP Deficiency - Diagram.webp|520]]
 
 *Lecture Slides Photos, E7 · Peri-operative management of AVP deficiency, Table 5, RLS p. 36*
 

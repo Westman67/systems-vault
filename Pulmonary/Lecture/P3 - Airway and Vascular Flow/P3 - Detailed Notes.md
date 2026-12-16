@@ -97,10 +97,10 @@ Premature infants may lack sufficient surfactant, causing atelectasis and respir
 > [!info] Selected professor-source visuals
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-![[Pulmonary/Lecture/P3 - Airway and Vascular Flow/Media/alveolus-size-surfactant-collapsing-pressure.png|1000]]
+![[Pulmonary/Lecture/P3 - Airway and Vascular Flow/Media/alveolus-size-surfactant-collapsing-pressure.webp|1000]]
 *Alveolus size surfactant collapsing pressure.*
 
-![[Pulmonary/Lecture/P3 - Airway and Vascular Flow/Media/pulmonary-blood-flow-zones.png|1000]]
+![[Pulmonary/Lecture/P3 - Airway and Vascular Flow/Media/pulmonary-blood-flow-zones.webp|1000]]
 *Pulmonary blood flow zones.*
 
 ## Emphasized Exam Content
@@ -117,7 +117,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 ## Related
 
 - [[Pulmonary - Running Study Guide#P3|Running Study Guide — P3]]
-- Topic contributions: [[Physiology#P3|Physiology — P3]] · [[Diagnostics#P3|Diagnostics — P3]] · [[Clinical#P3|Clinical — P3]] · [[Pathology#P3|Pathology — P3]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P3|Physiology — P3]] · [[Pulmonary/Study Material/Topics/Diagnostics#P3|Diagnostics — P3]] · [[Pulmonary/Study Material/Topics/Clinical#P3|Clinical — P3]] · [[Pulmonary/Study Material/Topics/Pathology#P3|Pathology — P3]]
 - Concepts: [[How surfactant stabilizes differently sized alveoli|How surfactant stabilizes differently sized alveoli]] · [[Why hypoxia constricts pulmonary vessels|Why hypoxia constricts pulmonary vessels]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]

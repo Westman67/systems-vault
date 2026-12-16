@@ -32,7 +32,7 @@ sodium and water excretion, lowering blood volume and pressure.
   [[Pressure Natriuresis]]. One of the mediators named in objective C 111 (angiotensin, ANP, bradykinin,
   NO). Detailed again in the renal course.
 
-![[bp-pressure-natriuresis.png]]
+![[bp-pressure-natriuresis.webp]]
 *ANP's role in the pressure-natriuresis loop that opposes RAAS.*
 
 ## In Cardiovascular Pharmacology (C22)
@@ -46,10 +46,10 @@ prolonged as part of chronic heart-failure treatment.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Atrial natriuretic peptide.png|900]]
+![[Atrial natriuretic peptide.webp|900]]
 *Atrial natriuretic peptide source and renal/vascular effects.*
 
-![[Heart Failure ANP.png|900]]
+![[Heart Failure ANP.webp|900]]
 *ANP release with atrial stretch and its opposing effects on RAAS.*
 
 ## Appears in

@@ -39,7 +39,7 @@ cssclasses:
     - **Posterior nucleus:** Heating and sympathetic regulation
     - **Suprachiasmatic nucleus:** Circadian rhythms
 
-![[Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.png|520]]
+![[Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.webp|520]]
 
 *Scholar Rx Brick, EX.12 · Lateral versus ventromedial hypothalamic lesion syndromes*
 

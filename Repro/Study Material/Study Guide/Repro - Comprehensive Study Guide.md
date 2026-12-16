@@ -46,7 +46,7 @@ cssclasses:
 - The GYN topics seen daily in the clerkship outpatient department are secondary amenorrhea, abnormal uterine bleeding, Pap smears, contraception, and menopause
     - These are the lecturer's clerkship statements and not exam emphasis
 
-![[Repro/Other/Media/Lecture Slides Photos/R0/Course Grade Determination - Table.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R0/Course Grade Determination - Table.webp|620]]
 
 *Lecture Slides Photos, R0 · Determination of the final numerical course grade, RLS p. 12*
 
@@ -93,27 +93,27 @@ flowchart TD
 
 - Cycles are normally absent in pregnancy, breastfeeding, and menopause
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Hypothalamic and Pituitary Hormones - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Hypothalamic and Pituitary Hormones - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Hypothalamic and pituitary hormone flow, RLS p. 9*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/LH and FSH Secretion Throughout Life - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/LH and FSH Secretion Throughout Life - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · LH and FSH secretion throughout life, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.webp|440]]
 
 *Lecture Slides Photos, R2 · Kisspeptin and GnRH neuron pathway, RLS p. 27*
 
-![[Repro/Other/Media/3rd Party/R1/Early menstrual cycles and HPG axis immaturity - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Early menstrual cycles and HPG axis immaturity - Pearl.webp|560]]
 
 *3rd Party, R1 · Pearl · Early menstrual cycles and HPG axis immaturity*
 
-![[Repro/Other/Media/3rd Party/R1/Basophil hormones (B-FLAT) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Basophil hormones (B-FLAT) - Pearl.webp|560]]
 
 *3rd Party, R1 and R2 · Pearl · Basophil hormones (B-FLAT)*
 
-![[Repro/Other/Media/3rd Party/R1/Hydrophilic vs lipophilic hormone storage - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Hydrophilic vs lipophilic hormone storage - Pearl.webp|560]]
 
 *3rd Party, R1 · Pearl · Hydrophilic vs lipophilic hormone storage*
 
@@ -156,43 +156,43 @@ flowchart TD
 - **The lecturer explicitly prioritizes the production sites of hormones and the cholesterol-derived steroid classes**
     - The half-lives and serum ranges in the hormone table are not prioritized
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.webp|600]]
 
 *Lecture Slides Photos, R1 · Two-cell, two-gonadotropin hypothesis, RLS p. 22*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Ovarian steroid synthesis pathway, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Synthesis of Ovarian Progesterone - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Synthesis of Ovarian Progesterone - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Synthesis of ovarian progesterone in the luteal phase, RLS p. 25*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Sex hormone synthesis pathways in the testes, RLS p. 20*
 
-![[Repro/Other/Media/3rd Party/R1/Testosterone and estrogen precursor synthesis - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Testosterone and estrogen precursor synthesis - Pearl.webp|560]]
 
 *3rd Party, R1 and R2 · Pearl · Testosterone and estrogen precursor synthesis*
 
-![[Repro/Other/Media/3rd Party/R2/Androstenedione and testosterone sources - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Androstenedione and testosterone sources - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Androstenedione and testosterone sources*
 
-![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.webp|560]]
 
 *3rd Party, R2 and R5 · Pearl · Leydig and Sertoli cell roles*
 
-![[Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Leydig cells mnemonic (Leydigs Love Testosterone)*
 
-![[Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Sertoli cell S-rule mnemonic*
 
-![[Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Sertoli cells and blood-testis barrier mnemonic*
 
@@ -213,39 +213,39 @@ flowchart TD
 - **Progesterone drives secretory differentiation and a basal body temperature rise of 0.5 to 1°F**
     - The rise is usually noticed about 24 hours after ovulation
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian and Endometrial Cycle Phases - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian and Endometrial Cycle Phases - Diagram.webp|560]]
 
 *Lecture Slides Photos, R1 · Ovarian and endometrial cycle phases, RLS p. 10*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Hormonal Changes During Menstrual Cycle - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Hormonal Changes During Menstrual Cycle - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Hormonal changes during the menstrual cycle, RLS p. 15*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Follicular Phase HPO Axis Feedback - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Follicular Phase HPO Axis Feedback - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Follicular phase HPO axis feedback, RLS p. 18*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Luteal Phase HPO Axis Feedback - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Luteal Phase HPO Axis Feedback - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Luteal phase HPO axis feedback, RLS p. 26*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Menstrual Cycle of the Uterine Endometrium - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Menstrual Cycle of the Uterine Endometrium - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Menstrual cycle of the uterine endometrium, RLS p. 30*
 
-| ![[Repro/Other/Media/3rd Party/R1/Proliferative endometrium - Histology.png\|330]] | ![[Repro/Other/Media/3rd Party/R1/Secretory endometrium - Histology.png\|330]] |
+| ![[Repro/Other/Media/3rd Party/R1/Proliferative endometrium - Histology.webp\|330]] | ![[Repro/Other/Media/3rd Party/R1/Secretory endometrium - Histology.webp\|330]] |
 |:--:|:--:|
 | *3rd Party, R1 · Histology · Proliferative endometrium* | *3rd Party, R1 · Histology · Secretory endometrium* |
 
-![[Repro/Other/Media/3rd Party/R1/Primary oocytes as ovarian reserve - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Primary oocytes as ovarian reserve - Pearl.webp|560]]
 
 *3rd Party, R1 and R4 · Pearl · Primary oocytes as ovarian reserve*
 
-![[Repro/Other/Media/3rd Party/R1/Oocyte meiotic arrest mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Oocyte meiotic arrest mnemonic - Pearl.webp|560]]
 
 *3rd Party, R1 · Pearl · Oocyte meiotic arrest mnemonic*
 
-![[Repro/Other/Media/3rd Party/R1/Timing of oocyte vs sperm production - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Timing of oocyte vs sperm production - Pearl.webp|560]]
 
 *3rd Party, R1, R2, and R4 · Pearl · Timing of oocyte vs sperm production*
 
@@ -270,63 +270,63 @@ flowchart TD
     - **It also suppresses intratesticular testosterone and sperm production**
     - Continuous GnRH agonists such as leuprolide and goserelin are the suppressive application of continuous stimulation
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Seminiferous Tubules Site of Spermatogenesis - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Seminiferous Tubules Site of Spermatogenesis - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Seminiferous tubules as the site of spermatogenesis, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Spermatogenesis Germ Cell Stages - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Spermatogenesis Germ Cell Stages - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Spermatogenesis germ cell stages, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Sertoli Cells in Seminiferous Tubule - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Sertoli Cells in Seminiferous Tubule - Diagram.webp|460]]
 
 *Lecture Slides Photos, R2 · Sertoli cells, Leydig cells, and seminiferous tubules, RLS p. 11*
 
-![[Repro/Other/Media/3rd Party/R2/Page 649 - Spermatogenesis and Spermiogenesis - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R2/Page 649 - Spermatogenesis and Spermiogenesis - Diagram.webp|640]]
 
 *3rd Party, R2 · Diagram · Spermatogenesis and spermiogenesis*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Androgenic Effects of Testosterone - Diagram.png|660]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Androgenic Effects of Testosterone - Diagram.webp|660]]
 
 *Lecture Slides Photos, R2 · Androgenic effects of testosterone, RLS p. 10*
 
-![[Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.webp|600]]
 
 *3rd Party, R2 · Table · Overview of androgens*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Testosterone and Gonadotropins Across Lifespan - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Testosterone and Gonadotropins Across Lifespan - Diagram.webp|620]]
 
 *Lecture Slides Photos, R2 · Testosterone and gonadotropins across the lifespan, RLS p. 28*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Negative Feedback Control of HPT Axis - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Negative Feedback Control of HPT Axis - Diagram.webp|600]]
 
 *Lecture Slides Photos, R2 · Negative feedback control of the hypothalamic-pituitary-testis axis, RLS p. 29*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Clinical Significance of HPG Feedback Control - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Clinical Significance of HPG Feedback Control - Diagram.webp|700]]
 
 *Lecture Slides Photos, R2 · Clinical significance of HPG feedback control with exogenous testosterone, RLS p. 32*
 
-![[Repro/Other/Media/3rd Party/R2/Gametes produced per primordial germ cell - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Gametes produced per primordial germ cell - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Gametes produced per primordial germ cell*
 
-![[Repro/Other/Media/3rd Party/R2/Spermatogonium and spermatozoon mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Spermatogonium and spermatozoon mnemonic - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Spermatogonium and spermatozoon mnemonic*
 
-![[Repro/Other/Media/3rd Party/R2/Ejaculatory pathway mnemonic (SEVEN UP) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Ejaculatory pathway mnemonic (SEVEN UP) - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Ejaculatory pathway mnemonic (SEVEN UP)*
 
-![[Repro/Other/Media/3rd Party/R2/PDE-5 inhibitors and erection - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/PDE-5 inhibitors and erection - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · PDE-5 inhibitors and erection*
 
-![[Repro/Other/Media/3rd Party/R2/Male sexual response innervation mnemonic (Point, Squeeze, Shoot) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Male sexual response innervation mnemonic (Point, Squeeze, Shoot) - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Male sexual response innervation mnemonic (Point, Squeeze, Shoot)*
 
-![[Repro/Other/Media/3rd Party/R2/S2-S4 penile innervation mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/S2-S4 penile innervation mnemonic - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · S2-S4 penile innervation mnemonic*
 
@@ -378,7 +378,7 @@ flowchart TD
     - The details of each genetic defect are not required
     - **Their effect on the feedback loop is required**
 
-![[Repro/Other/Media/Lecture Slides Photos/R3/Thyroid Axis Feedback Loop - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R3/Thyroid Axis Feedback Loop - Diagram.webp|560]]
 
 *Lecture Slides Photos, R3 · Thyroid axis feedback loop, RLS p. 22*
 
@@ -386,7 +386,7 @@ flowchart TD
 
 *3rd Party, R3 and R6 · Diagram · Prolactin and amenorrhea*
 
-![[Repro/Other/Media/3rd Party/R3/Hymen atresia - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R3/Hymen atresia - Pearl.webp|560]]
 
 *3rd Party, R3 · Pearl · Hymen atresia*
 
@@ -405,19 +405,19 @@ flowchart TD
 > - Product durations and effectiveness figures are source-specific
 > - They must not be treated as current prescribing guidance
 
-![[Repro/Other/Media/3rd Party/R1/Estrogen and thrombosis risk - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Estrogen and thrombosis risk - Pearl.webp|560]]
 
 *3rd Party, R1 and R4 · Pearl · Estrogen and thrombosis risk*
 
-![[Repro/Other/Media/3rd Party/R1/Copper IUD heavy menstrual bleeding (caution) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Copper IUD heavy menstrual bleeding (caution) - Pearl.webp|560]]
 
 *3rd Party, R1 · Pearl · Copper IUD heavy menstrual bleeding (caution)*
 
-![[Repro/Other/Media/3rd Party/R1/Overview of combined hormonal contraceptives - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Overview of combined hormonal contraceptives - Table.webp|620]]
 
 *3rd Party, R1 · Table · Overview of combined hormonal contraceptives*
 
-![[Repro/Other/Media/3rd Party/R1/Emergency contraception - Table.png|560]]
+![[Repro/Other/Media/3rd Party/R1/Emergency contraception - Table.webp|560]]
 
 *3rd Party, R1 · Table · Emergency contraception*
 
@@ -453,47 +453,47 @@ flowchart TD
 - **Breast tenderness and hot flashes point to menopause rather than hypothyroidism**
     - Hypothyroidism is suggested by high TSH with low T4
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Phases of Menopause - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Phases of Menopause - Diagram.webp|600]]
 
 *Lecture Slides Photos, R4 · Phases of menopause, RLS p. 4*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Transition - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Transition - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause transition, RLS p. 6, source Lentz Comprehensive Gynecology 6E and Te Velde et al. 1998*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Estrone Excretion Across Lifespan - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Estrone Excretion Across Lifespan - Diagram.webp|560]]
 
 *Lecture Slides Photos, R4 · Estrone as the major estrogen across the lifespan, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Hormone Levels LH and FSH - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Hormone Levels LH and FSH - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause hormone levels for LH and FSH, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/HAVOCS Symptoms of Menopause - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/HAVOCS Symptoms of Menopause - Diagram.webp|560]]
 
 *Lecture Slides Photos, R4 · HAVOCS and the timing of menopausal symptoms, RLS p. 10*
 
-![[Repro/Other/Media/3rd Party/R4/Menopausal symptoms mnemonic (HAVOCS) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R4/Menopausal symptoms mnemonic (HAVOCS) - Pearl.webp|560]]
 
 *3rd Party, R4 · Pearl · Menopausal symptoms mnemonic (HAVOCS)*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Hot Flash Thermoregulation Medial Preoptic Area - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Hot Flash Thermoregulation Medial Preoptic Area - Diagram.webp|600]]
 
 *Lecture Slides Photos, R4 · Thermoneutral zone narrowing in peri and postmenopausal hot flashes, RLS p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause leads to osteoporosis, RLS p. 17, source Cecil Essentials of Medicine ch. 75, the source slide clips some edge labels*
 
-![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.webp|620]]
 
 *3rd Party, R4 · Table · Underlying physiology of menopause symptoms*
 
-![[Repro/Other/Media/3rd Party/R4/Smoking and menopause onset - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R4/Smoking and menopause onset - Pearl.webp|560]]
 
 *3rd Party, R4 · Pearl · Smoking and menopause onset*
 
-![[Repro/Other/Media/3rd Party/R4/Estrogen and colon cancer risk - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R4/Estrogen and colon cancer risk - Pearl.webp|560]]
 
 *3rd Party, R4 · Pearl · Estrogen and colon cancer risk*
 
@@ -572,27 +572,27 @@ flowchart TD
 - This is a textbook-chapter reading set with no lecturer emphasis
     - The anatomy half of the review title is not covered by the supplied chapters
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Sexual Differentiation Pathway - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Sexual Differentiation Pathway - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Sexual differentiation pathway from indifferent gonad to phenotypic sex, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Sexually Indifferent Duct System - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Sexually Indifferent Duct System - Diagram.webp|600]]
 
 *Lecture Slides Photos, R5 · Sexually indifferent duct system, RLS p. 6*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Male and Female Genital Tract Development - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Male and Female Genital Tract Development - Diagram.webp|640]]
 
 *Lecture Slides Photos, R5 · Male and female genital tract development from the Wolffian and Müllerian ducts, RLS p. 7*
 
-![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.webp|620]]
 
 *3rd Party, R5 · Table · Differences of sex development*
 
-![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.webp|600]]
 
 *3rd Party, R5 · Table · Development of external genitalia*
 
-![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Default sex in sexual development*
 
@@ -639,35 +639,35 @@ flowchart TD
 - **The lecturer says students need to know the umbilical flow direction**
 - The detail of villus development is not taught
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Fertilization to Blastocyst Implantation - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Fertilization to Blastocyst Implantation - Diagram.webp|460]]
 
 *Lecture Slides Photos, R5 · Fertilization to blastocyst implantation, RLS p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Trophoblast Development and Implantation - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Trophoblast Development and Implantation - Diagram.webp|560]]
 
 *Lecture Slides Photos, R5 · Trophoblast development and implantation across days 5 to 12, RLS p. 12*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Implantation Cytotrophoblast and Syncytiotrophoblast - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Implantation Cytotrophoblast and Syncytiotrophoblast - Diagram.webp|420]]
 
 *Lecture Slides Photos, R5 · Cytotrophoblast and syncytiotrophoblast at implantation, RLS p. 13*
 
-![[Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Cytotrophoblast vs syncytiotrophoblast mnemonic*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/HCG Rescue of Corpus Luteum Hormone Levels - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/HCG Rescue of Corpus Luteum Hormone Levels - Diagram.webp|440]]
 
 *Lecture Slides Photos, R5 · Cycle hormone graph shown on the hCG rescue slide, RLS p. 14*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Maternal Placental Fetal Unit - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Maternal Placental Fetal Unit - Diagram.webp|620]]
 
 *Lecture Slides Photos, R5 · Maternal–placental–fetal unit, RLS p. 15*
 
-![[Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.webp|560]]
 
 *3rd Party, R5 and R7 · Pearl · Umbilical vein and artery blood flow direction*
 
-![[Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.webp|560]]
 
 *3rd Party, R5 and R7 · Pearl · Umbilical artery vs vein oxygenation*
 
@@ -692,27 +692,27 @@ flowchart TD
 - The lecturer says students need to know how cardiac output differs between trimesters
 - Textbook placental hormones beyond the five on the slide are not the focus
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.png|340]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.webp|340]]
 
 *Lecture Slides Photos, R5 · Steroid synthesis from cholesterol to estriol, RLS p. 19*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.webp|440]]
 
 *Lecture Slides Photos, R5 · Placental progesterone and estriol synthesis across mother, placenta, and fetus, RLS p. 19*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Hormones of Pregnancy - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Hormones of Pregnancy - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Hormones of pregnancy across weeks, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Hormone Levels During Pregnancy - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Hormone Levels During Pregnancy - Diagram.webp|560]]
 
 *Lecture Slides Photos, R5 · hCG, estrogens, and progesterone across pregnancy to parturition, RLS p. 24*
 
-![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Unconjugated estriol in prenatal screening*
 
-![[Repro/Other/Media/3rd Party/R5/Insulin therapy for diabetes in pregnancy - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Insulin therapy for diabetes in pregnancy - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Insulin therapy for diabetes in pregnancy*
 
@@ -720,11 +720,11 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Physiological changes in pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Maternal cardiopulmonary adaptations to pregnancy - Table.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Maternal cardiopulmonary adaptations to pregnancy - Table.webp|560]]
 
 *3rd Party, R5 · Table · Maternal cardiopulmonary adaptations to pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Hypercoagulability in pregnancy - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Hypercoagulability in pregnancy - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Hypercoagulability in pregnancy*
 
@@ -775,15 +775,15 @@ flowchart TD
 - **Phase 4 oxytocin constricts spiral arterioles to stop bleeding**
     - Falling estrogen and progesterone shrink the uterus and free prolactin to act
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Fetal hypothalamic–pituitary–adrenal axis, RLS p. 25, the source slide clips the right edge*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Cervical Stretch Oxytocin Positive Feedback - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Cervical Stretch Oxytocin Positive Feedback - Diagram.webp|520]]
 
 *Lecture Slides Photos, R5 · Cervical stretch and oxytocin positive feedback, RLS p. 26*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Phases of Parturition and Stages of Labor full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Phases of Parturition and Stages of Labor full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R5 · Phases of parturition and stages of labor, RLS p. 27*
 
@@ -814,11 +814,11 @@ flowchart TD
     - Stress that suppresses oxytocin impairs let-down
 - **The lecturer names postpartum depression and sympathetic stimulation as the most important psychological inhibitors of lactation**
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Lactation full slide - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Lactation full slide - Diagram.webp|600]]
 
 *Lecture Slides Photos, R5 · Lactation is blocked in pregnancy and starts after delivery, RLS p. 32*
 
-![[Repro/Other/Media/Lecture Slides Photos/R6/Mammary Gland Structure and Milk Ejection full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R6/Mammary Gland Structure and Milk Ejection full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R6 · Mammary gland structure and milk ejection, RLS p. 10*
 
@@ -826,23 +826,23 @@ flowchart TD
 
 *3rd Party, R5 and R6 · Diagram and histology · Normal breast*
 
-![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.webp|620]]
 
 *3rd Party, R5 and R6 · Diagram · Milk production*
 
-![[Repro/Other/Media/3rd Party/R6/Prolactin function - Diagram.png|560]]
+![[Repro/Other/Media/3rd Party/R6/Prolactin function - Diagram.webp|560]]
 
 *3rd Party, R6 · Diagram · Prolactin function*
 
-![[Repro/Other/Media/3rd Party/R6/Stimulation of milk production and ejection - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R6/Stimulation of milk production and ejection - Diagram.webp|620]]
 
 *3rd Party, R6 · Diagram · Stimulation of milk production and ejection*
 
-![[Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.webp|560]]
 
 *3rd Party, R5 and R6 · Pearl · Acidophil hormones (PiG on Acid)*
 
-![[Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.webp|560]]
 
 *3rd Party, R5 and R6 · Pearl · Breast milk passive immunity*
 
@@ -910,39 +910,39 @@ flowchart TD
 - A patent foramen ovale or ductus arteriosus fails to close, and the key puts the first effect on the right heart
     - **Indomethacin and ibuprofen promote ductal closure in premature infants**
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Fetal Circulation - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Fetal Circulation - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Fetal circulation, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Vascular Resistance Fetus to Adult - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Vascular Resistance Fetus to Adult - Diagram.webp|440]]
 
 *Lecture Slides Photos, R7 · Pulmonary vascular resistance from fetus to adult, RLS p. 6, source Cabral and Belik 2013*
 
-![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.webp|520]]
 
 *3rd Party, R7 · Diagram · Fetal circulatory shunts*
 
-![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Right vs left heart pressure in fetal circulation*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Transition to Neonatal Circulation full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Transition to Neonatal Circulation full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R7 · Transition to the neonatal circulation after cord clamping, RLS p. 7, source Josephsen and Strand 2017*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.webp|640]]
 
 *Lecture Slides Photos, R7 · Summary of the transition from fetal to neonatal circulation, RLS p. 9*
 
-![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.webp|620]]
 
 *3rd Party, R7 · Table · Postnatal adaptation of fetal circulation*
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Ductus arteriosus mnemonic*
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Ductus arteriosus patency and prostaglandins (FEEtal)*
 
@@ -968,7 +968,7 @@ flowchart TD
 - Pathological jaundice causes need only be recognized by name
 - **The lecturer says to focus on circulation and its transition and on the lung and surfactant**
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Pulmonary surfactant and alveolar surface tension, RLS p. 8*
 
@@ -976,39 +976,39 @@ flowchart TD
 
 *3rd Party, R7 · Diagram · Stages of lung development*
 
-![[Repro/Other/Media/3rd Party/R7/Antenatal glucocorticoids for fetal lung maturity - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Antenatal glucocorticoids for fetal lung maturity - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Antenatal glucocorticoids for fetal lung maturity*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Thermoregulation Control Pathways in Neonates - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Thermoregulation Control Pathways in Neonates - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Control of heat production and heat loss, RLS p. 12*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Non-Shivering Thermogenesis via BAT full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Non-Shivering Thermogenesis via BAT full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R7 · Non-shivering thermogenesis through brown adipose tissue, RLS p. 13*
 
-![[Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · Newborn protection against cooling*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Bilirubin Metabolism - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Bilirubin Metabolism - Diagram.webp|520]]
 
 *Lecture Slides Photos, R7 · Bilirubin metabolism in adults, RLS p. 14*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.webp|440]]
 
 *Lecture Slides Photos, R7 · Unconjugated versus conjugated bilirubin, RLS p. 14*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, R7 · Jaundiced newborn, RLS p. 15*
 
-![[Repro/Other/Media/3rd Party/R7/APGAR mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R7/APGAR mnemonic - Pearl.webp|560]]
 
 *3rd Party, R7 · Pearl · APGAR mnemonic*
 
-![[Repro/Other/Media/3rd Party/R7/Calculation of the Apgar score - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Calculation of the Apgar score - Table.webp|620]]
 
 *3rd Party, R7 · Table · Calculation of the Apgar score*
 
@@ -1040,19 +1040,19 @@ flowchart TD
 - A skilled OB/GYN feels normal ovaries only about half the time
 - The normal ovary is about the size of an almond and the cervix feels like the tip of the nose
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Speculum Types Graves Duckbill - Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Speculum Types Graves Duckbill - Photo.webp|420]]
 
 *Lecture Slides Photos, RX · A Graves or duckbill speculum, Stanford Medicine 25 pelvic exam page capture*
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Pederson vs Graves Speculum Sizes - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Pederson vs Graves Speculum Sizes - Diagram.webp|560]]
 
 *Lecture Slides Photos, RX · Pederson versus Graves speculum, Stanford Medicine 25 pelvic exam page capture*
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Position of Uterus - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Position of Uterus - Diagram.webp|420]]
 
 *Lecture Slides Photos, RX · Positions of the uterus from retroverted to anteverted, Stanford Medicine 25 pelvic exam page capture*
 
-| ![[Repro/Other/Media/Lecture Slides Photos/RX/Lichen Sclerosis - Clinical Photo.png\|215]] | ![[Repro/Other/Media/Lecture Slides Photos/RX/Yeast Vulvovaginitis - Clinical Photo.png\|215]] | ![[Repro/Other/Media/Lecture Slides Photos/RX/Trichomonas Strawberry Cervix - Clinical Photo.png\|215]] |
+| ![[Repro/Other/Media/Lecture Slides Photos/RX/Lichen Sclerosis - Clinical Photo.webp\|215]] | ![[Repro/Other/Media/Lecture Slides Photos/RX/Yeast Vulvovaginitis - Clinical Photo.webp\|215]] | ![[Repro/Other/Media/Lecture Slides Photos/RX/Trichomonas Strawberry Cervix - Clinical Photo.webp\|215]] |
 |:--:|:--:|:--:|
 | *Lecture Slides Photos, RX · Lichen sclerosis* | *Lecture Slides Photos, RX · Yeast vulvovaginitis* | *Lecture Slides Photos, RX · Trichomonas infection with a strawberry cervix* |
 
@@ -1079,19 +1079,19 @@ flowchart TD
 - Loss of prostate basal cell staining is suspicious and warrants further evaluation without being a diagnosis
     - Testicular atrophy loses the dense multilayered germinal epithelium
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Proliferative vs Secretory vs Premenstrual Endometrium - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Proliferative vs Secretory vs Premenstrual Endometrium - Histology.webp|560]]
 
 *Lecture Slides Photos, R9 · Proliferative, secretory, and premenstrual endometrium, RLS p. 25*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Labeled - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Labeled - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · Labeled Graafian follicle for the testing example, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Cervical Squamocolumnar Junction Metaplasia - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Cervical Squamocolumnar Junction Metaplasia - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · Columnar glandular cells, squamocolumnar junction, and squamous metaplasia, RLS p. 30, Robbins Fig 22.12*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate p63 Immunostain - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate p63 Immunostain - Histology.webp|460]]
 
 *Lecture Slides Photos, R9 · First case with anti-p63 immunostain, RLS p. 42*
 
@@ -1123,11 +1123,11 @@ flowchart TD
 | **Drug** | Leuprolide every 1, 3, or 6 months, effective equally |
 | **Monitoring** | LH, FSH, and sex steroids at baseline and on treatment, plus clinical response |
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Pubertal Events by Sex - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Pubertal Events by Sex - Diagram.webp|560]]
 
 *Lecture Slides Photos, R13 · Sequence of pubertal events in males and females, RLS p. 26*
 
-![[Repro/Other/Media/Lecture Slides Photos/R14.2/SMR Female Breast and Pubic Hair Stages - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R14.2/SMR Female Breast and Pubic Hair Stages - Diagram.webp|420]]
 
 *Lecture Slides Photos, R14.2 · Female breast and pubic hair stages, RLS p. 10*
 
@@ -1194,7 +1194,7 @@ flowchart TD
 
 *Course study map of the secondary amenorrhea workup using the progestin challenge and FSH*
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.webp|620]]
 
 *Lecture Slides Photos, R19 · Full primary amenorrhea algorithm, RLS p. 171*
 
@@ -1224,7 +1224,7 @@ flowchart TD
 | **Treatment** | Lifestyle first, hormones for intolerable symptoms, progestogen if uterus, under 60 or within 10 years |
 | **Athlete** | Energy deficit, low pulsatile GnRH, check pregnancy, TSH, prolactin |
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.webp|460]]
 
 *Lecture Slides Photos, R30 · FSH and estradiol around the final menstrual period, RLS p. 36*
 
@@ -1253,7 +1253,7 @@ flowchart TD
 | **Risks** | No routine factor V Leiden screening<br>Pills contraindicated in the first 21 days postpartum |
 | **Androgens** | Testosterone esters in oil, oral 17-alkylated drugs with liver toxicity<br>Danazol treats hereditary angioedema |
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · DVT rate with the pill and factor V Leiden, RLS p. 41*
 
@@ -1274,7 +1274,7 @@ flowchart TD
 | **Fulvestrant** | Pure ER antagonist for resistant disease |
 | **Abortion** | Mifepristone 600 micrograms, misoprostol 400 micrograms 2 days later, 95% effective in 7 weeks |
 
-![[Repro/Other/Media/Lecture Slides Photos/R25/Aromatase Inhibitors Mechanism - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R25/Aromatase Inhibitors Mechanism - Diagram.webp|560]]
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors and the androgen to estrogen conversion, RLS p. 66*
 
@@ -1303,15 +1303,15 @@ flowchart TD
 | **Endometrium on US** | Thin early, triple line near ovulation, thick hyperechoic secretory |
 | **1 CAIS** | Complete form most common, testes give hormones for body shape and bone mass, no endometrial cancer risk |
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R11 · Müllerian duct anomalies of the uterus, RLS p. 30*
 
-![[Repro/Other/Media/Lecture Slides Photos/R32/CAIS Blind Ending Vaginal Pouch MRI - Radiograph.png|330]] ![[Repro/Other/Media/Lecture Slides Photos/R32/CAIS Undescended Testes MRI - Radiograph.png|330]]
+![[Repro/Other/Media/Lecture Slides Photos/R32/CAIS Blind Ending Vaginal Pouch MRI - Radiograph.webp|330]] ![[Repro/Other/Media/Lecture Slides Photos/R32/CAIS Undescended Testes MRI - Radiograph.webp|330]]
 
 *Lecture Slides Photos, R32 · CAIS sagittal MRI with blind-ending vaginal pouch (left) and axial MRI with undescended testes (right), RLS p. 2*
 
-![[Repro/Other/Media/Lecture Slides Photos/R32/Bicornuate Uterus MRI - Radiograph.png|330]] ![[Repro/Other/Media/Lecture Slides Photos/R32/Bicornuate Uterus HSG - Radiograph.png|330]]
+![[Repro/Other/Media/Lecture Slides Photos/R32/Bicornuate Uterus MRI - Radiograph.webp|330]] ![[Repro/Other/Media/Lecture Slides Photos/R32/Bicornuate Uterus HSG - Radiograph.webp|330]]
 
 *Lecture Slides Photos, R32 · Bicornuate uterus on MRI (left) and hysterosalpingogram (right), RLS p. 13*
 
@@ -1343,23 +1343,23 @@ flowchart TD
 | **Vaginal tumors** | VAIN shows p16 block positivity<br>Clear cell carcinoma follows in utero DES<br>Vaginal squamous carcinoma is usually secondary |
 | **2 Child with discharge** | Trichomonas, metronidazole once, treat partners, test for STIs, report |
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Candida Shish Kebab Pap Smear - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Candida Shish Kebab Pap Smear - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Shish kebab pattern on Pap smear, RLS p. 13*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Clue Cells Wet Prep - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Clue Cells Wet Prep - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Clue cells and cells that are not clue cells on wet prep, RLS p. 21*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Trichomonas Pap Smear with Arrows - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Trichomonas Pap Smear with Arrows - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Ghost-like Trichomonas marked by an arrow, RLS p. 28*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/HSV Multinucleated Cell Molding - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/HSV Multinucleated Cell Molding - Histology.webp|420]]
 
 *Lecture Slides Photos, R10 · Multinucleation, molding, and margination, RLS p. 35*
 
-![[Repro/Other/Media/Lecture Slides Photos/R10/Classic vs Differentiated VIN full slide - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R10/Classic vs Differentiated VIN full slide - Diagram.webp|620]]
 
 *Lecture Slides Photos, R10 · Classic against differentiated VIN with their carcinomas, RLS p. 55*
 
@@ -1401,11 +1401,11 @@ flowchart TD
 | **Vulvar cancer** | Squamous 80–90%, melanoma 5%, HPV-associated or dVIN pathway, inguinal nodes first |
 | **Vulvar Paget** | Usually in situ, wide local excision, recurrence up to about 60% |
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · Spectrum of CIN from normal epithelium to CIN III, RLS p. 26*
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.webp|620]]
 
 *Lecture Slides Photos, R28 · HPV-associated and HPV-independent vulvar progression, RLS p. 19*
 
@@ -1420,11 +1420,11 @@ flowchart TD
 | **Treatment** | Hysterectomy with sentinel node mapping, adjuvant therapy by risk, recurrence at the vaginal cuff |
 | **Uterus** | Fibroids by location, polyp has a single feeding vessel, saline sonography sorts cavity lesions |
 
-![[Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.webp|460]]
 
 *Lecture Slides Photos, R27 · Panels A to D from proliferative endometrium to EIN, RLS p. 41*
 
-![[Repro/Other/Media/Lecture Slides Photos/R32/Endometrial Polyp Single Feeding Vessel Ultrasound - Echo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R32/Endometrial Polyp Single Feeding Vessel Ultrasound - Echo.webp|420]]
 
 *Lecture Slides Photos, R32 · Endometrial polyp with a single feeding vessel on saline sonography, RLS p. 17*
 
@@ -1476,31 +1476,31 @@ flowchart TD
 
 *Course study map of ovarian tumor type by marker*
 
-![[Repro/Other/Media/Lecture Slides Photos/R31/Epithelial Ovarian Tumors US and CT - Radiograph.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R31/Epithelial Ovarian Tumors US and CT - Radiograph.webp|620]]
 
 *Lecture Slides Photos, R31 · Complex mucinous epithelial tumor on ultrasound and CT, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R32/Meigs Syndrome Ultrasound - Echo.png|330]] ![[Repro/Other/Media/Lecture Slides Photos/R32/Meigs Syndrome Coronal CT - CT.png|330]]
+![[Repro/Other/Media/Lecture Slides Photos/R32/Meigs Syndrome Ultrasound - Echo.webp|330]] ![[Repro/Other/Media/Lecture Slides Photos/R32/Meigs Syndrome Coronal CT - CT.webp|330]]
 
 *Lecture Slides Photos, R32 · Solid ovarian mass on ultrasound (left) and coronal CT with effusion, mass, and ascites (right), RLS p. 15*
 
-![[Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma Gross - Gross.png|330]] ![[Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma CT - CT.png|330]]
+![[Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma Gross - Gross.webp|330]] ![[Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma CT - CT.webp|330]]
 
 *Lecture Slides Photos, R31 · Mature teratoma gross specimen (left) and CT with fat and calcification (right), RLS p. 25*
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.webp|420]]
 
 *Lecture Slides Photos, R12 · Granulosa cell tumor with Call-Exner bodies, RLS p. 103*
 
-![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 2 - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 2 - Histology.webp|420]]
 
 *Lecture Slides Photos, R29 · Case 5 bladder biopsy with muscle invasion, Case packet p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R31/Germ Cell Tumor Classification Flowchart - Algorithm.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R31/Germ Cell Tumor Classification Flowchart - Algorithm.webp|560]]
 
 *Lecture Slides Photos, R31 · Germ cell tumor classification flowchart, RLS p. 23*
 
-![[Repro/Other/Media/Lecture Slides Photos/R32/Bell Clapper Deformity and Torsion Illustration - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R32/Bell Clapper Deformity and Torsion Illustration - Diagram.webp|460]]
 
 *Lecture Slides Photos, R32 · Normal anatomy, bell clapper deformity, and torsion, RLS p. 6*
 
@@ -1548,19 +1548,19 @@ flowchart TD
 | **Moles** | Complete 46,XX p57 negative, partial triploid p57 positive |
 | **GTN** | Invasive mole, choriocarcinoma, PSTT, ETT, with hCG follow-up after suction D&C |
 
-![[Repro/Other/Media/Lecture Slides Photos/R17/Origin of Complete and Partial Moles Diagram with Legend - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R17/Origin of Complete and Partial Moles Diagram with Legend - Diagram.webp|560]]
 
 *Lecture Slides Photos, R17 · Origin of complete and partial hydatidiform moles, RLS p. 15*
 
-![[Repro/Other/Media/Lecture Slides Photos/R17/Complete Mole Vesicles Gross - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R17/Complete Mole Vesicles Gross - Gross.webp|420]]
 
 *Lecture Slides Photos, R17 · Complete mole vesicles, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R17/Partial Mole Gross - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R17/Partial Mole Gross - Gross.webp|420]]
 
 *Lecture Slides Photos, R17 · Partial mole, gross, RLS p. 27*
 
-![[Repro/Other/Media/Lecture Slides Photos/R17/Ectopic Pregnancy Fallopian Tube Gross - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R17/Ectopic Pregnancy Fallopian Tube Gross - Gross.webp|420]]
 
 *Lecture Slides Photos, R17 · Tubal ectopic pregnancy, gross, RLS p. 7*
 
@@ -1628,7 +1628,7 @@ flowchart TD
 
 *Course study map of the classification and severe-feature treatment of hypertension in pregnancy*
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · Vessel remodeling, VEGF, PlGF, and sFlt1 in normal pregnancy and preeclampsia, RLS p. 29*
 
@@ -1653,7 +1653,7 @@ flowchart TD
 | **Exam** | Leopold maneuvers, fetal heart rate 110 to 150 with variability, dilation, effacement, station |
 | **Newborn** | APGAR appearance, pulse, grimace, activity, respiration<br>Surfactant lack causes respiratory distress syndrome |
 
-![[Repro/Other/Media/Lecture Slides Photos/R14.1/Labor Curve Phases and Stages - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R14.1/Labor Curve Phases and Stages - Diagram.webp|560]]
 
 *Lecture Slides Photos, R14.1 · Labor curve with latent and active phases and the three stages, RLS p. 29*
 
@@ -1679,15 +1679,15 @@ flowchart TD
 | **Gestational diabetes** | Screen at 24–28 weeks, diet first, half the plate vegetables |
 | **Twins and lactation** | 300, 340, and 452 calories per baby, iron 60 mg later, lactation adds 330–400 kcal and iron falls to 9 mg |
 
-![[Repro/Other/Media/Lecture Slides Photos/R33/Neural Tube Defects Before and After Folic Acid Fortification - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R33/Neural Tube Defects Before and After Folic Acid Fortification - Diagram.webp|460]]
 
 *Lecture Slides Photos, R33 · Neural tube defects before and after folic acid fortification, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R33/Safe Internal Temperatures for Food Safety - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R33/Safe Internal Temperatures for Food Safety - Diagram.webp|560]]
 
 *Lecture Slides Photos, R33 · Safe internal temperatures by food type, RLS p. 24*
 
-![[Repro/Other/Media/Lecture Slides Photos/R33/Micronutrient RDI Comparison Non-Pregnant Pregnant Lactation - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R33/Micronutrient RDI Comparison Non-Pregnant Pregnant Lactation - Diagram.webp|420]]
 
 *Lecture Slides Photos, R33 · Micronutrient RDI comparison for non-pregnant, pregnant, and lactating women, RLS p. 32*
 
@@ -1729,23 +1729,23 @@ flowchart TD
 | **Future** | Genetic panels, PARP inhibitors, anti-HER2 drugs, pembrolizumab, neoadjuvant therapy |
 | **Breast** | Invasive ductal up to 80%, risk assessment by 25, high-risk screening adds annual MRI |
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Major pathways of breast cancer development, RLS p. 47*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · BI-RADS categories, RLS p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.webp|420]]
 
 *Lecture Slides Photos, R18 · Spiculated invasive carcinoma on mammography, RLS p. 56*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Inflammatory Carcinoma Clinical Photo - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Inflammatory Carcinoma Clinical Photo - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R18 · Inflammatory carcinoma with a diffusely red swollen breast, RLS p. 66*
 
-![[Repro/Other/Media/Lecture Slides Photos/R31/Breast Density Categories A-D - Radiograph.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R31/Breast Density Categories A-D - Radiograph.webp|560]]
 
 *Lecture Slides Photos, R31 · Breast density categories A to D, RLS p. 5*
 
@@ -1796,19 +1796,19 @@ flowchart TD
 | **4 Hydrocele** | Fluid between tunica layers, communicating means a patent processus vaginalis |
 | **4 Prostate** | BPH dual layer versus cancer single layer, p63 lost, racemase positive, TURP transition zone |
 
-![[Repro/Other/Media/Lecture Slides Photos/R16/Testicular GCT Histogenesis - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R16/Testicular GCT Histogenesis - Diagram.webp|620]]
 
 *Lecture Slides Photos, R16 · Histogenesis of testicular germ cell tumors, RLS p. 37*
 
-![[Repro/Other/Media/Lecture Slides Photos/R22/Gleason Grade Score Group - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R22/Gleason Grade Score Group - Diagram.webp|560]]
 
 *Lecture Slides Photos, R22 · Gleason grade, score, and grade group, RLS p. 41*
 
-![[Repro/Other/Media/Lecture Slides Photos/R16/Seminoma Gross Cut Surface with caption - Gross.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R16/Seminoma Gross Cut Surface with caption - Gross.webp|420]]
 
 *Lecture Slides Photos, R16 · Seminoma gross cut surface, RLS p. 38*
 
-![[Repro/Other/Media/Lecture Slides Photos/R32/Testicular Torsion Intraoperative Photo - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R32/Testicular Torsion Intraoperative Photo - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R32 · Intraoperative photo of a torsed testicle, RLS p. 6*
 
@@ -1857,15 +1857,15 @@ flowchart TD
 | **Voiding trial** | Pass if more out than in with residual not rising |
 | **5 Hematuria** | Urine cytology cannot show invasion, cystoscopy is gold standard, BCG for high-risk NMIBC |
 
-![[Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.webp|620]]
 
 *Lecture Slides Photos, R15 · Classification of urothelial lesions, RLS p. 22*
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.webp|560]]
 
 *Lecture Slides Photos, R23 · Nerve pathways in bladder control and the mode of action of OAB drugs, RLS p. 25*
 
-![[Repro/Other/Media/Lecture Slides Photos/R15/Low Grade Papillary Urothelial Carcinoma Histology with caption - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R15/Low Grade Papillary Urothelial Carcinoma Histology with caption - Histology.webp|420]]
 
 *Lecture Slides Photos, R15 · Low-grade papillary urothelial carcinoma, RLS p. 28*
 
@@ -1902,7 +1902,7 @@ flowchart TD
 | **Mirabegron** | Beta-3 agonist, Gs, cAMP, hypertension |
 | **BPH** | Tamsulosin alpha-1A and 1D, finasteride and dutasteride 5-alpha reductase |
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.webp|560]]
 
 *Lecture Slides Photos, R24 · Antimicrobials for uncomplicated lower UTI, RLS p. 7*
 

@@ -21,7 +21,7 @@ status: active
 > Supplemental visual-library entry. Congenital heart disease has not yet been formally completed
 > in the lecture sequence.
 
-![[Patent ductus arteriosus.png|900]]
+![[Patent ductus arteriosus.webp|900]]
 *Supplemental anatomy and association summary for persistent patency of the ductus arteriosus.*
 
 ## In Clinical Cardiology (C39)
@@ -46,22 +46,22 @@ and **80% below 1,200 g**.
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Cardiac hemodynamics in patent ductus arteriosus.png|900]]
+![[Cardiac hemodynamics in patent ductus arteriosus.webp|900]]
 *Supplemental Cardio Picture: Cardiac hemodynamics in patent ductus arteriosus.*
 
-![[Cardiac oxygenation in patent ductus arteriosus.png|900]]
+![[Cardiac oxygenation in patent ductus arteriosus.webp|900]]
 *Supplemental Cardio Picture: Cardiac oxygenation in patent ductus arteriosus.*
 
-![[Evolution of the pressure gradient & murmur associated with ductus arteriosus.png|900]]
+![[Evolution of the pressure gradient & murmur associated with ductus arteriosus.webp|900]]
 *Supplemental Cardio Picture: Evolution of the pressure gradient & murmur associated with ductus arteriosus.*
 
-![[Heart murmur in patent ductus arteriosus.png|900]]
+![[Heart murmur in patent ductus arteriosus.webp|900]]
 *Supplemental Cardio Picture: Heart murmur in patent ductus arteriosus.*
 
-![[Hemodynamics of patent ductus arteriosus.png|900]]
+![[Hemodynamics of patent ductus arteriosus.webp|900]]
 *Supplemental Cardio Picture: Hemodynamics of patent ductus arteriosus.*
 
-![[Patent ductus arteriosus copy.png|900]]
+![[Patent ductus arteriosus copy.webp|900]]
 *Supplemental Cardio Picture: Patent ductus arteriosus.*
 
 <!-- cardio-pictures-2026-08-12:end -->

@@ -94,7 +94,7 @@ No explicit negative study guidance was identified.
 ## Related
 - Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 - [[Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
-- [[Pathology|Pathology]]
-- [[Diagnostics|Diagnostics]]
-- [[Clinical|Clinical]]
-- [[Pharmacology|Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Pathology|Pathology]]
+- [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]

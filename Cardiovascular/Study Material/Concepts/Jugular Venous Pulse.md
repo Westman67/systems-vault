@@ -53,22 +53,22 @@ estimate of RAP** (≈ [[Central Venous Pressure|CVP]]).
 > lives with the cardiac cycle.
 
 
-![[venous-respiratory-pump-jvp.png]]
+![[venous-respiratory-pump-jvp.webp]]
 *The actual RAP/JVP tracing during a normal inspiration (Fig. 19.15).*
 
-![[AFib JVP Waveform.png]]
+![[AFib JVP Waveform.webp]]
 
-![[Normal JVP waveform.png]]
-![[Jugular venous pulsation waveform.png]]
+![[Normal JVP waveform.webp]]
+![[Jugular venous pulsation waveform.webp]]
 *JVP waveform components (A, C, x, V, y) labeled against the normal tracing, plus cannon A waves
 (atrial contraction against a closed AV valve) for comparison.*
 *The normal A-C-x-V-y waveform, labeled against ventricular systole/diastole — the baseline every pathological waveform (cannon A, absent A in AFib, giant V) is read against.*
 *Atrial fibrillation — the A wave disappears on the JVP tracing.*
 
-![[Estimating CVP.png]]
+![[Estimating CVP.webp]]
 *Bedside CVP estimation from the JVP: CVP = JVP height + 5 cm (depth to right atrium).*
 
-![[Tricupsid Regurgitation JVP Waveform.png]]
+![[Tricupsid Regurgitation JVP Waveform.webp]]
 *Tricuspid regurgitation — a giant, fused CV wave replaces the normal C and V waves.*
 
 ## In Clinical Cardiology (C13)
@@ -100,7 +100,7 @@ it apart from a carotid pulsation**, and **what abnormal wave patterns imply**.
 person sitting upright they collapse, so persistent distention while upright (up to the jaw) is the
 abnormal bedside finding.
 
-![[clincard-jugular-venous-distention.png]]
+![[clincard-jugular-venous-distention.webp]]
 *Jugular venous distention, visible along the course of the external jugular vein.*
 
 ## Cardio Pictures visual atlas
@@ -108,13 +108,13 @@ abnormal bedside finding.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Jugular venous pressure tracings.png|900]]
+![[Jugular venous pressure tracings.webp|900]]
 *Normal and abnormal JVP waveforms in atrial fibrillation, tricuspid regurgitation, constriction, and tamponade.*
 
-![[JVD changes.png|900]]
+![[JVD changes.webp|900]]
 *Course-aligned supplemental visual — JVD changes.*
 
-![[JVP waves and abnormalities.png|900]]
+![[JVP waves and abnormalities.webp|900]]
 *Course-aligned supplemental visual — JVP waves and abnormalities.*
 
 ## Retrieval prompts

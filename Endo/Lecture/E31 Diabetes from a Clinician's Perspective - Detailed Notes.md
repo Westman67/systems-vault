@@ -42,7 +42,7 @@ cssclasses:
 
 ## Type 1 and type 2 compared
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 vs Type 2 Diabetes Comparison Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 vs Type 2 Diabetes Comparison Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Type 1 and type 2 diabetes by cause, onset, insulin, symptoms, and risk factors · RLS p. 9*
 
 - **Type 1 is an immune attack on insulin-producing cells, and type 2 is resistance to insulin that is still being made**
@@ -62,7 +62,7 @@ cssclasses:
 - **Three steps in order are genetic susceptibility, a trigger such as an infection or environmental agent, and autoantibodies that destroy the beta cells of the islets of Langerhans**
 - A relative with type 1 diabetes raises the risk 15-fold on the slide figure
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 Diabetes Progression Stages - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 Diabetes Progression Stages - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Genetic risk, immune activation, and the stages of beta cell loss · RLS p. 12*
 
 | Stage | Autoantibodies and glucose | Beta cells |
@@ -106,7 +106,7 @@ cssclasses:
     - Atherosclerotic cardiovascular disease
 - **Acanthosis nigricans is the exam sign of insulin resistance**, brown velvety plaques usually on the neck or axillae
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Acanthosis Nigricans Neck - Clinical Photo.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Acanthosis Nigricans Neck - Clinical Photo.webp|520]]
 *Lecture Slides Photos, E31 · Velvety brown plaques of acanthosis nigricans on the neck · RLS p. 16*
 
 - Recall link, adiponectin raises insulin sensitivity and fat oxidation and lowers hepatic gluconeogenesis, and its low level in obesity helps explain the link
@@ -155,7 +155,7 @@ flowchart LR
 
 ## Excess counter-regulatory hormones
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Insulin and Counter-Regulatory Hormone Balance - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Insulin and Counter-Regulatory Hormone Balance - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Insulin opposed by glucagon, growth hormone, cortisol, and epinephrine · RLS p. 20*
 
 | Source of excess | Disorder | Recall mechanism |
@@ -192,7 +192,7 @@ flowchart LR
     - 2-hour oral glucose tolerance test, with a baseline draw, 75 g of oral glucose, and a repeat draw 2 hours later
     - Hemoglobin A1c, the mean glucose over the prior 8–12 weeks
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Diagnostic Test Thresholds Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Diagnostic Test Thresholds Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Normal, prediabetes, and diabetes cutoffs for the three tests · RLS p. 25*
 
 | Test | Normal | Prediabetes | Diabetes |
@@ -253,7 +253,7 @@ flowchart LR
     - In a trial, time to stage 3 rose from an average of 24 months to 48 months
 - Longer-term results and other immune therapies are still being studied
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Teplizumab Delay of Type 1 Diabetes Progression - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Teplizumab Delay of Type 1 Diabetes Progression - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Teplizumab acts between stage 2 and stage 3 · RLS p. 35*
 
 - **Stage 2 is silent, so it is found mainly by antibody screening of siblings and other relatives of people with type 1**
@@ -287,19 +287,19 @@ flowchart LR
 
 ## Epidemiology
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/US Diabetes and Prediabetes Report Card - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/US Diabetes and Prediabetes Report Card - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · 2026 CDC counts of diabetes and prediabetes · RLS p. 39*
 
 - **About 40.1 million people in the US have diabetes, about 1 in 8**, and more than 1 in 4 adults with it do not know
 - **About 115.2 million adults have prediabetes, more than 2 in 5**, and more than 8 in 10 do not know
 - Prediabetes causes no symptoms, which makes screening a public health need
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/US Diabetes Prevalence Maps 2004 to 2019 - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/US Diabetes Prevalence Maps 2004 to 2019 - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · County prevalence of diagnosed diabetes rising from 2004 to 2019 · RLS p. 40*
 
 - Prevalence by group in 2017–2018 was highest in American Indian or Alaska Native adults
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Prevalence by Race and Ethnicity - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Prevalence by Race and Ethnicity - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Diagnosed diabetes by racial and ethnic group, 2017 to 2018 · RLS p. 41*
 
 | Group | Diagnosed diabetes |
@@ -389,13 +389,13 @@ flowchart LR
 - **Macular edema can occur at any stage and can threaten vision**
 - Proliferative disease, especially with macular edema, is treated by ophthalmology with intravitreal VEGF inhibitors or laser photocoagulation
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.webp|520]]
 *Lecture Slides Photos, E31 · Nonproliferative disease with hemorrhages, lipid exudates, and cotton wool spots · RLS p. 53*
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.webp|520]]
 *Lecture Slides Photos, E31 · Proliferative disease with new vessels at the disc · RLS p. 53*
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.webp|520]]
 *Lecture Slides Photos, E31 · Severe proliferative disease with traction detachment of the macula · RLS p. 53*
 
 *Sources RLS pp. 52–53, Tran pp. 9–10, LS pp. 35–36*
@@ -410,7 +410,7 @@ flowchart LR
 - **It is the most common cause of end-stage renal disease in US adults**
 - **Albuminuria is the screening test**
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Albuminuria Classification Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Albuminuria Classification Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Albuminuria classes by 24-hour excretion and spot albumin to creatinine ratio · RLS p. 55*
 
 | Class | 24-hour albumin | Spot albumin to creatinine ratio |
@@ -468,7 +468,7 @@ flowchart LR
 - **Examine for loss of protective sensation, arterial disease, current ulcers, and deformities**
 - **Foot care teaching is essential**
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Foot Care Tips - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Foot Care Tips - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · CDC foot care tips for people with diabetes · RLS p. 59*
 
 - Check feet daily and report cuts, redness, swelling, sores, blisters, corns, or calluses
@@ -525,13 +525,13 @@ flowchart LR
 
 ## Glucose monitoring
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Fingerstick Blood Glucose Monitoring - Clinical Photo.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Fingerstick Blood Glucose Monitoring - Clinical Photo.webp|520]]
 *Lecture Slides Photos, E31 · Capillary blood applied to a meter test strip · RLS p. 69*
 
 - **Self-monitoring uses a fingerstick capillary sample on a single-use strip**
 - A written log with notes on food, activity, and illness helps interpret the values
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Handwritten Blood Glucose Log - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Handwritten Blood Glucose Log - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Patient glucose log with comments · RLS p. 69*
 
 - **Continuous glucose monitoring (CGM) reads interstitial fluid glucose** through a tiny catheter under an adhesive patch
@@ -539,14 +539,14 @@ flowchart LR
     - Readings go by Bluetooth to a phone
     - The lecturer called it the biggest change in diabetes management, replacing fingersticks as the gold standard for assessing control
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Continuous Glucose Monitor Placement and Display - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Continuous Glucose Monitor Placement and Display - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Sensor application, wear site, and phone display · RLS p. 70*
 
 *Sources RLS pp. 69–70, Tran pp. 13–14, LS p. 48*
 
 ## Reading CGM data
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Dexcom Reading and Trend Arrow Guide - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Dexcom Reading and Trend Arrow Guide - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Color coding, trend arrows, and recent trace · RLS p. 71*
 
 | Trend arrow | Rate of change |
@@ -561,7 +561,7 @@ flowchart LR
 - Red also warns that glucose will reach 55 mg/dL or lower within 20 minutes
 - The default target band is 70–180 mg/dL
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/LibreView CGM Daily Log - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/LibreView CGM Daily Log - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · 24-hour traces with logged meals · RLS p. 72*
 
 - Logged meals show how food moves glucose, as after a large fast-food meal
@@ -579,12 +579,12 @@ flowchart LR
 | Fasting or premeal capillary glucose | **80–130 mg/dL** |
 | Peak after-meal capillary glucose, 1–2 hours after starting to eat | **below 180 mg/dL** |
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Glycemic Goals for Nonpregnant Adults Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Glycemic Goals for Nonpregnant Adults Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · ADA 2026 glycemic goals for many nonpregnant adults · RLS p. 76*
 
 - **Goals are individualized**
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Individualized A1C Goals by Health Status - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Individualized A1C Goals by Health Status - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · A1c goals by age and health with modifying factors · RLS p. 77*
 
 | Patient | A1c goal |
@@ -603,7 +603,7 @@ flowchart LR
 
 ## Time in range
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/CGM Time in Range Targets - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/CGM Time in Range Targets - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Time in range targets for most adults and for older or high-risk adults · RLS p. 78*
 
 | Glucose band (mg/dL) | Most people | Older or high hypoglycemia risk |
@@ -627,7 +627,7 @@ flowchart LR
 - **No single eating plan is best, and medical nutrition therapy is individualized with a registered dietitian**
 - **Practice question, the recommended diet in type 2 is an individualized plan that keeps nutrient quality and total calories in mind**
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nutrition Recommendations Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nutrition Recommendations Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · ADA 2026 nutrition recommendations · RLS p. 80*
 
 - Aim for at least 5–7% weight loss with overweight or obesity
@@ -639,7 +639,7 @@ flowchart LR
 - With fixed insulin doses, keep carbohydrate timing and amount consistent
 - On an SGLT2 inhibitor with DKA risk, teach ketone checks and avoid a ketogenic diet
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nutrition Behaviors to Encourage Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nutrition Behaviors to Encourage Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · ADA 2026 practical nutrition behaviors · RLS p. 81*
 
 - The lecturer recommended the practical habits such as planning weekly meals, shopping from a list, cooking ahead, and sharing preparation
@@ -652,7 +652,7 @@ flowchart LR
 - Type 2 may use insulin, non-insulin drugs, or both
 - Pharmacology lectures cover the individual drugs
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Non-Insulin Therapies for Type 2 Diabetes Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Non-Insulin Therapies for Type 2 Diabetes Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Common non-insulin drug classes by mechanism · RLS p. 85*
 
 | Mechanism | Class | Drugs on the slide |
@@ -674,7 +674,7 @@ flowchart LR
 
 - **Incretin agonists and SGLT2 inhibitors have approved benefits beyond glucose lowering**
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Incretin Agonist Non-Glycemic Indications Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Incretin Agonist Non-Glycemic Indications Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · FDA-approved non-glycemic uses of incretin agonists by product · RLS p. 86*
 
 | Product | Approved non-glycemic uses (\* with or without diabetes) |
@@ -690,7 +690,7 @@ flowchart LR
 
 - Tirzepatide weight loss can reduce the need for CPAP in sleep apnea
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/SGLT2 Inhibitor Non-Glycemic Indications Table - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/SGLT2 Inhibitor Non-Glycemic Indications Table - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · FDA-approved non-glycemic uses of SGLT2 inhibitors by drug · RLS p. 87*
 
 | SGLT2 inhibitor | Approved uses (\* with or without diabetes) |
@@ -709,7 +709,7 @@ flowchart LR
 - **The first question is whether the goal is heart and kidney risk reduction or weight, not how high the A1c is**
     - This replaces the older approach of lifestyle plus metformin first for everyone, then secretagogues or thiazolidinediones
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.webp|520]]
 *Lecture Slides Photos, E31 · ADA 2026 choice of glucose-lowering drugs by goal · RLS p. 88*
 
 | Situation | Class named by the algorithm |
@@ -727,26 +727,26 @@ flowchart LR
 
 ## Injections, pumps, and closed loop
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Subcutaneous Injection Technique - Clinical Photo.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Subcutaneous Injection Technique - Clinical Photo.webp|520]]
 *Lecture Slides Photos, E31 · Syringe and pen injections under the skin · RLS p. 89*
 
 - **Insulin and some incretin drugs are injected under the skin** by syringe from a vial or by pen
     - All insulins come in pens, with dose dialed and a new needle for each injection
 - **An insulin pump infuses insulin continuously through a catheter** changed every few days
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Insulin Pump Devices - Clinical Photo.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Insulin Pump Devices - Clinical Photo.webp|520]]
 *Lecture Slides Photos, E31 · Tethered Tandem and Medtronic pumps and the Omnipod patch pump · RLS p. 90*
 
 - A patch pump such as Omnipod is tubeless and controlled by a phone
 - **A hybrid closed loop pairs a CGM with a pump that adjusts delivery from live glucose data**
     - Also called an artificial pancreas, which is not an implanted or transplanted organ
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hybrid Closed Loop Pump and CGM - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hybrid Closed Loop Pump and CGM - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Sensor and pump working together · RLS p. 91*
 
 - Combined reports show the glucose trace with insulin delivery to adjust pump settings
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Insulin Pump and CGM Daily Report - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Insulin Pump and CGM Daily Report - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · One day of glucose, carbohydrate, bolus, and basal data · RLS p. 92*
 
 *Sources RLS pp. 89–92, Tran pp. 17–18*
@@ -758,7 +758,7 @@ flowchart LR
 - **Risk factors are insulin, insulin secretagogues, poor kidney function, and older age**
 - Recall link to E29, the kidney helps clear insulin, so advancing kidney disease prolongs its action
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hypoglycemia Symptoms and Treatment - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hypoglycemia Symptoms and Treatment - Diagram.webp|520]]
 *Lecture Slides Photos, E31 · Symptoms of hypoglycemia and the check, treat, check steps · RLS p. 96*
 
 | Group | Features |
@@ -775,7 +775,7 @@ flowchart LR
 
 ## Being prepared for a low
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hypoglycemia Emergency Supplies - Clinical Photo.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hypoglycemia Emergency Supplies - Clinical Photo.webp|520]]
 *Lecture Slides Photos, E31 · Fast sugar, medical alert bracelet, phone alert, and glucagon products · RLS p. 97*
 
 - **Carry fast sugar** such as glucose gel, chewable tablets, or juice

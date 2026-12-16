@@ -49,7 +49,7 @@ cssclasses:
 - The sagittal MRI and Netter drawing together show the bladder, seminal vesicles above the prostate, urethra, corpora, and testes
     - The urethra leaves the bladder, passes through the prostate, runs through the penis, and exits the body
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Male Pelvis Netter Drawing and Sagittal MRI - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Male Pelvis Netter Drawing and Sagittal MRI - Diagram.webp|700]]
 
 *Lecture Slides Photos, R11 · Male pelvis drawing and sagittal MRI, RLS p. 5*
 
@@ -73,11 +73,11 @@ cssclasses:
     - It is done after trauma to look for a tear and with infection to look for stricture (narrowing)
     - The urogenital diaphragm is not imaged
 
-![[Repro/Other/Media/Lecture Pearls/R11/Retrograde urethrogram - Lecture Pearl.png|620]]
+![[Repro/Other/Media/Lecture Pearls/R11/Retrograde urethrogram - Lecture Pearl.webp|620]]
 
 *Lecture-derived clinical pearl, R11 · Retrograde urethrogram · RLS p. 6; transcript pp. 1–2*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Male Urethra Anatomy and Retrograde Urethrogram - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Male Urethra Anatomy and Retrograde Urethrogram - Diagram.webp|700]]
 
 *Lecture Slides Photos, R11 · Male urethra segments and retrograde urethrogram, RLS p. 6*
 
@@ -94,15 +94,15 @@ cssclasses:
 - **During ejaculation the prostate and bladder sphincters close the urethra so that semen cannot enter the bladder**
     - The lecturer prefaces this with that is what you need to know
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Prostate Central and Peripheral Zones MRI - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Prostate Central and Peripheral Zones MRI - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Prostate on MRI, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Prostate Transverse Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Prostate Transverse Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Prostate on transverse ultrasound, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Prostate and Seminal Vesicle CT - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Prostate and Seminal Vesicle CT - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Prostate and seminal vesicle on CT, RLS p. 7*
 
@@ -122,11 +122,11 @@ cssclasses:
 
 - The lecturer follows the pathway backward from the ampulla toward the testis
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Seminal Vesicles full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Seminal Vesicles full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R11 · Seminal vesicles and their secretions, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Ampulla of Ductus Deferens MRI - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Ampulla of Ductus Deferens MRI - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Ampulla of the ductus deferens and seminal vesicles on MRI, RLS p. 8*
 
@@ -139,14 +139,14 @@ cssclasses:
     - The body is the middle portion where sperm mature and are stored
     - The tail is the lower portion where mature sperm are stored until they enter the vas deferens
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Epididymis Head Body and Tail Diagram - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Epididymis Head Body and Tail Diagram - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Epididymis head, body, and tail, RLS p. 9*
 
 - Ultrasound usually shows only the epididymal head because the body and tail are small
     - The testicular ultrasound is a very common study
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Epididymis Tunica Albuginea and Vaginalis Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Epididymis Tunica Albuginea and Vaginalis Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Testis, epididymal head, and tunicae on ultrasound, RLS p. 10*
 
@@ -155,14 +155,14 @@ cssclasses:
     - It encloses the testes, epididymis, and spermatic cord
     - On ultrasound the vas deferens and tunica albuginea both appear as white lines
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Testis Anatomy Tunica Albuginea and Vaginalis - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Testis Anatomy Tunica Albuginea and Vaginalis - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Testis anatomy with the tunicae boxed, RLS p. 11*
 
 - **Developing sperm travel from the seminiferous tubules to the rete testis in the mediastinum testis and then to the epididymis**
     - The seminiferous tubules are not seen on imaging
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Mediastinum Testis Ultrasound - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Mediastinum Testis Ultrasound - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Mediastinum testis on ultrasound, RLS p. 11*
 
@@ -192,11 +192,11 @@ cssclasses:
     - The lecturer comments on an unusual one on ultrasound, but it usually has no meaning
     - A retroverted uterus still tilts up and grows normally in pregnancy
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Sagittal Pelvis MRI Uterus Labeled - EM.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Sagittal Pelvis MRI Uterus Labeled - EM.webp|700]]
 
 *Lecture Slides Photos, R11 · Sagittal pelvic MRI with the uterus labeled, RLS p. 13*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Anteverted and Retroverted Uterus Transabdominal Ultrasound - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Anteverted and Retroverted Uterus Transabdominal Ultrasound - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Anteverted and retroverted uterus on transabdominal ultrasound, RLS p. 14*
 
@@ -213,7 +213,7 @@ cssclasses:
 - The lecturer says she is not asking students to understand how transvaginal images are obtained
     - She shows it only so that it is familiar later in OBGYN
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Anteverted and Retroverted Uterus Transvaginal Ultrasound - EM.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Anteverted and Retroverted Uterus Transvaginal Ultrasound - EM.webp|620]]
 
 *Lecture Slides Photos, R11 · Anteverted and retroverted uterus on transvaginal ultrasound, RLS p. 15*
 
@@ -234,19 +234,19 @@ cssclasses:
 
 - The tube is not always seen on ultrasound and can be seen on MRI
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Fallopian Tube Segments - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Fallopian Tube Segments - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Fallopian tube segments, RLS p. 16*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Fallopian Tube Hysterosalpingogram - EM.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Fallopian Tube Hysterosalpingogram - EM.webp|700]]
 
 *Lecture Slides Photos, R11 · Hysterosalpingogram with free contrast, RLS p. 16*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Fallopian Tube Ultrasound - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Fallopian Tube Ultrasound - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Fallopian tube on ultrasound, RLS p. 16*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Fallopian Tube and Ovary MRI - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Fallopian Tube and Ovary MRI - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Uterus, tube, and ovary on MRI, RLS p. 16*
 
@@ -268,11 +268,11 @@ cssclasses:
 | **Age 40** | About 25,000 |
 | **Menopause (51)** | Fewer than 1,000 |
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Ovary Cortex and Medulla Diagram - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Ovary Cortex and Medulla Diagram - Diagram.webp|520]]
 
 *Lecture Slides Photos, R11 · Ovary cortex, medulla, and hilum, RLS p. 17*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Ovary Transvaginal Ultrasound - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Ovary Transvaginal Ultrasound - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Ovary on transvaginal ultrasound, RLS p. 17*
 
@@ -297,7 +297,7 @@ cssclasses:
 
 - Without proper androgen receptors the result is androgen insensitivity syndrome
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Sexually Indifferent Gonads to XY and XX Tracts - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Sexually Indifferent Gonads to XY and XX Tracts - Diagram.webp|520]]
 
 *Lecture Slides Photos, R11 · Indifferent gonads and the XY and XX tracts, RLS p. 19*
 
@@ -331,7 +331,7 @@ flowchart TD
     - The fetus develops **external female genitalia only with a blind-ending vaginal pouch**
     - There is no uterus, cervix, or upper vagina because of AMH
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Androgen Insensitivity Syndrome Pathway - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Androgen Insensitivity Syndrome Pathway - Diagram.webp|620]]
 
 *Lecture Slides Photos, R11 · Androgen insensitivity pathway, RLS p. 22*
 
@@ -344,7 +344,7 @@ flowchart TD
     - MAIS has typical male external genitalia and is often considered a type of PAIS
     - The lecturer says nearly all patients she has seen are complete
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Androgen Insensitivity Syndrome - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Androgen Insensitivity Syndrome - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Complete AIS phenotype, RLS p. 23*
 
@@ -353,7 +353,7 @@ flowchart TD
     - Testes in the groin are easy to follow with ultrasound, and abdominal testes are harder to monitor
     - Sometimes a mixed picture is called hermaphroditic genitalia
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Cryptorchid Testes in Complete AIS MRI - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Cryptorchid Testes in Complete AIS MRI - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Cryptorchid testes on pelvic MRI, RLS p. 23*
 
@@ -371,11 +371,11 @@ flowchart TD
 
 - Lots of things can go wrong in descent
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Path of Testicular Descent - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Path of Testicular Descent - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Path of testicular descent, RLS p. 24*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Processus Vaginalis and Tunica Vaginalis - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Processus Vaginalis and Tunica Vaginalis - Diagram.webp|520]]
 
 *Lecture Slides Photos, R11 · Processus vaginalis becoming the tunica vaginalis, RLS p. 24*
 
@@ -391,11 +391,11 @@ flowchart TD
 
 - A hydrocele is fluid between the visceral and parietal layers of the tunica vaginalis
 
-![[Repro/Other/Media/3rd Party/R11/Normal testis hydrocele spermatocele varicocele and torsion - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R11/Normal testis hydrocele spermatocele varicocele and torsion - Diagram.webp|640]]
 
 *3rd Party, R11 · Diagram · Normal testis hydrocele spermatocele varicocele and torsion, adds spermatocele and varicocele, which R11 does not teach*
 
-![[Repro/Other/Media/3rd Party/R11/Hydrocele - Clinical Photo.png|420]]
+![[Repro/Other/Media/3rd Party/R11/Hydrocele - Clinical Photo.webp|420]]
 
 *3rd Party, R11 · Clinical photo · Hydrocele*
 
@@ -405,7 +405,7 @@ flowchart TD
     - It makes a potential space for **noncommunicating hydroceles**, and a patent processus makes them communicating
     - Abnormalities of the tunica vaginalis can lead to testicular torsion
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Testicular Torsion Types and Bell Clapper Deformity - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Testicular Torsion Types and Bell Clapper Deformity - Diagram.webp|620]]
 
 *Lecture Slides Photos, R11 · Torsion types and bell clapper deformity, RLS p. 26*
 
@@ -421,7 +421,7 @@ flowchart TD
     - Ultrasound confirms it and the patient goes to the operating room for detorsion
     - **There are only about 4 to 6 hours to untwist the testis so that it survives**
 
-![[Repro/Other/Media/3rd Party/R11/Testicular torsion - Gross.png|420]]
+![[Repro/Other/Media/3rd Party/R11/Testicular torsion - Gross.webp|420]]
 
 *3rd Party, R11 · Gross · Testicular torsion*
 
@@ -444,7 +444,7 @@ flowchart TD
 
 - Müllerian development has three steps, paired duct formation, fusion, and resorption of the septum so that one uterine cavity forms
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Formation Fusion and Resorption - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Formation Fusion and Resorption - Diagram.webp|620]]
 
 *Lecture Slides Photos, R11 · Müllerian duct formation, fusion, and resorption, RLS p. 29*
 
@@ -455,7 +455,7 @@ flowchart TD
 - **Failure of formation of one duct gives an aplastic or unicornuate uterus**
     - Aplastic means not formed, and unicornuate means a one-horned uterus
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R11 · Müllerian duct anomalies of the uterus, RLS p. 30*
 
@@ -464,7 +464,7 @@ flowchart TD
 - **Non or incomplete septal resorption gives a septate uterus, complete or partial**
     - A septate uterus is one cavity divided by a wall of tissue
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Bicornuate Uterus Single Cervix - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Bicornuate Uterus Single Cervix - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Bicornuate uterus with a single cervix, RLS p. 31*
 
@@ -475,11 +475,11 @@ flowchart TD
     - The **arcuate** uterus is a normal variant with a small dimple at the top, and the lecturer says it is not a concern
     - The septate uterus has a thick septum dividing the cavity
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Uterine Didelphys with Vaginal Septum - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Uterine Didelphys with Vaginal Septum - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Didelphys with two cervices and a vaginal septum, RLS p. 31*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Uterine Didelphys Two Cervices MRI - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Uterine Didelphys Two Cervices MRI - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Two cervices on MRI, RLS p. 31*
 
@@ -489,7 +489,7 @@ flowchart TD
     - The septum is only in the Müllerian part of the vagina and not the urogenital sinus part
     - It can tear at first intercourse if not known, so it usually needs treatment
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Vaginal Septum MRI - EM.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Vaginal Septum MRI - EM.webp|380]]
 
 *Lecture Slides Photos, R11 · Vaginal septum on MRI, RLS p. 31*
 
@@ -504,7 +504,7 @@ flowchart TD
 
 - The septate uterus causes the most problems but is the most treatable
 
-![[Repro/Other/Media/3rd Party/R11/Septate and bicornuate uterus hysterosalpingograms - Radiograph.png|560]]
+![[Repro/Other/Media/3rd Party/R11/Septate and bicornuate uterus hysterosalpingograms - Radiograph.webp|560]]
 
 *3rd Party, R11 · Radiograph · Septate and bicornuate uterus hysterosalpingograms*
 
@@ -516,23 +516,23 @@ flowchart TD
     - Twins, one in each horn, are extremely rare
     - The slide gives under 1% and the lecturer says about 1 in 500 million and under 0.4%
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Septated vs Bicornuate Uterus full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Septated vs Bicornuate Uterus full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R11 · Septated against bicornuate uterus, RLS p. 32*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Pregnancy in One Horn of a Bicornuate Uterus Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Pregnancy in One Horn of a Bicornuate Uterus Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Pregnancy in one horn, RLS p. 33*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/IUD in One Horn of a Bicornuate Uterus Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/IUD in One Horn of a Bicornuate Uterus Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · IUD in one horn of a bicornuate uterus, RLS p. 33*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Twin Pregnancy in a Bicornuate Uterus Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Twin Pregnancy in a Bicornuate Uterus Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Twins, one in each horn, RLS p. 33*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Twin Pregnancy in a Bicornuate Uterus MRI - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Twin Pregnancy in a Bicornuate Uterus MRI - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Twins in a bicornuate uterus on MRI, RLS p. 33*
 
@@ -544,7 +544,7 @@ flowchart TD
 
 - Three parts are the pituitary and ovarian hormones, the endometrial cycle, and the follicular or ovarian cycle
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Menstrual Cycle Hormones and Endometrium - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Menstrual Cycle Hormones and Endometrium - Diagram.webp|620]]
 
 *Lecture Slides Photos, R11 · Hormones, follicle, and endometrium across the cycle, RLS p. 34*
 
@@ -584,23 +584,23 @@ flowchart TD
 
 - The lecturer also uses endometrial thickness in people who struggle to become pregnant
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Endometrial Cycle Ultrasound Features - Table.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Endometrial Cycle Ultrasound Features - Table.webp|420]]
 
 *Lecture Slides Photos, R11 · Endometrial phase features, RLS p. 35*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Early Proliferative Endometrium Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Early Proliferative Endometrium Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Early proliferative endometrium, RLS p. 35*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Late Proliferative Endometrium Triple Line Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Late Proliferative Endometrium Triple Line Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Late proliferative endometrium with the triple line, RLS p. 35*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Secretory Phase Endometrium Ultrasound - EM.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Secretory Phase Endometrium Ultrasound - EM.webp|380]]
 
 *Lecture Slides Photos, R11 · Secretory phase endometrium, RLS p. 35*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Postmenopausal Endometrium Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Postmenopausal Endometrium Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Postmenopausal endometrium, RLS p. 35*
 
@@ -612,15 +612,15 @@ flowchart TD
     - The slide breaks the cycle into the follicular and luteal phase
     - The normal ovary diagram shows the primary follicle, secondary oocyte, mature graafian follicle, ruptured follicle, ovum release, early corpus luteum, fully formed corpus luteum, corpus albicans, and atretic follicle
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Follicular Phase Ovary Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Follicular Phase Ovary Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Follicular phase ovary with follicles, RLS p. 36*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Normal Ovary Follicle Stages - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Normal Ovary Follicle Stages - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Follicle stages within the ovary, RLS p. 36*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Luteal Phase Corpus Luteum Ultrasound - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Luteal Phase Corpus Luteum Ultrasound - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Luteal phase corpus luteum, RLS p. 36*
 
@@ -641,7 +641,7 @@ flowchart TD
     - The decidua basalis is where the syncytiotrophoblast sits
     - The endometrial cavity is obliterated by 12 to 14 weeks as the baby grows
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Double Decidual Sign - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Double Decidual Sign - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · The double decidual sign, RLS p. 38*
 
@@ -651,23 +651,23 @@ flowchart TD
     - At about 6 weeks an embryonic plate appears adjacent to the yolk sac, and the heartbeat is seen before anything else can be identified
     - At 7 to 8 weeks limb buds, brain, and amnion are seen
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Double Decidual Sign Ultrasound - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Double Decidual Sign Ultrasound - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Decidual layers on ultrasound, RLS p. 38*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Secondary Yolk Sac 5.5 Weeks Ultrasound - EM.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Secondary Yolk Sac 5.5 Weeks Ultrasound - EM.webp|300]]
 
 *Lecture Slides Photos, R11 · Secondary yolk sac at 5.5 weeks, RLS p. 38*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Embryo Adjacent to Yolk Sac 6 Weeks Ultrasound - EM.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Embryo Adjacent to Yolk Sac 6 Weeks Ultrasound - EM.webp|300]]
 
 *Lecture Slides Photos, R11 · Embryo beside the yolk sac at 6 weeks with fetal heartbeat, RLS p. 38*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Amnion 7 to 8 Weeks Ultrasound - EM.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Amnion 7 to 8 Weeks Ultrasound - EM.webp|300]]
 
 *Lecture Slides Photos, R11 · Amnion at 7 to 8 weeks, RLS p. 38*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Early Pregnancy Implantation full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Early Pregnancy Implantation full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R11 · Early pregnancy and implantation, RLS p. 37*
 
@@ -685,15 +685,15 @@ flowchart TD
 
 - **Trophoblast cells help connect the fertilized egg to the uterine wall and form part of the placenta**
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Yolk Sac Embryo Amnion and Chorionic Cavity Ultrasound - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Yolk Sac Embryo Amnion and Chorionic Cavity Ultrasound - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Yolk sac, embryo, amnion, and chorionic cavity, RLS p. 39*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Umbilical Cord with Herniated Bowel Ultrasound - EM.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Umbilical Cord with Herniated Bowel Ultrasound - EM.webp|620]]
 
 *Lecture Slides Photos, R11 · Coiled umbilical cord and herniated bowel, RLS p. 39*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Umbilical Cord Insertion into Placenta Doppler - EM.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Umbilical Cord Insertion into Placenta Doppler - EM.webp|520]]
 
 *Lecture Slides Photos, R11 · Cord insertion into the placenta on Doppler, RLS p. 40*
 
@@ -717,11 +717,11 @@ flowchart TD
     - **Non-gestational choriocarcinoma** is a germ cell tumor of the testis or ovary and is covered next time
     - Survival is almost 100% for low risk and 94% for high risk
 
-![[Repro/Other/Media/3rd Party/R11/Choriocarcinoma - Histology.png|460]]
+![[Repro/Other/Media/3rd Party/R11/Choriocarcinoma - Histology.webp|460]]
 
 *3rd Party, R11 · Histology · Choriocarcinoma*
 
-![[Repro/Other/Media/3rd Party/R11/Choriocarcinoma cannonball lung metastases - Radiograph.png|460]]
+![[Repro/Other/Media/3rd Party/R11/Choriocarcinoma cannonball lung metastases - Radiograph.webp|460]]
 
 *3rd Party, R11 · Radiograph · Choriocarcinoma cannonball lung metastases, lung metastases are not taught in R11*
 
@@ -741,11 +741,11 @@ flowchart TD
 - Molar pregnancies can be complete or partial, and the lecturer marks this slide as Step 1
     - UWorld and Step 1 like to test the genetic makeup
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Partial and Complete Molar Pregnancy - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Partial and Complete Molar Pregnancy - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Partial against complete molar pregnancy, RLS p. 43*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Complete and Partial Mole Genetics Table - Table.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Complete and Partial Mole Genetics Table - Table.webp|700]]
 
 *Lecture Slides Photos, R11 · Genetic makeup, fetal tissue, and malignancy risk, RLS p. 43*
 
@@ -759,15 +759,15 @@ flowchart TD
     - The gross complete mole shows swollen vesicular grape-like villi
     - The gross partial mole has grossly vesicular and normal villi, blood clots, and a fetus
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Mole Gross - Gross.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Mole Gross - Gross.webp|300]]
 
 *Lecture Slides Photos, R11 · Complete mole with grape-like villi, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Partial Mole Gross - Gross.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Partial Mole Gross - Gross.webp|300]]
 
 *Lecture Slides Photos, R11 · Partial mole with a non-viable fetus, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Partial Mole Ultrasound - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Partial Mole Ultrasound - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Partial mole on ultrasound, RLS p. 44*
 
@@ -778,7 +778,7 @@ flowchart TD
     - The lecturer says hyperemesis follows from the beta hCG, which can reach 500,000 to a million against a usual peak of about 125,000 to 200,000
     - The lecturer says the snowstorm is hard to see and ultrasound looks that way anyway
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Mole Ultrasound Snowstorm - EM.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Complete Mole Ultrasound Snowstorm - EM.webp|420]]
 
 *Lecture Slides Photos, R11 · Complete mole on ultrasound, RLS p. 44*
 

@@ -89,7 +89,7 @@ blocks the neurohormonal drivers of remodeling.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Concentric Hypertrophy.png|900]]
+![[Concentric Hypertrophy.webp|900]]
 *Concentric hypertrophy as a pressure-overload response with increased wall thickness and reduced compliance.*
 
 ## Appears in

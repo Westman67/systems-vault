@@ -31,7 +31,7 @@ with right-heart enlargement** → **cardiac cath + device closure**.
 
 **First Aid:** congenital heart disease pp. 303–304
 
-![[echo-case-asd-color-flow.png]]
+![[echo-case-asd-color-flow.webp]]
 *Color flow demonstrating the interatrial shunt across an ASD.*
 
 See also [[Ventricular Septal Defect]], another congenital shunt lesion.
@@ -62,28 +62,28 @@ Adequate-rim secundum defects may be closed by catheter device; surgery can clos
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Atrial septal defect copy.png|900]]
+![[Atrial septal defect copy.webp|900]]
 *Supplemental Cardio Picture: Atrial septal defect.*
 
-![[Atrial septal defect.png|900]]
+![[Atrial septal defect.webp|900]]
 *Supplemental Cardio Picture: Atrial septal defect.*
 
-![[Cardiac hemodynamics in atrial septal defect (2).png|900]]
+![[Cardiac hemodynamics in atrial septal defect (2).webp|900]]
 *Supplemental Cardio Picture: Cardiac hemodynamics in atrial septal defect (2).*
 
-![[Cardiac hemodynamics in atrial septal defect.png|900]]
+![[Cardiac hemodynamics in atrial septal defect.webp|900]]
 *Supplemental Cardio Picture: Cardiac hemodynamics in atrial septal defect.*
 
-![[Cardiac oxygenation in atrial septal defect.png|900]]
+![[Cardiac oxygenation in atrial septal defect.webp|900]]
 *Supplemental Cardio Picture: Cardiac oxygenation in atrial septal defect.*
 
-![[Intermittent right-to-left shunting through a patent foramen ovale (PFO) copy.png|900]]
+![[Intermittent right-to-left shunting through a patent foramen ovale (PFO) copy.webp|900]]
 *Supplemental Cardio Picture: Intermittent right-to-left shunting through a patent foramen ovale (PFO).*
 
-![[Intermittent right-to-left shunting through a patent foramen ovale (PFO).png|900]]
+![[Intermittent right-to-left shunting through a patent foramen ovale (PFO).webp|900]]
 *Supplemental Cardio Picture: Intermittent right-to-left shunting through a patent foramen ovale (PFO).*
 
-![[Patent foramen ovale.png|900]]
+![[Patent foramen ovale.webp|900]]
 *Supplemental Cardio Picture: Patent foramen ovale.*
 
 <!-- cardio-pictures-2026-08-12:end -->

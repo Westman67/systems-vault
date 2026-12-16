@@ -1,0 +1,73 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'type == "detailed-lecture-note"'
+
+properties:
+  note.system:
+    displayName: System
+  note.lecture_id:
+    displayName: ID
+  note.exam_unit:
+    displayName: Exam Unit
+  note.exam_priority:
+    displayName: Priority
+  note.status:
+    displayName: Status
+  file.mtime:
+    displayName: Updated
+
+views:
+  - type: table
+    name: All Lectures by System
+    order:
+      - system
+      - lecture_id
+      - file.name
+      - exam_unit
+      - status
+      - file.mtime
+    groupBy:
+      property: system
+      direction: ASC
+    sort:
+      - property: system
+        direction: ASC
+      - property: lecture_id
+        direction: ASC
+
+  - type: table
+    name: By Exam Unit
+    filters:
+      and:
+        - 'file.hasProperty("exam_unit")'
+    order:
+      - system
+      - exam_unit
+      - lecture_id
+      - file.name
+      - exam_priority
+      - status
+    groupBy:
+      property: exam_unit
+      direction: ASC
+    sort:
+      - property: system
+        direction: ASC
+      - property: lecture_id
+        direction: ASC
+
+  - type: table
+    name: Needs Attention
+    filters:
+      and:
+        - 'status != "complete"'
+    order:
+      - system
+      - lecture_id
+      - file.name
+      - status
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC

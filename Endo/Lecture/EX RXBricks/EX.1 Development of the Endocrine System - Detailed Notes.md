@@ -33,7 +33,7 @@ cssclasses:
     - This neuroectoderm forms the **infundibulum**, which becomes the **infundibular stalk** and **pars nervosa** (Q3)
     - **The posterior pituitary remains neural tissue**, connected directly to the hypothalamus via axons, and does not synthesize hormones itself — it stores and releases hormones made by hypothalamic neurons (Q3)
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Pituitary development.png|620]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Pituitary development.webp|620]]
 
 *Scholar Rx Brick, EX.1 · Figure 1 Pituitary development, credit ©ScholarRx*
 
@@ -47,11 +47,11 @@ cssclasses:
     - **Contrast — thyroglossal duct cyst** results from **incomplete obliteration of the thyroglossal duct** rather than arrested migration, presenting as a **midline neck mass that moves with swallowing or tongue protrusion** (Q7)
     - Failure of third/fourth pharyngeal pouch fusion, persistent cervical sinus, incomplete regression of the ultimobranchial body, and failed neural crest migration do not explain lingual ectopic thyroid (Q7)
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroid descent.png|620]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroid descent.webp|620]]
 
 *Scholar Rx Brick, EX.1 · Foramen cecum, thyroglossal duct, and migratory path of the thyroid gland*
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Ectopic thyroid tissue.png|420]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Ectopic thyroid tissue.webp|420]]
 
 *Scholar Rx Brick, EX.1 · Ectopic thyroid tissue at the base of the tongue*
 

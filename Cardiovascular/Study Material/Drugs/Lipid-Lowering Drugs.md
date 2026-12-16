@@ -40,22 +40,22 @@ the lecture's risk-based goals.
 ## Cardio Pictures visual atlas
 
 ![[Overview of lipid metabolism and lipid-lowering agents .jpg|900]]
-![[Overview of lipid-lowering agents.png|900]]
-![[Lipid-lowering agents (continued).png|900]]
+![[Overview of lipid-lowering agents.webp|900]]
+![[Lipid-lowering agents (continued).webp|900]]
 *Supplemental comparison set — lipid transport, drug targets and major class effects.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Indications for statin therapy in the prevention of ASCVD.png|900]]
+![[Indications for statin therapy in the prevention of ASCVD.webp|900]]
 *Indications for statin therapy in the prevention of ASCVD.*
 
-![[Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.png|900]]
+![[Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.webp|900]]
 *Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.*
 
-![[Hypertension medicine map.png|900]]
+![[Hypertension medicine map.webp|900]]
 *Lipid-lowering drug targets across hepatic synthesis, circulating lipoproteins, and intestinal absorption.*
 
-![[Lipid-lowering agents.png|900]]
+![[Lipid-lowering agents.webp|900]]
 *Lipid-lowering classes compared by lipid effects, mechanisms, and adverse effects.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -64,10 +64,10 @@ the lecture's risk-based goals.
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Antihyperlipidemic agents.png|900]]
+![[Antihyperlipidemic agents.webp|900]]
 *Supplemental Cardio Picture: Antihyperlipidemic agents.*
 
-![[Effects and indications of lipid-lowering treatments.png|900]]
+![[Effects and indications of lipid-lowering treatments.webp|900]]
 *Supplemental Cardio Picture: Effects and indications of lipid-lowering treatments.*
 
 <!-- cardio-pictures-2026-08-12:end -->

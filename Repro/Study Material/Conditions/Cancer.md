@@ -323,7 +323,7 @@ For every mutation, immunostain, serum marker, and virus in one place, see [[Rep
 | **Bladder adenocarcinoma** | Intestinal metaplasia, cystitis glandularis, or urachus | Glands, mucin pools, and signet ring cells | Exstrophy | Exclude metastasis and direct extension first, pure signet ring is poor | [[Repro/Lecture/R15 GU Pathology I - Detailed Notes\|R15]] |
 | **Penile squamous carcinoma** | Penile intraepithelial neoplasia | Indurated ulcerated lesion | HPV 16 and 18, poor hygiene | Rare in circumcised men | [[Repro/Lecture/R15 GU Pathology I - Detailed Notes\|R15]] |
 
-![[Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.webp|620]]
 
 *Lecture Slides Photos, R15 · Classification of urothelial lesions, RLS p. 22*
 

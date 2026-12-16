@@ -36,6 +36,6 @@ The pattern is functional. Proximal airways remain patent, condition inspired ai
 3. Why does the distal epithelium become squamous?
 
 ## Connected notes
-- [[Physiology#P1 — Histology of the Respiratory System Review|Physiology — P1]]
+- [[Pulmonary/Study Material/Topics/Physiology#P1 — Histology of the Respiratory System Review|Physiology — P1]]
 - [[Pulmonary - Running Study Guide#P1 — Histology of the Respiratory System Review|Running Study Guide — P1]]
 - [[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/P1 - Detailed Notes|Lecture note]]

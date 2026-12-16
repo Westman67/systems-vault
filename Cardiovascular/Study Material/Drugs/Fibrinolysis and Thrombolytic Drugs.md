@@ -30,7 +30,7 @@ promote this reaction at an existing clot.
 
 ![[c23-professor-slide-24.jpg|1400]]
 
-![[Fibrinolytic pathway.png]]
+![[Fibrinolytic pathway.webp]]
 *The full pathway in one diagram — streptokinase/tPA/urokinase activate plasminogen to plasmin, which digests both fibrinogen and fibrin clot; aminocaproic acid blocks the same activation step.*
 *C23 — fibrin localization of plasminogen and tissue plasminogen activator.*
 

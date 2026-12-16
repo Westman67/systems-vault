@@ -68,15 +68,15 @@ flowchart TD
 
 *Course study map of axis feedback and GnRH pulsatility*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.webp|380]]
 
 *Lecture Slides Photos, R2 · Kisspeptin and GnRH neuron pathway, RLS p. 27*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Hypothalamic and Pituitary Hormones - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Hypothalamic and Pituitary Hormones - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Hypothalamic and pituitary hormone flow, RLS p. 9*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/LH and FSH Secretion Throughout Life - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/LH and FSH Secretion Throughout Life - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · LH and FSH secretion throughout life, RLS p. 8*
 
@@ -133,23 +133,23 @@ flowchart TD
 - Corpus luteum progesterone, estradiol, and inhibin keep LH and FSH near basal levels
 - **Corpus luteum death releases FSH and starts the next cycle**
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian and Endometrial Cycle Phases - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian and Endometrial Cycle Phases - Diagram.webp|560]]
 
 *Lecture Slides Photos, R1 · Ovarian and endometrial cycle phases, RLS p. 10*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Hormonal Changes During Menstrual Cycle - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Hormonal Changes During Menstrual Cycle - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Hormonal changes during the menstrual cycle, RLS p. 15*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Follicular Phase HPO Axis Feedback - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Follicular Phase HPO Axis Feedback - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Follicular phase HPO axis feedback, RLS p. 18*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Luteal Phase HPO Axis Feedback - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Luteal Phase HPO Axis Feedback - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Luteal phase HPO axis feedback, RLS p. 26*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Menstrual Cycle of the Uterine Endometrium - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Menstrual Cycle of the Uterine Endometrium - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Menstrual cycle of the uterine endometrium, RLS p. 30*
 
@@ -158,15 +158,15 @@ flowchart TD
 - **Cholesterol is the ovarian steroid precursor**
     - The taught conversions are 17α-hydroxylase with 17,20-desmolase and aromatase
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.webp|600]]
 
 *Lecture Slides Photos, R1 · Two-cell, two-gonadotropin hypothesis, RLS p. 22*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Ovarian steroid synthesis pathway, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R1/Synthesis of Ovarian Progesterone - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R1/Synthesis of Ovarian Progesterone - Diagram.webp|640]]
 
 *Lecture Slides Photos, R1 · Synthesis of ovarian progesterone in the luteal phase, RLS p. 25*
 
@@ -174,23 +174,23 @@ flowchart TD
 
 *3rd Party, R1 · Diagram · Estrogen synthesis*
 
-![[Repro/Other/Media/3rd Party/R1/Physiological effects of LH and FSH - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R1/Physiological effects of LH and FSH - Table.webp|620]]
 
 *3rd Party, R1 · Table · Physiological effects of LH and FSH*
 
-![[Repro/Other/Media/3rd Party/R1/Overview of female sex hormones - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R1/Overview of female sex hormones - Table.webp|600]]
 
 *3rd Party, R1 · Table · Overview of female sex hormones*
 
-![[Repro/Other/Media/3rd Party/R1/Proliferative endometrium - Histology.png|300]]
+![[Repro/Other/Media/3rd Party/R1/Proliferative endometrium - Histology.webp|300]]
 
 *3rd Party, R1 · Histology · Proliferative endometrium*
 
-![[Repro/Other/Media/3rd Party/R1/Secretory endometrium - Histology.png|300]]
+![[Repro/Other/Media/3rd Party/R1/Secretory endometrium - Histology.webp|300]]
 
 *3rd Party, R1 · Histology · Secretory endometrium*
 
-![[Repro/Other/Media/3rd Party/R2/Androstenedione and testosterone sources - Pearl.png|600]]
+![[Repro/Other/Media/3rd Party/R2/Androstenedione and testosterone sources - Pearl.webp|600]]
 
 *3rd Party, R1 · Pearl · Androstenedione and testosterone sources*
 
@@ -218,23 +218,23 @@ flowchart TD
     - *Source* [[R2 Male Physiology - Detailed Notes|R2 detailed notes]] · transcript p. 3 and Lecture Slides p. 8
 <!-- exam-guidance:R2:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Seminiferous Tubules Site of Spermatogenesis - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Seminiferous Tubules Site of Spermatogenesis - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Seminiferous tubules as the site of spermatogenesis, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Spermatogenesis Germ Cell Stages - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Spermatogenesis Germ Cell Stages - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Spermatogenesis germ cell stages, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Sertoli Cells in Seminiferous Tubule - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Sertoli Cells in Seminiferous Tubule - Diagram.webp|460]]
 
 *Lecture Slides Photos, R2 · Sertoli cells, Leydig cells, and seminiferous tubules, RLS p. 11*
 
-![[Repro/Other/Media/3rd Party/R2/Spermiogenesis - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R2/Spermiogenesis - Diagram.webp|520]]
 
 *3rd Party, R2 · Diagram · Spermiogenesis*
 
-![[Repro/Other/Media/3rd Party/R2/Page 649 - Spermatogenesis and Spermiogenesis - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R2/Page 649 - Spermatogenesis and Spermiogenesis - Diagram.webp|640]]
 
 *3rd Party, R2 · Diagram · Spermatogenesis and spermiogenesis*
 
@@ -246,27 +246,27 @@ flowchart TD
     - *Source* [[R2 Male Physiology - Detailed Notes|R2 detailed notes]] · Lecture Slides p. 22
 <!-- exam-guidance:R2:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.webp|640]]
 
 *Lecture Slides Photos, R2 · Sex hormone synthesis pathways in the testes, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Androgenic Effects of Testosterone - Diagram.png|660]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Androgenic Effects of Testosterone - Diagram.webp|660]]
 
 *Lecture Slides Photos, R2 · Androgenic effects of testosterone, RLS p. 10*
 
-![[Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.webp|600]]
 
 *3rd Party, R2 · Table · Overview of androgens*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Testosterone and Gonadotropins Across Lifespan - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Testosterone and Gonadotropins Across Lifespan - Diagram.webp|620]]
 
 *Lecture Slides Photos, R2 · Testosterone and gonadotropins across the lifespan, RLS p. 28*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Negative Feedback Control of HPT Axis - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Negative Feedback Control of HPT Axis - Diagram.webp|600]]
 
 *Lecture Slides Photos, R2 · Negative feedback control of the hypothalamic-pituitary-testis axis, RLS p. 29*
 
-![[Repro/Other/Media/Lecture Slides Photos/R2/Clinical Significance of HPG Feedback Control - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R2/Clinical Significance of HPG Feedback Control - Diagram.webp|700]]
 
 *Lecture Slides Photos, R2 · Clinical significance of HPG feedback control with exogenous testosterone, RLS p. 32*
 
@@ -301,7 +301,7 @@ flowchart TD
 
 *Course study map of the abnormal feedback loops*
 
-![[Repro/Other/Media/Lecture Slides Photos/R3/Thyroid Axis Feedback Loop - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R3/Thyroid Axis Feedback Loop - Diagram.webp|560]]
 
 *Lecture Slides Photos, R3 · Thyroid axis feedback loop, RLS p. 22*
 
@@ -324,19 +324,19 @@ flowchart TD
     - These accelerate follicle loss
 - **Estrone becomes the major estrogen**
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Transition - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Transition - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause transition, RLS p. 6, source Lentz Comprehensive Gynecology 6E and Te Velde et al. 1998*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Estrone Excretion Across Lifespan - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Estrone Excretion Across Lifespan - Diagram.webp|560]]
 
 *Lecture Slides Photos, R4 · Estrone as the major estrogen across the lifespan, RLS p. 7*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Hormone Levels LH and FSH - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause Hormone Levels LH and FSH - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause hormone levels for LH and FSH, RLS p. 8*
 
-![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.webp|620]]
 
 *3rd Party, R4 · Table · Underlying physiology of menopause symptoms*
 
@@ -371,11 +371,11 @@ flowchart TD
 
 *Course study map of the menopausal consequences of estrogen loss*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Hot Flash Thermoregulation Medial Preoptic Area - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Hot Flash Thermoregulation Medial Preoptic Area - Diagram.webp|600]]
 
 *Lecture Slides Photos, R4 · Thermoneutral zone narrowing in peri and postmenopausal hot flashes, RLS p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.webp|700]]
 
 *Lecture Slides Photos, R4 · Menopause leads to osteoporosis, RLS p. 17, source Cecil Essentials of Medicine ch. 75, the source slide clips some edge labels*
 
@@ -430,27 +430,27 @@ flowchart TD
 
 *Course study map of duct fate*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Sexual Differentiation Pathway - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Sexual Differentiation Pathway - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Sexual differentiation pathway from indifferent gonad to phenotypic sex, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Sexually Indifferent Duct System - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Sexually Indifferent Duct System - Diagram.webp|600]]
 
 *Lecture Slides Photos, R5 · Sexually indifferent duct system, RLS p. 6*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Male and Female Genital Tract Development - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Male and Female Genital Tract Development - Diagram.webp|640]]
 
 *Lecture Slides Photos, R5 · Male and female genital tract development from the Wolffian and Müllerian ducts, RLS p. 7*
 
-![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.webp|620]]
 
 *3rd Party, R5 · Table · Differences of sex development*
 
-![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.webp|600]]
 
 *3rd Party, R5 · Table · Development of external genitalia*
 
-![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.webp|580]]
 
 *3rd Party, R5 · Pearl · Default sex in sexual development*
 
@@ -480,23 +480,23 @@ flowchart TD
     - *Source* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · Part 2 transcript p. 3
 <!-- exam-guidance:R5:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Fertilization to Blastocyst Implantation - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Fertilization to Blastocyst Implantation - Diagram.webp|460]]
 
 *Lecture Slides Photos, R5 · Fertilization to blastocyst implantation, RLS p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Trophoblast Development and Implantation - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Trophoblast Development and Implantation - Diagram.webp|560]]
 
 *Lecture Slides Photos, R5 · Trophoblast development and implantation across days 5 to 12, RLS p. 12*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Implantation Cytotrophoblast and Syncytiotrophoblast - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Implantation Cytotrophoblast and Syncytiotrophoblast - Diagram.webp|420]]
 
 *Lecture Slides Photos, R5 · Cytotrophoblast and syncytiotrophoblast at implantation, RLS p. 13*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/HCG Rescue of Corpus Luteum Hormone Levels - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/HCG Rescue of Corpus Luteum Hormone Levels - Diagram.webp|440]]
 
 *Lecture Slides Photos, R5 · Cycle hormone graph shown on the hCG rescue slide, RLS p. 14*
 
-![[Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.webp|580]]
 
 *3rd Party, R5 · Pearl · Cytotrophoblast vs syncytiotrophoblast mnemonic*
 
@@ -508,15 +508,15 @@ flowchart TD
     - *Source* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · Part 2 transcript p. 4
 <!-- exam-guidance:R5:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Maternal Placental Fetal Unit - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Maternal Placental Fetal Unit - Diagram.webp|620]]
 
 *Lecture Slides Photos, R5 · Maternal–placental–fetal unit, RLS p. 15*
 
-![[Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.webp|580]]
 
 *3rd Party, R5 · Pearl · Umbilical vein and artery blood flow direction*
 
-![[Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.webp|580]]
 
 *3rd Party, R5 · Pearl · Umbilical artery vs vein oxygenation*
 
@@ -535,23 +535,23 @@ flowchart TD
     - *Source* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · Part 2 transcript pp. 4–5
 <!-- exam-guidance:R5:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.png|340]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.webp|340]]
 
 *Lecture Slides Photos, R5 · Steroid synthesis from cholesterol to estriol, RLS p. 19*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.webp|440]]
 
 *Lecture Slides Photos, R5 · Placental progesterone and estriol synthesis across mother, placenta, and fetus, RLS p. 19*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Hormones of Pregnancy - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Hormones of Pregnancy - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Hormones of pregnancy across weeks, RLS p. 20*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Hormone Levels During Pregnancy - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Hormone Levels During Pregnancy - Diagram.webp|560]]
 
 *Lecture Slides Photos, R5 · hCG, estrogens, and progesterone across pregnancy to parturition, RLS p. 24*
 
-![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.webp|580]]
 
 *3rd Party, R5 · Pearl · Unconjugated estriol in prenatal screening*
 
@@ -580,11 +580,11 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Physiological changes in pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Maternal cardiopulmonary adaptations to pregnancy - Table.png|480]]
+![[Repro/Other/Media/3rd Party/R5/Maternal cardiopulmonary adaptations to pregnancy - Table.webp|480]]
 
 *3rd Party, R5 · Table · Maternal cardiopulmonary adaptations to pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Pulmonary changes in pregnancy - Table.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Pulmonary changes in pregnancy - Table.webp|560]]
 
 *3rd Party, R5 · Table · Pulmonary changes in pregnancy*
 
@@ -596,11 +596,11 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Renal adaptations during pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Hematologic changes of pregnancy - Table.png|340]]
+![[Repro/Other/Media/3rd Party/R5/Hematologic changes of pregnancy - Table.webp|340]]
 
 *3rd Party, R5 · Table · Hematologic changes of pregnancy*
 
-![[Repro/Other/Media/3rd Party/R5/Hypercoagulability in pregnancy - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R5/Hypercoagulability in pregnancy - Pearl.webp|580]]
 
 *3rd Party, R5 · Pearl · Hypercoagulability in pregnancy*
 
@@ -650,15 +650,15 @@ flowchart TD
 
 *Course study map of the labor positive-feedback loop*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.webp|480]]
 
 *Lecture Slides Photos, R5 · Fetal hypothalamic–pituitary–adrenal axis, RLS p. 25, the source slide clips the right edge*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Cervical Stretch Oxytocin Positive Feedback - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Cervical Stretch Oxytocin Positive Feedback - Diagram.webp|520]]
 
 *Lecture Slides Photos, R5 · Cervical stretch and oxytocin positive feedback, RLS p. 26*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Phases of Parturition and Stages of Labor full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Phases of Parturition and Stages of Labor full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R5 · Phases of parturition and stages of labor, RLS p. 27*
 
@@ -671,15 +671,15 @@ flowchart TD
 - **Lactation needs prolactin for milk synthesis**
 - **Lactation needs oxytocin for let-down**
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Lactation full slide - Diagram.png|600]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Lactation full slide - Diagram.webp|600]]
 
 *Lecture Slides Photos, R5 · Lactation is blocked in pregnancy and starts after delivery, RLS p. 32*
 
-![[Repro/Other/Media/Lecture Slides Photos/R5/Mammary Gland Structure and Milk Ejection - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R5/Mammary Gland Structure and Milk Ejection - Diagram.webp|700]]
 
 *Lecture Slides Photos, R5 · Mammary gland structure and milk ejection, RLS p. 33*
 
-![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.webp|620]]
 
 *3rd Party, R5 · Diagram · Milk production*
 
@@ -707,19 +707,19 @@ flowchart TD
     - *Source* [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]] · transcript pp. 2–3 and Lecture Slides p. 5
 <!-- exam-guidance:R7:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Fetal Circulation - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Fetal Circulation - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Fetal circulation, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Vascular Resistance Fetus to Adult - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Vascular Resistance Fetus to Adult - Diagram.webp|440]]
 
 *Lecture Slides Photos, R7 · Pulmonary vascular resistance from fetus to adult, RLS p. 6, source Cabral and Belik 2013*
 
-![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.png|520]]
+![[Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.webp|520]]
 
 *3rd Party, R7 · Diagram · Fetal circulatory shunts*
 
-![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.webp|580]]
 
 *3rd Party, R7 · Pearl · Right vs left heart pressure in fetal circulation*
 
@@ -754,19 +754,19 @@ flowchart TD
 
 *Course study map of the fetal to neonatal transition*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Transition to Neonatal Circulation full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Transition to Neonatal Circulation full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R7 · Transition to the neonatal circulation after cord clamping, RLS p. 7, source Josephsen and Strand 2017*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.webp|640]]
 
 *Lecture Slides Photos, R7 · Summary of the transition from fetal to neonatal circulation, RLS p. 9*
 
-![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.webp|620]]
 
 *3rd Party, R7 · Table · Postnatal adaptation of fetal circulation*
 
-![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.webp|580]]
 
 *3rd Party, R7 · Pearl · Ductus arteriosus patency and prostaglandins (FEEtal)*
 
@@ -787,7 +787,7 @@ flowchart TD
     - *Source* [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]] · transcript p. 9
 <!-- exam-guidance:R7:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Pulmonary surfactant and alveolar surface tension, RLS p. 8*
 
@@ -795,7 +795,7 @@ flowchart TD
 
 *3rd Party, R7 · Diagram · Stages of lung development*
 
-![[Repro/Other/Media/3rd Party/R7/Antenatal glucocorticoids for fetal lung maturity - Pearl.png|580]]
+![[Repro/Other/Media/3rd Party/R7/Antenatal glucocorticoids for fetal lung maturity - Pearl.webp|580]]
 
 *3rd Party, R7 · Pearl · Antenatal glucocorticoids for fetal lung maturity*
 
@@ -816,27 +816,27 @@ flowchart TD
     - *Source* [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]] · transcript p. 1
 <!-- exam-guidance:R7:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Thermoregulation Control Pathways in Neonates - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Thermoregulation Control Pathways in Neonates - Diagram.webp|560]]
 
 *Lecture Slides Photos, R7 · Control of heat production and heat loss, RLS p. 12*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Non-Shivering Thermogenesis via BAT full slide - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Non-Shivering Thermogenesis via BAT full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, R7 · Non-shivering thermogenesis through brown adipose tissue, RLS p. 13*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Bilirubin Metabolism - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Bilirubin Metabolism - Diagram.webp|520]]
 
 *Lecture Slides Photos, R7 · Bilirubin metabolism in adults, RLS p. 14*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.png|440]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.webp|440]]
 
 *Lecture Slides Photos, R7 · Unconjugated versus conjugated bilirubin, RLS p. 14*
 
-![[Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, R7 · Jaundiced newborn, RLS p. 15*
 
-![[Repro/Other/Media/3rd Party/R7/Calculation of the Apgar score - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R7/Calculation of the Apgar score - Table.webp|620]]
 
 *3rd Party, R7 · Table · Calculation of the Apgar score*
 
@@ -863,7 +863,7 @@ flowchart TD
 - Subnuclear secretory vacuoles with a piano-key pattern are an important recognition feature of early secretory endometrium. [R9 Lecture Slides p. 18] <!-- emphasis-id:R9-EMPH-05 -->
 <!-- exam-guidance:R9:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Normal Ovary Follicle Stages - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Normal Ovary Follicle Stages - Diagram.webp|560]]
 
 *Lecture Slides Photos, R11 · Follicle stages within the ovary, RLS p. 36*
 
@@ -892,7 +892,7 @@ flowchart TD
 - The menstrual cycle is heavily tested and will be taught in depth by others. [R11 Transcript p. 12] <!-- emphasis-id:R11-EMPH-02 -->
 <!-- exam-guidance:R11:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Menstrual Cycle Hormones and Endometrium - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Menstrual Cycle Hormones and Endometrium - Diagram.webp|560]]
 
 *Lecture Slides Photos, R11 · Hormones, follicle, and endometrium across the cycle, RLS p. 34*
 
@@ -930,7 +930,7 @@ flowchart TD
 - Expect a board question on how puberty starts, whose answer is pulsatile GnRH release overnight. [R14.2 Transcript p. 20] <!-- emphasis-id:R14.2-EMPH-06 -->
 <!-- exam-guidance:R14.2:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Adrenarche vs Gonadarche Hormonal Axes - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Adrenarche vs Gonadarche Hormonal Axes - Diagram.webp|560]]
 
 *Lecture Slides Photos, R13 · The two hormonal systems of puberty, RLS p. 3*
 

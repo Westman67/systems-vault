@@ -20,7 +20,7 @@ This note preserves the supplied lecture's teaching. It has not been checked aga
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.webp|600]]
 
 *3rd Party, R2 · Table · Overview of androgens*
 

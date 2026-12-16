@@ -37,7 +37,7 @@ flowchart TD
     J -- No --> L[Not true restriction: consider air trapping, effort, or another cause]
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Spirometry Obstructive versus Restrictive Flow.png|Spirometry interpretation flow]]*
+*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Spirometry Obstructive versus Restrictive Flow.webp|Spirometry interpretation flow]]*
 
 ## Pattern framework
 
@@ -61,7 +61,7 @@ flowchart TD
 ## Connected notes
 
 * [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes.md|P5 lecture note]]
-* [[Diagnostics#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Diagnostics]]
+* [[Pulmonary/Study Material/Topics/Diagnostics#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Diagnostics]]
 * [[Which lung volumes cannot spirometry measure|Which lung volumes cannot spirometry measure]]
 
 <!-- lecture:P37:start -->

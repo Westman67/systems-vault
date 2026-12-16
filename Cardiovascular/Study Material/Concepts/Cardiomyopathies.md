@@ -35,70 +35,70 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Management of hypertrophic cardiomyopathy.png|900]]
+![[Management of hypertrophic cardiomyopathy.webp|900]]
 *Management of hypertrophic cardiomyopathy.*
 
-![[Distinguishing hypertrophic cardiomyopathy from athlete's heart.png|900]]
+![[Distinguishing hypertrophic cardiomyopathy from athlete's heart.webp|900]]
 *Distinguishing hypertrophic cardiomyopathy from athlete's heart.*
 
-![[Chagas disease histology.png|900]]
+![[Chagas disease histology.webp|900]]
 *Chagas disease histology.*
 
-![[Hypertrophic cardiomyopathy gross view.png|900]]
+![[Hypertrophic cardiomyopathy gross view.webp|900]]
 *Hypertrophic cardiomyopathy gross view.*
 
-![[Chagas Disease.png|900]]
+![[Chagas Disease.webp|900]]
 *Chagas Disease.*
 
-![[Myocarditis histology.png|900]]
+![[Myocarditis histology.webp|900]]
 *Myocarditis histology.*
 
-![[Hypertrophic cardiomyopathy stain histology.png|900]]
+![[Hypertrophic cardiomyopathy stain histology.webp|900]]
 *Hypertrophic cardiomyopathy stain histology.*
 
-![[Hypertrophic cardiomyopathy.png|900]]
+![[Hypertrophic cardiomyopathy.webp|900]]
 *Hypertrophic cardiomyopathy.*
 
-![[Amyloid histology .png|900]]
+![[Amyloid histology .webp|900]]
 *Amyloid histology .*
 
-![[Effect of maneuvers on hypertrophic cardiomyopathy.png|900]]
+![[Effect of maneuvers on hypertrophic cardiomyopathy.webp|900]]
 *Effect of maneuvers on hypertrophic cardiomyopathy.*
 
-![[Dilated cardiomyopathy gross view.png|900]]
+![[Dilated cardiomyopathy gross view.webp|900]]
 *Dilated cardiomyopathy gross view.*
 
-![[Causes of myocarditis.png|900]]
+![[Causes of myocarditis.webp|900]]
 *Causes of myocarditis.*
 
-![[Physical examination features of LVOT obstruction due to aortic stenosis & ypertrophic cardiomyopathy.png|900]]
+![[Physical examination features of LVOT obstruction due to aortic stenosis & ypertrophic cardiomyopathy.webp|900]]
 *Physical examination features of LVOT obstruction due to aortic stenosis & hypertrophic cardiomyopathy.*
 
-![[Dilated cardiomyopathy.png|900]]
+![[Dilated cardiomyopathy.webp|900]]
 *Dilated cardiomyopathy.*
 
-![[Hypertrophic cardiomyopathy EKG.png|900]]
+![[Hypertrophic cardiomyopathy EKG.webp|900]]
 *Hypertrophic cardiomyopathy EKG.*
 
-![[Trypanosoma cruzi stain.png|900]]
+![[Trypanosoma cruzi stain.webp|900]]
 *Trypanosoma cruzi stain.*
 
-![[Hypertrophic cardiomyopathy vs normal histology.png|900]]
+![[Hypertrophic cardiomyopathy vs normal histology.webp|900]]
 *Hypertrophic cardiomyopathy vs normal histology.*
 
-![[Takotsubo Cardiomyopathy.png|900]]
+![[Takotsubo Cardiomyopathy.webp|900]]
 *Takotsubo Cardiomyopathy.*
 
-![[Restrictive cardiomyopathy vs constrictive pericarditis.png|900]]
+![[Restrictive cardiomyopathy vs constrictive pericarditis.webp|900]]
 *Restrictive cardiomyopathy vs constrictive pericarditis.*
 
-![[Myocarditis.png|900]]
+![[Myocarditis.webp|900]]
 *Myocarditis causes, presentation, and major complications.*
 
-![[Nonischemic Cardiomyopathy EKG.png|900]]
+![[Nonischemic Cardiomyopathy EKG.webp|900]]
 *Tachycardia-mediated cardiomyopathy as a reversible nonischemic cause of systolic dysfunction.*
 
-![[Differential diagnosis of major cardiomyopathies.png|900]]
+![[Differential diagnosis of major cardiomyopathies.webp|900]]
 *Supplemental reference — Differential diagnosis of major cardiomyopathies.*
 
 ![[Overview of cardiomyopathies.jpg|900]]
@@ -106,7 +106,7 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
 
 ## Supplemental EKG description card
 
-![[Hypertrophic cardiomyopathy EKG description.png|500]]
+![[Hypertrophic cardiomyopathy EKG description.webp|500]]
 *Supplemental HCM description card; diagnosis remains multimodal and the professor/material-based LVH plus repolarization framework remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -115,10 +115,10 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Cardiac sarcoidosis.png|900]]
+![[Cardiac sarcoidosis.webp|900]]
 *Supplemental Cardio Picture: Cardiac sarcoidosis.*
 
-![[Takotsubo cardiomyopathy (text extract).png|900]]
+![[Takotsubo cardiomyopathy (text extract).webp|900]]
 *Supplemental Cardio Picture: Takotsubo cardiomyopathy (text extract).*
 
 <!-- cardio-pictures-2026-08-12:end -->

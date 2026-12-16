@@ -60,7 +60,7 @@ cssclasses:
 - Acute TIN has edema and eosinophil/neutrophil-rich inflammation that separates tubules · chronic TIN has lymphocytes/plasma cells, tubular atrophy, and interstitial fibrosis
 - The professor emphasizes finding/removing an underlying cause, which may be infection, drug, or systemic immune disease. (RLS pp. 18–22 · transcript pp. 3–4)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 86.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 86.webp|600]]
 
 *Lecture Slides Photos, R20 · Acute tubulointerstitial nephritis with interstitial eosinophils*
 
@@ -91,7 +91,7 @@ cssclasses:
 - Typical risk contexts are obstruction, reflux, pregnancy, age/sex, diabetes, and immune suppression
 - CVA pain, systemic infection, dysuria/frequency/urgency, pyuria, and pus casts form the course clinical pattern. (RLS pp. 31–35, 38–39 · transcript pp. 5–6 · Lecture Slides pp. 16–20)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 32.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 32.webp|600]]
 
 *Lecture Slides Photos, R20 · Neutrophil-rich tubular cast in acute pyelonephritis*
 

@@ -167,7 +167,7 @@ cssclasses:
 - Adding **2 L isosmolar NaCl** instead expands only ECF by 2 L under the handout's stated assumption that added NaCl remains extracellular
 - The handout explicitly says the calculations need not be memorized for the exam · the direction of water shifts remains important. (Lecture Notes pp. 13, 16.)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.webp|600]]
 
 *Lecture Slides Photos, R2 · Compartment shifts after adding fluids of different tonicities*
 

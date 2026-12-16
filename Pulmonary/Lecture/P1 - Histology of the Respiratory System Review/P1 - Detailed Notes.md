@@ -102,10 +102,10 @@ Goblet-cell mucin forms a mucus layer above a clearer, hydrated periciliary phas
 > [!info] Selected professor-source visuals
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-![[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/Media/alveolus-and-respiratory-bronchiole-histology.png|1000]]
+![[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/Media/alveolus-and-respiratory-bronchiole-histology.webp|1000]]
 *Alveolus and respiratory bronchiole histology.*
 
-![[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/Media/conducting-and-respiratory-zone-histology-overview.png|1000]]
+![[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/Media/conducting-and-respiratory-zone-histology-overview.webp|1000]]
 *Conducting and respiratory zone histology overview.*
 
 ## Emphasized Exam Content
@@ -120,7 +120,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 ## Related
 
 - [[Pulmonary - Running Study Guide#P1|Running Study Guide — P1]]
-- Topic contributions: [[Physiology#P1|Physiology — P1]] · [[Diagnostics#P1|Diagnostics — P1]] · [[Clinical#P1|Clinical — P1]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P1|Physiology — P1]] · [[Pulmonary/Study Material/Topics/Diagnostics#P1|Diagnostics — P1]] · [[Pulmonary/Study Material/Topics/Clinical#P1|Clinical — P1]]
 - Concepts: [[How airway histology changes from trachea to alveolus|How airway histology changes from trachea to alveolus]] · [[Why pseudostratified epithelium is simple|Why pseudostratified epithelium is simple]] · [[What forms the blood-air barrier|What forms the blood-air barrier]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]

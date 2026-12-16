@@ -29,7 +29,7 @@ cssclasses:
 
 - **MPGN is a double-contour and proliferative pattern**, whereas **RPGN is a rapid clinical course**
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 62.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 63.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 62.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 63.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Granular immunofluorescence pattern of immune complexes* | *Lecture Slides Photos, R18 · Linear immunofluorescence pattern along the GBM* |
 

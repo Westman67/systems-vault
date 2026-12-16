@@ -114,19 +114,19 @@ post-hemorrhage equilibrium sits at a *lower* CVP than baseline. **In heart fail
 is the defect**, compensated by *raised* preload. The two are mirror images; read the final CVP to tell
 them apart.
 
-![[PV Loop Increased Contractility .png]]
+![[PV Loop Increased Contractility .webp]]
 *Increased contractility steepens ESPVR (↓ESV, ↑SV)*
 
-![[CV Function Curve Decreased Contractility copy.png]]
+![[CV Function Curve Decreased Contractility copy.webp]]
 *Decreased contractility — the cardiac function curve shifts down.*
 
-![[CV Function Curve Increased Contractility copy.png]]
+![[CV Function Curve Increased Contractility copy.webp]]
 *Increased contractility — the cardiac function curve shifts up.*
 
-![[PV Loop Decreased Contractility.png]]
+![[PV Loop Decreased Contractility.webp]]
 *Decreased contractility on the PV loop — ↓stroke volume (primary change) with secondary shifts.*
 
-![[PV Loop Increased Contractibility.png]]
+![[PV Loop Increased Contractibility.webp]]
 *Increased contractility on the PV loop, with primary vs. secondary changes labeled.*
 
 ## Retrieval prompts

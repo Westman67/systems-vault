@@ -94,7 +94,7 @@ Identify tidal oscillations first, then locate maximal inspiration and expiratio
 ![[Pulmonary/Lecture/P2 - Structure and Volumes/Media/Positional changes of the thorax and diaphragm during breathing.jpg|1000]]
 *Positional changes of the thorax and diaphragm during breathing.*
 
-![[Pulmonary/Lecture/P2 - Structure and Volumes/Media/lung-volumes-and-capacities-diagram.png|1000]]
+![[Pulmonary/Lecture/P2 - Structure and Volumes/Media/lung-volumes-and-capacities-diagram.webp|1000]]
 *Lung volumes and capacities diagram.*
 
 ## Emphasized Exam Content
@@ -116,7 +116,7 @@ Identify tidal oscillations first, then locate maximal inspiration and expiratio
 ## Related
 
 - [[Pulmonary - Running Study Guide#P2|Running Study Guide — P2]]
-- Topic contributions: [[Physiology#P2|Physiology — P2]] · [[Diagnostics#P2|Diagnostics — P2]] · [[Pharmacology#P2|Pharmacology — P2]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P2|Physiology — P2]] · [[Pulmonary/Study Material/Topics/Diagnostics#P2|Diagnostics — P2]] · [[Pulmonary/Study Material/Topics/Pharmacology#P2|Pharmacology — P2]]
 - Concepts: [[How conducting and respiratory zones differ|How conducting and respiratory zones differ]] · [[Which lung volumes cannot spirometry measure|Which lung volumes cannot spirometry measure]]
 - Drugs: [[Albuterol|Albuterol]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]

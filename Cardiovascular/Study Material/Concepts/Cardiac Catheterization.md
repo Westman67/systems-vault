@@ -47,7 +47,7 @@ the same session** as diagnosis.
 **Interventional add-on:** once a lesion is identified, a wire and balloon position a stent; see
 [[Percutaneous Coronary Intervention]] for stent selection and technique.
 
-![[clincard-bms-des-stents.png]]
+![[clincard-bms-des-stents.webp]]
 *Bare-metal (left) and drug-eluting (right) coronary stents, placed via the catheterization
 procedure described above.*
 

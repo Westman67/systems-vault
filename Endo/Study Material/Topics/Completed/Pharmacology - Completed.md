@@ -69,11 +69,11 @@ flowchart LR
     - **JAK and STAT inhibitors** act inside the cell
     - **Antisense oligonucleotides and siRNA** cut STAT mRNA, while **decoy oligonucleotides** compete for STAT DNA sites
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Drugs targeting receptor signaling table - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Drugs targeting receptor signaling table - Diagram.webp|620]]
 
 *Lecture Slides, E3 · Examples of drugs targeting receptor signaling pathways, Su et al 2024, RLS p. 19*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.webp|560]]
 
 *Lecture Slides, E3 · Gain-of-function ERα Y537S mutation causing SERM resistance, Huggins and Greene 2023, RLS p. 18*
 
@@ -162,15 +162,15 @@ flowchart TD
     - Check cortisol and thyroid hormone before discharge after pituitary surgery
     - Resect nonfunctioning adenomas compressing the optic chiasm transsphenoidally, and use transsphenoidal resection first for acromegaly (followed by somatostatin analogs, dopamine agonists, pegvisomant, or radiation)
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png|480]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.webp|480]]
 
 *Lecture Slides, E11 · Macroadenoma shrinkage on cabergoline with prolactin falling from 7248 to 9.2 ng/mL, RLS p. 28*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Somatostatin Peptides and Octreotide full slide - Diagram.png|560]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Somatostatin Peptides and Octreotide full slide - Diagram.webp|560]]
 
 *Lecture Slides, E6 · Somatostatin and octreotide peptide structures and clinical indications, RLS p. 13*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Degarelix vs Leuprolide Testosterone Response - Diagram.png|540]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Degarelix vs Leuprolide Testosterone Response - Diagram.webp|540]]
 
 *Lecture Slides, E6 · Testosterone suppression with degarelix versus initial flare with leuprolide over 28 days, RLS p. 23*
 
@@ -187,11 +187,11 @@ flowchart TD
     - **Neonates** with central DI cannot restrict milk without calorie loss, so manage with a low-solute diet plus **chlorothiazide with or without amiloride**, or off-label low-dose intermittent subcutaneous, oral, or transmucosal desmopressin
     - **SIADH management** pairs **first-line fluid restriction**, **hypertonic saline** for severe symptomatic hyponatremia, and **tolvaptan** with slow sodium correction (note SIADH triggers include SSRIs, antipsychotics, carbamazepine, cyclophosphamide, vincristine, and NSAIDs)
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin and Desmopressin Structure - Diagram.png|540]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin and Desmopressin Structure - Diagram.webp|540]]
 
 *Lecture Slides, E7 · Structural modifications of desmopressin yielding a 12-hour half-life and V2 selectivity, RLS p. 32*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Vaptan Mechanism of Action Collecting Duct - Diagram.png|460]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Vaptan Mechanism of Action Collecting Duct - Diagram.webp|460]]
 
 *Lecture Slides, E5 · Vaptan V2 receptor antagonism preventing aquaporin-2 insertion in the collecting duct, RLS p. 17*
 
@@ -247,11 +247,11 @@ flowchart LR
     - **Amiodarone** blocks peripheral T4 to T3 conversion
     - **Estrogen, OCPs, and estrogen replacement raise TBG**, whereas **glucocorticoids and testosterone lower TBG**, leaving free hormone normal when the axis is intact
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Pharmacologic Properties of Levothyroxine and Liothyronine Table - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Pharmacologic Properties of Levothyroxine and Liothyronine Table - Diagram.webp|520]]
 
 *Lecture Slides, E15 · Pharmacologic and pharmacokinetic properties of levothyroxine and liothyronine, RLS p. 7*
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors Influencing Oral Levothyroxine Therapy Table - Diagram.png|440]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors Influencing Oral Levothyroxine Therapy Table - Diagram.webp|440]]
 
 *Lecture Slides, E15 · Drug and physiologic factors influencing oral levothyroxine therapy, RLS p. 10*
 
@@ -273,15 +273,15 @@ flowchart LR
     - **De Quervain thyroiditis** uses **NSAIDs or steroids**
     - **Riedel thyroiditis** uses **glucocorticoids, tamoxifen, and rituximab** in IgG4-related disease
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Methimazole and PTU Percent Euthyroid Over Time - Diagram.png|420]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Methimazole and PTU Percent Euthyroid Over Time - Diagram.webp|420]]
 
 *Lecture Slides, E15 · Faster achievement of euthyroidism with methimazole versus propylthiouracil*
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.png|560]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.webp|560]]
 
 *Lecture Slides, E15 · Thyroid storm pharmacotherapy and dosing from ATA guidelines, RLS p. 22*
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.webp|520]]
 
 *Lecture Slides, E15 · Orbital fibroblast IGF-1R and TSHR cross-talk targeted by teprotumumab, RLS p. 24*
 
@@ -293,11 +293,11 @@ flowchart LR
 | **Medullary** (C-cell) | Surgery | **Selective RET inhibitors** | **Does not respond to radioactive iodine** |
 | **Anaplastic** | Airway priority and multimodal care | **Dabrafenib plus trametinib** for **BRAF V600E** | **Does not respond to radioactive iodine** |
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary and Anaplastic Cancer Treatment - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary and Anaplastic Cancer Treatment - Diagram.webp|560]]
 
 *Lecture Slides, E18 · Medullary and anaplastic thyroid cancer treatment algorithms, RLS p. 28*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Targeted Therapy Pathways RET RAS BRAF - Diagram.png|440]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Targeted Therapy Pathways RET RAS BRAF - Diagram.webp|440]]
 
 *Lecture Slides, E18 · Targeted kinase pathways across RET, BRAF, and MEK in thyroid cancer, RLS p. 29*
 
@@ -365,27 +365,27 @@ flowchart TD
 | **Teriparatide and abaloparatide** | **Intermittent PTH / PTHrP** stimulation builds bone (whereas sustained PTH resorbs bone) | **Anabolic therapy** limited to **up to 2 years** | **Must follow with an antiresorptive**<br>new bone formation is harder than blocking resorption |
 | **Romosozumab** | **Anti-sclerostin** monoclonal antibody | **Anabolic therapy** limited to **12 months** | **Must follow with an antiresorptive** |
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.png|420]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.webp|420]]
 
 *Lecture Slides, E19 · Mevalonate pathway blockade of farnesyl pyrophosphate synthase by nitrogen bisphosphonates, RLS p. 13*
 
-![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Osteoporosis Pharmacology - Table.png|620]]
+![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Osteoporosis Pharmacology - Table.webp|620]]
 
 *Lecture Slides, E23 · Osteoporosis antiresorptive and anabolic drug comparison, RLS p. 25*
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Antiresorptive Preparations in the United States Table - Diagram.png|560]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Antiresorptive Preparations in the United States Table - Diagram.webp|560]]
 
 *Lecture Slides, E19 · Antiresorptive preparations used in the United States with route and dosing, RLS p. 22*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.png|440]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.webp|440]]
 
 *Lecture Slides, E14 · Once-daily intermittent PTH building bone versus continuous exposure causing resorption*
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.png|440]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.webp|440]]
 
 *Lecture Slides, E19 · Bone mineral density changes over time with PTH versus antiresorptive therapies, RLS p. 21*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/WHI Hormone Replacement Outcomes Table - Diagram.png|560]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/WHI Hormone Replacement Outcomes Table - Diagram.webp|560]]
 
 *Lecture Slides, E14 · Women's Health Initiative hormone replacement outcomes balancing fracture benefit against vascular risks*
 
@@ -436,7 +436,7 @@ flowchart TD
     - Cause **neutrophil demargination** (raising circulating WBCs), **fasciculata and reticularis atrophy**, and **iatrogenic Cushing syndrome** (treated by lowering the dose)
     - **Abrupt cessation** suppresses CRH/ACTH and precipitates **secondary adrenal insufficiency with aldosterone preserved**
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Synthetic Corticosteroid Relative Potency Table full slide - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Synthetic Corticosteroid Relative Potency Table full slide - Diagram.webp|640]]
 
 *Lecture Slides, E24 · Relative glucocorticoid and mineralocorticoid potencies of synthetic corticosteroids, RLS p. 38*
 
@@ -526,19 +526,19 @@ flowchart LR
 
 - **Native GLP-1 has a 2-minute half-life**, so chemical extension enables weekly injection or daily oral dosing and much stronger adherence while **reducing appetite, slowing gastric emptying, raising glucose-dependent insulin, and suppressing glucagon**
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Orlistat Pancreatic Lipase Inhibition - Diagram.png|520]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Orlistat Pancreatic Lipase Inhibition - Diagram.webp|520]]
 
 *Lecture Slides, E21 · Orlistat inhibiting pancreatic lipase to block triglyceride absorption, RLS p. 37*
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Naltrexone Bupropion Action on POMC Neurons - Diagram.png|480]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Naltrexone Bupropion Action on POMC Neurons - Diagram.webp|480]]
 
 *Lecture Slides, E21 · Naltrexone and bupropion sustaining POMC neuron α-MSH signaling, RLS p. 38*
 
-![[Endo/Other/Media/E22 - Body Weight Control/GLP-1 Receptor Signaling Brain and Periphery - Diagram.png|480]]
+![[Endo/Other/Media/E22 - Body Weight Control/GLP-1 Receptor Signaling Brain and Periphery - Diagram.webp|480]]
 
 *Lecture Slides, E22 · Central and peripheral GLP-1 receptor signaling regulating weight and glucose, RLS p. 47*
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.png|620]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.webp|620]]
 
 *Lecture Slides, E21 · Expected total weight loss across lifestyle, pharmacologic, and bariatric obesity therapies, RLS p. 48*
 
@@ -599,15 +599,15 @@ flowchart LR
 | **Intermediate-acting** | NPH, NPL, NPA | Protamine-complexed intermediate coverage (less emphasis than rapid or basal analogs) |
 | **Long-acting peakless basal** | **Glargine (Lantus), degludec, detemir** | Once-daily peakless basal coverage (glargine and degludec >24 hr<br>paired with lispro at discharge after DKA) |
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Teplizumab Delay of Stage 3 T1D - Diagram.png|600]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Teplizumab Delay of Stage 3 T1D - Diagram.webp|600]]
 
 *Lecture Slides, E29 · Teplizumab Kaplan-Meier delay of Stage 3 type 1 diabetes onset, RLS p. 5*
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Preparation Time-Action Curves - Diagram.png|640]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Preparation Time-Action Curves - Diagram.webp|640]]
 
 *Lecture Slides, E35 · Time-action curves separating rapid, regular, intermediate, and peakless basal insulins, RLS p. 9*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Insulin Regimens Basal Bolus and Pump - Diagram.png|640]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Insulin Regimens Basal Bolus and Pump - Diagram.webp|640]]
 
 *Lecture Slides, E29 · Basal-bolus, twice-daily mixed, and programmable insulin pump regimens, RLS p. 14*
 
@@ -624,39 +624,39 @@ flowchart LR
 | **α-Glucosidase inhibitors**<br>[[Endo/Study Material/Drugs/Acarbose\|Acarbose]], miglitol | Delay intestinal starch breakdown | Lower postprandial glucose | **Flatulence and diarrhea** |
 | **Bile acid binder and D2 agonist**<br>Colesevelam, [[Endo/Study Material/Drugs/Bromocriptine\|Bromocriptine]] | Bile acid sequestrant<br>morning rapid-release D2 agonist (CYCLOSET) | Colesevelam mildly lowers glucose and LDL<br>bromocriptine reported **55% MACE drop** | Bromocriptine carries **clinical skepticism** despite MACE claim |
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.png|640]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.webp|640]]
 
 *Lecture Slides, E35 · Metformin renal dosing thresholds by eGFR and lactic acidosis warning, RLS p. 16*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Metformin UKPDS Cardiovascular Risk Reduction - Diagram.png|540]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Metformin UKPDS Cardiovascular Risk Reduction - Diagram.webp|540]]
 
 *Lecture Slides, E29 · UKPDS cardiovascular and 39% myocardial infarction risk reduction with metformin, RLS p. 25*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Incretin Actions and DPP-4 Inhibition - Diagram.png|600]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Incretin Actions and DPP-4 Inhibition - Diagram.webp|600]]
 
 *Lecture Slides, E29 · Incretin receptor actions versus oral DPP-4 enzyme inhibition, RLS p. 28*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/SGLT2 Inhibitors Mechanism in the Nephron - Diagram.png|560]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/SGLT2 Inhibitors Mechanism in the Nephron - Diagram.webp|560]]
 
 *Lecture Slides, E29 · SGLT2 blockade lowering the renal threshold for glycosuria in the proximal tubule, RLS p. 37*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Empagliflozin Cardiovascular Outcomes Kaplan-Meier - Diagram.png|600]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Empagliflozin Cardiovascular Outcomes Kaplan-Meier - Diagram.webp|600]]
 
 *Lecture Slides, E29 · EMPA-REG OUTCOME cardiovascular and heart failure mortality curves for empagliflozin, RLS p. 39*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Canagliflozin CANVAS Hazard Ratios - Diagram.png|600]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Canagliflozin CANVAS Hazard Ratios - Diagram.webp|600]]
 
 *Lecture Slides, E29 · Integrated CANVAS Program cardiovascular and renal hazard ratios for canagliflozin, RLS p. 40*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Pioglitazone PPAR Mechanism - Diagram.png|480]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Pioglitazone PPAR Mechanism - Diagram.webp|480]]
 
 *Lecture Slides, E29 · Pioglitazone activation of nuclear PPARγ and RXR-α heterodimers, RLS p. 35*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Effect of Thiazolidinediones on Fat Topography - CT.png|540]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Effect of Thiazolidinediones on Fat Topography - CT.webp|540]]
 
 *Lecture Slides, E29 · Visceral-to-subcutaneous fat redistribution after 16 weeks of pioglitazone, Medscape, RLS p. 36*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Bromocriptine full slide - Diagram.png|600]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Bromocriptine full slide - Diagram.webp|600]]
 
 *Lecture Slides, E29 · Rapid-release bromocriptine MACE trial and clinical skepticism, RLS p. 42*
 
@@ -691,15 +691,15 @@ flowchart TD
     - **Finerenone** further slows albuminuria and kidney progression alongside SGLT2 inhibitors and GLP-1 agonists
     - **Aspirin** addresses platelet atherogenic risk and **gabapentin** relieves neuropathic symptoms without repairing nerve injury
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.png|640]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.webp|640]]
 
 *Lecture Slides, E31 · Goal-based glucose-lowering medication selection in type 2 diabetes, RLS p. 88*
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Incretin Agonist Non-Glycemic Indications Table - Diagram.png|560]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Incretin Agonist Non-Glycemic Indications Table - Diagram.webp|560]]
 
 *Lecture Slides, E31 · FDA-approved non-glycemic indications of incretin agonists, RLS p. 86*
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/SGLT2 Inhibitor Non-Glycemic Indications Table - Diagram.png|560]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/SGLT2 Inhibitor Non-Glycemic Indications Table - Diagram.webp|560]]
 
 *Lecture Slides, E31 · FDA-approved non-glycemic indications of SGLT2 inhibitors, RLS p. 87*
 
@@ -751,11 +751,11 @@ flowchart LR
 | **Propranolol** (non-selective β-blocker) | **Masks hypoglycemia** on sulfonylureas | Blunts adrenergic tachycardia and tremor warnings<br>also causes hyperkalemia/unopposed α vasoconstriction if given before α-blockade in pheochromocytoma |
 | **Thiazides** | **Hypercalcemia** | Increase renal calcium reabsorption (stop in mild/moderate hypercalcemia) |
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Medications That Cause Hyperprolactinemia - Diagram.png|460]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Medications That Cause Hyperprolactinemia - Diagram.webp|460]]
 
 *Lecture Slides, E11 · Medication classes causing hyperprolactinemia by mechanism and elevation frequency, RLS p. 26*
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors That Alter Binding of Thyroxine to TBG Table - Diagram.png|480]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors That Alter Binding of Thyroxine to TBG Table - Diagram.webp|480]]
 
 *Lecture Slides, E15 · Drugs increasing or decreasing thyroxine-binding globulin*
 

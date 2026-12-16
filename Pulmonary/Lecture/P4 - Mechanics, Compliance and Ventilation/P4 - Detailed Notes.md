@@ -105,10 +105,10 @@ A pneumothorax equilibrates pleural and atmospheric pressure, uncoupling lung fr
 > [!info] Selected professor-source visuals
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-![[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/Media/alveolar-and-pleural-pressures-tidal-breathing.png|1000]]
+![[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/Media/alveolar-and-pleural-pressures-tidal-breathing.webp|1000]]
 *Alveolar and pleural pressures tidal breathing.*
 
-![[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/Media/chest-wall-lung-combined-compliance-curves.png|1000]]
+![[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/Media/chest-wall-lung-combined-compliance-curves.webp|1000]]
 *Chest wall lung combined compliance curves.*
 
 ## Emphasized Exam Content
@@ -125,7 +125,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 ## Related
 
 - [[Pulmonary - Running Study Guide#P4|Running Study Guide — P4]]
-- Topic contributions: [[Physiology#P4|Physiology — P4]] · [[Diagnostics#P4|Diagnostics — P4]] · [[Clinical#P4|Clinical — P4]] · [[Pathology#P4|Pathology — P4]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P4|Physiology — P4]] · [[Pulmonary/Study Material/Topics/Diagnostics#P4|Diagnostics — P4]] · [[Pulmonary/Study Material/Topics/Clinical#P4|Clinical — P4]] · [[Pulmonary/Study Material/Topics/Pathology#P4|Pathology — P4]]
 - Concepts: [[How pressure changes drive a normal breath|How pressure changes drive a normal breath]] · [[How FRC balances lung and chest wall recoil|How FRC balances lung and chest wall recoil]] · [[Why rapid shallow breathing wastes ventilation|Why rapid shallow breathing wastes ventilation]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]

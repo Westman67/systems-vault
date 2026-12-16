@@ -35,7 +35,7 @@ its target near-perpendicular).
 Part of the [[Echocardiography]] study; used to measure [[Ejection Fraction]] and apply
 [[Doppler Echocardiography]].
 
-![[echo-imaging-planes.png]]
+![[echo-imaging-planes.webp]]
 *The long-axis, short-axis and apical imaging planes through the heart.*
 
 ## Appears in

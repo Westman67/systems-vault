@@ -203,15 +203,15 @@ flowchart TD
 | Content | Intestinal loops | Fluid | Fluid between the visceral and parietal layers |
 | Timing | The canal normally closes in the first year | Obliteration can occur up to about age 2 | Not described |
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Processus Vaginalis and Tunica Vaginalis - Diagram.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Processus Vaginalis and Tunica Vaginalis - Diagram.webp|520]]
 
 *Lecture Slides Photos, R11 · Processus vaginalis becoming the tunica vaginalis, RLS p. 24*
 
-![[Repro/Other/Media/3rd Party/R11/Normal testis hydrocele spermatocele varicocele and torsion - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R11/Normal testis hydrocele spermatocele varicocele and torsion - Diagram.webp|640]]
 
 *3rd Party, R11 · Diagram · Normal testis hydrocele spermatocele varicocele and torsion, adds spermatocele and varicocele, which R11 does not teach*
 
-![[Repro/Other/Media/3rd Party/R11/Hydrocele - Clinical Photo.png|420]]
+![[Repro/Other/Media/3rd Party/R11/Hydrocele - Clinical Photo.webp|420]]
 
 *3rd Party, R11 · Clinical photo · Hydrocele*
 
@@ -230,11 +230,11 @@ flowchart TD
 | Frequency | 5 to 12 percent of torsions | The most common type |
 | Outcome | Very bad with no good treatment | Detorsion in the operating room within about 4 to 6 hours |
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Testicular Torsion Types and Bell Clapper Deformity - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Testicular Torsion Types and Bell Clapper Deformity - Diagram.webp|620]]
 
 *Lecture Slides Photos, R11 · Torsion types and bell clapper deformity, RLS p. 26*
 
-![[Repro/Other/Media/3rd Party/R11/Testicular torsion - Gross.png|420]]
+![[Repro/Other/Media/3rd Party/R11/Testicular torsion - Gross.webp|420]]
 
 *3rd Party, R11 · Gross · Testicular torsion*
 
@@ -261,15 +261,15 @@ flowchart TD
 | Spermatogenic activity | Present | Diminished |
 | Key visual distinction | Normal cellular complexity | Loss of that complexity |
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Path of Testicular Descent - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Path of Testicular Descent - Diagram.webp|420]]
 
 *Lecture Slides Photos, R11 · Path of testicular descent, RLS p. 24*
 
-![[Repro/Other/Media/3rd Party/R8/Cryptorchidism - Clinical Photo.png|460]]
+![[Repro/Other/Media/3rd Party/R8/Cryptorchidism - Clinical Photo.webp|460]]
 
 *3rd Party, R8 · Clinical photo · Cryptorchidism*
 
-![[Repro/Other/Media/Lecture Slides Photos/R9/Normal vs Atrophic Seminiferous Tubules - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R9/Normal vs Atrophic Seminiferous Tubules - Histology.webp|560]]
 
 *Lecture Slides Photos, R9 · Normal tubule and testicular atrophy, RLS p. 39, Robbins and Cotran 7th edition Figure 21-20*
 
@@ -282,7 +282,7 @@ flowchart TD
 | **Torsion** | Sudden pain after activity in children and young adults, diagnosed by Doppler or nuclear perfusion | Urological emergency with detorsion and orchiopexy within 6 hours, or hemorrhagic infarction and necrosis |
 | **Cryptorchidism** | 1% of 1-year-old boys, mostly unilateral and right, with most descending in the first year | Orchiopexy or orchiectomy, 3 to 5 times cancer risk in both testes, and treatment does not guarantee fertility or lower risk, [[Repro/Lecture/R31 Pathology of the GU System Radiology - Detailed Notes\|R31]], [[Repro/Lecture/R32 GU Radiology Cases - Detailed Notes\|R32]] |
 
-![[Repro/Other/Media/Lecture Slides Photos/R16/Testicular Torsion Hemorrhagic Infarct Gross with caption - Gross.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R16/Testicular Torsion Hemorrhagic Infarct Gross with caption - Gross.webp|520]]
 
 *Lecture Slides Photos, R16 · Testicular torsion with hemorrhagic infarct and ghostly parenchyma, RLS p. 32*
 

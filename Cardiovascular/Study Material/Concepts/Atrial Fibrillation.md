@@ -48,32 +48,32 @@ and a second thromboembolic-risk pathway rather than treating “normal rate” 
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Preferred pharmacologic antiarrhythmic therapy for atrial fibrillation.png|900]]
+![[Preferred pharmacologic antiarrhythmic therapy for atrial fibrillation.webp|900]]
 *Preferred pharmacologic antiarrhythmic therapy for atrial fibrillation.*
 
-![[Pharmacologic rate control of atrial fibrillation.png|900]]
+![[Pharmacologic rate control of atrial fibrillation.webp|900]]
 *Pharmacologic rate control of atrial fibrillation.*
 
 *Pre-excited atrial fibrillation.*
 
-![[CHA2DS2VAScscore.png|900]]
+![[CHA2DS2VAScscore.webp|900]]
 *Course-aligned supplemental visual — CHA2DS2VAScscore.*
 
-![[ECG findings in atrial fibrillation.png|900]]
+![[ECG findings in atrial fibrillation.webp|900]]
 *Course-aligned supplemental visual — ECG findings in atrial fibrillation.*
 
-![[Afib types fast and slow EKG.png|900]]
+![[Afib types fast and slow EKG.webp|900]]
 *Supplemental six-second comparison — AF remains irregularly irregular with slow or rapid ventricular response; ventricular rate changes urgency and treatment, not the rhythm diagnosis.*
 
-![[Long-term anticoagulation options in atrial fibrillation and flutter.png|900]]
+![[Long-term anticoagulation options in atrial fibrillation and flutter.webp|900]]
 *Course-aligned supplemental visual — Long-term anticoagulation options in atrial fibrillation and flutter.*
 
-![[Thrombotic risk in Afib and atrial flutter.png|900]]
+![[Thrombotic risk in Afib and atrial flutter.webp|900]]
 *Course-aligned supplemental visual — Thrombotic risk in Afib and atrial flutter.*
 
 ## Supplemental EKG description card
 
-![[Atrial fibrillation EKG description.png|650]]
+![[Atrial fibrillation EKG description.webp|650]]
 *Supplemental description of AF with rapid ventricular response: no discernible P waves and an irregularly irregular narrow-complex rhythm.*
 
 ## Retrieval prompts

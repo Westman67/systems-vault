@@ -31,4 +31,4 @@ The lecture also presents a pleural-fluid-only three-test combination as an alte
 
 ## Connected notes
 - [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|P15 lecture note]]
-- [[Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]

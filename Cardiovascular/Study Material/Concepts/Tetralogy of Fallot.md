@@ -33,14 +33,14 @@ stenosis** → cyanotic neonate → **PGE₁ to maintain PDA patency** (ductal-d
 Illustrates fetal echocardiography and Doppler assessment of [[Valve Stenosis|stenosis]].
 **First Aid:** congenital heart disease pp. 304–305
 
-![[echo-case-tof-color.png]]
+![[echo-case-tof-color.webp]]
 *Neonatal echo with color flow in Tetralogy of Fallot with severe pulmonic stenosis.*
 
 See also [[Ventricular Septal Defect]], another congenital shunt lesion.
 
 ## Cardio Pictures supplement
 
-![[Tetralogy of Fallot.png|900]]
+![[Tetralogy of Fallot.webp|900]]
 *Supplemental anatomy, CXR cue and PROVe component summary.*
 
 ## In Clinical Cardiology (C39)
@@ -63,13 +63,13 @@ a small infant with restricted pulmonary flow.
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Tet spell in TOF - Knee-to-chest positioning.png|900]]
+![[Tet spell in TOF - Knee-to-chest positioning.webp|900]]
 *Supplemental Cardio Picture: Tet spell in TOF - Knee-to-chest positioning.*
 
-![[Tetralogy of Fallot (2).png|900]]
+![[Tetralogy of Fallot (2).webp|900]]
 *Supplemental Cardio Picture: Tetralogy of Fallot (2).*
 
-![[Tetralogy of Fallot copy.png|900]]
+![[Tetralogy of Fallot copy.webp|900]]
 *Supplemental Cardio Picture: Tetralogy of Fallot.*
 
 <!-- cardio-pictures-2026-08-12:end -->

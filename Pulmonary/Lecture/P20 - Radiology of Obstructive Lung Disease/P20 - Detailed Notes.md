@@ -130,7 +130,7 @@ A child with choking followed by unilateral hyperinflation needs evaluation for 
 - Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary - Running Study Guide#P20|Running Study Guide — P20]]
-- Topic contributions: [[Diagnostics#P20|Diagnostics — P20]] · [[Pathology#P20|Pathology — P20]] · [[Clinical#P20|Clinical — P20]] · [[Physiology#P20|Physiology — P20]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Diagnostics#P20|Diagnostics — P20]] · [[Pulmonary/Study Material/Topics/Pathology#P20|Pathology — P20]] · [[Pulmonary/Study Material/Topics/Clinical#P20|Clinical — P20]] · [[Pulmonary/Study Material/Topics/Physiology#P20|Physiology — P20]]
 - Concepts: [[How inspiratory and expiratory imaging reveals air trapping|How inspiratory and expiratory imaging reveals air trapping]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|How pathology separates asthma emphysema chronic bronchitis and bronchiectasis]] · [[How radiographic patterns localize pulmonary pathology|How radiographic patterns localize pulmonary pathology]]
 - Integration: [[How pathology explains obstructive pulmonary function patterns|How pathology explains obstructive pulmonary function patterns]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]

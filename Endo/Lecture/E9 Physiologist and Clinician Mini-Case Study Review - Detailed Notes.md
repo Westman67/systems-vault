@@ -106,7 +106,7 @@ cssclasses:
     - Stress (CRH), starvation (FGF21 and leptin), primary hypothyroidism (TRH), Cushing syndrome or stress (cortisol), androgen excess, and congenital adrenal hyperplasia (progesterone) all act on GnRH or on FSH and LH
     - Prolactin inhibits GnRH through reduced kisspeptin, and the same diagram returns on the case 9 slide
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Hypothalamic Pituitary GnRH Regulation - Diagram.png|560]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Hypothalamic Pituitary GnRH Regulation - Diagram.webp|560]]
 
 *Lecture Slides Photos, E9 · Hypothalamic control of GnRH and FSH and LH, with prolactin, stress, starvation, thyroid, cortisol, androgen, and progesterone inputs, RLS p. 2*
 
@@ -478,11 +478,11 @@ cssclasses:
     - Cortisol raises liver glucose output using amino acids from muscle and glycerol from adipose tissue, which explains the hyperglycemia
     - The lecturer used the term buffalo hump with the explanation that it is redistribution of fat and said the term is no longer used for the position on the neck
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Cortisol Actions on Muscle Liver and Adipose Tissue - Diagram.png|420]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Cortisol Actions on Muscle Liver and Adipose Tissue - Diagram.webp|420]]
 
 *Lecture Slides Photos, E9 · Cortisol acting on muscle, liver, and adipose tissue to raise glucose, RLS p. 13*
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/ACTH and Cortisol Negative Feedback Loop - Diagram.png|420]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/ACTH and Cortisol Negative Feedback Loop - Diagram.webp|420]]
 
 *Lecture Slides Photos, E9 · ACTH, adrenal, cortisol, and pituitary negative feedback loop, the pituitary silhouette touches the top edge in the source image, RLS p. 13*
 
@@ -559,7 +559,7 @@ cssclasses:
 | **Problem** | The adrenal gland is damaged | The pituitary stops producing ACTH |
 | **Hormones low** | Cortisol and aldosterone | ACTH, adrenal stimulation, and cortisol |
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Primary vs Secondary Hypoadrenocorticism - Diagram.png|358]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Primary vs Secondary Hypoadrenocorticism - Diagram.webp|358]]
 
 *Lecture Slides Photos, E9 · Primary versus secondary hypoadrenocorticism, RLS p. 14*
 
@@ -573,7 +573,7 @@ cssclasses:
 | **Negative** | Male | Plasma very long chain fatty acids | **Adrenoleukodystrophy if positive** |
 | **Negative** | Female, or male with negative very long chain fatty acids | Adrenal imaging | Infiltration, hemorrhage, or infarction if positive, and rare causes if negative |
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Addison Disease Diagnostic Flowchart - Algorithm.png|620]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Addison Disease Diagnostic Flowchart - Algorithm.webp|620]]
 
 *Lecture Slides Photos, E9 · Flowchart for the cause of Addison disease from the synacthen test and adrenal antibodies, RLS p. 15*
 
@@ -622,7 +622,7 @@ cssclasses:
     - Question 5 about where the anterior and posterior pituitary hormones are synthesized has no printed answer, and the lecturer taught that ADH and oxytocin are made in the hypothalamus
     - Bilateral loss of peripheral vision localizes to the optic chiasm and means the sellar mass is large enough to compress it
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Prolactin Effects on Ovulation Kiss1 and GnRH Neurons - Diagram.png|360]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Prolactin Effects on Ovulation Kiss1 and GnRH Neurons - Diagram.webp|360]]
 
 *Lecture Slides Photos, E9 · Prolactin acting through Kiss1 neurons on GnRH neurons, LH and FSH, and the ovary, RLS p. 17*
 
@@ -638,7 +638,7 @@ cssclasses:
 | **Systemic disorders** | Chronic renal failure, hypothyroidism (primary and secondary), ectopic production (hypernephroma, bronchogenic sarcoma), cirrhosis, pseudocyesis, epileptic seizures |
 | **Drug-induced** | Dopamine receptor blockers, which are phenothiazines (chlorpromazine, thioridazine, trifluoperazine, prochlorperazine), butyrophenones (haloperidol, pimozide), and benzamides (metoclopramide, clebopride)<br>Dopamine depleting agents (reserpine, alpha-methyldopa, opiates)<br>Histamine receptor antagonists (cimetidine, ranitidine)<br>Serotonergic stimulators (amphetamine, hallucinogens)<br>Estrogens and antiandrogens<br>Serotonin reuptake inhibitor (fluoxetine)<br>Calcium channel blocker (verapamil) |
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Causes of Hyperprolactinemia List - Diagram.png|560]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Causes of Hyperprolactinemia List - Diagram.webp|560]]
 
 *Lecture Slides Photos, E9 · Causes of hyperprolactinemia by category, RLS p. 17*
 
@@ -650,7 +650,7 @@ cssclasses:
         - A microadenoma gets medical management, and the chart also routes it to expectant management
         - A macroadenoma gets medical management or surgical management
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Hyperprolactinemia Workup Flowchart - Algorithm.png|560]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Hyperprolactinemia Workup Flowchart - Algorithm.webp|560]]
 
 *Lecture Slides Photos, E9 · Hyperprolactinemia workup from repeat prolactin and TSH to MRI or CT and management, RLS p. 17*
 

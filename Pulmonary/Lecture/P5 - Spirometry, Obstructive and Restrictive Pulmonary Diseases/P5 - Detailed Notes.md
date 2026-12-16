@@ -147,7 +147,7 @@ The emphysema case links smoking, alveolar destruction, increased compliance, re
 ## Related
 
 - [[Pulmonary - Running Study Guide#P5|Running Study Guide — P5]]
-- Topic contributions: [[Physiology#P5|Physiology — P5]] · [[Diagnostics#P5|Diagnostics — P5]] · [[Pathology#P5|Pathology — P5]] · [[Clinical#P5|Clinical — P5]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P5|Physiology — P5]] · [[Pulmonary/Study Material/Topics/Diagnostics#P5|Diagnostics — P5]] · [[Pulmonary/Study Material/Topics/Pathology#P5|Pathology — P5]] · [[Pulmonary/Study Material/Topics/Clinical#P5|Clinical — P5]]
 - Concepts: [[How spirometry separates obstructive from restrictive disease|How spirometry separates obstructive from restrictive disease]] · [[Why forced expiration compresses obstructed airways|Why forced expiration compresses obstructed airways]] · [[How positive pressure ventilation changes lung pressures|How positive pressure ventilation changes lung pressures]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
@@ -156,7 +156,7 @@ The emphysema case links smoking, alveolar destruction, increased compliance, re
 - [[Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary/Study Material/Topics/Completed/Physiology - Completed|Physiology — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Pathology - Completed|Pathology — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Clinical - Completed|Clinical — Completed]]
 - [[Pulmonary - Running Study Guide#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Running Study Guide P5]]
-- [[Physiology#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Physiology]]
-- [[Diagnostics#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Diagnostics]]
-- [[Pathology#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Pathology]]
-- [[Clinical#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Physiology]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Pathology#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Pathology]]
+- [[Pulmonary/Study Material/Topics/Clinical#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Clinical]]

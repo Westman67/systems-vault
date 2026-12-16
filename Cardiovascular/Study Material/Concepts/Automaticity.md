@@ -31,9 +31,9 @@ cells, and **Purkinje fibres**. Their relative rates set the [[Pacemaker Hierarc
 The ionic basis is the classical three-current model — [[Funny Current (If)]],
 [[L-type Calcium Current (ICa)]] and the decay of [[Delayed Rectifier Potassium Current (IK)]].
 
-![[elec-pacemaker-potential.png]]
+![[elec-pacemaker-potential.webp]]
 
-![[Suppressors of the pacemaker action potential.png]]
+![[Suppressors of the pacemaker action potential.webp]]
 *How adenosine, beta-blockers, digoxin (vagal tone), and non-DHP CCBs each slow the pacemaker AP — converging on Kir/HCN/CaL conductance through different receptors.*
 *The pacemaker potential — phase-4 diastolic depolarization to threshold, the basis of automaticity.*
 

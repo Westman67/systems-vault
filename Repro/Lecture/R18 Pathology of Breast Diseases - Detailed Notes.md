@@ -40,7 +40,7 @@ cssclasses:
     - **Polythelia is a supernumerary nipple and amastia is absence of the breast**
     - The Lecture Slides annotation notes that an axillary mass could be mistaken for a lymph node
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Embryology Clinical Photos - Clinical Photo.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Embryology Clinical Photos - Clinical Photo.webp|560]]
 
 *Lecture Slides Photos, R18 · Polymastia and polythelia along the milk line, RLS p. 3*
 
@@ -50,7 +50,7 @@ cssclasses:
     - The male breast has ducts and no acini
     - The stroma is fibrous in the young breast and fatty in the older breast, so the young breast is denser on imaging
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Sagittal Anatomy Labeled - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Sagittal Anatomy Labeled - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Sagittal breast anatomy with ducts, lobules, nipple, and areola, RLS p. 4*
 
@@ -58,11 +58,11 @@ cssclasses:
     - This lobar architecture lets benign conditions be treated by major duct excision and some cancers by quadrantectomy instead of mastectomy
     - Each region drains to its own lymph nodes, with the lateral breast draining mainly to the axilla and the medial breast also to internal mammary nodes
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Quadrants and Tail of Spence - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Quadrants and Tail of Spence - Diagram.webp|480]]
 
 *Lecture Slides Photos, R18 · Breast quadrants and the tail of Spence, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Lymphatic Drainage - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Lymphatic Drainage - Diagram.webp|480]]
 
 *Lecture Slides Photos, R18 · Lymphatic drainage of the breast, RLS p. 5*
 
@@ -73,7 +73,7 @@ cssclasses:
 - A lobule is a cluster of acini around a terminal duct, and its intralobular stroma looks looser and more bluish than the dense pink interlobular stroma between lobules
     - Fat and blood vessels sit in the interlobular stroma
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Lobule Schematic and Histology - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Lobule Schematic and Histology - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Lobule schematic and histology, RLS p. 6*
 
@@ -81,7 +81,7 @@ cssclasses:
     - **Luminal epithelial cells face the lumen and produce milk, and myoepithelial cells sit on the basement membrane and contract to eject milk**
     - The lecturer compares the myoepithelial layer to the basal layer of the prostate and says these cells become very important for telling in situ from invasive disease
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Myoepithelial and Epithelial Cells Histology - Histology.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Myoepithelial and Epithelial Cells Histology - Histology.webp|480]]
 
 *Lecture Slides Photos, R18 · Luminal epithelial and myoepithelial cells, RLS p. 7*
 
@@ -90,7 +90,7 @@ cssclasses:
     - Pregnancy causes **hyperplasia** of the lobules, and the lobules involute and regress after menopause
     - The puberty breast is fibrous and radiodense, so a sonogram works better, the adult breast is fibrofatty and suits mammography, and the postmenopausal breast is fatty and radiolucent
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Changes Over Time Histology and Mammography - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Changes Over Time Histology and Mammography - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Puberty, adult, and menopausal breast on histology and mammography, RLS p. 9*
 
@@ -106,7 +106,7 @@ cssclasses:
     - Hemangioma and angiosarcoma are the benign and malignant vascular counterparts
     - The lecturer says phyllodes tumor is usually benign, so it can be moved into the benign category, although it sometimes behaves malignantly
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Normal Benign Malignant Lesions - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Normal Benign Malignant Lesions - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Normal lobule with benign and malignant lesion types, RLS p. 12*
 
@@ -121,7 +121,7 @@ cssclasses:
     - Lumpiness means diffuse nodularity and is usually normal glandular tissue
     - An abnormal mammogram, with a mass or microcalcifications, is the most common presentation of breast cancer
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Complaints Pie Charts - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Complaints Pie Charts - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Presenting complaints, cancer proportion by symptom, RLS p. 13*
 
@@ -145,7 +145,7 @@ cssclasses:
 | **Duct ectasia (plasma cell mastitis)** | Multiparous and postmenopausal women, about age 50 | Painless subareolar mass with thick white nipple secretions |
 | **Fat necrosis** | History of trauma or surgery | Mass or abnormal calcifications that can mimic cancer |
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Subareolar Abscess Mammary Duct Fistula - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Subareolar Abscess Mammary Duct Fistula - Diagram.webp|480]]
 
 *Lecture Slides Photos, R18 · Squamous metaplasia plugging a duct with abscess and fistula, RLS p. 15*
 
@@ -153,7 +153,7 @@ cssclasses:
     - It presents as an irregular palpable mass with microcalcifications that mimic carcinoma on mammography, so cancer must be ruled out
     - Microscopy shows dilated ducts with surrounding chronic inflammation and luminal macrophages
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Duct Ectasia Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Duct Ectasia Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Dilated duct with luminal macrophages and chronic inflammation, RLS p. 16*
 
@@ -161,11 +161,11 @@ cssclasses:
     - A history of trauma or surgery is reassuring, although a hard irregular spiculated mass with microcalcifications can still be confused with cancer
     - Histology shows necrotic adipocytes without nuclei, hemosiderin-laden macrophages, lymphocytes, plasma cells, fibroblasts, and fibrosis, and FNA cytology shows foamy or hemosiderin-laden macrophages and fat
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Fat Necrosis Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Fat Necrosis Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Fat necrosis with hemosiderin-laden macrophages, RLS p. 17*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Fat Necrosis Mammogram - Radiograph.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Fat Necrosis Mammogram - Radiograph.webp|420]]
 
 *Lecture Slides Photos, R18 · Fat necrosis on mammography, RLS p. 17*
 
@@ -188,7 +188,7 @@ cssclasses:
     - Histology shows single or multiple cysts (dilated lobular regions), fibrosis, and sometimes apocrine change and adenosis (more acini per lobule)
     - Grossly the cysts are translucent blue dome cysts with colorless fluid
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Fibrocystic Changes Gross - Gross.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Fibrocystic Changes Gross - Gross.webp|560]]
 
 *Lecture Slides Photos, R18 · Blue dome cysts with fibrosis on cut section, RLS p. 20*
 
@@ -196,7 +196,7 @@ cssclasses:
     - The lecturer says the cells look ruffled and are very easy to diagnose, and the change alone does not indicate malignancy
     - Apocrine secretion is by membrane budding with loss of cytoplasm
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Cyst with Apocrine Metaplasia Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Cyst with Apocrine Metaplasia Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Cyst lined by apocrine metaplasia, RLS p. 21*
 
@@ -209,7 +209,7 @@ cssclasses:
     - It is only pseudoinfiltrative, and low power shows a lobular configuration
     - The acini proliferate (adenosis) and the surrounding stroma becomes sclerotic like a scar
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Sclerosing Adenosis Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Sclerosing Adenosis Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Sclerosing adenosis with lobular architecture, RLS p. 25*
 
@@ -217,7 +217,7 @@ cssclasses:
     - Microscopy shows trapped tubules, peripheral cysts, adenosis, ductal hyperplasia, and microcalcifications
     - The lecturer says it may be scary but it is benign, and tubular carcinoma can be confused with it
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Radial Scar Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Radial Scar Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Radial scar with central sclerosis, RLS p. 26*
 
@@ -225,7 +225,7 @@ cssclasses:
     - It is proliferative epithelium on a fibrovascular stalk
     - Most large duct papillomas cause nipple discharge that is often bloody, which is one benign cause of bloody discharge
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Papilloma Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Papilloma Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Intraductal papilloma on a fibrovascular stalk, RLS p. 27*
 
@@ -234,7 +234,7 @@ cssclasses:
     - Cells vary in size and shape, stream in one direction, look syncytial with indistinct margins, and the nuclei touch and mold
     - The spaces between cells are irregular in size and shape, and cells toward the center are smaller and hyperchromatic
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Usual Duct Hyperplasia Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Usual Duct Hyperplasia Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Usual duct hyperplasia with irregular spaces and streaming cells, RLS p. 28*
 
@@ -247,11 +247,11 @@ cssclasses:
     - The architecture is rigid and cribriform with punched-out lumens and rigid peripheral secondary lumens
     - The lecturer calls the monomorphic cells soldiers in formation and says to compare usual hyperplasia (streaming, irregular spaces) with atypical hyperplasia (monomorphic, punched out)
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Atypical Ductal Hyperplasia High Power Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Atypical Ductal Hyperplasia High Power Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Atypical ductal hyperplasia with punched-out lumens, RLS p. 31*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Benign Epithelial Lesions Three Panels Histology - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Benign Epithelial Lesions Three Panels Histology - Histology.webp|700]]
 
 *Lecture Slides Photos, R18 · Apocrine cyst, usual hyperplasia, and atypical hyperplasia compared, RLS p. 32*
 
@@ -260,7 +260,7 @@ cssclasses:
     - Macrocalcifications are large white dots or dashes and are benign, and coarse popcorn calcifications reflect involution and hyaline degeneration of a fibroadenoma
     - Microcalcifications are fine specks like grains of salt, usually noncancerous, although some patterns are an early sign of cancer
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Calcifications Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Calcifications Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Calcified material in ducts and glands, RLS p. 34*
 
@@ -275,11 +275,11 @@ cssclasses:
     - Grossly it is lobulated, yellow-white, glossy, and well circumscribed with a bulging whorled cut surface
     - Microscopy shows low cellularity, rare mitoses, stromal outgrowth that compresses glands into elongated slit-like acini, and a clear border against compressed breast tissue
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Fibroadenoma Gross Cut Surface - Gross.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Fibroadenoma Gross Cut Surface - Gross.webp|560]]
 
 *Lecture Slides Photos, R18 · Fibroadenoma with a bulging whorled cut surface, RLS p. 37*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Fibroadenoma Histology Whorled Stroma - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Fibroadenoma Histology Whorled Stroma - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Fibroadenoma with pink stroma and slit-like glands, RLS p. 38*
 
@@ -290,11 +290,11 @@ cssclasses:
     - Grossly it is a well demarcated solid nodule with a convoluted yellow glistening surface
     - The Lecture Slides annotation says phyllodes tumors are graded as benign, borderline, or malignant, so leaf-like architecture alone does not predict behavior
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Phyllodes Tumor Gross - Gross.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Phyllodes Tumor Gross - Gross.webp|480]]
 
 *Lecture Slides Photos, R18 · Phyllodes tumor with a convoluted solid surface, RLS p. 40*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Phyllodes Tumor Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Phyllodes Tumor Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Phyllodes tumor with leaf-like stromal nodules, RLS p. 40*
 
@@ -324,7 +324,7 @@ cssclasses:
 | **Proliferative change with atypia** | 4.0 to 5.0 | 15% |
 | **Carcinoma in situ** | 8 to 10 | 25 to 30% |
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Relative Risk and Absolute Risk by Lesion Table - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Relative Risk and Absolute Risk by Lesion Table - Diagram.webp|480]]
 
 *Lecture Slides Photos, R18 · Relative and absolute breast cancer risk by lesion, RLS p. 44*
 
@@ -346,7 +346,7 @@ cssclasses:
 | **HER2-positive** | HER2 positive, ER positive or negative | 10 to 20% | HER2-enriched, overexpress HER2 without ER |
 | **Triple negative** | ER, PR, and HER2 negative | 10 to 20% | Basal-like, resembling myoepithelial cells |
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Cancer Rate by Age and Receptor Subtype - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Cancer Rate by Age and Receptor Subtype - Diagram.webp|560]]
 
 *Lecture Slides Photos, R18 · Breast cancer rate by age and receptor subtype, RLS p. 46*
 
@@ -356,7 +356,7 @@ cssclasses:
     - **The triple negative basal-like pathway (about 15%) has germline BRCA1 mutations with TP53 mutations and BRCA1 inactivation before DCIS**
     - The annotation says this is a simplified model and not every invasive carcinoma necessarily progresses this way
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.webp|700]]
 
 *Lecture Slides Photos, R18 · Major pathways of breast cancer development, RLS p. 47*
 
@@ -377,11 +377,11 @@ cssclasses:
     - Histologic patterns are solid, comedo, cribriform, papillary, and micropapillary, and nuclei range from bland and monotonous (low grade) to pleomorphic (high grade) with mitoses
     - **The comedo type has extensive central necrosis like toothpaste, and the necrosis calcifies into branching linear calcifications on mammography**
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Ductal Carcinoma in Situ Gross - Gross.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Ductal Carcinoma in Situ Gross - Gross.webp|560]]
 
 *Lecture Slides Photos, R18 · Comedo DCIS with pale yellow foci of comedonecrosis, RLS p. 49*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Ductal Carcinoma in Situ Mammogram Calcifications - Radiograph.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Ductal Carcinoma in Situ Mammogram Calcifications - Radiograph.webp|560]]
 
 *Lecture Slides Photos, R18 · Branching linear calcifications of comedo DCIS, RLS p. 50*
 
@@ -391,11 +391,11 @@ cssclasses:
     - It is treated differently from DCIS with clinical and radiologic follow-up, tamoxifen chemoprevention, and rarely mastectomy
     - The annotation says calling LCIS only a risk marker is a simplification, because some LCIS lesions can be nonobligate precursors
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Lobular Carcinoma in Situ High Power Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Lobular Carcinoma in Situ High Power Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Monomorphic cells of LCIS expanding a lobule, RLS p. 52*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Lobular and Ductal Carcinoma in Situ Panels - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Lobular and Ductal Carcinoma in Situ Panels - Histology.webp|700]]
 
 *Lecture Slides Photos, R18 · LCIS, DCIS, and DCIS mammographic calcifications, RLS p. 53*
 
@@ -410,15 +410,15 @@ cssclasses:
     - Immunostains detect the presence or absence of the myoepithelial layer
     - Grossly the tumor is yellow-tan, solid, and indurated with a slightly concave cut surface because the stroma contracts
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.webp|480]]
 
 *Lecture Slides Photos, R18 · Spiculated invasive carcinoma on mammography, RLS p. 56*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Gross - Gross.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Gross - Gross.webp|480]]
 
 *Lecture Slides Photos, R18 · Invasive carcinoma with a central sclerotic tumor in fat, RLS p. 56*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Ductal Carcinoma Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Ductal Carcinoma Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Haphazard glands in a desmoplastic stroma, RLS p. 58*
 
@@ -427,7 +427,7 @@ cssclasses:
     - It has no calcifications and can be mammographically occult, so it may first be detected as a metastasis, such as to the ovary
     - The annotation links the loss of cohesion to reduced E-cadherin adhesion
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Lobular Carcinoma Single File Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Invasive Lobular Carcinoma Single File Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Single-file pattern of invasive lobular carcinoma, RLS p. 60*
 
@@ -439,7 +439,7 @@ cssclasses:
 | Mammography | Dense mass with spiculated margins | Subtle irregular mass or occult, no calcifications |
 | Multicentric | About 15% | About 30% |
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Ductal Carcinoma Panels Histology and Mammography - Histology.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Ductal Carcinoma Panels Histology and Mammography - Histology.webp|700]]
 
 *Lecture Slides Photos, R18 · Growth patterns and mammograms of ductal and lobular carcinoma, RLS p. 61*
 
@@ -455,19 +455,19 @@ cssclasses:
 | **Inflammatory** | Diffusely red, swollen, hot breast | Mimics infection or cellulitis, skin biopsy shows tumor plugging dermal lymphatics causing peau d'orange edema | **Very poor** |
 | **Metaplastic** | Named with the special types | Listed as the exception with a bad prognosis | Bad |
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Medullary Carcinoma Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Medullary Carcinoma Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Medullary carcinoma with lymphoid infiltrate and anaplastic cells, RLS p. 63*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Tubular Carcinoma Histology - Histology.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Tubular Carcinoma Histology - Histology.webp|480]]
 
 *Lecture Slides Photos, R18 · Tubular carcinoma with angulated tubules, RLS p. 64*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Mucinous Carcinoma Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Mucinous Carcinoma Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Mucinous carcinoma with tumor islands in mucin, RLS p. 65*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Inflammatory Carcinoma Clinical Photo - Clinical Photo.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Inflammatory Carcinoma Clinical Photo - Clinical Photo.webp|480]]
 
 *Lecture Slides Photos, R18 · Inflammatory carcinoma with a diffusely red swollen breast, RLS p. 66*
 
@@ -478,11 +478,11 @@ cssclasses:
     - About 50% have an invasive component
     - HER2 immunostain shows striking membrane staining of the Paget cells and the underlying high grade DCIS
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Paget Disease of the Nipple Clinical Photo - Clinical Photo.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Paget Disease of the Nipple Clinical Photo - Clinical Photo.webp|480]]
 
 *Lecture Slides Photos, R18 · Paget disease with crusted eczema-like nipple lesion, RLS p. 67*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Paget Disease HER2 Immunostain - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Paget Disease HER2 Immunostain - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · HER2 membrane staining of Paget cells, RLS p. 68*
 
@@ -494,7 +494,7 @@ cssclasses:
     - It spreads by lymphatics and blood, locally to axillary, internal mammary, and supraclavicular nodes, and distantly to lung, liver, brain, and bone
     - When the history is unknown, immunostain panels identify a bone metastasis as breast in origin
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Carcinoma Bone Metastasis Histology - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Breast Carcinoma Bone Metastasis Histology - Histology.webp|560]]
 
 *Lecture Slides Photos, R18 · Breast carcinoma metastatic to bone, RLS p. 69*
 
@@ -511,15 +511,15 @@ cssclasses:
     - ER negative tumors are usually high grade and premenopausal
     - The annotation says standard testing includes ER, PR, and HER2
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/HER2 Immunostain Strong Membrane Staining - Histology.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/HER2 Immunostain Strong Membrane Staining - Histology.webp|480]]
 
 *Lecture Slides Photos, R18 · HER2 immunostain with strong membrane staining, RLS p. 72*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/HER2 FISH Amplification - Immunofluorescence.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/HER2 FISH Amplification - Immunofluorescence.webp|420]]
 
 *Lecture Slides Photos, R18 · HER2 FISH with gene amplification, RLS p. 72*
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Hormone Receptor Immunostain Nuclear Staining - Histology.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Hormone Receptor Immunostain Nuclear Staining - Histology.webp|480]]
 
 *Lecture Slides Photos, R18 · Estrogen receptor immunostain with nuclear staining, RLS p. 72*
 
@@ -535,7 +535,7 @@ cssclasses:
     - Histology shows collagenous stroma with hyperplasia of ducts and no acini because the male breast has no lobules
     - Gynecomastia is not a risk factor for carcinoma
 
-![[Repro/Other/Media/Lecture Slides Photos/R18/Gynecomastia Histology - Histology.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R18/Gynecomastia Histology - Histology.webp|480]]
 
 *Lecture Slides Photos, R18 · Gynecomastia with collagenous stroma and ducts without acini, RLS p. 75*
 

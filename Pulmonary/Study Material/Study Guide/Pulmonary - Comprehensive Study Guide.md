@@ -73,7 +73,7 @@ Every cell in pseudostratified epithelium contacts the basement membrane, so des
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — conducting-to-respiratory transition**
 
-![[Conducting-and-Respiratory-Zone-Histology-Overview.png|700]]
+![[Conducting-and-Respiratory-Zone-Histology-Overview.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 2. Lung volumes and capacities
@@ -86,7 +86,7 @@ Tidal volume (VT) is the quiet breath (~500 mL). IRV and ERV extend beyond it; r
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — spirogram and capacities**
 
-![[Lung Volumes and Capacities.png|700]]
+![[Lung Volumes and Capacities.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 3. Surfactant, interdependence, and alveolar stability
@@ -96,7 +96,7 @@ For a spherical alveolus, P = 2T/r: collapsing pressure rises as radius falls. S
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — surfactant offsets small-alveolus collapse**
 
-![[Alveolus-Size-Surfactant-Collapsing-Pressure.png|700]]
+![[Alveolus-Size-Surfactant-Collapsing-Pressure.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 
@@ -113,7 +113,7 @@ Pulmonary circulation is low-pressure and receives the entire cardiac output. It
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — lung volume and pulmonary vascular resistance**
 
-![[Lung-Volumes-and-Pulmonary-Vascular-Resistance.png|600]]
+![[Lung-Volumes-and-Pulmonary-Vascular-Resistance.webp|600]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 5. Mechanics of breathing: pressures, recoil, and compliance
@@ -141,7 +141,7 @@ Compliance = ΔVolume/ΔPressure, the pressure-volume curve's slope. Surfactant 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — pressure changes during tidal breathing**
 
-![[Alveolar-and-Pleural-Pressures-Tidal-Breathing.png|650]]
+![[Alveolar-and-Pleural-Pressures-Tidal-Breathing.webp|650]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 6. Ventilation, dead space, and volumes to know
@@ -179,7 +179,7 @@ Minute ventilation = VT × frequency (F). Alveolar ventilation = (VT − dead sp
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — numbers plus loop morphology**
 
-![[Flow-Volume-Loops-Normal-Obstructive-Restrictive-Table.png|700]]
+![[Flow-Volume-Loops-Normal-Obstructive-Restrictive-Table.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 
@@ -209,7 +209,7 @@ O2/N2O are **perfusion-limited** (blood flow caps uptake); CO is **diffusion-lim
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — partial pressures and hemoglobin loading**
 
-![[Gas-Exchange-Pressures-Diagram.png|430]] ![[Oxygen-Hemoglobin-Dissociation-Curve.png|330]]
+![[Gas-Exchange-Pressures-Diagram.webp|430]] ![[Oxygen-Hemoglobin-Dissociation-Curve.webp|330]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 9. Hypoxemia: the five causes and the A-a gradient
@@ -251,7 +251,7 @@ E --> L[Low inspired pO2]
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — shunt-to-dead-space V/Q spectrum**
 
-![[Vq-Mismatch-Spectrum.png|650]]
+![[Vq-Mismatch-Spectrum.webp|650]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 10. Control of ventilation
@@ -277,7 +277,7 @@ E --> L[Low inspired pO2]
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — controller, sensors, and pump**
 
-![[Central-Respiratory-Control.png|600]]
+![[Central-Respiratory-Control.webp|600]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 11. Worked cases (cross-cutting integration)
@@ -436,7 +436,7 @@ Paired inspiratory-expiratory views expose focal ball-valve obstruction: the nor
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — opacity plus volume loss pulls the mediastinum toward the lesion**
 
-![[Large-Volume-Atelectasis-with-Ipsilateral-Mediastinal-Shift-Frontal.png|700]]
+![[Large-Volume-Atelectasis-with-Ipsilateral-Mediastinal-Shift-Frontal.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 16. Obstructive airway diseases
@@ -464,9 +464,9 @@ Centriacinar emphysema is strongly linked to smoking; panacinar disease is the c
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — airway narrowing, hyperinflation, parenchymal destruction, and bronchial dilation**
 
-![[P346 Asthma Pathology.png|370]] ![[Chronic-Obstructive-Pulmonary-Disease-Chest-Xray.jpg|300]]
+![[P346 Asthma Pathology.webp|370]] ![[Chronic-Obstructive-Pulmonary-Disease-Chest-Xray.jpg|300]]
 
-![[Emphysema-vs-Normal-Chest-Ct.png|370]] ![[Bronchiectasis-Signet-Ring-Sign.png|370]]
+![[Emphysema-vs-Normal-Chest-Ct.webp|370]] ![[Bronchiectasis-Signet-Ring-Sign.webp|370]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 17. Sleep disorders
@@ -545,14 +545,14 @@ HRCT pattern families are reticular, nodular, increased attenuation, and decreas
     - Ankylosing spondylitis can also cause upper-lobe fibrosis or bullae, pleural disease, or pneumothorax
     - Severe neuromuscular or chest wall disease can end in hypoxemic and hypercapnic failure
 
-![[12 - Restrictive Lung Disease Localization Flow.png]]
+![[12 - Restrictive Lung Disease Localization Flow.webp]]
 
 Sources: [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes|P24]] · [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — UIP pattern and asbestos exposure marker**
 
-![[Usual-Interstitial-Pneumonia.jpg|380]] ![[A Asbestos Related Pleural Plaques CT.png|330]]
+![[Usual-Interstitial-Pneumonia.jpg|380]] ![[A Asbestos Related Pleural Plaques CT.webp|330]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning
@@ -582,14 +582,14 @@ Drug depth: [[Bosentan]], [[Sildenafil]], [[Riociguat]], [[Epoprostenol]], [[Sel
 - Pre-capillary numbers alone do not establish Group 1
 - A CT negative for proximal clot does not replace V/Q for CTEPH screening
 
-![[11 - Pulmonary Embolism and Hypertension Diagnostic Flow.png]]
+![[11 - Pulmonary Embolism and Hypertension Diagnostic Flow.webp]]
 
 Sources: [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25]] · [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]] · [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — CTPA filling defect and plexiform arteriopathy**
 
-![[Pulmonary Embolism CT Chest.jpg|400]] ![[P010 Primary Pulmonary Hypertension Plexiform Lesion.png|330]]
+![[Pulmonary Embolism CT Chest.jpg|400]] ![[P010 Primary Pulmonary Hypertension Plexiform Lesion.webp|330]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 21. Pulmonary infection: image pattern to organism to source control
@@ -625,16 +625,16 @@ Use [[How acquisition setting and host factors narrow bacterial pneumonia|settin
 - **HAP and VAP are new disease more than 48 hours after admission or intubation**
 - A lung abscess shows a CT cavity with or without air-fluid level and needs a longer course of about 2–4 weeks
 
-![[13 - Pulmonary Infection Radiology and Microbiology Flow.png]]
+![[13 - Pulmonary Infection Radiology and Microbiology Flow.webp]]
 
 Organism-centered review: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organism Review]]. Sources: [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|P27]] · [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes|P28]] · [[Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes|P29]] · [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes|P30]] · [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes|P31]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — consolidation, alveolar exudate, and organism morphology**
 
-![[P002 Lobar Pneumonia CXR.png|330]] ![[P002 Lobar Pneumonia Acute Alveolar Inflammation Histology.png|330]]
+![[P002 Lobar Pneumonia CXR.webp|330]] ![[P002 Lobar Pneumonia Acute Alveolar Inflammation Histology.webp|330]]
 
-![[Streptococcus Pneumoniae with Capsule.jpg|240]] ![[Invasive Aspergillosis.png|240]] ![[Histoplasmosis Histology.png|240]]
+![[Streptococcus Pneumoniae with Capsule.jpg|240]] ![[Invasive Aspergillosis.webp|240]] ![[Histoplasmosis Histology.webp|240]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 22. Lung cancer and pulmonary-renal syndromes
@@ -654,14 +654,14 @@ Pulmonary-renal syndrome comparison: anti-GBM disease produces diffuse alveolar 
 - A cavitating central mass is squamous carcinoma until proven otherwise, but mimics abscess or cavitary tuberculosis
 - Carcinoid carries a good prognosis and mesothelioma a long latency
 
-![[05 - Lung Cancer Histology Classification Flow.png]]
+![[05 - Lung Cancer Histology Classification Flow.webp]]
 
 Sources: [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]] · [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|P27]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — major lung-cancer histologies**
 
-![[B Lung Adenocarcinoma Glandular Histology.png|240]] ![[D Squamous Cell Lung Carcinoma Keratin Pearls Histology.png|240]] ![[P013 Small Cell Carcinoma Histology.png|240]]
+![[B Lung Adenocarcinoma Glandular Histology.webp|240]] ![[D Squamous Cell Lung Carcinoma Keratin Pearls Histology.webp|240]] ![[P013 Small Cell Carcinoma Histology.webp|240]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 23. Upper-airway and developmental disease
@@ -712,16 +712,16 @@ Localize stridor before naming disease: inspiratory suggests supraglottic/glotti
 - With pulmonary AVM think of hereditary hemorrhagic telangiectasia
 - Haller index is the transverse to AP diameter ratio, about 2.5 normal and above 3.2 severe
 
-![[25 - P33 Stridor Localization and First Branch Flow.png]]
+![[25 - P33 Stridor Localization and First Branch Flow.webp]]
 
-![[33 - P36 Congenital Diaphragmatic Hernia Physiology Flow.png]]
+![[33 - P36 Congenital Diaphragmatic Hernia Physiology Flow.webp]]
 
 Sources: [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]] · [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — upper-airway emergency and congenital thoracic anatomy**
 
-![[Epiglottitis-Normal-vs-Enlarged-Epiglottis.png|370]] ![[Congenital-Diaphragmatic-Hernia-Chest-Xray.jpg|370]]
+![[Epiglottitis-Normal-vs-Enlarged-Epiglottis.webp|370]] ![[Congenital-Diaphragmatic-Hernia-Chest-Xray.jpg|370]]
 
 ![[Pulmonary-sequestration-systemic-feeding-artery-annotated-CT-Hellerhoff.jpg|650]]
 
@@ -750,14 +750,14 @@ $\dot V_A=f(V_T-V_D)$ links effective ventilation to PaCO2. $P_{peak}=V_T(1/C_{r
 - In neuromuscular weakness such as ALS, imaging and ventilator mechanics can look normal, while obstruction and ILD add mechanical load
 - Standard BiPAP may fail without patient-initiated breaths, and poor mental status or airway protection may require intubation
 
-![[15 - Alveolar Ventilation Integrated Mechanics Flow.png]]
+![[15 - Alveolar Ventilation Integrated Mechanics Flow.webp]]
 
 Sources: [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]] · [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — ARDS radiology and diffuse alveolar damage**
 
-![[B ARDS Bilateral Diffuse Lung Opacities CXR.png|350]] ![[P010 ARDS Hyaline Membranes Histology.png|350]]
+![[B ARDS Bilateral Diffuse Lung Opacities CXR.webp|350]] ![[P010 ARDS Hyaline Membranes Histology.webp|350]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning
@@ -804,18 +804,18 @@ P39 supplies the final [[How pathology and imaging converge across five pulmonar
 | Bronchopneumonia | Patchy bronchiolocentric neutrophilic consolidation, identify by Gram stain and culture |
 | Squamous carcinoma | Heavy smoker, necrotic invasive upper-lobe mass, hypercalcemia |
 
-![[34 - P37 Spirometry Quality and Pattern Interpretation Flow.png]]
+![[34 - P37 Spirometry Quality and Pattern Interpretation Flow.webp]]
 
-![[35 - P38 Cystic Fibrosis Integrated Reasoning Flow.png]]
+![[35 - P38 Cystic Fibrosis Integrated Reasoning Flow.webp]]
 
-![[36 - P39 Clinicopathologic Image Interpretation Flow.png]]
+![[36 - P39 Clinicopathologic Image Interpretation Flow.webp]]
 
 Sources: [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]] · [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]] · [[Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes|P38]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — workshop pattern recognition and monitoring**
 
-![[Reversible-Obstruction-on-Spirometry-in-Patients-with-Asthma.png|370]] ![[Flow-Volume-Loop-for-Fixed-Immobile-Upper-Airway-Obstruction.jpg|370]]
+![[Reversible-Obstruction-on-Spirometry-in-Patients-with-Asthma.webp|370]] ![[Flow-Volume-Loop-for-Fixed-Immobile-Upper-Airway-Obstruction.jpg|370]]
 
 ![[Cystic Fibrosis Pathophysiology.jpg|370]] ![[Finger Clubbing and Hippocratic Nails in Cystic Fibrosis.jpg|370]]
 

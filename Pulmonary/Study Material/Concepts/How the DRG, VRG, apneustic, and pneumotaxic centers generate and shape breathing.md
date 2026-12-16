@@ -27,6 +27,6 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
-- [[Physiology#P8 — Control of Ventilation|Physiology — P8]]
+- [[Pulmonary/Study Material/Topics/Physiology#P8 — Control of Ventilation|Physiology — P8]]
 - [[How brainstem transection level predicts the resulting breathing pattern|How brainstem transection level predicts the resulting breathing pattern]]
 - [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes|Lecture note]]

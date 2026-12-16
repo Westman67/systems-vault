@@ -25,6 +25,6 @@ exam_priority: medium
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Physiology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Physiology — P7]]
+- [[Pulmonary/Study Material/Topics/Physiology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Physiology — P7]]
 - [[Why hypoxia constricts pulmonary vessels|Why hypoxia constricts pulmonary vessels]]
 - [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes|Lecture note]]

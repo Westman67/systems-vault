@@ -34,12 +34,12 @@ A common cause is **rheumatic fever** → [[Valve Stenosis]].
 
 **First Aid:** pp. 293, 296, 319
 
-![[Cardiac Pressure Curve-Mitral Stenosis.png]]
+![[Cardiac Pressure Curve-Mitral Stenosis.webp]]
 *LA–LV diastolic pressure gradient*
 
-![[Mitral Stenosis BP Time Graph.png]]
+![[Mitral Stenosis BP Time Graph.webp]]
 
-![[Mitral Stenosis BP Time Graph vs Normal.png]]
+![[Mitral Stenosis BP Time Graph vs Normal.webp]]
 *Same tracing beside the normal cycle — the persistent LA-LV diastolic gradient (and delayed LV filling) is the stenosis signature.*
 *Mitral stenosis pressure trace — the persistent LA–LV diastolic gradient.*
 
@@ -54,16 +54,16 @@ with inspiration).
 
 ## In Cardiovascular Pathology (C28)
 
-![[Mitral stenosis.png]]
+![[Mitral stenosis.webp]]
 *Downstream consequences of mitral stenosis — ↑CVP (JVD, hepatomegaly, edema), ↑PCWP
 (orthopnea, PND, hemoptysis), and ↓cardiac output (dyspnea, fatigue), matching the pathophysiology
 above.*
 
-![[Mitral valve calcification.png]]
+![[Mitral valve calcification.webp]]
 *Mitral annular (age-related, C-shaped, posterior annulus) vs. rheumatic (commissural) calcification
 patterns — the commissural pattern is the one this lecture’s rheumatic MS discussion describes.*
 
-![[A2-to-opening snap interval and mitral stenosis severity.png]]
+![[A2-to-opening snap interval and mitral stenosis severity.webp]]
 *A shorter A2-to-opening-snap interval tracks more severe mitral stenosis (higher LA pressure forces
 earlier valve opening).*
 
@@ -99,13 +99,13 @@ See C28-1 - Cardiovascular Pathology - Native Valve Disease for the full discuss
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Mitral stenosis due to rheumatic heart disease.png|900]]
+![[Mitral stenosis due to rheumatic heart disease.webp|900]]
 *Supplemental Cardio Picture: Mitral stenosis due to rheumatic heart disease.*
 
-![[Mitral stenosis in adults.png|900]]
+![[Mitral stenosis in adults.webp|900]]
 *Supplemental Cardio Picture: Mitral stenosis in adults.*
 
-![[Rheumatic mitral valve disease.png|900]]
+![[Rheumatic mitral valve disease.webp|900]]
 *Supplemental Cardio Picture: Rheumatic mitral valve disease.*
 
 <!-- cardio-pictures-2026-08-12:end -->

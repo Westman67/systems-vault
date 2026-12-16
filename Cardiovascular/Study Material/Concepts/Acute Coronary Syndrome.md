@@ -34,11 +34,11 @@ unstable angina to infarction.
 Builds on [[Vulnerable Plaque]] and [[Atherosclerosis]]; the necrosis story is
 [[Myocardial Infarction Pathology]]; EKG correlates in [[Myocardial Ischemia and Infarction]].
 
-![[path-ischemic-spectrum.png]]
+![[path-ischemic-spectrum.webp]]
 *The spectrum: stable angina (fixed stenosis) → unstable angina (non-occlusive thrombus) → AMI/sudden death (occlusive thrombus).*
 
 
-![[Myocardial infarction & ischemia.png]]
+![[Myocardial infarction & ischemia.webp]]
 *Plaque rupture → platelet/fibrin thrombus → impeded flow → ischemic penumbra distal to the clot.*
 ## In Clinical Cardiology (C17)
 
@@ -66,13 +66,13 @@ see [[Percutaneous Coronary Intervention]]).
 localizes on the EKG, NSTEMI does not** — see [[Myocardial Ischemia and Infarction]] for the
 localization pearl and worked EKG examples.
 
-![[Acute management of acute coronary syndrome.png]]
+![[Acute management of acute coronary syndrome.webp]]
 *Acute ACS management by drug class — nitrates, beta blocker, DAPT, anticoagulation, statin, and the reperfusion pathway by STEMI vs NSTEMI/unstable angina.*
 
-![[Contraindications to fibrinolytic therapy for ST-segment elevation myocardial infarction.png]]
+![[Contraindications to fibrinolytic therapy for ST-segment elevation myocardial infarction.webp]]
 *Absolute vs relative contraindications to fibrinolytics — relevant whenever PCI isn't available within the door-to-balloon window.*
 
-![[Medical management following myocardial infarction.png]]
+![[Medical management following myocardial infarction.webp]]
 *Post-MI discharge medications — DAPT, beta blocker, ACEi/ARB, high-intensity statin, and mineralocorticoid antagonist when EF is reduced.*
 
 ## Cardio Pictures visual atlas
@@ -80,13 +80,13 @@ localization pearl and worked EKG examples.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[NSTEMI vs STEMI vs stable and unstable Angina.png|900]]
+![[NSTEMI vs STEMI vs stable and unstable Angina.webp|900]]
 *Stable angina, unstable angina, NSTEMI, and STEMI compared by pain, troponin, infarction depth, and ECG pattern.*
 
-![[Management of STEMI.png|900]]
+![[Management of STEMI.webp|900]]
 *Course-aligned supplemental visual — Management of STEMI.*
 
-![[Overview of acute coronary syndrome (ACS).png|900]]
+![[Overview of acute coronary syndrome (ACS).webp|900]]
 *Course-aligned supplemental visual — Overview of acute coronary syndrome (ACS).*
 
 ## Retrieval prompts

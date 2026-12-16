@@ -46,7 +46,7 @@ cssclasses:
     - ADH binds **V2 receptors** on **collecting duct principal cells** and triggers **phosphorylation of aquaporins**, causing them to insert into the **luminal membrane** (not basolateral, and phosphorylation rather than dephosphorylation triggers insertion) (Q2, Q9)
     - Water is reabsorbed from the collecting duct, concentrating urine (e.g., dark urine during an ultramarathon) and lowering serum osmolality (Q2, Q9)
 
-![[Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/ADH action on the principal cell.png|620]]
+![[Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/ADH action on the principal cell.webp|620]]
 
 *Scholar Rx Brick, EX.5 · ADH V2 receptor signaling and aquaporin-2 insertion in principal cells*
 

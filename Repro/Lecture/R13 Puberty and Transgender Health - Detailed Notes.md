@@ -52,7 +52,7 @@ cssclasses:
     - The distinction matters when evaluating abnormal pubertal development
     - Thelarche is pronounced T-larche and not with a soft th
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Adrenarche vs Gonadarche Hormonal Axes - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Adrenarche vs Gonadarche Hormonal Axes - Diagram.webp|700]]
 
 *Lecture Slides Photos, R13 · The two hormonal systems of puberty, RLS p. 3*
 
@@ -76,11 +76,11 @@ cssclasses:
 - **Testosterone made by the ovary is the main androgen source in girls during puberty**
     - The ovary makes only a little testosterone but it is the main source
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Androgen Production by Organ - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Androgen Production by Organ - Diagram.webp|560]]
 
 *Lecture Slides Photos, R13 · Androgen production by organ, RLS p. 5*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Acne - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Acne - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R13 · Acne in puberty, RLS p. 5*
 
@@ -100,7 +100,7 @@ cssclasses:
 - Somatic growth means growth of internal organs as well as linear growth
     - Growth plate maturation eventually leads to growth plate fusion
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Other Pubertal Hormones and Changes - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Other Pubertal Hormones and Changes - Diagram.webp|700]]
 
 *Lecture Slides Photos, R13 · Other pubertal hormones and their effects, RLS p. 6*
 
@@ -113,7 +113,7 @@ cssclasses:
     - The slide picture shows the pituitary with anterior and posterior lobes
     - The HPG axis gives a framework for localizing a pubertal problem, including absent menstruation, to the hypothalamus, pituitary, or gonads
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/HPG Axis - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/HPG Axis - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · The HPG axis, RLS p. 7*
 
@@ -150,11 +150,11 @@ flowchart TD
 
 *Course study map of the initiation of puberty*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Initiation of Puberty Sequence - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Initiation of Puberty Sequence - Diagram.webp|620]]
 
 *Lecture Slides Photos, R13 · Initiation of puberty, RLS p. 8*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Gonadotropin Pulse Patterns Across Life - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Gonadotropin Pulse Patterns Across Life - Diagram.webp|620]]
 
 *Lecture Slides Photos, R13 · Gonadotropin secretion across life, RLS p. 9*
 
@@ -168,7 +168,7 @@ flowchart TD
 - In boys LH stimulates Leydig cells (the testis testosterone-making cells) to produce testosterone
 - **A mnemonic is that FSH stimulates Sertoli cells and seminiferous tubules, which all begin with S, and LH stimulates Leydig cells, which begin with L**
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Role of FSH and LH in Girls and Boys - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Role of FSH and LH in Girls and Boys - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Roles of FSH and LH in girls and boys, RLS p. 10*
 
@@ -197,11 +197,11 @@ flowchart TD
     - **Pubic hair and breast or genital stages are assessed separately because they do not always progress together, so a full assessment records two stages**
     - Stages are written as Roman numerals, and **Tanner 1 is always prepubertal and 5 is adult**
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Female Pubic Hair SMR Stages 1 to 5 - Diagram.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Female Pubic Hair SMR Stages 1 to 5 - Diagram.webp|300]]
 
 *Lecture Slides Photos, R13 · Pubic hair Tanner staging, RLS p. 21*
 
-![[Repro/Other/Media/3rd Party/R13/Tanner stages of sexual development table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R13/Tanner stages of sexual development table - Diagram.webp|700]]
 
 *3rd Party, R13 · First Aid Table · Tanner stages of sexual development, adds typical ages and says the earliest sign is breast budding or testicular enlargement beyond the R13 slides*
 
@@ -225,11 +225,11 @@ flowchart TD
     - Stages 3 and 5 can be hard to separate by eye, so age gives context
     - The lecturer's practice picture shown from the front was Tanner stage 4
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Breast SMR Stages 1 to 5 with caption - Clinical Photo.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Breast SMR Stages 1 to 5 with caption - Clinical Photo.webp|700]]
 
 *Lecture Slides Photos, R13 · Breast sexual maturity rating stages 1 to 5, RLS p. 14*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Breast Tanner Stage 4 with caption - Clinical Photo.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Breast Tanner Stage 4 with caption - Clinical Photo.webp|460]]
 
 *Lecture Slides Photos, R13 · Breast Tanner stage 4 practice photograph, RLS p. 15*
 
@@ -254,11 +254,11 @@ flowchart TD
     - The RLS table gives volumes of under 3 mL at stage 1, 4 to 6 at stage 2, 8 to 10 at stage 3, 12 to 15 at stage 4, and over 20 at stage 5
     - **Memorizing the volume for each stage is not required**
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Male Genital SMR Stages 1 to 5 - Diagram.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Male Genital SMR Stages 1 to 5 - Diagram.webp|300]]
 
 *Lecture Slides Photos, R13 · Male genital sexual maturity rating, RLS p. 18*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Prader Orchidometer with Testicular Volume by SMR - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Prader Orchidometer with Testicular Volume by SMR - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R13 · Prader orchidometer and testicular volume by stage, RLS p. 19*
 
@@ -313,11 +313,11 @@ flowchart TD
 | **IV** Secondary mound | 13 | 11 to 15 |
 | **V** Adult | 15 | 12 to 19 |
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Normal Pubertal Timing Mean and Range - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Normal Pubertal Timing Mean and Range - Diagram.webp|560]]
 
 *Lecture Slides Photos, R13 · Normal pubertal timing, RLS p. 24*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Breast Tanner Stage Ages Mean and Range - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Breast Tanner Stage Ages Mean and Range - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Breast Tanner stage ages, RLS p. 25*
 
@@ -328,11 +328,11 @@ flowchart TD
     - The lecturer's memory aid is that most male puberty happens in high school years and most female puberty in middle school years
     - Girls start puberty earlier than boys
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Pubertal Events by Sex - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Pubertal Events by Sex - Diagram.webp|620]]
 
 *Lecture Slides Photos, R13 · Sequence of pubertal events in males and females, RLS p. 26*
 
-![[Repro/Other/Media/3rd Party/R13/Delayed puberty table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R13/Delayed puberty table - Diagram.webp|700]]
 
 *3rd Party, R13 · First Aid Table · Delayed puberty, adds Klinefelter syndrome and says hypergonadotropic and hypogonadotropic causes in a short list*
 
@@ -360,11 +360,11 @@ flowchart TD
     - A child who drifts off the established curve may have a condition that needs evaluation
     - Separate charts exist for BMI, for infants under 2 years, and for ages 2 to 20, and WHO has other charts with an Asian chart reflecting body composition
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Boys vs Girls Weight Body Composition Bone Density - Diagram.png|700]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Boys vs Girls Weight Body Composition Bone Density - Diagram.webp|700]]
 
 *Lecture Slides Photos, R13 · Boys versus girls in weight, body composition, and bone density, RLS p. 30*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Boys Stature and Weight for Age Growth Chart - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Boys Stature and Weight for Age Growth Chart - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · CDC growth chart for boys aged 2 to 20, RLS p. 29*
 
@@ -449,7 +449,7 @@ flowchart TD
 
 *Course study map of the causes of delayed puberty*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Emily Weight Growth Chart - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Emily Weight Growth Chart - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Emily's weight growth chart, RLS p. 46*
 
@@ -465,15 +465,15 @@ flowchart TD
     - It resembles an eating disorder but has no body image issues
     - Inadequate energy in athletes can suppress menstruation, impair growth, and cause pathologic fractures
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Functional Hypogonadotropic Hypogonadism HPG Axis - Diagram.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Functional Hypogonadotropic Hypogonadism HPG Axis - Diagram.webp|300]]
 
 *Lecture Slides Photos, R13 · Functional hypogonadotropic hypogonadism blocks the hypothalamus, RLS p. 37*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Functional Hypogonadotropic Hypogonadism - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Functional Hypogonadotropic Hypogonadism - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Causes of functional hypogonadotropic hypogonadism, RLS p. 38*
 
-![[Repro/Other/Media/3rd Party/R13/Functional hypothalamic amenorrhea table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R13/Functional hypothalamic amenorrhea table - Diagram.webp|700]]
 
 *3rd Party, R13 · First Aid Table · Functional hypothalamic amenorrhea, adds leptin and cortisol mechanisms beyond R13*
 
@@ -489,11 +489,11 @@ flowchart TD
     - It may be genetic and puberty will never occur
     - With anosmia (inability to smell) it is Kallmann syndrome
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Constitutional Delay Growth Chart - Diagram.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Constitutional Delay Growth Chart - Diagram.webp|300]]
 
 *Lecture Slides Photos, R13 · Growth chart of constitutional delay, RLS p. 39*
 
-![[Repro/Other/Media/3rd Party/R13/Kallmann syndrome table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R13/Kallmann syndrome table - Diagram.webp|700]]
 
 *3rd Party, R13 · First Aid Table · Kallmann syndrome, adds failed olfactory bulb and GnRH neuron migration that R13 does not teach*
 
@@ -509,15 +509,15 @@ flowchart TD
 - Hypothalamic or pituitary lesions can cause long lasting or permanent absence of puberty
     - They include tumors, CNS radiation, and trauma, and the lecturer shows a pituitary lesion on sagittal MRI
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Hypergonadotropic Hypogonadism HPG Axis - Diagram.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Hypergonadotropic Hypogonadism HPG Axis - Diagram.webp|300]]
 
 *Lecture Slides Photos, R13 · Hypergonadotropic hypogonadism blocks the gonads, RLS p. 41*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Gonadal Insufficiency - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Gonadal Insufficiency - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Causes of gonadal insufficiency, RLS p. 42*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Sagittal Brain MRI Hypothalamic Pituitary Region with caption - Radiograph.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Sagittal Brain MRI Hypothalamic Pituitary Region with caption - Radiograph.webp|460]]
 
 *Lecture Slides Photos, R13 · Sagittal MRI with a circled pituitary lesion, RLS p. 43*
 
@@ -545,11 +545,11 @@ flowchart TD
     - TSH, T4, and prolactin are normal, and the diagnosis is idiopathic
     - The lecturer reads estradiol under 30 as prepubertal and the findings show no biochemical sign of axis activation despite the breast development
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Precocious Puberty Definitions - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Precocious Puberty Definitions - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Definitions of precocious puberty, RLS p. 50*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Precocious Breast Development Tanner III with caption - Clinical Photo.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Precocious Breast Development Tanner III with caption - Clinical Photo.webp|460]]
 
 *Lecture Slides Photos, R13 · Precocious breast development at Tanner III in a young girl, RLS p. 49*
 
@@ -559,11 +559,11 @@ flowchart TD
     - Pseudogynecomastia is fat in a male without glandular tissue
     - This matters in adolescent boys because the answer decides between weight counseling and an endocrine workup
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Pseudogynecomastia in a Male with caption - Clinical Photo.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Pseudogynecomastia in a Male with caption - Clinical Photo.webp|460]]
 
 *Lecture Slides Photos, R13 · Pseudogynecomastia in a male, RLS p. 51*
 
-![[Repro/Other/Media/3rd Party/R13/Gynecomastia - Clinical Photo.png|420]]
+![[Repro/Other/Media/3rd Party/R13/Gynecomastia - Clinical Photo.webp|420]]
 
 *3rd Party, R13 · Boards and Beyond Clinical photo · Gynecomastia, a glandular example that R13 contrasts with pseudogynecomastia*
 
@@ -608,15 +608,15 @@ flowchart TD
 
 *Course study map of central versus peripheral precocious puberty*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Precocious Puberty Central vs Peripheral - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Causes of Precocious Puberty Central vs Peripheral - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Causes of central and peripheral precocious puberty, RLS p. 52*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Management of Precocious Puberty Central vs Peripheral - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Management of Precocious Puberty Central vs Peripheral - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Management of central and peripheral precocious puberty, RLS p. 55*
 
-![[Repro/Other/Media/3rd Party/R13/Precocious puberty table - Diagram.png|700]]
+![[Repro/Other/Media/3rd Party/R13/Precocious puberty table - Diagram.webp|700]]
 
 *3rd Party, R13 · First Aid Table · Precocious puberty, adds early growth plate closure with short stature and examples such as Leydig cell tumor beyond R13*
 
@@ -670,11 +670,11 @@ flowchart TD
 
 - Puberty can be a gendermergency, a nonmedical term for sudden extreme dysphoria when puberty starts, tied to health risk behaviors and depression
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Gender Dysphoria in Prepubertal Children - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Gender Dysphoria in Prepubertal Children - Diagram.webp|560]]
 
 *Lecture Slides Photos, R13 · Persistence of gender dysphoria from prepuberty, RLS p. 58*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Pubertal Suppression and Suicidality Univariate Analyses - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Pubertal Suppression and Suicidality Univariate Analyses - Diagram.webp|560]]
 
 *Lecture Slides Photos, R13 · Pubertal suppression and suicidality analyses, RLS p. 61*
 
@@ -711,15 +711,15 @@ flowchart TD
 
 - Endocrinologists and adolescent medicine providers do this work, and WPATH offers a course for providers
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Puberty Blocker Features - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Puberty Blocker Features - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Features of puberty blockers, RLS p. 64*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Estrogen Effects for Transfeminine Persons - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Estrogen Effects for Transfeminine Persons - Diagram.webp|620]]
 
 *Lecture Slides Photos, R13 · Estrogen effects in transfeminine persons, RLS p. 66*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Testosterone Effects for Transmasculine People - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Testosterone Effects for Transmasculine People - Diagram.webp|620]]
 
 *Lecture Slides Photos, R13 · Testosterone effects in transmasculine people, RLS p. 67*
 
@@ -731,11 +731,11 @@ flowchart TD
     - Girls have budding, breast development, pubic hair, menarche, and growth spurt
     - Boys have pubic hair, penile growth, and growth spurt
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Secondary Sex Characteristics Girls - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Secondary Sex Characteristics Girls - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Sequence of secondary sex characteristics in girls, RLS p. 70*
 
-![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Secondary Sex Characteristics Boys - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Secondary Sex Characteristics Boys - Diagram.webp|420]]
 
 *Lecture Slides Photos, R13 · Sequence of secondary sex characteristics in boys, RLS p. 71*
 

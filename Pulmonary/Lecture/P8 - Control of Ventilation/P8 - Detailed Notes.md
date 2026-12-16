@@ -105,7 +105,7 @@ P8 explains the receptor-level mechanism behind P7's outcomes. Mr. Smoke's low P
 ## Related
 
 - [[Pulmonary - Running Study Guide#P8|Running Study Guide — P8]]
-- Topic contributions: [[Physiology#P8|Physiology — P8]] · [[Clinical#P8|Clinical — P8]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P8|Physiology — P8]] · [[Pulmonary/Study Material/Topics/Clinical#P8|Clinical — P8]]
 - Concepts: [[How the DRG, VRG, apneustic, and pneumotaxic centers generate and shape breathing|How the DRG, VRG, apneustic, and pneumotaxic centers generate and shape breathing]] · [[How brainstem transection level predicts the resulting breathing pattern|How brainstem transection level predicts the resulting breathing pattern]] · [[Why central and peripheral chemoreceptors detect different things|Why central and peripheral chemoreceptors detect different things]] · [[How lung stretch, irritant, and J receptors trigger breathing reflexes|How lung stretch, irritant, and J receptors trigger breathing reflexes]] · [[How ventilation adapts immediately and over days to high altitude|How ventilation adapts immediately and over days to high altitude]] · [[How feedforward and feedback control ventilation during exercise|How feedforward and feedback control ventilation during exercise]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]

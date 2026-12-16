@@ -50,7 +50,7 @@ ischemia; non-selective β-blockers unmask **unopposed α₁** with epinephrine.
 C10-1 - Autonomic Pharmacology of the Cardiovascular System for delivery via central venous catheter and
 the full worked mechanism/use detail.
 
-![[A1 Agonist.png]]
+![[A1 Agonist.webp]]
 *α₁-agonist action*
 
 ## Cardio Pictures visual atlas
@@ -60,7 +60,7 @@ the full worked mechanism/use detail.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Pure vasoconstrictor drugs.png|900]]
+![[Pure vasoconstrictor drugs.webp|900]]
 *Supplemental reference — Pure vasoconstrictor drugs.*
 
 

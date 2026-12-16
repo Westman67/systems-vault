@@ -51,7 +51,7 @@ cssclasses:
     - Scotoma (a localized central visual field defect from optic neuropathy), monocular blindness, and ptosis may also occur
     - Nonneoplastic conditions that enlarge the pituitary can compress the same structures
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Mass Bitemporal Hemianopia Visual Pathway - Diagram.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Mass Bitemporal Hemianopia Visual Pathway - Diagram.webp|440]]
 
 *Lecture Slides Photos, E5 · Pituitary tumor compressing the optic chiasm with bitemporal field loss, RLS p. 4*
 
@@ -65,11 +65,11 @@ cssclasses:
     - Basophils are corticotrophs (POMC, ACTH, MSH), gonadotrophs (FSH, LH), and thyrotrophs (TSH)
     - **Neural impulses reach the posterior pituitary, where AVP (also ADH) promotes water conservation by the kidneys and oxytocin (OXT) causes myoepithelial contraction for milk let-down and uterine contraction in childbirth**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Anterior Pituitary Histology Acidophils Basophils Chromophobes - Histology.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Anterior Pituitary Histology Acidophils Basophils Chromophobes - Histology.webp|440]]
 
 *Lecture Slides Photos, E5 · Anterior pituitary acidophils, basophils, and chromophobes, RLS p. 5*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Posterior Pituitary Histology - Histology.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Posterior Pituitary Histology - Histology.webp|440]]
 
 *Lecture Slides Photos, E5 · Posterior pituitary histology, RLS p. 5*
 
@@ -82,11 +82,11 @@ cssclasses:
 | **TRH, with somatostatin inhibiting** | **TSH** | Stimulates synthesis and release of thyroid hormones |
 | **POMC** | ACTH, MSH, β-LPH, enkephalins, endorphins | Precursor that controls appetite, metabolism, and pain perception |
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Releasing Hormones and Anterior Pituitary Effects Table - Diagram.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Releasing Hormones and Anterior Pituitary Effects Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, E5 · Hypothalamic releasing hormones and anterior pituitary effects, RLS p. 5*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Neural Impulses and Posterior Pituitary Effects Table - Diagram.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Neural Impulses and Posterior Pituitary Effects Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, E5 · Neural impulses and posterior pituitary effects, RLS p. 5*
 
@@ -101,7 +101,7 @@ cssclasses:
     - Causes are vascular (hemorrhage, ischemia), autoimmune disease such as hypophysitis, empty sella syndrome, genetic or congenital disorders, infections and infiltrative diseases such as sarcoidosis and TB, tumors of the hypothalamus or pituitary and metastases, traumatic brain injury, and iatrogenic causes such as radiation, surgery, and medications
 - **Hyperpituitarism is most often a functional PitNET, and other causes are hyperplasia, ectopic hormone production, and rarely hypothalamic disorders such as functional tumors or stalk compression**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Secretory Disorders Clinical Manifestations Table - Diagram.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Secretory Disorders Clinical Manifestations Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, E5 · Hypopituitarism and hyperpituitarism manifestations by hormone, RLS p. 7*
 
@@ -130,7 +130,7 @@ cssclasses:
     - The lecturer mentioned a possible link to metabolic abnormalities such as diabetes and dyslipidemia, which is not an established causal relationship
 - **Prolactinoma is the most common functional PitNET**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Prolactin Axis Hypothalamic Pituitary Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Prolactin Axis Hypothalamic Pituitary Regulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · Prolactin axis, dopamine inhibition, and hypogonadism, RLS p. 8*
 
@@ -148,7 +148,7 @@ cssclasses:
     - The slide also lists that hypergonadism can be physiological in postmenopausal women
     - Treatment is GnRH agonists or aromatase inhibitors
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Gonadotropin Axis Hypothalamic Pituitary Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Gonadotropin Axis Hypothalamic Pituitary Regulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · Gonadotropin axis, RLS p. 9*
 
@@ -168,19 +168,19 @@ cssclasses:
     - **Gigantism is extremely rare because GH-secreting PitNETs are uncommon in childhood, and gigantism and acromegalic features can coexist when excess starts before closure and continues**
     - The lecture showed Robert Wadlow, thought to have gigantism, and Andre the Giant with typical acromegalic features such as large lips, nose, hands, and a protruding jaw, and a woman before and after developing a GH-secreting tumor
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Growth Hormone Axis Hypothalamic Pituitary Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Growth Hormone Axis Hypothalamic Pituitary Regulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · Growth hormone axis with somatostatin, GHRH, IGF-1, lipolysis, and growth, RLS p. 10*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Tall Man With Two Women - Clinical Photo.png|340]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Tall Man With Two Women - Clinical Photo.webp|340]]
 
 *Lecture Slides Photos, E5 · Historical photograph of extreme tall stature, RLS p. 11*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Group of Men - Clinical Photo.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Group of Men - Clinical Photo.webp|440]]
 
 *Lecture Slides Photos, E5 · Historical photograph of a man with acromegalic features, RLS p. 11*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Two Facial Portraits - Clinical Photo.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Two Facial Portraits - Clinical Photo.webp|440]]
 
 *Lecture Slides Photos, E5 · Facial portraits before and after GH excess, RLS p. 11*
 
@@ -199,7 +199,7 @@ cssclasses:
     - The adrenal gland pathology lecture will cover these in more detail
     - The axis figure shows cortisol driving lipolysis, muscle protein catabolism, hepatic gluconeogenesis, and immunosuppression
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/ACTH Axis Hypothalamic Pituitary Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/ACTH Axis Hypothalamic Pituitary Regulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · ACTH axis, RLS p. 12*
 
@@ -216,7 +216,7 @@ cssclasses:
     - The slide's central diagram reverses the abbreviations, so thyroxine is T4 and triiodothyronine is T3
     - The axis figure shows thyroid hormone raising heart rate, thermogenesis and metabolism, GI motility, protein synthesis, and muscle contraction
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/TSH Axis Hypothalamic Pituitary Regulation - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/TSH Axis Hypothalamic Pituitary Regulation - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · TSH axis, RLS p. 13*
 
@@ -232,7 +232,7 @@ cssclasses:
     - Diabetes insipidus and diabetes mellitus share polyuria and polydipsia but have distinct mechanisms
     - SIADH is the opposite mismatch, with continued renal water reabsorption and concentrated urine despite low plasma osmolality
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Posterior Pituitary Hormone Actions - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Posterior Pituitary Hormone Actions - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · Posterior pituitary hormone actions, RLS p. 14*
 
@@ -251,11 +251,11 @@ cssclasses:
     - **Copeptin is a stable fragment of the AVP precursor released in equimolar amounts with AVP, and it is a more stable marker of AVP secretion and does not directly test renal responsiveness**
     - **Treatment is AVP replacement with desmopressin, effective mainly in central DI because it bypasses deficient AVP but cannot overcome complete renal resistance**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Central vs Nephrogenic Diabetes Insipidus Pathogenesis - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Central vs Nephrogenic Diabetes Insipidus Pathogenesis - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · Central versus nephrogenic diabetes insipidus, RLS p. 15*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Diabetes Insipidus Comparison Table - Diagram.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Diabetes Insipidus Comparison Table - Diagram.webp|440]]
 
 *Lecture Slides Photos, E5 · Diabetes insipidus diagnostic comparison with primary polydipsia, RLS p. 16*
 
@@ -281,13 +281,13 @@ cssclasses:
     - Symptoms are headache, nausea, disequilibrium, and muscle cramps, with cognitive impairment in chronic hyponatremia and cerebral edema, seizures, and coma in severe cases
     - **Treatment is fluid restriction, vasopressin receptor antagonists (vaptans), and bolus hypertonic saline in severe cases**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Vaptan Mechanism of Action Collecting Duct - Diagram.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Vaptan Mechanism of Action Collecting Duct - Diagram.webp|440]]
 
 *Lecture Slides Photos, E5 · Vaptan mechanism in the collecting duct, RLS p. 17*
 
 - **Vaptans block the V2 receptor, which stops aquaporin-2 insertion and gives a selective water diuresis with more urine output and higher plasma osmolality**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/SIAD Treatment Algorithm - Algorithm.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/SIAD Treatment Algorithm - Algorithm.webp|420]]
 
 *Lecture Slides Photos, E5 · Chronic SIAD treatment algorithm, RLS p. 18*
 
@@ -323,11 +323,11 @@ cssclasses:
     - Pituitary underdevelopment causes deficiencies and not excess, so acromegaly and hyperthyroidism were wrong answers to the lecturer's poll
     - Most are rare and genetic, with no need to memorize the genes
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Primary and Secondary Brain Vesicles - Diagram.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Primary and Secondary Brain Vesicles - Diagram.webp|440]]
 
 *Lecture Slides Photos, E5 · Primary and secondary brain vesicles, RLS p. 21*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Embryology Rathke Pouch - Diagram.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Embryology Rathke Pouch - Diagram.webp|440]]
 
 *Lecture Slides Photos, E5 · Pituitary embryology and Rathke's pouch, RLS p. 21*
 
@@ -340,7 +340,7 @@ cssclasses:
     - Seizures, developmental delay, and cerebral palsy can occur
     - MRI shows anterior pituitary hypoplasia, an absent infundibulum, bilateral optic nerve hypoplasia, an ectopic posterior pituitary, and an absent septum pellucidum
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Septo Optic Dysplasia Presenting Features Pyramid - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Septo Optic Dysplasia Presenting Features Pyramid - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · Septo-optic dysplasia presenting features, RLS p. 22*
 
@@ -350,7 +350,7 @@ cssclasses:
     - Variably associated features are obesity, sleep disorder, precocious puberty, developmental delay, temperature instability, autism spectrum disorder, and sensorineural hearing loss
     - Midline brain abnormalities are the third element, and the figure prints 75 to 80% beside the presenting features without saying what it counts
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Septo Optic Dysplasia MRI - Radiograph.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Septo Optic Dysplasia MRI - Radiograph.webp|440]]
 
 *Lecture Slides Photos, E5 · Septo-optic dysplasia MRI with anterior pituitary hypoplasia and ectopic posterior pituitary, adapted from Eur J Hum Genet, RLS p. 22*
 
@@ -364,19 +364,19 @@ cssclasses:
     - Presentation is neurologic with seizures, developmental delay, and hydrocephalus, and craniofacial with cleft lip or palate, cyclopia (a single or incompletely separated eye), and a depressed nose
     - Diagnosis is noninvasive prenatal testing with ultrasonography or MRI
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Alobar Holoprosencephaly MRI and Face - Clinical Photo.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Alobar Holoprosencephaly MRI and Face - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, E5 · Alobar holoprosencephaly, RLS p. 23*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Semilobar Holoprosencephaly MRI and Face - Clinical Photo.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Semilobar Holoprosencephaly MRI and Face - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, E5 · Semilobar holoprosencephaly, RLS p. 23*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lobar Holoprosencephaly MRI and Face - Clinical Photo.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lobar Holoprosencephaly MRI and Face - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, E5 · Lobar holoprosencephaly, RLS p. 23*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Middle Interhemispheric Fusion Holoprosencephaly MRI and Face - Clinical Photo.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Middle Interhemispheric Fusion Holoprosencephaly MRI and Face - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, E5 · Middle interhemispheric fusion variant, RLS p. 23*
 
@@ -388,7 +388,7 @@ cssclasses:
     - **Hypogonadism with anosmia or hyposmia is the recognition clue even without facial defects**
     - Diagnosis is genetic testing and MRI, and treatment is testosterone or estrogen replacement
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Kallmann Syndrome GnRH Neuron Migration Defect - Diagram.png|340]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Kallmann Syndrome GnRH Neuron Migration Defect - Diagram.webp|340]]
 
 *Lecture Slides Photos, E5 · Kallmann syndrome with GnRH neuron migration defect, RLS p. 24*
 
@@ -404,13 +404,13 @@ cssclasses:
 - **Ectopic neurohypophysis is a malposition of the posterior pituitary, for example in the suprasellar region, from early neural induction of Rathke's pouch with HESX1**
     - Sagittal T1 MRI shows a high-signal 3 to 8 mm nodule at the median eminence and an absent posterior pituitary bright spot
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Aplasia Hypoplasia Stalk Interruption Types - Diagram.png|340]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Aplasia Hypoplasia Stalk Interruption Types - Diagram.webp|340]]
 
 *Lecture Slides Photos, E5 · Pituitary hypoplasia, ectopic posterior pituitary, and stalk interruption types, RLS p. 25*
 
 - The figure compares a normal gland with infundibular thinning, anterior pituitary hypoplasia, ectopic posterior pituitary, absent stalk and posterior pituitary, and stalk interruption syndrome
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Ectopic Posterior Pituitary MRI - Radiograph.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Ectopic Posterior Pituitary MRI - Radiograph.webp|420]]
 
 *Lecture Slides Photos, E5 · Ectopic posterior pituitary with hypoplastic anterior pituitary on sagittal MRI, RLS p. 26*
 
@@ -422,11 +422,11 @@ cssclasses:
     - Compression symptoms occur in 5 to 15% as headache, visual disturbance, and hypopituitarism
     - Small asymptomatic cysts need no intervention, and symptomatic cysts are drained and the capsule removed, which relieves compression and does not treat a hormone-secreting lesion
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Rathke Cleft Cyst Histology - Histology.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Rathke Cleft Cyst Histology - Histology.webp|440]]
 
 *Lecture Slides Photos, E5 · Rathke cleft cyst epithelium, Trifanescu et al 2011, RLS p. 27*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Rathke Cleft Cyst MRI - Radiograph.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Rathke Cleft Cyst MRI - Radiograph.webp|420]]
 
 *Lecture Slides Photos, E5 · Rathke cleft cyst on MRI, Trifanescu et al 2011, RLS p. 27*
 
@@ -441,7 +441,7 @@ cssclasses:
     - Causes are ischemia, tumors that compress without being functional, immune disorders, trauma, radiation, and therapy
     - Multiple deficiencies are common, though isolated ones are possible
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Anterior Pituitary Cell Zone Distribution - Diagram.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Anterior Pituitary Cell Zone Distribution - Diagram.webp|440]]
 
 *Lecture Slides Photos, E5 · Distribution of hormone-producing cells in the anterior pituitary, RLS p. 29*
 
@@ -456,11 +456,11 @@ cssclasses:
     - Treatment is steroids and hormone replacement, with surgery for local mass effects
     - The lecturer said most present with a mass effect and not an endocrinopathy
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis MRI - Radiograph.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis MRI - Radiograph.webp|420]]
 
 *Lecture Slides Photos, E5 · Lymphocytic hypophysitis on MRI, DOI text is part of the source image, RLS p. 30*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis Histology - Histology.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis Histology - Histology.webp|420]]
 
 *Lecture Slides Photos, E5 · Lymphocytic hypophysitis histology, URL text is part of the source image, RLS p. 30*
 
@@ -473,7 +473,7 @@ cssclasses:
     - **Failure to lactate after significant obstetric hemorrhage is the characteristic recognition clue**
     - Vascular collapse occurs if ACTH and cortisol are deficient
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Sheehan Syndrome Pathogenesis - Diagram.png|340]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Sheehan Syndrome Pathogenesis - Diagram.webp|340]]
 
 *Lecture Slides Photos, E5 · Sheehan syndrome pathogenesis, RLS p. 31*
 
@@ -492,7 +492,7 @@ cssclasses:
     - **Treatment is urgent surgery with transsphenoidal decompression in about 70% and IV glucocorticoid, and it is a medical emergency, though not every patient needs surgical decompression**
     - The lecturer explicitly emphasized this recognition pattern for examinations and clinical practice
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Apoplexy Mass Effects - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Apoplexy Mass Effects - Diagram.webp|420]]
 
 *Lecture Slides Photos, E5 · Pituitary apoplexy mass effects, hormonal deficits, ophthalmoplegia, and CSF leak, RLS p. 32*
 
@@ -507,11 +507,11 @@ cssclasses:
     - Residual pituitary tissue can keep enough function that many remain asymptomatic
     - The lecturer called empty sella syndrome extremely rare
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Normal vs Empty Sella - Diagram.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Normal vs Empty Sella - Diagram.webp|440]]
 
 *Lecture Slides Photos, E5 · Normal sella and empty sella, RLS p. 33*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Empty Sella MRI - Radiograph.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Empty Sella MRI - Radiograph.webp|420]]
 
 *Lecture Slides Photos, E5 · Empty sella on MRI, RLS p. 33*
 
@@ -531,15 +531,15 @@ cssclasses:
     - Reticulin is the type III collagen network around acini, and hyperplasia enlarges acini while keeping it
     - **H&E alone cannot give the subtype, so immunohistochemistry identifies the lineage transcription factors (PIT1, TPIT, SF1), hormone production, keratins (CAM5.2, AE1/AE3, CK18), and the proliferation index (Ki67)**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Adenoma Gross Brain - Gross.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Adenoma Gross Brain - Gross.webp|420]]
 
 *Lecture Slides Photos, E5 · Pituitary adenoma gross specimen, RLS p. 36*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Neuroendocrine Tumor Histology - Histology.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Neuroendocrine Tumor Histology - Histology.webp|440]]
 
 *Lecture Slides Photos, E5 · PitNET histology, RLS p. 36*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.webp|440]]
 
 *Lecture Slides Photos, E5 · Reticulin stain in pituitary hyperplasia versus neoplasia, RLS p. 37*
 
@@ -559,7 +559,7 @@ cssclasses:
     - Somatostatin receptor ligands activate somatostatin receptors to suppress hormone secretion
     - **After incomplete resection, GH-positive staining can support a somatostatin analog to suppress GH and control residual tumor**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Histology and IHC Panels by Subtype - Histology.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Histology and IHC Panels by Subtype - Histology.webp|620]]
 
 *Lecture Slides Photos, E5 · PitNET lineage tree with histology and immunohistochemistry panels by subtype, Springer 2022, RLS p. 38*
 
@@ -571,7 +571,7 @@ cssclasses:
     - Extension can be suprasellar (optic chiasm), parasellar, lateral into the cavernous sinus, or inferior into the sphenoid sinus
     - T2 density distinguishes sparsely from densely granulated tumors
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET MRI Microadenoma Macroadenoma Giant Adenoma - Radiograph.png|560]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET MRI Microadenoma Macroadenoma Giant Adenoma - Radiograph.webp|560]]
 
 *Lecture Slides Photos, E5 · PitNET size and extension on MRI, RLS p. 40*
 
@@ -592,7 +592,7 @@ cssclasses:
 | **Null cell (silent)** | 1 to 5% | 3 to 6% |
 | **Thyrotroph (TSH)** | Under 1% | Under 1% |
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Frequency Adults vs Children Table - Diagram.png|440]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Frequency Adults vs Children Table - Diagram.webp|440]]
 
 *Lecture Slides Photos, E5 · PitNET frequency in adults and children, RLS p. 41*
 
@@ -612,7 +612,7 @@ cssclasses:
     - **Menstrual disturbance and galactorrhea are recognizable signs in women, while reduced libido and erectile dysfunction in men are less specific, which helps explain why men present with larger tumors**
     - Forbes Albright syndrome is functional prolactinoma with hyperprolactinemia, galactorrhea, amenorrhea, loss of libido, and infertility
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Clinical Manifestations Boxes - Diagram.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Clinical Manifestations Boxes - Diagram.webp|620]]
 
 *Lecture Slides Photos, E5 · Lactotroph tumor manifestations in women, men, and both, RLS p. 43*
 
@@ -625,7 +625,7 @@ cssclasses:
     - Treatment may need to continue in macroprolactinoma because pregnancy can promote tumor enlargement
     - Prolactinomas respond particularly well to drugs, which avoids surgical damage to normal pituitary
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hyperprolactinemia Workup Algorithm - Algorithm.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hyperprolactinemia Workup Algorithm - Algorithm.webp|420]]
 
 *Lecture Slides Photos, E5 · Hyperprolactinemia workup and treatment algorithm, RLS p. 42*
 
@@ -639,7 +639,7 @@ cssclasses:
     - With a causative drug, stop it if possible
     - Persistent hyperprolactinemia after stopping, or a drug that cannot be stopped, also leads to MRI
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Treatment Algorithm - Algorithm.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Treatment Algorithm - Algorithm.webp|420]]
 
 *Lecture Slides Photos, E5 · Lactotroph tumor treatment algorithm, Nature Reviews Endocrinology, RLS p. 44*
 
@@ -684,7 +684,7 @@ cssclasses:
     - Medical options are somatostatin receptor ligands (octreotide and lanreotide), a dopamine agonist (cabergoline), and a GH receptor antagonist (pegvisomant)
     - Predictors of higher mortality are hypertension, older age at diagnosis, radiation, and gonadotropin or ACTH deficiency
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Clinical Features Body Diagram - Diagram.png|340]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Clinical Features Body Diagram - Diagram.webp|340]]
 
 *Lecture Slides Photos, E5 · Acromegaly clinical features and laboratory findings, RLS p. 45*
 
@@ -699,7 +699,7 @@ cssclasses:
     - Sexual effects are impotence and low libido, or amenorrhea in women
     - Labs show high GH, IGF-I, insulin, calcium, phosphate, and glucose, with ACTH high or low
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Management Algorithm - Algorithm.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Management Algorithm - Algorithm.webp|420]]
 
 *Lecture Slides Photos, E5 · Acromegaly management algorithm, RLS p. 47*
 
@@ -731,7 +731,7 @@ cssclasses:
     - After surgery, remission and hypopituitarism are evaluated at 6 weeks, then imaging every 1 to 2 years
     - A macroincidentaloma with no growth and no chiasm proximity moves to imaging every 2 to 3 years
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Incidentaloma Evaluation and Management Algorithm - Algorithm.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Incidentaloma Evaluation and Management Algorithm - Algorithm.webp|620]]
 
 *Lecture Slides Photos, E5 · Pituitary incidentaloma evaluation and management, RLS p. 48*
 
@@ -744,7 +744,7 @@ cssclasses:
     - It is 1% of intracranial tumors and 5 to 10% of sellar tumors in children
     - About 75% present with mass effect, in children with growth restriction from GH deficiency, and gonadotropin deficiency and DI are also common
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Craniopharyngioma Lateral and Inferior Views - Diagram.png|340]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Craniopharyngioma Lateral and Inferior Views - Diagram.webp|340]]
 
 *Lecture Slides Photos, E5 · Craniopharyngioma lateral and inferior views, RLS p. 49*
 
@@ -763,15 +763,15 @@ cssclasses:
     - Treatment is surgery and radiation with hormone replacement for deficits
     - The imaged 10-year-old boy with adamantinomatous tumor has T1 bright signal in the lower mass and curvilinear peripheral calcification on noncontrast CT, while the 54-year-old woman with papillary tumor has neither
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Adamantinomatous Craniopharyngioma Histology - Histology.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Adamantinomatous Craniopharyngioma Histology - Histology.webp|420]]
 
 *Lecture Slides Photos, E5 · Adamantinomatous craniopharyngioma, RLS p. 50*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Papillary Craniopharyngioma Histology - Histology.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Papillary Craniopharyngioma Histology - Histology.webp|420]]
 
 *Lecture Slides Photos, E5 · Papillary craniopharyngioma, RLS p. 50*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Craniopharyngioma MRI and CT - Radiograph.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Craniopharyngioma MRI and CT - Radiograph.webp|420]]
 
 *Lecture Slides Photos, E5 · Craniopharyngioma MRI and CT, RLS p. 51*
 
@@ -789,7 +789,7 @@ cssclasses:
     - Other neoplasms are vascular and mesenchymal tumors, lymphomas, and germ cell tumors (germinoma and non-germinomatous)
     - Infiltrating neoplasms are PitNETs and craniopharyngiomas
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Tumors Classification - Diagram.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Tumors Classification - Diagram.webp|620]]
 
 *Lecture Slides Photos, E5 · Hypothalamic tumor classification, Cancers 2019, RLS p. 53*
 
@@ -809,13 +809,13 @@ cssclasses:
 
 - **Fröhlich syndrome (adiposogenital dystrophy) is obesity, impaired growth and genital development, and delayed puberty from a hypothalamic tumor, and it is more common in boys**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Anatomy - Diagram.png|380]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Anatomy - Diagram.webp|380]]
 
 *Lecture Slides Photos, E5 · Hypothalamic nuclei anatomy, RLS p. 54*
 
 - The nuclei figure also places POMC, AgRP/NPY, and GHRH neurons in the arcuate nucleus and shows GLP1, ghrelin, leptin, insulin, PYY, and CCK signals, which the lecturer did not discuss
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Functions and Lesion Manifestations Table - Diagram.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Functions and Lesion Manifestations Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, E5 · Hypothalamic nuclei functions and lesion manifestations, RLS p. 54*
 

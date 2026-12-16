@@ -90,10 +90,10 @@ Tension pneumothorax combines pleural air, absent peripheral markings, lung coll
 > [!info] Pulmonary Pictures supplement
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-![[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/Media/large-volume-atelectasis-with-ipsilateral-mediastinal-shift-frontal.png|1000]]
+![[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/Media/large-volume-atelectasis-with-ipsilateral-mediastinal-shift-frontal.webp|1000]]
 *Shows complete hemithorax opacity with mediastinal shift toward volume loss.*
 
-![[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/Media/large-pleural-effusion-with-contralateral-mediastinal-shift.png|1000]]
+![[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/Media/large-pleural-effusion-with-contralateral-mediastinal-shift.webp|1000]]
 *Shows a massive effusion pushing the trachea and mediastinum away.*
 
 ## Emphasized Exam Content
@@ -114,7 +114,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 ## Related
 
 - [[Pulmonary - Running Study Guide#P18|Running Study Guide — P18]]
-- Topic contributions: [[Diagnostics#P18|Diagnostics — P18]] · [[Pathology#P18|Pathology — P18]] · [[Clinical#P18|Clinical — P18]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Diagnostics#P18|Diagnostics — P18]] · [[Pulmonary/Study Material/Topics/Pathology#P18|Pathology — P18]] · [[Pulmonary/Study Material/Topics/Clinical#P18|Clinical — P18]]
 - Concepts: [[How mediastinal shift distinguishes collapse effusion and tension pneumothorax|How mediastinal shift distinguishes collapse effusion and tension pneumothorax]] · [[How radiographic patterns localize pulmonary pathology|How radiographic patterns localize pulmonary pathology]]
 - Integration: [[How history examination and initial tests localize pulmonary dyspnea|How history examination and initial tests localize pulmonary dyspnea]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]

@@ -54,11 +54,11 @@ cssclasses:
 - **Hypothyroidism versus hyperthyroidism clinical findings (Q4):** **Carpal tunnel syndrome** (hand numbness/tingling) occurs in **hypothyroidism**, whereas **atrial fibrillation, lid lag, osteopenia, and tremor** point to **hyperthyroidism**
 - **Antibody distractors (Q6):** **Tissue transglutaminase, endomysial, and gliadin antibodies** diagnose **celiac disease**, not Graves disease
 
-![[Endo/Other/Media/EX.6 - All About the Thyroid/RAIU scan patterns.png|520]]
+![[Endo/Other/Media/EX.6 - All About the Thyroid/RAIU scan patterns.webp|520]]
 
 *Scholar Rx Brick, EX.6 · Radioactive iodine uptake scan patterns (A normal, B diffuse Graves, C toxic MNG, D hot nodule, E decreased uptake)*
 
-![[Endo/Other/Media/EX.6 - All About the Thyroid/Autonomous hyperfunctioning nodule scan.png|420]]
+![[Endo/Other/Media/EX.6 - All About the Thyroid/Autonomous hyperfunctioning nodule scan.webp|420]]
 
 *Scholar Rx Brick, EX.6 · Autonomous hyperfunctioning thyroid nodule on uptake scan*
 

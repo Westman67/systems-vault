@@ -118,9 +118,9 @@ It also underlies the [[Respiratory Effects on Venous Return|respiratory variati
 raises RV preload and lowers LV preload, so the two stroke volumes move in opposite directions — Frank-
 Starling acting independently on each side.
 
-![[muscle-frank-starling.png]]
+![[muscle-frank-starling.webp]]
 
-![[Frank-Starling law.png]]
+![[Frank-Starling law.webp]]
 *The clinical-vocabulary version — a whole family of Starling curves shifted by contractility (β₁ agonists up, systolic HF/β-blockade down), same length-tension axis as the original experiment.*
 *Preload and the Frank-Starling law of the heart.*
 
@@ -129,7 +129,7 @@ Starling acting independently on each side.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Starling Curves.png|900]]
+![[Starling Curves.webp|900]]
 *Frank-Starling curves across preload, contractility, and heart-failure states.*
 
 ## Retrieval prompts

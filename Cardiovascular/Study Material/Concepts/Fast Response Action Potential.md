@@ -38,7 +38,7 @@ the resting potential with high [K⁺]ₒ — and pathologically, by
 [[Ischemia and Hyperkalemia in the Myocardium|ischemia]]. See
 [[Voltage Inactivation of Sodium Channels]].
 
-![[Non-Pacemaker Action Potential.png]]
+![[Non-Pacemaker Action Potential.webp]]
 *The working-myocyte (fast-response) action potential*
 
 ## Appears in

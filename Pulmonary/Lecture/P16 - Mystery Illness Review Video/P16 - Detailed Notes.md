@@ -94,7 +94,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 ## Related
 
 - [[Pulmonary - Running Study Guide#P16|Running Study Guide — P16]]
-- Topic contributions: [[Diagnostics#P16|Diagnostics — P16]] · [[Clinical#P16|Clinical — P16]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Diagnostics#P16|Diagnostics — P16]] · [[Pulmonary/Study Material/Topics/Clinical#P16|Clinical — P16]]
 - Integration: [[How history examination and initial tests localize pulmonary dyspnea|How history examination and initial tests localize pulmonary dyspnea]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary/Lecture/Lecture Index|Pulmonary Lecture Index]]

@@ -47,11 +47,11 @@ status: active
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Default sex in sexual development*
 
-![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.webp|620]]
 
 *3rd Party, R5 · Table · Differences of sex development*
 
@@ -59,7 +59,7 @@ status: active
 
 *3rd Party, R5 · Diagram · Androgen insensitivity syndrome*
 
-![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.png|600]]
+![[Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.webp|600]]
 
 *3rd Party, R5 · Table · Development of external genitalia*
 

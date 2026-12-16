@@ -83,7 +83,7 @@ cssclasses:
 - The lecturer gives medullary vasa recta flow as only ~5–10% of renal blood/plasma flow in different sources · increased medullary flow can wash out the gradient
 - Do not confuse countercurrent exchange in the vasa recta with salt-driven countercurrent multiplication in the loop. (RLS p. 8 · Notes p. 4 · transcript Part 2 p. 3 · Lecture Slides p. 6)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 15.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 15.webp|600]]
 
 *Lecture Slides Photos, R7 · Countercurrent flow and the corticomedullary osmotic gradient*
 
@@ -125,7 +125,7 @@ cssclasses:
 - These cells partly offset principal-cell K⁺ loss and regulate urine/plasma pH. **β-Intercalated cells** have opposite polarization, secreting HCO₃⁻ and reabsorbing H⁺
 - The Notes' later sentence saying HCO₃⁻ is “secreted” while explaining α-cell alkalosis conflicts with its own diagram and surrounding text · the α-cell teaching is **HCO₃⁻ reabsorption**, as confirmed by RLS p. 16, transcript Part 3, and Lecture Slides p. 12. (RLS p. 16 · Notes pp. 10–11, 13–14 · transcript Part 3 pp. 5–6 · Lecture Slides p. 12)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 16.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 16.webp|600]]
 
 *Lecture Slides Photos, R7 · Principal-cell K⁺ secretion and intercalated-cell H⁺ secretion*
 

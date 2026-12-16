@@ -54,15 +54,15 @@ status: active
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R5/Milk production - Diagram.webp|620]]
 
 *3rd Party, R5 · Diagram · Milk production*
 
-![[Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Breast milk passive immunity*
 
-![[Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.webp|560]]
 
 *3rd Party, R5 · Pearl · Acidophil hormones (PiG on Acid)*
 

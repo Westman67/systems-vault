@@ -94,7 +94,7 @@ flowchart LR
 | **Carbonic anhydrase inhibitor** (acetazolamide) | Proximal HCO₃⁻ reclamation | **Bicarbonaturia, alkaline urine, K⁺ loss, hyperchloremic acidosis**<br>No other specific generic named in the source table |
 | **Osmotic** ([[Mannitol\|mannitol]]) | Luminal osmotic water retention | Compared with unreabsorbed glucose<br>Not a glucose prescription |
 | **Loop** ([[Furosemide\|furosemide]]) | TAL Na⁺/K⁺/2Cl⁻ | **Strong salt and water loss**<br>Bartter-like K⁺ wasting and alkalosis possible |
-| **Thiazide** ([[Hydrochlorothiazide\|hydrochlorothiazide]], chlorothiazide) | Distal NCC | **Lower urine Ca²⁺**<br>Gitelman-like downstream consequences |
+| **Thiazide** ([[Renal/Study Material/Drugs/Hydrochlorothiazide\|hydrochlorothiazide]], chlorothiazide) | Distal NCC | **Lower urine Ca²⁺**<br>Gitelman-like downstream consequences |
 | **ENaC blocker** ([[Amiloride\|amiloride]], triamterene) | Direct ENaC block | Interrupts the K⁺-secretory pathway |
 | **MR antagonist** ([[Spironolactone\|spironolactone]], eplerenone, [[Finerenone\|finerenone]]) | Aldosterone antagonism upstream of ENaC | **Not direct pore block**<br>The annotated slide corrects the RLS shorthand "targets ENaC" |
 
@@ -137,11 +137,11 @@ flowchart LR
 
 *Schematic · ceiling of sodium excretion by class from the course summary table (class pattern, not a patient prediction)*
 
-![[Renal/Other/Media/Solute Handling/R17 RLS p24.png|620]]
+![[Renal/Other/Media/Solute Handling/R17 RLS p24.webp|620]]
 
 *RLS p. 24, R17 · General effects of diuretics on urinary Na⁺, K⁺, Ca²⁺, Mg²⁺, and Cl⁻ with the notes the lecturer attached*
 
-![[Renal/Other/Media/Solute Handling/R17 RLS p07.png|620]]
+![[Renal/Other/Media/Solute Handling/R17 RLS p07.webp|620]]
 
 *RLS p. 7, R17 · Sites and mechanisms of action of diuretics (Goodman and Gilman)*
 
@@ -159,7 +159,7 @@ flowchart LR
 
 ### Thick ascending limb, loop diuretics
 
-![[Renal/Other/Media/Solute Handling/R16 RLS p22.png|560]]
+![[Renal/Other/Media/Solute Handling/R16 RLS p22.webp|560]]
 
 *RLS p. 22, R16 · Ion transport across the thick ascending limb cell (Katzung)*
 
@@ -177,7 +177,7 @@ flowchart LR
 
 ### Distal convoluted tubule, thiazides and thiazide-like agents
 
-![[Renal/Other/Media/Solute Handling/R17 RLS p09.png|560]]
+![[Renal/Other/Media/Solute Handling/R17 RLS p09.webp|560]]
 
 *RLS p. 9, R17 · Ion transport across the distal convoluted tubule with PTH influence (Katzung)*
 
@@ -190,11 +190,11 @@ flowchart LR
     - Loop raises urine Ca²⁺
     - Thiazide lowers urine Ca²⁺
 
-*Further reading:* [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17 detailed notes]] (RLS pp. 7–24 · Lecture Slides pp. 19–23 · transcript pp. 4–13) · [[Hydrochlorothiazide|Hydrochlorothiazide]]
+*Further reading:* [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17 detailed notes]] (RLS pp. 7–24 · Lecture Slides pp. 19–23 · transcript pp. 4–13) · [[Renal/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]]
 
 ### Collecting duct, ENaC blockers versus MR antagonists
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.png|560]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.webp|560]]
 
 *Lecture Slides Photos, R17 · Mineralocorticoid-receptor signaling and ENaC expression*
 
@@ -248,7 +248,7 @@ flowchart TD
 
 *Schematic · loops and thiazides raise distal flow and ENaC-driven K⁺ and H⁺ loss, whereas ENaC and MR blockers do the opposite*
 
-![[Renal/Other/Media/Solute Handling/R7 Slide 019 - Diuretic Effects on Potassium and Acid Base Balance.png|700]]
+![[Renal/Other/Media/Solute Handling/R7 Slide 019 - Diuretic Effects on Potassium and Acid Base Balance.webp|700]]
 
 *Lecture Slides Photos, R7 · Why loops, thiazides, and the Bartter, Gitelman, and Liddle syndromes cause hypokalemia and metabolic alkalosis*
 
@@ -308,11 +308,11 @@ flowchart TD
     - Vitamin D preparations, phosphate binders, cinacalcet, sodium bicarbonate and citrates, ESAs, iron, and daprodustat
 - Keep potassium and volume tradeoffs visible
 
-![[Renal/Other/Media/R31/R31 RLS p12.png|600]]
+![[Renal/Other/Media/R31/R31 RLS p12.webp|600]]
 
 *RLS p. 12, R31 · Change in albuminuria versus hazard ratio for the renal end point and ESRD (RENAAL analysis)*
 
-![[Renal/Other/Media/R31/R31 RLS p18.png|640]]
+![[Renal/Other/Media/R31/R31 RLS p18.webp|640]]
 
 *RLS p. 18, R31 · CKD mineral and bone pathway with the four listed interventions*
 

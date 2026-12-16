@@ -45,7 +45,7 @@ so its enzymatic *activity* stays suppressed.
 **Contributes to hyperkalemia**, even further upstream than the other RAAS-blocking classes — see
 [[Renin-Angiotensin-Aldosterone System]] for the shared collecting-duct mechanism.
 
-![[c19-aliskiren.png]]
+![[c19-aliskiren.webp]]
 *Aliskiren prescribing constraints, fetal toxicity, bioavailability, and transport/metabolism.*
 
 ## Appears in

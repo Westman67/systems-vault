@@ -67,40 +67,40 @@ alcohol, end-organ damage — visualized directly and non-invasively via **fundo
 ![[path-malignant-hypertension-fibrinoid.jpg]]
 *Malignant hypertension — labeled fibrinoid necrosis of a small renal vessel.*
 
-![[path-bp-regulation-schematic.png]]
+![[path-bp-regulation-schematic.webp]]
 *BP as cardiac-output × peripheral-resistance, with the humoral, cardiac, and neural/local levers that set each.*
 *Hyperplastic arteriolosclerosis — concentric "onion-skin" thickening, malignant hypertension.*
 
 ## Clinical management (Cardio Pictures reference set)
 
-![[Lifestyle interventions for hypertension.png]]
+![[Lifestyle interventions for hypertension.webp]]
 *Nonpharmacologic BP reduction by intervention — DASH diet and weight loss give the largest effect sizes.*
 
-![[Severe hypertension.png]]
+![[Severe hypertension.webp]]
 *Severe asymptomatic hypertension (oral therapy) vs hypertensive emergency (end-organ damage, IV therapy).*
 
-![[Hypertensive crisis.png]]
+![[Hypertensive crisis.webp]]
 *Hypertensive urgency vs emergency — the defining line is end-organ damage, not the BP number alone.*
 
-![[Antihypertensives during pregnancy.png]]
+![[Antihypertensives during pregnancy.webp]]
 *Pregnancy-safe agents (labetalol, nifedipine, hydralazine, methyldopa) vs the RAAS-blocker class contraindicated for fetal toxicity.*
 
-![[Hypertension management in chronic kidney.png]]
+![[Hypertension management in chronic kidney.webp]]
 *Stepwise CKD hypertension management — proteinuria dictates whether an ACE inhibitor/ARB is first-line.*
 
 ## Cardio Pictures visual atlas
 
-![[Hypertension Flowchart.png|900]]
+![[Hypertension Flowchart.webp|900]]
 *Supplemental etiologic organizer for primary versus secondary hypertension. Use C31/C35 for course-specific definitions, thresholds and treatment.*
 
-![[Hypertension.png|900]]
-![[Hypertension treatment types.png|900]]
-![[Hypertensive emergency treatment.png|900]]
+![[Hypertension.webp|900]]
+![[Hypertension treatment types.webp|900]]
+![[Hypertensive emergency treatment.webp|900]]
 *Supplemental overview — hypertension features, comorbidity-based treatment choices and emergency agents.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Classification of hypertension in adults.png|900]]
+![[Classification of hypertension in adults.webp|900]]
 *Supplemental reference — Classification of hypertension in adults.*
 
 ![[Hypertension fact sheet.jpeg|900]]
@@ -112,9 +112,9 @@ alcohol, end-organ damage — visualized directly and non-invasively via **fundo
 | White-coat hypertension | Elevated | Normal |
 | Masked hypertension | Normal | Elevated |
 
-Source visual: [[Interpretation of blood pressure readings.png]]
+Source visual: [[Interpretation of blood pressure readings.webp]]
 
-![[Lifestyle changes for managing hypertension.png|900]]
+![[Lifestyle changes for managing hypertension.webp|900]]
 *Course-aligned supplemental visual — Lifestyle changes for managing hypertension.*
 
 ![[Managment of hypertensive crisis.jpg|900]]
@@ -129,13 +129,13 @@ Source visual: [[Interpretation of blood pressure readings.png]]
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Hyaline arteriolosclerosis.png|900]]
+![[Hyaline arteriolosclerosis.webp|900]]
 *Supplemental Cardio Picture: Hyaline arteriolosclerosis.*
 
-![[Hyperplastic arteriolosclerosis.png|900]]
+![[Hyperplastic arteriolosclerosis.webp|900]]
 *Supplemental Cardio Picture: Hyperplastic arteriolosclerosis.*
 
-![[Laboratory evaluation of hypertension.png|900]]
+![[Laboratory evaluation of hypertension.webp|900]]
 *Supplemental Cardio Picture: Laboratory evaluation of hypertension.*
 
 <!-- cardio-pictures-2026-08-12:end -->

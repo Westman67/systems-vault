@@ -22,19 +22,19 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Leydig and Sertoli cell roles*
 
-![[Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Leydig cells mnemonic (Leydigs Love Testosterone)*
 
-![[Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Sertoli cell S-rule mnemonic*
 
-![[Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.webp|560]]
 
 *3rd Party, R2 · Pearl · Sertoli cells and blood-testis barrier mnemonic*
 

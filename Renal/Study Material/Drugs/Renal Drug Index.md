@@ -19,7 +19,7 @@ cssclasses:
 | **Proximal tubule** | [[Mannitol\|Mannitol]] | Osmotic diuresis |
 | **Thick ascending limb** | [[Furosemide\|Furosemide]] | TAL loop inhibition |
 | **Thick ascending limb** | [[Ethacrynic Acid\|Ethacrynic Acid]] | **Non-sulfonamide loop exception** |
-| **Distal convoluted tubule** | [[Hydrochlorothiazide\|Hydrochlorothiazide]] | Distal NCC inhibition |
+| **Distal convoluted tubule** | [[Renal/Study Material/Drugs/Hydrochlorothiazide\|Hydrochlorothiazide]] | Distal NCC inhibition |
 | **Distal convoluted tubule** | [[Chlorthalidone\|Chlorthalidone]] | Thiazide-like NCC inhibitor |
 | **Collecting duct** | [[Amiloride\|Amiloride]] | Direct ENaC blockade |
 | **Collecting duct** | [[Spironolactone\|Spironolactone]] | Aldosterone antagonism upstream of ENaC |
@@ -46,7 +46,7 @@ cssclasses:
 ## Stones and urology
 
 - [[Potassium Citrate|Potassium Citrate]] · type-specific stone drug
-- [[Tamsulosin|Tamsulosin]] · passage and stent symptom adjunct
+- [[Renal/Study Material/Drugs/Tamsulosin|Tamsulosin]] · passage and stent symptom adjunct
 
 ## Drug-related renal injury
 

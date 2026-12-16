@@ -36,7 +36,7 @@ cssclasses:
 - **Hashimoto thyroiditis vignette (Q4):** A 42-year-old woman with fatigue, weight gain, cold intolerance, constipation, dry skin, periorbital puffiness, and **elevated TSH** confirms **Hashimoto thyroiditis**; the **anterior pituitary basophils** produce the increased **TSH**
 - **Thyroid cell distractors (Q4):** **Follicular cells** and **parafollicular cells** are located in the **thyroid gland**, not the anterior pituitary
 
-![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Anterior pituitary histology.png|440]]
+![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Anterior pituitary histology.webp|440]]
 
 *Scholar Rx Brick, EX.2 · Anterior pituitary showing acidophil, basophil, and chromophobe*
 
@@ -47,7 +47,7 @@ cssclasses:
 - **Chief cells** are compact cells with minimal cytoplasm arranged in sheets and vague groups; they are the functional unit of the parathyroid gland and **secrete parathyroid hormone (PTH)** to regulate serum calcium (Q2)
 - **Oxyphil cells** are large cells in the parathyroid gland with abundant eosinophilic cytoplasm occurring in clusters; **their function is unknown / no definite functional role** (Q1, Q2)
 
-![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Parathyroid histology.png|460]]
+![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Parathyroid histology.webp|460]]
 
 *Scholar Rx Brick, EX.2 · Parathyroid gland showing chief cells, oxyphil cells, and adipose cells*
 
@@ -62,7 +62,7 @@ cssclasses:
 | **Zona reticularis** *(innermost cortex)* | **Sex steroids (DHEA, testosterone)** | Precursors needed for ovarian estrogen production, menarche, and growth spurt; deficiency leads to **absent menarche / delayed pubertal growth spurt** in a 14-year-old female (Q3) |
 | **Adrenal medulla** *(innermost layer)* | **Epinephrine and norepinephrine** | Fight-or-flight catecholamines (Q3) |
 
-![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Adrenal cortex layers.png|620]]
+![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Adrenal cortex layers.webp|620]]
 
 *Scholar Rx Brick, EX.2 · Adrenal cortex layers from outer glomerulosa to inner reticularis*
 

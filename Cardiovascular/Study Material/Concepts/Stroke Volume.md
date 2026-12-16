@@ -88,7 +88,7 @@ ejected volume exceeds *forward* output by the regurgitant fraction.
 ![[PV Loop Normal.jpeg]]
 *SV = EDV − ESV, read directly off the normal pressure-volume loop.*
 
-![[SV and cO Determinants.png]]
+![[SV and cO Determinants.webp]]
 *Preload, contractility and afterload converging on stroke volume, then cardiac output.*
 
 ## Cardio Pictures visual atlas
@@ -96,7 +96,7 @@ ejected volume exceeds *forward* output by the regurgitant fraction.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Stroke volume.png|900]]
+![[Stroke volume.webp|900]]
 *Stroke volume organized by contractility, afterload, and preload.*
 
 ## Retrieval prompts

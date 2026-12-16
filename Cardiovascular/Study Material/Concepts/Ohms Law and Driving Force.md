@@ -145,7 +145,7 @@ $$F(Q) = \frac{\Delta P}{R} \qquad R = \frac{\Delta P}{F}$$
 across a segment means *high* resistance (arterioles = major TPR) and a *low* pressure means *low*
 resistance (why pulmonary pressure is low). Ohm's law + constant flow answers most of the lecture.
 
-![[hemo-pressure-profile.png]]
+![[hemo-pressure-profile.webp]]
 *The pressure profile along the vascular tree — the driving-pressure gradient Ohm's law describes.*
 
 ## Retrieval prompts

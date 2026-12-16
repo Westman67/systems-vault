@@ -50,7 +50,7 @@ flowchart LR
 
 *Schematic · consequences of NKCC2 blockade*
 
-![[Renal/Other/Media/Solute Handling/R16 RLS p22.png|560]]
+![[Renal/Other/Media/Solute Handling/R16 RLS p22.webp|560]]
 
 *RLS p. 22, R16 · Ion transport across the thick ascending limb cell (Katzung)*
 
@@ -98,6 +98,6 @@ flowchart LR
 | Drug | Contrast |
 |---|---|
 | [[Ethacrynic Acid\|Ethacrynic Acid]] | Non-sulfonamide loop |
-| [[Hydrochlorothiazide\|Hydrochlorothiazide]] | DCT NCC, lowers urine Ca²⁺ |
+| [[Renal/Study Material/Drugs/Hydrochlorothiazide\|Hydrochlorothiazide]] | DCT NCC, lowers urine Ca²⁺ |
 
 *Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 12, 23 · transcript Parts 3–4) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 20–25) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 3–6) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript pp. 1, 15–16 · Lecture Slides pp. 28, 30–31) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 9, 13, 27 · transcript pp. 6–7, 16–17) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 15, 22, 28 · transcript pp. 6, 12–13) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 5–7, 10–12 · transcript pp. 3–6) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (RLS pp. 12–13 · Lecture Slides pp. 10–11 · transcript pp. 10–12) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] (RLS pp. 4, 11, 24, 27 · transcript pp. 13–14) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]

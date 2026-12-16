@@ -32,13 +32,13 @@ irreversibly; ticagrelor acts reversibly without prodrug activation.
 ![[c23-professor-slide-28.jpg|1400]]
 *C23 — platelet signaling pathways and antiplatelet targets.*
 
-![[Antiplatelet medications.png]]
+![[Antiplatelet medications.webp]]
 *Every antiplatelet class on one platelet — ADP-receptor blockers, GPIIb/IIIa antagonists, PDE3 inhibitors, and aspirin's COX/TXA₂ blockade, each acting at a different step.*
 
-![[Cyclooxygenase inhibitors.png]]
+![[Cyclooxygenase inhibitors.webp]]
 *Why low-dose aspirin is selectively antiplatelet — both COX-1 and COX-2 are blocked, but the antithrombotic effect traces back to COX-1's role in TXA₂/platelet aggregation specifically.*
 
-![[Arachidonic acid metabolic pathways.png]]
+![[Arachidonic acid metabolic pathways.webp]]
 *The full arachidonic acid tree — COX-1/2 give thromboxane (prothrombotic) and prostacyclin (antithrombotic), while the 5-lipoxygenase arm (unaffected by aspirin/NSAIDs) drives the leukotriene inflammatory pathway.*
 
 ## Retrieval prompts
@@ -50,7 +50,7 @@ irreversibly; ticagrelor acts reversibly without prodrug activation.
 ## Cardio Pictures supplement
 
 ![[Mechanism of action- drugs acting against primary hemostasis.jpg|900]]
-![[Overview of antiplatelet agents.png|900]]
+![[Overview of antiplatelet agents.webp|900]]
 *Supplemental platelet-pathway mechanism and class comparison.*
 
 ## Appears in

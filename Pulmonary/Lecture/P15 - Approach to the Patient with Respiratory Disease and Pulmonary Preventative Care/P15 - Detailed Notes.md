@@ -103,10 +103,10 @@ A cough begins when a stimulus activates cough receptors, passes through afferen
 > [!info] Pulmonary Pictures supplement
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-![[physical-exam-findings-in-lung-disease.png|1000]]
+![[physical-exam-findings-in-lung-disease.webp|1000]]
 *Summary table connects common pulmonary diseases with inspection, palpation, percussion, auscultation, and tracheal findings.*
 
-![[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/Media/P289_Tracheal_Deviation_02.png|1000]]
+![[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/Media/P289_Tracheal_Deviation_02.webp|1000]]
 *Diagram demonstrates contralateral tracheal shift caused by tension pneumothorax.*
 
 ## Organisms Mentioned
@@ -159,7 +159,7 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 
 - [[Pulmonary - Running Study Guide#P15|Running Study Guide — P15]]
-- Topic contributions: [[Clinical#P15|Clinical — P15]] · [[Diagnostics#P15|Diagnostics — P15]] · [[Pharmacology#P15|Pharmacology — P15]] · [[Pathology#P15|Pathology — P15]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Clinical#P15|Clinical — P15]] · [[Pulmonary/Study Material/Topics/Diagnostics#P15|Diagnostics — P15]] · [[Pulmonary/Study Material/Topics/Pharmacology#P15|Pharmacology — P15]] · [[Pulmonary/Study Material/Topics/Pathology#P15|Pathology — P15]]
 - Concepts: [[How Light criteria distinguish exudative from transudative pleural effusions|How Light criteria distinguish exudative from transudative pleural effusions]] · [[How TST and IGRA test for tuberculosis infection|How TST and IGRA test for tuberculosis infection]]
 - Drugs: [[Varenicline|Varenicline]] · [[Bupropion|Bupropion]]
 - Integration: [[How history examination and initial tests localize pulmonary dyspnea|How history examination and initial tests localize pulmonary dyspnea]]
@@ -169,6 +169,6 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 - [[Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary/Study Material/Topics/Completed/Clinical - Completed|Clinical — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Pharmacology - Completed|Pharmacology — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Pathology - Completed|Pathology — Completed]]
 - [[Pulmonary - Running Study Guide#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Running Study Guide P15]]
-- [[Clinical#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Clinical]]
-- [[Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics]]
-- [[Pharmacology#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Clinical#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Clinical]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Pharmacology#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Pharmacology]]

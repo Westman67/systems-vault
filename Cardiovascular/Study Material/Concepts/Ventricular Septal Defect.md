@@ -29,7 +29,7 @@ producing a shunt whose direction and consequences change across development.
 
 *(PVR = pulmonary vascular resistance; SVR = systemic vascular resistance.)*
 
-![[Ventricular Septal Defect.png]]
+![[Ventricular Septal Defect.webp]]
 *Moderate/large VSD pathophysiology across development — the shunt reverses once pulmonary vascular disease develops.*
 
 ## Why the direction flips
@@ -71,19 +71,19 @@ device or surgical patch closure. Repair before irreversible pulmonary vascular 
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Cardiac hemodynamics in ventricular septal defect (2).png|900]]
+![[Cardiac hemodynamics in ventricular septal defect (2).webp|900]]
 *Supplemental Cardio Picture: Cardiac hemodynamics in ventricular septal defect (2).*
 
-![[Cardiac hemodynamics in ventricular septal defect.png|900]]
+![[Cardiac hemodynamics in ventricular septal defect.webp|900]]
 *Supplemental Cardio Picture: Cardiac hemodynamics in ventricular septal defect.*
 
-![[Hemodynamics of small vs large VSD.png|900]]
+![[Hemodynamics of small vs large VSD.webp|900]]
 *Supplemental Cardio Picture: Hemodynamics of small vs large VSD.*
 
-![[Ventricular septal defect copy 2.png|900]]
+![[Ventricular septal defect copy 2.webp|900]]
 *Supplemental Cardio Picture: Ventricular septal defect.*
 
-![[Ventricular septal defect copy.png|900]]
+![[Ventricular septal defect copy.webp|900]]
 *Supplemental Cardio Picture: Ventricular septal defect.*
 
 <!-- cardio-pictures-2026-08-12:end -->

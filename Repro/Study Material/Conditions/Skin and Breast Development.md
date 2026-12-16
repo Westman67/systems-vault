@@ -209,11 +209,11 @@ flowchart TD
 - **Ichthyosis is excessive keratinization in a group of hereditary disorders, and severe cases give a harlequin fetus**
 - Hypertrichosis is too much hair from an unusual abundance of follicles, and atrichia is congenital absence of hair
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Harlequin Ichthyosis - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Harlequin Ichthyosis - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, harlequin ichthyosis. Source: R8 Integumentary System textbook PDF, PDF p. 2; crop recorded in the R8 extraction index.*
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Hypertrichosis - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Hypertrichosis - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, hypertrichosis. Source: R8 Integumentary System textbook PDF, PDF p. 4; crop recorded in the R8 extraction index.*
 
@@ -255,7 +255,7 @@ flowchart TD
 | Location | Anywhere along the line, usually the axilla | Along the line | The normal nipple site |
 | Key point | Accessory nipples only | A whole extra breast | Ducts open into the pit |
 
-![[Repro/Other/Media/Lecture Slides Photos/R8/Bilateral Polythelia - Clinical Photo.png|520]]
+![[Repro/Other/Media/Lecture Slides Photos/R8/Bilateral Polythelia - Clinical Photo.webp|520]]
 
 *Textbook clinical photograph, bilateral polythelia. Source: R8 Integumentary System textbook PDF, PDF p. 5; crop recorded in the R8 extraction index.*
 

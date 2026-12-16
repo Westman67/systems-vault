@@ -67,13 +67,13 @@ since rising proteinuria predicts progression to chronic renal failure.
 **Contributes to hyperkalemia** by blocking angiotensin-II-driven aldosterone release — see
 [[Renin-Angiotensin-Aldosterone System]] for the full mechanism shared across the drug class.
 
-![[bp-raas.png]]
+![[bp-raas.webp]]
 
-![[Pharmacodynamics of ACE inhibitors.png]]
+![[Pharmacodynamics of ACE inhibitors.webp]]
 *The two-substrate mechanism in one diagram — ACE blockade lowers Angiotensin II formation while raising bradykinin, the shared root of both the therapeutic and cough/angioedema effects.*
 *The renin-angiotensin-aldosterone system — ACE inhibitors act at the angiotensin I → II step.*
 
-![[c19-ace-inhibitor-adverse-effects.png]]
+![[c19-ace-inhibitor-adverse-effects.webp]]
 *ACE inhibitors: therapeutic benefit, cough, angioedema, and ACE escape.*
 
 ## In Cardiovascular Pharmacology (C22)
@@ -84,9 +84,9 @@ remodeling. It improves symptoms/function and reduces mortality. A modest early 
 loss of Ang-II-dependent **efferent** arteriolar constriction; vigorous diuresis or low volume raises
 the risk of clinically important renal dysfunction.
 
-![[c22-ace-arb-renal-hemodynamics.png]]
+![[c22-ace-arb-renal-hemodynamics.webp]]
 
-![[Glomerular effect of angiotensin II blockade.png]]
+![[Glomerular effect of angiotensin II blockade.webp]]
 *Afferent/efferent detail — blocking Angiotensin II preferentially dilates the efferent arteriole, lowering glomerular hydrostatic pressure (the renoprotective mechanism, at the cost of a small GFR dip acutely).*
 *C22's renal-hemodynamic explanation for ACEI/ARB-associated GFR decline.*
 
@@ -95,7 +95,7 @@ the risk of clinically important renal dysfunction.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[ACE Inhibitors and ARBs Hemodynamic Effects.png|900]]
+![[ACE Inhibitors and ARBs Hemodynamic Effects.webp|900]]
 *ACE-inhibitor/ARB hemodynamic summary: lower pressure, TPR, and LVEDP with a small rise in cardiac output.*
 
 ## Retrieval prompts

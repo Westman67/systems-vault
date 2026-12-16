@@ -61,7 +61,7 @@ cssclasses:
 - **Cortical cells are epithelial cells, and medullary cells are chromaffin cells (pheochromocytes, specialized postganglionic sympathetic neurons)**
     - Chromaffin cells sit in clusters with rich capillaries and secrete into blood instead of onto a synapse
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Zones and Hormones Released - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Zones and Hormones Released - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · Adrenal zones and the hormones released, RLS p. 13*
 
@@ -81,7 +81,7 @@ cssclasses:
 - **Venous blood leaves by the suprarenal veins to the inferior vena cava**
     - The right suprarenal vein drains straight into the inferior vena cava and the left drains through the left renal vein
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Arterial Supply and Venous Drainage - Diagram.png|560]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Arterial Supply and Venous Drainage - Diagram.webp|560]]
 
 *Lecture Slides Photos, E24 · Adrenal arterial supply and venous drainage, RLS p. 14*
 
@@ -93,7 +93,7 @@ cssclasses:
     - The lecturer calls this link critically important
 - The same flow can carry steroid precursors from one cortical zone to another
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Blood Flow Within the Adrenal Gland - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Blood Flow Within the Adrenal Gland - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · Blood flow within the adrenal gland, RLS p. 15*
 
@@ -137,7 +137,7 @@ cssclasses:
 | Other stimulators | Angiotensin II, ADH (vasopressin), catecholamines, ghrelin, estradiol |
 | Inhibitors | Oxytocin, somatostatin, dopamine, leptin |
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/CRH ACTH Hypothalamic Pituitary Adrenal Axis - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/CRH ACTH Hypothalamic Pituitary Adrenal Axis - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · CRH and ACTH axis with release triggers, RLS p. 17*
 
@@ -160,7 +160,7 @@ cssclasses:
     - Within minutes ACTH phosphorylates existing StAR through PKA, and over hours it raises StAR and enzyme gene transcription
 - **Cholesterol desmolase (CYP11A1) on the matrix side of the inner membrane then cleaves the side chain to make pregnenolone, the "mother steroid" that leaves for further processing**
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/ACTH Signaling in Adrenocortical Cell full slide - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/ACTH Signaling in Adrenocortical Cell full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · ACTH signaling and cholesterol handling in a cortical cell, RLS p. 18*
 
@@ -181,7 +181,7 @@ cssclasses:
     - Estrogens have an aromatized A ring and lack C19
 - **Cortisol resembles aldosterone enough to share mineralocorticoid effects, but the small differences give it many other actions**
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Cortex Steroidogenesis Pathway - Diagram.png|760]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Cortex Steroidogenesis Pathway - Diagram.webp|760]]
 
 *Lecture Slides Photos, E24 · Cortical steroidogenesis pathway by zone, RLS p. 21*
 
@@ -196,7 +196,7 @@ cssclasses:
 - **Only the glomerulosa has aldosterone synthase, only the fasciculata makes cortisol, and only the reticularis makes the androgens in quantity, because each lacks the others' enzymes**
 - ACTH affects most enzymes in these pathways, but angiotensin II and potassium are the main controllers of aldosterone, especially of aldosterone synthase
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Steroidogenesis Enzyme Table full slide - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Steroidogenesis Enzyme Table full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · Enzyme activities, gene names, and cellular locations, RLS p. 22*
 
@@ -236,7 +236,7 @@ cssclasses:
     - Renin comes from juxtaglomerular cells when low ECF volume lowers renal perfusion pressure
     - Angiotensin II also constricts vessels
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Renin Angiotensin Aldosterone System - Diagram.png|520]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Renin Angiotensin Aldosterone System - Diagram.webp|520]]
 
 *Lecture Slides Photos, E24 · Renin-angiotensin-aldosterone cascade, RLS p. 25*
 
@@ -249,7 +249,7 @@ cssclasses:
     - It rises with emotional, physical, and metabolic stress, circadian rhythm, and cytokines such as IL-1, IL-6, and TNF-α
     - It is synergistic with angiotensin II, for example in severe hypovolemia
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Hyperkalemia Mechanism of Aldosterone Release - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Hyperkalemia Mechanism of Aldosterone Release - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · How hyperkalemia releases aldosterone, RLS p. 26*
 
@@ -282,7 +282,7 @@ cssclasses:
 - Aldosterone binds albumin and corticosteroid-binding globulin weakly, has a half-life of about 20 minutes, is almost fully inactivated in one pass through the liver, and its glucuronide is excreted by the kidney
 - Kidney effects are covered in depth in the renal module
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.png|600]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.webp|600]]
 
 *Lecture Slides Photos, E24 · 11β-HSD2 protects the mineralocorticoid receptor, RLS p. 31*
 
@@ -319,7 +319,7 @@ cssclasses:
     - CRH rhythm drives ACTH rhythm, which drives steroid rhythm
 - **ACTH is pulsatile because rising cortisol suppresses it until cortisol falls again**
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Circadian Rhythm of Cortisol and ACTH - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Circadian Rhythm of Cortisol and ACTH - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · Circadian and pulsatile cortisol and ACTH, RLS p. 33*
 
@@ -362,7 +362,7 @@ cssclasses:
 - The slide's bad list is weight gain, hypertension and heart disease, insulin resistance and type 2 diabetes, physical change, muscle breakdown, weakened immunity, and mental health effects
     - Sleep, exercise, stress reduction, and diet help control cortisol
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cortisol Actions by Organ System - Diagram.png|760]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cortisol Actions by Organ System - Diagram.webp|760]]
 
 *Lecture Slides Photos, E24 · Cortisol actions by system, red items to know, RLS p. 37*
 
@@ -403,7 +403,7 @@ cssclasses:
     - They are usually given orally or applied to skin
 - **The lecturer says these are ones to be familiar with as future physicians**
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Synthetic Corticosteroid Relative Potency Table full slide - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Synthetic Corticosteroid Relative Potency Table full slide - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · Relative potency of adrenal and synthetic steroids, RLS p. 38*
 
@@ -495,7 +495,7 @@ cssclasses:
 
 ### Synthesis
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Catecholamine Synthesis Pathway - Diagram.png|560]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Catecholamine Synthesis Pathway - Diagram.webp|560]]
 
 *Lecture Slides Photos, E24 · Catecholamine synthesis and release, RLS p. 49*
 
@@ -519,7 +519,7 @@ cssclasses:
 
 ### Receptors and actions
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenergic Receptor Actions - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenergic Receptor Actions - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · Adrenergic receptor actions, RLS p. 50*
 
@@ -600,7 +600,7 @@ cssclasses:
 
 ### 21-hydroxylase deficiency
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/21-Hydroxylase Deficiency Pathway - Diagram.png|760]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/21-Hydroxylase Deficiency Pathway - Diagram.webp|760]]
 
 *Lecture Slides Photos, E24 · 21-hydroxylase deficiency, RLS p. 63*
 
@@ -616,7 +616,7 @@ cssclasses:
 
 ### 11β-hydroxylase deficiency
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta-Hydroxylase Deficiency Pathway - Diagram.png|760]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta-Hydroxylase Deficiency Pathway - Diagram.webp|760]]
 
 *Lecture Slides Photos, E24 · 11β-hydroxylase deficiency, RLS pp. 64–65*
 
@@ -631,7 +631,7 @@ cssclasses:
 
 ### 17α-hydroxylase deficiency
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/17 Alpha-Hydroxylase Deficiency Pathway - Diagram.png|760]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/17 Alpha-Hydroxylase Deficiency Pathway - Diagram.webp|760]]
 
 *Lecture Slides Photos, E24 · 17α-hydroxylase deficiency, RLS p. 66*
 
@@ -683,7 +683,7 @@ flowchart TD
     - The damage is worse in StAR deficiency
     - This is a two-stage failure, the enzyme defect first and then cell loss
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/StAR and Cholesterol Desmolase Deficiency - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/StAR and Cholesterol Desmolase Deficiency - Diagram.webp|700]]
 
 *Lecture Slides Photos, E24 · StAR and cholesterol desmolase deficiency, RLS pp. 70–71*
 
@@ -701,7 +701,7 @@ flowchart TD
 
 ## Hormone patterns across adrenal diseases
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Disease Hormone Summary Table - Diagram.png|760]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Disease Hormone Summary Table - Diagram.webp|760]]
 
 *Lecture Slides Photos, E24 · Hormone patterns in adrenal disease, RLS p. 73*
 
@@ -764,11 +764,11 @@ flowchart TD
 - **Pigment is prominent in palmar creases, knuckles, lips, tongue, and mouth, including areas that see no sun**
     - The lecturer attributes crease and lip prominence to more receptors there
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Addison Disease Skin Crease Pigmentation - Clinical Photo.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Addison Disease Skin Crease Pigmentation - Clinical Photo.webp|640]]
 
 *Lecture Slides Photos, E24 · Skin crease pigmentation, RLS p. 78*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Addison Disease Features - Diagram.png|320]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Addison Disease Features - Diagram.webp|320]]
 
 *Lecture Slides Photos, E24 · Features of Addison disease, RLS p. 78*
 
@@ -827,17 +827,17 @@ flowchart TD
 - In early Cushing disease the rise in glucose is limited by more insulin secretion
 - **Hypertension with hypokalemia can occur without high aldosterone in licorice use, severe Cushing syndrome, and 11β or 17α-hydroxylase deficiency, because other steroids activate MR**
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.png|360]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.webp|360]]
 
 *Lecture Slides Photos, E24 · Purple striae, RLS p. 80*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Body Features - Diagram.png|420]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Body Features - Diagram.webp|420]]
 
 *Lecture Slides Photos, E24 · Cushing syndrome body features, RLS p. 81*
 
 - The figure also shows red cheeks, thin skin, bruising, distended abdomen, and poor wound healing
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Symptom Frequency - Diagram.png|600]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Symptom Frequency - Diagram.webp|600]]
 
 *Lecture Slides Photos, E24 · Approximate frequency of Cushing findings, RLS p. 81*
 

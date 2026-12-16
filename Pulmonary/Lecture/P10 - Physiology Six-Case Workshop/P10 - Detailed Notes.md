@@ -111,7 +111,7 @@ Opioid overdose requires restoration of ventilation and monitoring after naloxon
 ## Related
 
 - [[Pulmonary - Running Study Guide#P10|Running Study Guide — P10]]
-- Topic contributions: [[Physiology#P10|Physiology — P10]] · [[Diagnostics#P10|Diagnostics — P10]] · [[Clinical#P10|Clinical — P10]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P10|Physiology — P10]] · [[Pulmonary/Study Material/Topics/Diagnostics#P10|Diagnostics — P10]] · [[Pulmonary/Study Material/Topics/Clinical#P10|Clinical — P10]]
 - Concepts: [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia]] · [[Why shunt causes hypoxemia that supplemental oxygen cannot fully correct|Why shunt causes hypoxemia that supplemental oxygen cannot fully correct]] · [[How perfusion-limited and diffusion-limited gas transport differ|How perfusion-limited and diffusion-limited gas transport differ]] · [[How ventilation adapts immediately and over days to high altitude|How ventilation adapts immediately and over days to high altitude]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
@@ -120,6 +120,6 @@ Opioid overdose requires restoration of ventilation and monitoring after naloxon
 - [[Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary/Study Material/Topics/Completed/Physiology - Completed|Physiology — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary/Study Material/Topics/Completed/Clinical - Completed|Clinical — Completed]]
 - [[Pulmonary - Running Study Guide#P10 Physiology Six-Case Workshop|Running Study Guide P10]]
-- [[Physiology#P10 Physiology Six-Case Workshop|Physiology]]
-- [[Diagnostics#P10 Physiology Six-Case Workshop|Diagnostics]]
-- [[Clinical#P10 Physiology Six-Case Workshop|Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology#P10 Physiology Six-Case Workshop|Physiology]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P10 Physiology Six-Case Workshop|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Clinical#P10 Physiology Six-Case Workshop|Clinical]]

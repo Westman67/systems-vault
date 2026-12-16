@@ -39,5 +39,5 @@ Ensifentrine appears on the **dyspnea** branch; roflumilast appears on the **rec
 
 ## Related links
 - [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
-- [[Roflumilast]] · [[Tiotropium]] · [[Formoterol]] · [[Pharmacology]]
+- [[Roflumilast]] · [[Tiotropium]] · [[Formoterol]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
 

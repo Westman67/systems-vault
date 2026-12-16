@@ -38,7 +38,7 @@ and escalation beyond statins.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Secondary causes of dyslipidemia.png|900]]
+![[Secondary causes of dyslipidemia.webp|900]]
 *Course-aligned supplemental visual — Secondary causes of dyslipidemia.*
 
 
@@ -48,16 +48,16 @@ and escalation beyond statins.
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Common patterns of dyslipidemias & their causes.png|900]]
+![[Common patterns of dyslipidemias & their causes.webp|900]]
 *Supplemental Cardio Picture: Common patterns of dyslipidemias & their causes.*
 
-![[Important inherited hyperlipoproteinemias.png|900]]
+![[Important inherited hyperlipoproteinemias.webp|900]]
 *Supplemental Cardio Picture: Important inherited hyperlipoproteinemias.*
 
-![[Lipoprotein lipase.png|900]]
+![[Lipoprotein lipase.webp|900]]
 *Supplemental Cardio Picture: Lipoprotein lipase.*
 
-![[Lipoproteins.png|900]]
+![[Lipoproteins.webp|900]]
 *Supplemental Cardio Picture: Lipoproteins.*
 
 <!-- cardio-pictures-2026-08-12:end -->

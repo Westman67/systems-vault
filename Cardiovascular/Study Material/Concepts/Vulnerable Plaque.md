@@ -29,7 +29,7 @@ Features favoring rupture: a **large necrotic lipid core**, **inflammation (macr
 worsens occlusion. Rupture initiates the MI [[Myocardial Infarction Pathology|pathogenetic sequence]] and
 [[Acute Coronary Syndrome]].
 
-![[path-vulnerable-plaque.png]]
+![[path-vulnerable-plaque.webp]]
 *The vulnerable plaque — large necrotic lipid core, thin fibrous cap, inflammation.*
 
 ## In Cardiovascular Pathology (C14 — Dr. Fallon)
@@ -47,7 +47,7 @@ tissue factor → factor VII → factor X → prothrombin → thrombin → fibri
 mechanism behind sudden cardiac death from plaque rupture in an artery that was not necessarily
 severely stenotic beforehand.
 
-![[path-vulnerable-vs-stable-plaque.png]]
+![[path-vulnerable-vs-stable-plaque.webp]]
 *Vulnerable plaque (thin cap, large lipid core) vs stable plaque (thick fibrous cap).*
 
 ![[path-plaque-rupture-thrombosis-gross.jpg]]

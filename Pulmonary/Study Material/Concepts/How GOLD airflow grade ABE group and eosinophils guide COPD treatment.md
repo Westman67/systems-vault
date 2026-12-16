@@ -40,4 +40,4 @@ The RLS contains a version mismatch: one ABE figure uses ≥2 moderate or ≥1 h
 - [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34 cases]]
 - [[How asthma and COPD drug strategies differ]]
 - [[Roflumilast]] · [[Azithromycin]] · [[Dupilumab]] · [[Mepolizumab]]
-- [[Diagnostics]] · [[Clinical]] · [[Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]

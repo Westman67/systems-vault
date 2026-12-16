@@ -66,7 +66,7 @@ measure of the contractility, is going to be maintained the same."* Pure preload
 
 **First Aid:** p. 289
 
-![[PV Loop Increased Contractility .png]]
+![[PV Loop Increased Contractility .webp]]
 *Increased contractility steepens the ESPVR (↓ESV, ↑SV).*
 
 ![[PV Loop Exercise.webp]]

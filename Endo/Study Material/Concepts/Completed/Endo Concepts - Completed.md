@@ -2612,7 +2612,7 @@ flowchart LR
 
 #### Oral versus intravenous glucose
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.png|620]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.webp|620]]
 *Lecture Slides Photos, E28 · Matched plasma glucose with larger insulin and C-peptide responses after oral glucose · RLS p. 12*
 
 - Insulin peaked near 120 mU/L after oral glucose and under 30 mU/L after matched intravenous glucose

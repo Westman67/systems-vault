@@ -139,7 +139,7 @@ cssclasses:
 - Separately, kidney disease impairing PT secretion decreases clearance of the cited drugs
 - Na⁺ uptake via apical cotransport, glucose SGLT uptake, and Na⁺/H⁺-supported HCO₃⁻ conservation all depend ultimately on the Na⁺ gradient established by ATPase. (RLS pp. 29–34 · transcript part 4 pp. 5–6 · Lecture Slides pp. 20–23)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R6 - Guide photo 12.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R6 - Guide photo 12.webp|600]]
 
 *Lecture Slides Photos, R6 · Proximal SGLT and GLUT glucose transport*
 

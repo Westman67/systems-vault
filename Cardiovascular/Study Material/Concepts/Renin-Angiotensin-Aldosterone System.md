@@ -79,13 +79,13 @@ II then: **vasoconstriction → ↑TPR → ↑BP** (acute); **→ aldosterone �
 ↑water reabsorption → ↑CBV → ↑VR → ↑BP** (hours–days). Opposed by [[Pressure Natriuresis]] and
 [[Atrial Natriuretic Peptide|ANP]]; one of the C 111 mediators.
 
-![[bp-raas.png]]
+![[bp-raas.webp]]
 *The renin-angiotensin-aldosterone system — the volume/vasoconstriction axis of long-term BP control.*
 
-![[RAAS Feedback and Stim.png]]
+![[RAAS Feedback and Stim.webp]]
 *Renal stimuli for renin release, and the RAAS feedback loop.*
 
-![[RAAS.png]]
+![[RAAS.webp]]
 *The full renin-angiotensin-aldosterone cascade, end to end.*
 
 ## In Cardiovascular Pharmacology (C19)
@@ -123,9 +123,9 @@ inhibitors all cause it, as do NSAIDs and beta blockers (both reduce renin relea
 See C19-1 - RAAS Pharmacology for the full lecture detail, including the RALES/EPHESUS trial
 evidence and worked practice questions.
 
-![[c19-raas-hyperkalemia-pathway.png]]
+![[c19-raas-hyperkalemia-pathway.webp]]
 
-![[Renin-angiotensin-aldosterone system & antihypertensives.png]]
+![[Renin-angiotensin-aldosterone system & antihypertensives.webp]]
 *Where each antihypertensive class intervenes, including beta-blockers' often-overlooked effect: blocking renal sympathetic stimulation of renin release.*
 *RAAS drug sites and the collecting-duct mechanism linking pathway blockade to hyperkalemia.*
 

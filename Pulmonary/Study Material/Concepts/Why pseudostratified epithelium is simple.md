@@ -31,6 +31,6 @@ The key comparison is stratified squamous epithelium. There, only the basal laye
 3. Which stain highlights goblet-cell mucin?
 
 ## Connected notes
-- [[Physiology#P1 — Histology of the Respiratory System Review|Physiology — P1]]
+- [[Pulmonary/Study Material/Topics/Physiology#P1 — Histology of the Respiratory System Review|Physiology — P1]]
 - [[Pulmonary - Running Study Guide#P1 — Histology of the Respiratory System Review|Running Study Guide — P1]]
 - [[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/P1 - Detailed Notes|Lecture note]]

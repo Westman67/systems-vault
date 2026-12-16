@@ -35,7 +35,7 @@ cssclasses:
     - **A visible cervical lesion needs a biopsy and not just a Pap test, and the lecturer says a gross lesion should be biopsied**
     - Without a lesion she would just be due for a Pap smear
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer Speculum View - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer Speculum View - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R28 · Cervical cancer seen through a speculum, RLS p. 3*
 
@@ -74,7 +74,7 @@ cssclasses:
     - **E7 binds Rb, which releases E2F transcription factors and drives unchecked proliferation**
     - The lecturer calls these the key molecular events
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/HPV E6 E7 Oncogene Mechanism - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/HPV E6 E7 Oncogene Mechanism - Diagram.webp|460]]
 
 *Lecture Slides Photos, R28 · E6 and E7 oncogene mechanism, RLS p. 8*
 
@@ -92,7 +92,7 @@ cssclasses:
     - **Two doses are given if started before age 15, and 3 doses if started at 15 or older or if immunocompromised**
     - The younger age also allows the simpler two-dose schedule and is often before sexual activity
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/HPV Vaccine Dosage Schedule Table - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/HPV Vaccine Dosage Schedule Table - Diagram.webp|460]]
 
 *Lecture Slides Photos, R28 · Nine-valent HPV vaccine dosage schedule, RLS p. 7*
 
@@ -108,7 +108,7 @@ cssclasses:
     - CIN 2 and 3 are grouped as HSIL because they are less likely to regress and carry more malignant potential
     - Treatment is generally recommended, but a very young patient or one who strongly desires fertility may be managed conservatively with surveillance because excision has reproductive implications
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Dysplasia Progression - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Dysplasia Progression - Diagram.webp|560]]
 
 *Lecture Slides Photos, R28 · Normal, LSIL, HSIL, and cervical cancer, RLS p. 9*
 
@@ -118,7 +118,7 @@ cssclasses:
     - Acetic acid is the office standard and Lugol is used more in the operating room
     - HSIL on biopsy may need LEEP or cold-knife cone, which removes the abnormal tissue, clears the virus (the slide notes excision does not necessarily eliminate HPV), and rules out occult cancer
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Colposcopy Lugol and Acetic Acid - Clinical Photo.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Colposcopy Lugol and Acetic Acid - Clinical Photo.webp|460]]
 
 *Lecture Slides Photos, R28 · Lugol and acetic acid colposcopy findings, RLS p. 10*
 
@@ -134,14 +134,14 @@ cssclasses:
 - **The lecturer says students do not need the staging details, only that stage I is confined to the cervix, II extends beyond the cervix to the upper vagina or parametria (tissue around the cervix) but not the sidewall, III involves the lower third of the vagina, the pelvic sidewall, or lymph nodes, and IV involves the bladder, rectum, or distant metastasis**
     - The slide shows an older FIGO schema, and FIGO 2018 adds stage IIIC for nodal disease
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer FIGO Staging - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer FIGO Staging - Diagram.webp|560]]
 
 *Lecture Slides Photos, R28 · Older FIGO cervical cancer staging with survival, RLS p. 11*
 
 - **Squamous cell carcinoma is the most common cervical cancer at about 70–80% (HPV 16), adenocarcinoma is about 20–25% with HPV 18 relatively more common and harder to detect on cytology, and adenosquamous, neuroendocrine (small cell is aggressive), and gastric-type are rare**
     - Adenocarcinoma arises from the endocervical glandular epithelium, so it is harder to find on cytology than squamous lesions near the transformation zone
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer Histology - Histology.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer Histology - Histology.webp|420]]
 
 *Lecture Slides Photos, R28 · Cervical squamous cell carcinoma, RLS p. 12*
 
@@ -150,7 +150,7 @@ cssclasses:
     - **Her PET lights up pelvic lymph nodes, so she is IIIC1r (FIGO 2018, pelvic node metastasis on imaging, where r is radiologic and p is pathologic confirmation), and para-aortic nodes would be IIIC2**
     - Regional nodal metastasis can set the final stage regardless of the primary tumor's local extent
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer PET CT - CT.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer PET CT - CT.webp|420]]
 
 *Lecture Slides Photos, R28 · PET showing the primary cervical cancer and a metastatic pelvic node, RLS p. 13*
 
@@ -159,7 +159,7 @@ cssclasses:
     - A large tumor risks positive margins and needs postoperative radiation, so surgery plus chemoradiation adds toxicity without better outcomes
     - Brachytherapy is intracavitary (tandem and ovoids)
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer Brachytherapy Applicator - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Cervical Cancer Brachytherapy Applicator - Diagram.webp|420]]
 
 *Lecture Slides Photos, R28 · Intracavitary brachytherapy with tandem and applicator, RLS p. 14*
 
@@ -174,7 +174,7 @@ cssclasses:
     - Her persistent irritation despite treatment shows why a new lesion needs a biopsy and not more empiric treatment
     - No palpable nodes does not exclude microscopic nodal metastasis, and 7 mm depth makes nodal evaluation necessary despite the small size
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Squamous Cell Carcinoma Lesion - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Squamous Cell Carcinoma Lesion - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R28 · Miranda's raised vulvar lesion, RLS p. 16*
 
@@ -184,7 +184,7 @@ cssclasses:
     - Small lesions may be asymptomatic and hard for older patients to see, so routine GYN exams matter
     - **Biopsy any persistent vulvar lesion, or one that does not respond to treatment**
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Squamous Cell Carcinoma Ulcerated Lesion - Clinical Photo.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Squamous Cell Carcinoma Ulcerated Lesion - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, R28 · Ulcerated vulvar squamous cell carcinoma, RLS p. 17, slide credits Berek and Hacker 2021*
 
@@ -192,7 +192,7 @@ cssclasses:
     - **Vulvar cancer drains first to the superficial inguinal nodes and then the deep femoral nodes, and midline lesions can drain bilaterally**
     - Unlike cervical, endometrial, and ovarian cancer, whose first nodes are pelvic, pelvic node spread in vulvar cancer is already distant stage IV
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Lymphatic Drainage - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Lymphatic Drainage - Diagram.webp|420]]
 
 *Lecture Slides Photos, R28 · Vulvar lymphatic drainage to inguinal, deep inguinal, and pelvic nodes, RLS p. 18*
 
@@ -202,7 +202,7 @@ cssclasses:
     - Untreated inflammation can progress to dysplasia and cancer, so treating with topical steroids matters although it does not remove all cancer risk
     - **HPV-independent cancers are more aggressive and have a worse prognosis**
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.webp|620]]
 
 *Lecture Slides Photos, R28 · HPV-associated and HPV-independent vulvar progression, RLS p. 19*
 
@@ -219,11 +219,11 @@ cssclasses:
     - Excision need not be deep because most cases are not invasive, topical imiquimod is an alternative but not first line, positive margins are common, and recurrence reaches about 60%
     - Perianal Paget disease means look for anorectal cancer, and mammary Paget disease usually has underlying breast carcinoma (over 90%)
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Paget Disease - Clinical Photo.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Paget Disease - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, R28 · Vulvar Paget disease, RLS p. 21*
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Paget Disease - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Paget Disease - Histology.webp|460]]
 
 *Lecture Slides Photos, R28 · Vulvar Paget disease histology, RLS p. 21*
 
@@ -237,7 +237,7 @@ cssclasses:
     - She has a pelvic ultrasound given the concern for GTD
     - **GTN can follow an apparently normal term delivery and not only a molar pregnancy**
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Chest Radiograph Pulmonary Findings - Radiograph.png|380]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Chest Radiograph Pulmonary Findings - Radiograph.webp|380]]
 
 *Lecture Slides Photos, R28 · Chest radiograph with an arrowed lung lesion, RLS p. 24*
 
@@ -246,7 +246,7 @@ cssclasses:
     - GTN is rare and should be considered when β-hCG stays unexpectedly high after a recent pregnancy, especially with metastatic lesions
     - The ultrasound shows a heterogeneous uterus with numerous small cystic spaces, which alone does not establish the subtype
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Uterine Ultrasound Case - Echo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Uterine Ultrasound Case - Echo.webp|420]]
 
 *Lecture Slides Photos, R28 · Mary's uterine ultrasound, RLS p. 25*
 
@@ -256,7 +256,7 @@ cssclasses:
     - PSTT and ETT arise from intermediate trophoblast, are very aggressive, do not necessarily follow molar pregnancy, and carry a worse prognosis
     - Once malignant GTN is identified, the presence and distribution of metastases guide treatment
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/GTD Classification - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/GTD Classification - Diagram.webp|460]]
 
 *Lecture Slides Photos, R28 · GTD classification into malignant GTN and benign GTD, RLS p. 26*
 
@@ -267,7 +267,7 @@ cssclasses:
 - Villous trophoblast has an inner cytotrophoblast and an outer syncytiotrophoblast that secretes hCG, and intermediate trophoblast is found at the implantation site and chorion
     - Moles and the other forms of GTN arise from the different layers
 
-![[Repro/Other/Media/Lecture Slides Photos/R28/Chorionic Villi Cross-Section - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R28/Chorionic Villi Cross-Section - Diagram.webp|420]]
 
 *Lecture Slides Photos, R28 · Chorionic villi with cytotrophoblast and syncytiotrophoblast, RLS p. 27*
 

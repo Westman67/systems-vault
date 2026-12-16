@@ -62,7 +62,7 @@ can occur anywhere in the heart; finding one is diagnostic (pathognomonic) for a
 vegetations** along the line of valve closure — the infection itself is already gone by this point, so
 no organisms are present.
 
-![[path-c28-rf-jones-criteria.png]]
+![[path-c28-rf-jones-criteria.webp]]
 *Jones criteria for the clinical diagnosis of acute rheumatic fever.*
 
 ### Chronic rheumatic heart disease (mitral stenosis, and sometimes regurgitation)
@@ -114,7 +114,7 @@ mitral stenosis without a significant regurgitant component.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Rheumatic fever.png|900]]
+![[Rheumatic fever.webp|900]]
 *Rheumatic-fever immune mechanism, Jones criteria, and cardiac sequelae.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -123,13 +123,13 @@ mitral stenosis without a significant regurgitant component.
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Acute rheumatic fever.png|900]]
+![[Acute rheumatic fever.webp|900]]
 *Supplemental Cardio Picture: Acute rheumatic fever.*
 
-![[Acute rheumatic heart disease.png|900]]
+![[Acute rheumatic heart disease.webp|900]]
 *Supplemental Cardio Picture: Acute rheumatic heart disease.*
 
-![[Pathophysiology of acute rheumatic fever.png|900]]
+![[Pathophysiology of acute rheumatic fever.webp|900]]
 *Supplemental Cardio Picture: Pathophysiology of acute rheumatic fever.*
 
 <!-- cardio-pictures-2026-08-12:end -->

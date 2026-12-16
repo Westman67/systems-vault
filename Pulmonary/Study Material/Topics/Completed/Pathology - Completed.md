@@ -9,10 +9,10 @@ source: Pulmonary/Study Material/Topics/Pathology.md
 
 # Pulmonary Pathology — Completed
 
-Disease- and lesion-organized review from the running [[Pathology|Pathology Topic]].
+Disease- and lesion-organized review from the running [[Pulmonary/Study Material/Topics/Pathology|Pathology Topic]].
 
 > [!important] Lecturer guidance remains separate
-> Use [[Pathology#Emphasized Exam Content|Emphasized Exam Content]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Study Material/Topics/Pathology#Emphasized Exam Content|Emphasized Exam Content]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Compartment-first pathology
 
@@ -69,7 +69,7 @@ OSA is an anatomic collapsibility problem promoted by parapharyngeal fat, poster
 
 Organizing pneumonia preserves architecture and contains Masson bodies; HP is exposure-linked and bronchiolocentric; asbestosis is basal/subpleural fibrosis with asbestos bodies; silicosis is upper-lobe nodular fibrosis with TB risk; sarcoidosis produces well-formed non-necrotizing lymphangitic granulomas; UIP/IPF combines temporal/spatial heterogeneity, fibroblastic foci, and honeycombing. [[How exposure and pathology separate major interstitial lung diseases|Compare the ILDs on shared axes]].
 
-![[12 - Restrictive Lung Disease Localization Flow.png]]
+![[12 - Restrictive Lung Disease Localization Flow.webp]]
 
 ## Vascular injury, diffuse alveolar damage, and pulmonary-renal disease
 
@@ -81,7 +81,7 @@ Bronchopneumonia is patchy, bronchiolocentric, and suppurative; lobar pneumonia 
 
 Lung tumors are classified by morphology plus IHC: [[How smoking status location and IHC markers distinguish the major lung cancer histologies|adenocarcinoma, squamous, small cell, carcinoid, and mesothelioma]]. TTF-1 alone does not separate adenocarcinoma from small cell. [[How chest radiographic patterns separate pulmonary infection from malignancy|Imaging pattern must be reconciled with tempo and obstruction]].
 
-![[05 - Lung Cancer Histology Classification Flow.png]]
+![[05 - Lung Cancer Histology Classification Flow.webp]]
 
 ## Developmental, upper-airway, and CF pathology
 

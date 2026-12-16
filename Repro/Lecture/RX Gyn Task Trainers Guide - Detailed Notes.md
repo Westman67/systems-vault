@@ -73,7 +73,7 @@ cssclasses:
 - **Tell the patient what you are going to do before doing it**
     - You do not need to wait for a response, so this does not lengthen the exam
 
-![[Repro/Other/Media/Lecture Pearls/RX/Patient control - Lecture Pearl.png|620]]
+![[Repro/Other/Media/Lecture Pearls/RX/Patient control - Lecture Pearl.webp|620]]
 
 *Lecture-derived clinical pearl, RX · Patient control · Einstein guide pp. 1–2; NYMC guide p. 4*
 
@@ -332,7 +332,7 @@ flowchart TD
     - If it does not, the cervix is probably just above or just below the anterior blade, so pull back slightly, readjust, and reopen
     - Evaluate the cervix for size, color, and the configuration of the os, and note any bleeding, discharge, erosion, masses, or tumors
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Speculum Types Graves Duckbill - Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Speculum Types Graves Duckbill - Photo.webp|420]]
 
 *Lecture Slides Photos, RX · A Graves or duckbill speculum, Stanford Medicine 25 pelvic exam page capture*
 
@@ -350,7 +350,7 @@ flowchart TD
     - Slide the speculum over the finger at a slight angle, remove the finger, and keep pressure posterior so you pass under the cervix and not over it
     - The posterior vaginal wall is less sensitive than the anterior wall
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Pederson vs Graves Speculum Sizes - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Pederson vs Graves Speculum Sizes - Diagram.webp|560]]
 
 *Lecture Slides Photos, RX · Pederson versus Graves speculum, Stanford Medicine 25 pelvic exam page capture*
 
@@ -396,7 +396,7 @@ flowchart TD
 
 - Uterine position matters because an axial or retroflexed uterus may not be palpable
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Position of Uterus - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Position of Uterus - Diagram.webp|420]]
 
 *Lecture Slides Photos, RX · Positions of the uterus from retroverted to anteverted, Stanford Medicine 25 pelvic exam page capture*
 
@@ -468,15 +468,15 @@ flowchart TD
     - A first exam or an elderly patient may need more discussion and education beforehand
     - A patient with a history of trauma needs to know she has control and can stop the exam at any time
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Lichen Sclerosis - Clinical Photo.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Lichen Sclerosis - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, RX · Lichen sclerosis, Stanford Medicine 25 pelvic exam page capture*
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Yeast Vulvovaginitis - Clinical Photo.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Yeast Vulvovaginitis - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, RX · Yeast vulvovaginitis, Stanford Medicine 25 pelvic exam page capture*
 
-![[Repro/Other/Media/Lecture Slides Photos/RX/Trichomonas Strawberry Cervix - Clinical Photo.png|300]]
+![[Repro/Other/Media/Lecture Slides Photos/RX/Trichomonas Strawberry Cervix - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, RX · Trichomonas infection with a strawberry cervix, Stanford Medicine 25 pelvic exam page capture*
 

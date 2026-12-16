@@ -40,15 +40,15 @@ This note preserves the supplied lecture's teaching. It has not been checked aga
 
 **3rd Party visuals**
 
-![[Repro/Other/Media/3rd Party/R4/Treatment of menopause - Algorithm.png|420]]
+![[Repro/Other/Media/3rd Party/R4/Treatment of menopause - Algorithm.webp|420]]
 
 *3rd Party, R4 · Algorithm · Treatment of menopause*
 
-![[Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.webp|560]]
 
 *3rd Party, R4 · Pearl · Estrogen and thrombosis risk*
 
-![[Repro/Other/Media/3rd Party/R4/Estrogen and colon cancer risk - Pearl.png|560]]
+![[Repro/Other/Media/3rd Party/R4/Estrogen and colon cancer risk - Pearl.webp|560]]
 
 *3rd Party, R4 · Pearl · Estrogen and colon cancer risk*
 

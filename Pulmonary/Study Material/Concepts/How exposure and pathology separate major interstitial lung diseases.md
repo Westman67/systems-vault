@@ -37,4 +37,4 @@ HP and sarcoidosis are granulomatous, but HP granulomas are vague and airway-cen
 ## Related
 - [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes|P24]]
 - [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25]]
-- [[Pathology|Pathology]] · [[Diagnostics|Diagnostics]] · [[Clinical|Clinical]]
+- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]

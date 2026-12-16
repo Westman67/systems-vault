@@ -4,28 +4,29 @@ type: system-hub
 system: Endo
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Endo
 
 > [!info] Module setup
-> The Endocrine module is the third module of the Renal-Reproduction-Endocrine course, Academic Year 2026–27, and runs Nov 15 to Dec 17, 2026. It covers the hypothalamic-pituitary axis, thyroid and parathyroid, calcium and vitamin D, energy balance and obesity, adrenal, and the endocrine pancreas and diabetes. The hypothalamic-pituitary-ovarian axis was taught in Repro. Lectures **E0–E25**, **E27–E32**, and **E35** and all 12 Scholar Rx Bricks (**EX.1–EX.12**) are processed with integrated slide/Brick figures, concepts, condition comparators, and a validated Comprehensive Study Guide that covers all of them.
+> The Endocrine module is the third module of the Renal-Reproduction-Endocrine course, Academic Year 2026–27, and runs Nov 15 to Dec 17, 2026. It covers the hypothalamic-pituitary axis, thyroid and parathyroid, calcium and vitamin D, energy balance and obesity, adrenal, and the endocrine pancreas and diabetes. The hypothalamic-pituitary-ovarian axis was taught in Repro. All **47 processed units** — lectures **E0–E25**, **E27–E32**, **E34–E36** (no E26 or E33 assigned) and all 12 Scholar Rx Bricks (**EX.1–EX.12**) — are source-verified and integrated into the Comprehensive Study Guide, Completed layers, and comparators.
 
-## Start here
+## Start here (Final Exam — Thu Dec 17, 70%)
 
-- **Active exam prep:** [[Endo/Study Material/Study Guide/Quiz 2 Study Map|Quiz 2 Study Map]] (Mon Dec 7, 25%) · [[Endo/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]]
-- **Fast daily review:** [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Condition Comparators|Condition Comparators]]
-- **Integration pathways:**
+- **High-yield final review:** [[Endo/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content|Emphasized Exam Content]] · [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators:** [[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Endo/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]]
+- **Completed topic & concept roll-ups:** [[Endo/Study Material/Topics/Completed/Physiology - Completed|Physiology]] · [[Endo/Study Material/Topics/Completed/Pathology - Completed|Pathology]] · [[Endo/Study Material/Topics/Completed/Pharmacology - Completed|Pharmacology]] · [[Endo/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics]] · [[Endo/Study Material/Topics/Completed/Clinical - Completed|Clinical]] · [[Endo/Study Material/Concepts/Completed/Endo Concepts - Completed|Completed Concepts]] · [[Endo/Study Material/Drugs/Completed/Endo Drugs - Completed|Completed Drugs]]
+- **Integration pathways (Week 3):**
   - [[Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup|Hypercalcemia and Calcium-Phosphate Workup]]
   - [[Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection|Thyroid Function Tests, Uptake, and Treatment Selection]]
   - [[Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy|Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy]]
+  - *Note:* Week 4 Adrenal & Diabetes synthesis is covered in [[Endo/Study Material/Conditions/Comparator/Adrenal Disorders|Adrenal Disorders]], [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Diabetes Mellitus]], and Sections 14–22 of the Comprehensive Study Guide. For Pituitary/Thyroid/Bone/Adrenal pharmacology, use [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] (only 19 individual drugs sit in `Drugs/`).
 
-> [!note]- Deep reference & archive layers (search when needed)
-> - [[Endo/Lecture/Lecture Index|Lecture Index]]
-> - [[Endo/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-> - [[Endo/Study Material/Topics/Endo Topics Index|Topics Index]]
-> - [[Endo/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
+> [!note]- Reference, earlier quiz maps & archive layers
+> - [[Endo/Lecture/Lecture Index|Lecture Index]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Study Material/Topics/Endo Topics Index|Topics Index]]
+> - [[Endo/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]] · [[Endo/Study Material/Study Guide/Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
+> - [[Endo/Study Material/Integration/Completed/Endo Integration - Completed|Completed Integration]]
 > - [[Endo/Study Material/Conditions/Conditions Index|Conditions Index]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
 > - [[Endo/Study Material/Organisms/Organisms Mentioned|Organism Review]]
 > - `Endo/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
@@ -58,16 +59,15 @@ cssclasses:
 - [[Endo/Lecture/E23 Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes|E23 Mineral Metabolism Disorders - Clinical Case Study]]
 - [[Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes|E24 Physiology of the Adrenal Glands]]
 - [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 Adrenal Pathology]]
-
 - [[Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes|E27 Corticosteroids Medical Treatment of Hypercortisolism]]
-
 - [[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 Physiology of the Endocrine Pancreas]]
 - [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29 Medical Treatment of Diabetes]]
-
 - [[Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes|E30 Adrenal Disorders Blank Case Studies]]
 - [[Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 Diabetes from a Clinician's Perspective]]
 - [[Endo/Lecture/E32 Interactive Case-Based Diabetes Review - Detailed Notes|E32 Interactive Case-Based Diabetes Review]]
+- [[Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 Endocrine Mystery Illness Exercise]]
 - [[Endo/Lecture/E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 General Management of Diabetes and Diabetic Ketoacidosis]]
+- [[Endo/Lecture/E36 Quiz 2 - Detailed Notes|E36 Quiz 2 Review]] · 27 supplied questions, keyed explanations and two recap slides
 
 > [!note]- EX RXBricks (scoped strictly to practice questions per [[Endo/Lecture/E0 Scholar Rx Bricks Scope|E0]])
 > - [[EX.1 Development of the Endocrine System - Detailed Notes|EX.1 Development of the Endocrine System]]
@@ -81,9 +81,7 @@ cssclasses:
 > - [[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors]]
 > - [[EX.10 Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results - Detailed Notes|EX.10 Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results]]
 > - [[EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications]]
-> - [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite]]
-
-- [[Endo/Lecture/E36 Quiz 2 - Detailed Notes|E36 Quiz 2 review]] · 27 supplied questions, keyed explanations and two recap slides
+> - [[Endo/Lecture/EX RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite]]
 
 ## Assessments
 
@@ -115,22 +113,22 @@ Small-group sessions fall in weeks 3 and 4 and are listed here because they are 
 
 | Role | Location | Status |
 |---|---|---|
-| **Processed lecture & Brick sources** | `/Users/chriselwell/Desktop/Endo/Lectures/` | Holds processed E0–E24 lecture sources (E25 sources remain in `/Users/chriselwell/Desktop/Desktop Download/`) and EX.1–EX.12 Scholar Rx Brick PDFs (read-only external sources) |
+| **Processed lecture & Brick sources** | `/Users/chriselwell/Desktop/Endo/Lectures/` | Holds processed E0–E36 lecture sources and EX.1–EX.12 Scholar Rx Brick PDFs (read-only external sources) |
 | **NotebookLM bundles** | `/Users/chriselwell/Desktop/Endo/EE/` | `EE` combined copies made for NotebookLM; derivatives, not recorded as manifest sources |
-| **Pictures** | `/Users/chriselwell/Desktop/Endo Pictures/` | Slide exports and curated lecture libraries for E1–E25 plus RXBricks crops |
-| **Picture Quiz material** | `/Users/chriselwell/Desktop/Picture Quiz/Endocrine/` | Manual captures supplied for E1–E22, E24, and E25; E23 and Bricks pending |
+| **Pictures** | `/Users/chriselwell/Desktop/Endo Pictures/` | Slide exports and curated lecture libraries for E1–E35 plus RXBricks crops |
+| **Picture Quiz material** | `/Users/chriselwell/Desktop/Picture Quiz/Endocrine/` | Manual captures supplied for 29 lectures; 17 guide-only/case/Brick units pending or N/A |
 
 Course sources stay outside the vault and read-only. Picture Quiz captures are manual, so each lecture manifest starts at `awaiting_user_images`. Slide study-visual exports go to `/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/<lecture-id>`.
 
-## Remaining integration candidates (for Week 4 / Final)
+## Week 4 integration coverage note
 
-The Week 3 candidates (Hypercalcemia workup, TFT/Uptake/Treatment, and Energy Homeostasis/Anti-Obesity) are now built in `Endo/Study Material/Integration/`. Build the remaining candidates once Week 4 Adrenal & Diabetes lectures arrive:
+The Week 3 candidates (Hypercalcemia workup, TFT/Uptake/Treatment, and Energy Homeostasis/Anti-Obesity) are built as standalone notes in `Endo/Study Material/Integration/`. The Week 4 integration topics below are covered across the Condition Comparators and Comprehensive Study Guide rather than standalone Integration notes:
 
-- Cushing syndrome, ACTH-dependent versus ACTH-independent, and the testing sequence (currently supported by EX.8)
-- Adrenal insufficiency, primary versus secondary (currently supported by EX.8 and EX.10)
-- DKA versus hyperosmolar hyperglycemic state (currently supported by EX.11 and the Diabetes Mellitus condition comparator)
-- SIADH versus diabetes insipidus and the water-balance workup (supported by EX.5, E7, and Renal ADH lectures)
-- MEN syndromes across parathyroid, pituitary, pancreas, and adrenal lectures (supported by E17 and EX.9)
+- Cushing syndrome, ACTH-dependent vs ACTH-independent, and testing sequence → [[Endo/Study Material/Conditions/Comparator/Adrenal Disorders|Adrenal Disorders]]
+- Adrenal insufficiency, primary vs secondary → [[Endo/Study Material/Conditions/Comparator/Adrenal Disorders|Adrenal Disorders]]
+- DKA vs hyperosmolar hyperglycemic state → [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Diabetes Mellitus]]
+- SIADH vs diabetes insipidus and water-balance workup → [[Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders|Pituitary and Water Balance Disorders]] & [[Renal/Renal Hub|Renal]]
+- MEN syndromes across parathyroid, pituitary, pancreas, and adrenal → [[Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors]]
 
 ## Cross-system integration priorities
 

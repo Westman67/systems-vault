@@ -25,15 +25,15 @@ vasodilation/natriuresis with RAAS blockade.
 The combination is marketed as **Entresto** and defines the ARNI class. The PARADIGM comparison in
 the lecture shows fewer cardiovascular deaths or HF hospitalizations than with enalapril.
 
-![[c22-sacubitril-arni.png]]
+![[c22-sacubitril-arni.webp]]
 *Sacubitril/valsartan: neprilysin inhibition plus angiotensin-receptor blockade.*
 
 **First Aid:** p. 324
 
-![[Mechanism of action of sacubitril-valsartan.png]]
+![[Mechanism of action of sacubitril-valsartan.webp]]
 *The two arms — sacubitril blocks neprilysin (more active ANP/BNP), valsartan blocks the AT1 receptor; the same neprilysin blockade also spares bradykinin, explaining the cough/angioedema risk.*
 
-![[Neprilysin inhibition and heart failure.png]]
+![[Neprilysin inhibition and heart failure.webp]]
 *Why the combination matters — sacubitril/valsartan boosts the natriuretic (vasodilating) side while suppressing the renin-angiotensin (vasoconstricting) side simultaneously.*
 
 ## Cardio Pictures visual atlas
@@ -41,10 +41,10 @@ the lecture shows fewer cardiovascular deaths or HF hospitalizations than with e
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Neprilysin Inhibitors.png|900]]
+![[Neprilysin Inhibitors.webp|900]]
 *Neprilysin inhibition shifts the natriuretic-peptide/RAAS balance toward vasodilation and natriuresis.*
 
-![[Sacubitril.png|900]]
+![[Sacubitril.webp|900]]
 *Sacubitril/valsartan mechanism map and clinical/adverse-effect summary.*
 
 ## Retrieval prompts

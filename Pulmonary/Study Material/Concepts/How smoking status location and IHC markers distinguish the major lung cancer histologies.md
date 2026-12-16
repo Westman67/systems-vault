@@ -39,7 +39,7 @@ flowchart TD
     H -- No --> L[Reassess morphology and broaden the diagnostic panel]
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Lung Cancer Histology Classification Flow.png|Lung-cancer histology classification flow]]*
+*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Lung Cancer Histology Classification Flow.webp|Lung-cancer histology classification flow]]*
 
 | Tumor | Smoking | Location | IHC marker | Pearl |
 |---|---|---|---|---|
@@ -58,4 +58,4 @@ TTF-1 alone does not separate adenocarcinoma from small cell carcinoma, since bo
 
 ## Related
 - [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]]
-- [[Pathology|Pathology]] · [[Diagnostics|Diagnostics]]
+- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]]

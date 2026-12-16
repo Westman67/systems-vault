@@ -66,7 +66,7 @@ cssclasses:
     - The Ratliff preparation contrasts normonatremic diarrheal loss with hypernatremic sweat loss
     - **Hypotonic drinking alone gives little immediate ECF restoration**
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.png|660]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.webp|660]]
 
 *Lecture Slides Photos, R2 · Compartment shifts after adding fluids of different tonicities*
 
@@ -131,7 +131,7 @@ flowchart LR
 - **Low urine Na⁺** can reflect renal retention in GI salt loss or heart failure, but total-body sodium differs
     - Interpret urine Na⁺ cautiously with diuretics and renal dysfunction
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R24 - Guide photo 43.png|680]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R24 - Guide photo 43.webp|680]]
 
 *Lecture Slides Photos, R24 · Pseudohyponatremia diagram with elevated plasma solids*
 
@@ -171,7 +171,7 @@ flowchart LR
 - These are mechanism comparisons, not patient-specific diagnoses
 - Mr. Krank's oliguria and reduced arterial filling remain a case prompt, and the lecturer defers his complete hormone response to the ADH and aldosterone lecture
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 16.png|400]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 16.webp|400]]
 
 *Lecture Slides Photos, R7 · Principal-cell K⁺ secretion and intercalated-cell H⁺ secretion*
 
@@ -265,7 +265,7 @@ flowchart LR
     - Hyperemesis alkalosis
     - Pulmonary-embolism respiratory alkalosis and COPD or pneumonia respiratory acidosis
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 51.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 51.webp|380]]
 
 *Lecture Slides Photos, R30 · Course categories of renal tubular acidosis*
 
@@ -344,7 +344,7 @@ flowchart LR
 - **Bevacizumab TMA and antibiotic AIN** illustrate treatment-related renal toxicity
     - Decisions to stop or substitute the drug or suppress inflammation are case-dependent
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 33.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 30.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 33.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 30.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R21 · Double-contour glomerular histology in the labeled case* | *Lecture Slides Photos, R18 · Crescentic glomerulonephritis histology* |
 
@@ -408,11 +408,11 @@ flowchart LR
 - An **infrasacral sacral or root lesion** removes sensation and the micturition arc, causing flaccid retention and overflow
 - In the self-study, stress follows outlet-support failure with exertional leakage, urge follows detrusor overactivity, and overflow follows retention with high residual volume
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.webp|380]]
 
 *Lecture Slides Photos, R11 · Pontine storage and voiding control centers*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.png|520]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.webp|520]]
 
 *Lecture Slides Photos, R11 · Cystometrogram showing filling pressure and micturition contractions*
 
@@ -425,7 +425,7 @@ flowchart LR
 - BPH transition-zone enlargement can obstruct the outlet, and advanced cervical cancer can obstruct the ureters
 - Renal mass and upper-tract imaging inform observation, embolization or cryoablation, nephron-sparing surgery, and urothelial workup
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 36.png\|230]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 35.png\|150]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 37.png\|220]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 36.webp\|230]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 35.webp\|150]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 37.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides Photos, R22 · Horseshoe kidney on coronal imaging* | *Lecture Slides Photos, R22 · CT image of enlarged bilateral cystic kidneys* | *Lecture Slides Photos, R25 · Bilateral collecting-system dilation labeled hydronephrosis* |
 
@@ -443,7 +443,7 @@ flowchart LR
 - **Metastatic favorable, intermediate, or poor risk** changes the value of surgery versus immunotherapy or VEGF-directed systemic care
 - The 5-cm localized case illustrates shared decision-making rather than a single required operation
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R28 - Guide photo 38.png|620]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R28 - Guide photo 38.webp|620]]
 
 *Lecture Slides Photos, R28 · Renal mass with labeled renal-vein and IVC involvement*
 
@@ -464,7 +464,7 @@ flowchart LR
 - Match citrate, pH, inherited cystine, and infected struvite patterns to the actual stone
 - **Staghorn struvite stones with *Proteus* risk sepsis and XGP** and require removal in the R29 lecture
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R29 - Guide photo 40.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R29 - Guide photo 40.webp|600]]
 
 *Lecture Slides Photos, R29 · Staghorn calculus slide with CT examples*
 
@@ -528,7 +528,7 @@ flowchart LR
 - **Urinary retention plus hydronephrosis after surgery implicates both oxycodone and oxybutynin**
 - Clinical AI output needs full context, independent reasoning, privacy protection, and verification
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 32.png|440]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 32.webp|440]]
 
 *Lecture Slides Photos, R20 · Neutrophil-rich tubular cast in acute pyelonephritis*
 

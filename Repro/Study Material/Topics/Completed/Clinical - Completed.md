@@ -144,11 +144,11 @@ cssclasses:
 - The exact duration of the progestin challenge need not be memorized, because 5, 10, or 12 days all work. [R19 Lecture Slides p. 26, Transcript p. 9] <!-- emphasis-id:R19-EMPH-15 -->
 <!-- exam-guidance:R19:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.png|620]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.webp|620]]
 
 *Lecture Slides Photos, R19 · Full primary amenorrhea algorithm, RLS p. 171*
 
-![[Repro/Other/Media/Lecture Slides Photos/R14.2/SMR Female Breast and Pubic Hair Stages - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R14.2/SMR Female Breast and Pubic Hair Stages - Diagram.webp|420]]
 
 *Lecture Slides Photos, R14.2 · Female breast and pubic hair stages, RLS p. 10*
 
@@ -181,7 +181,7 @@ cssclasses:
 - The details of carcinoid syndrome are left to another module. [R30 Transcript p. 4, RLS pp. 21–24] <!-- emphasis-id:R30-EMPH-13 -->
 <!-- exam-guidance:R30:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.webp|460]]
 
 *Lecture Slides Photos, R30 · FSH and estradiol around the final menstrual period, RLS p. 36*
 
@@ -237,7 +237,7 @@ cssclasses:
 - A visible cervical lesion needs a biopsy and not just a Pap test. [R28 Transcript p. 1, RLS p. 3] <!-- emphasis-id:R28-EMPH-01 -->
 <!-- exam-guidance:R28:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.webp|560]]
 
 *Lecture Slides Photos, R12 · Spectrum of CIN from normal epithelium to CIN III, RLS p. 26*
 
@@ -265,7 +265,7 @@ cssclasses:
 - The details of postoperative pathologic risk stratification and adjuvant therapy selection for endometrial cancer are not needed. [R27 Transcript p. 13, RLS p. 46] <!-- emphasis-id:R27-EMPH-11 -->
 <!-- exam-guidance:R27:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.png|460]]
+![[Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.webp|460]]
 
 *Lecture Slides Photos, R27 · Panels A to D from proliferative endometrium to EIN, RLS p. 41, slide credits Palmer 2011*
 
@@ -318,7 +318,7 @@ cssclasses:
 - Eclampsia is a seizure in preeclampsia and magnesium comes first, with calcium gluconate for toxicity that shows as lost reflexes or respiratory depression
 - Without severe features care is outpatient monitoring with delivery at **37 weeks**
 
-![[Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.webp|560]]
 
 *Lecture Slides Photos, R21 · Vessel remodeling, VEGF, PlGF, and sFlt1 in normal pregnancy and preeclampsia, RLS p. 29*
 
@@ -355,7 +355,7 @@ cssclasses:
 - APGAR scores appear on Step 1. [R14.1 Transcript p. 13] <!-- emphasis-id:R14.1-EMPH-03 -->
 <!-- exam-guidance:R14.1:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R14.1/Labor Curve Phases and Stages - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R14.1/Labor Curve Phases and Stages - Diagram.webp|560]]
 
 *Lecture Slides Photos, R14.1 · Labor curve with latent and active phases and the three stages, RLS p. 29*
 
@@ -378,7 +378,7 @@ cssclasses:
 - Ketogenic, very low carbohydrate, and paleo diets in pregnancy can be dangerous, and counseling that carbohydrate is the primary energy source is very important. [R33 Transcript p. 3, RLS p. 13] <!-- emphasis-id:R33-EMPH-02 -->
 <!-- exam-guidance:R33:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R33/Neural Tube Defects Before and After Folic Acid Fortification - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R33/Neural Tube Defects Before and After Folic Acid Fortification - Diagram.webp|560]]
 
 *Lecture Slides Photos, R33 · Neural tube defect prevalence before and after folic acid fortification in five countries, RLS p. 7*
 
@@ -424,7 +424,7 @@ cssclasses:
 - The BRCA genetic testing referral criteria do not need to be memorized. [R26 Transcript p. 4, Lecture Slides p. 9] <!-- emphasis-id:R26-EMPH-06 -->
 <!-- exam-guidance:R26:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · BI-RADS categories, RLS p. 11*
 
@@ -459,7 +459,7 @@ cssclasses:
 - Testicular torsion is an emergency that must be diagnosed and treated as soon as possible. [R22 Transcript pp. 12–13, RLS p. 58] <!-- emphasis-id:R22-EMPH-05 -->
 <!-- exam-guidance:R22:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R22/Gleason Grade Score Group - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R22/Gleason Grade Score Group - Diagram.webp|560]]
 
 *Lecture Slides Photos, R22 · Gleason grade, score, and grade group, RLS p. 41*
 
@@ -501,7 +501,7 @@ cssclasses:
 - The microscopic hematuria risk stratification table does not need to be memorized. [R23 Transcript p. 10, RLS pp. 39–40] <!-- emphasis-id:R23-EMPH-05 -->
 <!-- exam-guidance:R23:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.webp|560]]
 
 *Lecture Slides Photos, R23 · Nerve pathways in bladder control and the mode of action of OAB drugs, RLS p. 25*
 

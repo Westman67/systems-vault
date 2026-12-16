@@ -47,7 +47,7 @@ related). Velocity, diameter and density all raise it.
 
 **First Aid:** no direct Cardiovascular entry — follow the lecture.
 
-![[hemo-turbulent-reynolds.png]]
+![[hemo-turbulent-reynolds.webp]]
 *Laminar vs. turbulent flow and the Reynolds number.*
 
 ## Appears in

@@ -93,7 +93,7 @@ cGMP → relaxation.** See [[Endothelium-Dependent and Independent Vasodilation]
 
 **First Aid:** p. **299** (*baroreceptors and chemoreceptors*).
 
-![[Heart Innervation.png]]
+![[Heart Innervation.webp]]
 *Autonomic innervation of the cardiovascular system.*
 
 ## Appears in

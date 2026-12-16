@@ -29,18 +29,18 @@ anti-PNS cardiovascular drug.
 
 Acts on [[Muscarinic Receptors]]; the mirror image of the cholinergic toxidrome.
 
-![[pharm-atropine.png]]
+![[pharm-atropine.webp]]
 
-![[Atropine.png]]
+![[Atropine.webp]]
 *Atropine's two clinical uses at a glance.*
 *Atropine — competitive muscarinic antagonist; the anticholinergic-toxidrome overdose picture.*
 
 
-![[Anticholinergic toxicity.png]]
+![[Anticholinergic toxicity.webp]]
 *Anticholinergic toxicity — etiology (overdose/combination), clinical features, and treatment
 (supportive, activated charcoal, benzodiazepines, physostigmine for severe cases).*
 
-![[Anticholinergic toxicity chart.png]]
+![[Anticholinergic toxicity chart.webp]]
 *The toxidrome mnemonic restated with mechanism for each finding — "hot as a hare" (↓sweating),
 "dry as a bone" (↓secretions), "red as a beet" (vasodilation), "blind as a bat" (cycloplegia/mydriasis),
 "mad as a hatter" (CNS penetration), "full as a flask" (urinary retention/constipation), "fast as a
@@ -50,7 +50,7 @@ fiddle" (↓vagal tone).*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Organophosphate poisoning.png|900]]
+![[Organophosphate poisoning.webp|900]]
 *Organophosphate poisoning.*
 
 ## Appears in

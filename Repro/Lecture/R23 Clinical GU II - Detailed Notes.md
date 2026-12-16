@@ -36,7 +36,7 @@ cssclasses:
     - The RLS outline repeats the whole day's objectives including prostate cancer, scrotal mass, and BPH from the first hour
     - UTI cannot be escaped in medicine because it touches every field
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Urinary Tract Overview - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Urinary Tract Overview - Diagram.webp|420]]
 
 *Lecture Slides Photos, R23 · Kidneys, ureters, bladder, and urethra, RLS p. 4*
 
@@ -71,7 +71,7 @@ cssclasses:
     - Group B strep is often a commensal and treated case by case, and the annotation says it may be colonization
     - In complicated UTI more gram-positives and *Candida* appear, and routine antibacterials and cultures can miss a candidal UTI
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Bacteriology Pie Charts - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Bacteriology Pie Charts - Diagram.webp|560]]
 
 *Lecture Slides Photos, R23 · Bacteriology of uncomplicated and complicated UTI, RLS p. 9*
 
@@ -108,11 +108,11 @@ cssclasses:
     - A ureteral stent drains the kidney internally into the bladder, and a percutaneous nephrostomy tube placed by interventional radiology drains the kidney through the back into a bag
     - Nephrostomy is used when a stent cannot be placed from below, as in advanced bladder cancer, and tubes that fall out need replacement
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Obstructive Pyelonephritis Stent - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Obstructive Pyelonephritis Stent - Diagram.webp|420]]
 
 *Lecture Slides Photos, R23 · Ureteral stent bypassing a blockage, RLS p. 16*
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Percutaneous Nephrostomy - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Percutaneous Nephrostomy - Diagram.webp|480]]
 
 *Lecture Slides Photos, R23 · Percutaneous nephrostomy tube and drainage bag, RLS p. 17*
 
@@ -123,7 +123,7 @@ cssclasses:
 - Incontinence is a quality-of-life condition diagnosed mostly from the history, and the types are urge, stress, mixed, overflow, fistula, and functional
     - The bladder has two functions, storage and emptying, so ask whether the problem is a failure to store, a failure to empty, or both
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Bladder Wall Cross-Section - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Bladder Wall Cross-Section - Diagram.webp|420]]
 
 *Lecture Slides Photos, R23 · Bladder wall with urine and urethra, RLS p. 20*
 
@@ -134,11 +134,11 @@ cssclasses:
     - **The external urethral sphincter is somatic and voluntary through the pudendal nerve (S2 to S4) with nicotinic receptors, and Kegel exercises or holding urine squeeze it**
     - The lecturer says the detailed innervation does not need to be memorized and only that three nerves with different receptors give pharmacologic targets
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Neurologic Control of Lower Urinary Tract - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Neurologic Control of Lower Urinary Tract - Diagram.webp|560]]
 
 *Lecture Slides Photos, R23 · Phases of filling, voiding, and termination, RLS p. 21*
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Neural Control of Voiding - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Neural Control of Voiding - Diagram.webp|560]]
 
 *Lecture Slides Photos, R23 · Nerves and receptors controlling micturition, RLS p. 22*
 
@@ -152,7 +152,7 @@ cssclasses:
     - Reassurance after a urinalysis excludes blood, and lifestyle changes such as limiting 3 liters of water a day, pelvic floor therapy, and Kegel exercises follow
     - Then medications, tibial nerve stimulation, Botox that inhibits detrusor contraction, sacral nerve stimulation of S3 (Interstim), and rarely bladder augmentation with bowel
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/OAB Treatment Continuum - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/OAB Treatment Continuum - Diagram.webp|480]]
 
 *Lecture Slides Photos, R23 · OAB treatments from least to most invasive, RLS p. 24*
 
@@ -161,7 +161,7 @@ cssclasses:
     - Antimuscarinics (anticholinergics) block parasympathetic acetylcholine to inhibit involuntary contractions and lengthen the interval between voids
     - Oxybutynin (Ditropan), trospium, darifenacin, solifenacin, tolterodine, and fesoterodine are the named antimuscarinics, and oxybutynin has the most side effects
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.webp|560]]
 
 *Lecture Slides Photos, R23 · Nerve pathways in bladder control and the mode of action of OAB drugs, RLS p. 25*
 
@@ -169,7 +169,7 @@ cssclasses:
     - Dry mouth makes patients drink more and constipation worsens OAB, so these drugs work against themselves
     - The annotation says cognitive effects are worrying in older adults and that beta-3 agonists are often preferred
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Anticholinergic Side Effects - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Anticholinergic Side Effects - Diagram.webp|480]]
 
 *Lecture Slides Photos, R23 · Anticholinergic side effects by organ, RLS p. 26*
 
@@ -180,7 +180,7 @@ cssclasses:
 - **Stress urinary incontinence (SUI) is leakage with a rise in abdominal pressure from insufficient outlet resistance, an anatomic failure to store with no detrusor contraction needed**
     - Outlet resistance comes from the internal sphincter at the bladder neck and the external sphincter
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Stress Incontinence Mechanism - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Stress Incontinence Mechanism - Diagram.webp|480]]
 
 *Lecture Slides Photos, R23 · Abdominal pressure causing urine leakage, RLS p. 27*
 
@@ -190,11 +190,11 @@ cssclasses:
     - A retropubic sling (TVT) runs behind the pubic bone in a U shape with more voiding dysfunction and risk of bladder injury, and a transobturator sling (TOT) runs through the obturator foramen in a smile shape with more groin pain and numbness
     - The FDA mesh warning is not for mesh slings and concerns transvaginal prolapse mesh
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/SUI Treatment Continuum Women - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/SUI Treatment Continuum Women - Diagram.webp|480]]
 
 *Lecture Slides Photos, R23 · SUI treatments in women from least to most invasive, RLS p. 29*
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Mesh Slings Retropubic and Transobturator - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Mesh Slings Retropubic and Transobturator - Diagram.webp|420]]
 
 *Lecture Slides Photos, R23 · Retropubic and transobturator slings, RLS p. 30*
 
@@ -203,15 +203,15 @@ cssclasses:
     - The male urethra is 16 to 20 cm and the female is 3 to 5 cm, which partly explains the lower UTI risk in men
     - Options are a bulking agent, a perineal sling through the obturator foramina, or an artificial urinary sphincter (AMS 800), whose cuff is kept inflated by fluid and released by pressing a scrotal control pump, with cuff erosion as the key complication
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Male Urethra Segments and Epithelium - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Male Urethra Segments and Epithelium - Diagram.webp|480]]
 
 *Lecture Slides Photos, R23 · Male urethra segments and epithelium, RLS p. 32*
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Male Sling Pelvis - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Male Sling Pelvis - Diagram.webp|420]]
 
 *Lecture Slides Photos, R23 · Perineal sling through the obturator foramina, RLS p. 33*
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Artificial Urinary Sphincter - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Artificial Urinary Sphincter - Diagram.webp|420]]
 
 *Lecture Slides Photos, R23 · AMS 800 artificial urinary sphincter, RLS p. 34*
 
@@ -225,7 +225,7 @@ cssclasses:
     - The lecturer first said cholinergic and then corrected herself that on the wards the first step for retention is to stop anticholinergics
     - Treat the cause, remove offending drugs, and otherwise use catheterization, ideally clean intermittent self-catheterization, because an indwelling urethral Foley erodes the urethra, and a suprapubic tube is preferred when drainage must be continuous
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Overfull Bladder Sagittal CT - CT.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Overfull Bladder Sagittal CT - CT.webp|420]]
 
 *Lecture Slides Photos, R23 · Overfull bladder on sagittal CT, RLS p. 35*
 
@@ -239,7 +239,7 @@ cssclasses:
 - Hematuria is gross (visible) or microscopic (3 red cells per high-power field per the annotation)
     - The CT slide shows a catheter balloon and a blood clot in the bladder, which should be empty with a catheter in
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Bladder Blood Clot With Catheter Balloon - CT.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Bladder Blood Clot With Catheter Balloon - CT.webp|480]]
 
 *Lecture Slides Photos, R23 · Blood clot in a catheterized bladder on CT, RLS p. 38*
 
@@ -256,7 +256,7 @@ cssclasses:
     - Labs are CBC, BUN and creatinine, coagulation studies, urinalysis, and culture
     - Admit if unstable, low hemoglobin, or clot retention needing washout, and refer for cystoscopy and CT urogram, MR urogram, or ultrasound, since creatinine of 2 may force a non-contrast study
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Gross Hematuria Color Grades - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Gross Hematuria Color Grades - Diagram.webp|560]]
 
 *Lecture Slides Photos, R23 · Gross hematuria color grades, RLS p. 41*
 
@@ -281,7 +281,7 @@ cssclasses:
     - A coudé catheter has a curved tip that passes the prostate and fits the female urethral path
     - When a catheter will not pass, the cause is a stricture in the penile or bulbar urethra, the bulbomembranous junction angle, BPH at the prostatic urethra, or bladder neck contracture or scar, and the answer is to call urology rather than force it
 
-![[Repro/Other/Media/Lecture Slides Photos/R23/Penile Anatomy - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R23/Penile Anatomy - Diagram.webp|420]]
 
 *Lecture Slides Photos, R23 · Penile and urethral anatomy for catheter placement, RLS p. 49*
 

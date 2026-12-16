@@ -85,7 +85,7 @@ stiffening and ↑wall stress ([[Law of Laplace]] — dissection risk).
 > responsiveness** (↑orthostasis, ↓HR and contractility response to stress). *A soft S4 can be a
 > normal finding in the elderly.* See [[Baroreceptor Reflex]] and [[Autonomic Control of Heart Rate]].
 
-![[Age Related CV Changes.png]]
+![[Age Related CV Changes.webp]]
 *Physiologic age-related cardiovascular changes — aortic stiffening, mild concentric LVH,
 conduction-cell degeneration, and reduced baroreceptor/adrenergic responsiveness.*
 
@@ -95,15 +95,15 @@ Beyond MABP, **pulse pressure independently increases baroreceptor firing** — 
 produces a greater [[Baroreceptor Reflex]] response. Clinically, PP provides a bedside **estimate of stroke
 volume** in the autonomic tests (Valsalva, tilt), and a **widened PP** is part of **[[Cushing Reflex|Cushing's triad]]**.
 
-![[hemo-compliance-pulse-pressure.png]]
+![[hemo-compliance-pulse-pressure.webp]]
 *Low aortic compliance widens pulse pressure for the same stroke volume.*
 
-![[Physiologic age CV changes.png]]
+![[Physiologic age CV changes.webp]]
 *Aortic stiffening with age — collagen replacement, ↓compliance, isolated systolic hypertension.*
 
 ## Cardio Pictures visual atlas
 
-![[Pulse abnormalities Flowchart.png|900]]
+![[Pulse abnormalities Flowchart.webp|900]]
 *Supplemental bedside pulse organizer. Confirm waveform, pulse-pressure and lesion associations against C13, C31 and C38.*
 
 ## Retrieval prompts

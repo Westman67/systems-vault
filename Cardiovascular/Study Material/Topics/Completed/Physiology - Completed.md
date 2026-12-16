@@ -51,14 +51,14 @@ source_scope: C1-C39
 - Stretch increases force through overlap plus length-dependent Ca²⁺ sensitivity; preserve the
   C1 source discrepancy rather than memorizing one percentage split.
 
-![[muscle-ec-coupling.png|1050]]
+![[muscle-ec-coupling.webp|1050]]
 *Professor-derived C1 visual: L-type Ca²⁺ entry triggers RyR-mediated Ca²⁺ release, then Ca²⁺ binds
 troponin C to couple the action potential to contraction.*
 
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Frank-Starling law.png|900]]
+![[Frank-Starling law.webp|900]]
 *Supplemental Cardio Pictures — Frank–Starling relation between filling and stroke volume.*
 
 ## C2 — action potentials, automaticity, and conduction
@@ -95,7 +95,7 @@ convert a fast response toward slow-response behavior.
 - Long action potential/refractory period prevents tetanus and limits immediate re-excitation;
   conduction block plus recovered tissue creates the substrate for re-entry.
 
-![[elec-slow-vs-fast-ap.png|1050]]
+![[elec-slow-vs-fast-ap.webp|1050]]
 *Professor-derived C2 comparison: fast-response working/Purkinje tissue versus slow-response nodal
 tissue. Rehearse the different phase-0 ion and phase-4 behavior before reading the labels.*
 
@@ -112,7 +112,7 @@ tissue. Rehearse the different phase-0 ion and phase-4 behavior before reading t
 **[LECTURER]** EDV is important because preload sets the initial fiber length and strongly determines
 the force available for the following beat.
 
-![[clincard-wiggers-jvp-heartsounds.png|1100]]
+![[clincard-wiggers-jvp-heartsounds.webp|1100]]
 *Professor-derived integrated Wiggers/JVP/heart-sound alignment.*
 
 ### PV-loop perturbations
@@ -129,7 +129,7 @@ the force available for the following beat.
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Cardiac chamber pressures.png|900]]
+![[Cardiac chamber pressures.webp|900]]
 *Supplemental Cardio Pictures — Chamber and great-vessel pressures across the cardiac cycle.*
 
 ## C4/C8 — cardiac output, venous return, and Guyton curves
@@ -162,7 +162,7 @@ all three.
 | Hemorrhage or venodilation | No direct cardiac shift | Parallel/left shift via ↓MSFP |
 | ↑RVR/TPR | No direct cardiac shift | Flattens slope; pressure-axis intercept/MSFP unchanged if volume/compliance unchanged |
 
-![[CV Function Curve Shifts.png|1050]]
+![[CV Function Curve Shifts.webp|1050]]
 *[SUPPLEMENTAL] Cardio Pictures summary of cardiac-function shifts and venous-return shifts. Use the
 course table above for the exam wording and remember that changing resistance pivots rather than
 parallel-shifts the venous-return curve.*
@@ -232,7 +232,7 @@ $$Q_f = K_{fc}\times NFP$$
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Myocardial perfusion during the cardiac cycle.png|900]]
+![[Myocardial perfusion during the cardiac cycle.webp|900]]
 *Supplemental Cardio Pictures — Phasic myocardial perfusion across systole and diastole.*
 
 ## C9 — reflex and exercise integration
@@ -250,7 +250,7 @@ $$Q_f = K_{fc}\times NFP$$
 > in that section. Know receptor location, CN IX versus X, NTS integration, and the full pressor and
 > depressor effector pattern—not merely “HR changes.”
 
-![[bp-pressor-depressor.png|1050]]
+![[bp-pressor-depressor.webp|1050]]
 *Professor-derived C9 visual: increased arterial pressure drives the depressor response; decreased
 pressure drives the coordinated pressor response across heart, arterioles, and veins.*
 

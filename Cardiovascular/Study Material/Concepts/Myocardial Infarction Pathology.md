@@ -43,21 +43,21 @@ occlusive thrombus → ischemia → necrosis. The **subendocardium infarcts firs
 Diagnosis: history + EKG + **troponin** (CK-MB/LDH older). Leads to
 [[Complications of Myocardial Infarction]].
 
-![[path-mi-histology.png]]
+![[path-mi-histology.webp]]
 *Histologic evolution: coagulative necrosis → granulation tissue → collagen scar.*
 
 
-![[Acute myocardial infarction histology.png]]
+![[Acute myocardial infarction histology.webp]]
 *Acute-phase histology (~24–72 h) — dense neutrophilic infiltrate around still-visible myocyte outlines.*
 
-![[Healed myocardial infarction histology.png]]
+![[Healed myocardial infarction histology.webp]]
 *Healed infarct (weeks later) — sharp border between viable myocardium and dense collagenous scar, with a surviving cardiomyocyte visible within the scar.*
 ## In Clinical Cardiology (C17) — biomarker detail
 
 **Myoglobin > CK-MB > troponin** in order of rise; **troponin is the most sensitive and
 specific** and is now the only one checked clinically (CK-MB/CPK/LDH are older, no longer used).
 
-![[clincard-biomarker-kinetics-troponin.png]]
+![[clincard-biomarker-kinetics-troponin.webp]]
 *Cardiac biomarker kinetics after acute MI — myoglobin rises and clears fastest, CK-MB
 intermediate, troponin rises later but stays elevated far longer.*
 
@@ -90,15 +90,15 @@ and the ACS biomarker/EKG algorithm.
 
 ## Cardio Pictures visual atlas
 
-![[Morphologic Changes in Myocardial Infarction.png|900]]
+![[Morphologic Changes in Myocardial Infarction.webp|900]]
 *Supplemental morphology table aligning time from infarction with gross change, microscopy and complications.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Resolved myocardial infarcts histology.png|900]]
+![[Resolved myocardial infarcts histology.webp|900]]
 *Resolved myocardial infarcts histology.*
 
-![[Evolution of myocardial infarction.png|900]]
+![[Evolution of myocardial infarction.webp|900]]
 *Time course of myocardial-infarction gross, microscopic, and mechanical changes.*
 
 ## Retrieval prompts

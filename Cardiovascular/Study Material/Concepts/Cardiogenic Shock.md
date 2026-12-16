@@ -41,7 +41,7 @@ cold extremities and altered mentation are the bedside correlates.
 > general HF, invasive hemodynamic assessment does appear to help specifically **in shock**. See
 > [[Right Heart Catheterization]].
 
-![[clincard-scai-shock-classification.png]]
+![[clincard-scai-shock-classification.webp]]
 *The SCAI shock classification, stages A (at risk) through E (extremis).*
 
 ### The hemodynamic signature, and how it differs from hypovolemic shock
@@ -50,7 +50,7 @@ cold extremities and altered mentation are the bedside correlates.
 the problem. This raises **CVP and PCWP** while **CO falls and SVR rises** (reflex
 vasoconstriction, compensating for the failing pump).
 
-![[Cardiogenic Shock.png]]
+![[Cardiogenic Shock.webp]]
 *Cardiogenic shock — primary disturbance (LV failure) raises CVP and PCWP while CO falls and SVR
 rises.*
 
@@ -58,7 +58,7 @@ rises.*
 high-SVR endpoint: the primary disturbance is **decreased blood volume**, so **CVP and PCWP fall**
 alongside CO, with SVR still rising reflexively.
 
-![[Hypovolemic Shock.png]]
+![[Hypovolemic Shock.webp]]
 *Hypovolemic shock — primary disturbance (decreased blood volume) lowers CVP, PCWP, and CO
 together, with reflex ↑SVR.*
 
@@ -74,19 +74,19 @@ together, with reflex ↑SVR.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Shock Flowchart.png|900]]
+![[Shock Flowchart.webp|900]]
 *Supplemental bedside organizer using temperature and jugular venous pressure to narrow shock physiology. These findings are not perfectly specific; confirm with the hemodynamic pattern and clinical context.*
 
 ![[Classification of shock.jpg|900]]
 *Course-aligned supplemental visual — Classification of shock.*
 
-![[Clinical features of shock.png|900]]
+![[Clinical features of shock.webp|900]]
 *Course-aligned supplemental visual — Clinical features of shock.*
 
-![[Management of cardiogenic shock.png|900]]
+![[Management of cardiogenic shock.webp|900]]
 *Course-aligned supplemental visual — Management of cardiogenic shock.*
 
-![[Typical hemodynamic parameters of types of shock.png|900]]
+![[Typical hemodynamic parameters of types of shock.webp|900]]
 *Course-aligned supplemental visual — Typical hemodynamic parameters of types of shock.*
 
 

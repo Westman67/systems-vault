@@ -27,6 +27,6 @@ exam_priority: high
 3. Which treatment belongs to croup?
 
 ## Related
-- [[Clinical]] · [[Diagnostics]] · [[Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
 - [[Epinephrine]]
 - [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]

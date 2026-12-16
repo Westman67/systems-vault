@@ -38,4 +38,4 @@ When the basement membrane remains intact and injury is limited, regeneration ca
 ## Connected notes
 - [[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes.md|P17 lecture note]]
 - [[What forms the blood-air barrier|What forms the blood-air barrier]]
-- [[Pathology#P17 Introduction to Respiratory Pathophysiology|Pathology P17]]
+- [[Pulmonary/Study Material/Topics/Pathology#P17 Introduction to Respiratory Pathophysiology|Pathology P17]]

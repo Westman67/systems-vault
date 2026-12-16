@@ -54,9 +54,9 @@ Given any two, calculate the third (objective C 6).
 **First Aid:** p. **291** — *"capillaries have the highest total cross-sectional area and the lowest flow
 velocity."*
 
-![[hemo-flow-velocity.png]]
+![[hemo-flow-velocity.webp]]
 
-![[Blood flow velocity vs cross sectional area.png]]
+![[Blood flow velocity vs cross sectional area.webp]]
 *Restated across the systemic circuit — velocity is lowest exactly where total cross-sectional area peaks (the capillary bed), which is what gives capillaries time for exchange.*
 *Velocity is inversely related to total cross-sectional area — slowest in the capillaries.*
 

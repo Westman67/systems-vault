@@ -72,7 +72,7 @@ pretending the two systems are isolated.*
 *Fibrinolysis is a separate control point: anticoagulants prevent further fibrin generation, whereas
 tPA drugs accelerate breakdown of fibrin that is already present.*
 
-![[Anticoagulation reversal.png]]
+![[Anticoagulation reversal.webp]]
 *The reversal matrix restated as a lookup table — heparin/protamine, warfarin/PCC-FFP-vitamin K,
 and direct thrombin inhibitors/idarucizumab, matching the master matrix above.*
 
@@ -91,7 +91,7 @@ toward reperfusion. Each lever answers a different question:
 4. **Will the stent become a new thrombogenic surface?** Continue the lecture-specified dual
    antiplatelet strategy after PCI.
 
-![[clincard-pathogenesis-acs.png|1400]]
+![[clincard-pathogenesis-acs.webp|1400]]
 *Plaque inflammation and disruption explain why anti-ischemic symptom control alone cannot treat
 the thrombotic substrate.*
 

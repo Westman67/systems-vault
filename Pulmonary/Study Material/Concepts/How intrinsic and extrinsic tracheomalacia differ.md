@@ -27,7 +27,7 @@ exam_priority: high
 3. Why is bronchoscopy useful in both?
 
 ## Related
-- [[Physiology]] · [[Diagnostics]] · [[Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 - [[How inspiratory expiratory and biphasic stridor localize upper-airway obstruction|Stridor localization]]
 - [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]
 

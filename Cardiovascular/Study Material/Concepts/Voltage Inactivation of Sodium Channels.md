@@ -42,7 +42,7 @@ Two consequences run through the whole series:
    depolarized converts [[Fast Response Action Potential|fast APs]] into
    [[Slow Response Action Potential|slow APs]], and slow APs conduct slowly.
 
-![[elec-ionic-currents-ap.png]]
+![[elec-ionic-currents-ap.webp]]
 *The ionic currents that build each phase of the ventricular action potential, including INa inactivation.*
 
 ## Appears in

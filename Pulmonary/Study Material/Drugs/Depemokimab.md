@@ -39,5 +39,5 @@ It belongs with mepolizumab/reslizumab at the IL-5 ligand; benralizumab targets 
 
 ## Related links
 - [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
-- [[Mepolizumab]] · [[Reslizumab]] · [[Benralizumab]] · [[Pharmacology]]
+- [[Mepolizumab]] · [[Reslizumab]] · [[Benralizumab]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
 

@@ -37,5 +37,5 @@ Type I pneumocytes establish the thin diffusion surface. Type II pneumocytes beg
 
 ## Related
 - [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
-- [[Physiology]] · [[Pathology]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]]
 - [[How type II pneumocytes repair alveolar injury]]

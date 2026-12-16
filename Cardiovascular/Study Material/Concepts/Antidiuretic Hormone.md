@@ -51,7 +51,7 @@ In long-term BP control, **angiotensin II stimulates ADH release** from the post
 baroreflex depressor response** and by [[Atrial Natriuretic Peptide|ANP]] during pressure natriuresis. See
 [[Renin-Angiotensin-Aldosterone System]].
 
-![[bp-raas.png]]
+![[bp-raas.webp]]
 *ADH's place in the renin-angiotensin-aldosterone axis of long-term BP control.*
 
 ## Appears in

@@ -9,16 +9,16 @@ source: Pulmonary/Study Material/Topics/Pharmacology.md
 
 # Pulmonary Pharmacology — Completed
 
-Therapeutic-purpose and class-organized review from the running [[Pharmacology|Pharmacology Topic]]. Use the [[Pulmonary Drug Index|Drug Index]] for individual generic-drug retrieval.
+Therapeutic-purpose and class-organized review from the running [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology Topic]]. Use the [[Pulmonary Drug Index|Drug Index]] for individual generic-drug retrieval.
 
 > [!important] Lecturer guidance remains separate
-> Use [[Pharmacology#Emphasized Exam Content|Emphasized Exam Content]] · [[Pharmacology#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Study Material/Topics/Pharmacology#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary/Study Material/Topics/Pharmacology#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Strategy: asthma versus COPD
 
 | Decision | Asthma | COPD |
 |---|---|---|
-| Immediate relief | SABA such as [[Pulmonary/Lecture/Study Material/Drugs/Albuterol|albuterol]] | Short-acting bronchodilator as needed |
+| Immediate relief | SABA such as [[Pulmonary/Study Material/Drugs/Albuterol|albuterol]] | Short-acting bronchodilator as needed |
 | Maintenance backbone | Inhaled corticosteroid (ICS), then ICS-LABA | Long-acting muscarinic antagonist (LAMA), then LAMA-LABA |
 | Escalation | Higher-dose combination, leukotriene modifier, phenotype-directed biologic, systemic steroid for exacerbation | Dual bronchodilation, selected ICS-containing triple therapy, roflumilast in selected disease |
 | Major safety trap | Do not use LABA monotherapy | Symptom improvement does not rebuild destroyed alveoli or eliminate progression |
@@ -48,10 +48,10 @@ Therapeutic-purpose and class-organized review from the running [[Pharmacology|P
 
 | Drug | Target | Phenotype logic |
 |---|---|---|
-| [[Pulmonary/Lecture/Study Material/Drugs/Omalizumab|Omalizumab]] | IgE | Allergic/IgE-driven asthma |
-| [[Pulmonary/Lecture/Study Material/Drugs/Mepolizumab|Mepolizumab]] | IL-5 | Eosinophilic asthma |
-| [[Pulmonary/Lecture/Study Material/Drugs/Benralizumab|Benralizumab]] | IL-5 receptor | Eosinophilic asthma with eosinophil depletion |
-| [[Pulmonary/Lecture/Study Material/Drugs/Dupilumab|Dupilumab]] | IL-4Rα, shared by IL-4/IL-13 signaling | Type 2 inflammation |
+| [[Pulmonary/Study Material/Drugs/Omalizumab|Omalizumab]] | IgE | Allergic/IgE-driven asthma |
+| [[Pulmonary/Study Material/Drugs/Mepolizumab|Mepolizumab]] | IL-5 | Eosinophilic asthma |
+| [[Pulmonary/Study Material/Drugs/Benralizumab|Benralizumab]] | IL-5 receptor | Eosinophilic asthma with eosinophil depletion |
+| [[Pulmonary/Study Material/Drugs/Dupilumab|Dupilumab]] | IL-4Rα, shared by IL-4/IL-13 signaling | Type 2 inflammation |
 
 A biomarker supports phenotype matching; it does not by itself prove failure of all conventional therapy.
 

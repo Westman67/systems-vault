@@ -53,13 +53,13 @@ pathway. This produces both the widened QRS and each block's signature V1 morpho
 
 Extends the [[Cardiac Conduction System]] below the His bundle.
 
-![[ekg-rbbb.png]]
+![[ekg-rbbb.webp]]
 *Right bundle-branch block (V1 morphology).*
 
-![[ekg-lbbb.png]]
+![[ekg-lbbb.webp]]
 *Left bundle-branch block (V1 morphology).*
 
-![[Right vs left bundle branch block EKG.png]]
+![[Right vs left bundle branch block EKG.webp]]
 *RBBB vs LBBB side by side — RBBB's RSR′ "rabbit ears" in V1 with a slurred S in V6; LBBB's deep broad S in V1 with a broad, often-notched R in V6.*
 
 ## Cardio Pictures visual atlas
@@ -70,13 +70,13 @@ Extends the [[Cardiac Conduction System]] below the His bundle.
 ![[LBBB vs RBBB EKG comp.jpeg|900]]
 *Supplemental reference — LBBB vs RBBB.*
 
-![[Left Bundle Branch Block EKG vs. Normal EKG.png|900]]
+![[Left Bundle Branch Block EKG vs. Normal EKG.webp|900]]
 *Supplemental LBBB-versus-normal width comparison. The illustrated QRS is markedly prolonged; diagnose LBBB from QRS widening plus the V1/V6 morphology taught above, not duration alone.*
 
-![[RBBB vs Normal EKG.png|900]]
+![[RBBB vs Normal EKG.webp|900]]
 *Supplemental RBBB-versus-normal comparison — prolonged QRS with the terminal R′ in V1; confirm the diagnosis across the full lead pattern taught above.*
 
-![[Right vs left bundle branch block EKG.png|900]]
+![[Right vs left bundle branch block EKG.webp|900]]
 *Supplemental reference table comparing LBBB and RBBB morphology, mechanism, and associated settings; use the professor-derived morphology above first.*
 
 
@@ -90,6 +90,6 @@ Extend this note as later lectures reference the same idea.*
 
 ## Supplemental EKG description cards
 
-![[Left bundle branch block EKG description.png|650]]
-![[Right bundle branch block EKG description.png|650]]
+![[Left bundle branch block EKG description.webp|650]]
+![[Right bundle branch block EKG description.webp|650]]
 *Optional text descriptions of LBBB and RBBB morphology; derive the blocked side from the C20 V1/V6 activation sequence.*

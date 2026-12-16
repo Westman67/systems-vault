@@ -70,11 +70,11 @@ cssclasses:
 | **Steroid** | Lipophilic, carrier proteins | Cytoplasmic or nuclear | Hours to days |
 | **Amine** | Catecholamines hydrophilic, thyroid hormone lipophilic | Membrane for epinephrine, nuclear for thyroid hormone | Follows its receptor |
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone chemical classes.png|520]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone chemical classes.webp|520]]
 
 *Brick, EX.3 · Hormone chemical classes*
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone transport and receptor binding.png|520]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone transport and receptor binding.webp|520]]
 
 *Brick, EX.3 · Hormone transport and receptor binding*
 
@@ -85,7 +85,7 @@ cssclasses:
 | **Autocrine** | Back onto the same cell |
 | **Exocrine** | To the outside |
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Endocrine paracrine and autocrine signaling - Diagram.png|420]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Endocrine paracrine and autocrine signaling - Diagram.webp|420]]
 
 *Lecture Slides, E2 · Endocrine, paracrine, and autocrine signaling*
 
@@ -130,33 +130,33 @@ flowchart LR
 
 *Schematic · the receptor classes and the pathway to know for each*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Classification of receptors - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Classification of receptors - Diagram.webp|620]]
 
 *Lecture Slides, E3 · Classification of receptors*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/cAMP PKA signaling pathway - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/cAMP PKA signaling pathway - Diagram.webp|620]]
 
 *Lecture Slides, E3 · cAMP and PKA signaling*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/GPCR activation cycle - Diagram.png|440]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/GPCR activation cycle - Diagram.webp|440]]
 
 *Lecture Slides, E3 · GPCR activation cycle, with Gα GTPase ending the signal*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/IP3 DAG signaling pathway - Diagram.png|600]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/IP3 DAG signaling pathway - Diagram.webp|600]]
 
 *Lecture Slides, E3 · IP3 and DAG signaling*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Insulin and IGF signaling pathway - Diagram.png|540]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Insulin and IGF signaling pathway - Diagram.webp|540]]
 
 *Lecture Slides, E3 · Insulin and IGF signaling*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT pathway - Diagram.png|540]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT pathway - Diagram.webp|540]]
 
 *Lecture Slides, E3 · JAK-STAT pathway*
 
 - **Integration, amplification, and feedback are the three features of signaling**
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor signaling integration amplification and feedback - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor signaling integration amplification and feedback - Diagram.webp|620]]
 
 *Lecture Slides, E3 · Integration, amplification, and feedback*
 
@@ -177,11 +177,11 @@ flowchart LR
 | **No spare receptors** | **Maximum response falls** |
 | **Spare receptors** | **EC50 rises, so sensitivity falls first** |
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with no spare receptors - Diagram.png|500]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with no spare receptors - Diagram.webp|500]]
 
 *Lecture Slides, E2 · Dose response with no spare receptors*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with spare receptors and down regulation - Diagram.png|560]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with spare receptors and down regulation - Diagram.webp|560]]
 
 *Lecture Slides, E2 · Dose response with spare receptors and downregulation*
 
@@ -202,15 +202,15 @@ flowchart LR
 - FSHR and LHCGR loss-of-function mutations impair reproduction
 - Drugs, antibodies, and RNA tools can target ligands, receptors, kinases, transcription factors, or mRNA
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Loss of function receptor mutations - Diagram.png|580]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Loss of function receptor mutations - Diagram.webp|580]]
 
 *Lecture Slides, E3 · Loss-of-function receptor mutations*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.png|560]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.webp|560]]
 
 *Lecture Slides, E3 · Gain-of-function receptor mutation and endocrine therapy resistance*
 
-![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Drugs targeting receptor signaling table - Diagram.png|620]]
+![[Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Drugs targeting receptor signaling table - Diagram.webp|620]]
 
 *Lecture Slides, E3 · Drugs that target receptor signaling*
 
@@ -230,11 +230,11 @@ flowchart LR
 | **Positive** | Gives episodes such as the LH surge |
 | **Open loop** | Signals pathology |
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Negative feedback control - Diagram.png|440]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Negative feedback control - Diagram.webp|440]]
 
 *Lecture Slides, E2 · Negative feedback control*
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Long loop feedback control - Diagram.png|400]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Long loop feedback control - Diagram.webp|400]]
 
 *Lecture Slides, E2 · Long loop feedback control*
 
@@ -242,18 +242,18 @@ flowchart LR
     - Pulsatile, ultradian, circadian, infradian, and developmental patterns all occur
     - **Cortisol peaks in the early morning and GH peaks in sleep**
 
-![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.png|340]]
+![[Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.webp|340]]
 
 *Lecture Slides, E2 · Plasma GH, ACTH, and melatonin profiles*
 
 - **Copeptin is released equimolar with vasopressin and C-peptide 1:1 with insulin**
     - Each therefore works as a surrogate marker of secretion
 
-![[Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.webp|520]]
 
 *Lecture Slides, E1 · C-peptide and proinsulin processing*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Prohormone processing of vasopressin and copeptin*
 
@@ -278,7 +278,7 @@ flowchart LR
 | **Pancreas** | Dorsal and ventral foregut buds, **dorsal bud holds most islets** |
 | **Adrenal** | Cortex mesoderm, medulla neural crest, fetal zone lost at birth |
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Pituitary development.png|580]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Pituitary development.webp|580]]
 
 *Brick, EX.1 · Pituitary development from Rathke's pouch and the diencephalon*
 
@@ -288,17 +288,17 @@ flowchart LR
 - **A thyroglossal duct cyst is midline and moves with swallowing or tongue protrusion**
     - Ectopic thyroid tissue is most often at the base of the tongue
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroid descent.png|520]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroid descent.webp|520]]
 
 *Brick, EX.1 · Thyroid descent from the foramen cecum*
 
-![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Ectopic thyroid tissue.png|400]]
+![[Endo/Other/Media/EX.1 - Development of the Endocrine System/Ectopic thyroid tissue.webp|400]]
 
 *Brick, EX.1 · Ectopic thyroid tissue*
 
 - **DiGeorge syndrome gives hypocalcemia from absent parathyroids and infections from absent thymus**
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid embryology - Diagram.png|340]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid embryology - Diagram.webp|340]]
 
 *Lecture Slides, E1 · Parathyroid embryology from the third and fourth pouches*
 
@@ -329,40 +329,40 @@ flowchart LR
 - **Herring bodies are dilated axon terminals that store oxytocin and ADH**
 - Islet cell types are not distinguishable except on electron microscopy
 
-| ![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Anterior pituitary histology.png\|330]] | ![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Parathyroid histology.png\|330]] |
+| ![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Anterior pituitary histology.webp\|330]] | ![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Parathyroid histology.webp\|330]] |
 |:--:|:--:|
 | *Brick, EX.2 · Anterior pituitary, acidophil, basophil, chromophobe* | *Brick, EX.2 · Parathyroid, chief and oxyphil cells* |
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal cortex zones H&E - Histology.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal cortex zones H&E - Histology.webp|520]]
 
 *Lecture Slides, E1 · Adrenal cortex zones, capsule, and medulla*
 
-![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Adrenal cortex layers.png|480]]
+![[Endo/Other/Media/EX.2 - Histology of the Endocrine System/Adrenal cortex layers.webp|480]]
 
 *Brick, EX.2 · Adrenal cortex layers and their hormones*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary cell types H&E - Histology.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary cell types H&E - Histology.webp|520]]
 
 *Lecture Slides, E1 · Anterior pituitary cell types with chromophobe about 50%, acidophilic about 40%, and basophilic about 10%*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Islet H&E IHC and IF - Histology.png|600]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Islet H&E IHC and IF - Histology.webp|600]]
 
 *Lecture Slides, E1 · Islet by H&E, insulin immunohistochemistry, and immunofluorescence*
 
 - **Cortisol-rich cortical sinusoids induce PNMT, which turns norepinephrine into epinephrine**
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla blood supply and catecholamine synthesis - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla blood supply and catecholamine synthesis - Diagram.webp|520]]
 
 *Lecture Slides, E1 · Adrenal medulla blood supply and catecholamine synthesis*
 
 - **Intermittent PTH is anabolic and sustained PTH resorbs bone through RANKL and OPG**
 - Chief cell adenoma gives primary hyperparathyroidism, and thyroid surgery can cause hypoparathyroidism
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid chief cells and oxyphils - Histology.png|380]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid chief cells and oxyphils - Histology.webp|380]]
 
 *Lecture Slides, E1 · Parathyroid chief cells and oxyphils*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/PTH action on osteoclasts - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/PTH action on osteoclasts - Diagram.webp|560]]
 
 *Lecture Slides, E1 · PTH action on osteoclasts*
 
@@ -378,15 +378,15 @@ flowchart LR
 > - **CRH, GnRH, TRH, and GHRH stimulate the pituitary while dopamine and somatostatin inhibit it**
 > - **End hormones feed back negatively on the hypothalamus and pituitary**
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Hypothalamus and pituitary parts - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Hypothalamus and pituitary parts - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Hypothalamus and pituitary parts*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Hypophyseal portal system - Diagram.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Hypophyseal portal system - Diagram.webp|440]]
 
 *Lecture Slides, E1 · Hypophyseal portal system*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Anterior Pituitary Portal Circulation - Diagram.png|480]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Anterior Pituitary Portal Circulation - Diagram.webp|480]]
 
 *Lecture Slides, E4 · Anterior pituitary portal circulation*
 
@@ -419,19 +419,19 @@ flowchart LR
 | **Growth** | GHRH | GH | GH and IGF-1 |
 | **Prolactin** | Dopamine inhibits | Prolactin | Decreased dopamine raises prolactin |
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamic Factors Controlling Pituitary - Diagram.png|620]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamic Factors Controlling Pituitary - Diagram.webp|620]]
 
 *Lecture Slides, E4 · Hypothalamic factors controlling the pituitary*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamus and Pituitary Hormone Overview - Diagram.png|540]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamus and Pituitary Hormone Overview - Diagram.webp|540]]
 
 *Lecture Slides, E4 · Hypothalamus and pituitary hormone overview*
 
-![[Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Negative feedback in the axis.png|500]]
+![[Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Negative feedback in the axis.webp|500]]
 
 *Brick, EX.4 · Negative feedback in the axis*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Primary Secondary Tertiary Endocrine Disease - Diagram.png|520]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Primary Secondary Tertiary Endocrine Disease - Diagram.webp|520]]
 
 *Lecture Slides, E4 · Primary, secondary, and tertiary endocrine disease*
 
@@ -444,14 +444,14 @@ flowchart LR
 | **Somatomammotropins** | GH and prolactin, plus placental hCS |
 | **POMC family** | ACTH, MSH, lipotropins, and endorphin, **only ACTH has a clear role** |
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Glycoprotein Hormone Subunits and Receptors - Diagram.png|580]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Glycoprotein Hormone Subunits and Receptors - Diagram.webp|580]]
 
 *Lecture Slides, E4 · Glycoprotein hormone subunits and receptors*
 
 - **ACTH, MSH, and beta-endorphin share the POMC precursor**
     - Addison disease and MC4R agonists both cause hyperpigmentation
 
-![[Endo/Other/Media/E1 - Endocrine Histology/POMC processing - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/POMC processing - Diagram.webp|520]]
 
 *Lecture Slides, E1 · POMC processing*
 
@@ -475,19 +475,19 @@ flowchart LR
 - GH stimuli to know are early sleep, hypoglycemia, exercise, and puberty
 - **GH is diabetogenic, lowering insulin sensitivity, and raises lean body mass through lipolysis and protein synthesis**
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Peripheral and Central Regulation - Diagram.png|560]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Peripheral and Central Regulation - Diagram.webp|560]]
 
 *Lecture Slides, E8 · GH secretion, peripheral and central regulation*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Pulsatility in Males and Females - Diagram.png|360]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Pulsatility in Males and Females - Diagram.webp|360]]
 
 *Lecture Slides, E8 · GH secretion pulsatility in males and females*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Major Actions of GH Direct and Indirect - Diagram.png|620]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Major Actions of GH Direct and Indirect - Diagram.webp|620]]
 
 *Lecture Slides, E8 · Major direct and indirect actions of GH*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Effects on Bone Growth - Diagram.png|330]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Effects on Bone Growth - Diagram.webp|330]]
 
 *Lecture Slides, E8 · GH and IGF-1 effects on bone growth*
 
@@ -497,7 +497,7 @@ flowchart LR
 | **GH and IGF-1** | GH acts on liver to raise IGF-1 | **GH up, IGF-1 down** |
 | **Effect** | Anabolic, growth | Catabolic, lipolysis, survival over growth |
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Actions in Fed vs Fasting States - Diagram.png|620]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Actions in Fed vs Fasting States - Diagram.webp|620]]
 
 *Lecture Slides, E8 · GH and IGF-1 actions in the fed and fasting states*
 
@@ -511,7 +511,7 @@ flowchart LR
 
 - **Newborn thyroid hormone lack gives cretinism, so New York tests every newborn**
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Laron syndrome and short stature.png|540]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Laron syndrome and short stature.webp|540]]
 
 *Brick, EX.3 · Laron syndrome and short stature*
 
@@ -525,11 +525,11 @@ flowchart LR
 > - **A 17-year-old female with 6 years of rapid growth to 7 feet 3 inches, enlarged hands and feet, hyperhidrosis, frontal bossing, prominent jaw, macroglossia, bitemporal hemianopsia, and a pituitary macroadenoma has GH excess before epiphyseal closure**
 > - **Untreated GH excess carries acromegalic cardiomyopathy, refractory arthropathy that often persists despite GH control, obstructive sleep apnea, and up to a 40% risk of type 2 diabetes mellitus from GH-induced insulin resistance**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Clinical Features Body Diagram - Diagram.png|380]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Clinical Features Body Diagram - Diagram.webp|380]]
 
 *Lecture Slides, E5 · Acromegaly clinical features*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Two Facial Portraits - Clinical Photo.png|520]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Two Facial Portraits - Clinical Photo.webp|520]]
 
 *Lecture Slides, E5 · Facial features of GH excess*
 
@@ -544,27 +544,27 @@ flowchart LR
 - Estrogen raises prolactin but blocks milk synthesis until delivery
 - **Lactation needs high basal prolactin and sex steroid withdrawal to start, and pulsatile suckling surges to continue**
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Regulation by TRH and Dopamine - Diagram.png|560]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Regulation by TRH and Dopamine - Diagram.webp|560]]
 
 *Lecture Slides, E4 · Prolactin regulation by TRH and dopamine*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Actions and Hypothalamic Regulation - Diagram.png|600]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Actions and Hypothalamic Regulation - Diagram.webp|600]]
 
 *Lecture Slides, E8 · Prolactin actions and hypothalamic regulation*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Hormonal Control of Breast Development - Diagram.png|440]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Hormonal Control of Breast Development - Diagram.webp|440]]
 
 *Lecture Slides, E8 · Hormonal control of breast development*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin in Pregnancy and Lactation - Diagram.png|560]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin in Pregnancy and Lactation - Diagram.webp|560]]
 
 *Lecture Slides, E8 · Prolactin in pregnancy and lactation*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Release in Response to Nursing - Diagram.png|520]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Release in Response to Nursing - Diagram.webp|520]]
 
 *Lecture Slides, E8 · Prolactin release in response to nursing*
 
-![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Control of Prolactin Secretion and Milk Letdown - Diagram.png|400]]
+![[Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Control of Prolactin Secretion and Milk Letdown - Diagram.webp|400]]
 
 *Lecture Slides, E8 · Control of prolactin secretion and milk letdown*
 
@@ -580,11 +580,11 @@ flowchart LR
 > - **AVP release starts at a lower osmotic threshold than thirst, osmoreceptors respond to a 1 to 2% change, and volume or pressure needs about 10% but then drives much higher AVP**
 > - **Serum osmolality over 300 with urine osmolality under 300 is diabetes insipidus, and aqueous vasopressin doubling urine osmolality means deficiency and not resistance**
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary nuclei and tract - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary nuclei and tract - Diagram.webp|520]]
 
 *Lecture Slides, E1 · Posterior pituitary nuclei and tract*
 
-![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Posterior Pituitary Hormone Release - Diagram.png|500]]
+![[Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Posterior Pituitary Hormone Release - Diagram.webp|500]]
 
 *Lecture Slides, E4 · Posterior pituitary hormone release*
 
@@ -601,35 +601,35 @@ flowchart LR
 - Without ADH urine can fall to 50 mOsm/kg and with ADH it reaches 1200 mOsm/kg
 - **Pain, severe nausea, vomiting, and other stimuli can release substantial AVP without dehydration, which matters when evaluating sick children**
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin Receptors Table - Diagram.png|600]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin Receptors Table - Diagram.webp|600]]
 
 *Lecture Slides, E7 · Vasopressin receptors*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Molecular Actions of AVP - Diagram.png|600]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Molecular Actions of AVP - Diagram.webp|600]]
 
 *Lecture Slides, E7 · Molecular actions of AVP*
 
-![[Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/ADH action on the principal cell.png|560]]
+![[Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/ADH action on the principal cell.webp|560]]
 
 *Brick, EX.5 · ADH action on the principal cell*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Nephron Water Handling with Vasopressin Off - Diagram.png|540]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Nephron Water Handling with Vasopressin Off - Diagram.webp|540]]
 
 *Lecture Slides, E7 · Nephron water handling with vasopressin off*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Inputs to Vasopressin Secretion - Diagram.png|560]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Inputs to Vasopressin Secretion - Diagram.webp|560]]
 
 *Lecture Slides, E7 · Inputs to vasopressin secretion*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion and Thirst Thresholds - Diagram.png|540]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion and Thirst Thresholds - Diagram.webp|540]]
 
 *Lecture Slides, E7 · AVP secretion and thirst thresholds*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion Osmolar vs Hemodynamic Stimuli - Diagram.png|500]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion Osmolar vs Hemodynamic Stimuli - Diagram.webp|500]]
 
 *Lecture Slides, E7 · Osmolar versus hemodynamic stimuli of AVP secretion*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Thirst and AVP Feedback Loop - Diagram.png|560]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Thirst and AVP Feedback Loop - Diagram.webp|560]]
 
 *Lecture Slides, E7 · Thirst and AVP feedback loop*
 
@@ -648,23 +648,23 @@ flowchart LR
     - Holoprosencephaly and septo-optic dysplasia are congenital causes
 - **Correct sodium slowly in SIADH to avoid osmotic demyelination**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Diabetes Insipidus Comparison Table - Diagram.png|480]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Diabetes Insipidus Comparison Table - Diagram.webp|480]]
 
 *Lecture Slides, E5 · Diabetes insipidus comparison*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Central vs Nephrogenic Diabetes Insipidus Pathogenesis - Diagram.png|500]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Central vs Nephrogenic Diabetes Insipidus Pathogenesis - Diagram.webp|500]]
 
 *Lecture Slides, E5 · Central versus nephrogenic diabetes insipidus*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Familial AVP Deficiency Gene Mutations - Diagram.png|540]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Familial AVP Deficiency Gene Mutations - Diagram.webp|540]]
 
 *Lecture Slides, E7 · Familial AVP deficiency gene mutations*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/SIAD Treatment Algorithm - Algorithm.png|330]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/SIAD Treatment Algorithm - Algorithm.webp|330]]
 
 *Lecture Slides, E5 · SIAD treatment algorithm*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Vaptan Mechanism of Action Collecting Duct - Diagram.png|460]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Vaptan Mechanism of Action Collecting Duct - Diagram.webp|460]]
 
 *Lecture Slides, E5 · Vaptan mechanism of action in the collecting duct*
 
@@ -699,11 +699,11 @@ flowchart TD
 | **Response to aqueous vasopressin** | Urine osmolality about doubles | Minimal or none |
 | **Copeptin** | Low | High, over 21.4 pmol/L at baseline |
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water Deprivation Test Protocol - Diagram.png|600]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water Deprivation Test Protocol - Diagram.webp|600]]
 
 *Lecture Slides, E7 · Water deprivation test protocol*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Urine Osmolality vs Serum Osmolality in AVP Deficiency full slide - Diagram.png|620]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Urine Osmolality vs Serum Osmolality in AVP Deficiency full slide - Diagram.webp|620]]
 
 *Lecture Slides, E7 · Urine osmolality against serum osmolality in AVP deficiency*
 
@@ -718,11 +718,11 @@ flowchart TD
 - **Chronic hypernatremia is lowered no faster than 0.5 mmol/L per hour**
     - Idiogenic osmoles cause cerebral edema if correction is fast
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Hypernatremia Diagnostic Algorithm - Algorithm.png|620]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Hypernatremia Diagnostic Algorithm - Algorithm.webp|620]]
 
 *Lecture Slides, E7 · Hypernatremia diagnostic algorithm*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Acute vs Chronic Hypernatremia Therapy - Diagram.png|600]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Acute vs Chronic Hypernatremia Therapy - Diagram.webp|600]]
 
 *Lecture Slides, E7 · Acute versus chronic hypernatremia therapy*
 
@@ -735,11 +735,11 @@ flowchart TD
 - **Avoid long-acting desmopressin early after surgery because SIADH may follow**
 - A patient discharged in phase 2 could decompensate at home if the triphasic response is not suspected (peer-shared)
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Triple Phase Response After Neurosurgery - Diagram.png|600]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Triple Phase Response After Neurosurgery - Diagram.webp|600]]
 
 *Lecture Slides, E7 · Triple phase response after neurosurgery*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Perioperative Management of AVP Deficiency - Diagram.png|560]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Perioperative Management of AVP Deficiency - Diagram.webp|560]]
 
 *Lecture Slides, E7 · Perioperative management of AVP deficiency*
 
@@ -757,19 +757,19 @@ flowchart TD
 > - **PitNETs are classified by lineage, prolactinoma is the most common functioning and gonadotroph the most common nonfunctioning**
 > - **Worst headache of life with visual defects in a patient with pituitary disease is apoplexy, an emergency**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Secretory Disorders Clinical Manifestations Table - Diagram.png|640]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Secretory Disorders Clinical Manifestations Table - Diagram.webp|640]]
 
 *Lecture Slides, E5 · Clinical manifestations of pituitary secretory disorders*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Pituitary anatomy and adenoma effects - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Pituitary anatomy and adenoma effects - Diagram.webp|520]]
 
 *Lecture Slides, E1 · Pituitary anatomy and the effects of an adenoma*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Mass Bitemporal Hemianopia Visual Pathway - Diagram.png|480]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Mass Bitemporal Hemianopia Visual Pathway - Diagram.webp|480]]
 
 *Lecture Slides, E5 · Pituitary mass and bitemporal hemianopia along the visual pathway*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Bitemporal hemianopsia visual field loss - Histology.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Bitemporal hemianopsia visual field loss - Histology.webp|560]]
 
 *Lecture Slides, E1 · Bitemporal hemianopia visual field loss*
 
@@ -788,23 +788,23 @@ flowchart TD
     - **Dopamine D2 antagonists include first-generation antipsychotics, risperidone and paliperidone, and regular metoclopramide**, alongside clomipramine, methyldopa, and transient opioid rises
     - **Severe primary hypothyroidism raises TRH to stimulate lactotrophs**, while **estrogen**, **pituitary stalk compression**, and **renal insufficiency** also elevate serum prolactin
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET MRI Microadenoma Macroadenoma Giant Adenoma - Radiograph.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET MRI Microadenoma Macroadenoma Giant Adenoma - Radiograph.webp|620]]
 
 *Lecture Slides, E5 · PitNET MRI, microadenoma and macroadenoma*
 
-| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Adenoma Gross Brain - Gross.png\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Neuroendocrine Tumor Histology - Histology.png\|330]] |
+| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Adenoma Gross Brain - Gross.webp\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Neuroendocrine Tumor Histology - Histology.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E5 · Pituitary adenoma in the gross brain* | *Lecture Slides, E5 · Pituitary neuroendocrine tumor histology* |
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.png|520]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.webp|520]]
 
 *Lecture Slides, E5 · Reticulin stain separating hyperplasia from neoplasia*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Histology and IHC Panels by Subtype - Histology.png|640]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Histology and IHC Panels by Subtype - Histology.webp|640]]
 
 *Lecture Slides, E5 · PitNET histology and immunostain panels by lineage*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Frequency Adults vs Children Table - Diagram.png|500]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Frequency Adults vs Children Table - Diagram.webp|500]]
 
 *Lecture Slides, E5 · PitNET frequency in adults and children*
 
@@ -847,11 +847,11 @@ flowchart TD
 
 - **The workup repeats the prolactin, checks TSH, then uses MRI or CT, and a macroadenoma is managed medically or surgically**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hyperprolactinemia Workup Algorithm - Algorithm.png|560]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hyperprolactinemia Workup Algorithm - Algorithm.webp|560]]
 
 *Lecture Slides, E5 · Hyperprolactinemia workup algorithm*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Clinical Manifestations Boxes - Diagram.png|640]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Clinical Manifestations Boxes - Diagram.webp|640]]
 
 *Lecture Slides, E5 · Clinical manifestations of lactotroph tumors*
 
@@ -868,35 +868,35 @@ flowchart TD
 | **Craniopharyngioma** | **Adamantinomatous in children (CTNNB1, machinery oil), papillary in adults (BRAF)** |
 | **Apoplexy** | **Worst headache of life with visual defects**, an emergency |
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Sheehan Syndrome Pathogenesis - Diagram.png|400]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Sheehan Syndrome Pathogenesis - Diagram.webp|400]]
 
 *Lecture Slides, E5 · Sheehan syndrome pathogenesis*
 
-| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis MRI - Radiograph.png\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis Histology - Histology.png\|330]] |
+| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis MRI - Radiograph.webp\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis Histology - Histology.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E5 · Lymphocytic hypophysitis on MRI* | *Lecture Slides, E5 · Lymphocytic hypophysitis histology* |
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Normal vs Empty Sella - Diagram.png|560]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Normal vs Empty Sella - Diagram.webp|560]]
 
 *Lecture Slides, E5 · Normal sella versus empty sella*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Empty Sella MRI - Radiograph.png|400]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Empty Sella MRI - Radiograph.webp|400]]
 
 *Lecture Slides, E5 · Empty sella on MRI*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Kallmann Syndrome GnRH Neuron Migration Defect - Diagram.png|340]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Kallmann Syndrome GnRH Neuron Migration Defect - Diagram.webp|340]]
 
 *Lecture Slides, E5 · Kallmann syndrome, failed GnRH neuron migration*
 
-| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Adamantinomatous Craniopharyngioma Histology - Histology.png\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Papillary Craniopharyngioma Histology - Histology.png\|330]] |
+| ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Adamantinomatous Craniopharyngioma Histology - Histology.webp\|330]] | ![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Papillary Craniopharyngioma Histology - Histology.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E5 · Adamantinomatous craniopharyngioma* | *Lecture Slides, E5 · Papillary craniopharyngioma* |
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Apoplexy Mass Effects - Diagram.png|460]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Apoplexy Mass Effects - Diagram.webp|460]]
 
 *Lecture Slides, E5 · Pituitary apoplexy and mass effects*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Incidentaloma Evaluation and Management Algorithm - Algorithm.png|640]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Incidentaloma Evaluation and Management Algorithm - Algorithm.webp|640]]
 
 *Lecture Slides, E5 · Pituitary incidentaloma evaluation and management*
 
@@ -907,11 +907,11 @@ flowchart TD
     - Ventromedial lesions give hyperphagia
 - **Fröhlich syndrome is obesity with impaired growth, genital development, and puberty from a hypothalamic tumor, more often in boys**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Anatomy - Diagram.png|420]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Anatomy - Diagram.webp|420]]
 
 *Lecture Slides, E5 · Hypothalamic nuclei anatomy*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Functions and Lesion Manifestations Table - Diagram.png|620]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Functions and Lesion Manifestations Table - Diagram.webp|620]]
 
 *Lecture Slides, E5 · Hypothalamic nuclei functions and lesion manifestations*
 
@@ -929,14 +929,14 @@ flowchart TD
 - **Microadenomas are up to 1 cm and macroadenomas over 1 cm, nonfunctioning adenomas are usually gonadotroph, and apoplexy is sudden hemorrhage into an adenoma**
 - **Dopamine D2 blockers such as antipsychotics and metoclopramide raise prolactin, and a lactotroph macroadenoma gives a much higher prolactin than other causes**
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png|480]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.webp|480]]
 
 *Lecture Slides, E11 · Macroadenoma shrinkage on cabergoline with prolactin falling from 7248 to 9.2 ng/mL*
 
 - **Screen acromegaly with an age- and sex-adjusted IGF-1, and confirm with a 75 g glucose tolerance test, where a GH nadir under 1.0 ng/mL is normal and over 2.0 occurs in 85%**
 - **Transsphenoidal resection cures over 85% of microadenomas, 40 to 50% of macroadenomas, and about 20% with GH over 30 ng/mL or cavernous sinus invasion**
 
-![[Endo/Other/Media/E11 - Pituitary Diseases/Presenting Clinical Features of Acromegaly - Diagram.png|300]]
+![[Endo/Other/Media/E11 - Pituitary Diseases/Presenting Clinical Features of Acromegaly - Diagram.webp|300]]
 
 *Lecture Slides, E11 · Presenting features of acromegaly in percent*
 
@@ -966,35 +966,35 @@ flowchart TD
 | **Desmopressin** | V2 selective vasopressin analog | Diabetes insipidus, enuresis |
 | **Tolvaptan** | V2 blocker | SIADH |
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Vasopressin and Oxytocin Peptide Sequence Table - Diagram.png|620]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Vasopressin and Oxytocin Peptide Sequence Table - Diagram.webp|620]]
 
 *Lecture Slides, E6 · Vasopressin and oxytocin peptide sequences*
 
-![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin and Desmopressin Structure - Diagram.png|540]]
+![[Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin and Desmopressin Structure - Diagram.webp|540]]
 
 *Lecture Slides, E7 · Vasopressin and desmopressin structure*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Human Growth Hormone Structure and Actions - Diagram.png|560]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Human Growth Hormone Structure and Actions - Diagram.webp|560]]
 
 *Lecture Slides, E6 · Human growth hormone structure and actions*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Somatostatin Peptides and Octreotide full slide - Diagram.png|560]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Somatostatin Peptides and Octreotide full slide - Diagram.webp|560]]
 
 *Lecture Slides, E6 · Somatostatin peptides and octreotide*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/GnRH and Leuprolide Peptide Sequence - Diagram.png|620]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/GnRH and Leuprolide Peptide Sequence - Diagram.webp|620]]
 
 *Lecture Slides, E6 · GnRH and leuprolide peptide sequences*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Leuprolide Depot Serum Testosterone Over Time - Diagram.png|540]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Leuprolide Depot Serum Testosterone Over Time - Diagram.webp|540]]
 
 *Lecture Slides, E6 · Serum testosterone after a leuprolide depot*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Degarelix vs Leuprolide Testosterone Response - Diagram.png|540]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Degarelix vs Leuprolide Testosterone Response - Diagram.webp|540]]
 
 *Lecture Slides, E6 · Testosterone response to degarelix and leuprolide*
 
-![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Cabergoline Trial Prolactin and Ovulation Response - Diagram.png|500]]
+![[Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Cabergoline Trial Prolactin and Ovulation Response - Diagram.webp|500]]
 
 *Lecture Slides, E6 · Cabergoline, prolactin and ovulation response*
 
@@ -1012,11 +1012,11 @@ flowchart TD
 - ACTH is rarely used because corticosteroids work orally, and cosyntropin is mainly a diagnostic test
 - **Vasopressin raises von Willebrand factor, and desmopressin lacks vasoconstriction**
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Management Algorithm - Algorithm.png|520]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Management Algorithm - Algorithm.webp|520]]
 
 *Lecture Slides, E5 · Acromegaly management algorithm*
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Treatment Algorithm - Algorithm.png|520]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Treatment Algorithm - Algorithm.webp|520]]
 
 *Lecture Slides, E5 · Lactotroph tumor treatment algorithm*
 
@@ -1051,15 +1051,15 @@ flowchart TD
     - Lugol iodine treats thyroid storm and prepares a hyperthyroid gland for surgery because it lowers vascularity, and potassium iodide tablets protect the gland in a nuclear emergency
     - The Jod-Basedow effect is the opposite, an iodine load triggering hyperthyroidism in autonomous nodules or after iodine deficiency
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cell actions - Diagram.png|620]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cell actions - Diagram.webp|620]]
 
 *Lecture Slides, E1 · Thyroid follicular cell actions*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroglobulin synthesis and iodide transport - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroglobulin synthesis and iodide transport - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Thyroglobulin synthesis and iodide transport*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/T4 to T3 conversion and gene regulation - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/T4 to T3 conversion and gene regulation - Diagram.webp|560]]
 
 *Lecture Slides, E1 · T4 to T3 conversion and gene regulation*
 
@@ -1073,7 +1073,7 @@ flowchart TD
 - Know the seven steps of synthesis, iodide trapping, thyroglobulin synthesis, oxidation by thyroid peroxidase, organification, coupling, endocytosis, and proteolysis
     - **Lysosomal proteolysis of endocytosed iodinated thyroglobulin liberates T4 and T3 for release into blood**
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Action Within the Cell - Diagram.png|540]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Action Within the Cell - Diagram.webp|540]]
 
 *Lecture Slides, E10 · Thyroid hormone actions in a low-D2 and a high-D2 cell*
 
@@ -1088,15 +1088,15 @@ flowchart TD
     - Production rises 50% in pregnancy, and hCG has thyrotropic effects through the alpha subunit shared with TSH
 - With age TSH and T3 fall, T4 stays unchanged, and reverse T3 rises
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Direct and Indirect Effects on Cardiac Output - Diagram.png|580]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Direct and Indirect Effects on Cardiac Output - Diagram.webp|580]]
 
 *Lecture Slides, E10 · Direct and indirect effects of thyroid hormone on cardiac output*
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothalamic Pituitary Thyroid Axis Feedback - Diagram.png|520]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothalamic Pituitary Thyroid Axis Feedback - Diagram.webp|520]]
 
 *Lecture Slides, E10 · Hypothalamus, pituitary, thyroid, and peripheral feedback*
 
-![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.png|340]]
+![[Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.webp|340]]
 
 *Lecture Slides, E10 · Individuals with cretinism*
 
@@ -1134,11 +1134,11 @@ flowchart TD
 
 *Decision pathway · sorting thyrotoxicosis by uptake pattern*
 
-![[Endo/Other/Media/EX.6 - All About the Thyroid/RAIU scan patterns.png|560]]
+![[Endo/Other/Media/EX.6 - All About the Thyroid/RAIU scan patterns.webp|560]]
 
 *Brick, EX.6 · Radioactive iodine uptake scan patterns*
 
-![[Endo/Other/Media/EX.6 - All About the Thyroid/Autonomous hyperfunctioning nodule scan.png|420]]
+![[Endo/Other/Media/EX.6 - All About the Thyroid/Autonomous hyperfunctioning nodule scan.webp|420]]
 
 *Brick, EX.6 · Autonomous hyperfunctioning nodule scan*
 
@@ -1165,7 +1165,7 @@ flowchart TD
 - Thyroglobulin antibodies are in 60 to 80% of Hashimoto thyroiditis and are used mainly for monitoring after thyroid cancer, and they are not tested for autoimmune disease
     - The lecturer emphasizes TPO antibodies and TSH-receptor antibodies as the more useful antibody tests, and thyroglobulin antibodies can falsely lower thyroglobulin assays
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.png|620]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.webp|620]]
 
 *Lecture Slides, E12 · Thyroid autoantibody targets, disease, and function*
 
@@ -1192,15 +1192,15 @@ flowchart TD
     - It is associated with type 1 diabetes, pernicious anemia, vitiligo, Addison disease in polyglandular syndrome type 2, celiac disease, and Hashimoto thyroiditis
     - Hashimoto thyroiditis can coexist with or follow Graves disease, so think of it when thyroid function changes during follow-up
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.png|420]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.webp|420]]
 
 *Lecture Slides, E12 · Infiltrative ophthalmopathy of Graves disease*
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Gross - Gross.png\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Microscopic Panel 1 - Histology.png\|300]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Gross - Gross.webp\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Microscopic Panel 1 - Histology.webp\|300]] |
 |:--:|:--:|
 | *Lecture Slides, E12 · Beefy-red Graves gland* | *Lecture Slides, E12 · Hyperplastic follicles and scalloped colloid* |
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease RAIU - Radiograph.png|420]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease RAIU - Radiograph.webp|420]]
 
 *Lecture Slides, E12 · Diffuse increased uptake in Graves disease*
 
@@ -1212,11 +1212,11 @@ flowchart TD
     - Complications include primary thyroid lymphoma, a possible increased papillary carcinoma risk, cardiovascular disease, and osteopenia from excess replacement
     - Atypia on aspiration can be reactive, the capsule stays intact, and uptake is low because the enlargement is infiltrate and not hyperplasia
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Gross - Gross.png\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 2 - Histology.png\|300]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Gross - Gross.webp\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 2 - Histology.webp\|300]] |
 |:--:|:--:|
 | *Lecture Slides, E12 · Fish-flesh Hashimoto gland* | *Lecture Slides, E12 · Lymphoid follicles with germinal centers* |
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 3 - Histology.png|420]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 3 - Histology.webp|420]]
 
 *Lecture Slides, E12 · Hürthle cells with lymphocytes in Hashimoto thyroiditis*
 
@@ -1230,7 +1230,7 @@ flowchart TD
 - De Quervain thyroiditis is treated with NSAIDs or steroids and Riedel thyroiditis with glucocorticoids, tamoxifen, and rituximab in IgG4-related disease, and postpartum thyroiditis with beta-blockers and levothyroxine if hypothyroid
 - Riedel thyroiditis is rare but the lecturer says it is very important to understand, because its fibrosis goes outside the capsule while that of Hashimoto thyroiditis does not
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/De Quervain Thyroiditis Microscopic - Histology.png\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Microscopic High Power - Histology.png\|300]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/De Quervain Thyroiditis Microscopic - Histology.webp\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Microscopic High Power - Histology.webp\|300]] |
 |:--:|:--:|
 | *Lecture Slides, E12 · Giant cells in de Quervain thyroiditis* | *Lecture Slides, E12 · Hyalinized fibrosis without Hürthle cells* |
 
@@ -1248,15 +1248,15 @@ flowchart TD
     - It is usually euthyroid with patchy uptake, some nodules become autonomous in Plummer disease, and dysphagia, dyspnea, and superior vena cava obstruction are the compressive effects
     - The slide calls it overwhelmingly benign and also quotes a cancer frequency of 25 to 60%, and an asymmetric nodule may be cancer
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Colloid Goiter Iodine Deficiency - Clinical Photo.png\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Gross Specimen - Gross.png\|300]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Colloid Goiter Iodine Deficiency - Clinical Photo.webp\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Gross Specimen - Gross.webp\|300]] |
 |:--:|:--:|
 | *Lecture Slides, E12 · Endemic goiter from iodine deficiency* | *Lecture Slides, E12 · Multinodular goiter gross specimen* |
 
-| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter RAIU Patchy Uptake - Radiograph.png\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.png\|300]] |
+| ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter RAIU Patchy Uptake - Radiograph.webp\|300]] | ![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.webp\|300]] |
 |:--:|:--:|
 | *Lecture Slides, E12 · Patchy uptake in multinodular goiter* | *Lecture Slides, E12 · Hot nodules in toxic multinodular goiter* |
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Pathogenesis of Multinodular Goiter - Diagram.png|520]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Pathogenesis of Multinodular Goiter - Diagram.webp|520]]
 
 *Lecture Slides, E12 · Chronic TSH stimulation to autonomous function in multinodular goiter*
 
@@ -1278,7 +1278,7 @@ flowchart TD
 | Deiodination of T4 | Propylthiouracil |
 
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Pharmacologic Properties of Levothyroxine and Liothyronine Table - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Pharmacologic Properties of Levothyroxine and Liothyronine Table - Diagram.webp|520]]
 
 *Lecture Slides, E15 · Levothyroxine and liothyronine properties*
 
@@ -1295,24 +1295,24 @@ flowchart TD
 - Agranulocytosis is the most serious adverse effect of both thioamides, and a sore throat or fever means stopping the drug and checking a blood count
 - Thioamides do not work in destructive thyroiditis because stored hormone leaks out, and thyroiditis gets supportive care and no radioactive ablation
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors Influencing Oral Levothyroxine Therapy Table - Diagram.png|420]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors Influencing Oral Levothyroxine Therapy Table - Diagram.webp|420]]
 
 *Lecture Slides, E15 · Factors influencing oral levothyroxine therapy*
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Methimazole and PTU Percent Euthyroid Over Time - Diagram.png|420]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Methimazole and PTU Percent Euthyroid Over Time - Diagram.webp|420]]
 
 *Lecture Slides, E15 · Percent of patients euthyroid over time on methimazole and PTU*
 
 - Chronic levothyroxine overtreatment gives subclinical hyperthyroidism with osteoporosis and fractures, and the TSH reference range and the antithyroid pharmacokinetic table are not to be memorized
 - Myxedema coma is treated with an IV T4 load and IV corticosteroids, and thyroid storm with a thioamide, iodide an hour later, propranolol, and hydrocortisone
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.png|560]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.webp|560]]
 
 *Lecture Slides, E15 · Thyroid storm drugs and doses*
 
 - Graves orbitopathy follows orbital fibroblasts stimulated by TSH receptor antibodies, can worsen after radioactive iodine, does not track thyroid hormone levels, and is helped by stopping smoking and by teprotumumab, an IGF-1 receptor antibody that is very costly
 
-![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.png|520]]
+![[Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.webp|520]]
 
 *Lecture Slides, E15 · Orbital fibroblast pathway in Graves orbitopathy*
 
@@ -1328,25 +1328,25 @@ flowchart TD
 - The lecturer says to ask where each tumor comes from, what it looks like, how it spreads, and what that means for diagnosis and treatment, and the cell of origin explains the marker and the treatment
     - Papillary, follicular, oncocytic, poorly differentiated, and anaplastic carcinoma come from follicular cells, medullary carcinoma comes from calcitonin-producing C cells, and primary thyroid lymphoma comes from lymphoid cells
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Classification of Thyroid Tumors by Cellular Origin - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Classification of Thyroid Tumors by Cellular Origin - Diagram.webp|560]]
 
 *Lecture Slides, E18 · Thyroid tumors by follicular, C cell, and lymphoid origin*
 
 - Papillary carcinoma is the most common, recognized by optically clear Orphan Annie nuclei with grooves and pseudoinclusions, with psammoma bodies optional, spreading through lymphatics to cervical nodes, with BRAF V600E or RET and NTRK fusions, and childhood head and neck radiation is a key risk factor
     - Ultrasound microcalcifications correspond to psammoma bodies, which the faculty emphasized
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.webp|420]]
 
 *Lecture Slides, E18 · Papillary carcinoma histology*
 
 - Follicular and oncocytic carcinoma look like their benign adenomas and are proven only by capsular or vascular invasion, so FNA cannot decide and surgical histology is needed
     - Follicular carcinoma spreads through blood to lung and bone, with RAS-like changes and PAX8::PPARG, and oncocytic carcinoma, formerly Hürthle cell carcinoma, has large granular pink cells and reduced radioiodine uptake
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.webp|420]]
 
 *Lecture Slides, E18 · Follicular carcinoma with vascular invasion*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Oncocytic Thyroid Carcinoma - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Oncocytic Thyroid Carcinoma - Histology.webp|420]]
 
 *Lecture Slides, E18 · Oncocytic carcinoma*
 
@@ -1360,24 +1360,24 @@ flowchart TD
 
 - Anaplastic carcinoma is an undifferentiated emergency in older adults with a rapidly enlarging hard neck mass, hoarseness, dysphagia, or stridor, so the airway comes first, lymphoma is the differential, radioiodine fails, and BRAF V600E disease is treated with dabrafenib plus trametinib
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo.png|520]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo.webp|520]]
 
 *Lecture Slides, E18 · Anaplastic carcinoma neck masses*
 
 - Medullary carcinoma comes from C cells, shows amyloid, is followed by calcitonin and CEA, needs germline RET testing in every patient, and does not respond to radioactive iodine
     - MEN2A has medullary carcinoma, pheochromocytoma, and hyperparathyroidism, MEN2B has early medullary carcinoma, pheochromocytoma, mucosal neuromas, and Marfanoid habitus, and pheochromocytoma must be excluded with metanephrines before thyroid surgery
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Thyroid Carcinoma - Histology.png|420]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Thyroid Carcinoma - Histology.webp|420]]
 
 *Lecture Slides, E18 · Medullary carcinoma with amyloid*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/MEN2 RET-associated Key Outline - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/MEN2 RET-associated Key Outline - Diagram.webp|560]]
 
 *Lecture Slides, E18 · MEN2 key outline*
 
 - Primary thyroid lymphoma is a B-cell tumor linked to Hashimoto thyroiditis, presents as a rapidly enlarging mass, and is sampled by core biopsy and treated with lymphoma-directed therapy and not routine thyroidectomy
 
-| ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Tracheal Compression - CT.png\|300]] | ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.png\|300]] |
+| ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Tracheal Compression - CT.webp\|300]] | ![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.webp\|300]] |
 |:--:|:--:|
 | *Lecture Slides, E18 · CT with tracheal compression* | *Lecture Slides, E18 · Lymphocytic infiltration of the thyroid* |
 
@@ -1385,28 +1385,28 @@ flowchart TD
     - A low TSH leads to a radionuclide scan, where a hot nodule is rarely malignant and a cold nodule is mostly benign, so cold does not prove cancer
     - FNA shows papillary nuclei and cannot see invasion, thyroglobulin follows treated differentiated cancer and is not a test for a new nodule, and calcitonin and CEA follow medullary carcinoma
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.webp|560]]
 
 *Lecture Slides, E18 · Diagnostic approach to a thyroid nodule*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Radionuclide Scanning in Thyroid Nodules - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Radionuclide Scanning in Thyroid Nodules - Diagram.webp|560]]
 
 *Lecture Slides, E18 · Hot and cold nodules on radionuclide scanning*
 
 - AJCC staging predicts death and ATA recurrence risk predicts persistence or recurrence, and the ATA groups are low, low-intermediate, intermediate-high, and high, refined by dynamic risk assessment
     - Treatment is risk-adapted, with surveillance or lobectomy for low-risk papillary cancer, total thyroidectomy and selective radioiodine for extensive disease, and levothyroxine for TSH suppression
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/AJCC TNM Staging and ATA Recurrence Risk - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/AJCC TNM Staging and ATA Recurrence Risk - Diagram.webp|560]]
 
 *Lecture Slides, E18 · AJCC staging and ATA recurrence risk*
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Risk-Adapted Management of Differentiated Thyroid Cancer - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Risk-Adapted Management of Differentiated Thyroid Cancer - Diagram.webp|560]]
 
 *Lecture Slides, E18 · Risk-adapted management of differentiated thyroid cancer*
 
 - Medullary carcinoma gets surgery and selective RET inhibitors, anaplastic carcinoma gets airway assessment and rapid mutation testing, NTRK fusions respond to larotrectinib or entrectinib, and the lecturer says to recognize gene associations and not memorize signaling arrows
 
-![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary and Anaplastic Cancer Treatment - Diagram.png|560]]
+![[Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary and Anaplastic Cancer Treatment - Diagram.webp|560]]
 
 *Lecture Slides, E18 · Medullary and anaplastic cancer treatment*
 
@@ -1424,23 +1424,23 @@ flowchart TD
 > - **PTH acting on the kidney is the most important hormone and organ pair, because the kidney alone separates calcium from phosphate, and brief PTH builds bone while sustained PTH resorbs it**
 > - **Bisphosphonates are first-line for osteoporosis but only stabilize bone, because formation needs resorption pits, while teriparatide and romosozumab build bone and denosumab replaces bisphosphonates when GFR is below 30**
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.png|440]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.webp|440]]
 
 *Brick, EX.7 · Calcium fractions in blood*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Acidemia and alkalemia on ionized calcium.png|440]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Acidemia and alkalemia on ionized calcium.webp|440]]
 
 *Brick, EX.7 · Acidemia and alkalemia and ionized calcium*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium regulation loop.png|400]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium regulation loop.webp|400]]
 
 *Brick, EX.7 · Calcium regulation loop*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.png|560]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.webp|560]]
 
 *Brick, EX.7 · PTH release and actions*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Chief cell calcium sensing - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Chief cell calcium sensing - Diagram.webp|560]]
 
 *Lecture Slides, E1 · Chief cell calcium sensing*
 
@@ -1463,7 +1463,7 @@ flowchart LR
 
 *Schematic · vitamin D activation and the PTH step*
 
-![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.png|560]]
+![[Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.webp|560]]
 
 *Brick, EX.7 · Vitamin D activation*
 
@@ -1475,11 +1475,11 @@ flowchart LR
     - D3 is better absorbed, more stable, and more efficiently activated than D2, and oxalates and phytates reduce calcium absorption
     - A receptor defect causes vitamin D-dependent rickets type II, with high calcitriol and secondary hyperparathyroidism
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vitamin D Homeostasis - Diagram.png|500]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vitamin D Homeostasis - Diagram.webp|500]]
 
 *Lecture Slides, E16 · Vitamin D homeostasis with FGF23 and the vitamin D receptor*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/FGF23 Effects on Kidney and Intestine - Diagram.png|360]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/FGF23 Effects on Kidney and Intestine - Diagram.webp|360]]
 
 *Lecture Slides, E16 · FGF23 effects on kidney and intestine*
 
@@ -1504,11 +1504,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - **The kidney is also the direct target organ for PTH-stimulated calcitriol activation, whereas increased intestinal calcium absorption is an indirect effect mediated by calcitriol**
     - There are no PTH receptors in the gut, so PTH acts there only by raising calcitriol
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Proximal Tubule Phosphate Excretion - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Proximal Tubule Phosphate Excretion - Diagram.webp|420]]
 
 *Lecture Slides, E14 · PTH lowers proximal tubule phosphate reabsorption*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Distal Tubule Calcium Reabsorption - Diagram.png|440]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Distal Tubule Calcium Reabsorption - Diagram.webp|440]]
 
 *Lecture Slides, E14 · PTH raises distal tubule calcium reabsorption*
 
@@ -1516,11 +1516,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - **PTH receptors are on osteoblasts and not on osteoclasts, so PTH reaches osteoclasts only through osteoblast signals, M-CSF and RANKL**
     - RANKL binds RANK on the pre-osteoclast to drive differentiation and activation, and osteoprotegerin (OPG) is a decoy receptor that binds RANKL and blocks RANK
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Remodeling Cycle - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Remodeling Cycle - Diagram.webp|420]]
 
 *Lecture Slides, E14 · Bone remodeling cycle with catabolic and anabolic PTH phases*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Resorption RANK RANKL OPG Pathway - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Resorption RANK RANKL OPG Pathway - Diagram.webp|420]]
 
 *Lecture Slides, E14 · Osteoblast and osteoclast signaling through RANKL, RANK, and OPG*
 
@@ -1529,7 +1529,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - **Teriparatide, a PTH fragment, uses the intermittent effect to build bone in osteoporosis, and new bone formation is harder to achieve than blocking resorption**
     - Sustained excess PTH wastes bone most in the ribs, clavicles, pelvic girdle, and mandible
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.png|420]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.webp|420]]
 
 *Lecture Slides, E14 · Once-daily and continuous PTH pathways to bone formation and resorption*
 
@@ -1537,11 +1537,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - Sex steroids, calcitonin, and bisphosphonates inhibit resorption, and impact exercise and dietary calcium help, while long-term PTH excess, calcium deficiency, and bed rest or weightlessness cause loss
     - **Weigh the skeletal benefit of hormone replacement against its cardiovascular and thromboembolic risk, and separate relative risk from absolute risk**
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Balance Resorption and Synthesis - Diagram.png|500]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Balance Resorption and Synthesis - Diagram.webp|500]]
 
 *Lecture Slides, E14 · Calcium balance between resorption and synthesis and the factors that shift it*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/WHI Hormone Replacement Outcomes Table - Diagram.png|560]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/WHI Hormone Replacement Outcomes Table - Diagram.webp|560]]
 
 *Lecture Slides, E14 · Women's Health Initiative outcomes by randomization assignment*
 
@@ -1551,11 +1551,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - **After thyroidectomy the parathyroid glands may be stunned for several weeks, so plasma calcium has to be monitored and supplemented as needed**
 - **In chronic kidney disease phosphate retention raises FGF23, which lowers calcitriol and calcium and drives secondary hyperparathyroidism, and tumors that secrete PTHrP mimic PTH with a TGF-beta loop in bone**
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/FGF-23 Mediated Secondary Hyperparathyroidism - Diagram.png|460]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/FGF-23 Mediated Secondary Hyperparathyroidism - Diagram.webp|460]]
 
 *Lecture Slides, E14 · FGF23 pathway in early chronic kidney disease*
 
-![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTHrP Released by Cancer Cells - Diagram.png|500]]
+![[Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTHrP Released by Cancer Cells - Diagram.webp|500]]
 
 *Lecture Slides, E14 · PTHrP from tumor cells with a TGF-beta positive feedback loop*
 
@@ -1566,14 +1566,14 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - **Osteoblasts make RANKL and M-CSF to drive osteoclasts, osteoclasts carry RANK, osteocytes release sclerostin, and estrogen raises osteoblast OPG, a decoy receptor that blocks RANKL**
     - **Bone formation only occurs at the pits that resorption digs, so every antiresorptive also limits new formation, which is why these drugs stabilize bone and may raise density only after 6 to 12 months or never**
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoblast RANKL Osteoclast Differentiation - Diagram.png|520]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoblast RANKL Osteoclast Differentiation - Diagram.webp|520]]
 
 *Lecture Slides, E19 · RANKL signaling with OPG as a decoy receptor*
 
 - **Osteoporosis is resorption outrunning formation, with trabecular bone losing most, and estrogen or gonadal hormone loss makes osteoclasts dig deeper pits and remodel more often**
     - Spinal compression fractures and hip fractures are the common ones, and hip fracture raises 3-month mortality 5.75-fold in women and 7.95-fold in men
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram.png|520]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram.webp|520]]
 
 *Lecture Slides, E19 · Normal and osteoporotic bone*
 
@@ -1581,11 +1581,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - **Oral agents need an empty stomach and cause esophageal irritation, rapid IV zoledronate can injure the kidney, osteonecrosis of the jaw and atypical hip fractures are rare, and they are avoided below GFR 30**
     - Extract teeth 3 to 6 months before starting, because dental surgery and cancer-dose therapy raise osteonecrosis of the jaw risk, and bisphosphonates also treat hypercalcemia of malignancy, bone metastases, and Paget disease
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.png|420]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.webp|420]]
 
 *Lecture Slides, E19 · FPPS inhibition by nitrogen bisphosphonates*
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Antiresorptive Preparations in the United States Table - Diagram.png|520]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Antiresorptive Preparations in the United States Table - Diagram.webp|520]]
 
 *Lecture Slides, E19 · Antiresorptive preparations with dose and route*
 
@@ -1601,7 +1601,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - **For severe osteoporosis with fractures teriparatide builds bone first and an antiresorptive holds it, and with severe GERD IV ibandronate, IV zoledronic acid, or subcutaneous denosumab replaces oral alendronate**
 - **Paget disease is focal disorganized remodeling in men over 60 with high alkaline phosphatase, treated with bisphosphonates and not denosumab, and it is distinct from osteoporosis and osteomalacia**
 
-![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.png|420]]
+![[Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.webp|420]]
 
 *Lecture Slides, E19 · Bone mineral density change with therapies*
 
@@ -1622,15 +1622,15 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 
 - Albright hereditary osteodystrophy shows short stature, round face, and short fourth and fifth metacarpals
 
-![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Asymptomatic PHPT Surgical Indications - Table.png|620]]
+![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Asymptomatic PHPT Surgical Indications - Table.webp|620]]
 
 *Lecture Slides, E23 · Surgical indications in asymptomatic primary hyperparathyroidism*
 
-![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/DXA BMD Example - Diagram.png|560]]
+![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/DXA BMD Example - Diagram.webp|560]]
 
 *Lecture Slides, E23 · Reading a DXA bone density result*
 
-![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Albright Hereditary Osteodystrophy - Clinical Image.png|560]]
+![[Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Albright Hereditary Osteodystrophy - Clinical Image.webp|560]]
 
 *Lecture Slides, E23 · Albright hereditary osteodystrophy*
 
@@ -1674,11 +1674,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - Trousseau sign is carpal spasm from a blood pressure cuff above systolic pressure, and Chvostek sign is facial twitching when the facial nerve is tapped
     - Chronic disease adds ectopic and basal ganglia calcification, parkinsonism, cataracts, and abnormal dentition
 
-| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.png\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.png\|220]] |
+| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.webp\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.webp\|220]] |
 |:--:|:--:|
 | *Lecture Slides, E16 · Trousseau sign* | *Lecture Slides, E16 · Chvostek sign* |
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.png|520]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.webp|520]]
 
 *Lecture Slides, E16 · Hypocalcemia with a prolonged QT interval*
 
@@ -1686,11 +1686,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
     - A Looser zone is a radiolucent band of unmineralized osteoid at a stress site, also called a Milkman line or pseudofracture
     - Rickets shows widened growth plates, cupping, fraying, splaying, bowed bones, and a rachitic rosary
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vit D Deficiency Shoulder Radiograph - Radiograph.png|300]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vit D Deficiency Shoulder Radiograph - Radiograph.webp|300]]
 
 *Lecture Slides, E16 · Looser zone on a shoulder radiograph*
 
-| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Knee Radiograph - Radiograph.png\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Bowed Legs - Clinical Photo.png\|220]] |
+| ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Knee Radiograph - Radiograph.webp\|220]] | ![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Bowed Legs - Clinical Photo.webp\|220]] |
 |:--:|:--:|
 | *Lecture Slides, E16 · Cupping, fraying, and splaying at the knee* | *Lecture Slides, E16 · Bowed legs in rickets* |
 
@@ -1732,11 +1732,11 @@ flowchart TD
     - **A normal PTH with high calcium is inappropriately normal, so it counts as PTH-mediated disease**
     - **Low calcium with high PTH is a compensatory response, as in kidney disease or vitamin D deficiency**
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.png|420]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.webp|420]]
 
 *Lecture Slides, E16 · PTH against calcium sorts the disorders*
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Serum PTH versus Total Calcium Scatter Plot - Diagram.png|360]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Serum PTH versus Total Calcium Scatter Plot - Diagram.webp|360]]
 
 *Lecture Slides, E16 · Serum PTH against total calcium*
 
@@ -1752,7 +1752,7 @@ flowchart TD
 - **Genetic testing for primary hyperparathyroidism is for patients under 30, a family history, an atypical adenoma, or suspected MEN 1, MEN 2A, or jaw tumor syndrome**
 - **Hypercalcemia of malignancy is mostly PTHrP, with osteolysis in about 20% and rare calcitriol from lymphoma, and PTH is measured before PTHrP**
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia of Malignancy Mechanisms - Diagram.png|480]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia of Malignancy Mechanisms - Diagram.webp|480]]
 
 *Lecture Slides, E16 · Hypercalcemia of malignancy mechanisms*
 
@@ -1760,7 +1760,7 @@ flowchart TD
 - **Milk-alkali syndrome is hypercalcemia, metabolic alkalosis, and acute kidney injury from calcium carbonate or antacids**
 - **Thiazides and lithium can cause hypercalcemia, and hypercalcemia shortens the QT interval and can mimic myocardial infarction on ECG**
 
-![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.png|420]]
+![[Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.webp|420]]
 
 *Lecture Slides, E16 · ECG changes of hypercalcemia*
 
@@ -1772,7 +1772,7 @@ flowchart TD
 
 - **Primary hyperparathyroidism is a single adenoma in 80 to 85%, hyperplasia in 10 to 15%, multiple adenomas in about 5%, and carcinoma in under 1%, and all have increased cell proliferation and calcium-insensitive PTH release**
 
-![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Primary Hyperparathyroidism Causes Overview - Diagram.png|640]]
+![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Primary Hyperparathyroidism Causes Overview - Diagram.webp|640]]
 
 *Lecture Slides, E17 · Causes of primary hyperparathyroidism*
 
@@ -1780,7 +1780,7 @@ flowchart TD
 - **An adenoma is usually one encapsulated nodule with a compressed rim of normal gland, mostly chief cells, benign, and cured by removal**
     - Pleomorphism and mitoses can occur in an adenoma, so they do not prove carcinoma
 
-| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Nodular Focal Hyperplasia - Histology.png\|260]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Adenoma Pathology 1 - Histology.png\|260]] |
+| ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Nodular Focal Hyperplasia - Histology.webp\|260]] | ![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Adenoma Pathology 1 - Histology.webp\|260]] |
 |:--:|:--:|
 | *Lecture Slides, E17 · Nodular hyperplasia* | *Lecture Slides, E17 · Adenoma with a capsule and compressed rim* |
 
@@ -1788,7 +1788,7 @@ flowchart TD
     - It recurs after 2 to 4 years, about 25% metastasize to lung, liver, and bone, and lifelong follow-up is needed
     - CDC73 mutations occur in 70 to 100% of sporadic carcinomas and CCND1 mutations in about 90%, while adenomas show MEN1 mutations in 30 to 40% and cyclin D1 overexpression in about 40%
 
-![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.png|420]]
+![[Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.webp|420]]
 
 *Lecture Slides, E17 · Carcinoma invading the thyroid gland*
 
@@ -1820,19 +1820,19 @@ flowchart TD
 - **Capsular arteries send blood from cortex to medulla, so cortisol bathes the medulla and induces PNMT, which turns norepinephrine into epinephrine**
     - The right suprarenal vein drains into the inferior vena cava and the left into the left renal vein
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Zones and Hormones Released - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Zones and Hormones Released - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Zones and their hormones*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Blood Flow Within the Adrenal Gland - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Blood Flow Within the Adrenal Gland - Diagram.webp|640]]
 
 *Lecture Slides, E24 · Cortex-to-medulla blood flow*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/ACTH Signaling in Adrenocortical Cell full slide - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/ACTH Signaling in Adrenocortical Cell full slide - Diagram.webp|700]]
 
 *Lecture Slides, E24 · ACTH signaling and cholesterol supply*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Cortex Steroidogenesis Pathway - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Cortex Steroidogenesis Pathway - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Steroidogenesis by zone*
 
@@ -1851,7 +1851,7 @@ flowchart TD
 | **17α-hydroxylase and 17,20-lyase** | CYP17A1 | Smooth ER |
 | **3β-HSD** | HSD3B2 | Smooth ER |
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Steroidogenesis Enzyme Table full slide - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Steroidogenesis Enzyme Table full slide - Diagram.webp|640]]
 
 *Lecture Slides, E24 · Enzyme genes and cellular locations*
 
@@ -1865,11 +1865,11 @@ flowchart TD
     - **Licorice, genetic loss of the enzyme, or very high cortisol give hypertension and hypokalemia without high aldosterone**
 - **ACE inhibitors and ARBs lower the angiotensin II drive, and spironolactone and eplerenone block the receptor**
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Hyperkalemia Mechanism of Aldosterone Release - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Hyperkalemia Mechanism of Aldosterone Release - Diagram.webp|640]]
 
 *Lecture Slides, E24 · How hyperkalemia releases aldosterone*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.png|560]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.webp|560]]
 
 *Lecture Slides, E24 · 11β-HSD2 protects the mineralocorticoid receptor*
 
@@ -1882,23 +1882,23 @@ flowchart TD
     - Loss of the α1 effect explains refractory hypotension in adrenal crisis
     - It raises GFR, antagonizes ADH, suppresses GnRH, and can cause peptic ulcer, insomnia, or steroid psychosis
 
-![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/ACTH Axis Hypothalamic Pituitary Regulation - Diagram.png|400]]
+![[Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/ACTH Axis Hypothalamic Pituitary Regulation - Diagram.webp|400]]
 
 *Lecture Slides, E5 · ACTH axis regulation by the hypothalamus and pituitary*
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/ACTH and Cortisol Negative Feedback Loop - Diagram.png|480]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/ACTH and Cortisol Negative Feedback Loop - Diagram.webp|480]]
 
 *Lecture Slides, E9 · ACTH and cortisol negative feedback loop*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Circadian Rhythm of Cortisol and ACTH - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Circadian Rhythm of Cortisol and ACTH - Diagram.webp|640]]
 
 *Lecture Slides, E24 · Circadian and pulsatile cortisol and ACTH*
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Cortisol Actions on Muscle Liver and Adipose Tissue - Diagram.png|480]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Cortisol Actions on Muscle Liver and Adipose Tissue - Diagram.webp|480]]
 
 *Lecture Slides, E9 · Cortisol actions on muscle, liver, and adipose tissue*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cortisol Actions by Organ System - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cortisol Actions by Organ System - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Cortisol actions with the items to know in red*
 
@@ -1918,15 +1918,15 @@ flowchart TD
 | **β2** | Bronchial and vascular relaxation<br>prefers epinephrine |
 | **β3** | Lipolysis and bladder relaxation |
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Catecholamine Synthesis Pathway - Diagram.png|480]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Catecholamine Synthesis Pathway - Diagram.webp|480]]
 
 *Lecture Slides, E24 · Catecholamine synthesis from tyrosine*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenergic Receptor Actions - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenergic Receptor Actions - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Adrenergic receptor actions*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Disease Hormone Summary Table - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Disease Hormone Summary Table - Diagram.webp|700]]
 
 *Lecture Slides, E24 · Hormone patterns across adrenal disease*
 
@@ -1948,11 +1948,11 @@ flowchart TD
 - **Surgery treats unilateral adenoma, and spironolactone or eplerenone treat bilateral hyperplasia**
 - Adenomas are small, yellow, and do not atrophy the rest of the cortex, and spironolactone leaves eosinophilic spironolactone bodies
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Hyperaldosteronism Morphology Comparison - Diagram.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Hyperaldosteronism Morphology Comparison - Diagram.webp|640]]
 
 *Lecture Slides, E25 · Bilateral hyperplasia and spironolactone bodies in an adenoma*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Primary Aldosteronism Diagnostic Criteria - Algorithm.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Primary Aldosteronism Diagnostic Criteria - Algorithm.webp|700]]
 
 *Lecture Slides, E25 · Primary aldosteronism screening algorithm*
 
@@ -2029,19 +2029,19 @@ flowchart TD
 - **Crooke hyaline change in pituitary corticotrophs marks high circulating glucocorticoid**
 - **Treatment is surgery, steroid taper for iatrogenic disease, and cortisol-lowering drugs when surgery fails or must wait**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Etiologies - Diagram.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Etiologies - Diagram.webp|700]]
 
 *Lecture Slides, E25 · Causes of Cushing syndrome by ACTH dependence*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Diagnostic Workup - Algorithm.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Diagnostic Workup - Algorithm.webp|640]]
 
 *Lecture Slides, E25 · Cushing syndrome diagnostic algorithm*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Morphology Comparison - Diagram.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Morphology Comparison - Diagram.webp|640]]
 
 *Lecture Slides, E25 · Adrenal atrophy versus hyperplasia and Crooke hyaline change*
 
-| ![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Body Features - Diagram.png\|330]] |
+| ![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Body Features - Diagram.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E24 · Wide purple striae* | *Lecture Slides, E24 · Body features of Cushing syndrome* |
 
@@ -2054,7 +2054,7 @@ flowchart TD
 - **CAH is autosomal recessive, cortisol is low in every form, and the resulting high ACTH enlarges the adrenals**
 - **21-hydroxylase deficiency is 90% or more of cases, 11β-hydroxylase about 5%, and 17α-hydroxylase under 1%**
 
-![[Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.png|640]]
+![[Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.webp|640]]
 
 *Brick, EX.8 · CAH pathway and enzyme deficiency*
 
@@ -2100,19 +2100,19 @@ flowchart TD
 - **Undertreated men can develop testicular adrenal rest tumors and infertility, which may reverse with ACTH suppression**
     - Undertreated women have anovulation from androgen and progesterone excess
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/21-Hydroxylase Deficiency Pathway - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/21-Hydroxylase Deficiency Pathway - Diagram.webp|700]]
 
 *Lecture Slides, E24 · 21-hydroxylase deficiency*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta-Hydroxylase Deficiency Pathway - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta-Hydroxylase Deficiency Pathway - Diagram.webp|700]]
 
 *Lecture Slides, E24 · 11β-hydroxylase deficiency*
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/17 Alpha-Hydroxylase Deficiency Pathway - Diagram.png|700]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/17 Alpha-Hydroxylase Deficiency Pathway - Diagram.webp|700]]
 
 *Lecture Slides, E24 · 17α-hydroxylase deficiency*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/CAH Newborn Screening - Algorithm.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/CAH Newborn Screening - Algorithm.webp|640]]
 
 *Lecture Slides, E25 · Newborn screening and cosyntropin stimulation*
 
@@ -2149,27 +2149,27 @@ flowchart TD
 > - **One man has weight loss, standing hypotension, sodium 126, potassium 5.7, glucose 50, and dark palmar creases, which is Addison disease**
 > - **Another has central weight gain, striae, blood pressure 165/105, potassium 3.0, glucose 155, and high ACTH, which is ACTH-dependent Cushing syndrome**
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Primary vs Secondary Hypoadrenocorticism - Diagram.png|358]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Primary vs Secondary Hypoadrenocorticism - Diagram.webp|358]]
 
 *Lecture Slides, E9 · Primary versus secondary hypoadrenocorticism*
 
-![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Addison Disease Diagnostic Flowchart - Algorithm.png|620]]
+![[Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Addison Disease Diagnostic Flowchart - Algorithm.webp|620]]
 
 *Lecture Slides, E9 · Flowchart for the cause of Addison disease*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency HPA Axis - Diagram.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency HPA Axis - Diagram.webp|420]]
 
 *Lecture Slides, E25 · Primary, secondary, and tertiary insufficiency*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency Diagnostic Workup - Algorithm.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency Diagnostic Workup - Algorithm.webp|700]]
 
 *Lecture Slides, E25 · Adrenal insufficiency diagnostic algorithm*
 
-| ![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Addison Disease Skin Crease Pigmentation - Clinical Photo.png\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Glands Cut Section in Addison Disease - Gross.png\|330]] |
+| ![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Addison Disease Skin Crease Pigmentation - Clinical Photo.webp\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Glands Cut Section in Addison Disease - Gross.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E24 · Skin crease pigmentation* | *Lecture Slides, E25 · Shrunken Addison adrenals* |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.png\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.png\|330]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.webp\|330]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E25 · Bilateral adrenal hemorrhage* | *Lecture Slides, E25 · Petechial rash of meningococcemia* |
 
@@ -2179,7 +2179,7 @@ flowchart TD
 - **CAH glands are huge, cerebriform, and tan-brown from lipid depletion, while ACTH hyperplasia and adenomas are yellow**
 - Nodular hyperplasia can become autonomous, and pigmented micronodular disease (PRKAR1A, Carney complex) carries lipofuscin
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Gross Patterns Labeled - Diagram.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Gross Patterns Labeled - Diagram.webp|640]]
 
 *Lecture Slides, E25 · Diffuse, macronodular, and pigmented micronodular hyperplasia*
 
@@ -2199,15 +2199,15 @@ flowchart TD
     - **Judge imaging for cancer, then test hormone function**
     - **Biopsy only for suspected metastasis and only after pheochromocytoma is excluded**
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Gross.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Histology.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Gross.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Histology.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides, E25 · Adenoma on CT* | *Lecture Slides, E25 · Adenoma gross* | *Lecture Slides, E25 · Adenoma with pseudocapsule* |
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Cut Surface - Gross.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma High Power - Histology.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Cut Surface - Gross.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma High Power - Histology.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides, E25 · Carcinoma on CT* | *Lecture Slides, E25 · Hemorrhagic carcinoma* | *Lecture Slides, E25 · Pleomorphic carcinoma cells* |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Diagnosis and Risk - Algorithm.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Diagnosis and Risk - Algorithm.webp|420]]
 
 *Lecture Slides, E25 · Reticulin algorithm and carcinoma risk groups*
 
@@ -2230,23 +2230,23 @@ flowchart TD
     - Findings include abdominal mass, opsoclonus-myoclonus, Horner syndrome, and raccoon eyes
     - **MYCN amplification is unfavorable, while stage 4S and age under 18 months are favorable**
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cut Surface - Gross.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Neurosecretory Granules - EM.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cut Surface - Gross.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Neurosecretory Granules - EM.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides, E25 · Pheochromocytoma on MRI* | *Lecture Slides, E25 · Cut surface* | *Lecture Slides, E25 · Neurosecretory granules* |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cell Nests Labeled - Histology.png|480]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cell Nests Labeled - Histology.webp|480]]
 
 *Lecture Slides, E25 · Zellballen nests with sustentacular cells*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.webp|640]]
 
 *Lecture Slides, E25 · Evaluation of suspected pheochromocytoma*
 
-| ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Abdomen - CT.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Cut Surface - Gross.png\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Homer-Wright Pseudorosettes - Histology.png\|220]] |
+| ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Abdomen - CT.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Cut Surface - Gross.webp\|220]] | ![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Homer-Wright Pseudorosettes - Histology.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides, E25 · Neuroblastoma crossing the midline* | *Lecture Slides, E25 · Lobulated cut surface* | *Lecture Slides, E25 · Homer-Wright pseudorosettes* |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastic Tumor Classification - Diagram.png|640]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastic Tumor Classification - Diagram.webp|640]]
 
 *Lecture Slides, E25 · Neuroblastic tumors by maturation*
 
@@ -2260,7 +2260,7 @@ flowchart TD
 | **Dexamethasone** | **About 25 to 30** | Negligible | 24 to 72 h |
 | **Fludrocortisone** | 10 | **Very high, 200 to 500** | 8 to 12 h |
 
-![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Synthetic Corticosteroid Relative Potency Table full slide - Diagram.png|640]]
+![[Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Synthetic Corticosteroid Relative Potency Table full slide - Diagram.webp|640]]
 
 *Lecture Slides, E24 · Relative potency of adrenal and synthetic steroids*
 
@@ -2391,7 +2391,7 @@ flowchart TD
     - **GLUT1 to 3 are insulin-independent, with GLUT1 at the blood-brain barrier, in red cells, and in the placenta, while GLUT4 is insulin-dependent**
     - Know insulin's anabolic effects as well
 
-![[Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.png|480]]
+![[Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.webp|480]]
 
 *Brick, EX.12 · Hypothalamic lesion syndromes*
 
@@ -2404,11 +2404,11 @@ flowchart TD
     - **Hormone-sensitive lipase (HSL) mobilizes stored adipocyte triglycerides into free fatty acids for hepatic β-oxidation and ketogenesis during fasting, whereas lipoprotein lipase (LPL) acts on circulating chylomicrons and VLDL**
     - **The brain and red cells need glucose, the brain adapts to ketones over a couple of days of fasting, and the kidney may supply 20 to 30% of glucose in long starvation**
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Glucose Utilization in the Digestive Phase - Diagram.png|480]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Glucose Utilization in the Digestive Phase - Diagram.webp|480]]
 
 *Lecture Slides, E20 · Glucose utilization in the digestive phase*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Utilization in the Fasting Phase - Diagram.png|480]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Utilization in the Fasting Phase - Diagram.webp|480]]
 
 *Lecture Slides, E20 · Energy utilization in the fasting phase*
 
@@ -2416,7 +2416,7 @@ flowchart TD
     - **Glucagon acts almost only on liver, epinephrine acts on muscle and fat and raises cardiac output to deliver fuel, cortisol and thyroid hormone are permissive, and growth hormone is lipolytic and lowers insulin sensitivity**
     - **Glucagon plus epinephrine gives the sum of their effects on blood glucose, and adding cortisol gives a prolonged synergistic response**
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Hormone Interactions on Blood Glucose - Diagram.png|480]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Hormone Interactions on Blood Glucose - Diagram.webp|480]]
 
 *Lecture Slides, E20 · Blood glucose with cortisol, glucagon, epinephrine, pairs, and all three*
 
@@ -2425,15 +2425,15 @@ flowchart TD
     - Glucose taken during a race can trigger insulin release, and overdrinking water can cause hyponatremia that mimics hypoglycemia
     - After exercise muscle is anabolic while liver and fat are catabolic, under insulin, glucagon, and epinephrine together
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise at 50 Percent VO2 max - Diagram.png|360]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise at 50 Percent VO2 max - Diagram.webp|360]]
 
 *Lecture Slides, E20 · Steady plasma glucose in exercise*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.png|360]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.webp|360]]
 
 *Lecture Slides, E20 · Falling plasma insulin in exercise*
 
-![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png|420]]
+![[Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.webp|420]]
 
 *Lecture Slides, E20 · Falling respiratory quotient in prolonged exercise*
 
@@ -2465,7 +2465,7 @@ flowchart TD
     - Exercise lowers visceral fat in a dose-dependent way
 - Heredity explains about 30 to 40% of the variation in weight
 
-![[Endo/Other/Media/E22 - Body Weight Control/Experimental Set-Point Energy Expenditure vs Body Weight - Diagram.png|480]]
+![[Endo/Other/Media/E22 - Body Weight Control/Experimental Set-Point Energy Expenditure vs Body Weight - Diagram.webp|480]]
 
 *Lecture Slides, E22 · Energy expenditure moves more than predicted when weight is forced up or down*
 
@@ -2480,7 +2480,7 @@ flowchart TD
 - **Ghrelin from the stomach rises about 30 minutes before a meal and stimulates NPY neurons, which leptin and insulin inhibit**
 - **GLP-1 suppresses appetite, slows gastric emptying, and raises insulin, and its native half-life is only about 2 minutes**
 
-![[Endo/Other/Media/E22 - Body Weight Control/Peripheral Control of Appetite - Diagram.png|600]]
+![[Endo/Other/Media/E22 - Body Weight Control/Peripheral Control of Appetite - Diagram.webp|600]]
 
 *Lecture Slides, E22 · Adiposity signals and gut hormones acting on the brain*
 
@@ -2519,19 +2519,19 @@ flowchart TD
 - Basic labs are CBC, CMP, lipids, hemoglobin A1c, and TSH
 - Genetic causes include MC4R mutation, leptin deficiency, and Prader-Willi syndrome
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.png|700]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.webp|700]]
 
 *Lecture Slides, E21 · Preclinical versus clinical obesity*
 
-![[Endo/Other/Media/E22 - Body Weight Control/BMI as Screen for Body Fat Table - Diagram.png|640]]
+![[Endo/Other/Media/E22 - Body Weight Control/BMI as Screen for Body Fat Table - Diagram.webp|640]]
 
 *Lecture Slides, E22 · BMI as a screening test for body fat*
 
-![[Endo/Other/Media/E22 - Body Weight Control/Abdominal Fat MRI Obese Woman vs Man - Radiograph.png|640]]
+![[Endo/Other/Media/E22 - Body Weight Control/Abdominal Fat MRI Obese Woman vs Man - Radiograph.webp|640]]
 
 *Lecture Slides, E22 · Visceral and subcutaneous fat in an obese woman and man*
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Abdominal Striae in Hypercortisolemia - Clinical Photo.png|300]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Abdominal Striae in Hypercortisolemia - Clinical Photo.webp|300]]
 
 *Lecture Slides, E21 · Abdominal striae of hypercortisolism*
 
@@ -2542,7 +2542,7 @@ flowchart TD
 - **Use person-first language such as a person with obesity and shared decisions, and combine nutrition, activity, behavior therapy, drugs, and surgery**
 - After weight loss leptin and insulin fall and ghrelin rises, so NPY and AgRP rise, α-MSH, TRH, and MC4R signaling fall, and resting rate slows more than predicted
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.png|700]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.webp|700]]
 
 *Lecture Slides, E21 · Neurohormonal changes that favor regain*
 
@@ -2561,11 +2561,11 @@ flowchart TD
 - Orforglipron is an oral nonpeptide GLP-1 agonist
 - Metformin is not an approved anti-obesity drug
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Naltrexone Bupropion Action on POMC Neurons - Diagram.png|480]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Naltrexone Bupropion Action on POMC Neurons - Diagram.webp|480]]
 
 *Lecture Slides, E21 · NPY and AgRP neurons beside POMC neurons*
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.png|640]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.webp|640]]
 
 *Lecture Slides, E21 · Total weight loss from baseline by treatment, not placebo-subtracted*
 
@@ -2595,11 +2595,11 @@ flowchart TD
     - **The liver removes up to about half of insulin on the first pass but little C-peptide**
     - C-peptide has the longer half-life, while insulin lasts about 10 minutes and is also cleared by the kidney
 
-| ![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Pancreatic Islet Panels - Histology.png\|330]] | ![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Human Pancreatic Islet - Immunofluorescence.png\|330]] |
+| ![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Pancreatic Islet Panels - Histology.webp\|330]] | ![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Human Pancreatic Islet - Immunofluorescence.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides, E28 · Islet among exocrine acini* | *Lecture Slides, E28 · Insulin red and glucagon green* |
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Proinsulin Processing to Insulin and C-peptide full slide - Diagram.png|600]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Proinsulin Processing to Insulin and C-peptide full slide - Diagram.webp|600]]
 
 *Lecture Slides, E28 · Proinsulin processing to insulin and C-peptide*
 
@@ -2642,19 +2642,19 @@ flowchart TD
 - **GLP-1 works through Gs and cAMP only when glucose is high, also inhibits glucagon, and is destroyed by DPP-4 within minutes**
 - Prolonged high free fatty acids can blunt the β cell response to glucose
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Incretin Stimulation of Beta Cell - Diagram.png|700]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Incretin Stimulation of Beta Cell - Diagram.webp|700]]
 
 *Lecture Slides, E28 · Glucose and GLP-1 stimulation of the beta cell*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.png|640]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.webp|640]]
 
 *Lecture Slides, E28 · Incretin effect with matched plasma glucose*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Biphasic Insulin Secretion full slide - Diagram.png|600]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Biphasic Insulin Secretion full slide - Diagram.webp|600]]
 
 *Lecture Slides, E28 · Biphasic insulin secretion*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Insulin Secretion - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Insulin Secretion - Diagram.webp|520]]
 
 *Lecture Slides, E28 · Integrated control of insulin secretion*
 
@@ -2675,11 +2675,11 @@ flowchart TD
 - **Insulin drives potassium and some phosphate into cells**
 - **A fall in insulin acts like adding a catabolic hormone**
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Actions of Insulin Stop and Go full slide - Diagram.png|600]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Actions of Insulin Stop and Go full slide - Diagram.webp|600]]
 
 *Lecture Slides, E28 · Pathways insulin stops and starts*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Adipose Lipid Storage and Insulin - Diagram.png|600]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Adipose Lipid Storage and Insulin - Diagram.webp|600]]
 
 *Lecture Slides, E28 · Lipoprotein lipase and hormone-sensitive lipase under insulin*
 
@@ -2701,11 +2701,11 @@ flowchart TD
 - **Somatostatin inhibits both insulin and glucagon**, and its larger role is probably slowing digestion
 - **In prolonged exercise the insulin-to-glucagon ratio favors glucagon, and fatigue comes from running out of glucose stores and not fat**
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Glucagon Secretion - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Glucagon Secretion - Diagram.webp|520]]
 
 *Lecture Slides, E28 · Integrated control of glucagon secretion*
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Hepatic Glucagon Metabolic Pathways - Diagram.png|640]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Hepatic Glucagon Metabolic Pathways - Diagram.webp|640]]
 
 *Lecture Slides, E28 · Liver pathways in the fed and fasting phases*
 
@@ -2716,7 +2716,7 @@ flowchart TD
     - High glucose lowers the measured sodium
 - **Long exposure to high glucose and fatty acids drives oxidative stress, glycation end products, and vascular, kidney, eye, and nerve damage**
 
-![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin Deficiency Metabolic Flowchart - Diagram.png|520]]
+![[Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin Deficiency Metabolic Flowchart - Diagram.webp|520]]
 
 *Lecture Slides, E28 · Metabolic consequences of insulin deficiency*
 
@@ -2761,7 +2761,7 @@ flowchart TD
 - **A honeymoon phase of partial beta-cell recovery can follow the start of insulin**
 - About 30% of children and 25% of adults with type 1 first present in DKA
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 Diabetes Progression Stages - Diagram.png|600]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 Diabetes Progression Stages - Diagram.webp|600]]
 
 *Lecture Slides, E31 · Stages of type 1 diabetes*
 
@@ -2791,7 +2791,7 @@ flowchart TD
 - Hemochromatosis and chronic pancreatitis cause insulin deficiency
 - Gestational diabetes is treated with diet, adding insulin if needed
 
-![[Endo/Other/Media/E32 - Interactive Case-Based Diabetes Review/Glucose Tolerance Curve Normal vs Type 2 Diabetes - Diagram.png|520]]
+![[Endo/Other/Media/E32 - Interactive Case-Based Diabetes Review/Glucose Tolerance Curve Normal vs Type 2 Diabetes - Diagram.webp|520]]
 
 *Lecture Slides, E32 · Glucose after a meal in normal people and type 2 diabetes*
 
@@ -2816,7 +2816,7 @@ flowchart TD
     - Consider metformin for age 25 to 59, BMI 35 or higher, fasting glucose 110 or higher, A1c 6.0% or higher, or prior gestational diabetes
     - Metformin helps less than lifestyle change
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Diagnostic Test Thresholds Table - Diagram.png|640]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Diagnostic Test Thresholds Table - Diagram.webp|640]]
 
 *Lecture Slides, E31 · Normal, prediabetes, and diabetes cutoffs*
 
@@ -2852,7 +2852,7 @@ flowchart TD
 | **Onset** | About a day | **Several days** |
 | **Clues** | Vomiting, abdominal pain, Kussmaul breathing | **Obtundation**, severe dehydration |
 
-![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png|600]]
+![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).webp|600]]
 
 *Brick, EX.11 · DKA compared with HHS*
 
@@ -2940,11 +2940,11 @@ flowchart TD
 | **UKPDS** | New type 2 | Microvascular benefit, later macrovascular benefit |
 | **ACCORD, ADVANCE, VADT** | Long-standing high-risk type 2 | Microvascular only<br>**higher mortality in ACCORD** |
 
-| ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.png\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.png\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.png\|220]] |
+| ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.webp\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.webp\|220]] | ![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.webp\|220]] |
 |:--:|:--:|:--:|
 | *Lecture Slides, E31 · Nonproliferative retinopathy* | *Lecture Slides, E31 · New vessels at the disc* | *Lecture Slides, E31 · Traction retinal detachment* |
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Albuminuria Classification Table - Diagram.png|600]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Albuminuria Classification Table - Diagram.webp|600]]
 
 *Lecture Slides, E31 · Albuminuria categories*
 
@@ -2981,11 +2981,11 @@ flowchart TD
 - **Regular insulin with glucose also treats severe hyperkalemia**
 - Puberty raises insulin resistance through growth hormone, and exercise lowers insulin need
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Preparation Time-Action Curves - Diagram.png|700]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Preparation Time-Action Curves - Diagram.webp|700]]
 
 *Lecture Slides, E35 · Time-action curves of insulin preparations*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Insulin Regimens Basal Bolus and Pump - Diagram.png|700]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Insulin Regimens Basal Bolus and Pump - Diagram.webp|700]]
 
 *Lecture Slides, E29 · Basal-bolus, twice-daily, and pump regimens*
 
@@ -3020,19 +3020,19 @@ flowchart TD
 | **30 to 44** | Lower dose, **do not start** |
 | **Below 30** | **Do not use** |
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Incretin Actions and DPP-4 Inhibition - Diagram.png|640]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Incretin Actions and DPP-4 Inhibition - Diagram.webp|640]]
 
 *Lecture Slides, E29 · Incretin actions and DPP-4 inhibition*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/SGLT2 Inhibitors Mechanism in the Nephron - Diagram.png|640]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/SGLT2 Inhibitors Mechanism in the Nephron - Diagram.webp|640]]
 
 *Lecture Slides, E29 · SGLT2 inhibition in the proximal tubule*
 
-![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Pioglitazone PPAR Mechanism - Diagram.png|480]]
+![[Endo/Other/Media/E29 - Medical Treatment of Diabetes/Pioglitazone PPAR Mechanism - Diagram.webp|480]]
 
 *Lecture Slides, E29 · Pioglitazone acting at PPARγ and RXR*
 
-![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.png|700]]
+![[Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.webp|700]]
 
 *Lecture Slides, E35 · Metformin dosing by eGFR and lactic acidosis symptoms*
 
@@ -3071,7 +3071,7 @@ flowchart TD
 - Semaglutide carries kidney and MASH indications, and tirzepatide a sleep apnea indication
 - Pioglitazone is avoided with heart failure
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.png|700]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.webp|700]]
 
 *Lecture Slides, E31 · Glucose-lowering drug choice by goal*
 
@@ -3103,15 +3103,15 @@ flowchart TD
 - **Prescribe glucagon and train family and friends**
 - Chronic hyperglycemia may cause no discomfort while damage builds, which makes diabetes hard to manage
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Individualized A1C Goals by Health Status - Diagram.png|640]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Individualized A1C Goals by Health Status - Diagram.webp|640]]
 
 *Lecture Slides, E31 · A1c goals by health status*
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/CGM Time in Range Targets - Diagram.png|600]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/CGM Time in Range Targets - Diagram.webp|600]]
 
 *Lecture Slides, E31 · Time-in-range targets*
 
-![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hypoglycemia Symptoms and Treatment - Diagram.png|520]]
+![[Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hypoglycemia Symptoms and Treatment - Diagram.webp|520]]
 
 *Lecture Slides, E31 · Hypoglycemia symptoms and treatment steps*
 

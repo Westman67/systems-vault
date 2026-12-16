@@ -133,9 +133,9 @@ flowchart LR
     I --> J[Confirm restriction with low TLC; consider poor effort or severe air trapping]
 ```
 
-![[Pulmonary/Study Material/All Diagrams/34 - P37 Spirometry Quality and Pattern Interpretation Flow.png]]
+![[Pulmonary/Study Material/All Diagrams/34 - P37 Spirometry Quality and Pattern Interpretation Flow.webp]]
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Spirometry Quality and Pattern Interpretation Flow.png|Spirometry quality and pattern interpretation flow]]*
+*Rendered PNG: [[Pulmonary/Study Material/Diagrams/Spirometry Quality and Pattern Interpretation Flow.webp|Spirometry quality and pattern interpretation flow]]*
 
 ### Obstructive pattern
 

@@ -57,7 +57,7 @@ cssclasses:
 - The finer pattern of GnRH pulse timing and amplitude is for understanding since the interplay is all students need. [R20 Transcript pp. 5–6, Lecture Slides p. 14] <!-- emphasis-id:R20-EMPH-03 -->
 <!-- exam-guidance:R20:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.webp|420]]
 
 *Lecture Slides Photos, R20 · DVT rate with the pill and factor V Leiden, RLS p. 41*
 
@@ -93,7 +93,7 @@ cssclasses:
 - Bazedoxifene is not going to be tested. [R25 Transcript p. 7, RLS p. 65] <!-- emphasis-id:R25-EMPH-06 -->
 <!-- exam-guidance:R25:not-required:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R25/Aromatase Inhibitors Mechanism - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R25/Aromatase Inhibitors Mechanism - Diagram.webp|560]]
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors and the androgen to estrogen conversion, RLS p. 66*
 
@@ -196,7 +196,7 @@ cssclasses:
 - The normal physiological agonist for beta-3 receptors released from sympathetic nerve endings is norepinephrine. [R24 Transcript p. 7, Lecture Slides p. 10] <!-- emphasis-id:R24-EMPH-03 -->
 <!-- exam-guidance:R24:emphasized:end -->
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.webp|560]]
 
 *Lecture Slides Photos, R24 · Antimicrobials for uncomplicated lower UTI, RLS p. 7*
 

@@ -113,10 +113,10 @@ on generating pressure and not on ejecting blood."*
 
 **First Aid:** p. 289
 
-![[PV Loop Decreased Afterload.png]]
+![[PV Loop Decreased Afterload.webp]]
 *Decreased afterload (↓ESV, ↑SV)*
 
-![[PV Loop Increased Afterload.png]]
+![[PV Loop Increased Afterload.webp]]
 *Increased afterload on the PV loop — ↓SV as the primary change, contractility unchanged.*
 
 ## Retrieval prompts

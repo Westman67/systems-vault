@@ -53,7 +53,7 @@ cssclasses:
 - The lecturer says to understand and use it, not memorize the complex graph or yet determine acute versus chronic formally
 - In chronic respiratory alkalosis, the lecture describes a practical floor near 12 mEq/L for renal HCO₃⁻ reduction · a value far below it suggests another process. (RLS pp. 5–9 · transcript pp. 2–4)
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R12 - Guide photo 21.png|600]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R12 - Guide photo 21.webp|600]]
 
 *Lecture Slides Photos, R12 · Course flowchart for classifying an acid–base disorder*
 

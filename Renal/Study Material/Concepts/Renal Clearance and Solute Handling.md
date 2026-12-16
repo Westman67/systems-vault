@@ -61,11 +61,11 @@ $$
 - The lecturer prioritizes **the equivalent plasma-volume meaning and checking units** over formula recitation
 - The 180 L/day table gives Na⁺ filtered load 25,200 mmol/day, excretion 150, and net reabsorption 25,050 or **99.4%**
 
-![[Renal/Other/Media/Solute Handling/R3 Slide 016 - Clearance Criteria for Measuring GFR.png|620]]
+![[Renal/Other/Media/Solute Handling/R3 Slide 016 - Clearance Criteria for Measuring GFR.webp|620]]
 
 *Lecture Slides Photos, R3 · Clearance criteria for measuring GFR*
 
-![[Renal/Other/Media/Solute Handling/R3 Slide 018 - Clearance Change with Tubular Reabsorption.png|620]]
+![[Renal/Other/Media/Solute Handling/R3 Slide 018 - Clearance Change with Tubular Reabsorption.webp|620]]
 
 *Lecture Slides Photos, R3 · Clearance change with tubular reabsorption*
 

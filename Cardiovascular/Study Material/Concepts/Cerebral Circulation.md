@@ -36,7 +36,7 @@ Underlies the [[Cushing Reflex]] (↑ICP threatening CBF). Compare metabolite co
 [[Coronary Circulation]] and [[Autoregulation]].
 
 > [!info] External reference figure — not from the lecture materials
-> ![[ext-circle-of-willis.png]]
+> ![[ext-circle-of-willis.webp]]
 > *The Circle of Willis — the anastomotic ring supplying the cerebral circulation.*
 > Source: Wikimedia Commons, *Circle of Willis en.svg* (Rhcastilhos, 2007), public domain.
 

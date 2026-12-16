@@ -25,7 +25,7 @@ fraction of heart failure is what [[Cardiac Glycosides|cardiac glycosides]] are 
 ## In Cardiac Cycle
 
 
-![[Stroke volume & ejection fraction.png]]
+![[Stroke volume & ejection fraction.webp]]
 *SV = EDV − ESV; EF = SV ÷ EDV, restated as a simple visual.*
 $$EF = \frac{\text{Stroke volume}}{\text{LV end-diastolic volume}}$$
 

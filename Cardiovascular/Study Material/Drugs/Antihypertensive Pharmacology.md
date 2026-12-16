@@ -41,25 +41,25 @@ threshold differences rather than treating every printed cutoff as timeless.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Site of action for various diuretics.png|900]]
+![[Site of action for various diuretics.webp|900]]
 *Site of action for various diuretics.*
 
-![[Cardiovascular agents and molecular targets.png|900]]
+![[Cardiovascular agents and molecular targets.webp|900]]
 *Overview of cardiovascular drug targets in vascular smooth muscle and endothelium.*
 
-![[Hydralazine.png|900]]
+![[Hydralazine.webp|900]]
 *Hydralazine mechanism, clinical uses, and adverse effects.*
 
-![[Hypertension treatment.png|900]]
+![[Hypertension treatment.webp|900]]
 *Antihypertensive selection organized by major comorbidity and special population.*
 
-![[Hypertensive emergency.png|900]]
+![[Hypertensive emergency.webp|900]]
 *Hypertensive-emergency agents highlighted by mechanism and adverse effects.*
 
-![[First-line antihypertensive medications.png|900]]
+![[First-line antihypertensive medications.webp|900]]
 *Course-aligned supplemental visual — First-line antihypertensive medications.*
 
-![[Second-line antihypertensive medications .png|900]]
+![[Second-line antihypertensive medications .webp|900]]
 *Course-aligned supplemental visual — Second-line antihypertensive medications.*
 
 ## Retrieval prompts

@@ -40,11 +40,11 @@ cssclasses:
     - The ducts end in lobules, the hormonally receptive glands that secrete milk
     - The layers from skin are epidermis, dermis, Cooper's ligaments (a framework that anchors the breast and is not seen as a discrete structure once cut), the gland, the retromammary space, and the pectoral muscle
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Anatomy Cross-Section - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Anatomy Cross-Section - Diagram.webp|560]]
 
 *Lecture Slides Photos, R26 · Breast cross-section with Cooper's ligaments and the retromammary space, RLS p. 3*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Breast and Axilla Anatomy Lymphatic Drainage - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Breast and Axilla Anatomy Lymphatic Drainage - Diagram.webp|560]]
 
 *Lecture Slides Photos, R26 · Breast and axilla anatomy with lymphatic drainage, RLS p. 3*
 
@@ -52,11 +52,11 @@ cssclasses:
     - At puberty the ducts elongate, and estrogen and progesterone differentiate the breast
     - **Pregnancy is the one event that interrupts the cycle with a long progesterone period, so a pregnant breast looks very different from a normal adult breast**
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Lobule and Duct Anatomy - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Lobule and Duct Anatomy - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · Lobule and duct anatomy, RLS p. 4*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Mammary Gland Development Hormones - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Mammary Gland Development Hormones - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · Hormones in mammary gland development, RLS p. 4*
 
@@ -102,15 +102,15 @@ cssclasses:
     - Sensitivity is limited by density, and in women under 30 images may lack definition
     - Mammography is associated with about a 20% mortality reduction, and the lecturer wants cancers found only on imaging and not as large palpable tumors
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Mammogram CC View Mass - Radiograph.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Mammogram CC View Mass - Radiograph.webp|480]]
 
 *Lecture Slides Photos, R26 · Craniocaudal view with a spiculated mass, RLS p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Mammogram MLO View Mass - Radiograph.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Mammogram MLO View Mass - Radiograph.webp|480]]
 
 *Lecture Slides Photos, R26 · Mediolateral oblique view with the mass circled, RLS p. 11*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Screening Mammogram Four Views - Radiograph.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Screening Mammogram Four Views - Radiograph.webp|480]]
 
 *Lecture Slides Photos, R26 · Standard four-view screening mammogram, RLS p. 15*
 
@@ -126,7 +126,7 @@ cssclasses:
 | 5 | Highly suggestive of malignancy (over 95%), appropriate action |
 | 6 | Known biopsy-proven malignancy |
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · BI-RADS categories, RLS p. 11*
 
@@ -138,7 +138,7 @@ cssclasses:
     - **MRI lights up many areas (including mastitis), missed DCIS in the past, and is expensive with a long breast coil acquisition, though it is used for BRCA carriers, dense breasts, an unknown primary with axillary nodes, and contralateral disease**
     - **3D tomosynthesis added to mammography is quicker and more sensitive, and MRI foci need a second-look ultrasound**
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Ultrasound Mass - Echo.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Ultrasound Mass - Echo.webp|480]]
 
 *Lecture Slides Photos, R26 · Round dark mass on breast ultrasound, RLS p. 14*
 
@@ -193,7 +193,7 @@ cssclasses:
 - William Halsted's radical mastectomy removed the breast and pectoral muscle and was standard into the early 20th century, and Patey modified it to spare some muscle
     - Geoffrey Keynes tried radium needles, and Bernard Fisher showed in the 1980s that conserving the breast works
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Radium Needle Breast Cancer Therapy - Clinical Photo.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Radium Needle Breast Cancer Therapy - Clinical Photo.webp|480]]
 
 *Lecture Slides Photos, R26 · Radium needle therapy for breast cancer, RLS p. 29*
 
@@ -208,11 +208,11 @@ cssclasses:
 
 - **At diagnosis 61% are localized, 32% regional (nodes), 6% distant, and 2% unstaged, and the 5-year survival by stage is 98.6% localized, 84.9% regional, and 25.9% distant (SEER)**
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Stage of Diagnosis Pie Chart - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Stage of Diagnosis Pie Chart - Diagram.webp|420]]
 
 *Lecture Slides Photos, R26 · Stage at diagnosis, RLS p. 32*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Stage of Diagnosis Bar Chart - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Stage of Diagnosis Bar Chart - Diagram.webp|420]]
 
 *Lecture Slides Photos, R26 · Five-year survival by stage, RLS p. 32*
 
@@ -232,11 +232,11 @@ cssclasses:
     - Black women have a 5% lower incidence but a 38 to 40% higher mortality, and the lecturer says much of the data come from a mostly white population so biology by race is poorly understood
     - Inherited mutations (mainly BRCA1 and BRCA2) account for 5 to 10% of cancers and Ashkenazi Jewish carriers have about 1 in 40 prevalence
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Cancer Incidence by Race and Ethnicity - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Cancer Incidence by Race and Ethnicity - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · Breast cancer incidence by race and ethnicity, RLS p. 38*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Cancer Mortality by Race - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Cancer Mortality by Race - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · Breast cancer mortality by race, RLS p. 38*
 
@@ -247,26 +247,26 @@ cssclasses:
 - The pathway is a screening mammogram through primary care, radiologist review, surgical clinic referral, biopsy at the women's imaging center, and a return visit for results, with the plan sent to primary care
     - **A clinical breast exam is always needed because a mammogram alone can miss a locally advanced mass with asymmetry or skin change**
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Clinical Breast Exam Photo - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Clinical Breast Exam Photo - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Clinical breast exam showing asymmetry, RLS p. 40*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Mass With Skin Erythema - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Mass With Skin Erythema - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Advanced breast cancer with skin erythema, RLS p. 41*
 
 - **Image-guided core needle biopsy is the standard of care because it keeps tissue architecture and shows hormone receptors, and open excisional biopsy is rarely needed**
     - A stereotactic table compresses the breast between plates and a computer guides the needle in three coordinates to non-palpable calcifications or tumors
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Core Needle Biopsy Procedure - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Core Needle Biopsy Procedure - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Core needle biopsy, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Core Biopsy Needle With Specimen - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Core Biopsy Needle With Specimen - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Core biopsy specimen on the needle, RLS p. 44*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Stereotactic Biopsy Table - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Stereotactic Biopsy Table - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Stereotactic biopsy table, RLS p. 45*
 
@@ -279,15 +279,15 @@ cssclasses:
     - **Lymphedema can appear 10 or more years later, cannot be reversed, and is controlled with compression**
     - The sentinel node idea came from melanoma, where inguinal dissection left a leg with lymphedema
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Conserving Surgery Intraoperative - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Breast Conserving Surgery Intraoperative - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Breast-conserving surgery, RLS p. 46*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Lumpectomy Specimen With Ruler - Gross.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Lumpectomy Specimen With Ruler - Gross.webp|480]]
 
 *Lecture Slides Photos, R26 · Lumpectomy specimen, RLS p. 46*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Blue Dye Sentinel Node Mapping - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Blue Dye Sentinel Node Mapping - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Blue dye sentinel node mapping, RLS p. 47*
 
@@ -295,23 +295,23 @@ cssclasses:
     - **A mastectomy still leaves about a 3% risk because breast tissue remains along the axillary tail and pectoral muscle**
     - Prophylactic mastectomy rates are rising with cheaper genetic testing and patient anxiety, and in New York State every patient must be told about reconstruction
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Mastectomy Incision Types - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Mastectomy Incision Types - Diagram.webp|480]]
 
 *Lecture Slides Photos, R26 · Mastectomy incision types, RLS p. 48*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Historical Mastectomy Photo - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Historical Mastectomy Photo - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Historical radical mastectomy result, RLS p. 49*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Post-Mastectomy Chest Photo - Clinical Photo.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Post-Mastectomy Chest Photo - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, R26 · Chest after mastectomy, RLS p. 49*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Cost of Genome Sequencing Over Time - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Cost of Genome Sequencing Over Time - Diagram.webp|420]]
 
 *Lecture Slides Photos, R26 · Falling cost of genome sequencing, RLS p. 50*
 
-![[Repro/Other/Media/Lecture Slides Photos/R26/Prophylactic Mastectomy Rates by Age - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R26/Prophylactic Mastectomy Rates by Age - Diagram.webp|420]]
 
 *Lecture Slides Photos, R26 · Rising prophylactic mastectomy rates by age, RLS p. 50*
 

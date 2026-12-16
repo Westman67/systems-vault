@@ -34,7 +34,7 @@ cssclasses:
 | **Autocrine** | Signal acts on the **same cell that secreted it** without leaving interstitial fluid (Q1, Q8) | — |
 | **Direct signaling** | Transfer of molecules (such as calcium) through **gap junctions** between neighboring cells (Q1) | **Not a form of hormone signaling** (Q1) |
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone signaling types.png|560]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone signaling types.webp|560]]
 
 *Scholar Rx Brick, EX.3 · Endocrine, paracrine, and autocrine signaling modes*
 
@@ -55,11 +55,11 @@ cssclasses:
     - **>99% of circulating T3 and T4 is bound to plasma proteins** (primarily **TBG**); bound hormone is biologically inactive (cannot bind receptors) and serves as a **buffer against hypothyroidism**
     - During **pregnancy**, both **total cortisol** and **corticosteroid-binding globulin (CBG)** rise while **free cortisol stays normal** (no Cushing symptoms)
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone chemical classes.png|560]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone chemical classes.webp|560]]
 
 *Scholar Rx Brick, EX.3 · Water-soluble versus lipid-soluble hormone chemical classes*
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone transport and receptor binding.png|540]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone transport and receptor binding.webp|540]]
 
 *Scholar Rx Brick, EX.3 · Hydrophilic versus lipophilic blood transport and receptor binding*
 
@@ -76,7 +76,7 @@ cssclasses:
 | **Insulin** | **Receptor tyrosine kinase (RTK)** | Intrinsic tyrosine kinase phosphorylates **insulin receptor substrates (IRS)** (Q5) | **Type 2 DM** involves impaired RTK/IRS phosphorylation (metformin improves downstream signaling); rare IR variants cause **Donohue syndrome** (Q5) |
 | **Growth hormone (GH)** | **JAK-STAT (cytokine receptor)** | Lacks intrinsic kinase activity; recruits cytoplasmic **JAK2 → STAT → nuclear transcription of liver IGF-1** (Q6) | **Laron syndrome** (GH receptor/JAK-STAT mutation → high GH, low IGF-1, poor growth); **JAK inhibitors (ruxolitinib, tofacitinib)** treat cancer, arthritis, autoimmune disease; JAK-STAT/IGF-1 linked to hematologic/solid tumors (Q6) |
 
-![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Laron syndrome and short stature.png|620]]
+![[Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Laron syndrome and short stature.webp|620]]
 
 *Scholar Rx Brick, EX.3 · GH deficiency, Laron syndrome receptor defect, and antibody resistance*
 

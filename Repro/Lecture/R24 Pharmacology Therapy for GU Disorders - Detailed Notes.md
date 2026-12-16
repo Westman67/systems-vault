@@ -50,7 +50,7 @@ cssclasses:
 
 - **Women have a higher UTI incidence because the female urethra is 3 to 4 cm and the male urethra 14 to 20 cm, which lets rectal microbes enter more easily, and obesity markedly raises risk in women and little in men**
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Male and Female Urinary Tract Anatomy - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Male and Female Urinary Tract Anatomy - Diagram.webp|480]]
 
 *Lecture Slides Photos, R24 · Male and female urinary tract anatomy, RLS p. 6*
 
@@ -62,7 +62,7 @@ cssclasses:
 | **Trimethoprim-sulfamethoxazole** | Two-drug combination that inhibits bacterial tetrahydrofolate production | **Avoid in G6PD deficiency (hemolysis) and in pregnancy** |
 | **Fosfomycin** | Inhibits enol-pyruvyl transferase (MurA) in cell wall synthesis | Broad spectrum, safe in pregnancy, concentrates in urine, powder mixed in water |
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.webp|560]]
 
 *Lecture Slides Photos, R24 · Antimicrobials for uncomplicated lower UTI, RLS p. 7*
 
@@ -82,7 +82,7 @@ cssclasses:
 - There are three types of incontinence
     - **Stress is high intra-abdominal pressure overcoming outlet resistance, urge is detrusor overactivity, and overflow is decreased detrusor contractility or outlet obstruction that can back up to the kidneys**
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Types of Urinary Incontinence - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Types of Urinary Incontinence - Diagram.webp|480]]
 
 *Lecture Slides Photos, R24 · Stress, urge, and overflow incontinence, RLS p. 10*
 
@@ -93,7 +93,7 @@ cssclasses:
     - Pseudoephedrine acts peripherally and gives alertness without the euphoria of amphetamines
     - Weight loss and pelvic floor rehabilitation help some patients, and urge drugs are tried off label
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/SUI Drug Treatments - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/SUI Drug Treatments - Diagram.webp|560]]
 
 *Lecture Slides Photos, R24 · Drug treatments for stress urinary incontinence, RLS p. 11*
 
@@ -116,7 +116,7 @@ cssclasses:
 | Tolterodine | Once daily | Antimuscarinic |
 | Fesoterodine | Once daily, extended release | Prodrug |
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Antimuscarinic Agents for Urge Incontinence - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Antimuscarinic Agents for Urge Incontinence - Diagram.webp|480]]
 
 *Lecture Slides Photos, R24 · Antimuscarinic agents for urge incontinence, RLS p. 14*
 
@@ -129,7 +129,7 @@ cssclasses:
 - **Botulinum toxin A, given by careful infusion of small doses, blocks acetylcholine release by destroying cholinergic nerve endings and lasts weeks until new endings regrow**
     - It acts on SNARE proteins and is not receptor specific, so misdosing or injection into skeletal muscle can harm skeletal muscle
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Mirabegron and Botulinum Toxin - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Mirabegron and Botulinum Toxin - Diagram.webp|480]]
 
 *Lecture Slides Photos, R24 · Mirabegron and botulinum toxin A, RLS p. 15*
 
@@ -146,7 +146,7 @@ cssclasses:
 - **Finasteride and dutasteride are 5-alpha reductase inhibitors that block testosterone conversion to DHT, reduce prostate hypertrophy, and lower pressure on the urethra, but benefits take weeks**
     - DHT mediates many androgen effects including scalp hair loss, so these drugs may slow balding in some men
 
-![[Repro/Other/Media/Lecture Slides Photos/R24/Finasteride and Dutasteride - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R24/Finasteride and Dutasteride - Diagram.webp|480]]
 
 *Lecture Slides Photos, R24 · Finasteride and dutasteride block testosterone conversion to DHT, RLS p. 17*
 

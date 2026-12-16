@@ -20,7 +20,7 @@ cssclasses:
 
 ## Mechanism and pharmacology
 
-- NCC-blocking pharmacology like [[Hydrochlorothiazide|Hydrochlorothiazide]]
+- NCC-blocking pharmacology like [[Renal/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]]
 - Long stated half-life and red-cell distribution contrast with shorter-acting thiazides
 
 ## Class effects and cautions

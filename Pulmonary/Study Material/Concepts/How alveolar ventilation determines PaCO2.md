@@ -40,4 +40,4 @@ A large pulmonary embolism can abruptly increase physiologic dead space. In a me
 - [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]]
 - [[Why rapid shallow breathing wastes ventilation|Rapid shallow breathing]]
 - [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|A–a gradient]]
-- [[Physiology|Physiology]] · [[Clinical|Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]

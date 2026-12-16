@@ -25,7 +25,7 @@ For irregular rhythms (e.g. [[Supraventricular Rhythms and Arrhythmias|atrial fi
 over a fixed strip and multiply. RR interval sets the rate; anything acting on the SA node changes it. See
 [[EKG Waves and Intervals]].
 
-![[ekg-rate-method.png]]
+![[ekg-rate-method.webp]]
 *The big-box rate method: 300-150-100-75-60-50 per large square between R waves.*
 
 ![[Estimating Ventricular Rate on EKG 1.jpg]]
@@ -36,7 +36,7 @@ over a fixed strip and multiply. RR interval sets the rate; anything acting on t
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Brady vs Tachycardia EKG.png|900]]
+![[Brady vs Tachycardia EKG.webp|900]]
 *Supplemental reference — Brady vs Tachycardia EKG.*
 
 

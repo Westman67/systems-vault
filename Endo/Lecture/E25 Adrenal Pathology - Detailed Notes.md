@@ -56,7 +56,7 @@ cssclasses:
     - All adrenocortical steroid hormones are made from cholesterol
     - Chromaffin cells of the medulla are named for cytoplasmic granules that darken with chromium salts
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Gland Anatomy - Diagram.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Gland Anatomy - Diagram.webp|560]]
 
 *Lecture Slides Photos, E25 · Adrenal gland anatomy with the three cortical zones and medulla, RLS p. 4*
 
@@ -84,7 +84,7 @@ cssclasses:
     - Low renal perfusion, low filtered sodium, and sympathetic activation drive the juxtaglomerular apparatus to make renin
     - Aldosterone causes sodium retention, potassium wasting, and metabolic alkalosis through the mineralocorticoid receptor
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hormone Regulation Axes - Diagram.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hormone Regulation Axes - Diagram.webp|700]]
 
 *Lecture Slides Photos, E25 · Sympathetic, HPA, and renin–angiotensin–aldosterone regulation of the adrenal, RLS p. 6*
 
@@ -96,7 +96,7 @@ cssclasses:
     - Catecholamines are cleared by MAO and COMT to metabolites such as homovanillic acid
     - Androgens act through the androgen receptor for pubic and axillary hair and libido, and cortisol acts through the glucocorticoid receptor for protein catabolism, insulin resistance, immune response, hypertension, increased appetite, and memory
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Steroidogenesis Pathway - Diagram.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Steroidogenesis Pathway - Diagram.webp|560]]
 
 *Lecture Slides Photos, E25 · Adrenal steroid synthesis pathway with enzymes and products, RLS p. 6*
 
@@ -125,7 +125,7 @@ cssclasses:
     - **The adjacent cortex and the contralateral gland are not atrophic because the adenoma suppresses renin and not ACTH**
     - Cortisol-producing adenomas by contrast suppress ACTH and atrophy the rest of the cortex
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Hyperaldosteronism Morphology Comparison - Diagram.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Hyperaldosteronism Morphology Comparison - Diagram.webp|700]]
 
 *Lecture Slides Photos, E25 · Zona glomerulosa hyperplasia and spironolactone bodies in an adrenal adenoma, RLS p. 12*
 
@@ -169,7 +169,7 @@ cssclasses:
 | **Oral salt or intravenous saline loading** | Expands extracellular fluid and suppresses RAAS | Autonomous aldosterone |
 | **Fludrocortisone suppression** | Raises mineralocorticoid activity and suppresses endogenous aldosterone | Autonomous aldosterone |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Primary Aldosteronism Diagnostic Criteria - Algorithm.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Primary Aldosteronism Diagnostic Criteria - Algorithm.webp|560]]
 
 *Lecture Slides Photos, E25 · Primary aldosteronism screening algorithm with renin, aldosterone, and ARR criteria, RLS p. 14*
 
@@ -189,7 +189,7 @@ cssclasses:
     - ACTH-independent adrenal Cushing syndrome (20–30%) comes from an adrenal tumor or nodular hyperplasia
     - **Measuring ACTH with cortisol localizes the source, elevated or inappropriately normal ACTH points to pituitary or ectopic production, and suppressed ACTH points to autonomous adrenal cortisol or exogenous glucocorticoid**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Etiologies - Diagram.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Etiologies - Diagram.webp|700]]
 
 *Lecture Slides Photos, E25 · Causes of Cushing syndrome by ACTH dependence, RLS p. 15*
 
@@ -209,7 +209,7 @@ cssclasses:
 | **Autonomous cortisol-producing tumor** | Suppressed | **Tumor with adjacent and contralateral cortical atrophy** |
 | **Primary nodular adrenal disease** | ACTH-independent | **Macronodular or micronodular hyperplasia** |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Morphology Comparison - Diagram.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Morphology Comparison - Diagram.webp|700]]
 
 *Lecture Slides Photos, E25 · Adrenal atrophy versus hyperplasia and the pituitary Crooke hyaline change, RLS p. 16*
 
@@ -224,7 +224,7 @@ cssclasses:
     - Other findings are weight gain, moon face, central truncal obesity, a dorsal fat pad ("buffalo hump"), acne, hyperpigmentation (acanthosis nigricans), polycythemia, oligomenorrhea or amenorrhea, infertility, virilization, depression, sleep disturbance, and memory loss
     - The diagram adds hirsutism, thinning scalp hair, plethora, immunosuppression, and skin ulcers
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Clinical Features - Diagram.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Clinical Features - Diagram.webp|560]]
 
 *Lecture Slides Photos, E25 · Clinical features of Cushing syndrome, RLS p. 17*
 
@@ -241,7 +241,7 @@ cssclasses:
     - No central-to-peripheral gradient points to an ectopic ACTH-secreting tumor
     - Treatment is surgery, chemotherapy or radiation, metyrapone or ketoconazole, and tapering of exogenous steroids
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Diagnostic Workup - Algorithm.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Diagnostic Workup - Algorithm.webp|560]]
 
 *Lecture Slides Photos, E25 · Diagnostic algorithm for Cushing syndrome, RLS p. 18*
 
@@ -267,7 +267,7 @@ cssclasses:
     - **Cushing disease and 21-hydroxylase deficiency both give bilateral hyperplasia from high ACTH even though cortisol is opposite, high in Cushing disease from primary ACTH excess and low in 21-hydroxylase deficiency from compensatory ACTH rise**
     - A block in 21-hydroxylase also lowers aldosterone and mineralocorticoid, so salt wasting and potassium rise can occur
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/CAH Steroid Synthesis Pathway - Diagram.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/CAH Steroid Synthesis Pathway - Diagram.webp|560]]
 
 *Lecture Slides Photos, E25 · Steroid synthesis pathway and consequences of CAH blocks, RLS p. 19*
 
@@ -277,7 +277,7 @@ cssclasses:
     - There is also corticotroph hyperplasia in the anterior pituitary because both pituitary and adrenal lose cortisol feedback
     - The CT in 21-hydroxylase deficiency shows marked adrenal enlargement with areas of fat-containing tissue resembling myelolipoma (benign adipose and hematopoietic tissue)
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Congenital Adrenal Hyperplasia - CT.png|460]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Congenital Adrenal Hyperplasia - CT.webp|460]]
 
 *Lecture Slides Photos, E25 · Marked adrenal enlargement in 21-hydroxylase deficiency, RLS p. 20*
 
@@ -291,7 +291,7 @@ cssclasses:
     - Men have no major consequences
     - Hirsutism is excess terminal hair in an androgen-dependent distribution
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Hirsutism - Clinical Photo.png|380]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Hirsutism - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, E25 · Hirsutism in androgen excess, RLS p. 21*
 
@@ -306,7 +306,7 @@ cssclasses:
     - **The lecturer grouped the three under adrenal virilism, but 17α-hydroxylase deficiency lowers androgens as the slide table shows**
     - Special feature in 21-hydroxylase deficiency is salt wasting, and in 11β-hydroxylase deficiency it is increased 11-deoxycorticosterone with hypertension
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/CAH Newborn Screening - Algorithm.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/CAH Newborn Screening - Algorithm.webp|560]]
 
 *Lecture Slides Photos, E25 · Newborn screening and cosyntropin stimulation algorithm for CAH, RLS p. 23*
 
@@ -331,7 +331,7 @@ cssclasses:
     - Tertiary disease is in the hypothalamus with low CRH and low ACTH
     - **Aldosterone is preserved in secondary and tertiary disease because the glomerulosa is regulated by RAAS and not ACTH**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency HPA Axis - Diagram.png|380]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency HPA Axis - Diagram.webp|380]]
 
 *Lecture Slides Photos, E25 · Primary, secondary, and tertiary adrenal insufficiency along the HPA axis, RLS p. 25*
 
@@ -353,11 +353,11 @@ cssclasses:
     - The exact mechanism is uncertain, and stress-related ACTH may raise adrenal blood flow and predispose to hemorrhage
     - DIC is widespread coagulation activation with platelet and clotting factor consumption, so thrombosis and hemorrhage coexist, and that explains adrenal vascular thrombosis plus hemorrhage and the added hypotension
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.png|400]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.webp|400]]
 
 *Lecture Slides Photos, E25 · Bilateral hemorrhagic adrenal glands in Waterhouse-Friderichsen syndrome, RLS p. 26*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.png|400]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.webp|400]]
 
 *Lecture Slides Photos, E25 · Petechial rash of meningococcemia, RLS p. 26*
 
@@ -378,11 +378,11 @@ cssclasses:
 | **Salt wasting** | May occur from aldosterone deficiency | Generally absent |
 | **Cortisol deficiency** | Present | Present |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Addison Disease Hand Hyperpigmentation - Clinical Photo.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Addison Disease Hand Hyperpigmentation - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, E25 · Hand hyperpigmentation in Addison disease, RLS p. 27*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Glands Cut Section in Addison Disease - Gross.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Glands Cut Section in Addison Disease - Gross.webp|420]]
 
 *Lecture Slides Photos, E25 · Shrunken adrenal glands on cut section in Addison disease, RLS p. 27*
 
@@ -398,11 +398,11 @@ cssclasses:
 | **Metastatic carcinoma** | Enlarged glands with distorted architecture |
 | **Secondary hypoadrenalism** | Small flat glands with little lipid, atrophic cortex with loss of cytoplasmic lipid in the fasciculata and reticularis, **preserved medulla** |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Syndrome Adrenal - Histology.png|400]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Syndrome Adrenal - Histology.webp|400]]
 
 *Lecture Slides Photos, E25 · Extensive hemorrhage and thrombosis in Waterhouse-Friderichsen syndrome, RLS p. 28*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Caseating Granuloma of Adrenal - Gross.png|380]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Caseating Granuloma of Adrenal - Gross.webp|380]]
 
 *Lecture Slides Photos, E25 · Yellow caseating granulomatous material replacing adrenal architecture, RLS p. 28*
 
@@ -433,7 +433,7 @@ cssclasses:
     - Other tests are anti-21-hydroxylase antibodies, and CT
     - Treatment is glucocorticoid replacement (hydrocortisone, prednisone), mineralocorticoid replacement (fludrocortisone), androgen replacement (DHEA), and correction of hypoglycemia and electrolytes in the acute setting
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency Diagnostic Workup - Algorithm.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency Diagnostic Workup - Algorithm.webp|560]]
 
 *Lecture Slides Photos, E25 · Adrenal insufficiency diagnostic algorithm, RLS p. 30*
 
@@ -502,7 +502,7 @@ cssclasses:
     - Nodular hyperplasia may be asymmetric, with one gland more diffuse and the other more nodular
     - Macronodular nodules are unencapsulated and 1–4 cm, micronodular nodules are unencapsulated and under 1 cm, and nodules can be dark from lipofuscin
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Gross Patterns Labeled - Diagram.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Gross Patterns Labeled - Diagram.webp|700]]
 
 *Lecture Slides Photos, E25 · Normal, diffuse, macronodular, and pigmented micronodular hyperplasia, RLS p. 37*
 
@@ -513,7 +513,7 @@ cssclasses:
     - Micronodules can be pigmented with lipofuscin, and in PPNAD the nodules are pigmented and may be surrounded by atrophic cortex
     - The cortex between the nodules is often atrophic on the slide, and the lecturer described surrounding tissue as hyperplastic in contrast to functioning adenomas
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Histology Patterns Labeled - Diagram.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Histology Patterns Labeled - Diagram.webp|700]]
 
 *Lecture Slides Photos, E25 · Diffuse, macronodular, and pigmented micronodular hyperplasia histology, RLS p. 39*
 
@@ -528,7 +528,7 @@ cssclasses:
     - Functional tumors overproduce aldosterone (Conn syndrome) or glucocorticoid (Cushing syndrome), with aldosterone the most common functional subtype
     - **Virilization or feminization with an adrenal mass is a red flag for carcinoma, because sex hormone-producing adenomas are particularly rare**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.png|460]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.webp|460]]
 
 *Lecture Slides Photos, E25 · Small circumscribed adrenal adenoma on CT, RLS p. 40*
 
@@ -539,7 +539,7 @@ cssclasses:
     - Cut section is uniformly bright yellow to brown, and cystic change is common especially in larger tumors
     - The adjacent cortex and contralateral gland are often atrophic from ACTH suppression in cortisol-producing tumors
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Gross.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Gross.webp|420]]
 
 *Lecture Slides Photos, E25 · Small well-circumscribed adenoma on cut section, RLS p. 41*
 
@@ -549,7 +549,7 @@ cssclasses:
     - Some show mild nuclear pleomorphism, and nuclear atypia alone does not establish malignancy
     - Adenomas generally keep the reticulin framework, have well-differentiated cells, and show little mitotic activity
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Histology.png|460]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Histology.webp|460]]
 
 *Lecture Slides Photos, E25 · Adenoma with pseudocapsule and lipid-rich cells, RLS p. 42*
 
@@ -571,7 +571,7 @@ cssclasses:
     - Spread is hematogenous to lungs and by lymphatics to regional and periaortic nodes, and it can invade adjacent structures and reach liver and peritoneum
     - **Metastases to the adrenal, especially from lung, are more common than primary carcinoma, and bilateral metastases may cause adrenocortical insufficiency whereas primary tumors are often functional**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.png|460]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.webp|460]]
 
 *Lecture Slides Photos, E25 · Large left adrenal carcinoma with a hemorrhagic focus on CT, RLS p. 44*
 
@@ -589,7 +589,7 @@ cssclasses:
 | **Cut surface** | Relatively homogeneous | Heterogeneous, hemorrhagic, and necrotic |
 | **Size** | Generally small | Frequently large (over 200–300 g) |
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Cut Surface - Gross.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Cut Surface - Gross.webp|420]]
 
 *Lecture Slides Photos, E25 · Heterogeneous hemorrhagic carcinoma on cut surface, RLS p. 46*
 
@@ -604,7 +604,7 @@ cssclasses:
     - Tumors are positive for SF1 (steroidogenic factor 1, which shows adrenocortical origin), inhibin, calretinin, MelanA, and synaptophysin
     - Cellular appearance alone cannot establish malignant behavior
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma High Power - Histology.png|380]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma High Power - Histology.webp|380]]
 
 *Lecture Slides Photos, E25 · Pleomorphic cells of adrenocortical carcinoma at high power, RLS p. 47*
 
@@ -617,7 +617,7 @@ cssclasses:
     - Treatment is surgical resection, radiation, mitotane (adrenolytic drug, a DDT derivative), chemotherapy, and immunotherapy
     - The lecture compared this to follicular and oncocytic thyroid carcinomas, which can resemble adenomas and need capsular or vascular invasion to prove malignancy
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Diagnosis and Risk - Algorithm.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Diagnosis and Risk - Algorithm.webp|560]]
 
 *Lecture Slides Photos, E25 · Reticulin algorithm and risk groups for adrenocortical carcinoma, RLS p. 48*
 
@@ -631,7 +631,7 @@ cssclasses:
     - Up to 70% of patients are asymptomatic and the finding is incidental
     - Symptoms are mass effect with back or abdominal pain, and adrenal insufficiency when most of both adrenals are replaced
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Metastases Primary Sites - Diagram.png|560]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Metastases Primary Sites - Diagram.webp|560]]
 
 *Lecture Slides Photos, E25 · Primary tumor sites that metastasize to the adrenal, RLS p. 49*
 
@@ -647,7 +647,7 @@ cssclasses:
     - **The lecturer then emphasized that 30–40% are associated with genetic abnormalities, with *RET* the first susceptibility gene identified**
     - MEN2A and MEN2B come from activating germline *RET* mutations and give medullary thyroid carcinoma and pheochromocytoma, often bilateral
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.webp|420]]
 
 *Lecture Slides Photos, E25 · Enhancing pheochromocytoma replacing the left adrenal on T1 MRI, RLS p. 51*
 
@@ -659,7 +659,7 @@ cssclasses:
     - Capsular and vascular invasion and pleomorphism can occur in benign tumors
     - **Malignancy is diagnosed by metastasis (to sites without normal chromaffin tissue) and not by morphology, unlike follicular and oncocytic thyroid carcinoma**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cut Surface - Gross.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cut Surface - Gross.webp|420]]
 
 *Lecture Slides Photos, E25 · Pheochromocytoma cut surface with hemorrhage, RLS p. 52*
 
@@ -669,11 +669,11 @@ cssclasses:
     - Pigment granules (hemosiderin, melanin, neuromelanin, lipofuscin) may appear
     - Nuclei may be uniform or pleomorphic, and cells stain for NSE and chromogranin
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cell Nests Labeled - Histology.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cell Nests Labeled - Histology.webp|420]]
 
 *Lecture Slides Photos, E25 · Zellballen nests with sustentacular cells, RLS p. 53. The webcam notch in the source clips one label*
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Neurosecretory Granules - EM.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Neurosecretory Granules - EM.webp|420]]
 
 *Lecture Slides Photos, E25 · Electron-dense neurosecretory granules, RLS p. 53*
 
@@ -700,7 +700,7 @@ cssclasses:
     - After surgery repeat biochemistry at 6 weeks, and follow up with long-term surveillance and genetic testing
     - The lecturer's E18 emphasis was to exclude pheochromocytoma before thyroid surgery in MEN2 because anesthesia and surgical manipulation can precipitate a catecholamine crisis
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.webp|700]]
 
 *Lecture Slides Photos, E25 · Evaluation of suspected pheochromocytoma from symptoms to surveillance, RLS p. 56*
 
@@ -716,7 +716,7 @@ cssclasses:
     - **Its unique feature is spontaneous regression or maturation**
     - Pheochromocytoma comes from differentiated chromaffin cells, and neuroblastoma comes from immature neuroblasts
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Abdomen - CT.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Abdomen - CT.webp|420]]
 
 *Lecture Slides Photos, E25 · Abdominal neuroblastoma in a 13-month-old crossing the midline and encasing vessels, RLS p. 57*
 
@@ -725,7 +725,7 @@ cssclasses:
     - The cut surface is greyish white, soft, lobulated, with calcification in places
     - Large tumors show extensive necrosis and hemorrhage
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Cut Surface - Gross.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Cut Surface - Gross.webp|420]]
 
 *Lecture Slides Photos, E25 · Lobulated neuroblastoma with necrosis and hemorrhage, RLS p. 58*
 
@@ -735,7 +735,7 @@ cssclasses:
     - There can be mitoses, karyorrhexis, necrosis, fibrin, collagen, and calcification
     - Staining is positive for NSE, neurofilaments, and chromogranin, and electron microscopy shows catecholamine neurosecretory granules
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Homer-Wright Pseudorosettes - Histology.png|420]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Homer-Wright Pseudorosettes - Histology.webp|420]]
 
 *Lecture Slides Photos, E25 · Homer-Wright pseudorosettes around neuropil, RLS p. 59*
 
@@ -744,7 +744,7 @@ cssclasses:
     - Ganglioneuroblastoma (stroma rich) includes nodular and intermixed
     - Ganglioneuroma (stroma dominant) includes maturing and mature
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastic Tumor Classification - Diagram.png|700]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastic Tumor Classification - Diagram.webp|700]]
 
 *Lecture Slides Photos, E25 · Classification of neuroblastic tumors by cell maturation and Schwannian stroma, RLS p. 60*
 
@@ -760,7 +760,7 @@ cssclasses:
     - **Favorable features are INSS stages 1, 2, and 4S, age under 18 months, Schwannian or ganglionic differentiation, abundant lymphoid infiltrates, neck, thorax, or pelvic location, hyperdiploid DNA, and no telomerase expression**
     - **Unfavorable features are INSS stages 3 and 4, increasing age, MYCN amplification (10 or more copies per cell), ALK amplification, chromosome 1p36.3 or 11q23 deletion, and near-diploid DNA**
 
-![[Endo/Other/Media/E25 - Adrenal Pathology/INSS Neuroblastoma Staging - Diagram.png|460]]
+![[Endo/Other/Media/E25 - Adrenal Pathology/INSS Neuroblastoma Staging - Diagram.webp|460]]
 
 *Lecture Slides Photos, E25 · International Neuroblastoma Staging System stages 1 to 4S, RLS p. 62*
 

@@ -40,7 +40,7 @@ Failure to open = **[[Valve Stenosis|stenosis]]**; failure to close = **[[Valve 
 
 **First Aid:** p. 288
 
-![[Cardiac Auscultation.png]]
+![[Cardiac Auscultation.webp]]
 *Auscultation areas and murmur timing, mapped to the valves that produce them.*
 
 ## Cardio Pictures visual atlas
@@ -48,10 +48,10 @@ Failure to open = **[[Valve Stenosis|stenosis]]**; failure to close = **[[Valve 
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Etiology of valvular heart conditions .png|900]]
+![[Etiology of valvular heart conditions .webp|900]]
 *Course-aligned supplemental visual — Etiology of valvular heart conditions.*
 
-![[Overview of prosthetic heart valve replacement options.png|900]]
+![[Overview of prosthetic heart valve replacement options.webp|900]]
 *Supplemental reference — Overview of prosthetic heart valve replacement options.*
 
 
@@ -61,7 +61,7 @@ Failure to open = **[[Valve Stenosis|stenosis]]**; failure to close = **[[Valve 
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Preferred prosthetic valve type by position and patient age.png|900]]
+![[Preferred prosthetic valve type by position and patient age.webp|900]]
 *Supplemental Cardio Picture: Preferred prosthetic valve type by position and patient age.*
 
 <!-- cardio-pictures-2026-08-12:end -->

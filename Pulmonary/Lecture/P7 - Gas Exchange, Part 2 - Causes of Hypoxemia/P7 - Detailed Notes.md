@@ -126,7 +126,7 @@ Other clinical causes worth knowing: hypoventilation of non-pulmonary origin inc
 ## Related
 
 - [[Pulmonary - Running Study Guide#P7|Running Study Guide — P7]]
-- Topic contributions: [[Physiology#P7|Physiology — P7]] · [[Diagnostics#P7|Diagnostics — P7]] · [[Pathology#P7|Pathology — P7]] · [[Clinical#P7|Clinical — P7]]
+- Topic contributions: [[Pulmonary/Study Material/Topics/Physiology#P7|Physiology — P7]] · [[Pulmonary/Study Material/Topics/Diagnostics#P7|Diagnostics — P7]] · [[Pulmonary/Study Material/Topics/Pathology#P7|Pathology — P7]] · [[Pulmonary/Study Material/Topics/Clinical#P7|Clinical — P7]]
 - Concepts: [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia]] · [[Why shunt causes hypoxemia that supplemental oxygen cannot fully correct|Why shunt causes hypoxemia that supplemental oxygen cannot fully correct]] · [[How gravity creates three ventilation-perfusion zones in the lung|How gravity creates three ventilation-perfusion zones in the lung]] · [[Why a high V-Q region cannot compensate for a low V-Q region|Why a high V-Q region cannot compensate for a low V-Q region]] · [[How each cause of hypoxemia responds to oxygen and hyperventilation|How each cause of hypoxemia responds to oxygen and hyperventilation]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]

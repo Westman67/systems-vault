@@ -32,11 +32,11 @@ status: active
 
 Distinct from the ruptured-plaque syndromes of [[Acute Coronary Syndrome]].
 
-![[Nitroglycerin.png]]
+![[Nitroglycerin.webp]]
 *Nitroglycerin — NO/cGMP-mediated relief of angina*
 
 
-![[Classic features of stable anginal chest pain.png]]
+![[Classic features of stable anginal chest pain.webp]]
 *Classic anginal quality — substernal, pressure-like, exertional, 2–10 min, relieved by rest/nitroglycerin.*
 ## In Clinical Cardiology (C17)
 
@@ -59,7 +59,7 @@ heart has to work less."*
 Also: **oxygen if hypoxic**, **treat anemia** — both raise the O₂ *supply* side of the same
 demand/supply mismatch.
 
-![[Pharmacologic management of chronic stable angina.png]]
+![[Pharmacologic management of chronic stable angina.webp]]
 *Stepwise sequencing — beta blocker (or non-DHP CCB) first-line, DHP CCB added for persistent symptoms, nitrates for acute/persistent relief, ranolazine as an alternate for refractory angina.*
 
 > [!important] COURAGE trial and the two-medication rule
@@ -74,7 +74,7 @@ determinants of myocardial O₂ consumption), see
 C18 and its concept notes:
 [[Calcium Channel Blockers]] · [[Organic Nitrates]] · [[Beta Blockers]] · [[Ranolazine]].
 
-![[Evaluation & management of suspected stable angina in patients with intermediate or high likelihood of obstructive coronary artery disease (CAD) based on age & sex.png]]
+![[Evaluation & management of suspected stable angina in patients with intermediate or high likelihood of obstructive coronary artery disease (CAD) based on age & sex.webp]]
 *Workup pathway — stress imaging/CT angiography, then medical therapy ± invasive angiography depending on risk features.*
 
 ## In Cardiovascular Pharmacology (C18)
@@ -95,10 +95,10 @@ Nitrates work by **two distinct mechanisms** depending on the type: venous-side 
 reduction in effort-induced angina, vs. direct coronary vasodilation in vasospastic angina. See
 C18-1 - Calcium Channel Blockers, Nitrates and Antianginal Drugs for the full pharmacology.
 
-![[Catheter laboratory evaluation of chest pain with angiography showing nonobstructive coronary artery disease.png]]
+![[Catheter laboratory evaluation of chest pain with angiography showing nonobstructive coronary artery disease.webp]]
 *Working up angina with normal-appearing epicardial arteries — acetylcholine provocation distinguishes vasospastic (Prinzmetal) angina from microvascular dysfunction.*
 
-![[Vasospastic angina.png]]
+![[Vasospastic angina.webp]]
 *Vasospastic (Prinzmetal) angina — young patients, minimal risk factors besides smoking, rest/nocturnal pain, transient ST elevation, angiographically normal arteries.*
 
 ## Retrieval prompts

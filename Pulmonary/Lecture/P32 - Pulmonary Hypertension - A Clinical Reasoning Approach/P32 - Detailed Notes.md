@@ -160,4 +160,4 @@ BMPR2 mutation was taught as the most common known genetic cause; the spoken pre
 - [[How multidimensional risk assessment guides PAH treatment|Risk-guided PAH therapy]]
 - [[How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension|Pulmonary vascular integration]]
 - [[Sotatercept]]
-- [[Physiology|Physiology]] · [[Pathology|Pathology]] · [[Diagnostics|Diagnostics]] · [[Clinical|Clinical]] · [[Pharmacology|Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]

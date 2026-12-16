@@ -176,7 +176,7 @@ flowchart TD
 
 *Taught in [[Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]], [[Repro/Lecture/R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8]], and [[Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11]]*
 
-![[Repro/Other/Media/3rd Party/R8/Sexual differentiation pathways - Diagram.png|600]]
+![[Repro/Other/Media/3rd Party/R8/Sexual differentiation pathways - Diagram.webp|600]]
 
 *3rd Party, R8 · Diagram · Sexual differentiation pathways, calls anti-Müllerian hormone MIF*
 
@@ -222,11 +222,11 @@ flowchart TD
 - Cryptorchid testes carry a raised tumor risk, with 33 percent developing malignancies before age 50, but removing them needs estrogen replacement
 - Pubic and axillary hair are reduced, and there is no penis, scrotum, or ovary
 
-![[Repro/Other/Media/Lecture Slides Photos/R11/Androgen Insensitivity Syndrome Pathway - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R11/Androgen Insensitivity Syndrome Pathway - Diagram.webp|560]]
 
 *Lecture Slides Photos, R11 · Androgen insensitivity syndrome pathway, RLS p. 22*
 
-![[Repro/Other/Media/3rd Party/R8/Androgen insensitivity syndrome table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R8/Androgen insensitivity syndrome table - Diagram.webp|620]]
 
 *3rd Party, R8 · Table · Androgen insensitivity syndrome, adds hormone-level and gonad-removal detail beyond R8*
 
@@ -242,7 +242,7 @@ flowchart TD
 | Phenotype | Male with decreased fertility and low testosterone | Female with short stature and a webbed neck | Female that does not menstruate |
 | Distinguishing feature | The most common sex chromosome disorder | Cardiac and renal anomalies and inverted nipples | SRY is mutated or deleted |
 
-![[Repro/Other/Media/3rd Party/R8/Sex chromosome disorders table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R8/Sex chromosome disorders table - Diagram.webp|620]]
 
 *3rd Party, R8 · Table · Sex chromosome disorders, adds 47,XYY and clinical detail beyond R8*
 
@@ -256,7 +256,7 @@ flowchart TD
 | **Turner syndrome** | 45,X or mosaic with streak gonads, no breasts, and high FSH, with coarctation in 30%, horseshoe kidney, hypothyroidism in 10%, and deafness | Hormones allow development without changing stature, with echocardiography every 3 to 5 years |
 | **Swyer syndrome** | 46,XY with SRY mutation, streak gonads, normal uterus and tubes, no breasts, and high FSH and LH | Remove the streak gonads because of a 25% germ cell tumor risk, most often gonadoblastoma |
 
-![[Repro/Other/Media/Lecture Slides Photos/R19/Turner Syndrome Features - Diagram.png|420]]
+![[Repro/Other/Media/Lecture Slides Photos/R19/Turner Syndrome Features - Diagram.webp|420]]
 
 *Lecture Slides Photos, R19 · Features of Turner syndrome, RLS p. 163*
 

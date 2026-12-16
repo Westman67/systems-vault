@@ -18,7 +18,7 @@ It is a drug of last resort, would be expected to raise osteoporosis risk, and c
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-![[Repro/Other/Media/Lecture Slides Photos/R25/Fulvestrant Structure - Diagram.png|480]]
+![[Repro/Other/Media/Lecture Slides Photos/R25/Fulvestrant Structure - Diagram.webp|480]]
 
 *Lecture Slides Photos, R25 · Fulvestrant structure, RLS p. 68*
 

@@ -41,7 +41,7 @@ cssclasses:
     - **High urine ketones** and **high anion gap metabolic acidosis** are characteristic of **diabetic ketoacidosis (DKA)** and **absent in hyperosmolar hyperglycemic state (HHS)** (patients with T2DM in HHS have circulating insulin that prevents ketogenesis)
     - **High serum glucose**, **high urine glucose (>240 mg/dL threshold)**, and **elevated (not normal) serum osmolarity** occur in **both** DKA and HHS (neither has metabolic alkalosis)
 
-![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png|560]]
+![[Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).webp|560]]
 
 *Scholar Rx Brick, EX.11 · Table 1 Diabetic ketoacidosis versus hyperosmolar hyperglycemic state*
 

@@ -33,7 +33,7 @@ cells), **reflection** (off tissue interfaces — the bulk of the image), refrac
 depends on **acoustic impedance** (density × elasticity) and frequency. Feeds
 [[Echo Image Generation and Gray Scale]] and [[Ultrasound Resolution]].
 
-![[echo-ultrasound-interactions.png]]
+![[echo-ultrasound-interactions.webp]]
 *Transmission, scatter, reflection, refraction and attenuation as the wave meets tissue.*
 
 ## Appears in

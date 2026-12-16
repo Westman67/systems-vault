@@ -1,0 +1,45 @@
+# Systems Vault Workflow Instructions
+
+This directory (`/Users/chriselwell/Desktop/Systems Vault/Systems Vault`) is the canonical content and Git root for the multi-system medical school Obsidian vault.
+
+## Scope & completed systems
+- Workflows are **module-neutral**: accept any future course block without hardcoded system allowlists, lecture prefixes, or image paths. Resolve the new block's exact name, external source root, and external pictures root explicitly.
+- Completed blocks: **Cardiovascular** (imported review library; no prospective manifests), **Pulmonary** (38 lectures), **Renal** (41 lectures), **Repro** (36 lectures), and **Endo** (47 lectures/Bricks: E0–E25, E27–E32, E34–E36, EX.1–EX.12).
+- Keep all professor source files (RLS, Lecture Slides, transcripts, Scholar Rx Bricks) **external and read-only**.
+
+## Next-block lean 5-layer architecture (mandatory for all new blocks)
+See `Other/Next-Block Blueprint.md` for full templates. Avoid duplicating content across 15+ layers:
+1. **Canonical Lecture Notes** (`<System>/Lecture/<ID> <Title> - Detailed Notes.md`, flat folder):
+   - **Word budget:** target **≤3,500 words** per lecture (dense, exam-focused synthesis; omit speaker bios, learning-objective lists, and meta-commentary about deck revisions).
+   - **Bolding budget:** **≤15–20% of text** — bold only key terms, thresholds, discriminators, and high-yield exam cues (never full 30-word sentences).
+2. **Exam Maps & Fast Review** (`<System>/Study Material/Study Guide/`):
+   - `<System> - Lectures in One Minute.md` (**strictly ≤100 words / 3–5 bullets per lecture**).
+   - `<System> - Quiz N Study Map.md` & `<System> - Final Study Map.md` (scoped by `exam_unit` + lecturer emphasis ledgers).
+   - `<System> - Emphasized Exam Content.md`.
+3. **Side-by-Side Comparators** (`<System>/Study Material/Conditions/` & `Drugs/`):
+   - Organ-grouped `<System> - Condition Comparators.md` + sub-sheets and `<System> - Conditions Quick HY Review.md`.
+   - **Conditions scope:** Inventory **`Core` and `Comparator` conditions only** (exclude `Incidental` passing mentions and deduplicate synonyms to one canonical entry). Do not generate 50k+ word alphabetical encyclopedia dumps.
+   - `<System> - Drug Comparator.md` (+ optional `<System> - Hormone/Physiology Comparator.md`). Prefer **class-level drug entries** over near-identical per-drug copies; every pharmacology lecture must route into the Drug layer.
+4. **Curated Integration Pathways** (`<System>/Study Material/Integration/`):
+   - Cross-lecture reasoning pathways covering **every exam unit/week** (especially late-block/final-heavy weeks). Empty Integration folders or unresolved hub candidates **fail** end-of-block validation.
+5. **Final Comprehensive Study Guide** (`<System> - Comprehensive Study Guide.md`):
+   - Built once at end of block (deduplicated, topic-organized). Do not keep parallel stale `Running` + `Completed` duplicates across Topics/Concepts/Drugs unless explicitly requested.
+
+## Naming, frontmatter & media standards
+- **Zero basename collisions:** Prefix every non-unique file with `<System> - ` (e.g., `GI - Lecture Index.md`, `GI - Comprehensive Study Guide.md`, `GI - Drug Comparator.md`, `GI - Pharmacology.md`). Never create bare `Physiology.md` or `Lecture Index.md` in new blocks.
+- **Unified frontmatter** (registered in `.obsidian/types.json`):
+  `title`, `type`, `system`, `lecture_id`, `status`, `exam_unit`, `exam_priority`, `cssclasses: [study-guide]`, `source_manifest`.
+- **CSS:** Use `cssclasses: [study-guide]` (supported by `.obsidian/snippets/study-guide.css`, which remains backward-compatible with legacy `renal-guide`).
+- **Media optimization:** Keep uncompressed originals external. Every image copied into `<System>/Other/Media/<ID>/` MUST be saved as **WebP (quality 85, max 1,800 px longest side)**.
+- **Live Views:** Use Obsidian Bases in `Other/Bases/` instead of manually maintaining static tables wherever possible.
+
+## Skill routing
+- Prefer project-local overrides in `../.claude/skills/` when present, otherwise use synced Skillshare skills.
+- Core lecture intake: `vault-complete`, `conditions-mentioned`, `integrate-photos`, `vault-fact-check`.
+- End-of-block synthesis: `complete-system`, `complete-study-guide`, `build-synthesis-notes`, `medical-vault-control-center`.
+- Visual extraction & quizzes: `lecture-visual-extractor` (or `rls-picture-quiz-extractor`), `pictures-by-lecture`, `build-medical-picture-quiz`, `build-standalone-exam-quiz-v2`, `quiz-question-quality-audit`. (`web-image-gathering` is opt-in only.)
+- See `Other/Production/Skill Integration/Skillshare Patch and Consolidation Guide.md` for global skill alignment.
+
+## Git & Obsidian boundaries
+- This directory is a Git repository (`.gitignore` excludes heavy media/binaries and volatile Obsidian state). Commit clean milestones when requested.
+- Move/rename notes through Obsidian's link-aware FileManager/CLI when live; never bulk-rewrite historical blocks unless requested.

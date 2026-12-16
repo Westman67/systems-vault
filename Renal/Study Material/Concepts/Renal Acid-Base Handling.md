@@ -32,11 +32,11 @@ cssclasses:
 - The collecting duct determines **final urine pH**, and α-intercalated cells use apical H⁺-ATPase and H⁺–K⁺-ATPase
     - This is not a claim that only the collecting duct makes new HCO₃⁻
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.png|520]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.webp|520]]
 
 *Lecture Slides Photos, R30 · Proximal bicarbonate reclamation schematic*
 
-![[Renal/Other/Media/Solute Handling/R9 Slide 022 - Renal Ammonia and Ammonium Generation.png|620]]
+![[Renal/Other/Media/Solute Handling/R9 Slide 022 - Renal Ammonia and Ammonium Generation.webp|620]]
 
 *Lecture Slides Photos, R9 · Renal ammonia and ammonium generation*
 

@@ -31,5 +31,5 @@ Local dryness/irritation and rebound congestion with repeated use; systemic adre
 Use selectively in acute epistaxis after sustained direct pressure; the lecturer did not endorse casual routine use.
 
 ## Related
-- [[Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
 - [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]

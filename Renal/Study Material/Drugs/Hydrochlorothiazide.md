@@ -27,7 +27,7 @@ cssclasses:
 - Lower intracellular DCT Na⁺ favors **basolateral Na⁺/Ca²⁺ exchange**, so Ca²⁺ reabsorption rises and urine Ca²⁺ falls
 - Chlorothiazide is the other named class example, and no separate pharmacokinetics are taught here
 
-![[Renal/Other/Media/Solute Handling/R17 RLS p09.png|560]]
+![[Renal/Other/Media/Solute Handling/R17 RLS p09.webp|560]]
 
 *RLS p. 9, R17 · Ion transport across the distal convoluted tubule with PTH influence (Katzung)*
 

@@ -27,6 +27,6 @@ Do not use timing in isolation. Feeding-associated cyanosis/dysphagia points tow
 3. What feeding clue suggests extrinsic compression?
 
 ## Related
-- [[Physiology]] · [[Diagnostics]] · [[Clinical]]
+- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
 - [[How intrinsic and extrinsic tracheomalacia differ|Tracheomalacia]]
 - [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]

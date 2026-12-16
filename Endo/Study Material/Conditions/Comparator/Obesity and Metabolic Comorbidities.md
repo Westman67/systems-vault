@@ -44,7 +44,7 @@ This page covers [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21]], who
 | **MASLD** | Hepatomegaly, and fibrosis in the complication figure | Comorbidity of obesity | Weight loss of 10% improves steatosis, inflammation, and fibrosis | [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes\|E21]] |
 | **Genetic obesity (POMC, PCSK1, LEPR deficiency, Bardet-Biedl syndrome)** | Not taught beyond the names | Single-gene or genetic syndrome causes | Setmelanotide is approved | [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes\|E21]] |
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.png|620]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.webp|620]]
 
 *Lecture Slides Photos, E21 · Preclinical versus clinical obesity, RLS p. 16*
 
@@ -77,7 +77,7 @@ flowchart TD
 
 *Study map, exam findings in obesity and the condition each suggests*
 
-![[Endo/Other/Media/E21 - Obesity Medicine/Abdominal Striae in Hypercortisolemia - Clinical Photo.png|300]] ![[Endo/Other/Media/E21 - Obesity Medicine/Acanthosis Nigricans of the Neck - Clinical Photo.png|380]]
+![[Endo/Other/Media/E21 - Obesity Medicine/Abdominal Striae in Hypercortisolemia - Clinical Photo.webp|300]] ![[Endo/Other/Media/E21 - Obesity Medicine/Acanthosis Nigricans of the Neck - Clinical Photo.webp|380]]
 
 *Lecture Slides Photos, E21 · Abdominal striae in hypercortisolemia and acanthosis nigricans of the neck, RLS p. 17*
 

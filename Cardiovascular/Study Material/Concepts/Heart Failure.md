@@ -42,34 +42,34 @@ reduced exercise tolerance.
 Distinct from [[High-Output Heart Failure]]. **First Aid:** pp. 309–310
 
 
-![[Cardiorenal syndrome.png]]
+![[Cardiorenal syndrome.webp]]
 *Why HF and renal failure feed each other — reduced forward flow and venous congestion both cut glomerular filtration, triggering RAAS activation that worsens the volume overload driving the heart failure itself.*
 
-![[PV Loop Systolic Heart Failure.png]]
+![[PV Loop Systolic Heart Failure.webp]]
 *Systolic failure (HFrEF): ↓ESPVR, ↑ESV/EDV*
 
-![[PV Loop Diastolic Heart Failure.png]]
+![[PV Loop Diastolic Heart Failure.webp]]
 *Diastolic failure (HFpEF): stiff ventricle, ↑EDP*
 
-![[Heart Failure CV Fucntion.png]]
+![[Heart Failure CV Fucntion.webp]]
 *Depressed cardiac function curve in HF*
 
-![[Heart failure with reduced ejection fraction (HFrEF) (LV systolic dysfunction).png]]
+![[Heart failure with reduced ejection fraction (HFrEF) (LV systolic dysfunction).webp]]
 *HFrEF PV loop — downward-shifted contractility line (ESPVR), ↑ESV/EDV at a lower stroke volume than normal.*
 
-![[Heart failure with preserved ejection fraction (HFpEF) due to LV diastolic dysfunction.png]]
+![[Heart failure with preserved ejection fraction (HFpEF) due to LV diastolic dysfunction.webp]]
 *HFpEF PV loop — stiff (↓compliance) ventricle needs a higher filling pressure for the same end-diastolic volume; SV and EF stay normal.*
 
-![[Concentric and eccentric left ventricular hypertrophy.png]]
+![[Concentric and eccentric left ventricular hypertrophy.webp]]
 *Why the two remodeling patterns look different — pressure overload adds sarcomeres in parallel (concentric), volume overload adds them in series (eccentric).*
 
-![[Eccentric left ventricular enlargement & heart failure.png]]
+![[Eccentric left ventricular enlargement & heart failure.webp]]
 *How eccentric dilation compensates, then decompensates — Frank-Starling stretch initially preserves CO at the cost of rising wall stress, until overwhelming stress causes contractile failure.*
 
-![[Right Sided Heart Failutre.png]]
+![[Right Sided Heart Failutre.webp]]
 *Right-sided HF's hemodynamic signature — ↑CVP/RAP upstream of the failing RV, with ↓PCWP, ↓CO, and reflex ↑SVR downstream (the mirror image of left-sided failure's backup).*
 
-![[Vicious cycle of decompensated heart failure.png]]
+![[Vicious cycle of decompensated heart failure.webp]]
 *The compensation-becomes-decompensation loop — RAAS/sympathetic activation raises afterload and preload faster than the natriuretic pathway can offset it.*
 ## In Clinical Cardiology (C15)
 
@@ -108,16 +108,16 @@ A **guideline-based, four-category classification** by LVEF, used clinically:
 diagnostic workup (imaging, invasive hemodynamics) is in
 C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure.
 
-![[Clinical findings for heart failure.png]]
+![[Clinical findings for heart failure.webp]]
 *Sensitivity/specificity of the bedside and BNP findings — dyspnea is sensitive but nonspecific; audible S3 is the opposite.*
 
-![[Heart failure with preserved ejection fraction.png]]
+![[Heart failure with preserved ejection fraction.webp]]
 *HFpEF summarized — etiology, risk factors (HTN, obesity, CAD), and the SGLT2i-then-MRA management sequence.*
 
-![[Initial management of acute decompensated heart failure.png]]
+![[Initial management of acute decompensated heart failure.webp]]
 *Acute decompensated HF, worked — recognize the presentation, evaluate stability, and reduce preload (± afterload) while investigating the precipitant.*
 
-![[Physical fitness and the risk of developing heart failure.png]]
+![[Physical fitness and the risk of developing heart failure.webp]]
 *Physical activity lowers HFpEF risk far more than HFrEF risk — consistent with HFpEF's stronger ties to obesity/deconditioning.*
 
 ## In Clinical Cardiology (C27) — ACC/AHA stages
@@ -133,7 +133,7 @@ unlike NYHA, does not move backward once structural disease is present):
 | **C** | Structural heart disease **with** prior or current HF symptoms |
 | **D** | Refractory HF requiring specialized intervention |
 
-![[c27-acc-stage-hf-staircase.png]]
+![[c27-acc-stage-hf-staircase.webp]]
 *Stage A→D restated as an escalating-therapy staircase — risk-factor reduction and education at
 Stage A, ACEI/ARB ± beta blocker as structural disease appears, the full four-pillar regimen plus
 diuretics/digoxin at Stage C, and CRT, revascularization, aldosterone antagonism, inotropes,
@@ -153,7 +153,7 @@ volume control with [[Beta Blockers]], [[ACE Inhibitors]] or [[Angiotensin Recep
 [[SGLT2 Inhibitors in Heart Failure]]. Positive inotropes are reserved for selected severe or acute
 settings because greater O₂ demand and arrhythmia risk oppose long-term benefit.
 
-![[c22-hf-treatment-strategies.png]]
+![[c22-hf-treatment-strategies.webp]]
 *C22 organizes treatment around preload, afterload, contractility/remodeling, and rate/rhythm.*
 
 ## Cardio Pictures visual atlas
@@ -161,43 +161,43 @@ settings because greater O₂ demand and arrhythmia risk oppose long-term benefi
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Left-Sided Heart Failure Flowchart.png|900]]
+![[Left-Sided Heart Failure Flowchart.webp|900]]
 *Supplemental left-sided heart-failure organizer linking pulmonary congestion and low-output findings.*
 
-![[Isolated Right-Sided Heart Failure Flowchart.png|900]]
+![[Isolated Right-Sided Heart Failure Flowchart.webp|900]]
 *Supplemental isolated right-sided heart-failure organizer; first exclude left-heart disease, then consider pulmonary vascular, valvular, myocardial and pericardial causes.*
 
-![[Dyspnea Chronic Flowchart.png|900]]
+![[Dyspnea Chronic Flowchart.webp|900]]
 *Supplemental chronic-dyspnea organizer. It highlights cardiac branches but is not a complete dyspnea differential; C15 and C24 remain first-line.*
 
-![[Causes of nonvalvular heart failure.png|900]]
+![[Causes of nonvalvular heart failure.webp|900]]
 *Causes of nonvalvular heart failure.*
 
-![[Causes of nonvalvular heart failure.png|900]]
+![[Causes of nonvalvular heart failure.webp|900]]
 *Causes of nonvalvular heart failure failure.*
 
-![[Acute Heart Failure Effects.png|900]]
+![[Acute Heart Failure Effects.webp|900]]
 *Acute heart-failure hemodynamic pattern across output, filling pressures, resistance, and body weight.*
 
-![[Heart Failure Right Heart Failure.png|900]]
+![[Heart Failure Right Heart Failure.webp|900]]
 *Right-heart-failure causes and the distinction between secondary and isolated right-sided failure.*
 
-![[Heart Failure Signs.png|900]]
+![[Heart Failure Signs.webp|900]]
 *Forward-failure findings associated with very low cardiac output.*
 
-![[Heart Failure TPR.png|900]]
+![[Heart Failure TPR.webp|900]]
 *Compensatory rise in total peripheral resistance as cardiac output falls.*
 
-![[Left heart failure.png|900]]
+![[Left heart failure.webp|900]]
 *Left-heart-failure congestion patterns: orthopnea, paroxysmal nocturnal dyspnea, and pulmonary edema.*
 
-![[Right heart failure.png|900]]
+![[Right heart failure.webp|900]]
 *Right-heart-failure congestion patterns: hepatomegaly, jugular venous distention, and peripheral edema.*
 
-![[Stress response.png|900]]
+![[Stress response.webp|900]]
 *Neurohormonal compensation linking sympathetic tone and RAAS activation to maintained pressure, preload, and remodeling.*
 
-![[ACC:AHA stages of heart failure.png|900]]
+![[ACC:AHA stages of heart failure.webp|900]]
 *Course-aligned supplemental visual — ACC:AHA stages of heart failure.*
 
 | Acute-HF bedside profile | No congestion | Congestion |
@@ -205,9 +205,9 @@ settings because greater O₂ demand and arrhythmia risk oppose long-term benefi
 | Adequate perfusion | Warm and dry | Warm and wet |
 | Hypoperfusion | Cold and dry | Cold and wet |
 
-Source visual: [[Classification of acute heart failure.png]]
+Source visual: [[Classification of acute heart failure.webp]]
 
-![[NYHA functional classification.png|900]]
+![[NYHA functional classification.webp|900]]
 *Course-aligned supplemental visual — NYHA functional classification.*
 
 ![[Pathophysiology of heart failure.jpg|900]]
@@ -219,7 +219,7 @@ Source visual: [[Classification of acute heart failure.png]]
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[Left-sided heart failure.png|900]]
+![[Left-sided heart failure.webp|900]]
 *Supplemental Cardio Picture: Left-sided heart failure.*
 
 <!-- cardio-pictures-2026-08-12:end -->

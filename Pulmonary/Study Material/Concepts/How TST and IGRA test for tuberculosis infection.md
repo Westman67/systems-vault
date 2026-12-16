@@ -36,7 +36,7 @@ flowchart TD
     F -- Negative or indeterminate --> L[Interpret in context: recent infection or impaired cellular immunity may limit testing]
 ```
 
-*Rendered PNG: [[Pulmonary/Study Material/Diagrams/TST versus IGRA Interpretation Flow.png|TST-versus-IGRA flow]]*
+*Rendered PNG: [[Pulmonary/Study Material/Diagrams/TST versus IGRA Interpretation Flow.webp|TST-versus-IGRA flow]]*
 
 ## Comparison
 
@@ -56,4 +56,4 @@ A positive screening test must be followed by assessment for active disease befo
 
 ## Connected notes
 - [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|P15 lecture note]]
-- [[Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]
+- [[Pulmonary/Study Material/Topics/Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]

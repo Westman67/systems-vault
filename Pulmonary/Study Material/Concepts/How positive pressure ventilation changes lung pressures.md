@@ -38,4 +38,4 @@ The equation of motion explains the last two modes: pressure must overcome both 
 - [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes|P5]]
 - [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]]
 - [[How the respiratory equation of motion separates resistive and elastic loads|Equation of motion]]
-- [[Clinical#P35 Acute Respiratory Failure|Clinical]] · [[Physiology#P35 Acute Respiratory Failure|Physiology]]
+- [[Pulmonary/Study Material/Topics/Clinical#P35 Acute Respiratory Failure|Clinical]] · [[Pulmonary/Study Material/Topics/Physiology#P35 Acute Respiratory Failure|Physiology]]

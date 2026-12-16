@@ -72,13 +72,13 @@ ischemic myocardium**. See [[Coronary Flow Reserve]] for the general coronary-st
   functionally antagonize the sympathetic venoconstriction that normally prevents venous pooling on
   standing), syncope.
 
-![[Nitroglycerin.png]]
+![[Nitroglycerin.webp]]
 *Nitroglycerin — NO/cGMP-mediated relief of angina.*
 
 ## In Cardiovascular Pharmacology (C22)
 
 
-![[Nitrate mechanism of action.png]]
+![[Nitrate mechanism of action.webp]]
 *The shared NO/cGMP endpoint — nitrates donate NO directly (bypassing the endothelium), converging on the same guanylyl cyclase pathway that sildenafil normally prolongs, which is exactly why the combination is dangerous.*
 At lower doses, nitrate venodilation increases venous capacitance and **reduces preload**, relieving
 pulmonary congestion; higher doses also dilate arterial and coronary vessels. IV/sublingual
@@ -93,13 +93,13 @@ highlighted for its demonstrated benefit in African American patients with HF.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Nitrates effects.png|900]]
+![[Nitrates effects.webp|900]]
 *Nitrate hemodynamic effects dominated by venodilation and reduced preload.*
 
-![[Nitrates.png|900]]
+![[Nitrates.webp|900]]
 *Organic-nitrate mechanism, clinical uses, tolerance, and adverse effects.*
 
-![[Physiologic effects of Beta blockers and Nitrates.png|900]]
+![[Physiologic effects of Beta blockers and Nitrates.webp|900]]
 *Course-aligned supplemental visual — Physiologic effects of Beta blockers and Nitrates.*
 
 ## Retrieval prompts

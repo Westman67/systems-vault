@@ -25,5 +25,5 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P3 — Airway and Vascular Flow|Running Study Guide — P3]]
-- [[Physiology#P3 — Airway and Vascular Flow|Physiology — P3]]
+- [[Pulmonary/Study Material/Topics/Physiology#P3 — Airway and Vascular Flow|Physiology — P3]]
 - [[Pulmonary/Lecture/P3 - Airway and Vascular Flow/P3 - Detailed Notes|Lecture note]]

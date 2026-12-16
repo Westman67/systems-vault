@@ -33,7 +33,7 @@ cssclasses:
 - The structural focus is the organs highlighted in yellow on the review table
     - Other organs such as the GI tract, with its enteroendocrine (hormone-secreting epithelial) cells, and the liver also have endocrine functions that are covered in their own systems
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Endocrine organs and tissues review table - Diagram.png|700]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Endocrine organs and tissues review table - Diagram.webp|700]]
 
 *Lecture Slides Photos, E1 · Endocrine organs and tissues review table, RLS p. 3*
 
@@ -65,11 +65,11 @@ cssclasses:
 - Persistent remnants of Rathke's pouch can give rise to Rathke cleft cysts
 - Histologically the larger pars distalis holds many hormone-making cells, while the pars nervosa holds axons and secretory granules that store hormones made in the hypothalamus
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Pituitary embryology - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Pituitary embryology - Diagram.webp|560]]
 
 *Lecture Slides Photos, E1 · Pituitary embryology with Rathke cleft cyst relevance, RLS p. 5*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary H&E - Histology.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary H&E - Histology.webp|440]]
 
 *Lecture Slides Photos, E1 · Human pituitary H&E with neurofilament immunohistochemistry inset, NYMC digital slides, RLS p. 16*
 
@@ -91,14 +91,14 @@ cssclasses:
     - **Nonfunctioning adenomas can still cause mass effect and visual loss without hormone hypersecretion**
 - About 50% of anterior pituitary cells are chromophobes, and tumors of these cells can still affect vision
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Pituitary anatomy and adenoma effects - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Pituitary anatomy and adenoma effects - Diagram.webp|520]]
 
 *Lecture Slides Photos, E1 · Pituitary adenoma types with optic nerve, chiasm, and sella turcica, RLS p. 6*
 
 - **Compression of the optic chiasm causes bitemporal hemianopsia, a loss of peripheral vision in both eyes**
     - Bilateral peripheral visual field loss is a localization clue to a pituitary mass, including a nonfunctioning adenoma
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Bitemporal hemianopsia visual field loss - Histology.png|480]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Bitemporal hemianopsia visual field loss - Histology.webp|480]]
 
 *Lecture Slides Photos, E1 · Normal peripheral vision and loss of peripheral vision with optic chiasm compression, RLS p. 7*
 
@@ -119,7 +119,7 @@ cssclasses:
 - The pars distalis is the principal anterior region addressed in this lecture
 - Rathke's pouch forms as an upward invagination of oral ectoderm
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Hypothalamus and pituitary parts - Diagram.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Hypothalamus and pituitary parts - Diagram.webp|440]]
 
 *Lecture Slides Photos, E1 · Parts of the pituitary and relationship to the hypothalamus, RLS p. 8*
 
@@ -138,11 +138,11 @@ cssclasses:
     - Hypophyseal efferent veins drain toward the cavernous sinus and jugular vein
     - The portal system figure marks the paraventricular and arcuate nuclei as sources of regulatory neurons
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Hypothalamic pituitary vascular and neural links - Diagram.png|480]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Hypothalamic pituitary vascular and neural links - Diagram.webp|480]]
 
 *Lecture Slides Photos, E1 · Anterior lobe vascular link and posterior lobe neural link, RLS p. 9*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Hypophyseal portal system - Diagram.png|420]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Hypophyseal portal system - Diagram.webp|420]]
 
 *Lecture Slides Photos, E1 · Hypophyseal portal system with portal vein, efferent veins, and arcuate and paraventricular nuclei, RLS p. 19*
 
@@ -157,7 +157,7 @@ cssclasses:
     - Vasopressin and ADH (antidiuretic hormone) are used interchangeably
 - About 40% of the posterior pituitary is axons and axon terminals
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary nuclei and tract - Diagram.png|420]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary nuclei and tract - Diagram.webp|420]]
 
 *Lecture Slides Photos, E1 · Magnocellular neurons, hypothalamic-pituitary tract, and posterior pituitary composition, RLS p. 11*
 
@@ -168,11 +168,11 @@ cssclasses:
     - The pale fibrillary background is axons, with scattered pituicyte nuclei and many blood vessels
     - No identifiable Herring bodies were captured in this field
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary components - Diagram.png|300]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary components - Diagram.webp|300]]
 
 *Lecture Slides Photos, E1 · Oxytocin neurons and vasopressin neurons with axons and terminals, RLS p. 12*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary H&E with features table - Histology.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary H&E with features table - Histology.webp|560]]
 
 *Lecture Slides Photos, E1 · Posterior pituitary H&E with a features table that the source slide itself clips, RLS p. 17*
 
@@ -182,7 +182,7 @@ cssclasses:
     - They therefore facilitate regulated release and are not only passive support
     - Pituicytomas are tumors of these glial cells and not of anterior pituitary endocrine cells
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Pituicytes and Herring bodies - Diagram.png|420]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Pituicytes and Herring bodies - Diagram.webp|420]]
 
 *Lecture Slides Photos, E1 · Herring bodies, axon endings, and a pituicyte process retracting beside a fenestrated vessel, RLS p. 15*
 
@@ -200,7 +200,7 @@ cssclasses:
     - **The vasopressin precursor also carries copeptin, a glycosylated portion, so making vasopressin means making copeptin**
     - The precursor figure shows the oxytocin precursor with neurophysin I and no copeptin
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Preprovasopressin precursor - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Preprovasopressin precursor - Diagram.webp|520]]
 
 *Lecture Slides Photos, E1 · Components of the preprovasopressin precursor, RLS p. 13*
 
@@ -228,7 +228,7 @@ flowchart TD
 
 *Course study map, vasopressin prohormone processing, RLS p. 14*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.png|480]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.webp|480]]
 
 *Lecture Slides Photos, E1 · Prohormone processing of vasopressin, RLS p. 14*
 
@@ -262,7 +262,7 @@ flowchart TD
     - Routine H&E separates these broad staining categories but does not identify individual hormone cell types
 - Cells hold their product until a signal arrives from hypothalamic nuclei, mostly positive releasing factors and some negative ones
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary cell types H&E - Histology.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary cell types H&E - Histology.webp|440]]
 
 *Lecture Slides Photos, E1 · Anterior pituitary H&E with chromophobes, acidophilic cells, and basophilic cells, RLS p. 23*
 
@@ -272,7 +272,7 @@ flowchart TD
     - **POMC shows that one precursor does not fix a one gene to one mature hormone relationship**
     - The cleavage products are not covered in detail and the takeaway is general awareness that precursor forms are a recurring principle in endocrinology
 
-![[Endo/Other/Media/E1 - Endocrine Histology/POMC processing - Diagram.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/POMC processing - Diagram.webp|440]]
 
 *Lecture Slides Photos, E1 · POMC processing in the pituitary and hypothalamic neurons, RLS p. 20*
 
@@ -282,7 +282,7 @@ flowchart TD
     - Corticotropes sit centrally, so they were proposed to be relatively protected from outside compression, which helps preserve ACTH-dependent cortisol secretion
     - Clinically, ACTH secretion is generally preserved until relatively late in progressive hypopituitarism (loss of pituitary hormone output), although the sequence of deficiency is not invariant
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary zonation - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary zonation - Diagram.webp|560]]
 
 *Lecture Slides Photos, E1 · Zonation and cell clusters in the anterior pituitary, RLS p. 22*
 
@@ -306,7 +306,7 @@ flowchart TD
     - **Papillary and follicular cancers derive from follicular cells and medullary cancer derives from parafollicular cells**
     - The terminology is important
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid gross anatomy - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid gross anatomy - Diagram.webp|560]]
 
 *Lecture Slides Photos, E1 · Thyroid anatomy, anterior and posterior views, RLS p. 26*
 
@@ -325,7 +325,7 @@ flowchart TD
     - Thyroid hormone precursors are therefore stored outside the cell in colloid and not only in intracellular granules
 - Below the epithelium is highly vascularized connective tissue
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicle H&E and 3D model - Histology.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicle H&E and 3D model - Histology.webp|440]]
 
 *Lecture Slides Photos, E1 · Thyroid follicles and a three-dimensional follicle model, NYMC digital slides, RLS p. 28*
 
@@ -336,7 +336,7 @@ flowchart TD
     - Fenestrae are small windows that ease hormone entry into and out of the blood
     - Endocrine capillary systems are typically fenestrated
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicle size and vasculature - Histology.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicle size and vasculature - Histology.webp|440]]
 
 *Lecture Slides Photos, E1 · Follicle size varies with activity and vasculature, RLS p. 29*
 
@@ -345,7 +345,7 @@ flowchart TD
     - **The basal surface carries the receptor for circulating TSH from the anterior pituitary**
     - Sideness is important, since precursor material is secreted into the colloid across the apical surface and later retrieved from it, while finished hormone leaves across the basolateral membrane to the circulation
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cells H&E - Histology.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cells H&E - Histology.webp|520]]
 
 *Lecture Slides Photos, E1 · Follicular cells with basal surface, apical surface, colloid, and connective tissue vasculature, RLS p. 30*
 
@@ -368,7 +368,7 @@ flowchart TD
 - The coupled products stay in thyroglobulin until hormone release is needed, and they are the precursor forms of T3 and T4
 - **TPO matters because impaired enzyme activity reduces T3 and T4 production, and TPO can be a target of an autoimmune response**
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroglobulin synthesis and iodide transport - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroglobulin synthesis and iodide transport - Diagram.webp|560]]
 
 *Lecture Slides Photos, E1 · Thyroglobulin synthesis, iodide transport, and iodination of tyrosine, RLS p. 31*
 
@@ -400,7 +400,7 @@ flowchart TD
     - Most remaining amino acids are recycled for protein synthesis
     - Liberated T3 and T4 cross the basolateral membrane into the blood
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cell actions - Diagram.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cell actions - Diagram.webp|560]]
 
 *Lecture Slides Photos, E1 · Six actions of thyroid follicular cells, RLS p. 32*
 
@@ -410,7 +410,7 @@ flowchart TD
     - Direct T3 synthesis occurs when a singly iodinated tyrosine couples with a doubly iodinated one, so a little T3 is made during synthesis as well as by removing an iodine from T4
     - The slide shows 20% as T3
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid hormone release T4 and T3 - Diagram.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Thyroid hormone release T4 and T3 - Diagram.webp|440]]
 
 *Lecture Slides Photos, E1 · Iodination, coupling, lysosomal proteolysis, and the 80% T4 and 20% T3 output, RLS p. 33*
 
@@ -419,7 +419,7 @@ flowchart TD
     - T3 enters the nucleus and binds the thyroid hormone receptor, a transcription factor, to regulate gene expression through the thyroid response element, much like a steroid hormone
     - Peripheral deiodinases let target tissues make the more active hormone from circulating T4
 
-![[Endo/Other/Media/E1 - Endocrine Histology/T4 to T3 conversion and gene regulation - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/T4 to T3 conversion and gene regulation - Diagram.webp|520]]
 
 *Lecture Slides Photos, E1 · T4 to T3 conversion by D2 and gene regulation, RLS p. 34*
 
@@ -437,11 +437,11 @@ flowchart TD
     - Calcitonin immunohistochemistry shows the sparse brown-stained cells around follicles
     - Both images come from human hospital biopsy specimens
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Parafollicular cells - Diagram.png|400]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Parafollicular cells - Diagram.webp|400]]
 
 *Lecture Slides Photos, E1 · Parafollicular cells beside the follicular basement membrane, RLS p. 35*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Parafollicular cells calcitonin IHC and H&E - Histology.png|400]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Parafollicular cells calcitonin IHC and H&E - Histology.webp|400]]
 
 *Lecture Slides Photos, E1 · Calcitonin immunohistochemistry above and H&E below, RLS p. 36*
 
@@ -465,7 +465,7 @@ flowchart TD
     - The inferior glands come from a more superior pouch than the superior glands but migrate farther down with the thymus
     - The transcript has a brief third/fourth mix-up while pointing at the figure before confirming fourth for superior
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid embryology - Diagram.png|420]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid embryology - Diagram.webp|420]]
 
 *Lecture Slides Photos, E1 · Embryological development of the parathyroid glands from the third and fourth pharyngeal pouches, RLS p. 37*
 
@@ -474,7 +474,7 @@ flowchart TD
     - Chief cells are the numerous, small, basophilic cells
     - Adipocytes appear as large clear spaces among them
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid chief cells and oxyphils - Histology.png|360]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Parathyroid chief cells and oxyphils - Histology.webp|360]]
 
 *Lecture Slides Photos, E1 · Chief cells, oxyphils, adipose, and vasculature in the parathyroid, RLS p. 39*
 
@@ -487,7 +487,7 @@ flowchart TD
     - PTH acts on the kidney for reabsorption, the gut for absorption, and bone for breakdown
     - PTH increases intestinal calcium absorption indirectly by stimulating renal production of calcitriol (active vitamin D)
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Chief cell calcium sensing - Diagram.png|520]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Chief cell calcium sensing - Diagram.webp|520]]
 
 *Lecture Slides Photos, E1 · Calcium sensor receptor on chief cells and PTH actions, RLS p. 40*
 
@@ -499,7 +499,7 @@ flowchart TD
 - **The anabolic paradox of PTH is that sustained PTH promotes resorption while intermittent PTH preferentially stimulates osteoblastic bone formation**
     - Intermittent PTH is therefore a treatment used in osteoporosis, and PTH analogues such as teriparatide are used despite the bone loss of chronic hyperparathyroidism
 
-![[Endo/Other/Media/E1 - Endocrine Histology/PTH action on osteoclasts - Diagram.png|480]]
+![[Endo/Other/Media/E1 - Endocrine Histology/PTH action on osteoclasts - Diagram.webp|480]]
 
 *Lecture Slides Photos, E1 · PTH shifts the RANKL to OPG ratio through osteoblasts, RLS p. 41*
 
@@ -520,7 +520,7 @@ flowchart TD
 - Disorders such as adenomas, hyperaldosteronism, Cushing syndrome, and pheochromocytoma map to particular regions and cells, and physiology covers them
 - A dual blood supply to the medulla is an additional focus
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal cortex zones H&E - Histology.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal cortex zones H&E - Histology.webp|440]]
 
 *Lecture Slides Photos, E1 · Adrenal H&E with capsule, three cortical zones, and medulla, RLS p. 44*
 
@@ -549,7 +549,7 @@ flowchart TD
     - They look foamy, partly because routine preparation extracts the lipid
     - The numerous small membrane profiles in the electron micrograph are smooth endoplasmic reticulum
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Steroid secreting cell - EM.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Steroid secreting cell - EM.webp|440]]
 
 *Lecture Slides Photos, E1 · Steroid-secreting cell electron micrograph with RER, SER, mitochondria, and lipid droplets, source of cholesterol LDL, RLS p. 46*
 
@@ -559,7 +559,7 @@ flowchart TD
     - They are modified postganglionic sympathetic neurons that lack axons and release product into the bloodstream, so effects are systemic
     - Their electron-dense granules separate them from steroid-secreting cortical cells
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla H&E and EM - Histology.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla H&E and EM - Histology.webp|560]]
 
 *Lecture Slides Photos, E1 · Adrenal medulla properties with H&E and chromaffin cell electron micrograph, RLS p. 47*
 
@@ -601,7 +601,7 @@ flowchart TD
 
 *Course study map, dual blood supply and cortisol induction of PNMT, RLS p. 48*
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla blood supply and catecholamine synthesis - Diagram.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla blood supply and catecholamine synthesis - Diagram.webp|440]]
 
 *Lecture Slides Photos, E1 · Dual blood supply and catecholamine synthesis with PNMT, RLS p. 48*
 
@@ -615,7 +615,7 @@ flowchart TD
 - **In human islets alpha and beta cells are intermixed, unlike the classic rodent model where beta cells sit in the center and alpha cells at the periphery**
     - The immunofluorescence image shows insulin in green, glucagon in red, and nuclei in blue with DAPI (a nuclear stain)
 
-![[Endo/Other/Media/E1 - Endocrine Histology/Islet H&E IHC and IF - Histology.png|560]]
+![[Endo/Other/Media/E1 - Endocrine Histology/Islet H&E IHC and IF - Histology.webp|560]]
 
 *Lecture Slides Photos, E1 · Islet H&E, insulin immunohistochemistry, and immunofluorescence, NYMC digital slides, RLS p. 50*
 
@@ -636,7 +636,7 @@ flowchart TD
     - **Insulin and C-peptide are secreted in a 1:1 ratio**
     - The processing figure names prohormone convertases 2 and 1/3 and carboxypeptidase E as the cleaving enzymes
 
-![[Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.png|440]]
+![[Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.webp|440]]
 
 *Lecture Slides Photos, E1 · C-peptide and proinsulin processing with insulin and C-peptide, RLS p. 51*
 

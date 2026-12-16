@@ -126,11 +126,11 @@ flowchart LR
     - A negative molecule is not automatically excluded at every size
 - The lecturer's cue does not establish that every listed molecular constituent or dimensional value was separately declared testable
 
-![[Renal/Other/Media/Solute Handling/R1.1 Slide 007 - Glomerular Filtration Barrier Layers.png|620]]
+![[Renal/Other/Media/Solute Handling/R1.1 Slide 007 - Glomerular Filtration Barrier Layers.webp|620]]
 
 *Lecture Slides Photos, R1 · Glomerular filtration barrier layers*
 
-![[Renal/Other/Media/Solute Handling/R1.1 Slide 008 - Glomerular Filtration Barrier Size and Charge Selectivity.png|620]]
+![[Renal/Other/Media/Solute Handling/R1.1 Slide 008 - Glomerular Filtration Barrier Size and Charge Selectivity.webp|620]]
 
 *Lecture Slides Photos, R1 · Size and charge selectivity of the glomerular filtration barrier*
 
@@ -255,11 +255,11 @@ $$
 - The lecturer prioritizes **the equivalent plasma-volume meaning and checking units** over formula recitation
 - The 180 L/day table gives Na⁺ filtered load 25,200 mmol/day, excretion 150, and net reabsorption 25,050 or **99.4%**
 
-![[Renal/Other/Media/Solute Handling/R3 Slide 016 - Clearance Criteria for Measuring GFR.png|620]]
+![[Renal/Other/Media/Solute Handling/R3 Slide 016 - Clearance Criteria for Measuring GFR.webp|620]]
 
 *Lecture Slides Photos, R3 · Clearance criteria for measuring GFR*
 
-![[Renal/Other/Media/Solute Handling/R3 Slide 018 - Clearance Change with Tubular Reabsorption.png|620]]
+![[Renal/Other/Media/Solute Handling/R3 Slide 018 - Clearance Change with Tubular Reabsorption.webp|620]]
 
 *Lecture Slides Photos, R3 · Clearance change with tubular reabsorption*
 
@@ -314,7 +314,7 @@ $$
     - With hematocrit 0.60, RBF is **1,250 mL/min**
     - These are printed-data results, not reference ranges
 
-![[Renal/Other/Media/Solute Handling/R4 Slide 006 - Renal Plasma Flow and PAH Clearance.png|620]]
+![[Renal/Other/Media/Solute Handling/R4 Slide 006 - Renal Plasma Flow and PAH Clearance.webp|620]]
 
 *Lecture Slides Photos, R4 · Renal plasma flow and PAH clearance*
 
@@ -353,7 +353,7 @@ $$
     - Efferent constriction raises FF initially, with the excessive-constriction caveat
     - Efferent dilation lowers FF
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.png|680]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.webp|680]]
 
 *Lecture Slides Photos, R4 · Direction of RPF, glomerular pressure, GFR, and FF after arteriole changes*
 
@@ -365,7 +365,7 @@ $$
 - The figure's GFR fixed at 120 while varying RPF is deliberately hypothetical
 - Kf changes can separately alter filtration but are not the course's typical regulatory mechanism
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 09.png|520]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 09.webp|520]]
 
 *Lecture Slides Photos, R4 · Oncotic-pressure profiles along the glomerular capillary at different RPF*
 
@@ -431,7 +431,7 @@ flowchart LR
 - **Macula densa cells do not themselves secrete renin**
 - Afferent NO and prostaglandins counter AngII's local constrictor effect, leaving the efferent side relatively responsive
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.png|640]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.webp|640]]
 
 *Lecture Slides Photos, R5 · Juxtaglomerular apparatus cells and their anatomic positions*
 
@@ -561,7 +561,7 @@ flowchart LR
 | **Later PT Cl⁻ gradient** | Earlier water and HCO₃⁻ removal concentrates luminal Cl⁻, favoring paracellular Cl⁻ movement, and K⁺ also follows water by solvent drag |
 | **Apical SGLT1/2, basolateral GLUT1/2** | Nearly complete normal glucose reabsorption, with finite apical capacity |
 
-![[Renal/Other/Media/Solute Handling/R6 Slide 028 - Glucose Filtration Reabsorption and Excretion Curves.png|620]]
+![[Renal/Other/Media/Solute Handling/R6 Slide 028 - Glucose Filtration Reabsorption and Excretion Curves.webp|620]]
 
 *Lecture Slides Photos, R6 · Glucose filtration, reabsorption, and excretion curves*
 
@@ -601,7 +601,7 @@ flowchart LR
     - Water can then move out by osmosis
 - **Without the gradient, ADH-induced permeability alone cannot maximize concentration**
 
-![[Renal/Other/Media/Solute Handling/R7 Slide 006 - Countercurrent Mechanism and Medullary Osmotic Gradient.png|620]]
+![[Renal/Other/Media/Solute Handling/R7 Slide 006 - Countercurrent Mechanism and Medullary Osmotic Gradient.webp|620]]
 
 *Lecture Slides Photos, R7 · Countercurrent mechanism and medullary osmotic gradient*
 
@@ -658,7 +658,7 @@ flowchart LR
 
 *Schematic · ADH–V₂–cAMP–AQP2 pathway*
 
-![[Renal/Other/Media/Solute Handling/R8 Slide 009 - Antidiuretic Hormone Mechanism in Principal Cells.png|620]]
+![[Renal/Other/Media/Solute Handling/R8 Slide 009 - Antidiuretic Hormone Mechanism in Principal Cells.webp|620]]
 
 *Lecture Slides Photos, R8 · Antidiuretic hormone mechanism in principal cells*
 
@@ -775,7 +775,7 @@ flowchart LR
 
 *Schematic · aldosterone to ENaC survival and K⁺ secretion*
 
-![[Renal/Other/Media/Solute Handling/R8 Slide 006 - Aldosterone Mechanism in Principal Cells.png|620]]
+![[Renal/Other/Media/Solute Handling/R8 Slide 006 - Aldosterone Mechanism in Principal Cells.webp|620]]
 
 *Lecture Slides Photos, R8 · Aldosterone mechanism in principal cells*
 
@@ -919,7 +919,7 @@ flowchart TD
     - This is the course's simplified electrical model
 - **Amiloride blocks ENaC directly, and spironolactone acts upstream through aldosterone antagonism**, as clarified by the annotated slides
 
-![[Renal/Other/Media/Solute Handling/R7 Slide 019 - Diuretic Effects on Potassium and Acid Base Balance.png|700]]
+![[Renal/Other/Media/Solute Handling/R7 Slide 019 - Diuretic Effects on Potassium and Acid Base Balance.webp|700]]
 
 *Lecture Slides Photos, R7 · Why loops, thiazides, and the Bartter, Gitelman, and Liddle syndromes cause hypokalemia and metabolic alkalosis*
 
@@ -1161,7 +1161,7 @@ $$
 - Do not infer that all diarrhea is isotonic
 - The lecturer warns not to call any contraction "dehydration" without specifying the mechanism
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.png|660]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.webp|660]]
 
 *Lecture Slides Photos, R2 · Compartment shifts after adding fluids of different tonicities*
 
@@ -1214,11 +1214,11 @@ $$
 - The collecting duct determines **final urine pH**, and α-intercalated cells use apical H⁺-ATPase and H⁺–K⁺-ATPase
     - This is not a claim that only the collecting duct makes new HCO₃⁻
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.png|520]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.webp|520]]
 
 *Lecture Slides Photos, R30 · Proximal bicarbonate reclamation schematic*
 
-![[Renal/Other/Media/Solute Handling/R9 Slide 022 - Renal Ammonia and Ammonium Generation.png|620]]
+![[Renal/Other/Media/Solute Handling/R9 Slide 022 - Renal Ammonia and Ammonium Generation.webp|620]]
 
 *Lecture Slides Photos, R9 · Renal ammonia and ammonium generation*
 
@@ -1307,7 +1307,7 @@ $$
 
 *Schematic · neural control of bladder storage and voiding*
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.png|380]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.webp|380]]
 
 *Lecture Slides Photos, R11 · Pontine storage and voiding control centers*
 
@@ -1339,7 +1339,7 @@ $$
 - These are different landmarks, not a single full-bladder cutoff
 - Higher centers and the pudendal external sphincter can suppress or interrupt voiding, and abdominal pressure can recruit the reflex even at lower volume
 
-![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.png|520]]
+![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.webp|520]]
 
 *Lecture Slides Photos, R11 · Cystometrogram showing filling pressure and micturition contractions*
 
@@ -1409,7 +1409,7 @@ flowchart LR
 - **Ureter** is folded transitional epithelium around a stellate lumen
 - **Bladder** shows dome-shaped, sometimes binucleate umbrella cells and interwoven muscle with dense irregular connective tissue
 
-![[Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png|520]]
+![[Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.webp|520]]
 
 *R1 · Normal anatomy of nephrons and vasa recta*
 
@@ -1484,7 +1484,7 @@ flowchart LR
 
 - **MPGN is a double-contour and proliferative pattern**, whereas **RPGN is a rapid clinical course**
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 62.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 63.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 62.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 63.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Granular immunofluorescence pattern of immune complexes* | *Lecture Slides Photos, R18 · Linear immunofluorescence pattern along the GBM* |
 
@@ -1595,11 +1595,11 @@ flowchart LR
     - **Absent urine eosinophils makes AIN less likely but does not rule it out**
     - SG 1.030 and modest measured osmolality should be read together
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 96.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 96.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · RBC cast on urine microscopy (arrow)* | *Lecture Slides Photos, R15 · Eumorphic red cells in non-glomerular hematuria* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 94.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 94.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Fatty cast with oval fat body (OFB)* | *Lecture Slides Photos, R15 · Coarsely granular (muddy brown) casts* |
 
@@ -1787,11 +1787,11 @@ flowchart LR
 - **Struvite** follows urease-positive infection that raises urine pH
     - Infection and residual stone fragments require clearance, not merely more citrate
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 97.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 98.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 97.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 98.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Calcium oxalate crystals (envelope shape)* | *Lecture Slides Photos, R15 · Struvite crystals (coffin-lid shape)* |
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 99.png\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 100.png\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 99.webp\|330]] | ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 100.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Cystine crystals (hexagonal)* | *Lecture Slides Photos, R15 · Uric acid crystals (rhomboid)* |
 

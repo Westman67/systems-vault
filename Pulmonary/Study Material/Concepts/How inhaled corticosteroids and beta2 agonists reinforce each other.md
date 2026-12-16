@@ -34,5 +34,5 @@ LABA monotherapy can mask worsening inflammation while receptor responsiveness d
 
 ## Connected notes
 - [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pharmacology]]
+- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pharmacology]]
 - [[Salmeterol|Salmeterol]] · [[Budesonide|Budesonide]]

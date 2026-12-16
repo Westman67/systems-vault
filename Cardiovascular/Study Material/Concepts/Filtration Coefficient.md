@@ -57,7 +57,7 @@ Practice **Q9**: an oedema could most likely be caused by ✅ **e. all of the ab
 
 **First Aid:** p. **301** (*capillary fluid exchange*).
 
-![[micro-starling-nfp.png]]
+![[micro-starling-nfp.webp]]
 *The Starling equation — Kf sets how steeply filtration responds to the pressure/oncotic gradient.*
 
 ## Appears in

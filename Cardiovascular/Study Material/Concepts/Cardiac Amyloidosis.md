@@ -27,7 +27,7 @@ Amyloid belongs to the restrictive/infiltrative cardiomyopathy differential. The
 supplies amyloid histology and Congo-red staining; this establishes the tissue pattern but does not
 substitute for the subtype-specific clinical workup below.
 
-![[Amyloid histology .png|900]]
+![[Amyloid histology .webp|900]]
 *Supplemental Cardio Pictures visual — amyloid histology; professor lecture sources remain authoritative.*
 
 ## In Clinical Cardiology (C15 and C24)
@@ -44,7 +44,7 @@ substitute for the subtype-specific clinical workup below.
 > says “like 15%” of men over 80 and emphasizes a strong male predominance. The populations and
 > framing are not identical, so the estimates remain attributed rather than collapsed into one rate.
 
-![[c24-cardiac-amyloid-diagram.png|1400]]
+![[c24-cardiac-amyloid-diagram.webp|1400]]
 *C24 professor diagram — TTR tetramer destabilization, monomer misfolding and myocardial fibril deposition.*
 
 ## In Clinical Cardiology (C37)

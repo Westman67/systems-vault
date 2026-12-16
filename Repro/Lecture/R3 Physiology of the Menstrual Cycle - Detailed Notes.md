@@ -48,15 +48,15 @@ cssclasses:
     - **Rising estradiol precedes the midcycle LH surge**
     - **Progesterone increases primarily after ovulation** as the corpus luteum (the temporary hormone-secreting structure left after ovulation) develops
 
-![[Repro/Other/Media/Lecture Pearls/R3/Cycle timing - Lecture Pearl.png|620]]
+![[Repro/Other/Media/Lecture Pearls/R3/Cycle timing - Lecture Pearl.webp|620]]
 
 *Lecture-derived student pearl, R3 · Cycle timing · RLS pp. 3–4*
 
-![[Repro/Other/Media/Lecture Slides Photos/R3/Hormonal Changes During Menstrual Cycle - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R3/Hormonal Changes During Menstrual Cycle - Diagram.webp|640]]
 
 *Lecture Slides Photos, R3 · Hormonal changes during the menstrual cycle, Fig. 44.24, RLS p. 4, the slide's own figure title is clipped in the source image*
 
-![[Repro/Other/Media/3rd Party/R3/Menstrual cycle ovarian hormonal and endometrial phases - Diagram.png|640]]
+![[Repro/Other/Media/3rd Party/R3/Menstrual cycle ovarian hormonal and endometrial phases - Diagram.webp|640]]
 
 *3rd Party, R3 · Diagram · Menstrual cycle ovarian hormonal and endometrial phases*
 
@@ -112,7 +112,7 @@ cssclasses:
     - Prostaglandins are lipid signals that make the uterus contract
     - It is treated with acetaminophen, ibuprofen, or naproxen
 
-![[Repro/Other/Media/3rd Party/R3/Primary dysmenorrhea table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Primary dysmenorrhea table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Primary dysmenorrhea*
 
@@ -162,11 +162,11 @@ flowchart TD
 
 *3rd Party, R3 · Diagram · Adenomyosis vs fibroids*
 
-![[Repro/Other/Media/3rd Party/R3/Page 668 - Uterine Leiomyomas - Gross Pathology.png|400]]
+![[Repro/Other/Media/3rd Party/R3/Page 668 - Uterine Leiomyomas - Gross Pathology.webp|400]]
 
 *3rd Party, R3 · Gross pathology · Uterine Leiomyomas*
 
-![[Repro/Other/Media/3rd Party/R3/Slide 040 - Endometriosis - Sites and Laparoscopic Appearance.png|560]]
+![[Repro/Other/Media/3rd Party/R3/Slide 040 - Endometriosis - Sites and Laparoscopic Appearance.webp|560]]
 
 *3rd Party, R3 · Diagram · Endometriosis - Sites and Laparoscopic Appearance*
 
@@ -207,7 +207,7 @@ flowchart TD
     - Genetic bleeding disorders, with hemophilia (an inherited clotting factor deficiency) as an example that can contribute to excessive menstrual bleeding
     - Cancer, thyroid disorders, diabetes, pelvic infection, and lupus
 
-![[Repro/Other/Media/3rd Party/R3/Abnormal uterine bleeding table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Abnormal uterine bleeding table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Abnormal uterine bleeding, uses the PALM-COEIN classification and calls menorrhagia and metrorrhagia outdated terms, which R3 still uses*
 
@@ -239,32 +239,32 @@ flowchart TD
 
 *3rd Party, R3 · Diagram · Prolactin & amenorrhea*
 
-![[Repro/Other/Media/3rd Party/R3/Most common causes of anovulation table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Most common causes of anovulation table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Most common causes of anovulation, lists causes beyond R3's amenorrhea list*
 
-![[Repro/Other/Media/3rd Party/R3/Primary ovarian insufficiency table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Primary ovarian insufficiency table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Primary ovarian insufficiency, adds karyotype and autoimmune detail that R3 does not teach*
 
-![[Repro/Other/Media/3rd Party/R3/Delayed puberty table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Delayed puberty table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Delayed puberty, adds causes beyond R3*
 
 - Amenorrhea and oligomenorrhea can occur with athletic training
 
-![[Repro/Other/Media/3rd Party/R3/Functional hypothalamic amenorrhea table - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Functional hypothalamic amenorrhea table - Diagram.webp|620]]
 
 *3rd Party, R3 · Table · Functional hypothalamic amenorrhea, adds the female athlete triad, not taught in R3*
 
 - Amenorrhea and oligomenorrhea can occur with polycystic ovarian syndrome (PCOS)
     - The ovaries produce high amounts of androgens (male-type sex steroids)
 
-![[Repro/Other/Media/3rd Party/R3/Polyendocrine metabolic ovarian syndrome clinical manifestations - Diagram.png|600]]
+![[Repro/Other/Media/3rd Party/R3/Polyendocrine metabolic ovarian syndrome clinical manifestations - Diagram.webp|600]]
 
 *3rd Party, R3 · Diagram · Polyendocrine metabolic ovarian syndrome clinical manifestations*
 
-![[Repro/Other/Media/3rd Party/R3/Polycystic ovarian syndrome - Ultrasound.png|460]]
+![[Repro/Other/Media/3rd Party/R3/Polycystic ovarian syndrome - Ultrasound.webp|460]]
 
 *3rd Party, R3 · Ultrasound · Polycystic ovarian syndrome, R3 names PCOS without showing this image*
 
@@ -286,7 +286,7 @@ flowchart TD
     - This gives slow GnRH pulses, decreasing FSH, and basal LH
     - Early follicular is days 3 to 7 and late follicular is days 8 to 14
 
-![[Repro/Other/Media/Lecture Slides Photos/R3/Follicular Phase HPO Axis Feedback - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R3/Follicular Phase HPO Axis Feedback - Diagram.webp|640]]
 
 *Lecture Slides Photos, R3 · Follicular phase HPO axis feedback, Fig. 44.23A, RLS p. 16*
 
@@ -300,7 +300,7 @@ flowchart TD
     - Mid-luteal is days 17 to 24 and late luteal is days 25 to 28
     - If there is no implantation there is no rescue by hCG
 
-![[Repro/Other/Media/Lecture Slides Photos/R3/Luteal Phase HPO Axis Feedback - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R3/Luteal Phase HPO Axis Feedback - Diagram.webp|640]]
 
 *Lecture Slides Photos, R3 · Luteal phase HPO axis feedback, Fig. 44.23B, RLS p. 17*
 
@@ -368,7 +368,7 @@ flowchart TD
     - In adults, very high levels of estrogen are required to stop secretion
     - After oophorectomy or menopause, the loss of ovarian negative feedback keeps LH and FSH elevated for the rest of life
 
-![[Repro/Other/Media/Lecture Slides Photos/R3/LH and FSH Secretion Throughout Life - Diagram.png|640]]
+![[Repro/Other/Media/Lecture Slides Photos/R3/LH and FSH Secretion Throughout Life - Diagram.webp|640]]
 
 *Lecture Slides Photos, R3 · LH and FSH secretion throughout life, Fig. 44.29, RLS p. 20*
 
@@ -387,7 +387,7 @@ flowchart TD
     - Circulating T4 and T3 give negative feedback to the hypothalamus and pituitary
     - This axis returns in the thyroid hormone lectures
 
-![[Repro/Other/Media/Lecture Slides Photos/R3/Thyroid Axis Feedback Loop - Diagram.png|560]]
+![[Repro/Other/Media/Lecture Slides Photos/R3/Thyroid Axis Feedback Loop - Diagram.webp|560]]
 
 *Lecture Slides Photos, R3 · Thyroid axis feedback loop, RLS p. 22*
 
@@ -413,7 +413,7 @@ flowchart TD
 
 *Sources RLS p. 24, Lecture Slides p. 24, transcript p. 6*
 
-![[Repro/Other/Media/3rd Party/R3/Kallmann syndrome - Diagram.png|620]]
+![[Repro/Other/Media/3rd Party/R3/Kallmann syndrome - Diagram.webp|620]]
 
 *3rd Party, R3 · Diagram · Kallmann syndrome*
 

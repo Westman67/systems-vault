@@ -63,7 +63,7 @@ velocity, largest diameter, so **highest Re** — stays **< 2000 at rest**. Turb
 
 **First Aid:** p. **296** (*heart murmurs* — turbulence); p. **305** (*atherosclerosis* at branch points).
 
-![[hemo-turbulent-reynolds.png]]
+![[hemo-turbulent-reynolds.webp]]
 *Laminar vs. turbulent flow and the Reynolds number.*
 
 ## Appears in

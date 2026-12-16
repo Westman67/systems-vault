@@ -46,7 +46,7 @@ cssclasses:
     - The slide diagram shows the right and left lobes, isthmus, a variable pyramidal lobe, the hyoid bone, thyroid and cricoid cartilages, the superior and inferior thyroid arteries, and the trachea
     - The slide places the bilobed gland and its central isthmus in the anterior neck from the C5 to T1 vertebrae, anterior to the trachea and below the larynx, supplied by the superior and inferior thyroid arteries
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Gland Anatomy - Diagram.png|340]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Gland Anatomy - Diagram.webp|340]]
 
 *Lecture Slides Photos, E12 · Thyroid lobes, isthmus, pyramidal lobe, and thyroid arteries, RLS p. 3*
 
@@ -58,7 +58,7 @@ cssclasses:
     - **Follicular (principal) cells make T3 and T4, which raise carbohydrate and lipid catabolism and protein synthesis and so regulate basal metabolic rate, growth, and development, including brain growth**
     - **Parafollicular (C) cells lie outside the follicles and make calcitonin, which the slide says promotes calcium absorption by the skeleton and lowers blood calcium, and they give rise to medullary carcinoma, covered in another lecture**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Histology Follicles - Histology.png|400]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Histology Follicles - Histology.webp|400]]
 
 *Lecture Slides Photos, E12 · Follicles with colloid, principal cells, and a C-cell labeled, RLS p. 4*
 
@@ -66,14 +66,14 @@ cssclasses:
     - **Resting follicles have very low cuboidal epithelium and dense colloid that is not being resorbed and looks fractured, which is an artifact but shows the gland is not working at a normal rate**
     - **Hyperfunctioning follicles have lightly staining eosinophilic colloid with scalloping at the epithelial surface, and there is variation in follicle size and colloid among normal follicles**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Normal Thyroid Histology - Histology.png|440]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Normal Thyroid Histology - Histology.webp|440]]
 
 *Lecture Slides Photos, E12 · Follicles of varied size with colloid, low-power view, RLS p. 5*
 
 - **Feedback inhibition is important in every endocrine gland, because a very small amount of hormone has massive effects, and higher target gland activity inhibits the upstream glands**
     - **T3 and T4 inhibit both the hypothalamus (TRH) and the pituitary (TSH), and TSH acts through its receptor and G protein to raise cAMP and turn on gene expression**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hypothalamic Pituitary Thyroid Axis - Diagram.png|300]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hypothalamic Pituitary Thyroid Axis - Diagram.webp|300]]
 
 *Lecture Slides Photos, E12 · TRH, TSH, TSH receptor with G protein and cAMP, and T3 and T4 feedback, RLS p. 6*
 
@@ -104,7 +104,7 @@ cssclasses:
     - Tissue can be left behind along the tract, and aberrant thyroid tissue is usually of no consequence unless it forms a goiter, when the symptoms depend on the location, as with intratracheal or substernal tissue
     - The figure's sites are lingual, intralingual, and sublingual tissue, the thyroglossal tract and cyst, prelaryngeal, intratracheal, and substernal tissue, and the normal position
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Aberrant and Normal Thyroid Tissue Locations - Diagram.png|340]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Aberrant and Normal Thyroid Tissue Locations - Diagram.webp|340]]
 
 *Lecture Slides Photos, E12 · Lingual, thyroglossal tract, prelaryngeal, intratracheal, and substernal thyroid tissue locations, RLS p. 9*
 
@@ -126,7 +126,7 @@ cssclasses:
     - **The common presentation is a local mass lesion, a goiter, which can be diffuse, multinodular, or asymmetric**
     - The slide notes that the neoplastic disease is covered separately
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Goiter Patient Illustrations - Diagram.png|440]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Goiter Patient Illustrations - Diagram.webp|440]]
 
 *Lecture Slides Photos, E12 · Moderate and large diffuse goiter and nodular goiter, RLS p. 12*
 
@@ -166,11 +166,11 @@ cssclasses:
     - **Lid retraction and lid lag occur with any cause of thyrotoxicosis from sympathetic effect, but exophthalmos and dermopathy (pretibial myxedema) are specific to Graves disease and occur in about one-third of young patients, and TSH is the screening test**
     - Exophthalmos comes from lymphocytes and myxomatous material behind the eyeballs and can damage the eyes permanently if untreated
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.png|340]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.webp|340]]
 
 *Lecture Slides Photos, E12 · Infiltrative ophthalmopathy of Graves disease, RLS p. 16*
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 2 - Clinical Photo.png|420]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 2 - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, E12 · Exophthalmos in a second patient with Graves disease, RLS p. 16*
 
@@ -203,7 +203,7 @@ cssclasses:
     - **Destructive thyroiditis releases stored hormone from ruptured follicles, so the uptake is low because the gland is not hyperfunctioning, and the TSH is low**
     - A TSH-secreting pituitary tumor is not common and gives a high uptake with a TSH that is high or occasionally normal
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Causes of Hyperthyroidism Summary - Diagram.png|520]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Causes of Hyperthyroidism Summary - Diagram.webp|520]]
 
 *Lecture Slides Photos, E12 · Causes of hyperthyroidism by type with RAIU and TSH, RLS p. 18*
 
@@ -225,7 +225,7 @@ cssclasses:
     - It also enlarges the tongue, which can protrude in severe cases, and causes a hoarse voice and pericardial effusion
     - **Myxedema coma is the extreme, with hypothermia, hypoventilation, and altered mental status, and it is a medical emergency**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hypothyroidism Clinical Presentation - Clinical Photo.png|300]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hypothyroidism Clinical Presentation - Clinical Photo.webp|300]]
 
 *Lecture Slides Photos, E12 · Non-pitting facial puffiness of myxedema, RLS p. 20*
 
@@ -300,7 +300,7 @@ cssclasses:
     - Blocking TSH-receptor antibodies also exist and can cause hypothyroidism, and the levels wax and wane
     - **Thyroglobulin antibodies (TgAb) are in 60 to 80% of Hashimoto thyroiditis usually with TPOAb, are less specific, and their main role is monitoring after thyroid cancer, and the lecturer says they are not tested in autoimmune disease**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.png|520]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.webp|520]]
 
 *Lecture Slides Photos, E12 · Antibody targets, associated disease, and function, RLS p. 29*
 
@@ -326,7 +326,7 @@ cssclasses:
     - **Labs show raised T3 and T4, a low TSH from negative feedback, and positive TSH-receptor antibodies, and RAIU shows diffuse uptake in an enlarged gland**
     - **Treatment is first medical with methimazole, then radioactive iodine, and surgery only if both fail**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease RAIU - Radiograph.png|400]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease RAIU - Radiograph.webp|400]]
 
 *Lecture Slides Photos, E12 · Normal uptake and diffuse increased uptake in Graves disease, RLS p. 30*
 
@@ -334,14 +334,14 @@ cssclasses:
     - Type 1 diabetes mellitus, pernicious anemia, vitiligo, Hashimoto thyroiditis (which can coexist or follow Graves disease), primary adrenal insufficiency as part of polyglandular autoimmune syndrome type 2, celiac disease, and less commonly rheumatoid arthritis and lupus
 - **The gross gland is diffusely and symmetrically enlarged, smooth, soft, and beefy-red from vascularity, and a bruit can be heard in the neck**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Gross - Gross.png|420]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Gross - Gross.webp|420]]
 
 *Lecture Slides Photos, E12 · Diffusely enlarged beefy-red Graves gland, RLS p. 32*
 
 - **Microscopically the follicles are hyperplastic, lined by tall columnar cells, crowded, and forming papillary infoldings without the nuclear features of papillary carcinoma**
     - **The colloid is pale with scalloped edges where it is being actively resorbed, which shows active proteolysis and hormone release, and there is a lymphoid infiltrate, sometimes with germinal centers**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Microscopic Panel 1 - Histology.png|320]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Microscopic Panel 1 - Histology.webp|320]]
 
 *Lecture Slides Photos, E12 · Graves disease with hyperplastic follicles and scalloped colloid, RLS p. 33*
 
@@ -362,14 +362,14 @@ cssclasses:
     - **The course is a painless goiter, sometimes a transient hashitoxicosis as follicles rupture and release stored hormone, then gradual hypothyroidism**
     - Treatment is observation, and levothyroxine if there is symptomatic hypothyroidism, because most patients are euthyroid
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Neck - Clinical Photo.png|340]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Neck - Clinical Photo.webp|340]]
 
 *Lecture Slides Photos, E12 · Painless diffuse neck enlargement in Hashimoto thyroiditis, RLS p. 34*
 
 - **The gross gland is diffusely enlarged and firm with a pale tan-gray fish-flesh cut surface from dense lymphoid tissue replacing the thyroid, and the capsule is intact**
     - **Late disease can shrink and become fibrotic**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Gross - Gross.png|340]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Gross - Gross.webp|340]]
 
 *Lecture Slides Photos, E12 · Fish-flesh cut surface of Hashimoto thyroiditis, RLS p. 35*
 
@@ -377,11 +377,11 @@ cssclasses:
     - **The key features are a dense lymphoplasmacytic infiltrate with well-formed germinal centers, destruction and atrophy of follicles, and variable fibrosis that gives a lobulated look**
     - **Germinal centers are a helpful clue, because they are generally absent in postpartum or painless lymphocytic thyroiditis**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 1 - Histology.png|400]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 1 - Histology.webp|400]]
 
 *Lecture Slides Photos, E12 · Dense lymphoid replacement with residual follicles, RLS p. 36*
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 2 - Histology.png|400]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 2 - Histology.webp|400]]
 
 *Lecture Slides Photos, E12 · Lymphoid follicles with germinal centers, RLS p. 37*
 
@@ -389,11 +389,11 @@ cssclasses:
     - Small atrophic follicles hold little colloid among many lymphocytes
     - **Some nuclear enlargement and spindle-shaped atypia is reactive and not a sign of malignancy, so do not call it cancer on fine needle biopsy**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 3 - Histology.png|400]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 3 - Histology.webp|400]]
 
 *Lecture Slides Photos, E12 · Hürthle cells with lymphocytes, arrow on a reactive atypical cell, RLS p. 38*
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis RAIU - Radiograph.png|480]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis RAIU - Radiograph.webp|480]]
 
 *Lecture Slides Photos, E12 · Normal uptake against reduced uptake in thyroiditis, RLS p. 39*
 
@@ -426,7 +426,7 @@ cssclasses:
     - **The ESR and CRP are high and the uptake is low early on, it is self-limited over weeks to months, and the treatment is NSAIDs or steroids for pain**
     - **Histology shows granulomatous inflammation around disrupted follicles, with multinucleated giant cells engulfing colloid and a mixed infiltrate of lymphocytes, macrophages, and early neutrophils, and fibrosis follows healing**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/De Quervain Thyroiditis Microscopic - Histology.png|400]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/De Quervain Thyroiditis Microscopic - Histology.webp|400]]
 
 *Lecture Slides Photos, E12 · Multinucleated giant cells around disrupted follicles, RLS p. 44*
 
@@ -456,11 +456,11 @@ cssclasses:
     - **Hürthle cells are absent, which argues against Hashimoto thyroiditis, and obliterative phlebitis may be seen as in other IgG4-related disease**
     - **Key distinction from fibrosing Hashimoto thyroiditis is that in Riedel the fibrosis crosses the capsule, and the lecturer says the fibrosing Hashimoto variant is autoimmune, so look for other autoimmune disease in the patient and family**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Gross - Gross.png|300]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Gross - Gross.webp|300]]
 
 *Lecture Slides Photos, E12 · Riedel thyroiditis with dense gray-white fibrosis, RLS p. 46*
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Microscopic High Power - Histology.png|400]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Microscopic High Power - Histology.webp|400]]
 
 *Lecture Slides Photos, E12 · Hyalinized fibrosis with sparse inflammation and no Hürthle cells, RLS p. 47*
 
@@ -486,13 +486,13 @@ cssclasses:
     - **A woman with iodine-deficiency goiter can have a baby with congenital hypothyroidism (cretinism), so treat these women, especially when they become pregnant, and the lecturer calls this the most important thing to remember**
     - The slide notes that in pregnancy iodine deficiency causes congenital hypothyroidism
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Colloid Goiter Iodine Deficiency - Clinical Photo.png|420]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Colloid Goiter Iodine Deficiency - Clinical Photo.webp|420]]
 
 *Lecture Slides Photos, E12 · Large diffuse endemic goiter, RLS p. 50*
 
 - **Microscopically the follicles are distended with abundant dense fractured colloid and lined by flattened inactive epithelium, which is the involution phase, and patients are mostly euthyroid**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Diffuse Colloid Goiter - Histology.png|400]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Diffuse Colloid Goiter - Histology.webp|400]]
 
 *Lecture Slides Photos, E12 · Distended follicles with fractured colloid and flattened epithelium, RLS p. 51*
 
@@ -511,7 +511,7 @@ cssclasses:
     - The lecturer names iodine deficiency as the commonest cause, with colloid goiter progressing to multinodular goiter
     - On examination it gives uneven fullness or several distinct bumps at the base of the front of the neck, just above the collarbone
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Neck - Clinical Photo.png|340]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Neck - Clinical Photo.webp|340]]
 
 *Lecture Slides Photos, E12 · Uneven fullness of the neck in multinodular goiter, RLS p. 52*
 
@@ -522,28 +522,28 @@ cssclasses:
 - **The pathogenesis is chronic TSH stimulation, then irregular growth of follicles, then cysts, fibrosis, and hemorrhage, and then autonomous function**
     - **Hypertrophied nodules compress the adjacent ones, causing ischemia, necrosis, hemorrhage, hemosiderin-laden macrophages, and dystrophic calcification, which is what the microscopy shows**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Pathogenesis of Multinodular Goiter - Diagram.png|440]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Pathogenesis of Multinodular Goiter - Diagram.webp|440]]
 
 *Lecture Slides Photos, E12 · Chronic TSH stimulation to irregular growth, cysts, fibrosis, hemorrhage, and autonomous function, RLS p. 54*
 
 - Other contributing factors are environmental pollutants such as perchlorate and phthalates, a high intake of raw goitrogenic vegetables such as cabbage and kale when other risk factors are present, drugs such as lithium and amiodarone, and obesity and cigarette smoking, and autoimmunity and genetics are the primary concerns in the United States
 - **Grossly the nodules vary from small to large, some glistening and colloid-rich, others with hemorrhage, necrosis, cystic change, fibrosis, and calcification**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Gross Specimen - Gross.png|340]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Gross Specimen - Gross.webp|340]]
 
 *Lecture Slides Photos, E12 · Nodular gland with hemorrhage and cystic change, RLS p. 56*
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Microscopic Labeled - Histology.png|380]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Microscopic Labeled - Histology.webp|380]]
 
 *Lecture Slides Photos, E12 · Cystic change, fibrosis, small follicles, and large follicles, RLS p. 57*
 
 - **RAIU in multinodular goiter is heterogeneous and patchy in a euthyroid patient, and in toxic multinodular goiter there are multiple autonomous hot nodules with suppression of the surrounding thyroid tissue, so the uptake elsewhere is lower than normal**
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter RAIU Patchy Uptake - Radiograph.png|300]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter RAIU Patchy Uptake - Radiograph.webp|300]]
 
 *Lecture Slides Photos, E12 · Heterogeneous patchy uptake in multinodular goiter, RLS p. 58*
 
-![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.png|420]]
+![[Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.webp|420]]
 
 *Lecture Slides Photos, E12 · Hot nodules in toxic multinodular goiter, RLS p. 58*
 

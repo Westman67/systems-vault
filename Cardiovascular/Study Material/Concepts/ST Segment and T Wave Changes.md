@@ -40,10 +40,10 @@ status: active
 > **QT-prolonging drugs** (psychotropics, some antibiotics like **ciprofloxacin**) are relatively
 > contraindicated without checking a baseline EKG first.
 
-![[ekg-waves-intervals.png]]
+![[ekg-waves-intervals.webp]]
 *The waves, segments and intervals — including the ST segment and T wave.*
 
-![[ECG effects of common electrolyte abnormalities.png]]
+![[ECG effects of common electrolyte abnormalities.webp]]
 *Electrolyte-driven ST/T and interval changes — hyperkalemia's peaked T waves, hypokalemia's ST depression/U waves, and the magnesium/calcium interval effects.*
 
 ![[EKG Depression.jpeg]]
@@ -51,15 +51,15 @@ status: active
 
 ## Cardio Pictures visual atlas
 
-![[Types of ST segment depression EKG.png|900]]
+![[Types of ST segment depression EKG.webp|900]]
 *Supplemental tracing schematic of ST-segment depression patterns.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Abnormalities of the ST segment.png|900]]
+![[Abnormalities of the ST segment.webp|900]]
 *Course-aligned supplemental visual — Abnormalities of the ST segment.*
 
-![[T Wave variations EKG.png|900]]
+![[T Wave variations EKG.webp|900]]
 *Course-aligned supplemental visual — T Wave variations.*
 
 
@@ -69,7 +69,7 @@ status: active
 > [!info]
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-![[ST-segment variation.png|900]]
+![[ST-segment variation.webp|900]]
 *Supplemental Cardio Picture: ST-segment variation.*
 
 <!-- cardio-pictures-2026-08-12:end -->

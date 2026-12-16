@@ -4,7 +4,7 @@ type: lecture-index
 system: Endo
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Endo Lecture Index
@@ -39,11 +39,10 @@ Each lecture has one canonical detailed note directly in this folder, except the
 | E23 | Mineral Metabolism Disorders - Clinical Case Study | [[Endo/Lecture/E23 Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes\|Mineral Metabolism Disorders - Clinical Case Study]] | Notes complete from the 26-page RLS, with slide figures integrated; manual Picture Quiz captures pending |
 | E24 | Physiology of the Adrenal Glands | [[Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes\|Physiology of the Adrenal Glands]] | Notes complete from the RLS (82 pages), the lecture Notes (30 pages), the annotated Lecture Slides (64 pages), two transcripts, and the moderate and hard practice question sets with answers, with 25 slide figures integrated |
 | E25 | Adrenal Pathology | [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes\|Adrenal Pathology]] | Notes complete from the merged RLS (66 pages, updated deck plus 7 inserted original slides) and the annotated Lecture Slides (50 pages), with no transcript, and 41 slide figures integrated |
-
-| E27 | Corticosteroids Medical Treatment of Hypercortisolism | [[Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes\|Corticosteroids Medical Treatment of Hypercortisolism]] | Draft source-grounded note, validation in progress |
+| E27 | Corticosteroids Medical Treatment of Hypercortisolism | [[Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes\|Corticosteroids Medical Treatment of Hypercortisolism]] | Notes complete from the RLS (27 pages), annotated Lecture Slides (27 pages), and transcript (11 pages), source-verified with slide visuals integrated |
 | E28 | Physiology of the Endocrine Pancreas | [[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes\|Physiology of the Endocrine Pancreas]] | Notes complete from the RLS (45 pages), the professor notes (20 pages), and the transcript (12 pages), with 25 slide figures integrated |
 | E29 | Medical Treatment of Diabetes | [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes\|Medical Treatment of Diabetes]] | Notes complete from the RLS (48 pages), the annotated Lecture Slides (48 pages), and Parts 1 and 2 transcripts (17 and 7 pages), with 17 slide figures integrated |
-| E30 | Adrenal Disorders Blank Case Studies | [[Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes\|Adrenal Disorders Blank Case Studies]] | Draft source-grounded note, validation in progress |
+| E30 | Adrenal Disorders Blank Case Studies | [[Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes\|Adrenal Disorders Blank Case Studies]] | Notes complete from the RLS (37 pages) and blank case handout (3 pages), source-verified with slide visuals integrated |
 | E31 | Diabetes from a Clinician's Perspective | [[Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes\|Diabetes from a Clinician's Perspective]] | Notes complete from the RLS (98 pages), your Lecture Slides (65 pages), and the transcript (19 pages), with 34 slide figures integrated |
 | E32 | Interactive Case-Based Diabetes Review | [[Endo/Lecture/E32 Interactive Case-Based Diabetes Review - Detailed Notes\|Interactive Case-Based Diabetes Review]] | Notes complete from the RLS (38 pages), your Lecture Slides (39 pages), and the transcript (21 pages) |
 | E34 | Endocrine Mystery Illness Exercise | [[Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes\|Endocrine Mystery Illness Exercise]] | Notes complete from the RLS (35 pages), case Notes (2 pages), and transcript (6 pages), with slide figures integrated |
