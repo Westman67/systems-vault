@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-16T14:35:53-05:00
+generated_at: 2026-12-16T14:56:00-05:00
 cssclasses:
   - study-guide
 ---

@@ -117,7 +117,7 @@ $$
 
 - The 2.5 mmol/L Ca²⁺ example is 5 mEq/L, **not** twice as many osmotic particles
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.webp\|330]] | ![[Renal/Other/Media/R1 - Tonicity.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.webp\|330]] | ![[Renal/Other/Media/R1 - Tonicity.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R1 · Hypertonic, hypotonic, and isotonic effects on a cell* | *R1 · Tonicity diagram* |
 
@@ -257,7 +257,7 @@ $$
 
 *Lecture Slides Photos, R3 · Labeled glomerular corpuscle and vascular pole*
 
-![[Renal/Other/Media/R1 - Glomerular Filtration - Diagram.jpg|620]]
+![[Renal/Other/Media/R1 - Glomerular Filtration - Diagram.webp|620]]
 
 *R1 · Glomerular filtration diagram*
 

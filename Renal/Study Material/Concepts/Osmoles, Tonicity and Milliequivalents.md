@@ -41,7 +41,7 @@ $$
     - Do not turn the introductory example into "glucose never contributes to tonicity"
 - **Twice the valence means twice the charge equivalents at equal molar concentration**, not twice the osmotic particle count
 
-![[Renal/Other/Media/R1 - Tonicity.jpg|380]]
+![[Renal/Other/Media/R1 - Tonicity.webp|380]]
 
 *R1 · Tonicity and cell-volume change*
 

@@ -11,7 +11,7 @@ cssclasses:
 
 # Renal Drugs
 
-*Drugs are grouped by the problem they treat or the nephron site they act on, and every drug is named in Title Case. Each individual note remains linked as the source layer. Use the [[Renal/Study Material/Drugs/Renal Drug Index|Drug Index]] for navigation and the [[Renal - Pharmacology - Completed|Completed Pharmacology Topic]] for the topic-level review.*
+*Drugs are grouped by the problem they treat or the nephron site they act on, and every drug is named in Title Case. Each individual note remains linked as the source layer. Use the [[Renal/Study Material/Drugs/Renal - Drug Comparator|Drug Comparator]] for side-by-side Step 1 comparison, the [[Renal/Study Material/Drugs/Renal Drug Index|Drug Index]] for navigation, and the [[Renal - Pharmacology - Completed|Completed Pharmacology Topic]] for the topic-level review.*
 
 ## 1. Diuretics by nephron site
 

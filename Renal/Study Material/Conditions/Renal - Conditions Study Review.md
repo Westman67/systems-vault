@@ -192,7 +192,7 @@ Compare with [[#Acute kidney injury (AKI)|Acute kidney injury (AKI)]] · [[#Azot
 
 Compare with [[#Nephrotic syndrome|Nephrotic syndrome]] · [[#Rapidly progressive glomerulonephritis (RPGN)|Rapidly progressive glomerulonephritis (RPGN)]]
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R15 - Conditions photo 020.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R15 - Conditions photo 020.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · RBC cast on urine microscopy (arrow)* | *Lecture Slides Photos, R15 · Dysmorphic red cells in glomerular hematuria* |
 
@@ -283,7 +283,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome
     - It may accompany AIN, Dent disease, or Fanconi-type dysfunction
     - **An albumin-focused dipstick can miss it**
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R15 - Conditions photo 127.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R15 - Conditions photo 127.webp|560]]
 
 *Lecture Slides Photos, R15 · Proteinuria, normal range, three mechanisms, and quantification*
 
@@ -409,7 +409,7 @@ flowchart LR
 - **Acid–base** hemorrhagic shock is the lactic acidosis case of the beginner acid–base workshop, and it adds no second mechanism
 - Other shock categories (cardiogenic, obstructive, neurogenic, septic, anaphylactic) are background and not material to learn in the fluid lecture
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 098.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 098.webp|560]]
 
 *Lecture Slides Photos, R12 · Brussels airport attack patient with hypovolemic shock*
 
@@ -435,15 +435,15 @@ flowchart LR
     - Mr. Krank lost 20 lb of 165 lb (about 12%) with HR 112, RR 27, standing BP 87/59, and urine 250 mL/day
     - Rick lost 10 lb of 155 lb (6.4%) with Na⁺ 151, standing BP 118/78, and urine 500 mL/day
 
-| ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 014.jpg\|230]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 012.jpg\|230]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 013.jpg\|230]] |
+| ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 014.webp\|230]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 012.webp\|230]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 013.webp\|230]] |
 |:--:|:--:|:--:|
 | *Lecture Slides Photos, R2 · Isosmotic volume contraction, ECF loss with unchanged osmolality* | *Lecture Slides Photos, R2 · Hyperosmotic volume contraction, water-predominant loss* | *Lecture Slides Photos, R2 · Hyposmotic volume contraction, sodium-predominant loss* |
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 103.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 103.webp|560]]
 
 *Lecture Slides Photos, R2 · Types of volume contraction summary*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R23 - Conditions photo 039.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R23 - Conditions photo 039.webp|560]]
 
 *Lecture Slides Photos, R23 · Summary of the three types of volume contraction and their causes*
 
@@ -463,7 +463,7 @@ flowchart LR
 - **POTS** (including a long-COVID example) shows tachycardia without a BP drop, and is contrasted with orthostatic hypotension
 - Mr. Krank has only a **standing** pressure recorded, so a formal orthostatic change cannot be established for him
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 009.jpg|380]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R2 - Conditions photo 009.webp|380]]
 
 *Lecture Slides Photos, R2 · Blood loss and orthostatic hypotension through reduced EABV*
 
@@ -479,7 +479,7 @@ flowchart LR
 - **Lymphedema** is the nonpitting lymphatic comparator to cardiac pitting edema
 - **Painful muscle swelling** (rhabdomyolysis) is contrasted with edema, and neither contrast is the case diagnosis
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 024.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 024.webp|560]]
 
 *Lecture Slides Photos, R24 · Pitting edema of the foot*
 
@@ -507,11 +507,11 @@ flowchart LR
     - Loops, thiazides, and MR antagonists are used for edema, and MR antagonists have reduced morbidity and mortality in NYHA III–IV heart failure
 - Heart failure is also the hyponatremia example with edema and low EABV
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 039.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 039.webp|560]]
 
 *Lecture Slides Photos, R24 · Heart failure, low EABV with upregulated aldosterone*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 043.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 043.webp|560]]
 
 *Lecture Slides Photos, R24 · Three congestive heart failure cases compared*
 
@@ -537,7 +537,7 @@ flowchart LR
 
 Compare with [[#Syndrome of inappropriate antidiuretic hormone secretion (SIADH)|Syndrome of inappropriate antidiuretic hormone secretion (SIADH)]] · [[#Cerebral salt wasting|Cerebral salt wasting]] · [[#Reset osmostat|Reset osmostat]] · [[#Beer potomania and tea-and-toast low-solute intake|Beer potomania and tea-and-toast low-solute intake]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R8 - Conditions photo 007.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R8 - Conditions photo 007.webp|560]]
 
 *Lecture Slides Photos, R8 · ADH pathologies, including psychogenic polydipsia*
 
@@ -565,7 +565,7 @@ Compare with [[#Syndrome of inappropriate antidiuretic hormone secretion (SIADH)
 
 Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and primary polydipsia]] · [[#Cerebral salt wasting|Cerebral salt wasting]] · [[#Reset osmostat|Reset osmostat]] · [[#Beer potomania and tea-and-toast low-solute intake|Beer potomania and tea-and-toast low-solute intake]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 028.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 028.webp|560]]
 
 *Lecture Slides Photos, R24 · SIADH in the hyponatremia approach*
 
@@ -603,7 +603,7 @@ Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and
 
 Compare with [[#Hypertonic hyponatremia|Hypertonic hyponatremia]] · [[#Pseudohyponatremia|Pseudohyponatremia]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 146.jpg|380]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 146.webp|380]]
 
 *Lecture Slides Photos, R24 · Urine osmolality of 80 mOsm/kg removes only about 1 L/day, the low-solute limit on water excretion*
 
@@ -621,7 +621,7 @@ Compare with [[#Hypertonic hyponatremia|Hypertonic hyponatremia]] · [[#Pseudohy
 
 Compare with [[#Hypernatremia and hyponatremia|Hypernatremia and hyponatremia]] · [[#Pseudohyponatremia|Pseudohyponatremia]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 035.jpg|380]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 035.webp|380]]
 
 *Lecture Slides Photos, R24 · Hypertonic hyponatremia from raised serum glucose*
 
@@ -684,7 +684,7 @@ Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and
 
 Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and primary polydipsia]] · [[#Syndrome of inappropriate antidiuretic hormone secretion (SIADH)|Syndrome of inappropriate antidiuretic hormone secretion (SIADH)]] · [[#Cerebral salt wasting|Cerebral salt wasting]] · [[#Reset osmostat|Reset osmostat]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 147.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R24 - Conditions photo 147.webp|560]]
 
 *Lecture Slides Photos, R24 · Low-solute causes of hyponatremia, primary polydipsia, tea and toast, and beer potomania*
 
@@ -736,7 +736,7 @@ Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and
 
 Compare with [[#Hypoaldosteronism and mineralocorticoid deficiency|Hypoaldosteronism and mineralocorticoid deficiency]] · [[#Cushing syndrome and congenital adrenal hyperplasia|Cushing syndrome and congenital adrenal hyperplasia]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R8 - Conditions photo 002.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R8 - Conditions photo 002.webp|560]]
 
 *Lecture Slides Photos, R8 · Aldosterone pathologies, hyperaldosteronism and hypoaldosteronism*
 
@@ -862,7 +862,7 @@ Compare with [[#Primary hyperaldosteronism (Conn syndrome)|Primary hyperaldoster
 
 Compare with [[#Hyperkalemia|Hyperkalemia]] · [[#Pseudohyperkalemia|Pseudohyperkalemia]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R9 - Conditions photo 088.jpg|380]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R9 - Conditions photo 088.webp|380]]
 
 *Lecture Slides Photos, R9 · Alkalosis causes hypokalemia*
 
@@ -899,11 +899,11 @@ Compare with [[#Hyperkalemia|Hyperkalemia]] · [[#Pseudohyperkalemia|Pseudohyper
 
 Compare with [[#Hypokalemia|Hypokalemia]] · [[#Pseudohyperkalemia|Pseudohyperkalemia]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R9 - Conditions photo 087.jpg|380]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R9 - Conditions photo 087.webp|380]]
 
 *Lecture Slides Photos, R9 · Acidosis causes hyperkalemia*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R8 - Conditions photo 029.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R8 - Conditions photo 029.webp|560]]
 
 *Lecture Slides Photos, R8 · Factors that change potassium excretion and plasma potassium*
 
@@ -995,7 +995,7 @@ Compare with [[#Hypokalemia|Hypokalemia]] · [[#Hyperkalemia|Hyperkalemia]]
 
 Compare with [[#Primary hyperparathyroidism and parathyroid adenoma|Primary hyperparathyroidism and parathyroid adenoma]] · [[#Familial hypocalciuric hypercalcemia (FHH)|Familial hypocalciuric hypercalcemia (FHH)]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R26 - Conditions photo 095.jpg|380]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R26 - Conditions photo 095.webp|380]]
 
 *Lecture Slides Photos, R26 · Renal calcium absorption along the nephron*
 
@@ -1071,11 +1071,11 @@ Compare with [[#Hypercalcemia|Hypercalcemia]] · [[#Primary hyperparathyroidism 
 - **Hypochloremia** follows gastric HCl loss in vomiting (R12 case 2), which loses H⁺ and Cl⁻ and not much HCO₃⁻
 - **Hypomagnesemia** with loops and low Mg²⁺ make hypokalemia and hypocalcemia refractory until Mg²⁺ is restored
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R26 - Conditions photo 016.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R26 - Conditions photo 016.webp|560]]
 
 *Lecture Slides Photos, R26 · Chvostek and Trousseau signs in hypocalcemia*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R26 - Conditions photo 020.jpg|380]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R26 - Conditions photo 020.webp|380]]
 
 *Lecture Slides Photos, R26 · Low calcium inactivates the CaSR and raises PTH*
 
@@ -1113,7 +1113,7 @@ Compare with [[#Familial hypocalciuric hypercalcemia (FHH)|Familial hypocalciuri
     - Use the correction formula or measure ionized Ca²⁺ separately
     - **Acid–base shifts change ionized Ca²⁺ even when total Ca²⁺ is unchanged**
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R26 - Conditions photo 002.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R26 - Conditions photo 002.webp|560]]
 
 *Lecture Slides Photos, R26 · Acidemia decreases calcium binding to albumin and raises ionized calcium*
 
@@ -1239,7 +1239,7 @@ flowchart LR
 
 Compare with [[#High-anion-gap metabolic acidosis|High-anion-gap metabolic acidosis]] · [[#Normal-anion-gap (hyperchloremic) metabolic acidosis|Normal-anion-gap (hyperchloremic) metabolic acidosis]] · [[#Lactic acidosis|Lactic acidosis]] · [[#Diabetic ketoacidosis (DKA)|Diabetic ketoacidosis (DKA)]] · [[#Alcoholic ketoacidosis|Alcoholic ketoacidosis]] · [[#Toxic alcohol poisoning from methanol and ethylene glycol|Toxic alcohol poisoning from methanol and ethylene glycol]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 119.jpg|380]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 119.webp|380]]
 
 *Lecture Slides Photos, R12 · Order of evaluation, anion gap in metabolic acidosis*
 
@@ -1261,11 +1261,11 @@ Compare with [[#High-anion-gap metabolic acidosis|High-anion-gap metabolic acido
 
 Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#Normal-anion-gap (hyperchloremic) metabolic acidosis|Normal-anion-gap (hyperchloremic) metabolic acidosis]] · [[#Lactic acidosis|Lactic acidosis]] · [[#Diabetic ketoacidosis (DKA)|Diabetic ketoacidosis (DKA)]] · [[#Alcoholic ketoacidosis|Alcoholic ketoacidosis]] · [[#Toxic alcohol poisoning from methanol and ethylene glycol|Toxic alcohol poisoning from methanol and ethylene glycol]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 095.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 095.webp|560]]
 
 *Lecture Slides Photos, R12 · High anion gap acidosis from fixed acids*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 096.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 096.webp|560]]
 
 *Lecture Slides Photos, R12 · Low anion gap from loss of negatively charged albumin*
 
@@ -1323,7 +1323,7 @@ Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap met
 
 Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap metabolic acidosis|High-anion-gap metabolic acidosis]] · [[#Normal-anion-gap (hyperchloremic) metabolic acidosis|Normal-anion-gap (hyperchloremic) metabolic acidosis]] · [[#Lactic acidosis|Lactic acidosis]] · [[#Alcoholic ketoacidosis|Alcoholic ketoacidosis]] · [[#Toxic alcohol poisoning from methanol and ethylene glycol|Toxic alcohol poisoning from methanol and ethylene glycol]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R9 - Conditions photo 012.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R9 - Conditions photo 012.webp|560]]
 
 *Lecture Slides Photos, R9 · Type 1 diabetes causing ketoacid metabolic acidosis, an anion gap example*
 
@@ -1378,7 +1378,7 @@ Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap met
 
 Compare with [[#Loop-diuretic–associated metabolic alkalosis|Loop-diuretic–associated metabolic alkalosis]] · [[#Post-hypercapnic metabolic alkalosis|Post-hypercapnic metabolic alkalosis]] · [[#Pyloric obstruction|Pyloric obstruction]] · [[#Hyperemesis gravidarum|Hyperemesis gravidarum]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R10 - Conditions photo 121.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R10 - Conditions photo 121.webp|560]]
 
 *Lecture Slides Photos, R10 · Intercalated-cell H⁺ secretion and HCO₃⁻ reabsorption in alkalosis*
 
@@ -1426,11 +1426,11 @@ Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–
 - Respiratory alkalosis also lowers ionized Ca²⁺
 - Acetazolamide corrects alkalosis after respiratory acidosis correction
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 018.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 018.webp|560]]
 
 *Lecture Slides Photos, R12 · Acute versus chronic respiratory acidosis and alkalosis*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 114.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 114.webp|560]]
 
 *Lecture Slides Photos, R12 · Timing of buffer, lung, and kidney defenses*
 
@@ -1560,7 +1560,7 @@ Compare with [[#Type 1 distal renal tubular acidosis|Type 1 distal renal tubular
 
 *Lecture Slides Photos, R30 · Proximal bicarbonate reclamation schematic*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R30 - Conditions photo 003.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R30 - Conditions photo 003.webp|560]]
 
 *Lecture Slides Photos, R30 · Proximal RTA bicarbonate defect*
 
@@ -1581,7 +1581,7 @@ Compare with [[#Type 1 distal renal tubular acidosis|Type 1 distal renal tubular
 
 Compare with [[#Type 1 distal renal tubular acidosis|Type 1 distal renal tubular acidosis]] · [[#Type 2 proximal renal tubular acidosis|Type 2 proximal renal tubular acidosis]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R30 - Conditions photo 005.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R30 - Conditions photo 005.webp|560]]
 
 *Lecture Slides Photos, R30 · Type 4 RTA ammonium defect*
 
@@ -1604,7 +1604,7 @@ Compare with [[#Type 1 distal renal tubular acidosis|Type 1 distal renal tubular
     - Acquired contexts include myeloma light chains and tenofovir (proximal or type 2 RTA, or Fanconi syndrome and ATN, less often with alafenamide than disoproxil)
 - **Complications** of prolonged phosphate wasting are rickets in children and osteomalacia in adults
 
-| ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 093.jpg\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 113.jpg\|330]] |
+| ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 093.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R12 - Conditions photo 113.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R12 · Fanconi syndrome, an inherited or acquired proximal tubule defect* | *Lecture Slides Photos, R12 · Child with aminoaciduria and renal glycosuria, case 6* |
 
@@ -1627,7 +1627,7 @@ Compare with [[#Type 1 distal renal tubular acidosis|Type 1 distal renal tubular
 
 Compare with [[#Gitelman syndrome|Gitelman syndrome]] · [[#Liddle and Gordon syndromes|Liddle and Gordon syndromes]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R7 - Conditions photo 071.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R7 - Conditions photo 071.webp|560]]
 
 *Lecture Slides Photos, R7 · Why Bartter, Gitelman, Liddle syndromes and loop or thiazide diuretics cause hypokalemic alkalosis*
 
@@ -1727,11 +1727,11 @@ Compare with [[#Bartter syndrome, including type V|Bartter syndrome, including t
 
 Compare with [[#IgA vasculitis (Henoch–Schönlein purpura)|IgA vasculitis (Henoch–Schönlein purpura)]] · [[#Postinfectious glomerulonephritis (PIGN)|Postinfectious glomerulonephritis (PIGN)]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 105.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 105.webp|440]]
 
 *Lecture Slides Photos, R18 · IgA nephropathy, mesangial IgA with kappa and lambda staining*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 107.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 107.webp|560]]
 
 *Lecture Slides Photos, R18 · IgA nephropathy, segmental endocapillary proliferation*
 
@@ -1811,11 +1811,11 @@ Compare with [[#IgA nephropathy (Berger disease)|IgA nephropathy (Berger disease
 
 Compare with [[#ANCA-associated necrotizing glomerulonephritis|ANCA-associated necrotizing glomerulonephritis]] · [[#Lupus nephritis|Lupus nephritis]]
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 65.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 098.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 65.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 098.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Linear IgG staining along the GBM in anti-GBM disease* | *Lecture Slides Photos, R18 · Goodpasture syndrome with pulmonary hemorrhage* |
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 010.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 010.webp|440]]
 
 *Lecture Slides Photos, R18 · Anti-GBM disease with cellular crescent and linear IgG*
 
@@ -1874,15 +1874,15 @@ Compare with [[#Anti-GBM disease and Goodpasture syndrome|Anti-GBM disease and G
 
 *Lecture Slides Photos, R18 · Lupus nephritis immunofluorescence for C3 and C1q*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 037.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 037.webp|560]]
 
 *Lecture Slides Photos, R18 · Fingerprint-like organization of lupus deposits on EM*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 284.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 284.webp|560]]
 
 *Lecture Slides Photos, R18 · Endothelial tubuloreticular inclusions on EM*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 229.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 229.webp|440]]
 
 *Lecture Slides Photos, R18 · Lupus nephritis, immune deposits on EM*
 
@@ -1909,7 +1909,7 @@ Compare with [[#Postinfectious glomerulonephritis (PIGN)|Postinfectious glomerul
 
 *Lecture Slides Photos, R18 · Intramembranous deposits of dense deposit disease versus subepithelial hump-like deposits of C3 GN on EM*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 034.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 034.webp|560]]
 
 *Lecture Slides Photos, R18 · Dense deposit disease with C3 deposition*
 
@@ -1930,11 +1930,11 @@ Compare with [[#Postinfectious glomerulonephritis (PIGN)|Postinfectious glomerul
 
 Compare with [[#Postinfectious glomerulonephritis (PIGN)|Postinfectious glomerulonephritis (PIGN)]] · [[#C3 glomerulopathy, C3GN, and dense deposit disease|C3 glomerulopathy, C3GN, and dense deposit disease]]
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 67.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 256.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 67.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 256.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Membranoproliferative pattern with a “tram track” GBM on silver stain* | *Lecture Slides Photos, R18 · Mesangioproliferative pattern of glomerular injury* |
 
-| ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 241.jpg\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 240.jpg\|330]] |
+| ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 241.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 240.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Membranoproliferative pattern of glomerular injury on PAS* | *Lecture Slides Photos, R18 · Membranoproliferative pattern on EM with a silver-stain inset* |
 
@@ -2063,11 +2063,11 @@ Compare with [[#Minimal change disease (MCD)|Minimal change disease (MCD)]] · [
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Membranous nephropathy on PAS with thickened capillary loops* | *Lecture Slides Photos, R18 · Membranous nephropathy with granular IgG staining along capillary loops* |
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 108.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 108.webp|560]]
 
 *Lecture Slides Photos, R19 · Membranous nephropathy stages 1 to 3 on EM*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 112.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 112.webp|560]]
 
 *Lecture Slides Photos, R19 · Membranous nephropathy stages 3 and 4 on EM*
 
@@ -2084,7 +2084,7 @@ Compare with [[#Minimal change disease (MCD)|Minimal change disease (MCD)]] · [
 
 Compare with [[#Minimal change disease (MCD)|Minimal change disease (MCD)]] · [[#Focal segmental glomerulosclerosis (FSGS)|Focal segmental glomerulosclerosis (FSGS)]] · [[#Membranous nephropathy|Membranous nephropathy]]
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 76.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 003.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 76.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 003.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Collapsing glomerulopathy* | *Lecture Slides Photos, R19 · Collapsing glomerulopathy as a variant of primary FSGS* |
 
@@ -2120,11 +2120,11 @@ Compare with [[#Minimal change disease (MCD)|Minimal change disease (MCD)]] · [
 
 Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, and ATTR)]] · [[#Fibrillary glomerulonephritis|Fibrillary glomerulonephritis]] · [[#Light-chain proximal tubulopathy and light-chain cast nephropathy|Light-chain proximal tubulopathy and light-chain cast nephropathy]]
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 78.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 016.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 78.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 016.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R18 · Kimmelstiel-Wilson nodule in diabetic nephropathy on Jones silver stain* | *Lecture Slides Photos, R19 · Diabetic nephropathy with arteriolar hyalinosis and arterial intimal sclerosis* |
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 024.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 024.webp|440]]
 
 *Lecture Slides Photos, R19 · Diabetic nephropathy with thickened glomerular basement membrane on EM*
 
@@ -2171,7 +2171,7 @@ Compare with [[#Fibrillary glomerulonephritis|Fibrillary glomerulonephritis]] ·
 
 Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, and ATTR)]] · [[#Light-chain proximal tubulopathy and light-chain cast nephropathy|Light-chain proximal tubulopathy and light-chain cast nephropathy]] · [[#Diabetic nephropathy (diabetic kidney disease)|Diabetic nephropathy (diabetic kidney disease)]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 036.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R19 - Conditions photo 036.webp|440]]
 
 *Lecture Slides Photos, R19 · Fibrillary glomerulopathy, kappa and lambda immunofluorescence*
 
@@ -2227,11 +2227,11 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
 
 Compare with [[#Acute and chronic interstitial nephritis (AIN/TIN)|Acute and chronic interstitial nephritis (AIN/TIN)]]
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 097.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 097.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Coarsely granular (muddy brown) casts* | *Lecture Slides Photos, R20 · Spectrum of severity, from mild acute tubular injury to acute tubular necrosis* |
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 086.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 086.webp|560]]
 
 *Lecture Slides Photos, R20 · Postulated sequence in acute tubular injury*
 
@@ -2264,11 +2264,11 @@ Compare with [[#Acute tubular injury and acute tubular necrosis (ATI/ATN)|Acute 
 
 *Lecture Slides Photos, R20 · Acute tubulointerstitial nephritis with interstitial eosinophils*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 102.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 102.webp|560]]
 
 *Lecture Slides Photos, R20 · Chronic tubulointerstitial nephritis*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 018.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 018.webp|560]]
 
 *Lecture Slides Photos, R20 · Drug, infectious, and inflammatory causes of tubulointerstitial nephritis*
 
@@ -2367,11 +2367,11 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
 
 Compare with [[#Xanthogranulomatous and emphysematous pyelonephritis|Xanthogranulomatous and emphysematous pyelonephritis]] · [[#Papillary necrosis, pyonephrosis, and renal abscess|Papillary necrosis, pyonephrosis, and renal abscess]]
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 32.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 015.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 32.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 015.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R20 · Neutrophil-rich tubular cast in acute pyelonephritis* | *Lecture Slides Photos, R20 · Chronic pyelonephritis* |
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 088.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 088.webp|440]]
 
 *Lecture Slides Photos, R20 · Pyelonephritis secondary to reflux or obstruction*
 
@@ -2389,7 +2389,7 @@ Compare with [[#Xanthogranulomatous and emphysematous pyelonephritis|Xanthogranu
 
 Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephritis]] · [[#Papillary necrosis, pyonephrosis, and renal abscess|Papillary necrosis, pyonephrosis, and renal abscess]]
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 83.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 017.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 83.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 017.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R20 · Xanthogranulomatous pyelonephritis* | *Lecture Slides Photos, R20 · Emphysematous pyelonephritis* |
 
@@ -2408,7 +2408,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 
 Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephritis]] · [[#Xanthogranulomatous and emphysematous pyelonephritis|Xanthogranulomatous and emphysematous pyelonephritis]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 090.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 090.webp|440]]
 
 *Lecture Slides Photos, R20 · Renal abscess*
 
@@ -2455,7 +2455,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 |:--:|:--:|
 | *Lecture Slides Photos, R20 · BK nephropathy in an allograft kidney* | *Lecture Slides Photos, R20 · Nuclear viral particles of BK nephropathy on EM* |
 
-| ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 091.jpg\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 092.jpg\|330]] |
+| ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 091.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R20 - Conditions photo 092.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R20 · Renal tuberculosis, gross specimen* | *Lecture Slides Photos, R20 · Renal tuberculosis, histology with necrotizing granulomas* |
 
@@ -2731,11 +2731,11 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
 
 Compare with [[#Polyarteritis nodosa and microscopic polyangiitis|Polyarteritis nodosa and microscopic polyangiitis]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 017.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 017.webp|560]]
 
 *Lecture Slides Photos, R21 · Eosinophilic granulomatosis with polyangiitis*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 006.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R18 - Conditions photo 006.webp|560]]
 
 *Lecture Slides Photos, R18 · How ANCA primes neutrophils and drives necrotizing inflammation*
 
@@ -2756,7 +2756,7 @@ Compare with [[#Polyarteritis nodosa and microscopic polyangiitis|Polyarteritis 
 
 Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis with polyangiitis|Granulomatosis with polyangiitis and eosinophilic granulomatosis with polyangiitis]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 077.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 077.webp|440]]
 
 *Lecture Slides Photos, R21 · Polyarteritis nodosa*
 
@@ -2774,7 +2774,7 @@ Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis
 - **Severe or malignant hypertension** is a TMA context (acute arteriolar mural fibrinoid necrosis and capillary thrombi), not merely a high reading
 - Hypertensive nephropathy and analgesic nephropathy are only R39 student differentials, and the normal creatinine weighs against renal failure as the case explanation
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 012.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 012.webp|440]]
 
 *Lecture Slides Photos, R21 · Chronic arteriolar hyalinosis and arterial intimal sclerosis*
 
@@ -2797,11 +2797,11 @@ Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis
     - Kathy (R13) has atherosclerosis, BP 150/95, renal artery stenosis, and decreased RPF and GFR, and the lecture links this to ischemic ATN
     - Low-renin hypertension in R32 case 5 is compared against reninoma and renovascular disease
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 018.jpg|440]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 018.webp|440]]
 
 *Lecture Slides Photos, R21 · Fibromuscular dysplasia*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 010.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 010.webp|560]]
 
 *Lecture Slides Photos, R21 · Atherosclerotic ischemic renal disease*
 
@@ -2815,7 +2815,7 @@ Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis
     - Nephrotic syndrome loses anticoagulant factors and promotes a procoagulant state
     - Not an acute arterial infarct
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 083.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 083.webp|560]]
 
 *Lecture Slides Photos, R21 · Renal vein thrombosis*
 
@@ -2857,7 +2857,7 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
 
 *Lecture Slides Photos, R21 · Acute thrombotic angiopathy with mural fibrinoid necrosis and a fibrin thrombus*
 
-| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 33.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 084.jpg\|330]] |
+| ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 33.webp\|330]] | ![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R21 - Conditions photo 084.webp\|330]] |
 |:--:|:--:|
 | *Lecture Slides Photos, R21 · Double-contour glomerular histology in the labeled case* | *Lecture Slides Photos, R21 · Organized thrombus within an arteriole* |
 
@@ -2970,11 +2970,11 @@ Compare with [[#Autosomal recessive polycystic kidney disease (ARPKD)|Autosomal 
 
 *Lecture Slides Photos, R22 · CT image of enlarged bilateral cystic kidneys*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 155.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 155.webp|560]]
 
 *Lecture Slides Photos, R25 · ADPKD, many renal cysts on CT*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R22 - Conditions photo 003.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R22 - Conditions photo 003.webp|560]]
 
 *Lecture Slides Photos, R22 · Gross enlarged polycystic kidney beside a football for scale*
 
@@ -2995,7 +2995,7 @@ Compare with [[#Autosomal recessive polycystic kidney disease (ARPKD)|Autosomal 
 
 Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal dominant polycystic kidney disease (ADPKD)]] · [[#Autosomal dominant tubulointerstitial kidney disease (ADTKD)|Autosomal dominant tubulointerstitial kidney disease (ADTKD)]] · [[#Medullary sponge kidney|Medullary sponge kidney]] · [[#Acquired cystic kidney disease|Acquired cystic kidney disease]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 153.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 153.webp|560]]
 
 *Lecture Slides Photos, R25 · ARPKD, massively enlarged bilateral kidneys with a smooth contour*
 
@@ -3072,15 +3072,15 @@ Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal d
 
 Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction (UPJ) obstruction]] · [[#Posterior urethral valves (PUV)|Posterior urethral valves (PUV)]] · [[#Vesicoureteral reflux (VUR)|Vesicoureteral reflux (VUR)]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 144.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 144.webp|560]]
 
 *Lecture Slides Photos, R25 · Multicystic dysplastic kidney*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 140.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 140.webp|560]]
 
 *Lecture Slides Photos, R25 · UPJ obstruction compared with multicystic dysplastic kidney on ultrasound*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 142.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 142.webp|560]]
 
 *Lecture Slides Photos, R25 · Normal kidney compared with multicystic kidney and its unformed ureter*
 
@@ -3119,7 +3119,7 @@ Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction 
     - **Bilateral absence** causes severe oligohydramnios and typically fatal pulmonary hypoplasia
     - Unilateral agenesis is associated with **Müllerian-duct anomalies**
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 146.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 146.webp|560]]
 
 *Lecture Slides Photos, R25 · Single kidney on CT in unilateral renal agenesis*
 
@@ -3142,11 +3142,11 @@ Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction 
 
 *Lecture Slides Photos, R22 · Horseshoe kidney on coronal imaging*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 068.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 068.webp|560]]
 
 *Lecture Slides Photos, R25 · Crossed renal ectopia*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 071.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 071.webp|560]]
 
 *Lecture Slides Photos, R25 · Pelvic kidney on coronal CT*
 
@@ -3166,7 +3166,7 @@ Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction 
     - A severe obstructed upper-pole unit was assessed by nuclear function and treated by heminephrectomy in the example
 - Symptoms and renal compromise drive repair in the source
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 123.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 123.webp|560]]
 
 *Lecture Slides Photos, R25 · Duplicated system, lower ureter reflux and upper ureter obstruction*
 
@@ -3192,11 +3192,11 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 
 *Lecture Slides Photos, R25 · Voiding cystourethrogram of posterior urethral valves*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R22 - Conditions photo 051.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R22 - Conditions photo 051.webp|560]]
 
 *Lecture Slides Photos, R22 · Posterior urethral valve management*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 127.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 127.webp|560]]
 
 *Lecture Slides Photos, R25 · Voiding cystourethrogram labeling the posterior urethral valve, dilated posterior urethra, and trabeculated bladder*
 
@@ -3217,7 +3217,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 
 Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidney (MCDK)]] · [[#Posterior urethral valves (PUV)|Posterior urethral valves (PUV)]] · [[#Vesicoureteral reflux (VUR)|Vesicoureteral reflux (VUR)]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 133.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 133.webp|560]]
 
 *Lecture Slides Photos, R25 · UPJ obstruction, the most common cause of unilateral hydronephrosis*
 
@@ -3248,7 +3248,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 
 *Lecture Slides Photos, R25 · Voiding cystourethrogram with high-grade vesicoureteral reflux and a trabeculated bladder*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 128.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 128.webp|560]]
 
 *Lecture Slides Photos, R25 · High-grade vesicoureteral reflux with a trabeculated bladder, causing bilateral hydronephrosis*
 
@@ -3264,7 +3264,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
     - **Oligohydramnios** therefore predicts **pulmonary hypoplasia**, which is typically fatal with bilateral agenesis
 - The causal link does not identify which CAKUT lesion is present
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 134.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 134.webp|560]]
 
 *Lecture Slides Photos, R25 · Ureteric bud and metanephric blastema form the mature kidney*
 
@@ -3278,7 +3278,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
     - Compare with a perinephric hematoma after renal laceration
     - The "hairy kidney" perirenal appearance is linked to Erdheim–Chester disease
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 114.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 114.webp|560]]
 
 *Lecture Slides Photos, R25 · Renal lymphangiectasia beside the Erdheim–Chester hairy kidney sign*
 
@@ -3295,7 +3295,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
     - tuberous sclerosis shows multiple fatty angiomyolipomas
 - Angiomyolipoma is usually incidental but may hemorrhage, and size, bleeding, and presentation guide observation, embolization, or resection
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 154.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 154.webp|560]]
 
 *Lecture Slides Photos, R25 · Tuberous sclerosis, multiple fatty angiomyolipomas*
 
@@ -3316,7 +3316,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
     - MRI surveillance, size-based intervention, and belzutifan (HIF inhibition), where "under 3 cm" describes initial lesion size and the rapid-growth threshold applies after detection
 - On the contour comparison, VHL shows renal cysts
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 152.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 152.webp|560]]
 
 *Lecture Slides Photos, R25 · Von Hippel–Lindau disease, renal cysts on CT*
 
@@ -3350,7 +3350,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 - **Associated with unilateral renal agenesis**
     - The instructor illustrates a **bicornuate uterus**
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 147.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 147.webp|560]]
 
 *Lecture Slides Photos, R25 · Bicornuate uterus on CT, associated with unilateral renal agenesis*
 
@@ -3417,7 +3417,7 @@ Compare with [[#Stress, urge, overflow, and mixed urinary incontinence|Stress, u
 
 *Lecture Slides Photos, R11 · Pontine storage and voiding control centers*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 079.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 079.webp|560]]
 
 *Lecture Slides Photos, R25 · DMSA scans showing cortical scarring in a child with neurogenic bladder*
 
@@ -3505,15 +3505,15 @@ Compare with [[#Neurogenic bladder and detrusor–sphincter dyssynergia|Neurogen
     - The trauma grade number is explicitly not required
 - Compare with renal lymphangiectasia (multiple perirenal fluid-like spaces) and the "hairy kidney" of Erdheim–Chester disease
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 112.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 112.webp|560]]
 
 *Lecture Slides Photos, R25 · Perinephric hematoma after renal laceration*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 061.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 061.webp|560]]
 
 *Lecture Slides Photos, R25 · Segmental renal nonperfusion on contrast CT after trauma*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 062.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 062.webp|560]]
 
 *Lecture Slides Photos, R25 · Renal artery avulsion with a nonperfused kidney on contrast CT*
 
@@ -3585,19 +3585,19 @@ Compare with [[#Papillary RCC type 1|Papillary RCC type 1]] · [[#Papillary RCC 
 
 *Lecture Slides Photos, R28 · Renal mass with labeled renal-vein and IVC involvement*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R29 - Conditions photo 002.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R29 - Conditions photo 002.webp|560]]
 
 *Lecture Slides Photos, R29 · Venous thrombus levels in RCC*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R29 - Conditions photo 001.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R29 - Conditions photo 001.webp|560]]
 
 *Lecture Slides Photos, R29 · CT renal mass protocol phases*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 147.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 147.webp|560]]
 
 *Lecture Slides Photos, R28 · Clinical staging of renal cell carcinoma*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 143.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 143.webp|560]]
 
 *Lecture Slides Photos, R28 · Nephrometry scoring*
 
@@ -3614,7 +3614,7 @@ Compare with [[#Papillary RCC type 1|Papillary RCC type 1]] · [[#Papillary RCC 
 
 Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carcinoma (RCC)]] · [[#Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)|Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)]] · [[#Chromophobe RCC and Birt–Hogg–Dubé syndrome|Chromophobe RCC and Birt–Hogg–Dubé syndrome]] · [[#Renal oncocytoma|Renal oncocytoma]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 111.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 111.webp|560]]
 
 *Lecture Slides Photos, R28 · Papillary carcinoma morphology and chromosome gains*
 
@@ -3632,7 +3632,7 @@ Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carc
 
 Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carcinoma (RCC)]] · [[#Papillary RCC type 1|Papillary RCC type 1]] · [[#Chromophobe RCC and Birt–Hogg–Dubé syndrome|Chromophobe RCC and Birt–Hogg–Dubé syndrome]] · [[#Renal oncocytoma|Renal oncocytoma]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 114.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 114.webp|560]]
 
 *Lecture Slides Photos, R28 · HLRCC and fumarate hydratase mutations*
 
@@ -3651,7 +3651,7 @@ Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carc
 
 Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carcinoma (RCC)]] · [[#Papillary RCC type 1|Papillary RCC type 1]] · [[#Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)|Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)]] · [[#Renal oncocytoma|Renal oncocytoma]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 116.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 116.webp|560]]
 
 *Lecture Slides Photos, R28 · Chromophobe carcinoma*
 
@@ -3670,7 +3670,7 @@ Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carc
 
 Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carcinoma (RCC)]] · [[#Papillary RCC type 1|Papillary RCC type 1]] · [[#Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)|Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)]] · [[#Chromophobe RCC and Birt–Hogg–Dubé syndrome|Chromophobe RCC and Birt–Hogg–Dubé syndrome]] · [[#Angiomyolipoma|Angiomyolipoma]] · [[#Reninoma (juxtaglomerular-cell tumor)|Reninoma (juxtaglomerular-cell tumor)]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 122.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 122.webp|560]]
 
 *Lecture Slides Photos, R28 · Oncocytoma microstructure*
 
@@ -3690,7 +3690,7 @@ Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carc
 
 Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Reninoma (juxtaglomerular-cell tumor)|Reninoma (juxtaglomerular-cell tumor)]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 135.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 135.webp|560]]
 
 *Lecture Slides Photos, R28 · Angiomyolipoma composition*
 
@@ -3710,7 +3710,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Reninoma (juxtaglomeru
 
 Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomyolipoma]]
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 138.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R28 - Conditions photo 138.webp|560]]
 
 *Lecture Slides Photos, R28 · Reninoma, juxtaglomerular cell tumor*
 
@@ -3731,7 +3731,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - Advanced cervical disease may require percutaneous nephrostomy
     - Prostate cancer is another cause
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R29 - Conditions photo 003.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R29 - Conditions photo 003.webp|560]]
 
 *Lecture Slides Photos, R29 · Upper tract urothelial lesions on CT*
 
@@ -3820,7 +3820,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - ESA normalization to Hb 13–14 g/dL raised **MI, stroke, and mortality** in the studies discussed, so the lecturer's approximate aim is **10–11 g/dL** (historical dialysis Hb was 5–7 g/dL)
 - These are lecture-era teaching figures and not a current patient target
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 004.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 004.webp|560]]
 
 *Lecture Slides Photos, R31 · CKD anemia, erythropoietin, iron, and hepcidin*
 
@@ -3851,7 +3851,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 - **Course interventions** chosen by the abnormality
     - Nutritional D3 or ergocalciferol, active calcitriol, a low-phosphate diet with binders, and the calcimimetic **cinacalcet**
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 003.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 003.webp|560]]
 
 *Lecture Slides Photos, R31 · CKD mineral-bone pathway*
 
@@ -3872,7 +3872,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - GFR below 10 mL/min (below 15 in diabetes), refractory acidosis or overload, malnutrition with albumin below 3.5 g/dL, and symptomatic uremia
     - These are lecture-era examples and not an automatic start order, since symptoms, trajectory, access, and preference matter
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 001.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 001.webp|560]]
 
 *Lecture Slides Photos, R31 · CKD GFR and albuminuria risk map*
 
@@ -3896,11 +3896,11 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - In HD the transmembrane pressure drives water removal, and in PD dextrose creates an osmotic gradient (the RLS calls it "oncotic pressure")
 - Peritonitis is also a prerenal sequestration cause of hypovolemia in the R38 list
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 005.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 005.webp|560]]
 
 *Lecture Slides Photos, R31 · Dialysis diffusion principle*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 006.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R31 - Conditions photo 006.webp|560]]
 
 *Lecture Slides Photos, R31 · Hemodialysis AV graft*
 
@@ -3932,15 +3932,15 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - USRDS figures show about 87% five-year patient and graft survival, and 86% versus 40% five-year transplant versus dialysis survival, which are historical and not interchangeable
 - **Conservative care** is a legitimate choice, since a patient may decline dialysis or transplant and eventually choose hospice
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 084.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 084.webp|560]]
 
 *Lecture Slides Photos, R25 · Renal transplant anatomy with arterial, venous, and bladder anastomoses*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 107.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 107.webp|560]]
 
 *Lecture Slides Photos, R25 · Transplant kidney on ultrasound, assessed for rejection*
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 089.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 089.webp|560]]
 
 *Lecture Slides Photos, R25 · Doppler perfusion of a transplant kidney*
 
@@ -4072,7 +4072,7 @@ These entries are conditions the renal course cites as causes, associations, com
     - Described as a Step 1 and UWorld association
     - Compare with renal lymphangiectasia and perinephric hematoma after laceration
 
-![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 113.jpg|560]]
+![[Renal/Other/Media/Conditions Review - Lecture Slides Photos/R25 - Conditions photo 113.webp|560]]
 
 *Lecture Slides Photos, R25 · Renal lymphangiectasia and the hairy kidney sign of Erdheim–Chester disease*
 

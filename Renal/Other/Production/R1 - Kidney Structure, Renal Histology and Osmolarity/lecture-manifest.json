@@ -178,7 +178,7 @@
     },
     {
       "source_path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Renal Physiology/Glomerular Filtration - Diagram.jpg",
-      "vault_path": "Renal/Other/Media/R1 - Glomerular Filtration - Diagram.jpg",
+      "vault_path": "Renal/Other/Media/R1 - Glomerular Filtration - Diagram.webp",
       "sha256": "3a9ea131e81f3fdb473d3308e34b2771672d9ff00dc5c25ab70d658d0a6c697a",
       "caption": "Blood-to-urinary-space orientation through endothelium, basement membrane, and podocyte layer. Existing UWorld-labeled library image, aligned to S6 p. 7.",
       "source_visual_review": "passed",
@@ -186,7 +186,7 @@
     },
     {
       "source_path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Renal Physiology/Juxtaglomerular Apparatus - Diagram (2).jpg",
-      "vault_path": "Renal/Other/Media/R1 - Juxtaglomerular Apparatus - Diagram (2).jpg",
+      "vault_path": "Renal/Other/Media/R1 - Juxtaglomerular Apparatus - Diagram (2).webp",
       "sha256": "b3056a805d8ec69f4b3774c4df973b78af23c1dbfef16f24d66a8ccea588fb14",
       "caption": "Vascular-pole relationships of macula densa, juxtaglomerular cells, and extraglomerular mesangium. Existing UWorld-labeled library image, aligned to S8 pp. 1 and 6–8.",
       "source_visual_review": "passed",
@@ -194,7 +194,7 @@
     },
     {
       "source_path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Fluids & Electrolytes/Tonicity.jpg",
-      "vault_path": "Renal/Other/Media/R1 - Tonicity.jpg",
+      "vault_path": "Renal/Other/Media/R1 - Tonicity.webp",
       "sha256": "428f2bf4b67526eb10452473dc8f442c251d53751868c826578167407d8833d4",
       "caption": "Isotonic, hypertonic, and hypotonic effects on cell volume. Existing master-library image, aligned to S9 pp. 12–13. The comparison assumes the relevant solutes remain effective across the illustrated membrane.",
       "source_visual_review": "passed",

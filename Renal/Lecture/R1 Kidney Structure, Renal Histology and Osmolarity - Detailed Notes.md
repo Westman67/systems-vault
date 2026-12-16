@@ -201,7 +201,7 @@ cssclasses:
 - These are the annotated course explanations, not a substitute for the three structural layers
 - S5 p. 6
 
-![[Renal/Other/Media/R1 - Glomerular Filtration - Diagram.jpg|650]]
+![[Renal/Other/Media/R1 - Glomerular Filtration - Diagram.webp|650]]
 
 - Blood-to-urinary-space orientation through endothelium, basement membrane, and podocyte layer
 - Existing UWorld-labeled library image, aligned to S6 p. 7
@@ -266,7 +266,7 @@ cssclasses:
 - The sources refer detailed regulation to other teaching rather than supply a full feedback or RAAS mechanism here
 - S4 pp. 3–4, S7 p. 7, S8 p. 8
 
-![[Renal/Other/Media/R1 - Juxtaglomerular Apparatus - Diagram (2).jpg|650]]
+![[Renal/Other/Media/R1 - Juxtaglomerular Apparatus - Diagram (2).webp|650]]
 
 - Vascular-pole relationships of macula densa, juxtaglomerular cells, and extraglomerular mesangium
 - Existing UWorld-labeled library image, aligned to S8 pp. 1 and 6–8
@@ -404,7 +404,7 @@ cssclasses:
 | Isotonic | No net movement despite continuing movement in both directions | No net volume change |
 | Hypotonic | Into the cell | Swelling, with possible rupture or hemolysis |
 
-![[Renal/Other/Media/R1 - Tonicity.jpg|650]]
+![[Renal/Other/Media/R1 - Tonicity.webp|650]]
 
 - Isotonic, hypertonic, and hypotonic effects on cell volume
 - Existing master-library image, aligned to S9 pp. 12–13

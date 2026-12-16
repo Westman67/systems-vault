@@ -11,6 +11,9 @@ cssclasses:
 
 *Drugs are grouped by the problem they treat or the nephron site they act on. Each note links to the lecture pages that taught it.*
 
+- [[Renal/Study Material/Drugs/Renal - Drug Comparator|Renal - Drug Comparator]] · side-by-side matrix of all 24 drugs, diuretic nephron sites, CKD/electrolyte rescue, and nephrotoxin patterns
+- [[Renal/Study Material/Drugs/Completed/Renal Drugs - Completed|Renal Drugs - Completed]] · full consolidated drug reference
+
 ## Diuretics by nephron site
 
 | Site | Drug | Key point |
