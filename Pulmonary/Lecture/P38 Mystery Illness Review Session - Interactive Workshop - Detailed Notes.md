@@ -2,6 +2,7 @@
 title: P38 - Mystery Illness Review Session - Interactive Workshop
 type: detailed-lecture-note
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 module: Pulmonary
 lecture_id: P38
 lecturer: Dr. Marilyn Scharbach

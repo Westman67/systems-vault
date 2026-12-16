@@ -3,6 +3,7 @@ title: E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed No
 lecture_id: E14
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/lecture-manifest.json

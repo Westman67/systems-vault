@@ -20,7 +20,7 @@ Therapeutic-purpose and class-organized review from the running [[Pulmonary - Ph
 
 | Decision | Asthma | COPD |
 |---|---|---|
-| Immediate relief | SABA such as [[Pulmonary/Study Material/Drugs/Albuterol|albuterol]] | Short-acting bronchodilator as needed |
+| Immediate relief | SABA such as [[Pulmonary/Study Material/Drugs/Albuterol\|albuterol]] | Short-acting bronchodilator as needed |
 | Maintenance backbone | Inhaled corticosteroid (ICS), then ICS-LABA | Long-acting muscarinic antagonist (LAMA), then LAMA-LABA |
 | Escalation | Higher-dose combination, leukotriene modifier, phenotype-directed biologic, systemic steroid for exacerbation | Dual bronchodilation, selected ICS-containing triple therapy, roflumilast in selected disease |
 | Major safety trap | Do not use LABA monotherapy | Symptom improvement does not rebuild destroyed alveoli or eliminate progression |
@@ -50,10 +50,10 @@ Therapeutic-purpose and class-organized review from the running [[Pulmonary - Ph
 
 | Drug | Target | Phenotype logic |
 |---|---|---|
-| [[Pulmonary/Study Material/Drugs/Omalizumab|Omalizumab]] | IgE | Allergic/IgE-driven asthma |
-| [[Pulmonary/Study Material/Drugs/Mepolizumab|Mepolizumab]] | IL-5 | Eosinophilic asthma |
-| [[Pulmonary/Study Material/Drugs/Benralizumab|Benralizumab]] | IL-5 receptor | Eosinophilic asthma with eosinophil depletion |
-| [[Pulmonary/Study Material/Drugs/Dupilumab|Dupilumab]] | IL-4Rα, shared by IL-4/IL-13 signaling | Type 2 inflammation |
+| [[Pulmonary/Study Material/Drugs/Omalizumab\|Omalizumab]] | IgE | Allergic/IgE-driven asthma |
+| [[Pulmonary/Study Material/Drugs/Mepolizumab\|Mepolizumab]] | IL-5 | Eosinophilic asthma |
+| [[Pulmonary/Study Material/Drugs/Benralizumab\|Benralizumab]] | IL-5 receptor | Eosinophilic asthma with eosinophil depletion |
+| [[Pulmonary/Study Material/Drugs/Dupilumab\|Dupilumab]] | IL-4Rα, shared by IL-4/IL-13 signaling | Type 2 inflammation |
 
 A biomarker supports phenotype matching; it does not by itself prove failure of all conventional therapy.
 

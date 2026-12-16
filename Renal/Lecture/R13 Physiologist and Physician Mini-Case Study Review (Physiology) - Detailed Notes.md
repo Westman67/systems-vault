@@ -3,6 +3,7 @@ title: R13 - Physiologist and Physician Mini-Case Study Review (Physiology) - De
 lecture_id: R13
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/lecture-manifest.json

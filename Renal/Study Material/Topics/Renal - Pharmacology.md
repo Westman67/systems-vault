@@ -125,11 +125,11 @@ The R5 Quiz's mildly volume-contracted, high-renin patient is predicted to have 
 
 | Class and course example | Site/mechanism | Main course distinction |
 |---|---|---|
-| Loop, [[Renal/Study Material/Drugs/Furosemide|furosemide]] | TAL Na⁺/K⁺/2Cl⁻ | Strong salt/water loss; Bartter-like K⁺ wasting/alkalosis possible. |
-| Thiazide, [[Renal/Study Material/Drugs/Renal - Hydrochlorothiazide|hydrochlorothiazide]] or chlorothiazide | Distal NCC | Gitelman-like downstream consequences. |
-| K⁺-sparing, [[Renal/Study Material/Drugs/Amiloride|amiloride]] | Direct ENaC block | Interrupts the K⁺-secretory pathway. |
-| K⁺-sparing, [[Renal/Study Material/Drugs/Spironolactone|spironolactone]] | Aldosterone antagonism upstream of ENaC | The annotated slide corrects the RLS shorthand “targets ENaC”; not direct pore block. |
-| Osmotic, [[Renal/Study Material/Drugs/Mannitol|mannitol]] | Luminal osmotic water retention | Lecturer compares with unreabsorbed glucose, not a glucose prescription. |
+| Loop, [[Renal/Study Material/Drugs/Furosemide\|furosemide]] | TAL Na⁺/K⁺/2Cl⁻ | Strong salt/water loss; Bartter-like K⁺ wasting/alkalosis possible. |
+| Thiazide, [[Renal/Study Material/Drugs/Renal - Hydrochlorothiazide\|hydrochlorothiazide]] or chlorothiazide | Distal NCC | Gitelman-like downstream consequences. |
+| K⁺-sparing, [[Renal/Study Material/Drugs/Amiloride\|amiloride]] | Direct ENaC block | Interrupts the K⁺-secretory pathway. |
+| K⁺-sparing, [[Renal/Study Material/Drugs/Spironolactone\|spironolactone]] | Aldosterone antagonism upstream of ENaC | The annotated slide corrects the RLS shorthand “targets ENaC”; not direct pore block. |
+| Osmotic, [[Renal/Study Material/Drugs/Mannitol\|mannitol]] | Luminal osmotic water retention | Lecturer compares with unreabsorbed glucose, not a glucose prescription. |
 | Carbonic anhydrase inhibitors | Proximal HCO₃⁻ reclamation | NaHCO₃ and water excretion; no specific generic named. |
 
 The source teaches hypokalemia and metabolic alkalosis as potential loop/thiazide effects via increased distal flow and ENaC-supported K⁺/H⁺ loss, not as inevitable outcomes or dosing advice. [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]], RLS pp. 12, 14, 19, 23; Lecture Slides p. 14; transcript Part 4.

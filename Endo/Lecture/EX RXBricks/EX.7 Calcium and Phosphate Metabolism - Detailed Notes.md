@@ -3,6 +3,7 @@ title: EX.7 - Calcium and Phosphate Metabolism - Detailed Notes
 lecture_id: EX.7
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.7 - Calcium and Phosphate Metabolism/lecture-manifest.json

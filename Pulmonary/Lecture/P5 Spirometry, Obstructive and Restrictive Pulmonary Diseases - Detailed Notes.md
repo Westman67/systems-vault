@@ -3,6 +3,7 @@ title: "P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detail
 lecture_id: P5
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 1 - Physiology and Gas Exchange
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

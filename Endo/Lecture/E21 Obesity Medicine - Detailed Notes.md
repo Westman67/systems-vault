@@ -3,6 +3,7 @@ title: E21 - Obesity Medicine - Detailed Notes
 lecture_id: E21
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E21 - Obesity Medicine/lecture-manifest.json

@@ -3,6 +3,7 @@ title: E18 - Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes
 lecture_id: E18
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/lecture-manifest.json

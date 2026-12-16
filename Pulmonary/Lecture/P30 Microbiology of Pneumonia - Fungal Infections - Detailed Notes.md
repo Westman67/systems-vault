@@ -3,6 +3,7 @@ title: P30 - Detailed Notes
 lecture_id: P30
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P30 - Microbiology of Pneumonia - Fungal Infections/lecture-manifest.json

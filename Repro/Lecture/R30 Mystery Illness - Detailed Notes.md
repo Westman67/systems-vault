@@ -3,6 +3,7 @@ title: R30 - Mystery Illness - Detailed Notes
 lecture_id: R30
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 3 - Week 3 Breast Surgery, GYN Oncology, Nutrition and Radiology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R30 - Mystery Illness/lecture-manifest.json

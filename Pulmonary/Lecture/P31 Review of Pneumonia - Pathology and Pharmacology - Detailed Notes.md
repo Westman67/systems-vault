@@ -3,6 +3,7 @@ title: P31 - Detailed Notes
 lecture_id: P31
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P31 - Review of Pneumonia - Pathology and Pharmacology/lecture-manifest.json

@@ -3,6 +3,7 @@ title: R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiolog
 lecture_id: R7
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/lecture-manifest.json

@@ -3,6 +3,7 @@ title: R3 - Physiology of the Menstrual Cycle - Detailed Notes
 lecture_id: R3
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 1 - Week 1 HPG Physiology, Pregnancy, Embryology and Early Pathology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R3 - Physiology of the Menstrual Cycle/lecture-manifest.json

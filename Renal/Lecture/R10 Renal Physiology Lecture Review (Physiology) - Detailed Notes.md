@@ -3,6 +3,7 @@ title: R10 - Renal Physiology Lecture Review (Physiology) - Detailed Notes
 lecture_id: R10
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R10 - Renal Physiology Lecture Review (Physiology)/lecture-manifest.json

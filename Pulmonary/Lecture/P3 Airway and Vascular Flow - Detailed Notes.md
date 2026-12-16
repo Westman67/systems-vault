@@ -3,6 +3,7 @@ title: "P3 - Airway and Vascular Flow - Detailed Notes"
 lecture_id: P3
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 1 - Physiology and Gas Exchange
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

@@ -3,6 +3,7 @@ title: R39 - Renal Mystery Illness Questions for Discussion - Detailed Notes
 lecture_id: R39
 module: Renal
 system: Renal
+exam_unit: Unit 4 - Clinical Cases, Slide and Specimen Reviews
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R39 - Renal Mystery Illness Questions for Discussion/lecture-manifest.json

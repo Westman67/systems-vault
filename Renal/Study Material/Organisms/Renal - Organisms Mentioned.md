@@ -60,8 +60,8 @@ R34 lists HBV and HCV only among negative case serologies. Neither is taught as 
 | adenovirus | Hemorrhagic cystitis example in R15 | Nonglomerular hematuria differential, transcript p. 6 |
 | pseudorabies virus | Transneuronal tracing of bladder-linked circuits in optional R11 paper | Not a clinical renal pathogen objective |
 | retroviruses | Unspecified viruses in pig donor material in R13 | Xenotransplant safety mention, not a named species |
-| human papillomavirus (HPV) | Cervical-cancer and ureter-obstruction context in R29 | No HPV type specified; annotated slides pp. 38–39. [[Renal/Lecture/R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes.md|R29]] |
-| HIV | Selected historical donor/transplant-program discussion in R31 | Not current donor eligibility guidance; annotated slides p. 21, transcript p. 12. [[Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md|R31]] |
+| human papillomavirus (HPV) | Cervical-cancer and ureter-obstruction context in R29 | No HPV type specified; annotated slides pp. 38–39. [[Renal/Lecture/R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes.md\|R29]] |
+| HIV | Selected historical donor/transplant-program discussion in R31 | Not current donor eligibility guidance; annotated slides p. 21, transcript p. 12. [[Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md\|R31]] |
 
 ## Parasites
 
@@ -98,8 +98,8 @@ The R20 organism table also retains genus-only infectious TIN comparators, adeno
 
 | As taught | Why it appears | Scope guardrail |
 |---|---|---|
-| Pneumococcal | Pneumococcal pneumonia is the background illness in a hypernatremia-from-insufficient-water-delivery case. [[Renal/Lecture/R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes.md|R27]] (Hypernatremia Guide p. 13) | The guide uses an adjective, not an explicit species name; no pneumococcal microbiology is taught. |
-| HIV | Mentioned only because foscarnet is listed parenthetically as used in HIV treatment in a DI cause list. [[Renal/Lecture/R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes.md|R27]] (Hypernatremia Guide p. 17) | This adds no new renal HIV mechanism to the R19 teaching. |
+| Pneumococcal | Pneumococcal pneumonia is the background illness in a hypernatremia-from-insufficient-water-delivery case. [[Renal/Lecture/R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes.md\|R27]] (Hypernatremia Guide p. 13) | The guide uses an adjective, not an explicit species name; no pneumococcal microbiology is taught. |
+| HIV | Mentioned only because foscarnet is listed parenthetically as used in HIV treatment in a DI cause list. [[Renal/Lecture/R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes.md\|R27]] (Hypernatremia Guide p. 17) | This adds no new renal HIV mechanism to the R19 teaching. |
 
 ## Provenance and maintenance
 

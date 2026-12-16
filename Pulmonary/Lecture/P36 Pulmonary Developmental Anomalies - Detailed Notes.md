@@ -3,6 +3,7 @@ title: P36 - Pulmonary Developmental Anomalies - Detailed Notes
 lecture_id: P36
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P36 - Pulmonary Developmental Anomalies/lecture-manifest.json

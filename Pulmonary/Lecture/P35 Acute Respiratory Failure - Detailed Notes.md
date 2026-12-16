@@ -3,6 +3,7 @@ title: P35 - Acute Respiratory Failure - Detailed Notes
 lecture_id: P35
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 3 - Obstructive, Restrictive, Vascular, Neoplastic and Acute Failure
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P35 - Acute Respiratory Failure/lecture-manifest.json

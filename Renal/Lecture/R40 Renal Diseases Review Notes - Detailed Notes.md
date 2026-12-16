@@ -3,6 +3,7 @@ title: R40 - Renal Diseases Review Notes - Detailed Notes
 lecture_id: R40
 module: Renal
 system: Renal
+exam_unit: Unit 4 - Clinical Cases, Slide and Specimen Reviews
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R40 - Renal Diseases Review Notes/lecture-manifest.json

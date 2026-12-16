@@ -3,6 +3,7 @@ title: "P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport - Detaile
 lecture_id: P6
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 1 - Physiology and Gas Exchange
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

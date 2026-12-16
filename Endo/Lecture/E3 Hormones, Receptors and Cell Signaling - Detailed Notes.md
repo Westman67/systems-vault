@@ -3,6 +3,7 @@ title: E3 - Hormones, Receptors and Cell Signaling - Detailed Notes
 lecture_id: E3
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E3 - Hormones, Receptors and Cell Signaling/lecture-manifest.json

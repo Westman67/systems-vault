@@ -3,6 +3,7 @@ title: "P19 - Obstructive Diseases and Airway Diseases - Detailed Notes"
 lecture_id: P19
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 3 - Obstructive, Restrictive, Vascular, Neoplastic and Acute Failure
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

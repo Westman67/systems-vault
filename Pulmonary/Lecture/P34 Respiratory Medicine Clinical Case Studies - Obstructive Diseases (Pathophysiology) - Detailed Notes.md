@@ -3,6 +3,7 @@ title: P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (
 lecture_id: P34
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 3 - Obstructive, Restrictive, Vascular, Neoplastic and Acute Failure
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/lecture-manifest.json

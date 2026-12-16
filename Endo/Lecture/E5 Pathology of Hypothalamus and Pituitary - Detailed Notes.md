@@ -3,6 +3,7 @@ title: E5 - Pathology of Hypothalamus and Pituitary - Detailed Notes
 lecture_id: E5
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E5 - Pathology of Hypothalamus and Pituitary/lecture-manifest.json

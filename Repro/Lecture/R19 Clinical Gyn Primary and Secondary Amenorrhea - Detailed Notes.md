@@ -3,6 +3,7 @@ title: R19 - Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes
 lecture_id: R19
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 2 - Week 2 GYN-GU-Breast Pathology, Puberty, OB HTN and Pharm
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R19 - Clinical Gyn Primary and Secondary Amenorrhea/lecture-manifest.json

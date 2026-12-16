@@ -3,6 +3,7 @@ title: E36 Quiz 2 - Detailed Notes
 lecture_id: E36
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E36 - Quiz 2/lecture-manifest.json

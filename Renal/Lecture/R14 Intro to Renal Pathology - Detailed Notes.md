@@ -3,6 +3,7 @@ title: R14 - Intro to Renal Pathology - Detailed Notes
 lecture_id: R14
 module: Renal
 system: Renal
+exam_unit: Unit 2 - Pathology, Urinalysis and Diuretics
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R14 - Intro to Renal Pathology/lecture-manifest.json

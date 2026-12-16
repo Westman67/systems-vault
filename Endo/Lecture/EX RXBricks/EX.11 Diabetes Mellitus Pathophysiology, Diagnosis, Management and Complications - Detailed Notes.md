@@ -3,6 +3,7 @@ title: EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Comp
 lecture_id: EX.11
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/lecture-manifest.json

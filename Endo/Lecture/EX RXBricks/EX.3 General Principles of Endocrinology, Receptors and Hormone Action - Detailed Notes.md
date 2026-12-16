@@ -3,6 +3,7 @@ title: EX.3 - General Principles of Endocrinology, Receptors and Hormone Action 
 lecture_id: EX.3
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/lecture-manifest.json

@@ -3,6 +3,7 @@ title: E10 - Physiology of the Thyroid Gland - Detailed Notes
 lecture_id: E10
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E10 - Physiology of the Thyroid Gland/lecture-manifest.json

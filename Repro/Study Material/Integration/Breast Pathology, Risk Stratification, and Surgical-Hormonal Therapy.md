@@ -69,12 +69,12 @@ flowchart TD
 
 | Agent / Factor | Target & tissue selectivity | Menopausal / Receptor indication | Key safety limit / contrast |
 |---|---|---|---|
-| **[[Repro/Study Material/Drugs/Tamoxifen|Tamoxifen]]** (SERM) | ER **antagonist in breast**; ER **agonist in bone & uterus** | **Premenopausal ER+ / PR+** breast cancer (and chemoprevention) | **↑ Endometrial cancer** (>5 yrs) and **↑ VTE**; protects bone density |
-| **[[Repro/Study Material/Drugs/Raloxifene|Raloxifene]]** (SERM) | ER antagonist in breast & **minimal uterine effect**; agonist in bone | Postmenopausal osteoporosis + breast cancer prevention (NOT for active invasive breast CA) | **↑ VTE**, *does not* increase endometrial cancer |
-| **[[Repro/Study Material/Drugs/Fulvestrant|Fulvestrant]]** | Pure ER antagonist & **ER degrader (SERD)** — zero agonist activity | Metastatic / endocrine-resistant ER+ breast cancer | **Osteoporosis risk** (no bone agonism); IM depot |
-| **[[Repro/Study Material/Drugs/Aromatase Inhibitors|Aromatase inhibitors]]** (anastrozole, letrozole [nonsteroidal]; exemestane [steroidal]) | Block **CYP19 (aromatase)** conversion of adrenal/ovarian androgens → estrogens | **Postmenopausal ER+ / PR+** breast cancer | **Osteoporosis, fractures, arthralgias**; **NO ↑ VTE or endometrial cancer**; ineffective alone in intact premenopausal ovaries |
-| **[[Repro/Study Material/Drugs/Trastuzumab|Trastuzumab]]** | Monoclonal antibody vs. **HER2 (ERBB2) receptor** | **HER2-amplified** breast cancer (predictive marker = HER2 IHC 3+ / FISH+) | Cardiotoxicity (reversible LVEF decline; avoid concurrent anthracycline) |
-| **[[Repro/Study Material/Drugs/Pembrolizumab|Pembrolizumab]]** | **PD-1** checkpoint inhibitor | **Triple-negative breast cancer** (ER-/PR-/HER2-; linked to ***BRCA1***) | Immune-mediated adverse events |
+| **[[Repro/Study Material/Drugs/Tamoxifen\|Tamoxifen]]** (SERM) | ER **antagonist in breast**; ER **agonist in bone & uterus** | **Premenopausal ER+ / PR+** breast cancer (and chemoprevention) | **↑ Endometrial cancer** (>5 yrs) and **↑ VTE**; protects bone density |
+| **[[Repro/Study Material/Drugs/Raloxifene\|Raloxifene]]** (SERM) | ER antagonist in breast & **minimal uterine effect**; agonist in bone | Postmenopausal osteoporosis + breast cancer prevention (NOT for active invasive breast CA) | **↑ VTE**, *does not* increase endometrial cancer |
+| **[[Repro/Study Material/Drugs/Fulvestrant\|Fulvestrant]]** | Pure ER antagonist & **ER degrader (SERD)** — zero agonist activity | Metastatic / endocrine-resistant ER+ breast cancer | **Osteoporosis risk** (no bone agonism); IM depot |
+| **[[Repro/Study Material/Drugs/Aromatase Inhibitors\|Aromatase inhibitors]]** (anastrozole, letrozole [nonsteroidal]; exemestane [steroidal]) | Block **CYP19 (aromatase)** conversion of adrenal/ovarian androgens → estrogens | **Postmenopausal ER+ / PR+** breast cancer | **Osteoporosis, fractures, arthralgias**; **NO ↑ VTE or endometrial cancer**; ineffective alone in intact premenopausal ovaries |
+| **[[Repro/Study Material/Drugs/Trastuzumab\|Trastuzumab]]** | Monoclonal antibody vs. **HER2 (ERBB2) receptor** | **HER2-amplified** breast cancer (predictive marker = HER2 IHC 3+ / FISH+) | Cardiotoxicity (reversible LVEF decline; avoid concurrent anthracycline) |
+| **[[Repro/Study Material/Drugs/Pembrolizumab\|Pembrolizumab]]** | **PD-1** checkpoint inhibitor | **Triple-negative breast cancer** (ER-/PR-/HER2-; linked to ***BRCA1***) | Immune-mediated adverse events |
 
 ## Why the pattern occurs
 

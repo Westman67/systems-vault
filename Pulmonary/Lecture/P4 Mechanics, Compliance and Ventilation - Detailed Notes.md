@@ -3,6 +3,7 @@ title: "P4 - Mechanics, Compliance and Ventilation - Detailed Notes"
 lecture_id: P4
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 1 - Physiology and Gas Exchange
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

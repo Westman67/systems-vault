@@ -3,6 +3,7 @@ title: R15 - Urinalysis - Detailed Notes
 lecture_id: R15
 module: Renal
 system: Renal
+exam_unit: Unit 2 - Pathology, Urinalysis and Diuretics
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R15 - Urinalysis/lecture-manifest.json

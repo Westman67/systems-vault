@@ -3,6 +3,7 @@ title: E34 - Endocrine Mystery Illness Exercise - Detailed Notes
 lecture_id: E34
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E34 - Endocrine Mystery Illness Exercise/lecture-manifest.json

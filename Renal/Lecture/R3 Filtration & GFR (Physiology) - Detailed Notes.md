@@ -3,6 +3,7 @@ title: R3 - Filtration & GFR (Physiology) - Detailed Notes
 lecture_id: R3
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R3 - Filtration & GFR (Physiology)/lecture-manifest.json

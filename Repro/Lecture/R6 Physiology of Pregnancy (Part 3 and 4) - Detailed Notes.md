@@ -3,6 +3,7 @@ title: R6 - Physiology of Pregnancy (Part 3 and 4) - Detailed Notes
 lecture_id: R6
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 1 - Week 1 HPG Physiology, Pregnancy, Embryology and Early Pathology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R6 - Physiology of Pregnancy (Part 3 and 4)/lecture-manifest.json

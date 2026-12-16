@@ -3,6 +3,7 @@ title: EX.2 - Histology of the Endocrine System - Detailed Notes
 lecture_id: EX.2
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.2 - Histology of the Endocrine System/lecture-manifest.json

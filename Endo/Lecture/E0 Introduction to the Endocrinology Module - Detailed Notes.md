@@ -3,6 +3,7 @@ title: E0 - Introduction to the Endocrinology Module - Detailed Notes
 lecture_id: E0
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E0 - Introduction to the Endocrinology Module/lecture-manifest.json

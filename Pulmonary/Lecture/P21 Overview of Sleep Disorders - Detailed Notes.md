@@ -3,6 +3,7 @@ title: "P21 - Overview of Sleep Disorders - Detailed Notes"
 lecture_id: P21
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 2 - Clinical Approach, Chest Imaging and Sleep
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

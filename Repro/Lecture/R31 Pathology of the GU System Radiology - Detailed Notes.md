@@ -3,6 +3,7 @@ title: R31 - Pathology of the GU System Radiology - Detailed Notes
 lecture_id: R31
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 3 - Week 3 Breast Surgery, GYN Oncology, Nutrition and Radiology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R31 - Pathology of the GU System Radiology/lecture-manifest.json

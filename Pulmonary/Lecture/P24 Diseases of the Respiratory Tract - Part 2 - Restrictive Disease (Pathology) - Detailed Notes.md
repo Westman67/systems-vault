@@ -3,6 +3,7 @@ title: P24 - Detailed Notes
 lecture_id: P24
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 3 - Obstructive, Restrictive, Vascular, Neoplastic and Acute Failure
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/lecture-manifest.json

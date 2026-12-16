@@ -3,6 +3,7 @@ title: R20 - Interstitial Diseases (Pathology)
 lecture_id: R20
 module: Renal
 system: Renal
+exam_unit: Unit 2 - Pathology, Urinalysis and Diuretics
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R20 - Interstitial Diseases (Pathology)/lecture-manifest.json

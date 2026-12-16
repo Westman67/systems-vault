@@ -2,6 +2,7 @@
 title: P37 - Advanced Spirometry Review - Interactive Workshop
 type: detailed-lecture-note
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 module: Pulmonary
 lecture_id: P37
 lecturer: Dr. Marilyn Scharbach

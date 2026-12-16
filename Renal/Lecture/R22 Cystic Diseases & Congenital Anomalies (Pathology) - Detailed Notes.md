@@ -3,6 +3,7 @@ title: R22 - Cystic Diseases & Congenital Anomalies (Pathology)
 lecture_id: R22
 module: Renal
 system: Renal
+exam_unit: Unit 2 - Pathology, Urinalysis and Diuretics
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/lecture-manifest.json

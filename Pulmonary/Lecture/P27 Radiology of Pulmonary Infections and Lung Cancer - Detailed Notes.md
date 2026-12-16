@@ -3,6 +3,7 @@ title: P27 - Detailed Notes
 lecture_id: P27
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P27 - Radiology of Pulmonary Infections and Lung Cancer/lecture-manifest.json

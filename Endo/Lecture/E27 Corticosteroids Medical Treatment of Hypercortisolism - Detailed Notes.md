@@ -3,6 +3,7 @@ title: E27 - Corticosteroids Medical Treatment of Hypercortisolism - Detailed No
 lecture_id: E27
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E27 - Corticosteroids Medical Treatment of Hypercortisolism/lecture-manifest.json

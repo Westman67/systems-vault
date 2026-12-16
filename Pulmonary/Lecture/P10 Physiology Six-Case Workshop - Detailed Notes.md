@@ -3,6 +3,7 @@ title: "P10 - Physiology Six-Case Workshop - Detailed Notes"
 lecture_id: P10
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 1 - Physiology and Gas Exchange
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

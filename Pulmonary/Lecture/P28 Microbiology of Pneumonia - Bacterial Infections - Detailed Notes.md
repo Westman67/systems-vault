@@ -3,6 +3,7 @@ title: P28 - Detailed Notes
 lecture_id: P28
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P28 - Microbiology of Pneumonia - Bacterial Infections/lecture-manifest.json

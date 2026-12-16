@@ -3,6 +3,7 @@ title: "P15 - Approach to the Patient with Respiratory Disease and Pulmonary Pre
 lecture_id: P15
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 2 - Clinical Approach, Chest Imaging and Sleep
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

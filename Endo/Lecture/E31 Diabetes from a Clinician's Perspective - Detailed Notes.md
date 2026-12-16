@@ -3,6 +3,7 @@ title: E31 - Diabetes from a Clinician's Perspective - Detailed Notes
 lecture_id: E31
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E31 - Diabetes from a Clinician's Perspective/lecture-manifest.json

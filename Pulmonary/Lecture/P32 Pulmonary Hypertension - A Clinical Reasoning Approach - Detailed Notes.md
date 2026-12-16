@@ -3,6 +3,7 @@ title: P32 - Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed N
 lecture_id: P32
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 3 - Obstructive, Restrictive, Vascular, Neoplastic and Acute Failure
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/lecture-manifest.json

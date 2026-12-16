@@ -3,6 +3,7 @@ title: R8 - GU Gyn Breast Anatomy and Embryology Review - Detailed Notes
 lecture_id: R8
 module: Repro
 system: Repro
+exam_unit: Unit 1 - Week 1 HPG Physiology, Pregnancy, Embryology and Early Pathology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R8 - GU Gyn Breast Anatomy and Embryology Review/lecture-manifest.json

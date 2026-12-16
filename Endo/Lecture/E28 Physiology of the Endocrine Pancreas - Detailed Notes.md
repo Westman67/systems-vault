@@ -3,6 +3,7 @@ title: E28 - Physiology of the Endocrine Pancreas - Detailed Notes
 lecture_id: E28
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E28 - Physiology of the Endocrine Pancreas/lecture-manifest.json

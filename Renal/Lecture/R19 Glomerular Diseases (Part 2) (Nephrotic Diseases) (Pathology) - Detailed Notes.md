@@ -3,6 +3,7 @@ title: R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)
 lecture_id: R19
 module: Renal
 system: Renal
+exam_unit: Unit 2 - Pathology, Urinalysis and Diuretics
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/lecture-manifest.json

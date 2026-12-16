@@ -3,6 +3,7 @@ title: E13 - Quiz 1 Review - Detailed Notes
 lecture_id: E13
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E13 - Quiz 1 Review/lecture-manifest.json

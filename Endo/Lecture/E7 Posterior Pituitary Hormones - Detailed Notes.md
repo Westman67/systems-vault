@@ -3,6 +3,7 @@ title: E7 - Posterior Pituitary Hormones - Detailed Notes
 lecture_id: E7
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E7 - Posterior Pituitary Hormones/lecture-manifest.json

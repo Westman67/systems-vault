@@ -3,6 +3,7 @@ title: R25 - Renal Imaging - Part 1 (Radiology) - Detailed Notes
 lecture_id: R25
 module: Renal
 system: Renal
+exam_unit: Unit 3 - Pathophysiology, Imaging, Urology and Dialysis
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R25 - Renal Imaging - Part 1 (Radiology)/lecture-manifest.json

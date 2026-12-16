@@ -3,6 +3,7 @@ title: E29 - Medical Treatment of Diabetes - Detailed Notes
 lecture_id: E29
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E29 - Medical Treatment of Diabetes/lecture-manifest.json

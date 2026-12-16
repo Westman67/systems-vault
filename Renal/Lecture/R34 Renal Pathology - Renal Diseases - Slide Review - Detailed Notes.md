@@ -3,6 +3,7 @@ title: R34 - Renal Pathology - Renal Diseases - Slide Review - Detailed Notes
 lecture_id: R34
 module: Renal
 system: Renal
+exam_unit: Unit 4 - Clinical Cases, Slide and Specimen Reviews
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R34 - Renal Pathology - Renal Diseases - Slide Review/lecture-manifest.json

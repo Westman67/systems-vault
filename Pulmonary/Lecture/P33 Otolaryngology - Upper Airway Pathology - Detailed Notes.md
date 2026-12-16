@@ -3,6 +3,7 @@ title: P33 - Otolaryngology - Upper Airway Pathology - Detailed Notes
 lecture_id: P33
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P33 - Otolaryngology - Upper Airway Pathology/lecture-manifest.json

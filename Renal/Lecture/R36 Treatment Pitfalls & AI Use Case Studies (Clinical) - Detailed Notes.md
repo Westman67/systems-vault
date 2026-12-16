@@ -3,6 +3,7 @@ title: R36 - Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Note
 lecture_id: R36
 module: Renal
 system: Renal
+exam_unit: Unit 4 - Clinical Cases, Slide and Specimen Reviews
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/lecture-manifest.json

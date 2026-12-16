@@ -3,6 +3,7 @@ title: EX.10 - Unintended Effects of Medications and Supplements on Endocrine Sy
 lecture_id: EX.10
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.10 - Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results/lecture-manifest.json

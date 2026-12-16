@@ -3,6 +3,7 @@ title: R2 - Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes
 lecture_id: R2
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R2 - Fluid Regulation & Fluid Compartments (Physiology)/lecture-manifest.json

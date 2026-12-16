@@ -3,6 +3,7 @@ title: "P9 - Pulmonary Physiology Review - Detailed Notes"
 lecture_id: P9
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 1 - Physiology and Gas Exchange
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

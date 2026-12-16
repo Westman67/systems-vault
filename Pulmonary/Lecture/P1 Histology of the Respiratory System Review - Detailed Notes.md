@@ -3,6 +3,7 @@ title: "P1 - Histology of the Respiratory System Review - Detailed Notes"
 lecture_id: P1
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 1 - Physiology and Gas Exchange
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

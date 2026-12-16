@@ -3,6 +3,7 @@ title: R11 - GU Gyn Anatomy Physiology Through Imaging - Detailed Notes
 lecture_id: R11
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 1 - Week 1 HPG Physiology, Pregnancy, Embryology and Early Pathology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R11 - GU Gyn Anatomy Physiology Through Imaging/lecture-manifest.json

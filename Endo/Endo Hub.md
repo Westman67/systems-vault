@@ -134,5 +134,6 @@ All 7 Week 2–4 integration candidates now have standalone pathways in `Endo/St
 - Calcium, magnesium, and PTH link to [[Renal/Renal Hub|Renal]]
 - Aldosterone and primary aldosteronism link to [[Renal/Renal Hub|Renal]] and [[Cardiovascular/Cardiovascular Hub|Cardiovascular]]
 - Pheochromocytoma and secondary hypertension link to [[Cardiovascular/Cardiovascular Hub|Cardiovascular]]
+- Paraneoplastic lung cancer endocrinopathies (small-cell SIADH/ACTH, squamous PTHrP), carcinoid syndrome, and sarcoidosis calcitriol hypercalcemia link to [[Pulmonary/Pulmonary Hub|Pulmonary]]
 - Sex steroids, puberty, and the pituitary-gonadal axis link to [[Repro/Repro Hub|Repro]]
 - Link to the sibling system instead of duplicating its notes

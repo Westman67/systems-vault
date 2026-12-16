@@ -3,6 +3,7 @@ title: R1 - Kidney Structure, Renal Histology and Osmolarity - Detailed Notes
 lecture_id: R1
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R1 - Kidney Structure, Renal Histology and Osmolarity/lecture-manifest.json

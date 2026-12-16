@@ -3,6 +3,7 @@ title: E23 - Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes
 lecture_id: E23
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E23 - Mineral Metabolism Disorders - Clinical Case Study/lecture-manifest.json

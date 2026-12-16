@@ -3,6 +3,7 @@ title: E4 - Physiology of the Hypothalamus and Pituitary - Detailed Notes
 lecture_id: E4
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E4 - Physiology of the Hypothalamus and Pituitary/lecture-manifest.json

@@ -3,6 +3,7 @@ title: EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medul
 lecture_id: EX.8
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/lecture-manifest.json

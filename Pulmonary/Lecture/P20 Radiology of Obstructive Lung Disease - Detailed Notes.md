@@ -3,6 +3,7 @@ title: "P20 - Radiology of Obstructive Lung Disease - Detailed Notes"
 lecture_id: P20
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 3 - Obstructive, Restrictive, Vascular, Neoplastic and Acute Failure
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

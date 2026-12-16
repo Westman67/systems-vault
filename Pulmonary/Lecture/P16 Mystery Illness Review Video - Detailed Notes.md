@@ -3,6 +3,7 @@ title: "P16 - Mystery Illness Review Video - Detailed Notes"
 lecture_id: P16
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 2 - Clinical Approach, Chest Imaging and Sleep
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

@@ -3,6 +3,7 @@ title: E24 - Physiology of the Adrenal Glands - Detailed Notes
 lecture_id: E24
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E24 - Physiology of the Adrenal Glands/lecture-manifest.json

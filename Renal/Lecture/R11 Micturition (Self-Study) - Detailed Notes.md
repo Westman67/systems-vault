@@ -3,6 +3,7 @@ title: R11 - Micturition (Self-Study) - Detailed Notes
 lecture_id: R11
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R11 - Micturition (Self-Study)/lecture-manifest.json

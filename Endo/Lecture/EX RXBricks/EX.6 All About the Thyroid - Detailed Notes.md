@@ -3,6 +3,7 @@ title: EX.6 - All About the Thyroid - Detailed Notes
 lecture_id: EX.6
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.6 - All About the Thyroid/lecture-manifest.json

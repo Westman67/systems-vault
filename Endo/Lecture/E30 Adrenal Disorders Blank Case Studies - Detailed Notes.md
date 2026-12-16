@@ -3,6 +3,7 @@ title: E30 - Adrenal Disorders Blank Case Studies - Detailed Notes
 lecture_id: E30
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E30 - Adrenal Disorders Blank Case Studies/lecture-manifest.json

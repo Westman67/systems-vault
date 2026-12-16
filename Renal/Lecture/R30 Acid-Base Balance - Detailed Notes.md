@@ -3,6 +3,7 @@ title: R30 - Acid-Base Balance - Detailed Notes
 lecture_id: R30
 module: Renal
 system: Renal
+exam_unit: Unit 3 - Pathophysiology, Imaging, Urology and Dialysis
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R30 - Acid-Base Balance/lecture-manifest.json

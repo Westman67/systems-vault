@@ -3,6 +3,7 @@ title: R9 - Acid-Base Regulation (Physiology) - Detailed Notes
 lecture_id: R9
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R9 - Acid-Base Regulation (Physiology)/lecture-manifest.json

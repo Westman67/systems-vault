@@ -3,6 +3,7 @@ title: "P22-23 - Drugs Used for Treatment of Asthma and COPD - Detailed Notes"
 lecture_id: P22-23
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 3 - Obstructive, Restrictive, Vascular, Neoplastic and Acute Failure
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

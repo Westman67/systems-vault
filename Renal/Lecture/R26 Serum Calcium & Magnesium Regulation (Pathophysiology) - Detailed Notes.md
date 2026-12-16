@@ -3,6 +3,7 @@ title: R26 - Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed N
 lecture_id: R26
 module: Renal
 system: Renal
+exam_unit: Unit 3 - Pathophysiology, Imaging, Urology and Dialysis
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/lecture-manifest.json

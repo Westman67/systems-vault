@@ -3,6 +3,7 @@ title: "P13 - Pulmonary Problem Solving Exercise Part 1 - Detailed Notes"
 lecture_id: P13
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 2 - Clinical Approach, Chest Imaging and Sleep
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

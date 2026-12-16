@@ -3,6 +3,7 @@ title: P25 - Detailed Notes
 lecture_id: P25
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 3 - Obstructive, Restrictive, Vascular, Neoplastic and Acute Failure
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P25 - Radiology of Restrictive Lung Disease and Extras/lecture-manifest.json

@@ -3,6 +3,7 @@ title: R17 - Diuretics II (Pharmacology) - Detailed Notes
 lecture_id: R17
 module: Renal
 system: Renal
+exam_unit: Unit 2 - Pathology, Urinalysis and Diuretics
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R17 - Diuretics II (Pharmacology)/lecture-manifest.json

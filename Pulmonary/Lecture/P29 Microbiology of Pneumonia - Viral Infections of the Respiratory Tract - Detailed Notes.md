@@ -3,6 +3,7 @@ title: P29 - Detailed Notes
 lecture_id: P29
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 type: detailed-lecture-note
 status: complete
 source_manifest: Pulmonary/Other/Production/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/lecture-manifest.json

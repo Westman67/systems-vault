@@ -3,6 +3,7 @@ title: R37 - Clinical Nephrology Case Studies (SEA Session) - Detailed Notes
 lecture_id: R37
 module: Renal
 system: Renal
+exam_unit: Unit 4 - Clinical Cases, Slide and Specimen Reviews
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R37 - Clinical Nephrology Case Studies (SEA Session)/lecture-manifest.json

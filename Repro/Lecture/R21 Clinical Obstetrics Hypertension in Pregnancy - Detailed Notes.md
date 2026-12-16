@@ -3,6 +3,7 @@ title: R21 - Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes
 lecture_id: R21
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 2 - Week 2 GYN-GU-Breast Pathology, Puberty, OB HTN and Pharm
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R21 - Clinical Obstetrics Hypertension in Pregnancy/lecture-manifest.json

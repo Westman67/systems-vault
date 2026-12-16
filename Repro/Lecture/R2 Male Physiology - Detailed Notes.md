@@ -3,6 +3,7 @@ title: R2 - Male Physiology - Detailed Notes
 lecture_id: R2
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 1 - Week 1 HPG Physiology, Pregnancy, Embryology and Early Pathology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R2 - Male Physiology/lecture-manifest.json

@@ -3,6 +3,7 @@ title: R5 - Physiology of Pregnancy (Part 1 and 2) - Detailed Notes
 lecture_id: R5
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 1 - Week 1 HPG Physiology, Pregnancy, Embryology and Early Pathology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R5 - Physiology of Pregnancy (Part 1 and 2)/lecture-manifest.json

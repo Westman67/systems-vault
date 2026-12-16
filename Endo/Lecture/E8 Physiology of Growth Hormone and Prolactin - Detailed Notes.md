@@ -3,6 +3,7 @@ title: E8 - Physiology of Growth Hormone and Prolactin - Detailed Notes
 lecture_id: E8
 module: Endo
 system: Endo
+exam_unit: Unit 1 - Week 1-2 Foundations, Signaling and Hypothalamus-Pituitary
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E8 - Physiology of Growth Hormone and Prolactin/lecture-manifest.json

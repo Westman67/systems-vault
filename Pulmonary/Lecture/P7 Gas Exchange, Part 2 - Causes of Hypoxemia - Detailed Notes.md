@@ -3,6 +3,7 @@ title: "P7 - Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes"
 lecture_id: P7
 module: Pulmonary
 system: Pulmonary
+exam_unit: Unit 1 - Physiology and Gas Exchange
 institution: New York Medical College
 type: detailed-lecture-note
 tags:

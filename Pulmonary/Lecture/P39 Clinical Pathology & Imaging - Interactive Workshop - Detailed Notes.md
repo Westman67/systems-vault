@@ -2,6 +2,7 @@
 title: P39 - Clinical Pathology & Imaging - Interactive Workshop
 type: detailed-lecture-note
 system: Pulmonary
+exam_unit: Unit 4 - Infections, Upper Airway, Developmental and Workshops
 module: Pulmonary
 lecture_id: P39
 lecturers: [Dr. Rachlin, Dr. Lento, Dr. Marilyn Scharbach, Dr. Pellicone]

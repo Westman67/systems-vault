@@ -3,6 +3,7 @@ title: EX.9 - Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors -
 lecture_id: EX.9
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.9 - Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors/lecture-manifest.json

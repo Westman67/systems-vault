@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-16T17:39:59-05:00
+generated_at: 2026-12-16T17:49:32-05:00
 cssclasses:
   - study-guide
 ---
@@ -25,6 +25,16 @@ cssclasses:
 | [[Renal/Renal Hub\|Renal]] | 41 | 41 | 0 | 31 | 24 | 11 notes | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|validated]] |
 | [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | 6 notes | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
 | [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|validated]] |
+
+## Year 2 Endo+ study surfaces
+
+| System | Comprehensive guide | Condition comparators | Quick HY review | Drug comparator | Lectures in one minute | Emphasized exam content |
+|---|---|---|---|---|---|---|
+| [[Cardiovascular/Cardiovascular Hub\|Cardiovascular]] | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide\|Comprehensive Guide]] | [[Cardiovascular/Study Material/Conditions/Comparator/Cardiovascular - Condition Comparators\|Condition Comparators]] | [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review\|Quick HY Review]] | [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator\|Drug Comparator]] | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute\|One-Minute Review]] | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Emphasized Exam Content\|Emphasized Content]] |
+| [[Pulmonary/Pulmonary Hub\|Pulmonary]] | [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide\|Comprehensive Guide]] | [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators\|Condition Comparators]] | [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review\|Quick HY Review]] | [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator\|Drug Comparator]] | [[Pulmonary/Study Material/Study Guide/Pulmonary - Lectures in One Minute\|One-Minute Review]] | [[Pulmonary/Study Material/Study Guide/Pulmonary - Emphasized Exam Content\|Emphasized Content]] |
+| [[Renal/Renal Hub\|Renal]] | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|Comprehensive Guide]] | [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators\|Condition Comparators]] | [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review\|Quick HY Review]] | [[Renal/Study Material/Drugs/Renal - Drug Comparator\|Drug Comparator]] | [[Renal/Study Material/Study Guide/Renal - Lectures in One Minute\|One-Minute Review]] | [[Renal/Study Material/Study Guide/Renal - Emphasized Exam Content\|Emphasized Content]] |
+| [[Repro/Repro Hub\|Repro]] | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|Comprehensive Guide]] | [[Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators\|Condition Comparators]] | [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review\|Quick HY Review]] | [[Repro/Study Material/Drugs/Repro - Drug Comparator\|Drug Comparator]] | [[Repro/Study Material/Study Guide/Repro - Lectures in One Minute\|One-Minute Review]] | [[Repro/Study Material/Study Guide/Repro - Emphasized Exam Content\|Emphasized Content]] |
+| [[Endo/Endo Hub\|Endo]] | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|Comprehensive Guide]] | [[Endo/Study Material/Conditions/Comparator/Endo - Condition Comparators\|Condition Comparators]] | [[Endo/Study Material/Conditions/Endo - Conditions Quick HY Review\|Quick HY Review]] | [[Endo/Study Material/Drugs/Endo - Drug Comparator\|Drug Comparator]] | [[Endo/Study Material/Study Guide/Endo - Lectures in One Minute\|One-Minute Review]] | [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content\|Emphasized Content]] |
 
 ## Actionable attention
 

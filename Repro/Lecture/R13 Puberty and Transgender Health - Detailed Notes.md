@@ -3,6 +3,7 @@ title: R13 - Puberty and Transgender Health - Detailed Notes
 lecture_id: R13
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 2 - Week 2 GYN-GU-Breast Pathology, Puberty, OB HTN and Pharm
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R13 - Puberty and Transgender Health/lecture-manifest.json

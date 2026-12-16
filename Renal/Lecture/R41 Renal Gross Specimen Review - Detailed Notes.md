@@ -3,6 +3,7 @@ title: R41 - Renal Gross Specimen Review - Detailed Notes
 lecture_id: R41
 module: Renal
 system: Renal
+exam_unit: Unit 4 - Clinical Cases, Slide and Specimen Reviews
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R41 - Renal Gross Specimen Review/lecture-manifest.json

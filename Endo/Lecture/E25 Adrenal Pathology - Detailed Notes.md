@@ -3,6 +3,7 @@ title: E25 - Adrenal Pathology - Detailed Notes
 lecture_id: E25
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E25 - Adrenal Pathology/lecture-manifest.json

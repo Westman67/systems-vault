@@ -2,6 +2,7 @@
 title: R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases)
 type: detailed-lecture-note
 system: Renal
+exam_unit: Unit 2 - Pathology, Urinalysis and Diuretics
 module: Renal
 lecture_id: R18
 status: complete

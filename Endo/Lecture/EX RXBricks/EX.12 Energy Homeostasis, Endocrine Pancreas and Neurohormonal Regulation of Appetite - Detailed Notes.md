@@ -3,6 +3,7 @@ title: EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulati
 lecture_id: EX.12
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/lecture-manifest.json

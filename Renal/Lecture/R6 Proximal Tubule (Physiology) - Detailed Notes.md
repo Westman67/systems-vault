@@ -3,6 +3,7 @@ title: R6 - Proximal Tubule (Physiology) - Detailed Notes
 lecture_id: R6
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R6 - Proximal Tubule (Physiology)/lecture-manifest.json

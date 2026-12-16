@@ -3,6 +3,7 @@ title: E35 - General Management of Diabetes and Diabetic Ketoacidosis - Detailed
 lecture_id: E35
 module: Endo
 system: Endo
+exam_unit: Unit 3 - Week 4 Adrenal, Diabetes and Exogenous Drugs
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E35 - General Management of Diabetes and Diabetic Ketoacidosis/lecture-manifest.json

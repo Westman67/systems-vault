@@ -3,6 +3,7 @@ title: R26 - Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes
 lecture_id: R26
 module: Reproductive Module
 system: Repro
+exam_unit: Unit 3 - Week 3 Breast Surgery, GYN Oncology, Nutrition and Radiology
 type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R26 - Clinical Breast Diseases A Surgeon Perspective I/lecture-manifest.json

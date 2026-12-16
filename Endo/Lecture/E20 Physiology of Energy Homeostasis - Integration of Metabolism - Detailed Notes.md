@@ -3,6 +3,7 @@ title: E20 - Physiology of Energy Homeostasis - Integration of Metabolism - Deta
 lecture_id: E20
 module: Endo
 system: Endo
+exam_unit: Unit 2 - Week 3 Thyroid, Parathyroid, Calcium-Vitamin D and Energy Balance
 type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/lecture-manifest.json

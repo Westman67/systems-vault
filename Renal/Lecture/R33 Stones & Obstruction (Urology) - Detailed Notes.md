@@ -3,6 +3,7 @@ title: R33 - Stones & Obstruction (Urology) - Detailed Notes
 lecture_id: R33
 module: Renal
 system: Renal
+exam_unit: Unit 3 - Pathophysiology, Imaging, Urology and Dialysis
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R33 - Stones & Obstruction (Urology)/lecture-manifest.json

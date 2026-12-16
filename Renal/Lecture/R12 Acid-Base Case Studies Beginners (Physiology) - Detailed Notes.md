@@ -3,6 +3,7 @@ title: R12 - Acid-Base Case Studies Beginners (Physiology) - Detailed Notes
 lecture_id: R12
 module: Renal
 system: Renal
+exam_unit: Unit 1 - Physiology and Acid-Base Foundations
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R12 - Acid-Base Case Studies Beginners (Physiology)/lecture-manifest.json

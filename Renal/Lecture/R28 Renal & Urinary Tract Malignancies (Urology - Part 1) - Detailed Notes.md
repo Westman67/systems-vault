@@ -3,6 +3,7 @@ title: R28 - Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed No
 lecture_id: R28
 module: Renal
 system: Renal
+exam_unit: Unit 3 - Pathophysiology, Imaging, Urology and Dialysis
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/lecture-manifest.json

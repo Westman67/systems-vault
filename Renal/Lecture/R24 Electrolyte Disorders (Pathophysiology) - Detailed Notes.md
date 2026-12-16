@@ -3,6 +3,7 @@ title: R24 - Electrolyte Disorders (Pathophysiology) - Detailed Notes
 lecture_id: R24
 module: Renal
 system: Renal
+exam_unit: Unit 3 - Pathophysiology, Imaging, Urology and Dialysis
 type: detailed-lecture-note
 status: complete
 source_manifest: Renal/Other/Production/R24 - Electrolyte Disorders (Pathophysiology)/lecture-manifest.json
