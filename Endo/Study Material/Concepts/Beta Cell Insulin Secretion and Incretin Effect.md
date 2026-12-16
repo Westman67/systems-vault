@@ -10,8 +10,9 @@ domains:
   - physiology
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Beta Cell Insulin Secretion and Incretin Effect
@@ -81,4 +82,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 detailed note]] · [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29 detailed note]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 detailed note]] · [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29 detailed note]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

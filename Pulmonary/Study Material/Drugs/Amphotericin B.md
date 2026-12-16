@@ -3,6 +3,9 @@ title: Amphotericin B
 type: drug
 system: Pulmonary
 class: polyene antifungal
+status: complete
+cssclasses:
+  - study-guide
 ---
 # Amphotericin B
 ## Rapid recall
@@ -16,4 +19,4 @@ Binds **ergosterol** and forms membrane pores; fungicidal broad IV induction the
 | Spectrum caveat | Not useful for dermatophytes in lecture |
 
 ## Related
-- [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes|P30]]
+- [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30]]

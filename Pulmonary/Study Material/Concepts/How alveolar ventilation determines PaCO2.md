@@ -9,6 +9,9 @@ domains:
   - Physiology
   - Clinical
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How alveolar ventilation determines PaCO₂
@@ -37,7 +40,7 @@ A large pulmonary embolism can abruptly increase physiologic dead space. In a me
 3. Which part of tidal volume performs gas exchange?
 
 ## Related
-- [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]]
+- [[P35 Acute Respiratory Failure - Detailed Notes|P35]]
 - [[Why rapid shallow breathing wastes ventilation|Rapid shallow breathing]]
 - [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|A–a gradient]]
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]

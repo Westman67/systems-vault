@@ -13,6 +13,8 @@ modules:
   - Cardiovascular Pathology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Syphilitic Aortitis
 

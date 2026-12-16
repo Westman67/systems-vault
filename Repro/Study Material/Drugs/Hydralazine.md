@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: direct arteriolar vasodilator
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Hydralazine

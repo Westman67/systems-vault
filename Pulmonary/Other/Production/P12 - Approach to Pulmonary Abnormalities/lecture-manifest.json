@@ -7,7 +7,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) RLS.pdf",
       "size": 276853,
       "mtime_ns": 1787684187204839958,
       "sha256": "7fbca0bb1f3251f7739604798fb59ceb2d5b0bd41b09152ca7f8590e215df5c0",
@@ -15,7 +15,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
       "size": 90775,
       "mtime_ns": 1788125329142183184,
       "sha256": "7d7ca57a9300fe3dc6a8cbae277a1d65e537fd02a78b2952b764ebae42f5c5e3",
@@ -26,18 +26,18 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How fremitus and percussion distinguish pneumonia from pleural effusion.md"
     ],
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P12 - Approach to Pulmonary Abnormalities/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/P12 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P12 Approach to Pulmonary Abnormalities - Detailed Notes.md",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
   },
   "cache_reuse": {

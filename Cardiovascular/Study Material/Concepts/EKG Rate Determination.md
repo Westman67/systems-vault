@@ -13,6 +13,8 @@ modules:
   - Electrocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # EKG Rate Determination
 

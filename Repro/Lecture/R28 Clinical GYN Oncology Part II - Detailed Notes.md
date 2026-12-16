@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R28 - Clinical GYN Oncology Part II/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R28 — Clinical GYN Oncology Part II
@@ -395,12 +395,12 @@ cssclasses:
 - [[Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions Comparator]]
 - [[Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical Cancer Staging and Treatment by Extent]]
 - [[Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|Gestational Trophoblastic Neoplasia Clues and Molar Management]]
 - [[Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|Cervical Squamous Lesions Screening and Vaccination]]
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
 - [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 Clinical GYN Oncology Part I]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

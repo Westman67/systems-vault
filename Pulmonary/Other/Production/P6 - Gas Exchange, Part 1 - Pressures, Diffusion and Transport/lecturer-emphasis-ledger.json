@@ -14,13 +14,13 @@
       "source_location": "Transcript Part 2, page 4",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P6-EMPH-01",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "negative",
@@ -33,13 +33,13 @@
       "source_location": "Transcript Part 5, page 2",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Not Required"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P6-EMPH-02",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Not%20Required"
     },
     {
       "polarity": "negative",
@@ -52,13 +52,13 @@
       "source_location": "Notes page 8",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Not Required"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P6-EMPH-03",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Not%20Required"
     },
     {
       "polarity": "negative",
@@ -71,13 +71,13 @@
       "source_location": "Notes page 11",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Not Required"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P6-EMPH-04",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Not%20Required"
     }
   ],
   "unresolved": [],

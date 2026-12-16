@@ -10,8 +10,9 @@ domains:
   - diagnostics
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Osteoporosis Diagnosis and Treatment Thresholds

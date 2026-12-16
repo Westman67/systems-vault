@@ -19,6 +19,8 @@ modules:
   - Electrocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Supraventricular Rhythms and Arrhythmias
 

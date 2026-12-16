@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E17 - Parathyroid Pathology and MEN 1 Syndrome/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E17 — Parathyroid Pathology and MEN 1 Syndrome
@@ -650,20 +650,20 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid Tumors and Familial Hyperparathyroidism]]
 - [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]]
 - [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]]
 - [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors Comparator]]
 - [[Calcium and Bone Disorders|Calcium and Bone Disorders Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH]]
 - [[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 MEN Syndromes and Neuroendocrine Tumors]]
 - [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 Calcium and Phosphate Metabolism]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

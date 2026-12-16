@@ -15,6 +15,8 @@ modules:
   - Cardiovascular Pathology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Cardiac Amyloidosis
 

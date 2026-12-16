@@ -6,6 +6,9 @@ system: Pulmonary
 domains: [Physiology, Diagnostics]
 lecture_ids: [P37]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How spirometry quality artifacts distort interpretation
 
@@ -29,5 +32,5 @@ exam_priority: high
 3. What should happen before interpreting a low FVC?
 
 ## Related
-- [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]]
+- [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|P37]]
 - [[How spirometry separates obstructive from restrictive disease]]

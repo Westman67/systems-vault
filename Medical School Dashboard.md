@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-16T14:05:00-05:00
+generated_at: 2026-12-16T14:25:33-05:00
 cssclasses:
   - study-guide
 ---
@@ -24,7 +24,7 @@ cssclasses:
 | [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 38 | 38 | 0 | 72 | 40 | 14 notes | [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide\|validated]] |
 | [[Renal/Renal Hub\|Renal]] | 41 | 41 | 0 | 31 | 24 | 11 notes | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|validated]] |
 | [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | none built (0 notes) | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
-| [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 3 notes | [[Endo/Study Material/Study Guide/Comprehensive Study Guide\|validated]] |
+| [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|validated]] |
 
 ## Actionable attention
 
@@ -32,7 +32,7 @@ cssclasses:
 
 | System | Lecture | Note |
 |---|---|---|
-| Pulmonary | [[Pulmonary/Lecture/P16 - Mystery Illness Review Video/P16 - Detailed Notes\|P16]] | provisional transcript-only build (no RLS) |
+| Pulmonary | [[P16 Mystery Illness Review Video - Detailed Notes\|P16]] | provisional transcript-only build (no RLS) |
 
 ## Visual & Picture Quiz handoff summary
 
@@ -54,90 +54,90 @@ Open [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] *(imported review 
 > [!note]- View all 38 lecture manifests · Open [[Pulmonary/Pulmonary Hub|Pulmonary Hub]]
 > | Lecture | Scope | Source review | Library curation | Picture Quiz |
 > |---|---|---|---|---|
-> | [[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/P1 - Detailed Notes\|P1 · Histology of the Respiratory System Review]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes\|P2 · Structure and Volumes]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P3 - Airway and Vascular Flow/P3 - Detailed Notes\|P3 · Airway and Vascular Flow]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/P4 - Detailed Notes\|P4 · Mechanics, Compliance and Ventilation]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes\|P5 · Spirometry, Obstructive and Restrictive Pulmonary Diseases]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/P6 - Detailed Notes\|P6 · Gas Exchange, Part 1 - Pressures, Diffusion and Transport]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes\|P7 · Gas Exchange, Part 2 - Causes of Hypoxemia]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes\|P8 · Control of Ventilation]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P9 - Pulmonary Physiology Review/P9 - Detailed Notes\|P9 · Pulmonary Physiology Review]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P10 - Physiology Six-Case Workshop/P10 - Detailed Notes\|P10 · Physiology Six-Case Workshop]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P11 - Physiology Practice Question Review/P11 - Detailed Notes\|P11 · Physiology Practice Question Review]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/P12 - Detailed Notes\|P12 · Approach to Pulmonary Abnormalities]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P13 - Pulmonary Problem Solving Exercise Part 1/P13 - Detailed Notes\|P13 · Pulmonary Problem Solving Exercise Part 1]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P14 - Introduction to Pulmonary Pathophysiology/P14 - Detailed Notes\|P14 · Introduction to Pulmonary Pathophysiology]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes\|P15 · Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P16 - Mystery Illness Review Video/P16 - Detailed Notes\|P16 · Mystery Illness Review Video]] | transcript-only | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes\|P17 · Introduction to Respiratory Pathophysiology]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes\|P18 · Basic Interpretation of Chest X-Ray]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes\|P19 · Obstructive Diseases and Airway Diseases]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes\|P20 · Radiology of Obstructive Lung Disease]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P21 - Overview of Sleep Disorders/P21 - Detailed Notes\|P21 · Overview of Sleep Disorders]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes\|P22-23 · Drugs Used for Treatment of Asthma and COPD]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes\|P24 · Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes\|P25 · Radiology of Restrictive Lung Disease and Extras]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes\|P26 · Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes\|P27 · Radiology of Pulmonary Infections and Lung Cancer]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes\|P28 · Microbiology of Pneumonia - Bacterial Infections]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes\|P29 · Microbiology of Pneumonia - Viral Infections of the Respiratory Tract]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes\|P30 · Microbiology of Pneumonia - Fungal Infections]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes\|P31 · Review of Pneumonia - Pathology and Pharmacology]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes\|P32 · Pulmonary Hypertension - A Clinical Reasoning Approach]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes\|P33 · Otolaryngology - Upper Airway Pathology]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes\|P34 · Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes\|P35 · Acute Respiratory Failure]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes\|P36 · Pulmonary Developmental Anomalies]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes\|P37 · Advanced Spirometry Review - Interactive Workshop]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes\|P38 · Mystery Illness Review Session - Interactive Workshop]] | notes | complete | excluded | not_recorded |
-> | [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes\|P39 · Clinical Pathology & Imaging - Interactive Workshop]] | notes | complete | excluded | not_recorded |
+> | [[P1 Histology of the Respiratory System Review - Detailed Notes\|P1 · Histology of the Respiratory System Review]] | notes | complete | excluded | not_recorded |
+> | [[P2 Structure and Volumes - Detailed Notes\|P2 · Structure and Volumes]] | notes | complete | excluded | not_recorded |
+> | [[P3 Airway and Vascular Flow - Detailed Notes\|P3 · Airway and Vascular Flow]] | notes | complete | excluded | not_recorded |
+> | [[P4 Mechanics, Compliance and Ventilation - Detailed Notes\|P4 · Mechanics, Compliance and Ventilation]] | notes | complete | excluded | not_recorded |
+> | [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes\|P5 · Spirometry, Obstructive and Restrictive Pulmonary Diseases]] | notes | complete | excluded | not_recorded |
+> | [[P6 Gas Exchange, Part 1 - Pressures, Diffusion and Transport - Detailed Notes\|P6 · Gas Exchange, Part 1 - Pressures, Diffusion and Transport]] | notes | complete | excluded | not_recorded |
+> | [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes\|P7 · Gas Exchange, Part 2 - Causes of Hypoxemia]] | notes | complete | excluded | not_recorded |
+> | [[P8 Control of Ventilation - Detailed Notes\|P8 · Control of Ventilation]] | notes | complete | excluded | not_recorded |
+> | [[P9 Pulmonary Physiology Review - Detailed Notes\|P9 · Pulmonary Physiology Review]] | notes | complete | excluded | not_recorded |
+> | [[P10 Physiology Six-Case Workshop - Detailed Notes\|P10 · Physiology Six-Case Workshop]] | notes | complete | excluded | not_recorded |
+> | [[P11 Physiology Practice Question Review - Detailed Notes\|P11 · Physiology Practice Question Review]] | notes | complete | excluded | not_recorded |
+> | [[P12 Approach to Pulmonary Abnormalities - Detailed Notes\|P12 · Approach to Pulmonary Abnormalities]] | notes | complete | excluded | not_recorded |
+> | [[P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes\|P13 · Pulmonary Problem Solving Exercise Part 1]] | notes | complete | excluded | not_recorded |
+> | [[P14 Introduction to Pulmonary Pathophysiology - Detailed Notes\|P14 · Introduction to Pulmonary Pathophysiology]] | notes | complete | excluded | not_recorded |
+> | [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes\|P15 · Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care]] | notes | complete | excluded | not_recorded |
+> | [[P16 Mystery Illness Review Video - Detailed Notes\|P16 · Mystery Illness Review Video]] | transcript-only | complete | excluded | not_recorded |
+> | [[P17 Introduction to Respiratory Pathophysiology - Detailed Notes\|P17 · Introduction to Respiratory Pathophysiology]] | notes | complete | excluded | not_recorded |
+> | [[P18 Basic Interpretation of Chest X-Ray - Detailed Notes\|P18 · Basic Interpretation of Chest X-Ray]] | notes | complete | excluded | not_recorded |
+> | [[P19 Obstructive Diseases and Airway Diseases - Detailed Notes\|P19 · Obstructive Diseases and Airway Diseases]] | notes | complete | excluded | not_recorded |
+> | [[P20 Radiology of Obstructive Lung Disease - Detailed Notes\|P20 · Radiology of Obstructive Lung Disease]] | notes | complete | excluded | not_recorded |
+> | [[P21 Overview of Sleep Disorders - Detailed Notes\|P21 · Overview of Sleep Disorders]] | notes | complete | excluded | not_recorded |
+> | [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes\|P22-23 · Drugs Used for Treatment of Asthma and COPD]] | notes | complete | excluded | not_recorded |
+> | [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes\|P24 · Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)]] | notes | complete | excluded | not_recorded |
+> | [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes\|P25 · Radiology of Restrictive Lung Disease and Extras]] | notes | complete | excluded | not_recorded |
+> | [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes\|P26 · Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)]] | notes | complete | excluded | not_recorded |
+> | [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes\|P27 · Radiology of Pulmonary Infections and Lung Cancer]] | notes | complete | excluded | not_recorded |
+> | [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes\|P28 · Microbiology of Pneumonia - Bacterial Infections]] | notes | complete | excluded | not_recorded |
+> | [[P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes\|P29 · Microbiology of Pneumonia - Viral Infections of the Respiratory Tract]] | notes | complete | excluded | not_recorded |
+> | [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes\|P30 · Microbiology of Pneumonia - Fungal Infections]] | notes | complete | excluded | not_recorded |
+> | [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes\|P31 · Review of Pneumonia - Pathology and Pharmacology]] | notes | complete | excluded | not_recorded |
+> | [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes\|P32 · Pulmonary Hypertension - A Clinical Reasoning Approach]] | notes | complete | excluded | not_recorded |
+> | [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes\|P33 · Otolaryngology - Upper Airway Pathology]] | notes | complete | excluded | not_recorded |
+> | [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes\|P34 · Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)]] | notes | complete | excluded | not_recorded |
+> | [[P35 Acute Respiratory Failure - Detailed Notes\|P35 · Acute Respiratory Failure]] | notes | complete | excluded | not_recorded |
+> | [[P36 Pulmonary Developmental Anomalies - Detailed Notes\|P36 · Pulmonary Developmental Anomalies]] | notes | complete | excluded | not_recorded |
+> | [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes\|P37 · Advanced Spirometry Review - Interactive Workshop]] | notes | complete | excluded | not_recorded |
+> | [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes\|P38 · Mystery Illness Review Session - Interactive Workshop]] | notes | complete | excluded | not_recorded |
+> | [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes\|P39 · Clinical Pathology & Imaging - Interactive Workshop]] | notes | complete | excluded | not_recorded |
 ### Renal (41 lectures)
 
 > [!note]- View all 41 lecture manifests · Open [[Renal/Renal Hub|Renal Hub]]
 > | Lecture | Scope | Source review | Library curation | Picture Quiz |
 > |---|---|---|---|---|
-> | [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes\|R1 · Kidney Structure, Renal Histology and Osmolarity]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes\|R2 · Fluid Regulation & Fluid Compartments (Physiology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes\|R3 · Filtration & GFR (Physiology)]] | notes | complete | verified | not_recorded |
-> | [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes\|R4 · Renal Plasma Flow (Physiology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes\|R5 · Autoregulation & Renal Hemodynamics (Physiology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes\|R6 · Proximal Tubule (Physiology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes\|R7 · Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes\|R8 · ADH and Aldosterone (Physiology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes\|R9 · Acid-Base Regulation (Physiology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes\|R10 · Renal Physiology Lecture Review (Physiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes\|R11 · Micturition (Self-Study)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes\|R12 · Acid-Base Case Studies Beginners (Physiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes\|R13 · Physiologist and Physician Mini-Case Study Review (Physiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes\|R14 · Intro to Renal Pathology]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes\|R15 · Urinalysis]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes\|R16 · Diuretics I (Pharmacology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes\|R17 · Diuretics II (Pharmacology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes\|R18 · Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes\|R19 · Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes\|R20 · Interstitial Diseases (Pathology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes\|R21 · Vascular Diseases (Pathology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes\|R22 · Cystic Diseases & Congenital Anomalies (Pathology)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes\|R23 · Fluid Regulation Disorders (Pathophysiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes\|R24 · Electrolyte Disorders (Pathophysiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes\|R25 · Renal Imaging - Part 1 (Radiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes\|R26 · Serum Calcium & Magnesium Regulation (Pathophysiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes\|R27 · Fluid Imbalance Case Studies (Clinical)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes\|R28 · Renal & Urinary Tract Malignancies (Urology - Part 1)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes\|R29 · Renal Imaging - Part 2 (Radiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes\|R30 · Acid-Base Balance]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes\|R31 · Treatment Strategies & Dialysis]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes\|R32 · Serum Potassium Regulation (Pathophysiology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes\|R33 · Stones & Obstruction (Urology)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes\|R34 · Renal Pathology - Renal Diseases - Slide Review]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes\|R35 · Acid-Base Case Studies Advanced (Clinical)]] | notes | complete | verified | supplied |
-> | [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes\|R36 · Treatment Pitfalls & AI Use Case Studies (Clinical)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes\|R37 · Clinical Nephrology Case Studies (SEA Session)]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes\|R38 · Nephrology Clinical Case Discussion]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes\|R39 · Renal Mystery Illness Questions for Discussion]] | notes | complete | verified | awaiting_user_images |
-> | [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes\|R40 · Renal Diseases Review Notes]] | notes | complete | excluded | awaiting_user_images |
-> | [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes\|R41 · Renal Gross Specimen Review]] | notes | complete | verified | awaiting_user_images |
+> | [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes\|R1 · Kidney Structure, Renal Histology and Osmolarity]] | notes | complete | verified | supplied |
+> | [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes\|R2 · Fluid Regulation & Fluid Compartments (Physiology)]] | notes | complete | verified | supplied |
+> | [[R3 Filtration & GFR (Physiology) - Detailed Notes\|R3 · Filtration & GFR (Physiology)]] | notes | complete | verified | not_recorded |
+> | [[R4 Renal Plasma Flow (Physiology) - Detailed Notes\|R4 · Renal Plasma Flow (Physiology)]] | notes | complete | verified | supplied |
+> | [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes\|R5 · Autoregulation & Renal Hemodynamics (Physiology)]] | notes | complete | verified | supplied |
+> | [[R6 Proximal Tubule (Physiology) - Detailed Notes\|R6 · Proximal Tubule (Physiology)]] | notes | complete | verified | supplied |
+> | [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes\|R7 · Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)]] | notes | complete | verified | supplied |
+> | [[R8 ADH and Aldosterone (Physiology) - Detailed Notes\|R8 · ADH and Aldosterone (Physiology)]] | notes | complete | verified | supplied |
+> | [[R9 Acid-Base Regulation (Physiology) - Detailed Notes\|R9 · Acid-Base Regulation (Physiology)]] | notes | complete | verified | supplied |
+> | [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes\|R10 · Renal Physiology Lecture Review (Physiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R11 Micturition (Self-Study) - Detailed Notes\|R11 · Micturition (Self-Study)]] | notes | complete | verified | awaiting_user_images |
+> | [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes\|R12 · Acid-Base Case Studies Beginners (Physiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes\|R13 · Physiologist and Physician Mini-Case Study Review (Physiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R14 Intro to Renal Pathology - Detailed Notes\|R14 · Intro to Renal Pathology]] | notes | complete | verified | supplied |
+> | [[R15 Urinalysis - Detailed Notes\|R15 · Urinalysis]] | notes | complete | verified | supplied |
+> | [[R16 Diuretics I (Pharmacology) - Detailed Notes\|R16 · Diuretics I (Pharmacology)]] | notes | complete | verified | supplied |
+> | [[R17 Diuretics II (Pharmacology) - Detailed Notes\|R17 · Diuretics II (Pharmacology)]] | notes | complete | verified | supplied |
+> | [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes\|R18 · Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)]] | notes | complete | verified | supplied |
+> | [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes\|R19 · Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)]] | notes | complete | verified | supplied |
+> | [[R20 Interstitial Diseases (Pathology) - Detailed Notes\|R20 · Interstitial Diseases (Pathology)]] | notes | complete | verified | supplied |
+> | [[R21 Vascular Diseases (Pathology) - Detailed Notes\|R21 · Vascular Diseases (Pathology)]] | notes | complete | verified | supplied |
+> | [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes\|R22 · Cystic Diseases & Congenital Anomalies (Pathology)]] | notes | complete | verified | supplied |
+> | [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes\|R23 · Fluid Regulation Disorders (Pathophysiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes\|R24 · Electrolyte Disorders (Pathophysiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes\|R25 · Renal Imaging - Part 1 (Radiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes\|R26 · Serum Calcium & Magnesium Regulation (Pathophysiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes\|R27 · Fluid Imbalance Case Studies (Clinical)]] | notes | complete | verified | awaiting_user_images |
+> | [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes\|R28 · Renal & Urinary Tract Malignancies (Urology - Part 1)]] | notes | complete | verified | awaiting_user_images |
+> | [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes\|R29 · Renal Imaging - Part 2 (Radiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R30 Acid-Base Balance - Detailed Notes\|R30 · Acid-Base Balance]] | notes | complete | verified | awaiting_user_images |
+> | [[R31 Treatment Strategies & Dialysis - Detailed Notes\|R31 · Treatment Strategies & Dialysis]] | notes | complete | verified | awaiting_user_images |
+> | [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes\|R32 · Serum Potassium Regulation (Pathophysiology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R33 Stones & Obstruction (Urology) - Detailed Notes\|R33 · Stones & Obstruction (Urology)]] | notes | complete | verified | awaiting_user_images |
+> | [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes\|R34 · Renal Pathology - Renal Diseases - Slide Review]] | notes | complete | verified | supplied |
+> | [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes\|R35 · Acid-Base Case Studies Advanced (Clinical)]] | notes | complete | verified | supplied |
+> | [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes\|R36 · Treatment Pitfalls & AI Use Case Studies (Clinical)]] | notes | complete | verified | awaiting_user_images |
+> | [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes\|R37 · Clinical Nephrology Case Studies (SEA Session)]] | notes | complete | verified | awaiting_user_images |
+> | [[R38 Nephrology Clinical Case Discussion - Detailed Notes\|R38 · Nephrology Clinical Case Discussion]] | notes | complete | verified | awaiting_user_images |
+> | [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes\|R39 · Renal Mystery Illness Questions for Discussion]] | notes | complete | verified | awaiting_user_images |
+> | [[R40 Renal Diseases Review Notes - Detailed Notes\|R40 · Renal Diseases Review Notes]] | notes | complete | excluded | awaiting_user_images |
+> | [[R41 Renal Gross Specimen Review - Detailed Notes\|R41 · Renal Gross Specimen Review]] | notes | complete | verified | awaiting_user_images |
 ### Repro (36 lectures)
 
 > [!note]- View all 36 lecture manifests · Open [[Repro/Repro Hub|Repro Hub]]

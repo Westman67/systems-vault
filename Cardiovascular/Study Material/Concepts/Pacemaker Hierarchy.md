@@ -14,6 +14,8 @@ tags:
   - pacemaker
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Pacemaker Hierarchy
 

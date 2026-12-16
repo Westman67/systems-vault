@@ -9,8 +9,9 @@ domains:
   - diagnostics
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Thyroid Function Test and Uptake Patterns
@@ -64,4 +65,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes|E18 detailed note]] · [[Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]] · [[Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes|E15 detailed note]] · [[Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]] · [[EX.6 All About the Thyroid - Detailed Notes|EX.6 detailed note]] · [[Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes|E10 detailed note]] · [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 detailed note]] · [[Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and Goiter Pathology Compared]] · [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+[[Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes|E18 detailed note]] · [[Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]] · [[Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes|E15 detailed note]] · [[Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]] · [[EX.6 All About the Thyroid - Detailed Notes|EX.6 detailed note]] · [[Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes|E10 detailed note]] · [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 detailed note]] · [[Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and Goiter Pathology Compared]] · [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Diagnostics|Diagnostics Topic]]

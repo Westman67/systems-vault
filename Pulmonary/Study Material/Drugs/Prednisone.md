@@ -11,6 +11,9 @@ tags: [pulmonary, pharmacology, asthma-copd]
 lecture_ids:
   - P22-23
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Prednisone
@@ -43,5 +46,5 @@ Prednisone requires hepatic activation; prednisolone and methylprednisolone do n
 - Inhaled budesonide can reduce the required prednisone dose.
 
 ## Related links
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
+- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]

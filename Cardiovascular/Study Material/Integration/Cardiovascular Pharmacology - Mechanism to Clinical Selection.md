@@ -12,6 +12,8 @@ modules:
   - Cardiovascular Pathology
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Cardiovascular Pharmacology — Mechanism to Clinical Selection
 

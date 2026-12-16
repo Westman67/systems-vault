@@ -5,6 +5,9 @@ type: concept
 system: Pulmonary
 domains: [Physiology, Diagnostics, Clinical]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How hemodynamics distinguish PH PAH and pre-capillary from post-capillary disease
 > [!question] Central question
@@ -30,6 +33,6 @@ mPAP 34, PAWP 9, CO 4 → PVR = 25/4 = **6.25 WU**: pre-capillary PH, not automa
 3. Why does pre-capillary physiology not automatically mean Group 1?
 
 ## Related
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[How the five pulmonary hypertension groups organize the differential|Five PH groups]]
-- [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]]
+- [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]

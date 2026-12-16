@@ -16,6 +16,8 @@ modules:
   - Electrocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # ST Segment and T Wave Changes
 

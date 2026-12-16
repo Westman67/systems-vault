@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: GnRH agonist
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Goserelin

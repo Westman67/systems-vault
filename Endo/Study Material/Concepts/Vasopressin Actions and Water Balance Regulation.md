@@ -9,8 +9,9 @@ domains:
   - physiology
   - renal
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Vasopressin Actions and Water Balance Regulation
@@ -48,4 +49,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed note]] · [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 detailed note]] · [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]] · [[Endo/Lecture/E13 Quiz 1 Review - Detailed Notes|E13 detailed note]]
+[[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed note]] · [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 detailed note]] · [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]] · [[Endo/Lecture/E13 Quiz 1 Review - Detailed Notes|E13 detailed note]]

@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E8 - Physiology of Growth Hormone and Prolactin/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E8 — Physiology of Growth Hormone and Prolactin
@@ -755,18 +755,18 @@ flowchart TD
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
 - [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]]
 - [[Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection|Lactation Hormonal Control and Milk Ejection]]
 - [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]]
 - [[Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary Control by Hypothalamic Factors and Feedback]]
 - [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Pituitary and Water Balance Disorders|Pituitary and Water Balance Condition Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 Physiology of the Hypothalamus and Pituitary]]
 - [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 Medical Treatment of Pituitary Disorders]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

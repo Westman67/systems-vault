@@ -13,6 +13,8 @@ modules:
   - Nutrition and Cardiovascular Disease
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Ischemic Heart Disease — Supply, Demand, Plaque, and Reperfusion
 

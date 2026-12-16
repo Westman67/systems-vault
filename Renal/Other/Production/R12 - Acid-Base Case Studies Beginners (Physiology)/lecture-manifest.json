@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Acid-Base Case Studies Beginners (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R12 Acid-Base Case Studies Beginners (Physiology) RLS.pdf",
       "size": 2383070,
       "mtime_ns": 1791324833706301153,
       "sha256": "200e643583ba3e898c07d3444c324bdc0e01108bac2410ba792771be9410c385",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Lecture Slides.pdf",
       "size": 11669760,
       "mtime_ns": 1791344570661988919,
       "sha256": "7cbccf4a0a3a1814302a3bfe3b997127e621a80b7e622d22e4200283f0542879",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
       "size": 115122,
       "mtime_ns": 1791343608867295553,
       "sha256": "ca577ac7fba7df2f6968d71aecb36aaf1f354024c15dabf9fc591c351b8a03df",
@@ -35,12 +35,12 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Diagnostics.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Anion Gap Interpretation.md",
@@ -69,8 +69,8 @@
     "image_root": null
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R12 - Acid-Base Case Studies Beginners (Physiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R12 - Acid-Base Case Studies Beginners (Physiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R12 - Acid-Base Case Studies Beginners (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R12 - Acid-Base Case Studies Beginners (Physiology)/_pictures-by-lecture.json",
     "candidates_inspected": 42,
     "selected": 7,
     "exact_duplicates_skipped": 0,

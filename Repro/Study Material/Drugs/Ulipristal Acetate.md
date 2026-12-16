@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: Selective progesterone receptor modulator
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Ulipristal Acetate

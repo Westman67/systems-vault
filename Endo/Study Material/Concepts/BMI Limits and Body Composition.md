@@ -10,8 +10,9 @@ domains:
   - diagnostics
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # BMI Limits and Body Composition
@@ -47,4 +48,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E22 Body Weight Control - Detailed Notes|E22 detailed note]] · [[Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+[[Endo/Lecture/E22 Body Weight Control - Detailed Notes|E22 detailed note]] · [[Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Diagnostics|Diagnostics Topic]]

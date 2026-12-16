@@ -10,6 +10,8 @@ domains:
   - Pharmacology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # BPH Treatment by Severity and Mechanism

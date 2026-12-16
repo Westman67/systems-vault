@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephritic Diseases) (Pathology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephritic Diseases) (Pathology) Lecture Slides.pdf",
       "size": 27482781,
       "mtime_ns": 1792006070751650502,
       "sha256": "f7e0ede6628aef1e26bd8a050d719d09ed79ccca0bb72cad0dc8f2ab93a6cb5a",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf",
       "size": 5264463,
       "mtime_ns": 1792004951393596673,
       "sha256": "b55d2ecbe38aecaa8c1dc90bef7d90c82fe3af1ab5e922bde29ab01d3ca7062e",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) Tran.pdf",
       "size": 53758,
       "mtime_ns": 1792004851417380637,
       "sha256": "ae7ce49b3e80168c9b25315b758c9377175b6e5014315c760447ef4210c00fe9",
@@ -35,13 +35,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Pathology.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [],
     "drugs": [],
@@ -61,8 +61,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/_pictures-by-lecture.json",
     "candidates_inspected": 76,
     "selected": 9,
     "exact_duplicates_skipped": 0,

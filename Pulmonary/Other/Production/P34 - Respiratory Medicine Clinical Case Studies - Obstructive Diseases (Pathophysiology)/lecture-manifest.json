@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) RLS.pdf",
       "size": 4506425,
       "mtime_ns": 1788981082336917895,
       "sha256": "5159340c37c408205ceda21774a5d4c0106bf4a7e41f8a2d8d32576578272007",
@@ -24,16 +24,16 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
-    "detailed_notes": "Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How asthma and COPD cases differ by reversibility DLCO volumes and phenotype.md",

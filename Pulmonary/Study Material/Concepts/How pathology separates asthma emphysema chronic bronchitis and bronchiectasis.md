@@ -8,6 +8,8 @@ domains:
   - Diagnostics
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How pathology separates asthma emphysema chronic bronchitis and bronchiectasis
@@ -34,12 +36,12 @@ Centriacinar emphysema begins in the central acinus around respiratory bronchiol
 2. Why is bronchiectasis irreversible even after an infection is treated?
 3. Which findings show that asthma has progressed from episodic bronchoconstriction to remodeling?
 
-**Source:** [[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes.md|P19 lecture note]]
+**Source:** [[P19 Obstructive Diseases and Airway Diseases - Detailed Notes|P19 lecture note]]
 
 <!-- lecture:P20:start -->
 ## P20 radiologic extension
 
 P20 shows how these structural lesions appear. Asthma combines hyperinflation with bronchial-wall thickening and may show expiratory air trapping on HRCT. Emphysema produces low attenuation, bullae, and hyperinflation. Chronic bronchitis thickens airway walls and may progress to bronchiectasis. Bronchiectasis produces the signet-ring and tram-track patterns, failure of tapering, peripheral airway visibility, and advanced cystic change.
 
-**Lecture:** [[Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes.md|P20 hub]]
+**Lecture:** [[P20 Radiology of Obstructive Lung Disease - Detailed Notes|P20 hub]]
 <!-- lecture:P20:end -->

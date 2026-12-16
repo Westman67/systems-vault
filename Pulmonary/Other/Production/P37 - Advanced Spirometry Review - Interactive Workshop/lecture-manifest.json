@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) RLS.pdf",
       "size": 11905739,
       "mtime_ns": 1789066604228310387,
       "sha256": "615c15a1707020b9ed387516d2492e894c86233eb116b1eaad293ed4dd38fe65",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Lecture Slides.pdf",
       "size": 9046640,
       "mtime_ns": 1789182225108793148,
       "sha256": "2ff136a3e3c730dbd3e64678e473ce8ea44d5bdee51a42b120864603412f5f38",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
       "size": 102348,
       "mtime_ns": 1789182157942214233,
       "sha256": "21f6e0625d60fa1de32525df22f1ee6616524085642efbe3d94cb28f62c066ad",
@@ -40,13 +40,13 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
-    "detailed_notes": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How spirometry quality artifacts distort interpretation.md",

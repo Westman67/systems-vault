@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E18 — Thyroid Neoplasms, Histopathology and Molecular Genetics
@@ -719,20 +719,20 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]]
 - [[Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]]
 - [[Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]]
 - [[Thyroid Disorders|Thyroid Disorders Comparator]]
 - [[MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 Autoimmune Thyroid Disorders, Multinodular Goiter]]
 - [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 Parathyroid Pathology and MEN 1 Syndrome]]
 - [[EX.6 All About the Thyroid - Detailed Notes|EX.6 All About the Thyroid]]
 - [[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

@@ -9,8 +9,9 @@ system: Endo
 domains:
   - physiology
 exam_priority: medium
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Hormone Integration in Exercise and Fuel Switching
@@ -53,4 +54,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 detailed note]] · [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 detailed note]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 detailed note]] · [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 detailed note]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

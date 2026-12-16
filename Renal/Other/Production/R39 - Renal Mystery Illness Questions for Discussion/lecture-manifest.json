@@ -12,7 +12,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R39 Renal Mystery Illness Questions for Discussion RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R39 Renal Mystery Illness Questions for Discussion RLS.pdf",
       "size": 968279,
       "mtime_ns": 1792519210811672912,
       "sha256": "5ad3976eddc156f8a6f3e19a4b39db1066c17c89218c749803427f2f6a367e3b",
@@ -20,7 +20,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R39 Renal Mystery Illness Questions for Discussion Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R39 Renal Mystery Illness Questions for Discussion Lecture Slides.pdf",
       "size": 4235180,
       "mtime_ns": 1792548678743155720,
       "sha256": "775fe1dad3bbac779ecff8acb926960805e203bd6fdac6ed023b762c69aaf482",
@@ -28,7 +28,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R39 Mystery Illness Review Session Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R39 Mystery Illness Review Session Tran.pdf",
       "size": 99566,
       "mtime_ns": 1792548537601690440,
       "sha256": "dc20ff717fe6c8759113c618fa2320739540831ee65497af779b683abf63dc21",
@@ -36,16 +36,16 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R39 Renal Mystery Illness Questions for Discussion - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Pharmacology.md"
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md",
@@ -71,8 +71,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R39 - Renal Mystery Illness Questions for Discussion",
-    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R39 - Renal Mystery Illness Questions for Discussion/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Lecture Slides Photos/R39 - Renal Mystery Illness Questions for Discussion",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Lecture Slides Photos/R39 - Renal Mystery Illness Questions for Discussion/_extraction_index.csv",
     "source_sha256": {
       "RLS": "5ad3976eddc156f8a6f3e19a4b39db1066c17c89218c749803427f2f6a367e3b",
       "LectureSlides": "775fe1dad3bbac779ecff8acb926960805e203bd6fdac6ed023b762c69aaf482"
@@ -82,8 +82,8 @@
     "verified": true
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R39 - Renal Mystery Illness Questions for Discussion",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R39 - Renal Mystery Illness Questions for Discussion/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R39 - Renal Mystery Illness Questions for Discussion",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R39 - Renal Mystery Illness Questions for Discussion/_pictures-by-lecture.json",
     "candidates_inspected": 15,
     "selected": 4,
     "exact_duplicates_skipped": 0,

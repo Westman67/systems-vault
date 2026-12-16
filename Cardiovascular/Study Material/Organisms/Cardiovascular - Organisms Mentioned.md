@@ -6,6 +6,8 @@ status: active
 organization: organism-centered
 scope: C1-C39
 source_evidence: Cardiovascular/Other/Production/organism-evidence.json
+cssclasses:
+  - study-guide
 ---
 
 # Cardiovascular — Organism Review

@@ -3,45 +3,47 @@ title: Pulmonary - Running Study Guide
 type: running-study-guide
 system: Pulmonary
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Pulmonary — Running Study Guide
 
 ## Lecture index
-- [[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/P1 - Detailed Notes|P1 — Histology of the Respiratory System Review]]
-- [[Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes|P2 — Structure and Volumes]]
-- [[Pulmonary/Lecture/P3 - Airway and Vascular Flow/P3 - Detailed Notes|P3 — Airway and Vascular Flow]]
-- [[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/P4 - Detailed Notes|P4 — Mechanics, Compliance and Ventilation]]
-- [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes|P5 — Spirometry, Obstructive and Restrictive Pulmonary Diseases]]
-- [[Pulmonary/Lecture/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/P6 - Detailed Notes|P6 — Gas Exchange, Part 1 - Pressures, Diffusion and Transport]]
-- [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes|P7 — Gas Exchange, Part 2 - Causes of Hypoxemia]]
-- [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes|P8 — Control of Ventilation]]
-- [[Pulmonary/Lecture/P9 - Pulmonary Physiology Review/P9 - Detailed Notes|P9 — Pulmonary Physiology Review]]
-- [[Pulmonary/Lecture/P10 - Physiology Six-Case Workshop/P10 - Detailed Notes|P10 — Physiology Six-Case Workshop]]
-- [[Pulmonary/Lecture/P11 - Physiology Practice Question Review/P11 - Detailed Notes|P11 — Physiology Practice Question Review]]
-- [[Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/P12 - Detailed Notes|P12 — Approach to Pulmonary Abnormalities]]
-- [[Pulmonary/Lecture/P13 - Pulmonary Problem Solving Exercise Part 1/P13 - Detailed Notes|P13 — Pulmonary Problem Solving Exercise Part 1]]
-- [[Pulmonary/Lecture/P14 - Introduction to Pulmonary Pathophysiology/P14 - Detailed Notes|P14 — Introduction to Pulmonary Pathophysiology]]
-- [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes|P15 — Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care]]
-- [[Pulmonary/Lecture/P16 - Mystery Illness Review Video/P16 - Detailed Notes|P16 — Mystery Illness Review Video]]
-- [[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes|P17 — Introduction to Respiratory Pathophysiology]]
-- [[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes|P18 — Basic Interpretation of Chest X-Ray]]
-- [[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes|P19 — Obstructive Diseases and Airway Diseases]]
-- [[Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes|P20 — Radiology of Obstructive Lung Disease]]
-- [[Pulmonary/Lecture/P21 - Overview of Sleep Disorders/P21 - Detailed Notes|P21 — Overview of Sleep Disorders]]
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes|P22-23 — Drugs Used for Treatment of Asthma and COPD]]
-- [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes|P24 — Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)]]
-- [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25 — Radiology of Restrictive Lung Disease and Extras]]
+- [[P1 Histology of the Respiratory System Review - Detailed Notes|P1 — Histology of the Respiratory System Review]]
+- [[P2 Structure and Volumes - Detailed Notes|P2 — Structure and Volumes]]
+- [[P3 Airway and Vascular Flow - Detailed Notes|P3 — Airway and Vascular Flow]]
+- [[P4 Mechanics, Compliance and Ventilation - Detailed Notes|P4 — Mechanics, Compliance and Ventilation]]
+- [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5 — Spirometry, Obstructive and Restrictive Pulmonary Diseases]]
+- [[P6 Gas Exchange, Part 1 - Pressures, Diffusion and Transport - Detailed Notes|P6 — Gas Exchange, Part 1 - Pressures, Diffusion and Transport]]
+- [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|P7 — Gas Exchange, Part 2 - Causes of Hypoxemia]]
+- [[P8 Control of Ventilation - Detailed Notes|P8 — Control of Ventilation]]
+- [[P9 Pulmonary Physiology Review - Detailed Notes|P9 — Pulmonary Physiology Review]]
+- [[P10 Physiology Six-Case Workshop - Detailed Notes|P10 — Physiology Six-Case Workshop]]
+- [[P11 Physiology Practice Question Review - Detailed Notes|P11 — Physiology Practice Question Review]]
+- [[P12 Approach to Pulmonary Abnormalities - Detailed Notes|P12 — Approach to Pulmonary Abnormalities]]
+- [[P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes|P13 — Pulmonary Problem Solving Exercise Part 1]]
+- [[P14 Introduction to Pulmonary Pathophysiology - Detailed Notes|P14 — Introduction to Pulmonary Pathophysiology]]
+- [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 — Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care]]
+- [[P16 Mystery Illness Review Video - Detailed Notes|P16 — Mystery Illness Review Video]]
+- [[P17 Introduction to Respiratory Pathophysiology - Detailed Notes|P17 — Introduction to Respiratory Pathophysiology]]
+- [[P18 Basic Interpretation of Chest X-Ray - Detailed Notes|P18 — Basic Interpretation of Chest X-Ray]]
+- [[P19 Obstructive Diseases and Airway Diseases - Detailed Notes|P19 — Obstructive Diseases and Airway Diseases]]
+- [[P20 Radiology of Obstructive Lung Disease - Detailed Notes|P20 — Radiology of Obstructive Lung Disease]]
+- [[P21 Overview of Sleep Disorders - Detailed Notes|P21 — Overview of Sleep Disorders]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 — Drugs Used for Treatment of Asthma and COPD]]
+- [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24 — Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)]]
+- [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25 — Radiology of Restrictive Lung Disease and Extras]]
 
-- [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|P27 — Radiology of Pulmonary Infections and Lung Cancer]]
+- [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27 — Radiology of Pulmonary Infections and Lung Cancer]]
 
-- [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes|P28 — Microbiology of Pneumonia - Bacterial Infections]]
+- [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|P28 — Microbiology of Pneumonia - Bacterial Infections]]
 
-- [[Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes|P29 — Microbiology of Pneumonia - Viral Infections of the Respiratory Tract]]
+- [[P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes|P29 — Microbiology of Pneumonia - Viral Infections of the Respiratory Tract]]
 
-- [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes|P30 — Microbiology of Pneumonia - Fungal Infections]]
+- [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30 — Microbiology of Pneumonia - Fungal Infections]]
 
-- [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26 — Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)]]
+- [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26 — Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)]]
 
 <!-- lecture:P1:start -->
 ## P1 — Histology of the Respiratory System Review
@@ -67,7 +69,7 @@ status: active
 > [!warning] Common trap
 > Do not call an airway a bronchiole merely because it is small. Cartilage plates identify a bronchus; a true bronchiole lacks both cartilage and submucosal glands. Also distinguish simple pseudostratified respiratory epithelium from genuinely stratified squamous epithelium.
 
-**Review:** [[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/P1 - Detailed Notes.md|lecture note]] · [[How airway histology changes from trachea to alveolus|full airway gradient]]
+**Review:** [[P1 Histology of the Respiratory System Review - Detailed Notes|lecture note]] · [[How airway histology changes from trachea to alveolus|full airway gradient]]
 <!-- lecture:P1:end -->
 
 <!-- lecture:P2:start -->
@@ -89,7 +91,7 @@ The alveolar wall is specialized for diffusion: type I pneumocytes provide the t
 
 For volumes, tidal volume is the quiet breath. Inspiratory and expiratory reserve volumes are additional volumes beyond tidal breathing; residual volume remains after maximal expiration. Capacities are sums: IC = VT + IRV; FRC = ERV + RV; VC = IRV + VT + ERV; TLC = VC + RV. Because spirometry cannot empty the lung below RV, it cannot directly measure [[Which lung volumes cannot spirometry measure|RV, FRC, or TLC]]. Exercise expands tidal volume into both reserve volumes.
 
-**Review:** [[Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes.md|lecture note]] · [[How conducting and respiratory zones differ|zone distinction]]
+**Review:** [[P2 Structure and Volumes - Detailed Notes|lecture note]] · [[How conducting and respiratory zones differ|zone distinction]]
 <!-- lecture:P2:end -->
 
 <!-- lecture:P3:start -->
@@ -113,7 +115,7 @@ Pulmonary circulation is low-pressure and receives the entire cardiac output. It
 > [!warning] Common trap
 > Do not apply systemic hypoxic vasodilation to the lung. In pulmonary vessels, local hypoxia causes vasoconstriction.
 
-**Review:** [[Pulmonary/Lecture/P3 - Airway and Vascular Flow/P3 - Detailed Notes.md|lecture note]]
+**Review:** [[P3 Airway and Vascular Flow - Detailed Notes|lecture note]]
 <!-- lecture:P3:end -->
 
 <!-- lecture:P4:start -->
@@ -140,7 +142,7 @@ Compliance is ΔV/ΔP, the slope of the pressure-volume curve. Surfactant increa
 
 Minute ventilation = VT × respiratory rate. Alveolar ventilation = (VT − dead space) × respiratory rate. Thus equal minute ventilation does not guarantee equal effective ventilation: rapid shallow breaths repeatedly fill anatomic dead space, whereas slower deeper breaths deliver a larger fraction of each breath to alveoli. Work through [[Why rapid shallow breathing wastes ventilation|the dead-space penalty]] and [[How pressure changes drive a normal breath|the pressure sequence]].
 
-**Review:** [[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/P4 - Detailed Notes.md|lecture note]]
+**Review:** [[P4 Mechanics, Compliance and Ventilation - Detailed Notes|lecture note]]
 <!-- lecture:P4:end -->
 
 <!-- lecture:P5:start -->
@@ -167,7 +169,7 @@ CPAP maintains positive pressure during spontaneous breathing. Assisted control 
 > [!warning] Common trap
 > A normal FEV1 over FVC ratio does not prove normal lungs. Restriction can lower both FEV1 and FVC while preserving the ratio. Confirm restriction with a reduced TLC measured by a method that can capture residual volume.
 
-**Review:** [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes.md|lecture note]]
+**Review:** [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|lecture note]]
 <!-- lecture:P5:end -->
 
 <!-- lecture:P6:start -->
@@ -193,7 +195,7 @@ CPAP maintains positive pressure during spontaneous breathing. Assisted control 
 > [!warning] Common trap
 > Hyperventilation raises PaO2 substantially but adds almost no O2 content once hemoglobin is already ~98% saturated (20.0 → 20.1 mL O2/100 mL blood) — do not assume a higher PaO2 means proportionally more O2 is being delivered to tissue.
 
-**Review:** [[Pulmonary/Lecture/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/P6 - Detailed Notes.md|lecture note]]
+**Review:** [[P6 Gas Exchange, Part 1 - Pressures, Diffusion and Transport - Detailed Notes|lecture note]]
 <!-- lecture:P6:end -->
 
 <!-- lecture:P7:start -->
@@ -221,7 +223,7 @@ CPAP maintains positive pressure during spontaneous breathing. Assisted control 
 > [!warning] Common trap
 > A high A-a gradient does not by itself distinguish shunt from V/Q mismatch from diffusion impairment — that requires the response to supplemental O2 (shunt alone is O2-refractory) and the clinical picture.
 
-**Review:** [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes.md|lecture note]]
+**Review:** [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|lecture note]]
 <!-- lecture:P7:end -->
 
 <!-- lecture:P8:start -->
@@ -248,7 +250,7 @@ CPAP maintains positive pressure during spontaneous breathing. Assisted control 
 > [!warning] Common trap
 > Central chemoreceptors do not detect O2 at all, and peripheral chemoreceptors barely respond to O2 until PaO2 is already below 60 mm Hg — do not assume mild-to-moderate hypoxemia alone drives much of the ventilatory response; CO2/pH via central chemoreceptors dominates minute-to-minute control.
 
-**Review:** [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes.md|lecture note]]
+**Review:** [[P8 Control of Ventilation - Detailed Notes|lecture note]]
 <!-- lecture:P8:end -->
 
 <!-- lecture:P10:start -->
@@ -269,7 +271,7 @@ CPAP maintains positive pressure during spontaneous breathing. Assisted control 
 > [!warning] Common traps
 > Do not confuse supportive oxygen with correction of ventilation in overdose. Do not call pulmonary embolism a pure explanation from the blocked high V-Q unit alone. Shunt is perfusion without ventilation, while dead space is ventilation without perfusion.
 
-**Review:** [[Pulmonary/Lecture/P10 - Physiology Six-Case Workshop/P10 - Detailed Notes.md|lecture note]] · [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|A-a gradient]]
+**Review:** [[P10 Physiology Six-Case Workshop - Detailed Notes|lecture note]] · [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|A-a gradient]]
 <!-- lecture:P10:end -->
 
 <!-- lecture:P11:start -->
@@ -290,7 +292,7 @@ CPAP maintains positive pressure during spontaneous breathing. Assisted control 
 
 The lecturer repeatedly emphasized FEV1 over FVC, including counting graph blocks when necessary. A PaO2 near 60 mm Hg produces a strong peripheral chemoreceptor response rather than a perfectly abrupt threshold. A tidal volume near 430 mL may be normal for a smaller person and is not disease by itself.
 
-**Review:** [[Pulmonary/Lecture/P11 - Physiology Practice Question Review/P11 - Detailed Notes.md|lecture note]] · [[How spirometry separates obstructive from restrictive disease|spirometry]]
+**Review:** [[P11 Physiology Practice Question Review - Detailed Notes|lecture note]] · [[How spirometry separates obstructive from restrictive disease|spirometry]]
 <!-- lecture:P11:end -->
 
 <!-- lecture:P12:start -->
@@ -321,7 +323,7 @@ The lecturer repeatedly emphasized FEV1 over FVC, including counting graph block
 > [!warning] Common trap
 > Pneumonia and pleural effusion can both be dull. Use the opposite fremitus response to separate them.
 
-**Review:** [[Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/P12 - Detailed Notes.md|lecture note]] · [[How fremitus and percussion distinguish pneumonia from pleural effusion|mechanism]]
+**Review:** [[P12 Approach to Pulmonary Abnormalities - Detailed Notes|lecture note]] · [[How fremitus and percussion distinguish pneumonia from pleural effusion|mechanism]]
 <!-- lecture:P12:end -->
 
 <!-- lecture:P13:start -->
@@ -345,7 +347,7 @@ Build the differential by compartment. Airway disease becomes less satisfying be
 > [!warning] Reasoning trap
 > Do not anchor on COPD because the patient smoked, and do not treat an old normal radiograph as a veto against a progressive interstitial process.
 
-**Review:** [[Pulmonary/Lecture/P13 - Pulmonary Problem Solving Exercise Part 1/P13 - Detailed Notes.md|lecture note]] · [[How progressive dyspnea with fine crackles points to interstitial lung disease|interstitial bedside pattern]] · [[How history examination and initial tests localize pulmonary dyspnea|dyspnea localization]]
+**Review:** [[P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes|lecture note]] · [[How progressive dyspnea with fine crackles points to interstitial lung disease|interstitial bedside pattern]] · [[How history examination and initial tests localize pulmonary dyspnea|dyspnea localization]]
 <!-- lecture:P13:end -->
 
 <!-- lecture:P14:start -->
@@ -370,7 +372,7 @@ The diagnostic toolbox is hierarchical. Begin with history and examination, then
 > [!warning] Common trap
 > Do not force every pulmonary disease into obstructive or restrictive. Vascular, pleural, infectious, neoplastic, and acute-injury processes may be better localized by compartment.
 
-**Review:** [[Pulmonary/Lecture/P14 - Introduction to Pulmonary Pathophysiology/P14 - Detailed Notes.md|lecture note]] · [[How radiographic patterns localize pulmonary pathology|radiographic localization]]
+**Review:** [[P14 Introduction to Pulmonary Pathophysiology - Detailed Notes|lecture note]] · [[How radiographic patterns localize pulmonary pathology|radiographic localization]]
 <!-- lecture:P14:end -->
 
 <!-- lecture:P15:start -->
@@ -394,7 +396,7 @@ Preventive care spans inhaled exposures, vaccination, tuberculosis infection, an
 > [!warning] Common trap
 > Do not diagnose an exudate by appearance alone, and do not treat a positive TST or IGRA as proof of active tuberculosis.
 
-**Review:** [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|lecture note]] · [[How Light criteria distinguish exudative from transudative pleural effusions|Light criteria]] · [[How TST and IGRA test for tuberculosis infection|TST versus IGRA]]
+**Review:** [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|lecture note]] · [[How Light criteria distinguish exudative from transudative pleural effusions|Light criteria]] · [[How TST and IGRA test for tuberculosis infection|TST versus IGRA]]
 <!-- lecture:P15:end -->
 
 <!-- lecture:P16:start -->
@@ -423,7 +425,7 @@ The focused examination proceeds through HEENT and lymph nodes, posterior percus
 > [!warning] Reasoning trap
 > Do not equate recurrent antibiotic prescriptions with proof of recurrent bacterial bronchitis, and do not infer cystic fibrosis, bronchiectasis, malignancy, or another final diagnosis when the transcript ends before the test review.
 
-**Review:** [[Pulmonary/Lecture/P16 - Mystery Illness Review Video/P16 - Detailed Notes.md|lecture note]] · [[Pulmonary/Lecture/P16 - Mystery Illness Review Video/P16 - Detailed Notes|detailed notes]] · [[How history examination and initial tests localize pulmonary dyspnea|localization framework]]
+**Review:** [[P16 Mystery Illness Review Video - Detailed Notes|lecture note]] · [[P16 Mystery Illness Review Video - Detailed Notes|detailed notes]] · [[How history examination and initial tests localize pulmonary dyspnea|localization framework]]
 <!-- lecture:P16:end -->
 
 <!-- lecture:P17:start -->
@@ -447,7 +449,7 @@ Radiographic patterns map back to compartments. Alveolar filling creates airspac
 > [!warning] Common trap
 > Do not equate a near-normal radiograph with normal physiology, and do not assume local hypoxic vasoconstriction remains beneficial when hypoxia is diffuse.
 
-**Review:** [[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes.md|lecture note]] · [[How type II pneumocytes repair alveolar injury|alveolar repair]] · [[How radiographic patterns localize pulmonary pathology|radiographic patterns]]
+**Review:** [[P17 Introduction to Respiratory Pathophysiology - Detailed Notes|lecture note]] · [[How type II pneumocytes repair alveolar injury|alveolar repair]] · [[How radiographic patterns localize pulmonary pathology|radiographic patterns]]
 <!-- lecture:P17:end -->
 
 <!-- lecture:P18:start -->
@@ -473,7 +475,7 @@ Small effusions create costophrenic-angle blunting and a meniscus without necess
 > [!warning] Common trap
 > Underexposure can imitate diffuse white disease, overexposure can imitate absent lung markings, and poor inspiration can imitate cardiomegaly.
 
-**Review:** [[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes.md|lecture note]] · [[How mediastinal shift distinguishes collapse effusion and tension pneumothorax|mediastinal shift]] · [[How radiographic patterns localize pulmonary pathology|pattern map]]
+**Review:** [[P18 Basic Interpretation of Chest X-Ray - Detailed Notes|lecture note]] · [[How mediastinal shift distinguishes collapse effusion and tension pneumothorax|mediastinal shift]] · [[How radiographic patterns localize pulmonary pathology|pattern map]]
 <!-- lecture:P18:end -->
 
 <!-- lecture:P19:start -->
@@ -496,7 +498,7 @@ A valid forced expiratory maneuver lasts at least 6 seconds. Reduced DLCO with o
 > [!warning] Common trap
 > Do not assume every obstructive disease destroys alveoli. Asthma and chronic bronchitis usually preserve DLCO because the gas-exchange surface remains intact.
 
-**Review:** [[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes.md|lecture note]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|comparison]] · [[How pathology explains obstructive pulmonary function patterns|PFT integration]]
+**Review:** [[P19 Obstructive Diseases and Airway Diseases - Detailed Notes|lecture note]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|comparison]] · [[How pathology explains obstructive pulmonary function patterns|PFT integration]]
 <!-- lecture:P19:end -->
 
 <!-- lecture:P20:start -->
@@ -522,7 +524,7 @@ Emphysema subtypes add specific associations. Centrilobular disease is most comm
 > [!warning] Common traps
 > AP projection can falsely enlarge the heart and interstitial markings. Bronchial-wall thickening can make an asthmatic lung look less lucent despite air trapping. Reserve “ground glass” for HRCT, and do not memorize the lecturer's full HRCT pattern map.
 
-**Review:** [[Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes.md|lecture note]] · [[How inspiratory and expiratory imaging reveals air trapping|expiratory air trapping]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|obstructive comparison]]
+**Review:** [[P20 Radiology of Obstructive Lung Disease - Detailed Notes|lecture note]] · [[How inspiratory and expiratory imaging reveals air trapping|expiratory air trapping]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|obstructive comparison]]
 <!-- lecture:P20:end -->
 
 <!-- lecture:P21:start -->
@@ -547,7 +549,7 @@ STOP-BANG is sensitive rather than specific. Overnight oximetry can raise suspic
 > [!warning] Common traps
 > Snoring alone does not diagnose OSA. Short sleep duration alone does not diagnose insomnia. Home testing is not ideal when pretest probability is low or disease is complicated. Childhood NREM parasomnias are common, but new adult parasomnia is more concerning.
 
-**Review:** [[Pulmonary/Lecture/P21 - Overview of Sleep Disorders/P21 - Detailed Notes.md|lecture note]] · [[How obstructive and central sleep apnea differ|OSA versus CSA]] · [[How the two-process model determines sleep timing|two-process model]] · [[How sleep-disordered breathing connects airway anatomy to ventilatory control|ventilatory-control integration]]
+**Review:** [[P21 Overview of Sleep Disorders - Detailed Notes|lecture note]] · [[How obstructive and central sleep apnea differ|OSA versus CSA]] · [[How the two-process model determines sleep timing|two-process model]] · [[How sleep-disordered breathing connects airway anatomy to ventilatory control|ventilatory-control integration]]
 <!-- lecture:P21:end -->
 
 <!-- lecture:P22-23:start -->
@@ -570,7 +572,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common traps
 > Montelukast is oral, not inhaled. Do not use a LABA alone in asthma. Inhaled corticosteroids are controllers, not rapid rescue drugs. Elevated IgE supports anti-IgE selection but does not prove broad drug resistance.
 
-**Review:** [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|lecture note]] · [[How inhaled corticosteroids and beta2 agonists reinforce each other|ICS-LABA synergy]] · [[How asthma and COPD drug strategies differ|asthma versus COPD strategy]]
+**Review:** [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|lecture note]] · [[How inhaled corticosteroids and beta2 agonists reinforce each other|ICS-LABA synergy]] · [[How asthma and COPD drug strategies differ|asthma versus COPD strategy]]
 <!-- lecture:P22-23:end -->
 
 <!-- lecture:P24:start -->
@@ -597,7 +599,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common trap
 > Pleural plaques document asbestos exposure but do not diagnose asbestosis or predict malignancy. Asbestosis requires fibrosis plus evidence of asbestos in lung tissue.
 
-**Review:** [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes|lecture note]] · [[How exposure and pathology separate major interstitial lung diseases|major ILD discriminators]]
+**Review:** [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|lecture note]] · [[How exposure and pathology separate major interstitial lung diseases|major ILD discriminators]]
 <!-- lecture:P24:end -->
 
 <!-- lecture:P25:start -->
@@ -625,7 +627,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common trap
 > A normal perfusion scan makes PE very unlikely; underlying lung disease may make V/Q nondiagnostic. Chest-radiograph signs such as Hampton hump or Fleischner/Westermark signs are clues, not sensitive rule-outs.
 
-**Review:** [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|lecture note]] · [[How physiology pathology and imaging localize restrictive lung disease|integrated restrictive approach]]
+**Review:** [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|lecture note]] · [[How physiology pathology and imaging localize restrictive lung disease|integrated restrictive approach]]
 <!-- lecture:P25:end -->
 
 <!-- lecture:P26:start -->
@@ -651,7 +653,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common trap
 > TTF-1 positivity alone does not separate adenocarcinoma from small cell carcinoma — both can stain positive; use morphology and the full IHC panel (P40, CD56, chromogranin) together. A cavitating central mass is squamous cell carcinoma until proven otherwise but mimics lung abscess/cavitary TB radiographically. Bilateral CXR infiltrates are not specific for ARDS and must be distinguished from cardiogenic edema and severe pneumonia.
 
-**Review:** [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|lecture note]] · [[How smoking status location and IHC markers distinguish the major lung cancer histologies|lung cancer histology discriminators]] · [[How Goodpasture syndrome differs from granulomatosis with polyangiitis|GP versus GPA]] · [[How diffuse alveolar damage produces the phases and outcome of ARDS|DAD and ARDS]] · [[How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension|PE/PHTN integration]]
+**Review:** [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|lecture note]] · [[How smoking status location and IHC markers distinguish the major lung cancer histologies|lung cancer histology discriminators]] · [[How Goodpasture syndrome differs from granulomatosis with polyangiitis|GP versus GPA]] · [[How diffuse alveolar damage produces the phases and outcome of ARDS|DAD and ARDS]] · [[How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension|PE/PHTN integration]]
 <!-- lecture:P26:end -->
 
 <!-- lecture:P27:start -->
@@ -671,7 +673,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Trap
 > Imaging rarely identifies an organism. PET avidity is not cancer-specific because inflammation can also be avid.
 
-**Review:** [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|lecture note]]
+**Review:** [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|lecture note]]
 <!-- lecture:P27:end -->
 
 <!-- lecture:P28:start -->
@@ -689,7 +691,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Trap
 > Lactose fermentation does not prove *E. coli*; complete the biochemical identification. Beta-lactams cannot treat wall-less *Mycoplasma* and work poorly for intracellular *Legionella*.
 
-**Review:** [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes|lecture note]]
+**Review:** [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|lecture note]]
 <!-- lecture:P28:end -->
 
 <!-- lecture:P29:start -->
@@ -708,7 +710,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Trap
 > Influenza B drifts but does not undergo antigenic shift in the lecture framework.
 
-**Review:** [[Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes|lecture note]]
+**Review:** [[P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes|lecture note]]
 <!-- lecture:P29:end -->
 
 <!-- lecture:P30:start -->
@@ -728,7 +730,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Trap
 > *Aspergillus* is mold only and *Cryptococcus* is yeast only. DKA strongly favors rhinocerebral mucormycosis.
 
-**Review:** [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes|lecture note]]
+**Review:** [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|lecture note]]
 <!-- lecture:P30:end -->
 
 <!-- lecture:P31:start -->
@@ -746,7 +748,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common trap
 > Do not broaden antibiotics indefinitely when the real problem is an undrained loculated pleural infection.
 
-**Review:** [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes|lecture note]] · [[How clinical findings and imaging establish pneumonia without positive cultures|clinical plus imaging]] · [[How parapneumonic fluid determines whether drainage is required|pleural source control]]
+**Review:** [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|lecture note]] · [[How clinical findings and imaging establish pneumonia without positive cultures|clinical plus imaging]] · [[How parapneumonic fluid determines whether drainage is required|pleural source control]]
 <!-- lecture:P31:end -->
 
 <!-- lecture:P32:start -->
@@ -765,7 +767,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common traps
 > Do not call all PH PAH, do not infer Group 1 from pre-capillary numbers alone, and do not use PAH vasodilators before excluding a high-wedge left-heart phenotype. V/Q—not a negative proximal-clot CT alone—is the key CTEPH screen.
 
-**Review:** [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|lecture note]] · [[How hemodynamics distinguish PH PAH and pre-capillary from post-capillary disease|hemodynamics]] · [[How multidimensional risk assessment guides PAH treatment|risk-guided therapy]] · [[Sotatercept]]
+**Review:** [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|lecture note]] · [[How hemodynamics distinguish PH PAH and pre-capillary from post-capillary disease|hemodynamics]] · [[How multidimensional risk assessment guides PAH treatment|risk-guided therapy]] · [[Sotatercept]]
 <!-- lecture:P32:end -->
 
 <!-- lecture:P33:start -->
@@ -785,7 +787,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common traps
 > Do not lay flat or aggressively instrument a child with suspected epiglottitis. A “nasal polyp” in a child could be an encephalocele. Invasive fungal sinusitis is vascular necrosis—not merely chronic debris—and facial anesthesia/black mucosa in an immunocompromised or hyperglycemic host demands urgent debridement.
 
-**Review:** [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|lecture note]] · [[How inspiratory expiratory and biphasic stridor localize upper-airway obstruction|stridor localization]] · [[How epiglottitis and croup differ|epiglottitis versus croup]] · [[How intrinsic and extrinsic tracheomalacia differ|tracheomalacia]]
+**Review:** [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|lecture note]] · [[How inspiratory expiratory and biphasic stridor localize upper-airway obstruction|stridor localization]] · [[How epiglottitis and croup differ|epiglottitis versus croup]] · [[How intrinsic and extrinsic tracheomalacia differ|tracheomalacia]]
 <!-- lecture:P33:end -->
 
 <!-- lecture:P34:start -->
@@ -805,7 +807,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common traps
 > Chronic bronchitis and emphysema can coexist. A low DLCO reflects emphysema, not chronic bronchitis itself. GOLD spirometric grade is not the treatment group. The RLS shows two different Group-E thresholds, so preserve the wording of the specific figure. It also uses the ATS/ERS 2021 ≥10% FEV1-response criterion rather than the older ≥12%/200-mL rule.
 
-**Review:** [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|lecture note]] · [[How asthma and COPD cases differ by reversibility DLCO volumes and phenotype|case discrimination]] · [[How GOLD airflow grade ABE group and eosinophils guide COPD treatment|GOLD treatment axes]] · [[How obstructive pathology determines asthma and COPD drug choice|pathology-to-drug integration]]
+**Review:** [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|lecture note]] · [[How asthma and COPD cases differ by reversibility DLCO volumes and phenotype|case discrimination]] · [[How GOLD airflow grade ABE group and eosinophils guide COPD treatment|GOLD treatment axes]] · [[How obstructive pathology determines asthma and COPD drug choice|pathology-to-drug integration]]
 <!-- lecture:P34:end -->
 
 <!-- lecture:P35:start -->
@@ -829,7 +831,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common traps
 > Oxygen alone does not correct pump failure. Standard BiPAP may fail when the patient does not initiate breaths; weak drive requires a backup rate or guaranteed ventilation, and poor mental status/airway protection may require intubation.
 
-**Review:** [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|lecture note]] · [[How controller pump and gas exchanger failure localize acute respiratory failure|localization framework]] · [[How alveolar ventilation determines PaCO2|PaCO₂]] · [[How the respiratory equation of motion separates resistive and elastic loads|equation of motion]]
+**Review:** [[P35 Acute Respiratory Failure - Detailed Notes|lecture note]] · [[How controller pump and gas exchanger failure localize acute respiratory failure|localization framework]] · [[How alveolar ventilation determines PaCO2|PaCO₂]] · [[How the respiratory equation of motion separates resistive and elastic loads|equation of motion]]
 <!-- lecture:P35:end -->
 
 <!-- lecture:P36:start -->
@@ -859,7 +861,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 > [!warning] Common traps
 > A solid type 3 CPAM can resemble pneumonia. A subtle sequestration may appear only after infection. A hyperlucent congenital lobe is not automatically pneumothorax. The Haller index is a dimensionless ratio despite “cm” printed on the RLS.
 
-**Review:** [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|lecture note]] · [[How developmental timing shapes congenital lung disease|development]] · [[How CPAM sequestration and congenital lobar emphysema differ|thoracic lesions]] · [[How congenital diaphragmatic hernia causes pulmonary hypertension and changes initial management|CDH]]
+**Review:** [[P36 Pulmonary Developmental Anomalies - Detailed Notes|lecture note]] · [[How developmental timing shapes congenital lung disease|development]] · [[How CPAM sequestration and congenital lobar emphysema differ|thoracic lesions]] · [[How congenital diaphragmatic hernia causes pulmonary hypertension and changes initial management|CDH]]
 <!-- lecture:P36:end -->
 
 <!-- lecture:P37:start -->
@@ -882,7 +884,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 
 **Maneuver and reconciliation:** Start at TLC, blast hard and fast, continue to RV for at least 6 seconds in an adult (at least 3 seconds in a young child), inhale back to TLC, and repeat at least three times. Cough creates an abrupt disturbance, extra breaths create repeated rises/loops, and early termination truncates FVC. After quality and pattern are established, use bronchodilator response, static volumes, DLCO, and the serial course to distinguish reversible asthma, fixed developmental obstruction, severe air trapping, and progressive neuromuscular restriction.
 
-**Review:** [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|lecture note]] · [[How spirometry quality artifacts distort interpretation]] · [[How inspiratory and expiratory flow-volume limbs localize airway obstruction]]
+**Review:** [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|lecture note]] · [[How spirometry quality artifacts distort interpretation]] · [[How inspiratory and expiratory flow-volume limbs localize airway obstruction]]
 <!-- lecture:P37:end -->
 
 <!-- lecture:P38:start -->
@@ -898,7 +900,7 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 | F508del | Misfolded/degraded protein; corrector + potentiator strategy |
 | Sudden unilateral pain/desaturation | Pneumothorax; oxygen helps V/Q but pleural air requires definitive management |
 
-**Review:** [[Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes|lecture note]] · [[How cystic fibrosis connects genetics obstruction infection and gas exchange]]
+**Review:** [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes|lecture note]] · [[How cystic fibrosis connects genetics obstruction infection and gas exchange]]
 <!-- lecture:P38:end -->
 
 <!-- lecture:P39:start -->
@@ -914,5 +916,5 @@ Ipratropium is a shorter-acting quaternary muscarinic antagonist. Tiotropium is 
 | Bronchopneumonia | Patchy bronchiolocentric neutrophilic consolidation; culture/Gram stain to identify agent |
 | Squamous carcinoma | Heavy smoker, irregular necrotic invasive upper-lobe mass, squamous histology, hypercalcemia |
 
-**Review:** [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|lecture note]] · [[How pathology and imaging converge across five pulmonary syndromes]]
+**Review:** [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|lecture note]] · [[How pathology and imaging converge across five pulmonary syndromes]]
 <!-- lecture:P39:end -->

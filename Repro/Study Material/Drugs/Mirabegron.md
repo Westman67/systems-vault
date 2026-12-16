@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: beta-3 adrenergic agonist
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Mirabegron

@@ -7,6 +7,8 @@ class: activin-signaling inhibitor
 tags: [pulmonary-hypertension, PAH, activin, BMPR2]
 lectures: [P32]
 status: active
+cssclasses:
+  - study-guide
 ---
 # Sotatercept
 
@@ -35,6 +37,6 @@ Headache, diarrhea, epistaxis/bleeding, telangiectasia, increased hemoglobin, an
 Recognize the **activin–BMPR2 remodeling balance** and that sotatercept is not simply another NO/endothelin/prostacyclin vasodilator.
 
 ## Related
-- [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 - [[How multidimensional risk assessment guides PAH treatment|PAH risk and treatment]]
-- [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]]
+- [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]

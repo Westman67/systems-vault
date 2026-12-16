@@ -18,6 +18,8 @@ modules:
   - Clinical Cardiology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Myocardial Infarction Pathology
 

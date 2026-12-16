@@ -14,17 +14,17 @@
       "source_location": "Transcript pages 1–2",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-01",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -37,17 +37,17 @@
       "source_location": "Transcript pages 3–4",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-02",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -60,13 +60,13 @@
       "source_location": "Transcript page 3",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-03",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -79,17 +79,17 @@
       "source_location": "Transcript page 4",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-04",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -102,13 +102,13 @@
       "source_location": "Transcript page 6",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-05",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -121,17 +121,17 @@
       "source_location": "Transcript page 8",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-06",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -144,17 +144,17 @@
       "source_location": "Transcript page 9",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-07",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -167,13 +167,13 @@
       "source_location": "Transcript page 10",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-08",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -186,13 +186,13 @@
       "source_location": "Transcript page 12",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-09",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -205,17 +205,17 @@
       "source_location": "Transcript pages 13–14",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-10",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -228,13 +228,13 @@
       "source_location": "Transcript page 14",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P17-EMPH-11",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     }
   ],
   "unresolved": [],

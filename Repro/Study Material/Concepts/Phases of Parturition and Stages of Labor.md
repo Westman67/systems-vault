@@ -10,6 +10,8 @@ domains:
   - Endocrinology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Phases of Parturition and Stages of Labor

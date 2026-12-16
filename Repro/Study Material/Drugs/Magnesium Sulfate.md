@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: anticonvulsant for preeclampsia and eclampsia
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Magnesium Sulfate

@@ -8,8 +8,9 @@ class: Anti-CD3 monoclonal antibody
 tags:
   - endo/drug
   - endo/diabetes
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Teplizumab
@@ -59,7 +60,7 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
+- [[Endo - Drug Comparator|Endo - Drug Comparator]]
 - [[Endo/Study Material/Drugs/Endo Drug Index|Endo Drug Index]]
 - [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]

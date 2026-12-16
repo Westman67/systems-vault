@@ -6,6 +6,8 @@ tags: [concept, congenital-heart-disease, pulmonary-hypertension, shunt]
 modules: [Clinical Cardiology]
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Eisenmenger Syndrome
 

@@ -8,8 +8,9 @@ class: potassium-sparing diuretic
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Amiloride
@@ -72,4 +73,4 @@ flowchart LR
     - Amiloride is **Mg²⁺-sparing** through more favorable distal Mg entry
     - ENaC blockade can also reduce lithium reabsorption
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS p. 23 · Lecture Slides p. 14) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13]] (RLS pp. 18–19 · transcript pp. 13–14) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 13–16, 20 · Lecture Slides pp. 16, 20) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 13, 38–39 · transcript p. 17) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 29–31 · Lecture Slides pp. 19–20 · transcript p. 14) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS p. 23 · Lecture Slides p. 14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 18–19 · transcript pp. 13–14) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 13–16, 20 · Lecture Slides pp. 16, 20) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 13, 38–39 · transcript p. 17) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 29–31 · Lecture Slides pp. 19–20 · transcript p. 14) · [[Renal - Pharmacology|Renal - Pharmacology]]

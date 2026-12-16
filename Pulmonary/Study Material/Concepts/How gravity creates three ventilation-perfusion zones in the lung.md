@@ -8,6 +8,9 @@ system: Pulmonary
 domains:
   - Physiology
 exam_priority: medium
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How gravity creates three ventilation-perfusion zones in the lung
@@ -25,6 +28,6 @@ exam_priority: medium
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Pulmonary/Study Material/Topics/Physiology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Physiology — P7]]
+- [[Pulmonary - Physiology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Physiology — P7]]
 - [[Why hypoxia constricts pulmonary vessels|Why hypoxia constricts pulmonary vessels]]
-- [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes|Lecture note]]
+- [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|Lecture note]]

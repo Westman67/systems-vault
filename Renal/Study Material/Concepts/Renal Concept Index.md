@@ -4,7 +4,7 @@ type: concept-index
 system: Renal
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Concept Index

@@ -18,6 +18,8 @@ modules:
 status: active
 source-control: Modules lecture materials
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # EKG Interpretation — Tracing to Drug and Device
 

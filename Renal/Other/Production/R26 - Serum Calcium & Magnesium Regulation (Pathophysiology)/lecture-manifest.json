@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology Tran.pdf",
       "size": 59458,
       "mtime_ns": 1792122032136775180,
       "sha256": "8d88e209e6f4770d19c8c01322842f6ae272fd1f6ec69d7abac97ff8511fa368",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology) - Pre-Lecture Prep Video (Ca2+ & Mg2+) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology) - Pre-Lecture Prep Video (Ca2+ & Mg2+) Tran.pdf",
       "size": 19285,
       "mtime_ns": 1792117190533063445,
       "sha256": "4d908f98f07ab6cc76829370504f66a1820be457d549260062cba909bcbcf5b5",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "supplement",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology) Calcium Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R26 Serum Calcium & Magnesium Regulation Pathophysiology) Calcium Notes.pdf",
       "size": 89237,
       "mtime_ns": 1792116441433043634,
       "sha256": "f7431b607fdfff86528372f58f249791cb1789bfce5a9619b3c1ab7531885d23",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "supplement",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology) Magnesium Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R26 Serum Calcium & Magnesium Regulation Pathophysiology) Magnesium Notes.pdf",
       "size": 84377,
       "mtime_ns": 1792116442055752393,
       "sha256": "3eeb17bb83a29d81a4f4e5d1a776201fe17c6f89e688dda72e7fa2476f86e166",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "supplement",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology) Pre Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology) Pre Lecture.pdf",
       "size": 1043551,
       "mtime_ns": 1792116439092467121,
       "sha256": "67a48c4400462e94ae38279441d4cfb87e2e687f8b5c750897f884ebb49ced7b",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology) RLS.pdf",
       "size": 2381277,
       "mtime_ns": 1792116440799446439,
       "sha256": "85ca68835a904a79d45d54daff3316fe907d2f087c10192eb10e217a0f786c47",
@@ -59,7 +59,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium Magnesium Regulation Pathophysiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R26 Serum Calcium Magnesium Regulation Pathophysiology) Lecture Slides.pdf",
       "size": 12145617,
       "mtime_ns": 1792122367443598127,
       "sha256": "0f98dd8600b52d2fd05134640ccc55b9e08480f3be630ba619807129deda6515",
@@ -67,14 +67,14 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Pharmacology.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport.md"
@@ -83,7 +83,7 @@
       "Renal/Study Material/Drugs/Cinacalcet.md",
       "Renal/Study Material/Drugs/Lithium.md",
       "Renal/Study Material/Drugs/Furosemide.md",
-      "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "Renal/Study Material/Drugs/Amiloride.md"
     ],
     "integration": [
@@ -98,8 +98,8 @@
     "checked_at": "2026-10-16T09:55:14-04:00"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/_pictures-by-lecture.json",
     "candidates_inspected": 11,
     "selected": 3,
     "exact_duplicates_skipped": 0,

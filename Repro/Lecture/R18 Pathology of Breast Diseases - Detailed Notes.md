@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R18 - Pathology of Breast Diseases/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R18 — Pathology of Breast Diseases
@@ -695,11 +695,11 @@ cssclasses:
 - [[Cancer|Cancer Condition Comparator]]
 - [[Skin and Breast Development|Skin and Breast Development Condition Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Pathology|Pathology Topic]]
 - [[Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics|Breast Lesion Risk Ladder and Cancer Mimics]]
 - [[Repro/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy|Breast Cancer Receptor Subtypes and Targeted Therapy]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

@@ -10,8 +10,9 @@ domains:
   - acid-base
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Distal Na Delivery and Hypokalemic Alkalosis
@@ -77,4 +78,4 @@ flowchart TD
 - How does α-intercalated K⁺ rescue contribute to alkalosis
 - Why does direct ENaC block spare K⁺
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 12, 14, 16, 19 · Notes pp. 12–14 · Lecture Slides pp. 13–14 · transcript Part 3) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 12, 14, 16, 19 · Notes pp. 12–14 · Lecture Slides pp. 13–14 · transcript Part 3) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Pharmacology|Renal - Pharmacology]]

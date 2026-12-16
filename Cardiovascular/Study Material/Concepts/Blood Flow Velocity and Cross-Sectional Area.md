@@ -13,6 +13,8 @@ modules:
   - Hemodynamics
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Blood Flow Velocity and Cross-Sectional Area
 

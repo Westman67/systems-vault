@@ -14,6 +14,8 @@ modules:
   - Echocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Atrial Septal Defect
 

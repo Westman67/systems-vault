@@ -8,8 +8,9 @@ class: DPP-4 inhibitor
 tags:
   - endo/drug
   - endo/diabetes
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Sitagliptin
@@ -56,7 +57,7 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Drug Comparator|Endo - Drug Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Endo/Study Material/Drugs/Endo Drug Index|Endo Drug Index]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]

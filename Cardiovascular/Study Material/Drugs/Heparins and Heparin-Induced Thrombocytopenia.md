@@ -13,6 +13,8 @@ modules:
   - Cardiovascular Pharmacology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Heparins and Heparin-Induced Thrombocytopenia
 

@@ -8,6 +8,9 @@ system: Pulmonary
 domains:
   - Physiology
 exam_priority: medium
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How brainstem transection level predicts the resulting breathing pattern
@@ -25,6 +28,6 @@ exam_priority: medium
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
-- [[Pulmonary/Study Material/Topics/Physiology#P8 — Control of Ventilation|Physiology — P8]]
+- [[Pulmonary - Physiology#P8 — Control of Ventilation|Physiology — P8]]
 - [[How the DRG, VRG, apneustic, and pneumotaxic centers generate and shape breathing|How the DRG, VRG, apneustic, and pneumotaxic centers generate and shape breathing]]
-- [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes|Lecture note]]
+- [[P8 Control of Ventilation - Detailed Notes|Lecture note]]

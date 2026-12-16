@@ -9,8 +9,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors
@@ -50,4 +51,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]] · [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]] · [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

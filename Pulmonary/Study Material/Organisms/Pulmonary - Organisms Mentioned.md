@@ -5,6 +5,8 @@ system: Pulmonary
 status: active
 organization: organism-centered
 source_evidence: Pulmonary/Other/Production/organism-evidence.json
+cssclasses:
+  - study-guide
 ---
 
 # Pulmonary — Organism Review
@@ -191,7 +193,7 @@ flowchart LR
 - **Clinical clue:** rust-colored sputum.
 - **Prevention:** pneumococcal vaccination is explicitly highlighted, including in P34 COPD exacerbation prevention.
 - **Common trap:** distinguish it from viridans streptococci in the optochin comparison.
-- **Course sources:** [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|P15]], [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes.md|P26]], [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes.md|P27]], and [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes.md|P28]].
+- **Course sources:** [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15]], [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]], [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27]], and [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|P28]].
 
 ### *Staphylococcus aureus* — including MRSA
 
@@ -446,7 +448,7 @@ Use the comparison map above for *Histoplasma capsulatum*, *Coccidioides immitis
 - **Bronchopneumonia/cavitation:** pneumococcus, staphylococci, *H. influenzae*, *L. pneumophila*, *K. pneumoniae*, *Pseudomonas*, and *S. pyogenes* were taught as pattern-ranked possibilities; confirm by microbiology.
 - **Imaging comparators:** *Mycoplasma* (interstitial), *M. tuberculosis* (miliary/cavitary), RSV/COVID (viral interstitial/diffuse), and *Aspergillus* (fungus ball or invasion by host state).
 
-**New source anchors:** [[Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes|P38]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
+**New source anchors:** [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes|P38]] · [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|P39]]
 
 ## Provenance and maintenance
 

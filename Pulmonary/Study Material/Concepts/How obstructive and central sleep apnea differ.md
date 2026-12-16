@@ -6,6 +6,8 @@ system: Pulmonary
 domains: [Physiology, Diagnostics, Clinical]
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How obstructive and central sleep apnea differ
@@ -36,5 +38,5 @@ In an obstructive tracing, oxygen desaturation lags behind airflow cessation bec
 3. Which apnea pattern is associated with severe heart failure?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P21 - Overview of Sleep Disorders/P21 - Detailed Notes.md|P21 lecture note]]
+- [[P21 Overview of Sleep Disorders - Detailed Notes|P21 lecture note]]
 - [[How sleep-disordered breathing connects airway anatomy to ventilatory control|Ventilatory-control integration]]

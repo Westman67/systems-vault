@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R28 Clinical GYN Oncology Part II RLS.pdf",
       "size": 1851876,
       "mtime_ns": 1794418922825645982,
       "sha256": "e5e6b546996411b62e815a7dd09a7f5b8da24b5a59417c30481c87f724d42087",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R28 Clinical GYN Oncology Part II Lecture Slides.pdf",
       "size": 6865779,
       "mtime_ns": 1794491615028702640,
       "sha256": "4e229e8aa6cdcd816ae0e42059f16b2b509fb754a5385d27eee06ff06faf361d",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R28 Clinical GYN Oncology Part II Tran.pdf",
       "size": 54266,
       "mtime_ns": 1794491615032178667,
       "sha256": "93197e15f03419a7b95926225f4b5039e026330a0ba14f5afa70b13bccdf94ed",
@@ -46,8 +46,8 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md",
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent.md",
@@ -72,8 +72,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R28",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R28/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R28",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R28/_extraction_index.csv",
     "source_sha256": {
       "RLS": "e5e6b546996411b62e815a7dd09a7f5b8da24b5a59417c30481c87f724d42087"
     },

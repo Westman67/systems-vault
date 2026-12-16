@@ -9,8 +9,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Parathyroid Tumors and Familial Hyperparathyroidism
@@ -46,4 +47,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 detailed note]] · [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] · [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]] · [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 detailed note]] · [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] · [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]] · [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

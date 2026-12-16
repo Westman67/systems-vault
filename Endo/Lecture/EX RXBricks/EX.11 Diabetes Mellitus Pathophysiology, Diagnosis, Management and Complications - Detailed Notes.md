@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # EX.11 — Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications
@@ -141,12 +141,12 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]], [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]], and [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Pathology|Pathology Topic]], [[Endo - Pharmacology|Pharmacology Topic]], and [[Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
 - [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
 - [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]]
 - [[Endo/Lecture/E0 Scholar Rx Bricks Scope|Scholar Rx Bricks Scope]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

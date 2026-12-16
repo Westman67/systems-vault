@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R31 Pathology of the GU System Radiology RLS.pdf",
       "size": 5645295,
       "mtime_ns": 1794601289464870732,
       "sha256": "ad2c6675a8289bb8d9c8c3b62c8f5f58bb07703735c07663a83065f7b673d4fe",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R31 Pathology of the GU System Radiology Lecture Slides.pdf",
       "size": 18035938,
       "mtime_ns": 1794601289460041678,
       "sha256": "f5cd0949385b61eb48da5a0a575431a085a51b41072259c8112b4bc2af8308b2",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
       "size": 90025,
       "mtime_ns": 1794601289465378937,
       "sha256": "c5e706dcc4feee6a4a475c23330bcc6c2265c415a26045bf230b4ed7a2575f02",
@@ -47,8 +47,8 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md",
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
@@ -75,8 +75,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R31",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R31/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R31",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R31/_extraction_index.csv",
     "source_sha256": {
       "RLS": "ad2c6675a8289bb8d9c8c3b62c8f5f58bb07703735c07663a83065f7b673d4fe"
     },

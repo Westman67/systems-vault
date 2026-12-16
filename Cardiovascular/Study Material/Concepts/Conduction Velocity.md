@@ -12,6 +12,8 @@ tags:
   - conduction
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Conduction Velocity
 

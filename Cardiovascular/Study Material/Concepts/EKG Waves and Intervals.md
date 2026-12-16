@@ -18,6 +18,8 @@ modules:
   - Electrocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # EKG Waves and Intervals
 

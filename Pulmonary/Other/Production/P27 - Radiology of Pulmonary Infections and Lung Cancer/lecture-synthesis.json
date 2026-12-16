@@ -9,13 +9,13 @@
   },
   "unresolved": [],
   "destinations": {
-    "detailed_notes": "Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes.md",
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How chest radiographic patterns separate pulmonary infection from malignancy.md"
@@ -27,7 +27,7 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P27 - Radiology of Pulmonary Infections and Lung Cancer/lecturer-emphasis-ledger.json"
   },

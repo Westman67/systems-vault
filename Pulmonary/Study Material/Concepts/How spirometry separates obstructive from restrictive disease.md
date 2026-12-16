@@ -7,6 +7,9 @@ domains:
   - Diagnostics
   - Pathology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How spirometry separates obstructive from restrictive disease
@@ -60,8 +63,8 @@ flowchart TD
 
 ## Connected notes
 
-* [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes.md|P5 lecture note]]
-* [[Pulmonary/Study Material/Topics/Diagnostics#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Diagnostics]]
+* [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5 lecture note]]
+* [[Pulmonary - Diagnostics#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Diagnostics]]
 * [[Which lung volumes cannot spirometry measure|Which lung volumes cannot spirometry measure]]
 
 <!-- lecture:P37:start -->
@@ -70,5 +73,5 @@ flowchart TD
 - A very low FVC can occur in severe obstruction; the low ratio and prolonged expiratory time prevent a false restriction label.
 - Confirm true restriction with a reduced TLC.
 
-**Lecture:** [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]]
+**Lecture:** [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|P37]]
 <!-- lecture:P37:end -->

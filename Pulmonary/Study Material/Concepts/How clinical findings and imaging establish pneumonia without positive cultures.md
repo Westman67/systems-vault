@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Clinical, Diagnostics, Pathology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How clinical findings and imaging establish pneumonia without positive cultures
 > [!question] Central question
@@ -26,5 +29,5 @@ exam_priority: high
 3. Which study best defines pleural and cavitary complications?
 
 ## Related
-- [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes|P31]]
+- [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|P31]]
 - [[How radiology and microbiology converge on pulmonary infection|Pulmonary infection integration]]

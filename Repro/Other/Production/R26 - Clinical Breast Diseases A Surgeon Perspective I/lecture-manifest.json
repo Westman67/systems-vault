@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I RLS.pdf",
       "size": 1758264,
       "mtime_ns": 1794278337252580168,
       "sha256": "2a121d48a99f3d61a3ba6a22121490ac1a9ab4f076138a85cec0f61b802911fe",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Lecture Slides.pdf",
       "size": 19584721,
       "mtime_ns": 1794426082296966301,
       "sha256": "202badb76339c2d1eee3822886abd1c2f25541aacb3107a56466a334ade878bf",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
       "size": 109646,
       "mtime_ns": 1794281955406783015,
       "sha256": "8db5772705e464e29d5565cbe3a10a02fde63418c13e831d674e4eaa27ddc519",
@@ -45,7 +45,7 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS.md",
@@ -71,8 +71,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R26",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R26/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R26",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R26/_extraction_index.csv",
     "source_sha256": {
       "RLS": "2a121d48a99f3d61a3ba6a22121490ac1a9ab4f076138a85cec0f61b802911fe"
     },

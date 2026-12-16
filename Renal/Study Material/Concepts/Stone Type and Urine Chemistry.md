@@ -5,8 +5,9 @@ type: concept
 system: Renal
 domains: [urology, physiology, pharmacology]
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Stone Type and Urine Chemistry
@@ -61,4 +62,4 @@ flowchart LR
 - Why does a normal-calcium diet differ from a low-calcium diet for calcium oxalate recurrence
 - Why is a urease-positive struvite stone not managed like a uric-acid stone
 
-*Further reading:* [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 35–47 · Lecture Slides pp. 21–26 · transcript pp. 11–12) · [[Renal/Study Material/Topics/Clinical.md|Clinical]] · [[Renal/Study Material/Drugs/Potassium Citrate.md|Potassium Citrate]]
+*Further reading:* [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 35–47 · Lecture Slides pp. 21–26 · transcript pp. 11–12) · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Drugs/Potassium Citrate.md|Potassium Citrate]]

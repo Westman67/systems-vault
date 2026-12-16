@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E23 - Mineral Metabolism Disorders - Clinical Case Study/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E23 — Mineral Metabolism Disorders - Clinical Case Study
@@ -341,7 +341,7 @@ $$\text{Corrected calcium (mg/dL)}=\text{measured total calcium (mg/dL)}+0.8\,[4
 
 - [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 calcium lecture]]
 - [[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 bone-drug lecture]]
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
 - [[Calcium and Bone Disorders|Calcium and Bone Disorders Comparator]]
 - [[Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds|Osteoporosis Diagnosis and Treatment Thresholds]]

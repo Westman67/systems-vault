@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "handout",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P13 Pulmonary Problem Solving Exercise Part 1 - (Patient Care) Case History.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P13 Pulmonary Problem Solving Exercise Part 1 - (Patient Care) Case History.pdf",
       "size": 296955,
       "mtime_ns": 1788125413512069807,
       "sha256": "c84662a39f6bc5ccb4898a0fc4279c926e3b13877893de067d1874838f250777",
@@ -16,7 +16,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P13 Pulmonary Problem Solving Exercise Part 1 - (Patient Care) Case Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P13 Pulmonary Problem Solving Exercise Part 1 - (Patient Care) Case Slides.pdf",
       "size": 1160667,
       "mtime_ns": 1788125442527813658,
       "sha256": "0af1cc689f7f2228179ad3a4e7c1951713706c4da80febb839743d293396ebde",
@@ -25,7 +25,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P13 Pulmonary Problem Solving Exercise Part 1 - (Patient Care) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P13 Pulmonary Problem Solving Exercise Part 1 - (Patient Care) Tran.pdf",
       "size": 361706,
       "mtime_ns": 1787684226446911470,
       "sha256": "646a6340dab86ace4b149c67514666e55e1832235cd25005ab82d466500a82c3",
@@ -37,11 +37,11 @@
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Clinical.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How progressive dyspnea with fine crackles points to interstitial lung disease.md"
@@ -50,7 +50,7 @@
       "Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea.md"
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P13 - Pulmonary Problem Solving Exercise Part 1/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P13 - Pulmonary Problem Solving Exercise Part 1/P13 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": false,

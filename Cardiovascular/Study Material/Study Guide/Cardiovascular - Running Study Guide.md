@@ -4,6 +4,8 @@ type: running-study-guide
 system: Cardiovascular
 scope: C1-C39
 status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Cardiovascular — Running Study Guide
@@ -23,7 +25,7 @@ status: complete
 - **C8:** venous capacitance, MSFP/RAP, muscle pump, respiratory pump, and venous return.
 - **C9:** baroreceptor and related reflexes, long-term pressure regulation, and exercise integration.
 
-Primary surface: [[Cardiovascular/Study Material/Topics/Completed/Physiology - Completed|Cardiovascular Physiology]]
+Primary surface: [[Cardiovascular - Physiology - Completed|Cardiovascular Physiology]]
 
 ## C10–C16 — Autonomics, testing, pathology, bedside, HF, and risk
 
@@ -35,7 +37,7 @@ Primary surface: [[Cardiovascular/Study Material/Topics/Completed/Physiology - C
 - **C15:** clinical heart-failure pathophysiology and hemodynamic cases.
 - **C16:** nutrition and cardiovascular risk.
 
-Primary surfaces: [[Cardiovascular/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics]] · [[Cardiovascular/Study Material/Topics/Completed/Pathology - Completed|Pathology]] · [[Cardiovascular/Study Material/Topics/Completed/Clinical - Completed|Clinical]]
+Primary surfaces: [[Cardiovascular - Diagnostics - Completed|Diagnostics]] · [[Cardiovascular - Pathology - Completed|Pathology]] · [[Cardiovascular - Clinical - Completed|Clinical]]
 
 ## C17–C24 — Ischemia, pharmacology, cardiomyopathy, thrombosis, and HF management
 
@@ -60,7 +62,7 @@ Primary surfaces: [[Ischemic Heart Disease - Supply Demand to Reperfusion|Ischem
 - **C31:** clinical hypertension and valvular disease.
 - **C32:** antiarrhythmic pharmacology.
 
-Primary surfaces: [[Hypertension - Measurement to Mechanism and Drug Selection|Hypertension]] · [[Arrhythmia - Tracing to Drug and Device|Arrhythmia]] · [[Cardiovascular/Study Material/Topics/Completed/Pharmacology - Completed|Pharmacology]]
+Primary surfaces: [[Hypertension - Measurement to Mechanism and Drug Selection|Hypertension]] · [[Arrhythmia - Tracing to Drug and Device|Arrhythmia]] · [[Cardiovascular - Pharmacology - Completed|Pharmacology]]
 
 ## C33–C39 — Vascular pathology, integrated cases, pericardium, and congenital disease
 

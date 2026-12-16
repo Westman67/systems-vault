@@ -14,6 +14,8 @@ tags:
   - contractility
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Excitation-Contraction Coupling
 

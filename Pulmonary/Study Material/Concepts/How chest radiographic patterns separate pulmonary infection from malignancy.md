@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Diagnostics, Pathology, Clinical]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How chest radiographic patterns separate pulmonary infection from malignancy
 > [!question] Central question
@@ -21,5 +24,5 @@ Verify quality, classify air-space versus mass/volume-loss/pleural disease, loca
 | Pleural collection/loculation | Complicated infection/empyema |
 
 ## Related
-- [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|P27]]
-- [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]]
+- [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27]]
+- [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]]

@@ -4,7 +4,7 @@ type: conditions-study-review
 system: Renal
 status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Conditions Study Review
@@ -88,7 +88,7 @@ These entries set the vocabulary for kidney failure, the urinary syndromes, and 
 Compare with [[#Azotemia, uremia, and prerenal azotemia|Azotemia, uremia, and prerenal azotemia]] · [[#Chronic kidney disease (CKD)|Chronic kidney disease (CKD)]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes.md|R5]] (RLS p. 41) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 29, 32–37 · transcript pp. 24–26) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 19–20, 27–28 · transcript pp. 3, 5) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 6–16) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 22–24) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (Pre Lecture Lecture Slides pp. 19–22, 30–33) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 12, 16 · transcript pp. 1, 9) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide p. 9) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 9, 25, 28) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 9, 19, 32, 44, 83, 92)
+> [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]] (RLS p. 41) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 29, 32–37 · transcript pp. 24–26) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 19–20, 27–28 · transcript pp. 3, 5) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 6–16) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 22–24) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (Pre Lecture Lecture Slides pp. 19–22, 30–33) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 12, 16 · transcript pp. 1, 9) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide p. 9) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 9, 25, 28) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 9, 19, 32, 44, 83, 92)
 
 ### Azotemia, uremia, and prerenal azotemia
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R27</span><span class="cond-aka">Also known as Azotemia and uremia · Prerenal azotemia</span>
@@ -108,7 +108,7 @@ Compare with [[#Azotemia, uremia, and prerenal azotemia|Azotemia, uremia, and pr
 Compare with [[#Acute kidney injury (AKI)|Acute kidney injury (AKI)]] · [[#Chronic kidney disease (CKD)|Chronic kidney disease (CKD)]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 21–22, 30) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 7–8 · transcript pp. 10–11 · Lecture Slides pp. 5–7, 22) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (Annotated slides p. 39) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] (RLS pp. 24–27) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] (Handout pp. 5–8)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 21–22, 30) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 7–8 · transcript pp. 10–11 · Lecture Slides pp. 5–7, 22) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (Annotated slides p. 39) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] (RLS pp. 24–27) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] (Handout pp. 5–8)
 
 ### Chronic kidney disease (CKD)
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R3, R10, R13, R14, R19, R20, R22, R24, R26, R27, R32, R34</span><span class="cond-aka">Also known as Chronic kidney disease</span>
@@ -139,7 +139,7 @@ Compare with [[#Acute kidney injury (AKI)|Acute kidney injury (AKI)]] · [[#Chro
 Compare with [[#Acute kidney injury (AKI)|Acute kidney injury (AKI)]] · [[#Azotemia, uremia, and prerenal azotemia|Azotemia, uremia, and prerenal azotemia]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md|R3]] (RLS p. 23 · Notes p. 12 · Lecture Slides p. 16) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (RLS pp. 3, 15 · Lecture Slides pp. 2, 10 · transcript pp. 1, 8–9) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 5–10 · transcript pp. 3–6) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 27–30) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 12, 16, 51 · transcript p. 9) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 48–50 · Calcium Notes p. 3 · Magnesium Notes pp. 1–2) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide pp. 9, 21–22) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 2–22) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 9–17, 68–74)
+> [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (RLS p. 23 · Notes p. 12 · Lecture Slides p. 16) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (RLS pp. 3, 15 · Lecture Slides pp. 2, 10 · transcript pp. 1, 8–9) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 5–10 · transcript pp. 3–6) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 27–30) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 12, 16, 51 · transcript p. 9) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 48–50 · Calcium Notes p. 3 · Magnesium Notes pp. 1–2) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide pp. 9, 21–22) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 2–22) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 9–17, 68–74)
 
 ### End-stage kidney disease (ESKD/ESRD)
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R18, R19, R22, R31, R32</span><span class="cond-aka">Also known as End-stage kidney disease</span>
@@ -157,7 +157,7 @@ Compare with [[#Acute kidney injury (AKI)|Acute kidney injury (AKI)]] · [[#Azot
     - In ESRD, **gadolinium exposure risks nephrogenic systemic fibrosis** rather than the iodinated-contrast AKI pattern
 
 > [!quote]- Sources
-> [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md|R3]] (RLS p. 23) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 27–28) · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS p. 44) · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 22–26) · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 16 · cystic transcript p. 6 · Atlas p. 6) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 23–37 · annotated slides pp. 16–17 · transcript pp. 10–11) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (transcript pp. 3, 9, 12–14) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (RLS pp. 28–32)
+> [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (RLS p. 23) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 27–28) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS p. 44) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 22–26) · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 16 · cystic transcript p. 6 · Atlas p. 6) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 23–37 · annotated slides pp. 16–17 · transcript pp. 10–11) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (transcript pp. 3, 9, 12–14) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (RLS pp. 28–32)
 
 ### Renal failure and medical renal disease
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25, R26</span><span class="cond-aka">Also known as Medical renal disease · Renal failure</span>
@@ -173,7 +173,7 @@ Compare with [[#Acute kidney injury (AKI)|Acute kidney injury (AKI)]] · [[#Azot
 - Seven acid–base cases include chronic renal failure with retained fixed acids
 
 > [!quote]- Sources
-> [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (RLS pp. 10, 59, 62 · transcript pp. 4–5, 16–17) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 26–30 · Lecture Slides p. 28 · transcript pp. 9–10) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 48–50 · Calcium Notes p. 3 · Magnesium Notes pp. 1–2) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (Pre Lecture RLS pp. 5–6)
+> [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (RLS pp. 10, 59, 62 · transcript pp. 4–5, 16–17) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 26–30 · Lecture Slides p. 28 · transcript pp. 9–10) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 48–50 · Calcium Notes p. 3 · Magnesium Notes pp. 1–2) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (Pre Lecture RLS pp. 5–6)
 
 ### Nephritic syndrome
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R15, R18, R34</span>
@@ -197,7 +197,7 @@ Compare with [[#Nephrotic syndrome|Nephrotic syndrome]] · [[#Rapidly progressiv
 | *Lecture Slides Photos, R15 · RBC cast on urine microscopy (arrow)* | *Lecture Slides Photos, R15 · Dysmorphic red cells in glomerular hematuria* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 23–24 · transcript pp. 3–4) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 23–24) · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 41–44) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (transcript pp. 3–8 · Lecture Slides pp. 7, 13) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] (Handout pp. 8–17)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 23–24 · transcript pp. 3–4) · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 23–24) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 41–44) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (transcript pp. 3–8 · Lecture Slides pp. 7, 13) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] (Handout pp. 8–17)
 
 ### Nephrotic syndrome
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R15, R18, R19, R24, R27, R34</span>
@@ -224,7 +224,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Rapidly progressiv
 *Lecture Slides Photos, R15 · Fatty cast with oval fat body (OFB)*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 23–25 · transcript pp. 3–4) · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 2–6 · transcript p. 1) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 22–24) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript pp. 6–9 · Lecture Slides p. 16) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 3, 17) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 56, 68, 76) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] (Handout pp. 8–17)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 23–25 · transcript pp. 3–4) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 2–6 · transcript p. 1) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 22–24) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (transcript pp. 6–9 · Lecture Slides p. 16) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 3, 17) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 56, 68, 76) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] (Handout pp. 8–17)
 
 ### Rapidly progressive glomerulonephritis (RPGN)
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R18, R34</span>
@@ -245,7 +245,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Rapidly progressiv
 Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome|Nephrotic syndrome]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 23–24 · transcript pp. 3–4) · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 13–14, 20–25, 41–44 · transcript pp. 2–4, 8–10) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 19–30 · Lecture Slides p. 13) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 16–20) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] (Handout pp. 12–17)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 23–24 · transcript pp. 3–4) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 13–14, 20–25, 41–44 · transcript pp. 2–4, 8–10) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 19–30 · Lecture Slides p. 13) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 16–20) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] (Handout pp. 12–17)
 
 ### Hematuria, hemoglobinuria, and myoglobinuria
 <span class="cond-kind">Lower Urinary Tract, Obstruction, and Trauma</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R15, R18, R21</span>
@@ -267,7 +267,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome
 *Lecture Slides Photos, R15 · Eumorphic red cells in non-glomerular hematuria*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (RLS p. 15) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 25–26, 31–32 · transcript pp. 4–5) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 4, 17–24 · transcript pp. 1, 6) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 3, 14–17)
+> [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (RLS p. 15) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 25–26, 31–32 · transcript pp. 4–5) · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 4, 17–24 · transcript pp. 1, 6) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 3, 14–17)
 
 ### Orthostatic, transient, and tubular proteinuria
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R15</span><span class="cond-aka">Also known as Orthostatic proteinuria · Transient proteinuria and tubular proteinuria</span>
@@ -288,7 +288,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome
 *Lecture Slides Photos, R15 · Proteinuria, normal range, three mechanisms, and quantification*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 12–16 · transcript p. 3)
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 12–16 · transcript p. 3)
 
 ### Renal cortical scarring
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25</span>
@@ -298,7 +298,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome
 - The scarring pathway runs from reflux or obstruction to recurrent pyelonephritis and chronic parenchymal scarring
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 21 · transcript p. 8)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 21 · transcript p. 8)
 
 ### Urinary tract obstruction and hydronephrosis
 <span class="cond-kind">Lower Urinary Tract, Obstruction, and Trauma</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R3, R11, R14, R20, R22, R25, R33</span><span class="cond-aka">Also known as Hydronephrosis</span>
@@ -322,7 +322,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome
 *Lecture Slides Photos, R25 · Bilateral collecting-system dilation labeled hydronephrosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md|R3]] (RLS pp. 36–39 · transcript Part 5) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 31–32 · transcript p. 5) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 35–41) · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 23–24, 31–40 · congenital transcript pp. 2–3, 5–6 · Atlas pp. 10–11) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 34–40 · transcript pp. 11–13) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 34) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 28–33)
+> [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (RLS pp. 36–39 · transcript Part 5) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 31–32 · transcript p. 5) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 35–41) · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 23–24, 31–40 · congenital transcript pp. 2–3, 5–6 · Atlas pp. 10–11) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 34–40 · transcript pp. 11–13) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 34) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 28–33)
 
 ### Diabetes mellitus, obesity, hypertension, and metabolic syndrome
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R1, R13, R14, R15, R19, R24, R26, R27</span><span class="cond-aka">Also known as Hypertension · Metabolic syndrome · Primary diabetes mellitus, obesity, and hypertension · Type 2 diabetes</span>
@@ -341,7 +341,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome
 - The renal course does not replace the full systemic study of these conditions
 
 > [!quote]- Sources
-> [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md|R1]] (S9 pp. 12–14) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 5–10, 32–34) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 27–29) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 17–24) · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 13–15, 22–26) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS p. 13 · transcript p. 4 · PQs pp. 1, 3) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 42–43, 47 · transcript p. 18) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 11, 26–31 · Hypernatremia Guide pp. 18–20)
+> [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1]] (S9 pp. 12–14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 5–10, 32–34) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 27–29) · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 17–24) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 13–15, 22–26) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS p. 13 · transcript p. 4 · PQs pp. 1, 3) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 42–43, 47 · transcript p. 18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 11, 26–31 · Hypernatremia Guide pp. 18–20)
 
 ### Sepsis and critical illness
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26, R35</span><span class="cond-aka">Also known as Critical illness · Sepsis</span>
@@ -359,7 +359,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome
 - A high BUN:creatinine ratio can have sepsis among its causes
 
 > [!quote]- Sources
-> [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 32–37) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 6–16) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (Calcium Notes p. 3) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Lecture Slides pp. 5–7, 22 · transcript pp. 8–11, 26–27) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 42) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (Pre-lecture pp. 1, 5–6 · annotated slides pp. 38–39) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 28–33) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 4–7)
+> [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 32–37) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 6–16) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (Calcium Notes p. 3) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Lecture Slides pp. 5–7, 22 · transcript pp. 8–11, 26–27) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 42) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (Pre-lecture pp. 1, 5–6 · annotated slides pp. 38–39) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 28–33) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 4–7)
 
 ### Rhabdomyolysis
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R26</span>
@@ -373,7 +373,7 @@ Compare with [[#Nephritic syndrome|Nephritic syndrome]] · [[#Nephrotic syndrome
 - It is listed among hypermagnesemia etiologies from tissue breakdown
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 17–24) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 18–19 · transcript pp. 7–8) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 48 · Magnesium Notes p. 1) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Lecture Slides p. 9) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 3, 14–17)
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 17–24) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 18–19 · transcript pp. 7–8) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 48 · Magnesium Notes p. 1) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Lecture Slides p. 9) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 3, 14–17)
 
 
 ## 2. Volume, edema, and water balance
@@ -414,7 +414,7 @@ flowchart LR
 *Lecture Slides Photos, R12 · Brussels airport attack patient with hypovolemic shock*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] (RLS pp. 15–16 · transcript Part 3 p. 4) · [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes.md|R5]] (RLS pp. 40–41 · Lecture Slides pp. 26–27) · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (RLS case 1 pp. 10–12)
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 15–16 · transcript Part 3 p. 4) · [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]] (RLS pp. 40–41 · Lecture Slides pp. 26–27) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (RLS case 1 pp. 10–12)
 
 ### Isosmotic volume depletion and hyperosmotic dehydration
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R2, R6, R8, R10, R13, R23, R24, R27</span><span class="cond-aka">Also known as Hyposmotic volume contraction</span>
@@ -448,7 +448,7 @@ flowchart LR
 *Lecture Slides Photos, R23 · Summary of the three types of volume contraction and their causes*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] (RLS pp. 29–49 · transcript Part 6 pp. 1–7) · [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md|R6]] (RLS pp. 3, 14–17) · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] (RLS pp. 20, 24–29) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (RLS pp. 3–15) · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (RLS pp. 24–29) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 32–37) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 13–16, 48–49 · transcript pp. 5–8 · Pre Lecture Lecture Slides pp. 3–5) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 27–34 · transcript pp. 1, 16 · Quick Nugget pp. 2–5 · Lecture Slides p. 31) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 2–10, 41–46)
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 29–49 · transcript Part 6 pp. 1–7) · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6]] (RLS pp. 3, 14–17) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 20, 24–29) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (RLS pp. 3–15) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (RLS pp. 24–29) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 32–37) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 13–16, 48–49 · transcript pp. 5–8 · Pre Lecture Lecture Slides pp. 3–5) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 27–34 · transcript pp. 1, 16 · Quick Nugget pp. 2–5 · Lecture Slides p. 31) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 2–10, 41–46)
 
 ### Orthostatic hypotension
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R2, R23, R24, R27</span>
@@ -468,7 +468,7 @@ flowchart LR
 *Lecture Slides Photos, R2 · Blood loss and orthostatic hypotension through reduced EABV*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] (RLS p. 16 · Lecture Notes p. 8 · transcript Part 3 pp. 4–5, Part 6 pp. 1–2) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 15–16 · Pre Lecture pp. 5–6) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript p. 15 · Lecture Slides p. 29) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 2–5, 19–21 · transcript pp. 2–5 · Lecture Slides p. 2)
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS p. 16 · Lecture Notes p. 8 · transcript Part 3 pp. 4–5, Part 6 pp. 1–2) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 15–16 · Pre Lecture pp. 5–6) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (transcript p. 15 · Lecture Slides p. 29) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 2–5, 19–21 · transcript pp. 2–5 · Lecture Slides p. 2)
 
 ### Pitting edema and lymphedema
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R24, R27</span><span class="cond-aka">Also known as Lymphedema and rhabdomyolysis · Pitting edema</span>
@@ -484,7 +484,7 @@ flowchart LR
 *Lecture Slides Photos, R24 · Pitting edema of the foot*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 5–26 · transcript pp. 3–23) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS p. 20 · transcript p. 7) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Lecture Slides p. 9)
+> [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 5–26 · transcript pp. 3–23) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS p. 20 · transcript p. 7) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Lecture Slides p. 9)
 
 ### Heart failure, cirrhosis, and cardiorenal syndrome
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R2, R7, R8, R13, R16, R17, R23, R24, R27, R32</span><span class="cond-aka">Also known as Cardiorenal syndrome · Cardiorenal syndrome and diuretic resistance · Heart failure and cardiorenal syndrome; digitalis intoxication · Heart failure and cirrhosis · Pleural effusion as a heart-failure finding</span>
@@ -516,7 +516,7 @@ flowchart LR
 *Lecture Slides Photos, R24 · Three congestive heart failure cases compared*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] (RLS pp. 29–47) · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md|R7]] (RLS pp. 12–23) · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] (RLS pp. 24–29) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 5–26 · transcript pp. 3–23, 10) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 20–25) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 3–6, 11, 17–19) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 5, 40–41 · transcript pp. 16–18 · Pre Lecture Lecture Slides pp. 5, 9) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 20–25, 44–46 · transcript pp. 6–9, 7, 11 · Lecture Slides pp. 13, 16, 28) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 11–18 · Lecture Slides pp. 9, 12 · Hyponatremia Guide pp. 3, 17, 29–30, 37–39) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 27–28 · transcript pp. 12–13)
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 29–47) · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 12–23) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 24–29) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 5–26 · transcript pp. 3–23, 10) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 20–25) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 3–6, 11, 17–19) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 5, 40–41 · transcript pp. 16–18 · Pre Lecture Lecture Slides pp. 5, 9) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 20–25, 44–46 · transcript pp. 6–9, 7, 11 · Lecture Slides pp. 13, 16, 28) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 11–18 · Lecture Slides pp. 9, 12 · Hyponatremia Guide pp. 3, 17, 29–30, 37–39) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 27–28 · transcript pp. 12–13)
 
 ### Diabetes insipidus and primary polydipsia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R2, R8, R10, R13, R15, R17, R23, R24, R27</span>
@@ -542,7 +542,7 @@ Compare with [[#Syndrome of inappropriate antidiuretic hormone secretion (SIADH)
 *Lecture Slides Photos, R8 · ADH pathologies, including psychogenic polydipsia*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] (RLS pp. 29–49) · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] (RLS pp. 9–10, 33–36) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (RLS pp. 30–31 · Lecture Slides p. 23 · transcript pp. 19–20) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 32–37) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 12–16) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 21–23) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (Pre Lecture Lecture Slides pp. 1, 5, 13, 15) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 5, 37–42 · transcript pp. 2, 12–14, 16–17 · Lecture Slides p. 31) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS p. 38 · Hyponatremia Guide pp. 14, 16, 31–34 · Hypernatremia Guide pp. 3, 5, 15–17)
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 29–49) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 9–10, 33–36) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (RLS pp. 30–31 · Lecture Slides p. 23 · transcript pp. 19–20) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 32–37) · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 12–16) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 21–23) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (Pre Lecture Lecture Slides pp. 1, 5, 13, 15) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 5, 37–42 · transcript pp. 2, 12–14, 16–17 · Lecture Slides p. 31) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS p. 38 · Hyponatremia Guide pp. 14, 16, 31–34 · Hypernatremia Guide pp. 3, 5, 15–17)
 
 ### Syndrome of inappropriate antidiuretic hormone secretion (SIADH)
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R17, R23, R24, R27</span><span class="cond-aka">Also known as Small-cell lung cancer · Tuberculosis as a pulmonary SIADH association</span>
@@ -570,7 +570,7 @@ Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and
 *Lecture Slides Photos, R24 · SIADH in the hyponatremia approach*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 21–23) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (Pre Lecture Lecture Slides p. 1) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 5, 37–43 · transcript pp. 2, 13–14 · Lecture Slides pp. 4, 23) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 32–40 · transcript pp. 29–32, 34 · Hyponatremia Guide pp. 14, 40–41)
+> [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 21–23) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (Pre Lecture Lecture Slides p. 1) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 5, 37–43 · transcript pp. 2, 13–14 · Lecture Slides pp. 4, 23) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 32–40 · transcript pp. 29–32, 34 · Hyponatremia Guide pp. 14, 40–41)
 
 ### Reset osmostat
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R27</span>
@@ -581,7 +581,7 @@ Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and
 Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and primary polydipsia]] · [[#Syndrome of inappropriate antidiuretic hormone secretion (SIADH)|Syndrome of inappropriate antidiuretic hormone secretion (SIADH)]] · [[#Cerebral salt wasting|Cerebral salt wasting]] · [[#Beer potomania and tea-and-toast low-solute intake|Beer potomania and tea-and-toast low-solute intake]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS p. 38 · Lecture Slides)
+> [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS p. 38 · Lecture Slides)
 
 ### Hypernatremia and hyponatremia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R2, R13, R17, R23, R24, R27</span>
@@ -608,7 +608,7 @@ Compare with [[#Hypertonic hyponatremia|Hypertonic hyponatremia]] · [[#Pseudohy
 *Lecture Slides Photos, R24 · Urine osmolality of 80 mOsm/kg removes only about 1 L/day, the low-solute limit on water excretion*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] (RLS pp. 29–49) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 32–37) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 10–12, 21–23) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 13–16, 40–41, 46–47 · Pre Lecture Lecture Slides pp. 1, 3–6) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 5, 11–19, 37–52 · transcript pp. 1–17 · Lecture Slides p. 31) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 11–25, 32–40 · Hyponatremia Guide pp. 2–22 · Hypernatremia Guide pp. 2–22)
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 29–49) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 32–37) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 10–12, 21–23) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 13–16, 40–41, 46–47 · Pre Lecture Lecture Slides pp. 1, 3–6) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 5, 11–19, 37–52 · transcript pp. 1–17 · Lecture Slides p. 31) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 11–25, 32–40 · Hyponatremia Guide pp. 2–22 · Hypernatremia Guide pp. 2–22)
 
 ### Hypertonic hyponatremia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R24</span>
@@ -626,7 +626,7 @@ Compare with [[#Hypernatremia and hyponatremia|Hypernatremia and hyponatremia]] 
 *Lecture Slides Photos, R24 · Hypertonic hyponatremia from raised serum glucose*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 12–14 · transcript pp. 4–5 · Lecture Slides pp. 7–8 · PQs p. 3) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 26–31)
+> [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 12–14 · transcript pp. 4–5 · Lecture Slides pp. 7–8 · PQs p. 3) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 26–31)
 
 ### Pseudohyponatremia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R24, R27</span><span class="cond-aka">Also known as Hypergammaglobulinemia / hyperproteinemia · Hyperlipidemia</span>
@@ -646,7 +646,7 @@ Compare with [[#Hypernatremia and hyponatremia|Hypernatremia and hyponatremia]] 
 *Lecture Slides Photos, R24 · Pseudohyponatremia diagram with elevated plasma solids*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 12, 15 · transcript pp. 4–5 · PQs pp. 1, 3) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 35–36 · Hyponatremia Guide pp. 3, 5, 37–39)
+> [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 12, 15 · transcript pp. 4–5 · PQs pp. 1, 3) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 35–36 · Hyponatremia Guide pp. 3, 5, 37–39)
 
 ### Cerebral edema, seizure, and osmotic demyelination
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R23, R24, R27</span><span class="cond-aka">Also known as Cerebral edema · Cerebral edema and seizure · Osmotic demyelination / rapid-correction neurologic injury · Osmotic demyelination syndrome</span>
@@ -659,7 +659,7 @@ Compare with [[#Hypernatremia and hyponatremia|Hypernatremia and hyponatremia]] 
 - Hypocalcemia can also cause twitching, tetany, and seizures, and seizure is a listed uremic feature
 
 > [!quote]- Sources
-> [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (Pre Lecture Lecture Slides p. 1) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 5, 11, 17–18, 44 · transcript pp. 2, 6, 13–14 · Lecture Slides pp. 4, 10–11, 27 · PQs pp. 2, 4) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 11–18 · Hyponatremia Guide pp. 2, 20, 33–34)
+> [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (Pre Lecture Lecture Slides p. 1) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 5, 11, 17–18, 44 · transcript pp. 2, 6, 13–14 · Lecture Slides pp. 4, 10–11, 27 · PQs pp. 2, 4) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 11–18 · Hyponatremia Guide pp. 2, 20, 33–34)
 
 ### Cerebral salt wasting
 <span class="cond-kind">Clinical Syndromes and Kidney Failure</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R24, R27</span>
@@ -672,7 +672,7 @@ Compare with [[#Hypernatremia and hyponatremia|Hypernatremia and hyponatremia]] 
 Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and primary polydipsia]] · [[#Syndrome of inappropriate antidiuretic hormone secretion (SIADH)|Syndrome of inappropriate antidiuretic hormone secretion (SIADH)]] · [[#Reset osmostat|Reset osmostat]] · [[#Beer potomania and tea-and-toast low-solute intake|Beer potomania and tea-and-toast low-solute intake]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (Lecture Slides pp. 8, 24–26) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 2–17, 11, 13, 27–28)
+> [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (Lecture Slides pp. 8, 24–26) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 2–17, 11, 13, 27–28)
 
 ### Beer potomania and tea-and-toast low-solute intake
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R23, R24, R27</span>
@@ -689,7 +689,7 @@ Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and
 *Lecture Slides Photos, R24 · Low-solute causes of hyponatremia, primary polydipsia, tea and toast, and beer potomania*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (Pre Lecture Lecture Slides pp. 1, 5) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 40–44 · transcript p. 13 · PQs pp. 2–3) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 5, 16, 31–34)
+> [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (Pre Lecture Lecture Slides pp. 1, 5) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 40–44 · transcript p. 13 · PQs pp. 2–3) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 5, 16, 31–34)
 
 ### Cholera
 <span class="cond-kind">Infections</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R2, R23, R24</span>
@@ -700,7 +700,7 @@ Compare with [[#Diabetes insipidus and primary polydipsia|Diabetes insipidus and
 - No organism is named, and cholera diagnosis and treatment are not taught
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] (daily output table) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS p. 14 · transcript pp. 6–7) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 27–29, 35–36 · transcript pp. 9–12, 15 · Lecture Slides pp. 17, 21–22)
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (daily output table) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS p. 14 · transcript pp. 6–7) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 27–29, 35–36 · transcript pp. 9–12, 15 · Lecture Slides pp. 17, 21–22)
 
 
 ## 3. Adrenal and hormonal states
@@ -745,7 +745,7 @@ Compare with [[#Hypoaldosteronism and mineralocorticoid deficiency|Hypoaldostero
 *Lecture Slides Photos, R17 · Mineralocorticoid-receptor signaling and ENaC expression*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] (aldosterone section) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 17–19) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript p. 16 · Lecture Slides p. 31) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide pp. 18–20) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS p. 44) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 25, 29 · transcript pp. 9–11, 13) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6–8, 35–37 · Lecture Slides pp. 6, 15 · transcript pp. 7–9, 13–15)
+> [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (aldosterone section) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 17–19) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (transcript p. 16 · Lecture Slides p. 31) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide pp. 18–20) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS p. 44) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 25, 29 · transcript pp. 9–11, 13) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6–8, 35–37 · Lecture Slides pp. 6, 15 · transcript pp. 7–9, 13–15)
 
 ### Hypoaldosteronism and mineralocorticoid deficiency
 <span class="cond-kind">Endocrine and Metabolic Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R24, R27, R30, R32</span><span class="cond-aka">Also known as Hyporeninemic hypoaldosteronism · Mineralocorticoid deficiency</span>
@@ -761,7 +761,7 @@ Compare with [[#Hypoaldosteronism and mineralocorticoid deficiency|Hypoaldostero
 Compare with [[#Primary hyperaldosteronism (Conn syndrome)|Primary hyperaldosteronism (Conn syndrome)]] · [[#Cushing syndrome and congenital adrenal hyperplasia|Cushing syndrome and congenital adrenal hyperplasia]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (Lecture Slides pp. 8, 24–26) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 3, 11) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 40–43 · annotated slides pp. 45–49 · transcript pp. 13–15) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 25, 29) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 19–22)
+> [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (Lecture Slides pp. 8, 24–26) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 3, 11) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 40–43 · annotated slides pp. 45–49 · transcript pp. 13–15) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 25, 29) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 19–22)
 
 ### Glucocorticoid deficiency, adrenal insufficiency, and Addison disease
 <span class="cond-kind">Endocrine and Metabolic Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R8, R20, R24, R26, R27, R32</span><span class="cond-aka">Also known as Addison disease · Addison disease and Wilson disease · Glucocorticoid deficiency · Glucocorticoid deficiency / adrenal insufficiency / Addison disease</span>
@@ -778,7 +778,7 @@ Compare with [[#Primary hyperaldosteronism (Conn syndrome)|Primary hyperaldoster
     - Neither is fully taught in these renal notes
 
 > [!quote]- Sources
-> [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] (aldosterone section) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS p. 17) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (Lecture Slides pp. 8, 23–24 · transcript pp. 12–14) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 48 · Magnesium Notes p. 1) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS p. 38 · Hyponatremia Guide pp. 2–3, 14) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 25, 29) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (Pre Lecture pp. 8–10) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]]
+> [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (aldosterone section) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS p. 17) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (Lecture Slides pp. 8, 23–24 · transcript pp. 12–14) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 48 · Magnesium Notes p. 1) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS p. 38 · Hyponatremia Guide pp. 2–3, 14) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 25, 29) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (Pre Lecture pp. 8–10) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]]
 
 ### Cushing syndrome and congenital adrenal hyperplasia
 <span class="cond-kind">Endocrine and Metabolic Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R27, R32</span><span class="cond-aka">Also known as Cushing syndrome</span>
@@ -792,7 +792,7 @@ Compare with [[#Primary hyperaldosteronism (Conn syndrome)|Primary hyperaldoster
 Compare with [[#Primary hyperaldosteronism (Conn syndrome)|Primary hyperaldosteronism (Conn syndrome)]] · [[#Hypoaldosteronism and mineralocorticoid deficiency|Hypoaldosteronism and mineralocorticoid deficiency]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide p. 2) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (transcript pp. 10–11, 13) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS p. 7) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 7–8 · Lecture Slides pp. 5–6)
+> [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide p. 2) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (transcript pp. 10–11, 13) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS p. 7) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 7–8 · Lecture Slides pp. 5–6)
 
 ### Pheochromocytoma
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R39</span>
@@ -804,7 +804,7 @@ Compare with [[#Primary hyperaldosteronism (Conn syndrome)|Primary hyperaldoster
     - The germline variant decides whether pheochromocytoma occurs, and family testing offers benefit with possible insurance consequences
 
 > [!quote]- Sources
-> [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS pp. 10–16 · annotated slides pp. 9–11, 42 · transcript pp. 3–4, 13–14) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6, 8, 10–11 · Lecture Slides pp. 4, 8 · transcript pp. 5–6)
+> [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS pp. 10–16 · annotated slides pp. 9–11, 42 · transcript pp. 3–4, 13–14) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6, 8, 10–11 · Lecture Slides pp. 4, 8 · transcript pp. 5–6)
 
 ### Hyperthyroidism and hypothyroidism
 <span class="cond-kind">Endocrine and Metabolic Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R24, R26, R27, R39</span><span class="cond-aka">Also known as Hyperthyroidism · Hypothyroidism</span>
@@ -816,7 +816,7 @@ Compare with [[#Primary hyperaldosteronism (Conn syndrome)|Primary hyperaldoster
 - **Hyperthyroidism** appears only in the R39 student word-cloud differential, and no thyroid testing or diagnosis is provided
 
 > [!quote]- Sources
-> [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (Lecture Slides pp. 8, 23–24 · transcript pp. 2, 12–14) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 48 · Magnesium Notes p. 1) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS p. 38 · Hyponatremia Guide pp. 2–3, 14) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8 · Lecture Slides p. 6)
+> [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (Lecture Slides pp. 8, 23–24 · transcript pp. 2, 12–14) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 48 · Magnesium Notes p. 1) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS p. 38 · Hyponatremia Guide pp. 2–3, 14) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8 · Lecture Slides p. 6)
 
 
 ## 4. Potassium disorders
@@ -867,7 +867,7 @@ Compare with [[#Hyperkalemia|Hyperkalemia]] · [[#Pseudohyperkalemia|Pseudohyper
 *Lecture Slides Photos, R9 · Alkalosis causes hypokalemia*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md|R7]] (distal nephron section) · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] · [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md|R9]] (potassium section) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 17–22) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS ATN stages) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 32, 46 · transcript pp. 17–18) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 6, 10, 19, 31 · Hyponatremia Guide pp. 23–26) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 8–9, 23–29 · Pre Lecture p. 1 · Lecture Slides pp. 24–27 · transcript pp. 2–14) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 5–7 · transcript pp. 3–5) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6–7, 22–25 · transcript pp. 10–12)
+> [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (distal nephron section) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (potassium section) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 17–22) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS ATN stages) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 32, 46 · transcript pp. 17–18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 6, 10, 19, 31 · Hyponatremia Guide pp. 23–26) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 8–9, 23–29 · Pre Lecture p. 1 · Lecture Slides pp. 24–27 · transcript pp. 2–14) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 5–7 · transcript pp. 3–5) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6–7, 22–25 · transcript pp. 10–12)
 
 ### Hyperkalemia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R7, R8, R9, R13, R16, R17, R27, R32, R39</span><span class="cond-aka">Also known as Hypokalemia and hyperkalemia</span>
@@ -908,7 +908,7 @@ Compare with [[#Hypokalemia|Hypokalemia]] · [[#Pseudohyperkalemia|Pseudohyperka
 *Lecture Slides Photos, R8 · Factors that change potassium excretion and plasma potassium*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md|R7]] (distal nephron section) · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] · [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md|R9]] (potassium section) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 8–9, 23–29 · Pre Lecture p. 1 · Lecture Slides pp. 7–10, 24–30 · transcript pp. 2–14) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6–7, 22–25 · transcript pp. 10–12)
+> [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (distal nephron section) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (potassium section) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 8–9, 23–29 · Pre Lecture p. 1 · Lecture Slides pp. 7–10, 24–30 · transcript pp. 2–14) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6–7, 22–25 · transcript pp. 10–12)
 
 ### Pseudohyperkalemia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R32</span>
@@ -922,7 +922,7 @@ Compare with [[#Hypokalemia|Hypokalemia]] · [[#Pseudohyperkalemia|Pseudohyperka
 Compare with [[#Hypokalemia|Hypokalemia]] · [[#Hyperkalemia|Hyperkalemia]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 25–26 · transcript pp. 8, 11)
+> [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 25–26 · transcript pp. 8, 11)
 
 ### Hypokalemic and hyperkalemic periodic paralysis
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R32</span><span class="cond-aka">Also known as Vomiting and hypokalemic or hyperkalemic periodic paralysis</span>
@@ -933,7 +933,7 @@ Compare with [[#Hypokalemia|Hypokalemia]] · [[#Hyperkalemia|Hyperkalemia]]
 - **Prolonged vomiting** is the contrast, since it causes **renal** K⁺ loss and not a cellular shift
 
 > [!quote]- Sources
-> [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS p. 25 · transcript pp. 8–10)
+> [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS p. 25 · transcript pp. 8–10)
 
 ### Digoxin cardiotoxicity, cardiac arrhythmia, and torsades de pointes
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26, R32</span><span class="cond-aka">Also known as Cardiac arrhythmia · Digoxin cardiotoxicity · Heart failure and cardiorenal syndrome; digitalis intoxication · Torsades de pointes</span>
@@ -949,7 +949,7 @@ Compare with [[#Hypokalemia|Hypokalemia]] · [[#Hyperkalemia|Hyperkalemia]]
 - **Cardiorenal syndrome** is heart disease causing kidney dysfunction, one of several types, with diuretic resistance and sequential nephron blockade as later comparisons
 
 > [!quote]- Sources
-> [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (RLS pp. 5–26) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 41–42 · transcript p. 18) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Lecture Slides p. 12) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 27–28 · transcript pp. 12–13)
+> [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 5–26) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 41–42 · transcript p. 18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Lecture Slides p. 12) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 27–28 · transcript pp. 12–13)
 
 ### Tumor lysis syndrome
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R26, R32</span><span class="cond-aka">Also known as Tumor lysis syndrome; sickle-cell disease; systemic lupus erythematosus</span>
@@ -960,7 +960,7 @@ Compare with [[#Hypokalemia|Hypokalemia]] · [[#Hyperkalemia|Hyperkalemia]]
 - **Hypermagnesemia** etiologies in the magnesium handout include tumor lysis syndrome, rhabdomyolysis, hypothyroidism, and Addison disease
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 48 · Magnesium Notes p. 1) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS p. 25 · transcript pp. 8–9)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 48 · Magnesium Notes p. 1) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS p. 25 · transcript pp. 8–9)
 
 
 ## 5. Calcium, magnesium, phosphate, and bone-mineral disorders
@@ -1000,7 +1000,7 @@ Compare with [[#Primary hyperparathyroidism and parathyroid adenoma|Primary hype
 *Lecture Slides Photos, R26 · Renal calcium absorption along the nephron*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 13–14 · transcript pp. 8–9, 12 · Calcium Notes pp. 1–2) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide pp. 5, 15–17)
+> [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 13–14 · transcript pp. 8–9, 12 · Calcium Notes pp. 1–2) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide pp. 5, 15–17)
 
 ### Primary hyperparathyroidism and parathyroid adenoma
 <span class="cond-kind">Endocrine and Metabolic Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Parathyroid adenoma · Primary hyperparathyroidism</span>
@@ -1014,7 +1014,7 @@ Compare with [[#Primary hyperparathyroidism and parathyroid adenoma|Primary hype
 Compare with [[#Hypercalcemia|Hypercalcemia]] · [[#Familial hypocalciuric hypercalcemia (FHH)|Familial hypocalciuric hypercalcemia (FHH)]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 19–20 · transcript pp. 8–9, 12 · Calcium Notes pp. 1–2) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 37–40 · Lecture Slides pp. 8, 23–25 · transcript pp. 3, 8–10)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 19–20 · transcript pp. 8–9, 12 · Calcium Notes pp. 1–2) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 37–40 · Lecture Slides pp. 8, 23–25 · transcript pp. 3, 8–10)
 
 ### Familial hypocalciuric hypercalcemia (FHH)
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Familial hypocalciuric hypercalcemia</span>
@@ -1028,7 +1028,7 @@ Compare with [[#Hypercalcemia|Hypercalcemia]] · [[#Familial hypocalciuric hyper
 Compare with [[#Hypercalcemia|Hypercalcemia]] · [[#Primary hyperparathyroidism and parathyroid adenoma|Primary hyperparathyroidism and parathyroid adenoma]] · [[#Autosomal dominant hypocalcemia and familial hypercalciuric hypocalcemia|Autosomal dominant hypocalcemia and familial hypercalciuric hypocalcemia]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 14, 19–20 · transcript pp. 8–9 · Calcium Notes p. 1)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 14, 19–20 · transcript pp. 8–9 · Calcium Notes p. 1)
 
 ### Vitamin D deficiency and vitamin D toxicity
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Vitamin D deficiency · Vitamin D toxicity</span>
@@ -1040,7 +1040,7 @@ Compare with [[#Hypercalcemia|Hypercalcemia]] · [[#Primary hyperparathyroidism 
 - Vitamin D 28 ng/mL appears among the numbers in the Crohn stone case
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (Calcium Notes pp. 1, 3–4 · RLS p. 20) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 43)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (Calcium Notes pp. 1, 3–4 · RLS p. 20) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 43)
 
 ### Milk-alkali syndrome
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R26</span>
@@ -1051,7 +1051,7 @@ Compare with [[#Hypercalcemia|Hypercalcemia]] · [[#Primary hyperparathyroidism 
 - Magnesium-containing antacids also raise Mg²⁺ in the magnesium lecture
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (Calcium Notes p. 1 · RLS p. 48 · transcript p. 18) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 43) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS p. 44)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (Calcium Notes p. 1 · RLS p. 48 · transcript p. 18) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 43) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS p. 44)
 
 ### Hypocalcemia, hypochloremia, and hyperphosphatemia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R12, R13, R14, R17, R26, R27</span><span class="cond-aka">Also known as Hypocalcemia · Hypochloremia, hypocalcemia, hypomagnesemia, and hyperphosphatemia</span>
@@ -1080,7 +1080,7 @@ Compare with [[#Hypercalcemia|Hypercalcemia]] · [[#Primary hyperparathyroidism 
 *Lecture Slides Photos, R26 · Low calcium inactivates the CaSR and raises PTH*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (RLS pp. 19–23 · transcript pp. 7–8) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS p. 30) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 5–6) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 4, 16–18 · transcript pp. 3–4, 9–10 · Calcium Notes pp. 3–4) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide pp. 15–17)
+> [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (RLS pp. 19–23 · transcript pp. 7–8) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS p. 30) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 5–6) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 4, 16–18 · transcript pp. 3–4, 9–10 · Calcium Notes pp. 3–4) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide pp. 15–17)
 
 ### Autosomal dominant hypocalcemia and familial hypercalciuric hypocalcemia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Autosomal dominant hypocalcemia · Familial hypercalciuric hypocalcemia</span>
@@ -1093,7 +1093,7 @@ Compare with [[#Hypercalcemia|Hypercalcemia]] · [[#Primary hyperparathyroidism 
 Compare with [[#Familial hypocalciuric hypercalcemia (FHH)|Familial hypocalciuric hypercalcemia (FHH)]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 31–32 · transcript pp. 15–16)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 31–32 · transcript pp. 15–16)
 
 ### Hypoparathyroidism and hungry-bone syndrome
 <span class="cond-kind">Endocrine and Metabolic Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Hungry-bone syndrome · Hypoparathyroidism</span>
@@ -1103,7 +1103,7 @@ Compare with [[#Familial hypocalciuric hypercalcemia (FHH)|Familial hypocalciuri
     - It is a reason low Mg²⁺ can follow parathyroid surgery
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (Calcium Notes pp. 3–4 · RLS p. 32 · transcript p. 17)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (Calcium Notes pp. 3–4 · RLS p. 32 · transcript p. 17)
 
 ### Pseudohypercalcemia and pseudohypocalcemia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Pseudohypercalcemia · Pseudohypocalcemia</span>
@@ -1118,7 +1118,7 @@ Compare with [[#Familial hypocalciuric hypercalcemia (FHH)|Familial hypocalciuri
 *Lecture Slides Photos, R26 · Acidemia decreases calcium binding to albumin and raises ionized calcium*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 4–6 · transcript pp. 2–4)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 4–6 · transcript pp. 2–4)
 
 ### Hypermagnesemia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26</span>
@@ -1134,7 +1134,7 @@ Compare with [[#Familial hypocalciuric hypercalcemia (FHH)|Familial hypocalciuri
 Compare with [[#Hypomagnesemia|Hypomagnesemia]] · [[#Inherited hypomagnesemias|Inherited hypomagnesemias]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 48–50 · transcript pp. 18–19 · Magnesium Notes pp. 1–2)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 48–50 · transcript pp. 18–19 · Magnesium Notes pp. 1–2)
 
 ### Hypomagnesemia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26</span>
@@ -1158,7 +1158,7 @@ Compare with [[#Hypomagnesemia|Hypomagnesemia]] · [[#Inherited hypomagnesemias|
 Compare with [[#Hypermagnesemia|Hypermagnesemia]] · [[#Inherited hypomagnesemias|Inherited hypomagnesemias]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 5–6) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 21–47 · transcript pp. 12–18 · Magnesium Notes pp. 3–4) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 3 · Case 4)
+> [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 5–6) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 21–47 · transcript pp. 12–18 · Magnesium Notes pp. 3–4) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 3 · Case 4)
 
 ### Inherited hypomagnesemias
 <span class="cond-kind">Tubular and Transport Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Autosomal dominant hypomagnesemia · Familial hypomagnesemia with hypercalciuria and nephrocalcinosis · Hypomagnesemia with secondary hypocalcemia · Isolated recessive renal hypomagnesemia with normocalciuria</span>
@@ -1176,7 +1176,7 @@ Compare with [[#Hypermagnesemia|Hypermagnesemia]] · [[#Inherited hypomagnesemia
 Compare with [[#Hypermagnesemia|Hypermagnesemia]] · [[#Hypomagnesemia|Hypomagnesemia]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 29, 31–34 · transcript pp. 15–16) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 43)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 29, 31–34 · transcript pp. 15–16) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 43)
 
 ### Rickets and osteomalacia
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R20</span>
@@ -1186,7 +1186,7 @@ Compare with [[#Hypermagnesemia|Hypermagnesemia]] · [[#Hypomagnesemia|Hypomagne
     - The supplemental Atlas also names cystinosis and Lowe syndrome as inherited contexts
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS p. 17 · transcript p. 3 · supplemental Atlas p. 13)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS p. 17 · transcript p. 3 · supplemental Atlas p. 13)
 
 ### Osteoporosis and gout
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R15, R17, R22, R26</span><span class="cond-aka">Also known as Gout and osteoporosis · Osteoporosis / postmenopausal bone loss</span>
@@ -1198,7 +1198,7 @@ Compare with [[#Hypermagnesemia|Hypermagnesemia]] · [[#Hypomagnesemia|Hypomagne
 - **Osteoporosis and postmenopausal bone loss** connect to **estrogen and TRPV5** regulation of distal Ca²⁺ recovery, and to post-parathyroidectomy bone
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 29–33) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 11–12) · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 14–15) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (transcript pp. 7, 17 · Calcium Notes p. 3)
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 29–33) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 11–12) · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 14–15) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (transcript pp. 7, 17 · Calcium Notes p. 3)
 
 
 ## 6. Acid–base disorders
@@ -1248,7 +1248,7 @@ Compare with [[#High-anion-gap metabolic acidosis|High-anion-gap metabolic acido
 *Lecture Slides Photos, R12 · Course flowchart for classifying an acid–base disorder*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md|R9]] (anion-gap section) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (cases 1, 5–7 · RLS pp. 5–10 · transcript pp. 2–5) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 4–5 · transcript pp. 2–4) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 36–49 · pre-lecture pp. 7–11) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (Pre Lecture pp. 6–11 · continued Lecture Slides pp. 3–22 · transcript pp. 9–13) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 4) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8 · Lecture Slides p. 6)
+> [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (anion-gap section) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (cases 1, 5–7 · RLS pp. 5–10 · transcript pp. 2–5) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] · [[R15 Urinalysis - Detailed Notes|R15]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 4–5 · transcript pp. 2–4) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 36–49 · pre-lecture pp. 7–11) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (Pre Lecture pp. 6–11 · continued Lecture Slides pp. 3–22 · transcript pp. 9–13) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 4) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8 · Lecture Slides p. 6)
 
 ### High-anion-gap metabolic acidosis
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R30</span>
@@ -1270,7 +1270,7 @@ Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#Normal-anion-gap (
 *Lecture Slides Photos, R12 · Low anion gap from loss of negatively charged albumin*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (RLS pp. 10, 59, 62 · transcript pp. 4–5, 16–17) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 32–35 · annotated slides p. 39) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]]
+> [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (RLS pp. 10, 59, 62 · transcript pp. 4–5, 16–17) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 32–35 · annotated slides p. 39) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
 
 ### Normal-anion-gap (hyperchloremic) metabolic acidosis
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R27, R30</span><span class="cond-aka">Also known as Hyperchloremic non-anion-gap metabolic acidosis · Normal-anion-gap metabolic acidosis</span>
@@ -1284,7 +1284,7 @@ Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#Normal-anion-gap (
 Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap metabolic acidosis|High-anion-gap metabolic acidosis]] · [[#Lactic acidosis|Lactic acidosis]] · [[#Diabetic ketoacidosis (DKA)|Diabetic ketoacidosis (DKA)]] · [[#Alcoholic ketoacidosis|Alcoholic ketoacidosis]] · [[#Toxic alcohol poisoning from methanol and ethylene glycol|Toxic alcohol poisoning from methanol and ethylene glycol]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md|R9]] (anion gap section) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (RLS pp. 33, 47–48 · transcript pp. 11–12) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS p. 10) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 35–43)
+> [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (anion gap section) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (RLS pp. 33, 47–48 · transcript pp. 11–12) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS p. 10) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 35–43)
 
 ### Lactic acidosis
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R30, R35</span>
@@ -1300,7 +1300,7 @@ Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap met
 Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap metabolic acidosis|High-anion-gap metabolic acidosis]] · [[#Normal-anion-gap (hyperchloremic) metabolic acidosis|Normal-anion-gap (hyperchloremic) metabolic acidosis]] · [[#Diabetic ketoacidosis (DKA)|Diabetic ketoacidosis (DKA)]] · [[#Alcoholic ketoacidosis|Alcoholic ketoacidosis]] · [[#Toxic alcohol poisoning from methanol and ethylene glycol|Toxic alcohol poisoning from methanol and ethylene glycol]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (Pre-lecture pp. 1, 5–6 · annotated slides pp. 38–39) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 2–4, 18 · continued slides pp. 6–7) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]]
+> [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] · [[R30 Acid-Base Balance - Detailed Notes|R30]] (Pre-lecture pp. 1, 5–6 · annotated slides pp. 38–39) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 2–4, 18 · continued slides pp. 6–7) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
 
 ### Diabetic ketoacidosis (DKA)
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R9, R12, R13, R15, R26, R32, R35</span><span class="cond-aka">Also known as Diabetic ketoacidosis</span>
@@ -1328,7 +1328,7 @@ Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap met
 *Lecture Slides Photos, R9 · Type 1 diabetes causing ketoacid metabolic acidosis, an anion gap example*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md|R9]] (Mary case) · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (Harry case 3) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (transcript pp. 2–4) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (annotated slides p. 39) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS p. 8 · transcript p. 2) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 2–4 · Lecture Slides pp. 11–14 · continued slides pp. 19–22 · transcript pp. 1–3) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 1)
+> [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (Mary case) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (Harry case 3) · [[R15 Urinalysis - Detailed Notes|R15]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (transcript pp. 2–4) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (annotated slides p. 39) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS p. 8 · transcript p. 2) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 2–4 · Lecture Slides pp. 11–14 · continued slides pp. 19–22 · transcript pp. 1–3) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 1)
 
 ### Alcoholic ketoacidosis
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R35</span>
@@ -1339,7 +1339,7 @@ Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap met
 Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap metabolic acidosis|High-anion-gap metabolic acidosis]] · [[#Normal-anion-gap (hyperchloremic) metabolic acidosis|Normal-anion-gap (hyperchloremic) metabolic acidosis]] · [[#Lactic acidosis|Lactic acidosis]] · [[#Diabetic ketoacidosis (DKA)|Diabetic ketoacidosis (DKA)]] · [[#Toxic alcohol poisoning from methanol and ethylene glycol|Toxic alcohol poisoning from methanol and ethylene glycol]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 13–18)
+> [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 13–18)
 
 ### Toxic alcohol poisoning from methanol and ethylene glycol
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R35</span><span class="cond-aka">Also known as Ethylene glycol poisoning · Methanol poisoning · Toxic alcohol poisoning: methanol and ethylene glycol</span>
@@ -1355,7 +1355,7 @@ Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap met
 Compare with [[#Metabolic acidosis|Metabolic acidosis]] · [[#High-anion-gap metabolic acidosis|High-anion-gap metabolic acidosis]] · [[#Normal-anion-gap (hyperchloremic) metabolic acidosis|Normal-anion-gap (hyperchloremic) metabolic acidosis]] · [[#Lactic acidosis|Lactic acidosis]] · [[#Diabetic ketoacidosis (DKA)|Diabetic ketoacidosis (DKA)]] · [[#Alcoholic ketoacidosis|Alcoholic ketoacidosis]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md|R9]] (RLS pp. 31–33 · Notes pp. 11–12 · transcript Part 6 pp. 2–3) · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (annotated slides p. 39) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 13–18) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]]
+> [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (RLS pp. 31–33 · Notes pp. 11–12 · transcript Part 6 pp. 2–3) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] · [[R30 Acid-Base Balance - Detailed Notes|R30]] (annotated slides p. 39) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 13–18) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]]
 
 ### Metabolic alkalosis
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R7, R9, R12, R13, R16, R17, R26, R39</span>
@@ -1383,7 +1383,7 @@ Compare with [[#Loop-diuretic–associated metabolic alkalosis|Loop-diuretic–a
 *Lecture Slides Photos, R10 · Intercalated-cell H⁺ secretion and HCO₃⁻ reabsorption in alkalosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md|R7]] (distal nephron section) · [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md|R9]] · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (case 2) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (Beth) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 4–5 · transcript pp. 2–4, 8–9) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 44–49 · pre-lecture pp. 4–6) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (worksheet) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6, 26–28 · transcript pp. 4–5, 14)
+> [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (distal nephron section) · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (case 2) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (Beth) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 4–5 · transcript pp. 2–4, 8–9) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 44–49 · pre-lecture pp. 4–6) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (worksheet) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6, 26–28 · transcript pp. 4–5, 14)
 
 ### Loop-diuretic–associated metabolic alkalosis
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R35</span>
@@ -1396,7 +1396,7 @@ Compare with [[#Loop-diuretic–associated metabolic alkalosis|Loop-diuretic–a
 Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Post-hypercapnic metabolic alkalosis|Post-hypercapnic metabolic alkalosis]] · [[#Pyloric obstruction|Pyloric obstruction]] · [[#Hyperemesis gravidarum|Hyperemesis gravidarum]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 5–7)
+> [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 5–7)
 
 ### Post-hypercapnic metabolic alkalosis
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R35</span>
@@ -1409,7 +1409,7 @@ Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Post-hypercapnic
 Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–associated metabolic alkalosis|Loop-diuretic–associated metabolic alkalosis]] · [[#Pyloric obstruction|Pyloric obstruction]] · [[#Hyperemesis gravidarum|Hyperemesis gravidarum]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 8–12)
+> [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 8–12)
 
 ### Respiratory acidosis and respiratory alkalosis
 <span class="cond-kind">Electrolyte, Water, and Acid–Base Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R10, R12, R26, R30</span><span class="cond-aka">Also known as Respiratory acidosis · Respiratory acidosis and alkalosis · Respiratory alkalosis</span>
@@ -1435,7 +1435,7 @@ Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–
 *Lecture Slides Photos, R12 · Timing of buffer, lung, and kidney defenses*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (cases 3–4, 7 · RLS pp. 5–9 · transcript pp. 2–4) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 4–5 · transcript pp. 2–4) · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 28–30 · pre-lecture pp. 4–6) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (worksheet · Extra Case 8)
+> [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (cases 3–4, 7 · RLS pp. 5–9 · transcript pp. 2–4) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 4–5 · transcript pp. 2–4) · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 28–30 · pre-lecture pp. 4–6) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (worksheet · Extra Case 8)
 
 ### Chronic obstructive pulmonary disease and emphysema
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R12</span>
@@ -1447,7 +1447,7 @@ Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–
 - The course does not teach COPD staging or emphysema pathology
 
 > [!quote]- Sources
-> [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (cases 3–4 · RLS pp. 36–46) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 8–12 · continued slides pp. 26–27)
+> [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (cases 3–4 · RLS pp. 36–46) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 8–12 · continued slides pp. 26–27)
 
 ### Pulmonary embolism
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R35</span>
@@ -1457,7 +1457,7 @@ Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–
     - The answer calls the 4 mEq/L HCO₃⁻ fall "chronic" by the compensation rule, but the case does not establish duration, so the printed gas is not perfectly self-consistent
 
 > [!quote]- Sources
-> [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (continued slides p. 25)
+> [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (continued slides p. 25)
 
 ### Diarrhea
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R30, R32, R35</span>
@@ -1473,7 +1473,7 @@ Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–
 - Stool output reaches about 12 L/day in cholera, and diarrhea and kidney disease are the common outpatient non-gap acidosis settings
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] (RLS pp. 30–35, 38–43 · Lecture Slides pp. 22–24, 28–30 · transcript Part 6 pp. 1–5) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (item 10) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS p. 36) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]]
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 30–35, 38–43 · Lecture Slides pp. 22–24, 28–30 · transcript Part 6 pp. 1–5) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (item 10) · [[R15 Urinalysis - Detailed Notes|R15]] · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS p. 36) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]]
 
 ### Hyperemesis gravidarum
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R35</span>
@@ -1486,7 +1486,7 @@ Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–
 Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–associated metabolic alkalosis|Loop-diuretic–associated metabolic alkalosis]] · [[#Post-hypercapnic metabolic alkalosis|Post-hypercapnic metabolic alkalosis]] · [[#Pyloric obstruction|Pyloric obstruction]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (continued slides pp. 23–24)
+> [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (continued slides pp. 23–24)
 
 ### Pyloric obstruction
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R12</span>
@@ -1499,7 +1499,7 @@ Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–
 Compare with [[#Metabolic alkalosis|Metabolic alkalosis]] · [[#Loop-diuretic–associated metabolic alkalosis|Loop-diuretic–associated metabolic alkalosis]] · [[#Post-hypercapnic metabolic alkalosis|Post-hypercapnic metabolic alkalosis]] · [[#Hyperemesis gravidarum|Hyperemesis gravidarum]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (case 2 · RLS pp. 19–28)
+> [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (case 2 · RLS pp. 19–28)
 
 
 ## 7. Tubular transport disorders and renal tubular acidosis
@@ -1542,7 +1542,7 @@ Compare with [[#Type 2 proximal renal tubular acidosis|Type 2 proximal renal tub
 *Lecture Slides Photos, R30 · Course categories of renal tubular acidosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 39–43 · pre-lecture pp. 8–10 · annotated slides pp. 44–49) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 10–15)
+> [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 39–43 · pre-lecture pp. 8–10 · annotated slides pp. 44–49) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 10–15)
 
 ### Type 2 proximal renal tubular acidosis
 <span class="cond-kind">Tubular and Transport Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R30, R35</span>
@@ -1565,7 +1565,7 @@ Compare with [[#Type 1 distal renal tubular acidosis|Type 1 distal renal tubular
 *Lecture Slides Photos, R30 · Proximal RTA bicarbonate defect*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 37–38, 43 · pre-lecture p. 10 · annotated slides pp. 43, 48–49) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (continued slides pp. 16–18)
+> [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 37–38, 43 · pre-lecture p. 10 · annotated slides pp. 43, 48–49) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (continued slides pp. 16–18)
 
 ### Type 4 renal tubular acidosis
 <span class="cond-kind">Tubular and Transport Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R30, R32, R35</span>
@@ -1590,7 +1590,7 @@ Compare with [[#Type 1 distal renal tubular acidosis|Type 1 distal renal tubular
 *Lecture Slides Photos, R30 · Proximal ammonium generation from glutamine*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30]] (RLS pp. 18–22, 41–43 · pre-lecture pp. 10–11 · annotated slides pp. 23–27, 46–49 · transcript pp. 5–7) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 19–22)
+> [[R30 Acid-Base Balance - Detailed Notes|R30]] (RLS pp. 18–22, 41–43 · pre-lecture pp. 10–11 · annotated slides pp. 23–27, 46–49 · transcript pp. 5–7) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 19–22)
 
 ### Fanconi syndrome
 <span class="cond-kind">Tubular and Transport Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R12, R15, R20</span>
@@ -1609,7 +1609,7 @@ Compare with [[#Type 1 distal renal tubular acidosis|Type 1 distal renal tubular
 | *Lecture Slides Photos, R12 · Fanconi syndrome, an inherited or acquired proximal tubule defect* | *Lecture Slides Photos, R12 · Child with aminoaciduria and renal glycosuria, case 6* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12]] (case 6 · transcript p. 18) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS p. 17 · transcript p. 3 · Atlas p. 13) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 16–18) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 12)
+> [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12]] (case 6 · transcript p. 18) · [[R15 Urinalysis - Detailed Notes|R15]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS p. 17 · transcript p. 3 · Atlas p. 13) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 16–18) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 12)
 
 ### Bartter syndrome, including type V
 <span class="cond-kind">Tubular and Transport Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R3, R7, R10, R17, R26, R32, R39</span><span class="cond-aka">Also known as Bartter, Gitelman, Liddle, and Gordon syndromes</span>
@@ -1632,7 +1632,7 @@ Compare with [[#Gitelman syndrome|Gitelman syndrome]] · [[#Liddle and Gordon sy
 *Lecture Slides Photos, R7 · Why Bartter, Gitelman, Liddle syndromes and loop or thiazide diuretics cause hypokalemic alkalosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md|R3]] (FENa discussion) · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md|R7]] (TAL/DCT sections · Professor Notes p. 2) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 14, 32 · transcript pp. 9, 16) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (transcript pp. 4–5 · Lecture Slides pp. 15–16) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8 · Lecture Slides p. 6 · transcript pp. 8–9)
+> [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (FENa discussion) · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (TAL/DCT sections · Professor Notes p. 2) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 14, 32 · transcript pp. 9, 16) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (transcript pp. 4–5 · Lecture Slides pp. 15–16) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8 · Lecture Slides p. 6 · transcript pp. 8–9)
 
 ### Gitelman syndrome
 <span class="cond-kind">Tubular and Transport Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R3, R7, R10, R17, R26, R32, R39</span><span class="cond-aka">Also known as Bartter, Gitelman, Liddle, and Gordon syndromes</span>
@@ -1648,7 +1648,7 @@ Compare with [[#Gitelman syndrome|Gitelman syndrome]] · [[#Liddle and Gordon sy
 Compare with [[#Bartter syndrome, including type V|Bartter syndrome, including type V]] · [[#Liddle and Gordon syndromes|Liddle and Gordon syndromes]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md|R3]] · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md|R7]] (Convoluted distal tubule section) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 29, 33–38, 35 · transcript pp. 16–17) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (transcript pp. 4–5 · Lecture Slides pp. 15–16) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8 · Lecture Slides p. 6 · transcript pp. 8–9)
+> [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (Convoluted distal tubule section) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 29, 33–38, 35 · transcript pp. 16–17) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (transcript pp. 4–5 · Lecture Slides pp. 15–16) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8 · Lecture Slides p. 6 · transcript pp. 8–9)
 
 ### Liddle and Gordon syndromes
 <span class="cond-kind">Tubular and Transport Disorders</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R3, R7, R10, R17, R32, R39</span><span class="cond-aka">Also known as Bartter, Gitelman, Liddle, and Gordon syndromes</span>
@@ -1668,7 +1668,7 @@ Compare with [[#Bartter syndrome, including type V|Bartter syndrome, including t
 *Lecture Slides Photos, R7 · Principal-cell K⁺ secretion and intercalated-cell H⁺ secretion*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md|R3]] (FENa discussion) · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md|R7]] (TAL/DCT sections · Professor Notes p. 2) · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 29, 33–38) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8 · Lecture Slides p. 6 · transcript pp. 8–9)
+> [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (FENa discussion) · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (TAL/DCT sections · Professor Notes p. 2) · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 29, 33–38) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8 · Lecture Slides p. 6 · transcript pp. 8–9)
 
 ### Cystinosis and Lowe syndrome
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R20</span>
@@ -1677,7 +1677,7 @@ Compare with [[#Bartter syndrome, including type V|Bartter syndrome, including t
     - Cystinosis and Lowe syndrome are not taught as genetic or systemic phenotypes, or with disease-specific treatment
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS p. 17 · transcript p. 3 · supplemental Atlas p. 13)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS p. 17 · transcript p. 3 · supplemental Atlas p. 13)
 
 ### Dent disease and familial renal glycosuria
 <span class="cond-kind">Tubular and Transport Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R15</span>
@@ -1689,7 +1689,7 @@ Compare with [[#Bartter syndrome, including type V|Bartter syndrome, including t
 - The lecture does not develop genetics or workup
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 14–16, 36–38)
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 14–16, 36–38)
 
 
 ## 8. Nephritic and immune glomerular disease
@@ -1736,7 +1736,7 @@ Compare with [[#IgA vasculitis (Henoch–Schönlein purpura)|IgA vasculitis (Hen
 *Lecture Slides Photos, R18 · IgA nephropathy, segmental endocapillary proliferation*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 27–29 · transcript p. 5) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 17–18, 40–41 · Lecture Slides pp. 20, 43–44) · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 51–55 · transcript pp. 11–12 · Atlas p. 17) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 16, 31–35 · annotated slides pp. 9, 19–21) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 32–42 · transcript p. 7 · Lecture Slides pp. 21–27)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 27–29 · transcript p. 5) · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 17–18, 40–41 · Lecture Slides pp. 20, 43–44) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 51–55 · transcript pp. 11–12 · Atlas p. 17) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 16, 31–35 · annotated slides pp. 9, 19–21) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 32–42 · transcript p. 7 · Lecture Slides pp. 21–27)
 
 ### IgA vasculitis (Henoch–Schönlein purpura)
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R15, R18, R21, R34</span>
@@ -1754,7 +1754,7 @@ Compare with [[#IgA nephropathy (Berger disease)|IgA nephropathy (Berger disease
 *Lecture Slides Photos, R21 · IgA vasculitis (Henoch-Schönlein purpura) with purpura, IgA staining, and skin histology*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 53–55) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 38–43) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS p. 41 · transcript p. 7) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 53–55) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 38–43) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS p. 41 · transcript p. 7) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### Postinfectious glomerulonephritis (PIGN)
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R10, R15, R18, R34</span>
@@ -1789,7 +1789,7 @@ Compare with [[#IgA nephropathy (Berger disease)|IgA nephropathy (Berger disease
 *Lecture Slides Photos, R18 · Endocapillary proliferation with neutrophils in capillary loops in infection-associated GN*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 17–18, 40–41 · Lecture Slides pp. 20, 43–44 · transcript p. 7) · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 45–50 · transcript pp. 9–10 · Atlas pp. 12–13) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 44–54 · transcript pp. 7–9 · Lecture Slides pp. 28–35) · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]] (Guide p. 1)
+> [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 17–18, 40–41 · Lecture Slides pp. 20, 43–44 · transcript p. 7) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 45–50 · transcript pp. 9–10 · Atlas pp. 12–13) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 44–54 · transcript pp. 7–9 · Lecture Slides pp. 28–35) · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]] (Guide p. 1)
 
 ### Anti-GBM disease and Goodpasture syndrome
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R15, R18, R34</span>
@@ -1820,7 +1820,7 @@ Compare with [[#ANCA-associated necrotizing glomerulonephritis|ANCA-associated n
 *Lecture Slides Photos, R18 · Anti-GBM disease with cellular crescent and linear IgG*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 62–65 · transcript pp. 13–15 · Atlas p. 16) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 19–30 · transcript pp. 4–6 · Lecture Slides pp. 13–20) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 19–20) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]] (Case 2)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] · [[R15 Urinalysis - Detailed Notes|R15]] · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 62–65 · transcript pp. 13–15 · Atlas p. 16) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 19–30 · transcript pp. 4–6 · Lecture Slides pp. 13–20) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 19–20) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]] (Case 2)
 
 ### ANCA-associated necrotizing glomerulonephritis
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R18, R21, R34</span>
@@ -1843,7 +1843,7 @@ Compare with [[#Anti-GBM disease and Goodpasture syndrome|Anti-GBM disease and G
 | *Lecture Slides Photos, R18 · Crescentic glomerulonephritis histology* | *Lecture Slides Photos, R18 · Cellular crescent (extracapillary proliferation)* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 66–71 · transcript pp. 14–15) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 9–17 · transcript pp. 3–4 · Lecture Slides pp. 7–12)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 66–71 · transcript pp. 14–15) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 9–17 · transcript pp. 3–4 · Lecture Slides pp. 7–12)
 
 ### Lupus nephritis
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R15, R18, R19, R34</span>
@@ -1887,7 +1887,7 @@ Compare with [[#Anti-GBM disease and Goodpasture syndrome|Anti-GBM disease and G
 *Lecture Slides Photos, R18 · Lupus nephritis, immune deposits on EM*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 79–87 · transcript pp. 16–17 · Lecture Slides p. 52 · Atlas pp. 4–5) · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS p. 53 · transcript pp. 5, 9) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]]
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 79–87 · transcript pp. 16–17 · Lecture Slides p. 52 · Atlas pp. 4–5) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS p. 53 · transcript pp. 5, 9) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]]
 
 ### C3 glomerulopathy, C3GN, and dense deposit disease
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R18</span>
@@ -1914,7 +1914,7 @@ Compare with [[#Postinfectious glomerulonephritis (PIGN)|Postinfectious glomerul
 *Lecture Slides Photos, R18 · Dense deposit disease with C3 deposition*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 48–50, 56–61 · transcript pp. 9–10, 12–13) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 48–50, 56–61 · transcript pp. 9–10, 12–13) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### Membranoproliferative glomerulonephritis (MPGN) pattern
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R15, R18, R21</span>
@@ -1939,7 +1939,7 @@ Compare with [[#Postinfectious glomerulonephritis (PIGN)|Postinfectious glomerul
 | *Lecture Slides Photos, R18 · Membranoproliferative pattern of glomerular injury on PAS* | *Lecture Slides Photos, R18 · Membranoproliferative pattern on EM with a silver-stain inset* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 20–25, 56–61 · Lecture Slides p. 6 · transcript pp. 2–4, 8–10) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 5–15 · Lecture Slides pp. 3–9) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 20–25, 56–61 · Lecture Slides p. 6 · transcript pp. 2–4, 8–10) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 5–15 · Lecture Slides pp. 3–9) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### Alport syndrome and thin basement membrane lesion
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R18, R19</span>
@@ -1960,7 +1960,7 @@ Compare with [[#Postinfectious glomerulonephritis (PIGN)|Postinfectious glomerul
 | *Lecture Slides Photos, R18 · Alport syndrome GBM on EM* | *Lecture Slides Photos, R18 · Thin basement membrane lesion on EM with measured GBM thickness* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 72–78 · transcript pp. 15–16) · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]]
+> [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 72–78 · transcript pp. 15–16) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]]
 
 
 ## 9. Nephrotic and proteinuric glomerular disease
@@ -2004,7 +2004,7 @@ Compare with [[#Focal segmental glomerulosclerosis (FSGS)|Focal segmental glomer
 | *Lecture Slides Photos, R18 · Minimal change disease with a nearly normal glomerulus* | *Lecture Slides Photos, R18 · Podocyte injury (podocytopathy) on EM* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (Not Required · transcript p. 2) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 2–12 · Lecture Slides pp. 4–6 · transcript pp. 1–2) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (transcript p. 11 · Lecture Slides pp. 48–52) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Cases 9–11) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 27–30) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (Not Required · transcript p. 2) · [[R15 Urinalysis - Detailed Notes|R15]] · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 2–12 · Lecture Slides pp. 4–6 · transcript pp. 1–2) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (transcript p. 11 · Lecture Slides pp. 48–52) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Cases 9–11) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 27–30) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### Focal segmental glomerulosclerosis (FSGS)
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R19, R31, R34</span><span class="cond-aka">Also known as Focal segmental glomerulosclerosis</span>
@@ -2031,7 +2031,7 @@ Compare with [[#Minimal change disease (MCD)|Minimal change disease (MCD)]] · [
 *Lecture Slides Photos, R18 · Primary FSGS with segmental sclerosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 2–6, 13–15 · Lecture Slides p. 9 · transcript pp. 1–3) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 16 · annotated slides p. 9) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 76–81 · transcript p. 11 · Lecture Slides pp. 48–52) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 7) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (Case 5)
+> [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 2–6, 13–15 · Lecture Slides p. 9 · transcript pp. 1–3) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 16 · annotated slides p. 9) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 76–81 · transcript p. 11 · Lecture Slides pp. 48–52) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 7) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (Case 5)
 
 ### Membranous nephropathy
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R10, R19, R20, R34</span>
@@ -2072,7 +2072,7 @@ Compare with [[#Minimal change disease (MCD)|Minimal change disease (MCD)]] · [
 *Lecture Slides Photos, R19 · Membranous nephropathy stages 3 and 4 on EM*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (transcript p. 2) · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 16–21 · Lecture Slides pp. 10–14 · transcript pp. 3–5) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 56–66 · transcript pp. 9–10) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (Case 5 · p. 35 chart) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] (Handout p. 15)
+> [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (transcript p. 2) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 16–21 · Lecture Slides pp. 10–14 · transcript pp. 3–5) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 56–66 · transcript pp. 9–10) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (Case 5 · p. 35 chart) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] (Handout p. 15)
 
 ### Collapsing glomerulopathy
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R19</span>
@@ -2089,7 +2089,7 @@ Compare with [[#Minimal change disease (MCD)|Minimal change disease (MCD)]] · [
 | *Lecture Slides Photos, R18 · Collapsing glomerulopathy* | *Lecture Slides Photos, R19 · Collapsing glomerulopathy as a variant of primary FSGS* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS p. 15 · Lecture Slides p. 9 · transcript p. 3)
+> [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS p. 15 · Lecture Slides p. 9 · transcript p. 3)
 
 ### HIV-associated nephropathy and COVID-19-associated collapsing lesion
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R19</span>
@@ -2098,7 +2098,7 @@ Compare with [[#Minimal change disease (MCD)|Minimal change disease (MCD)]] · [
     - They are etiologic contexts and not a conclusion that every collapsing biopsy has either infection
 
 > [!quote]- Sources
-> [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS p. 15 · transcript p. 3)
+> [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS p. 15 · transcript p. 3)
 
 ### Diabetic nephropathy (diabetic kidney disease)
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R4, R8, R13, R19, R31, R34</span><span class="cond-aka">Also known as Diabetic kidney disease · Diabetic nephropathy</span>
@@ -2129,7 +2129,7 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
 *Lecture Slides Photos, R19 · Diabetic nephropathy with thickened glomerular basement membrane on EM*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes.md|R4]] · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (Harry · item 2) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 26–28 · Pre Lecture p. 6 · Lecture Slides pp. 29–31) · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 22–26 · Lecture Slides pp. 15–16 · transcript pp. 5–6) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 6–16, 24) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 68–74 · transcript pp. 10–11 · Lecture Slides pp. 44–47) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]]
+> [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4]] · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (Harry · item 2) · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 26–28 · Pre Lecture p. 6 · Lecture Slides pp. 29–31) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 22–26 · Lecture Slides pp. 15–16 · transcript pp. 5–6) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 6–16, 24) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 68–74 · transcript pp. 10–11 · Lecture Slides pp. 44–47) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]]
 
 ### Renal amyloidosis (AL, AA, and ATTR)
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R19, R34</span><span class="cond-aka">Also known as Renal amyloidosis, AL, AA, and ATTR</span>
@@ -2155,7 +2155,7 @@ Compare with [[#Fibrillary glomerulonephritis|Fibrillary glomerulonephritis]] ·
 *Lecture Slides Photos, R19 · Amyloid in a glomerulus on Jones silver stain*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 27–35 · Lecture Slides pp. 17–24 · transcript pp. 6–7) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 98–105 · transcript pp. 14–16)
+> [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 27–35 · Lecture Slides pp. 17–24 · transcript pp. 6–7) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 98–105 · transcript pp. 14–16)
 
 ### Fibrillary glomerulonephritis
 <span class="cond-kind">Glomerular Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R19</span>
@@ -2176,7 +2176,7 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
 *Lecture Slides Photos, R19 · Fibrillary glomerulopathy, kappa and lambda immunofluorescence*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 36–40 · Lecture Slides pp. 25–27 · transcript p. 8)
+> [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 36–40 · Lecture Slides pp. 25–27 · transcript p. 8)
 
 ### Fabry disease
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R19</span>
@@ -2185,7 +2185,7 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
     - The lecture does not teach Fabry's systemic phenotype or diagnostic criteria
 
 > [!quote]- Sources
-> [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 13–15)
+> [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 13–15)
 
 
 ## 10. Tubulointerstitial and drug-related injury
@@ -2236,7 +2236,7 @@ Compare with [[#Acute and chronic interstitial nephritis (AIN/TIN)|Acute and chr
 *Lecture Slides Photos, R20 · Postulated sequence in acute tubular injury*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (items 5–6, Kathy · RLS pp. 22–23) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 26–28) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 4–16, 50 · Lecture Slides pp. 3–9, 27 · transcript pp. 1–3, 8) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS p. 23 · transcript pp. 5, 13–14) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 2) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]] (Case 4)
+> [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (items 5–6, Kathy · RLS pp. 22–23) · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 26–28) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 4–16, 50 · Lecture Slides pp. 3–9, 27 · transcript pp. 1–3, 8) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS p. 23 · transcript pp. 5, 13–14) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 2) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]] (Case 4)
 
 ### Acute and chronic interstitial nephritis (AIN/TIN)
 <span class="cond-kind">Tubulointerstitial and Drug-Related Injury</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R15, R17, R20, R34</span><span class="cond-aka">Also known as Acute interstitial nephritis and chronic tubulointerstitial nephritis (AIN/TIN)</span>
@@ -2273,7 +2273,7 @@ Compare with [[#Acute tubular injury and acute tubular necrosis (ATI/ATN)|Acute 
 *Lecture Slides Photos, R20 · Drug, infectious, and inflammatory causes of tubulointerstitial nephritis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 18–27 · Lecture Slides pp. 12–15 · transcript pp. 3–4) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 23, 92–96 · transcript pp. 5, 13–14) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 11) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 21–23)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] · [[R15 Urinalysis - Detailed Notes|R15]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 18–27 · Lecture Slides pp. 12–15 · transcript pp. 3–4) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 23, 92–96 · transcript pp. 5, 13–14) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 11) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 21–23)
 
 ### NSAID-associated kidney injury and analgesic nephropathy
 <span class="cond-kind">Tubulointerstitial and Drug-Related Injury</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R5, R19, R20</span><span class="cond-aka">Also known as Analgesic nephropathy · NSAID-associated kidney injury</span>
@@ -2286,7 +2286,7 @@ Compare with [[#Acute tubular injury and acute tubular necrosis (ATI/ATN)|Acute 
 - R39 lists "NSAID-induced hypertension/analgesic nephropathy" only among student differentials
 
 > [!quote]- Sources
-> [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes.md|R5]] (RLS pp. 18, 24–26 · Notes pp. 9–10 · transcript Part 3 pp. 1–6 · Lecture Slides pp. 13, 17–19) · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 23–27 · supplemental Atlas p. 13) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8)
+> [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]] (RLS pp. 18, 24–26 · Notes pp. 9–10 · transcript Part 3 pp. 1–6 · Lecture Slides pp. 13, 17–19) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 23–27 · supplemental Atlas p. 13) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8)
 
 ### Light-chain proximal tubulopathy and light-chain cast nephropathy
 <span class="cond-kind">Tubulointerstitial and Drug-Related Injury</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R20, R34</span>
@@ -2307,7 +2307,7 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
 | *Lecture Slides Photos, R20 · Light chain casts with acute tubular injury and inflammation* | *Lecture Slides Photos, R20 · Casts positive for kappa light chain by immunofluorescence* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 17, 50–53 · Lecture Slides pp. 27–29 · transcript pp. 3, 8–9 · Atlas p. 16) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (transcript pp. 14–16 · Lecture Slides pp. 62, 66–67)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 17, 50–53 · Lecture Slides pp. 27–29 · transcript pp. 3, 8–9 · Atlas p. 16) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (transcript pp. 14–16 · Lecture Slides pp. 62, 66–67)
 
 ### Granulomatous interstitial nephritis, sarcoidosis, and TINU syndrome
 <span class="cond-kind">Tubulointerstitial and Drug-Related Injury</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R20, R26, R27</span><span class="cond-aka">Also known as Granulomatous tubulointerstitial nephritis · Sarcoidosis · Tubulointerstitial nephritis and uveitis (TINU) syndrome</span>
@@ -2320,7 +2320,7 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
 - **TINU** (tubulointerstitial nephritis with uveitis) is named only in the supplemental Atlas as a systemic TIN example, and criteria are not taught
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 42–45 · transcript p. 7 · supplemental Atlas pp. 7, 15) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (Calcium Notes pp. 1–2) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Lecture Slides p. 27) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 43)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 42–45 · transcript p. 7 · supplemental Atlas pp. 7, 15) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (Calcium Notes pp. 1–2) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Lecture Slides p. 27) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 43)
 
 ### Sjögren syndrome
 <span class="cond-kind">Tubulointerstitial and Drug-Related Injury</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R20</span>
@@ -2329,7 +2329,7 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
     - No Sjögren-specific renal mechanism or workup is taught in the professor material
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (supplemental Atlas p. 7)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (supplemental Atlas p. 7)
 
 ### Stevens–Johnson syndrome and epidermal necrolysis
 <span class="cond-kind">Tubulointerstitial and Drug-Related Injury</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R16</span>
@@ -2339,7 +2339,7 @@ Compare with [[#Renal amyloidosis (AL, AA, and ATTR)|Renal amyloidosis (AL, AA, 
     - Diagnostic criteria are not taught
 
 > [!quote]- Sources
-> [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (transcript p. 3 · RLS p. 8)
+> [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (transcript p. 3 · RLS p. 8)
 
 
 ## 11. Kidney and urinary tract infection
@@ -2376,7 +2376,7 @@ Compare with [[#Xanthogranulomatous and emphysematous pyelonephritis|Xanthogranu
 *Lecture Slides Photos, R20 · Pyelonephritis secondary to reflux or obstruction*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 28–41 · Lecture Slides pp. 16–20 · transcript pp. 5–7 · Atlas pp. 8–10)
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 28–41 · Lecture Slides pp. 16–20 · transcript pp. 5–7 · Atlas pp. 8–10)
 
 ### Xanthogranulomatous and emphysematous pyelonephritis
 <span class="cond-kind">Infections</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R20, R29, R33</span><span class="cond-aka">Also known as Xanthogranulomatous pyelonephritis</span>
@@ -2394,7 +2394,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 | *Lecture Slides Photos, R20 · Xanthogranulomatous pyelonephritis* | *Lecture Slides Photos, R20 · Emphysematous pyelonephritis* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 46–49 · Lecture Slides pp. 25–26 · transcript pp. 7–8 · Atlas p. 11) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 42) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]]
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 46–49 · Lecture Slides pp. 25–26 · transcript pp. 7–8 · Atlas p. 11) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 42) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]]
 
 ### Papillary necrosis, pyonephrosis, and renal abscess
 <span class="cond-kind">Infections</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R15, R20</span>
@@ -2413,7 +2413,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 *Lecture Slides Photos, R20 · Renal abscess*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 23–27, 35–41 · transcript p. 4 · Lecture Slides pp. 12–15) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 10)
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 23–27, 35–41 · transcript p. 4 · Lecture Slides pp. 12–15) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 10)
 
 ### Urinary tract infection, urethritis, and cystitis
 <span class="cond-kind">Infections</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R11, R15, R20, R25</span><span class="cond-aka">Also known as Urinary tract infection</span>
@@ -2435,7 +2435,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 - An infected obstructed system, urosepsis, and recurrent UTI from retained infected stone fragments appear in the stones lecture
 
 > [!quote]- Sources
-> [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md|R11]] · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 34–35) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 28–35 · transcript p. 5 · Atlas p. 8) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 21, 35–38 · transcript pp. 6, 8, 11–12) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 28, 32, 47–48 · transcript pp. 5–6, 12–13) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R11 Micturition (Self-Study) - Detailed Notes|R11]] · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 34–35) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 28–35 · transcript p. 5 · Atlas p. 8) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 21, 35–38 · transcript pp. 6, 8, 11–12) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 28, 32, 47–48 · transcript pp. 5–6, 12–13) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### BK-virus nephropathy and renal tuberculosis
 <span class="cond-kind">Infections</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R20, R24, R26, R27, R29</span><span class="cond-aka">Also known as Renal tuberculosis · Tuberculosis · Tuberculosis as a pulmonary SIADH association</span>
@@ -2460,7 +2460,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 | *Lecture Slides Photos, R20 · Renal tuberculosis, gross specimen* | *Lecture Slides Photos, R20 · Renal tuberculosis, histology with necrotizing granulomas* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 31–35, 42–45 · transcript pp. 5, 7 · Atlas pp. 8, 15) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript pp. 2, 13 · Lecture Slides pp. 4, 23) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (Calcium Notes pp. 1–2) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 32–39 · transcript pp. 29–34) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 12 · transcript p. 4)
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 31–35, 42–45 · transcript pp. 5, 7 · Atlas pp. 8, 15) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (transcript pp. 2, 13 · Lecture Slides pp. 4, 23) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (Calcium Notes pp. 1–2) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 32–39 · transcript pp. 29–34) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 12 · transcript p. 4)
 
 ### Infected obstructed collecting system, urosepsis, and bacteremia
 <span class="cond-kind">Infections</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R33</span><span class="cond-aka">Also known as Infected obstructed collecting system; urosepsis and bacteremia</span>
@@ -2474,7 +2474,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 - These are clinical consequences and not interchangeable diagnoses
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (UTI section) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 28, 31–33, 47–48 · Lecture Slides pp. 15–20 · transcript pp. 5–7, 12–13) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 4)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (UTI section) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 28, 31–33, 47–48 · Lecture Slides pp. 15–20 · transcript pp. 5–7, 12–13) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 4)
 
 ### Schistosomiasis
 <span class="cond-kind">Infections</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R29</span>
@@ -2484,7 +2484,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
     - The RLS does not name the parasite genus or species
 
 > [!quote]- Sources
-> [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 31)
+> [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 31)
 
 
 ## 12. Stones, crystals, and calcification
@@ -2536,7 +2536,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 *Lecture Slides Photos, R15 · Calcium oxalate crystals (envelope shape)*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 29–33, 44–45) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 16, 35, 45 · transcript pp. 6, 11, 15) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 19–20 · transcript pp. 10–12) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 39–42) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 3–48 · Lecture Slides pp. 1–32 · transcript pp. 1–13) · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]] (Case 5)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 29–33, 44–45) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 16, 35, 45 · transcript pp. 6, 11, 15) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 19–20 · transcript pp. 10–12) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 39–42) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 3–48 · Lecture Slides pp. 1–32 · transcript pp. 1–13) · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]] (Case 5)
 
 ### Calcium oxalate stones and calcium-stone risk states
 <span class="cond-kind">Stones and Calcification</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26, R33</span><span class="cond-aka">Also known as Calcium oxalate stones · Calcium-stone risk states: hypercalciuria, hypocitraturia and hyperoxaluria</span>
@@ -2559,7 +2559,7 @@ Compare with [[#Acute and chronic pyelonephritis|Acute and chronic pyelonephriti
 Compare with [[#Uric acid stones and metabolic syndrome|Uric acid stones and metabolic syndrome]] · [[#Cystinuria and cystine stones|Cystinuria and cystine stones]] · [[#Struvite or infection stones and staghorn calculus|Struvite or infection stones and staghorn calculus]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (Crystals and stones) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 19–20, 31 · transcript pp. 10–12) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 36–41 · Lecture Slides pp. 8, 22–26 · transcript pp. 3, 8–10)
+> [[R15 Urinalysis - Detailed Notes|R15]] (Crystals and stones) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 19–20, 31 · transcript pp. 10–12) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 36–41 · Lecture Slides pp. 8, 22–26 · transcript pp. 3, 8–10)
 
 ### Cystinuria and cystine stones
 <span class="cond-kind">Stones and Calcification</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R33</span>
@@ -2577,7 +2577,7 @@ Compare with [[#Calcium oxalate stones and calcium-stone risk states|Calcium oxa
 *Lecture Slides Photos, R15 · Cystine crystals (hexagonal)*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (Crystals and stones) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 38, 43–46 · Lecture Slides pp. 24, 27–29 · transcript pp. 9, 11–12)
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] · [[R15 Urinalysis - Detailed Notes|R15]] (Crystals and stones) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 38, 43–46 · Lecture Slides pp. 24, 27–29 · transcript pp. 9, 11–12)
 
 ### Struvite or infection stones and staghorn calculus
 <span class="cond-kind">Stones and Calcification</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R29, R33</span><span class="cond-aka">Also known as Staghorn calculus · Struvite or infection stones</span>
@@ -2600,7 +2600,7 @@ Compare with [[#Calcium oxalate stones and calcium-stone risk states|Calcium oxa
 *Lecture Slides Photos, R29 · Staghorn calculus slide with CT examples*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 39–42 · annotated slides p. 42) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 22, 46–47 · Lecture Slides pp. 12, 30 · transcript pp. 4, 11–12) · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]] (Guide pp. 8–10)
+> [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 39–42 · annotated slides p. 42) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 22, 46–47 · Lecture Slides pp. 12, 30 · transcript pp. 4, 11–12) · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]] (Guide pp. 8–10)
 
 ### Uric acid stones and metabolic syndrome
 <span class="cond-kind">Stones and Calcification</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R33</span>
@@ -2621,7 +2621,7 @@ Compare with [[#Calcium oxalate stones and calcium-stone risk states|Calcium oxa
 *Lecture Slides Photos, R15 · Uric acid crystals (rhomboid)*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 47) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 43–45 · Lecture Slides pp. 27–28 · transcript p. 11)
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 47) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 43–45 · Lecture Slides pp. 27–28 · transcript p. 11)
 
 ### Primary hyperoxaluria and oxalosis
 <span class="cond-kind">Endocrine and Metabolic Disorders</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R29, R33</span><span class="cond-aka">Also known as Oxalosis · Primary hyperoxaluria type 1</span>
@@ -2632,7 +2632,7 @@ Compare with [[#Calcium oxalate stones and calcium-stone risk states|Calcium oxa
 - The lecture gives no genetic workup
 
 > [!quote]- Sources
-> [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 42–43 · annotated slides pp. 42–43 · transcript pp. 14–15) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 37–40 · Lecture Slides pp. 23–25)
+> [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 42–43 · annotated slides pp. 42–43 · transcript pp. 14–15) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 37–40 · Lecture Slides pp. 23–25)
 
 ### Medullary and cortical nephrocalcinosis
 <span class="cond-kind">Stones and Calcification</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R29</span>
@@ -2645,7 +2645,7 @@ Compare with [[#Calcium oxalate stones and calcium-stone risk states|Calcium oxa
 - FHHNC and Bartter-type TAL defects add nephrocalcinosis
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 31) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 42–43 · annotated slides pp. 42–43 · transcript pp. 14–15)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 31) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 42–43 · annotated slides pp. 42–43 · transcript pp. 14–15)
 
 ### Crohn disease, inflammatory bowel disease, and ulcerative colitis
 <span class="cond-kind">Stones and Calcification</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26, R33</span><span class="cond-aka">Also known as Crohn disease · Crohn disease and primary hyperparathyroidism · Inflammatory bowel disease · Ulcerative colitis</span>
@@ -2658,7 +2658,7 @@ Compare with [[#Calcium oxalate stones and calcium-stone risk states|Calcium oxa
 - IBD is a comparative stone-risk and metabolic-evaluation branch alongside primary hyperparathyroidism and RTA
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 19–20 · transcript pp. 10–12 · Magnesium Notes p. 3) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 37–40 · Lecture Slides pp. 8, 23–25 · transcript pp. 3, 8–10)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 19–20 · transcript pp. 10–12 · Magnesium Notes p. 3) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 37–40 · Lecture Slides pp. 8, 23–25 · transcript pp. 3, 8–10)
 
 
 ## 13. Vascular, thrombotic, and vasculitic disease
@@ -2697,7 +2697,7 @@ Compare with [[#Diffuse cortical necrosis|Diffuse cortical necrosis]] · [[#Thro
 *Lecture Slides Photos, R21 · Renal infarction*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 22–27 · Lecture Slides p. 15 · Atlas pp. 9, 11 · transcript p. 5) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 12 · transcript p. 4)
+> [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 22–27 · Lecture Slides p. 15 · Atlas pp. 9, 11 · transcript p. 5) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 12 · transcript p. 4)
 
 ### Diffuse cortical necrosis
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R15, R20, R21</span><span class="cond-aka">Also known as Diffuse cortical necrosis and sickle renal injury</span>
@@ -2714,7 +2714,7 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
 *Lecture Slides Photos, R21 · Diffuse cortical necrosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 22–27 · Lecture Slides p. 15)
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 22–27 · Lecture Slides p. 15)
 
 ### Granulomatosis with polyangiitis and eosinophilic granulomatosis with polyangiitis
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R18, R21</span>
@@ -2740,7 +2740,7 @@ Compare with [[#Polyarteritis nodosa and microscopic polyangiitis|Polyarteritis 
 *Lecture Slides Photos, R18 · How ANCA primes neutrophils and drives necrotizing inflammation*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 66–71) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 33–37 · Lecture Slides pp. 18–20 · transcript p. 6 · Atlas pp. 16–18) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8 · Lecture Slides p. 6) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]] (Case 2)
+> [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 66–71) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 33–37 · Lecture Slides pp. 18–20 · transcript p. 6 · Atlas pp. 16–18) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8 · Lecture Slides p. 6) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]] (Case 2)
 
 ### Polyarteritis nodosa and microscopic polyangiitis
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R20, R21</span>
@@ -2761,7 +2761,7 @@ Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis
 *Lecture Slides Photos, R21 · Polyarteritis nodosa*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 28–37 · Atlas pp. 12, 14, 16) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]] · [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41]] (Case 2)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 28–37 · Atlas pp. 12, 14, 16) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41]] (Case 2)
 
 ### Hypertensive nephrosclerosis and malignant hypertension
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R13, R14, R21</span><span class="cond-aka">Also known as Hypertensive nephropathy</span>
@@ -2779,7 +2779,7 @@ Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis
 *Lecture Slides Photos, R21 · Chronic arteriolar hyalinosis and arterial intimal sclerosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 7–16 · Lecture Slides pp. 3–9 · transcript pp. 1–3 · Atlas pp. 2–4) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6, 8 · Lecture Slides pp. 4, 6)
+> [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 7–16 · Lecture Slides pp. 3–9 · transcript pp. 1–3 · Atlas pp. 2–4) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6, 8 · Lecture Slides pp. 4, 6)
 
 ### Renal artery stenosis, atherosclerosis, and fibromuscular dysplasia
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R13, R21, R39</span>
@@ -2806,7 +2806,7 @@ Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis
 *Lecture Slides Photos, R21 · Atherosclerotic ischemic renal disease*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (Kathy · items 5–6) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 17–21 · Lecture Slides pp. 10–12 · Atlas pp. 5–6) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS p. 29 · transcript pp. 9–11, 13) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 5, 7–8 · Lecture Slides pp. 3, 5–6 · transcript pp. 3–4, 6–8)
+> [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (Kathy · items 5–6) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 17–21 · Lecture Slides pp. 10–12 · Atlas pp. 5–6) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS p. 29 · transcript pp. 9–11, 13) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 5, 7–8 · Lecture Slides pp. 3, 5–6 · transcript pp. 3–4, 6–8)
 
 ### Renal vein thrombosis
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R19, R21</span>
@@ -2820,7 +2820,7 @@ Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis
 *Lecture Slides Photos, R21 · Renal vein thrombosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 22–24 · Lecture Slides pp. 13–14 · Atlas pp. 7–10)
+> [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 22–24 · Lecture Slides pp. 13–14 · Atlas pp. 7–10)
 
 ### Sickle cell nephropathy and sickle-cell trait
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R15, R20, R21, R29</span><span class="cond-aka">Also known as Diffuse cortical necrosis and sickle renal injury · Sickle cell nephropathy · Sickle-cell trait</span>
@@ -2833,7 +2833,7 @@ Compare with [[#Granulomatosis with polyangiitis and eosinophilic granulomatosis
 - Sickle-cell trait is on the hematuria differential, and sickle cell disease is a named renal-disease comparator in the hyperkalemia list
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 22–27 · Lecture Slides pp. 14–15) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 12 · transcript p. 4)
+> [[R15 Urinalysis - Detailed Notes|R15]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 22–27 · Lecture Slides pp. 14–15) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 12 · transcript p. 4)
 
 ### Thrombotic microangiopathy (TMA), TTP, and hemolytic uremic syndrome (HUS)
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R15, R20, R21, R29, R34</span><span class="cond-aka">Also known as Hemolytic uremic syndrome · Thrombotic microangiopathy (TMA) · Thrombotic thrombocytopenic purpura (TTP) · Typical and atypical hemolytic uremic syndrome (HUS)</span>
@@ -2862,7 +2862,7 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
 | *Lecture Slides Photos, R21 · Double-contour glomerular histology in the labeled case* | *Lecture Slides Photos, R21 · Organized thrombus within an arteriole* |
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 21–24) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 5–16 · Lecture Slides pp. 3–9 · transcript pp. 1–3 · Atlas p. 3) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 43) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 83–90 · transcript pp. 11–13) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 21–24) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 5–16 · Lecture Slides pp. 3–9 · transcript pp. 1–3 · Atlas p. 3) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 43) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 83–90 · transcript pp. 11–13) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### Myocardial infarction
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R26, R27</span><span class="cond-aka">Also known as Acute myocardial infarction</span>
@@ -2872,7 +2872,7 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
 - Overcorrecting anemia with ESAs carries a mortality signal for MI and stroke (R31)
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 42–43 · transcript p. 18) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS p. 11 · Hyponatremia Guide p. 29) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (annotated slides p. 13 · transcript p. 8)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 42–43 · transcript p. 18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS p. 11 · Hyponatremia Guide p. 29) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (annotated slides p. 13 · transcript p. 8)
 
 ### Antiphospholipid disease and scleroderma
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R21</span>
@@ -2882,7 +2882,7 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
     - No systemic diagnostic criteria are taught
 
 > [!quote]- Sources
-> [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 7–16)
+> [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 7–16)
 
 ### Preeclampsia and eclampsia
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Eclampsia · Preeclampsia</span>
@@ -2891,7 +2891,7 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
     - Hypermagnesemia can appear with impaired renal excretion
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 48 · transcript pp. 18–19 · Magnesium Notes p. 1)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 48 · transcript pp. 18–19 · Magnesium Notes p. 1)
 
 ### Kawasaki disease
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R21</span>
@@ -2905,7 +2905,7 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
 *Lecture Slides Photos, R21 · Kawasaki disease clinical features*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS pp. 38–43 · Lecture Slides pp. 21–23 · Atlas pp. 15, 19)
+> [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS pp. 38–43 · Lecture Slides pp. 21–23 · Atlas pp. 15, 19)
 
 ### Purpura, blood dyscrasias, and hemolytic conditions
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R15, R29</span><span class="cond-aka">Also known as G6PD deficiency and ABO-incompatible transfusion reaction · Purpura and blood dyscrasias</span>
@@ -2917,7 +2917,7 @@ Compare with [[#Atheroembolic renal disease and renal infarction|Atheroembolic r
 - Purpura with leukocytoclastic skin vasculitis is the clinical distinction for IgA vasculitis
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 17–20) · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS p. 12 · transcript p. 4) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]]
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 17–20) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS p. 12 · transcript p. 4) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]]
 
 
 ## 14. Cystic, congenital, and developmental disease
@@ -2979,7 +2979,7 @@ Compare with [[#Autosomal recessive polycystic kidney disease (ARPKD)|Autosomal 
 *Lecture Slides Photos, R22 · Gross enlarged polycystic kidney beside a football for scale*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 4–10 · cystic transcript pp. 1–3 · Lecture Slides pp. 3–4) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 44–45 · transcript pp. 14–15) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide p. 17) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8 · Lecture Slides p. 6)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 4–10 · cystic transcript pp. 1–3 · Lecture Slides pp. 3–4) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 44–45 · transcript pp. 14–15) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide p. 17) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8 · Lecture Slides p. 6)
 
 ### Autosomal recessive polycystic kidney disease (ARPKD)
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22, R25</span><span class="cond-aka">Also known as Autosomal recessive polycystic kidney disease</span>
@@ -3000,7 +3000,7 @@ Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal d
 *Lecture Slides Photos, R25 · ARPKD, massively enlarged bilateral kidneys with a smooth contour*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 11 · cystic transcript p. 3 · Atlas p. 3) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 44–45 · transcript pp. 14–15)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 11 · cystic transcript p. 3 · Atlas p. 3) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 44–45 · transcript pp. 14–15)
 
 ### Autosomal dominant tubulointerstitial kidney disease (ADTKD)
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22</span>
@@ -3019,7 +3019,7 @@ Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal d
 Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal dominant polycystic kidney disease (ADPKD)]] · [[#Autosomal recessive polycystic kidney disease (ARPKD)|Autosomal recessive polycystic kidney disease (ARPKD)]] · [[#Medullary sponge kidney|Medullary sponge kidney]] · [[#Acquired cystic kidney disease|Acquired cystic kidney disease]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 14–15 · cystic transcript pp. 5–6 · congenital transcript p. 1)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 14–15 · cystic transcript pp. 5–6 · congenital transcript p. 1)
 
 ### Acquired cystic kidney disease
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22</span>
@@ -3032,7 +3032,7 @@ Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal d
 Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal dominant polycystic kidney disease (ADPKD)]] · [[#Autosomal recessive polycystic kidney disease (ARPKD)|Autosomal recessive polycystic kidney disease (ARPKD)]] · [[#Autosomal dominant tubulointerstitial kidney disease (ADTKD)|Autosomal dominant tubulointerstitial kidney disease (ADTKD)]] · [[#Medullary sponge kidney|Medullary sponge kidney]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 12–13 · cystic transcript pp. 3–5 · Atlas p. 4)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 12–13 · cystic transcript pp. 3–5 · Atlas p. 4)
 
 ### Simple and complex renal cysts
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25, R29</span><span class="cond-aka">Also known as Complex renal cyst · Simple renal cyst</span>
@@ -3044,7 +3044,7 @@ Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal d
 - The imaging Part 1 lecture only previews these names for Part 2
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 45 · transcript p. 15) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 3–6, 16–18 · annotated slides pp. 16–18 · transcript pp. 5–6)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 45 · transcript p. 15) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 3–6, 16–18 · annotated slides pp. 16–18 · transcript pp. 5–6)
 
 ### Medullary sponge kidney
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22</span>
@@ -3060,7 +3060,7 @@ Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal d
 Compare with [[#Autosomal dominant polycystic kidney disease (ADPKD)|Autosomal dominant polycystic kidney disease (ADPKD)]] · [[#Autosomal recessive polycystic kidney disease (ARPKD)|Autosomal recessive polycystic kidney disease (ARPKD)]] · [[#Autosomal dominant tubulointerstitial kidney disease (ADTKD)|Autosomal dominant tubulointerstitial kidney disease (ADTKD)]] · [[#Acquired cystic kidney disease|Acquired cystic kidney disease]]
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 16 · cystic transcript p. 6 · Atlas p. 6)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 16 · cystic transcript p. 6 · Atlas p. 6)
 
 ### Multicystic dysplastic kidney (MCDK)
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25</span><span class="cond-aka">Also known as Multicystic dysplastic kidney</span>
@@ -3085,7 +3085,7 @@ Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction 
 *Lecture Slides Photos, R25 · Normal kidney compared with multicystic kidney and its unformed ureter*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 40–41 · transcript p. 13)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 40–41 · transcript p. 13)
 
 ### Congenital anomalies of the kidney and urinary tract (CAKUT)
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22</span>
@@ -3101,7 +3101,7 @@ Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction 
 - The umbrella label is not one malformation
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 20–22 · congenital transcript pp. 1–2)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 20–22 · congenital transcript pp. 1–2)
 
 ### Renal agenesis, hypoplasia, and dysplasia
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R19, R22, R25</span><span class="cond-aka">Also known as Renal agenesis and ectopic kidney · Renal hypoplasia and renal dysplasia · Unilateral renal agenesis</span>
@@ -3124,7 +3124,7 @@ Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction 
 *Lecture Slides Photos, R25 · Single kidney on CT in unilateral renal agenesis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 23–25 · congenital transcript pp. 2–3 · Atlas pp. 10–12) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 42 · transcript p. 14)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 23–25 · congenital transcript pp. 2–3 · Atlas pp. 10–12) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 42 · transcript p. 14)
 
 ### Horseshoe kidney, crossed-fused ectopia, and pelvic kidney
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22, R25</span><span class="cond-aka">Also known as Crossed-fused renal ectopia · Horseshoe kidney · Horseshoe kidney and duplicated collecting system · Pelvic kidney</span>
@@ -3151,7 +3151,7 @@ Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction 
 *Lecture Slides Photos, R25 · Pelvic kidney on coronal CT*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 26–29 · congenital transcript pp. 3–5 · Atlas pp. 13–14) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 16 · transcript p. 6)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 26–29 · congenital transcript pp. 3–5 · Atlas pp. 13–14) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 16 · transcript p. 6)
 
 ### Duplicated collecting system, ectopic ureter, and ureterocele
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25</span><span class="cond-aka">Also known as Duplicated collecting system · Ectopic ureter · Ureterocele</span>
@@ -3171,7 +3171,7 @@ Compare with [[#Ureteropelvic junction (UPJ) obstruction|Ureteropelvic junction 
 *Lecture Slides Photos, R25 · Duplicated system, lower ureter reflux and upper ureter obstruction*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 30 · congenital transcript p. 5 · Atlas p. 15) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 37, 40 · transcript pp. 11–13)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 30 · congenital transcript p. 5 · Atlas p. 15) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 37, 40 · transcript pp. 11–13)
 
 ### Posterior urethral valves (PUV)
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22, R25</span><span class="cond-aka">Also known as Posterior urethral valves</span>
@@ -3201,7 +3201,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 *Lecture Slides Photos, R25 · Voiding cystourethrogram labeling the posterior urethral valve, dilated posterior urethra, and trabeculated bladder*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 35–37 · congenital transcript p. 7 · Atlas p. 17) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 38)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 35–37 · congenital transcript p. 7 · Atlas p. 17) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 38)
 
 ### Ureteropelvic junction (UPJ) obstruction
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22, R25, R29, R33</span><span class="cond-aka">Also known as Ureteropelvic junction obstruction · Ureteropelvic-junction (UPJ) obstruction · Ureteropelvic-junction obstruction</span>
@@ -3222,7 +3222,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 *Lecture Slides Photos, R25 · UPJ obstruction, the most common cause of unilateral hydronephrosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 38 · congenital transcript pp. 7–8 · Atlas p. 18) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 39–41 · transcript p. 13)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 38 · congenital transcript pp. 7–8 · Atlas p. 18) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 39–41 · transcript p. 13)
 
 ### Vesicoureteral reflux (VUR)
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R20, R22, R25</span><span class="cond-aka">Also known as Vesicoureteral reflux</span>
@@ -3253,7 +3253,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 *Lecture Slides Photos, R25 · High-grade vesicoureteral reflux with a trabeculated bladder, causing bilateral hydronephrosis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 31–34 · congenital transcript pp. 5–6 · Atlas p. 16) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 35–37 · transcript pp. 11–12)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 31–34 · congenital transcript pp. 5–6 · Atlas p. 16) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 35–37 · transcript pp. 11–12)
 
 ### Potter sequence, oligohydramnios, and pulmonary hypoplasia
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22, R25</span><span class="cond-aka">Also known as Oligohydramnios · Oligohydramnios and pulmonary hypoplasia · Potter sequence · Pulmonary hypoplasia</span>
@@ -3269,7 +3269,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 *Lecture Slides Photos, R25 · Ureteric bud and metanephric blastema form the mature kidney*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 20–25, 35–37 · both transcripts) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 39 · transcript p. 13)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 20–25, 35–37 · both transcripts) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 39 · transcript p. 13)
 
 ### Renal lymphangiectasia
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R25</span>
@@ -3283,7 +3283,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 *Lecture Slides Photos, R25 · Renal lymphangiectasia beside the Erdheim–Chester hairy kidney sign*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 33 · transcript p. 10)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 33 · transcript p. 10)
 
 ### Tuberous sclerosis complex
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22, R25</span><span class="cond-aka">Also known as Tuberous sclerosis</span>
@@ -3300,7 +3300,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 *Lecture Slides Photos, R25 · Tuberous sclerosis, multiple fatty angiomyolipomas*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 18 · Atlas p. 8) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 44–45 · transcript pp. 14–15) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 3–4 · annotated slides pp. 3–4)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 18 · Atlas p. 8) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 44–45 · transcript pp. 14–15) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 3–4 · annotated slides pp. 3–4)
 
 ### Von Hippel–Lindau disease (VHL)
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R22, R25</span><span class="cond-aka">Also known as Von Hippel–Lindau disease</span>
@@ -3321,7 +3321,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 *Lecture Slides Photos, R25 · Von Hippel–Lindau disease, renal cysts on CT*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 17 · cystic transcript pp. 6–7 · congenital transcript p. 1) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 44–45 · transcript pp. 14–15) · [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS pp. 10–18 · annotated slides pp. 9–11 · transcript pp. 3–5, 13–14)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 17 · cystic transcript pp. 6–7 · congenital transcript p. 1) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 44–45 · transcript pp. 14–15) · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS pp. 10–18 · annotated slides pp. 9–11 · transcript pp. 3–5, 13–14)
 
 ### Turner syndrome
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R25</span>
@@ -3330,7 +3330,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
     - The instructor flags the Turner syndrome and inferior mesenteric artery links as Step 1 and UWorld points
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 26–29) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 16 · transcript p. 6)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 26–29) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 16 · transcript p. 6)
 
 ### Beckwith–Wiedemann syndrome, WAGR syndrome, and trisomies
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R22, R29</span><span class="cond-aka">Also known as Beckwith–Wiedemann syndrome · Beckwith–Wiedemann syndrome, Turner syndrome, and trisomies 13, 18, and 21 · WAGR syndrome</span>
@@ -3342,7 +3342,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 - No broader syndromic diagnosis is taught
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 16, 26–29) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 16 · transcript p. 6) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 23–24)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 16, 26–29) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 16 · transcript p. 6) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 23–24)
 
 ### Müllerian-duct anomalies and bicornuate uterus
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R25</span><span class="cond-aka">Also known as Bicornuate uterus · Müllerian-duct anomaly</span>
@@ -3355,7 +3355,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
 *Lecture Slides Photos, R25 · Bicornuate uterus on CT, associated with unilateral renal agenesis*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 42 · transcript p. 14)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 42 · transcript p. 14)
 
 ### Patent urachus, urachal cyst, and vesicourachal diverticulum
 <span class="cond-kind">Cystic, Congenital, and Genetic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R29</span><span class="cond-aka">Also known as Patent urachus · Urachal cyst and sinus · Vesicourachal diverticulum</span>
@@ -3367,7 +3367,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
     - Urachal adenocarcinoma can arise from a urachal remnant
 
 > [!quote]- Sources
-> [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 31–32 · annotated slides pp. 31–32)
+> [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 31–32 · annotated slides pp. 31–32)
 
 ### Cryptorchidism, hypospadias, and varicocele
 <span class="cond-kind">Vascular, Hematologic, and Vasculitic Disease</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R29</span><span class="cond-aka">Also known as Cryptorchidism · Hypospadias · Varicocele</span>
@@ -3379,7 +3379,7 @@ Compare with [[#Multicystic dysplastic kidney (MCDK)|Multicystic dysplastic kidn
     - Venous collaterals (azygos, lumbar, scrotal) can produce varicocele while the patient remains surprisingly well
 
 > [!quote]- Sources
-> [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 23–26 · annotated slides pp. 23–26 · transcript pp. 7–9)
+> [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 23–26 · annotated slides pp. 23–26 · transcript pp. 7–9)
 
 
 ## 15. Lower urinary tract, bladder, and trauma
@@ -3422,7 +3422,7 @@ Compare with [[#Stress, urge, overflow, and mixed urinary incontinence|Stress, u
 *Lecture Slides Photos, R25 · DMSA scans showing cortical scarring in a child with neurogenic bladder*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (micturition self-study) · [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md|R11]] (Self-Study Guide pp. 7–8 · user visual review pp. 17–19) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 21 · transcript p. 8) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 13) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]]
+> [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (micturition self-study) · [[R11 Micturition (Self-Study) - Detailed Notes|R11]] (Self-Study Guide pp. 7–8 · user visual review pp. 17–19) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 21 · transcript p. 8) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 13) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
 
 ### Stress, urge, overflow, and mixed urinary incontinence
 <span class="cond-kind">Lower Urinary Tract, Obstruction, and Trauma</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R10, R11, R13</span>
@@ -3447,7 +3447,7 @@ Compare with [[#Neurogenic bladder and detrusor–sphincter dyssynergia|Neurogen
 *Lecture Slides Photos, R11 · Cystometrogram showing filling pressure and micturition contractions*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (micturition self-study) · [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md|R11]] (Self-Study Guide pp. 4–8 · user visual review p. 8) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (micturition knowledge check) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (micturition self-study) · [[R11 Micturition (Self-Study) - Detailed Notes|R11]] (Self-Study Guide pp. 4–8 · user visual review p. 8) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (micturition knowledge check) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### Primary and secondary enuresis
 <span class="cond-kind">Lower Urinary Tract, Obstruction, and Trauma</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R11</span>
@@ -3458,7 +3458,7 @@ Compare with [[#Neurogenic bladder and detrusor–sphincter dyssynergia|Neurogen
     - Listed contexts are emotional stress, **UTI, diabetes mellitus**, and structural or neurologic abnormalities
 
 > [!quote]- Sources
-> [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md|R11]] (Self-Study Guide p. 7)
+> [[R11 Micturition (Self-Study) - Detailed Notes|R11]] (Self-Study Guide p. 7)
 
 ### Spinal shock and autonomic dysreflexia
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R11</span>
@@ -3468,7 +3468,7 @@ Compare with [[#Neurogenic bladder and detrusor–sphincter dyssynergia|Neurogen
 - These come from prior Brain and Behavior teaching, and are not among the six renal self-study objectives
 
 > [!quote]- Sources
-> [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md|R11]] (BB pp. 23–25)
+> [[R11 Micturition (Self-Study) - Detailed Notes|R11]] (BB pp. 23–25)
 
 ### Urethral or ureteral stricture, urinary retention, and blood-clot obstruction
 <span class="cond-kind">Lower Urinary Tract, Obstruction, and Trauma</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R33</span><span class="cond-aka">Also known as Urethral or ureteral stricture, urinary retention and blood-clot obstruction</span>
@@ -3483,7 +3483,7 @@ Compare with [[#Neurogenic bladder and detrusor–sphincter dyssynergia|Neurogen
 - No separate treatment algorithms are taught
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 48) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS p. 31 · Lecture Slides p. 18 · transcript pp. 5–6, 14) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 13) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]]
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 48) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS p. 31 · Lecture Slides p. 18 · transcript pp. 5–6, 14) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 13) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
 
 ### Benign prostatic hyperplasia, prostate carcinoma, and cervical carcinoma
 <span class="cond-kind">Lower Urinary Tract, Obstruction, and Trauma</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R3, R25, R33</span><span class="cond-aka">Also known as Benign prostatic hyperplasia · Cervical carcinoma · Cervical or uterine cancer in the Lucy case · Prostate carcinoma</span>
@@ -3495,7 +3495,7 @@ Compare with [[#Neurogenic bladder and detrusor–sphincter dyssynergia|Neurogen
 - In the Lucy case (R3), cancer confined to the cervix and uterus precedes hysterectomy, and an accidental left-ureter obstruction is then used to teach pressure and GFR, with no more specific oncologic diagnosis
 
 > [!quote]- Sources
-> [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md|R3]] (Lucy case) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 34–35 · transcript p. 11) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 35–38) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS p. 31 · Lecture Slides p. 18)
+> [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (Lucy case) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 34–35 · transcript p. 11) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 35–38) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS p. 31 · Lecture Slides p. 18)
 
 ### Renal trauma, laceration, avulsion, and perinephric hematoma
 <span class="cond-kind">Lower Urinary Tract, Obstruction, and Trauma</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25</span><span class="cond-aka">Also known as Perinephric hematoma · Renal artery avulsion · Renal laceration · Renal trauma</span>
@@ -3518,7 +3518,7 @@ Compare with [[#Neurogenic bladder and detrusor–sphincter dyssynergia|Neurogen
 *Lecture Slides Photos, R25 · Renal artery avulsion with a nonperfused kidney on contrast CT*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 15, 33 · transcript pp. 5, 10)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 15, 33 · transcript pp. 5, 10)
 
 ### Wunderlich syndrome
 <span class="cond-kind">Lower Urinary Tract, Obstruction, and Trauma</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R28</span>
@@ -3526,7 +3526,7 @@ Compare with [[#Neurogenic bladder and detrusor–sphincter dyssynergia|Neurogen
 - **Spontaneous renal hemorrhage into the perirenal space**, named on the RCC advanced-consequences slide and in the discussion of bleeding angiomyolipoma
 
 > [!quote]- Sources
-> [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS p. 18 · annotated slides pp. 13, 25)
+> [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS p. 18 · annotated slides pp. 13, 25)
 
 
 ## 16. Renal and urinary tumors
@@ -3602,7 +3602,7 @@ Compare with [[#Papillary RCC type 1|Papillary RCC type 1]] · [[#Papillary RCC 
 *Lecture Slides Photos, R28 · Nephrometry scoring*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 17) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 45 · transcript p. 15) · [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS pp. 2–58 · annotated slides pp. 1–43 · transcript pp. 1–15) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 11–22 · annotated slides pp. 11, 19–22 · transcript pp. 3–7) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS p. 48 · transcript p. 13)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 17) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 45 · transcript p. 15) · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS pp. 2–58 · annotated slides pp. 1–43 · transcript pp. 1–15) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 11–22 · annotated slides pp. 11, 19–22 · transcript pp. 3–7) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS p. 48 · transcript p. 13)
 
 ### Papillary RCC type 1
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R28</span>
@@ -3619,7 +3619,7 @@ Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carc
 *Lecture Slides Photos, R28 · Papillary carcinoma morphology and chromosome gains*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS p. 20 · annotated slides p. 15 · transcript p. 5)
+> [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS p. 20 · annotated slides p. 15 · transcript p. 5)
 
 ### Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R28</span><span class="cond-aka">Also known as Papillary RCC type 2 and HLRCC</span>
@@ -3637,7 +3637,7 @@ Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carc
 *Lecture Slides Photos, R28 · HLRCC and fumarate hydratase mutations*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS pp. 21–23 · annotated slides pp. 16–18 · transcript pp. 5–6)
+> [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS pp. 21–23 · annotated slides pp. 16–18 · transcript pp. 5–6)
 
 ### Chromophobe RCC and Birt–Hogg–Dubé syndrome
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R28</span><span class="cond-aka">Also known as Birt–Hogg–Dubé syndrome · Chromophobe RCC</span>
@@ -3656,7 +3656,7 @@ Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carc
 *Lecture Slides Photos, R28 · Chromophobe carcinoma*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS pp. 24, 29–32 · annotated slides pp. 18–19, 23–24 · transcript pp. 6–7)
+> [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS pp. 24, 29–32 · annotated slides pp. 18–19, 23–24 · transcript pp. 6–7)
 
 ### Renal oncocytoma
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25, R29</span><span class="cond-aka">Also known as Oncocytoma</span>
@@ -3675,7 +3675,7 @@ Compare with [[#Clear cell renal cell carcinoma (RCC)|Clear cell renal cell carc
 *Lecture Slides Photos, R28 · Oncocytoma microstructure*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 45 · transcript p. 15) · [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS pp. 6–9, 25–32 · annotated slides pp. 5–8, 20–22 · transcript pp. 2–3, 6–7) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 5–6 · annotated slides pp. 5–6 · transcript pp. 2–3)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 45 · transcript p. 15) · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS pp. 6–9, 25–32 · annotated slides pp. 5–8, 20–22 · transcript pp. 2–3, 6–7) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 5–6 · annotated slides pp. 5–6 · transcript pp. 2–3)
 
 ### Angiomyolipoma
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25, R29</span><span class="cond-aka">Also known as Renal angiomyolipoma</span>
@@ -3695,7 +3695,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Reninoma (juxtaglomeru
 *Lecture Slides Photos, R28 · Angiomyolipoma composition*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS p. 18) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 44–45 · transcript pp. 14–15) · [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS p. 33 · annotated slides p. 25 · transcript pp. 7–8) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 3–4 · annotated slides pp. 3–4 · transcript pp. 1–2)
+> [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS p. 18) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 44–45 · transcript pp. 14–15) · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS p. 33 · annotated slides p. 25 · transcript pp. 7–8) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 3–4 · annotated slides pp. 3–4 · transcript pp. 1–2)
 
 ### Reninoma (juxtaglomerular-cell tumor)
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R28, R32</span><span class="cond-aka">Also known as Reninoma and renovascular hypertension / renal artery stenosis</span>
@@ -3715,7 +3715,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 *Lecture Slides Photos, R28 · Reninoma, juxtaglomerular cell tumor*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8]] · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (Kathy) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] · [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS pp. 34–35 · annotated slides pp. 26–27 · transcript p. 8) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS p. 29 · transcript pp. 10–11, 13) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 8 · Lecture Slides pp. 3, 5–6 · transcript pp. 6–8)
+> [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (Kathy) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS pp. 34–35 · annotated slides pp. 26–27 · transcript p. 8) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS p. 29 · transcript pp. 10–11, 13) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 8 · Lecture Slides pp. 3, 5–6 · transcript pp. 6–8)
 
 ### Urothelial carcinoma of the bladder and upper tract
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25, R29, R33</span><span class="cond-aka">Also known as Bladder squamous cell carcinoma · Bladder urothelial carcinoma · Obstructing pelvic or urinary tumors: bladder, upper-tract urothelial, urethral, cervical and uterine cancers; lymphoma, sarcoma and leiomyoma · Upper-tract urothelial carcinoma · Urothelial carcinoma</span>
@@ -3736,7 +3736,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 *Lecture Slides Photos, R29 · Upper tract urothelial lesions on CT*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 34–35, 45 · transcript pp. 11, 15) · [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (Pre-lecture p. 2 · transcript pp. 1–2) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 31–33 · annotated slides pp. 31–33 · transcript pp. 10–11) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS p. 31 · Lecture Slides p. 18 · transcript pp. 5–6) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 34–35, 45 · transcript pp. 11, 15) · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (Pre-lecture p. 2 · transcript pp. 1–2) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 31–33 · annotated slides pp. 31–33 · transcript pp. 10–11) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS p. 31 · Lecture Slides p. 18 · transcript pp. 5–6) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### Wilms tumor and neuroblastoma
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R25, R29</span><span class="cond-aka">Also known as Neuroblastoma · Opsoclonus–myoclonus syndrome · Wilms tumor</span>
@@ -3748,7 +3748,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 - No source statement promises a local exam question, and "Step 1" labels mark broader board relevance
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 45 · transcript p. 15) · [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (transcript p. 3) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 23–26 · annotated slides pp. 23–26 · transcript pp. 7–9)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 45 · transcript p. 15) · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (transcript p. 3) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 23–26 · annotated slides pp. 23–26 · transcript pp. 7–9)
 
 ### Renal lymphoma, metastases, and sarcoma
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R19, R20, R22, R25, R29</span><span class="cond-aka">Also known as Lymphoma · Metastatic disease · Renal cell carcinoma, angiomyolipoma, lymphoma, and plasma-cell neoplasm · Renal lymphoma · Renal metastases · Renal sarcoma · Sarcoma</span>
@@ -3760,7 +3760,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - RCC is a risk in acquired cystic disease and VHL, angiomyolipoma is a tuberous-sclerosis lesion, lymphoma accompanies minimal-change-like disease, and plasma-cell or B-cell neoplasia produces monoclonal light-chain kidney injury
 
 > [!quote]- Sources
-> [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19]] (RLS pp. 7–12) · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 50–53) · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] (RLS pp. 12–18) · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 45) · [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (Pre-lecture p. 2) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 27–29 · annotated slides pp. 27–29 · transcript pp. 9–10) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]]
+> [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19]] (RLS pp. 7–12) · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 50–53) · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] (RLS pp. 12–18) · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 45) · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (Pre-lecture p. 2) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 27–29 · annotated slides pp. 27–29 · transcript pp. 9–10) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]]
 
 ### Multiple myeloma
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26, R27, R34, R35</span><span class="cond-aka">Also known as Squamous-cell carcinoma, multiple myeloma, prostate cancer, and lymphoma</span>
@@ -3777,7 +3777,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 - Squamous-cell carcinoma, prostate cancer, and lymphoma are other malignancy-associated hypercalcemia mechanisms in the guide
 
 > [!quote]- Sources
-> [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS p. 15 · PQs pp. 1, 3) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (Calcium Notes pp. 1–2) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide p. 16) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 98–105 · transcript pp. 14–16) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 16–18)
+> [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS p. 15 · PQs pp. 1, 3) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (Calcium Notes pp. 1–2) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide p. 16) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 98–105 · transcript pp. 14–16) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (Pre Lecture pp. 8–10 · continued slides pp. 16–18)
 
 ### Stauffer syndrome
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R28</span>
@@ -3786,7 +3786,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - Described as reversing after nephrectomy
 
 > [!quote]- Sources
-> [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28]] (RLS p. 18 · transcript p. 4)
+> [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28]] (RLS p. 18 · transcript p. 4)
 
 ### Urachal adenocarcinoma
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R29</span>
@@ -3795,7 +3795,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - The urachus links bladder and umbilicus in the fetus, and closure leaves the median umbilical ligament
 
 > [!quote]- Sources
-> [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 31–32 · annotated slides pp. 31–32)
+> [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 31–32 · annotated slides pp. 31–32)
 
 
 ## 17. CKD complications, dialysis, and transplant
@@ -3825,7 +3825,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 *Lecture Slides Photos, R31 · CKD anemia, erythropoietin, iron, and hepcidin*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (Harry, item 2) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS p. 30) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 21–22 · annotated slides pp. 12–13 · transcript pp. 8–9)
+> [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (Harry, item 2) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS p. 30) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 21–22 · annotated slides pp. 12–13 · transcript pp. 8–9)
 
 ### CKD metabolic acidosis
 <span class="cond-kind">CKD Complications, Dialysis, and Transplant</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R31</span>
@@ -3838,7 +3838,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - Sodium alkali adds volume and gas, **potassium citrate risks hyperkalemia**, and sodium citrate is less available
 
 > [!quote]- Sources
-> [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 19–20 · annotated slides p. 11 · transcript pp. 7–8)
+> [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 19–20 · annotated slides p. 11 · transcript pp. 7–8)
 
 ### CKD mineral-bone disorder, secondary hyperparathyroidism, and renal osteodystrophy
 <span class="cond-kind">CKD Complications, Dialysis, and Transplant</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R13, R14, R31</span><span class="cond-aka">Also known as CKD anemia, secondary hyperparathyroidism, and renal osteodystrophy · CKD mineral-bone disorder · Renal osteodystrophy · Secondary hyperparathyroidism</span>
@@ -3856,7 +3856,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 *Lecture Slides Photos, R31 · CKD mineral-bone pathway*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (Harry, item 2) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS p. 30) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 18 · annotated slides p. 10 · transcript pp. 6–7)
+> [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (Harry, item 2) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS p. 30) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 18 · annotated slides p. 10 · transcript pp. 6–7)
 
 ### Uremic syndrome and uremic complications
 <span class="cond-kind">CKD Complications, Dialysis, and Transplant</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R14, R31</span><span class="cond-aka">Also known as Uremic pericarditis and pleuritis · Uremic pericarditis, encephalopathy, and peripheral neuropathy · Uremic syndrome</span>
@@ -3877,7 +3877,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 *Lecture Slides Photos, R31 · CKD GFR and albuminuria risk map*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS p. 30) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 23–24 · annotated slides p. 14 · transcript pp. 9–10) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40]]
+> [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS p. 30) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 23–24 · annotated slides p. 14 · transcript pp. 9–10) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] · [[R40 Renal Diseases Review Notes - Detailed Notes|R40]]
 
 ### Dialysis-associated hypotension and peritonitis
 <span class="cond-kind">CKD Complications, Dialysis, and Transplant</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R31</span><span class="cond-aka">Also known as Dialysis-associated hypotension · Peritonitis</span>
@@ -3905,7 +3905,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 *Lecture Slides Photos, R31 · Hemodialysis AV graft*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 25–30 · annotated slides pp. 15–18 · transcript pp. 9–11) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]]
+> [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 25–30 · annotated slides pp. 15–18 · transcript pp. 9–11) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
 
 ### Protein–energy wasting
 <span class="cond-kind">CKD Complications, Dialysis, and Transplant</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R31</span>
@@ -3916,7 +3916,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
     - The lecturer favors modest restriction and plant-forward choices with dietitian support
 
 > [!quote]- Sources
-> [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 17 · annotated slides p. 9 · transcript pp. 5–6)
+> [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 17 · annotated slides p. 9 · transcript pp. 5–6)
 
 ### Renal transplant rejection
 <span class="cond-kind">CKD Complications, Dialysis, and Transplant</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R25, R31</span><span class="cond-aka">Also known as Transplant rejection</span>
@@ -3945,7 +3945,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 *Lecture Slides Photos, R25 · Doppler perfusion of a transplant kidney*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 23–25 · transcript pp. 8–9) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 42–43) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 31–37 · annotated slides pp. 19–22 · transcript pp. 11–13) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]]
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 23–25 · transcript pp. 8–9) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 42–43) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 31–37 · annotated slides pp. 19–22 · transcript pp. 11–13) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
 
 ### Hepatitis C and HIV infection in dialysis and transplant
 <span class="cond-kind">Infections</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R27, R31</span><span class="cond-aka">Also known as Chronic hepatitis C infection · HIV infection · Hepatitis C</span>
@@ -3956,7 +3956,7 @@ Compare with [[#Renal oncocytoma|Renal oncocytoma]] · [[#Angiomyolipoma|Angiomy
 - **Hepatitis C** also appears as an indirect immune-complex route to vasculitis, as an infection-associated MPGN pattern, and as the chronic infection behind guide case 10 hypergammaglobulinemia and pseudohyponatremia
 
 > [!quote]- Sources
-> [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS p. 50 · transcript p. 10) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] (RLS p. 28) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 37–39) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (annotated slides p. 21 · transcript p. 12)
+> [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS p. 50 · transcript p. 10) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] (RLS p. 28) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 37–39) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (annotated slides p. 21 · transcript p. 12)
 
 
 ## 18. Systemic and nonrenal conditions in the course
@@ -3974,7 +3974,7 @@ These entries are conditions the renal course cites as causes, associations, com
     - **Hepatocellular carcinoma** is the reason for bevacizumab in R34 case 8, which examines the subsequent renal thrombotic microangiopathy, not HCC staging
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS p. 4) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript p. 2) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (Calcium Notes pp. 1–2 · RLS p. 47) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide pp. 15–16 · Hyponatremia Guide p. 41) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (RLS pp. 27–29) · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 83–90 · transcript pp. 11–13)
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS p. 4) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (transcript p. 2) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (Calcium Notes pp. 1–2 · RLS p. 47) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide pp. 15–16 · Hyponatremia Guide p. 41) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (RLS pp. 27–29) · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 83–90 · transcript pp. 11–13)
 
 ### Brain and pituitary tumors
 <span class="cond-kind">Tumors and Neoplasms</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R24, R27</span><span class="cond-aka">Also known as Brain tumor · Brain tumor / pituitary tumor</span>
@@ -3985,7 +3985,7 @@ These entries are conditions the renal course cites as causes, associations, com
     - Incorrect IV fluid can cause harmful cellular swelling, especially in brain
 
 > [!quote]- Sources
-> [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (RLS pp. 9–10) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript p. 2 · Lecture Slides p. 4) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 13, 41 · Hypernatremia Guide p. 17) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 9)
+> [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (RLS pp. 9–10) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (transcript p. 2 · Lecture Slides p. 4) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 13, 41 · Hypernatremia Guide p. 17) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 9)
 
 ### Stroke, subdural hemorrhage, subarachnoid hemorrhage, and traumatic brain injury
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R27</span><span class="cond-aka">Also known as Stroke · Subarachnoid hemorrhage · Subdural hemorrhage · Traumatic brain injury</span>
@@ -3998,7 +3998,7 @@ These entries are conditions the renal course cites as causes, associations, com
 - Lower stroke volume prompts a faster heart rate to preserve cardiac output (CO = HR × SV)
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] · [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md|R10]] (micturition self-study) · [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md|R11]] (Self-Study Guide p. 7) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 13, 27–28, 41) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (Case 9)
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (micturition self-study) · [[R11 Micturition (Self-Study) - Detailed Notes|R11]] (Self-Study Guide p. 7) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 13, 27–28, 41) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (Case 9)
 
 ### Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R10, R11, R26, R27, R39</span><span class="cond-aka">Also known as Bipolar disorder · Encephalitis · Guillain–Barré syndrome · Inflammatory myopathy / polymyositis and myasthenia gravis · Meningitis · Migraine · Parkinson disease, Alzheimer disease, multiple sclerosis, and stroke · Postural orthostatic tachycardia syndrome and long COVID</span>
@@ -4013,7 +4013,7 @@ These entries are conditions the renal course cites as causes, associations, com
     - Bipolar disorder appears as the lithium-use context for nephrogenic DI
 
 > [!quote]- Sources
-> [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md|R11]] (Self-Study Guide pp. 7–8) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 47) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 13, 41 · Hypernatremia Guide p. 17 · Lecture Slides p. 2) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 2, 5, 8 · Lecture Slides pp. 1, 3, 6 · transcript pp. 2–4)
+> [[R11 Micturition (Self-Study) - Detailed Notes|R11]] (Self-Study Guide pp. 7–8) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 47) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 13, 41 · Hypernatremia Guide p. 17 · Lecture Slides p. 2) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 2, 5, 8 · Lecture Slides pp. 1, 3, 6 · transcript pp. 2–4)
 
 ### Pneumonia, empyema, and pneumococcal pneumonia
 <span class="cond-kind">Infections</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R27</span><span class="cond-aka">Also known as Pneumococcal pneumonia · Pneumonia and empyema</span>
@@ -4023,7 +4023,7 @@ These entries are conditions the renal course cites as causes, associations, com
     - **Pneumococcal pneumonia** is the illness in the enteral-feeding hypernatremia case (guide case 2)
 
 > [!quote]- Sources
-> [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript pp. 2, 13 · Lecture Slides pp. 4, 23) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hypernatremia Guide pp. 13–14 · Hyponatremia Guide p. 41)
+> [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (transcript pp. 2, 13 · Lecture Slides pp. 4, 23) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hypernatremia Guide pp. 13–14 · Hyponatremia Guide p. 41)
 
 ### AIDS
 <span class="cond-kind">Infections</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R27</span>
@@ -4031,7 +4031,7 @@ These entries are conditions the renal course cites as causes, associations, com
 - **Listed as a SIADH association** in the guide cause list
 
 > [!quote]- Sources
-> [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide p. 41)
+> [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide p. 41)
 
 ### Asthma and acute pancreatitis
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R26</span><span class="cond-aka">Also known as Acute pancreatitis · Asthma</span>
@@ -4040,7 +4040,7 @@ These entries are conditions the renal course cites as causes, associations, com
 - **Acute pancreatitis** is an additional hypocalcemia cause on the calcium handout (saponification), alongside sepsis and critical illness
 
 > [!quote]- Sources
-> [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 19, 47 · transcript pp. 10, 18 · Calcium Notes p. 3)
+> [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 19, 47 · transcript pp. 10, 18 · Calcium Notes p. 3)
 
 ### Burns
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R24</span>
@@ -4051,7 +4051,7 @@ These entries are conditions the renal course cites as causes, associations, com
 - The roughly 50% mortality cited for shock or sepsis, severe burns, or multiorgan failure is a high-acuity ATN statistic and not routine
 
 > [!quote]- Sources
-> [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md|R2]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20]] (RLS pp. 8–9) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (Lecture Slides p. 31) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]]
+> [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20]] (RLS pp. 8–9) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (Lecture Slides p. 31) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
 
 ### Glaucoma, altitude sickness, and epilepsy
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R15, R16</span><span class="cond-aka">Also known as Glaucoma, altitude sickness, epilepsy, and rhabdomyolysis</span>
@@ -4063,7 +4063,7 @@ These entries are conditions the renal course cites as causes, associations, com
 - The renal lectures give no disease-specific management for any of these
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 17–20) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 12–19) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (Case 1)
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 17–20) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 12–19) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (Case 1)
 
 ### Erdheim–Chester disease
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R25</span>
@@ -4077,7 +4077,7 @@ These entries are conditions the renal course cites as causes, associations, com
 *Lecture Slides Photos, R25 · Renal lymphangiectasia and the hairy kidney sign of Erdheim–Chester disease*
 
 > [!quote]- Sources
-> [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS p. 33 · transcript p. 10)
+> [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS p. 33 · transcript p. 10)
 
 ### Uterine fibroids and preterm labor
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role comparator">Comparator</span><span class="cond-lects">Lectures R26, R29</span><span class="cond-aka">Also known as Preterm labor · Uterine fibroids</span>
@@ -4086,7 +4086,7 @@ These entries are conditions the renal course cites as causes, associations, com
 - **Preterm labor** is an IV magnesium use, with excess exposure risk of hypermagnesemia (with preeclampsia and eclampsia)
 
 > [!quote]- Sources
-> [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 48 · transcript pp. 18–19 · Magnesium Notes p. 1) · [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29]] (annotated slides p. 37)
+> [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 48 · transcript pp. 18–19 · Magnesium Notes p. 1) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29]] (annotated slides p. 37)
 
 ### Blue-diaper syndrome, Hartnup disease, alkaptonuria, and porphyria
 <span class="cond-kind">Endocrine and Metabolic Disorders</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R15</span>
@@ -4099,7 +4099,7 @@ These entries are conditions the renal course cites as causes, associations, com
 - The renal source does not teach their mechanisms or workups
 
 > [!quote]- Sources
-> [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS p. 4 · transcript pp. 1, 6)
+> [[R15 Urinalysis - Detailed Notes|R15]] (RLS p. 4 · transcript pp. 1, 6)
 
 ### Shellfish anaphylaxis
 <span class="cond-kind">Systemic and Nonrenal Conditions</span><span class="cond-role incidental">Incidental</span><span class="cond-lects">Lectures R39</span>
@@ -4109,5 +4109,5 @@ These entries are conditions the renal course cites as causes, associations, com
     - Simon also takes acetaminophen and daily ibuprofen for pain and cramps and had an appendectomy
 
 > [!quote]- Sources
-> [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS p. 3 · transcript p. 2)
+> [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS p. 3 · transcript p. 2)
 

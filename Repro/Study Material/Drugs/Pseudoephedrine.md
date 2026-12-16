@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: direct and indirect sympathomimetic
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Pseudoephedrine

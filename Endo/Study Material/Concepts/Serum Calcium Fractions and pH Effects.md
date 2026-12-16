@@ -9,8 +9,9 @@ domains:
   - physiology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Serum Calcium Fractions and pH Effects
@@ -53,4 +54,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed note]] · [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 detailed note]] · [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]] · [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 detailed note]] · [[Endo/Study Material/Concepts/Hypocalcemia Causes and Management|Hypocalcemia Causes and Management]]
+[[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed note]] · [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 detailed note]] · [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Diagnostics|Diagnostics Topic]] · [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 detailed note]] · [[Endo/Study Material/Concepts/Hypocalcemia Causes and Management|Hypocalcemia Causes and Management]]

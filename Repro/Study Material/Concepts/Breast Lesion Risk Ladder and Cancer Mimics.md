@@ -10,6 +10,8 @@ domains:
   - Oncology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Breast Lesion Risk Ladder and Cancer Mimics

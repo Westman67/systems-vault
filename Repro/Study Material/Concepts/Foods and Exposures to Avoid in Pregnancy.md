@@ -10,6 +10,8 @@ domains:
   - Nutrition
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Foods and Exposures to Avoid in Pregnancy

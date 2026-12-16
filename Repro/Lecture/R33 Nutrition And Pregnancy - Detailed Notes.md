@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R33 - Nutrition And Pregnancy/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R33 — Nutrition And Pregnancy
@@ -484,5 +484,5 @@ cssclasses:
 - [[Repro/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy|Foods and Exposures to Avoid in Pregnancy]]
 - [[Repro/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]]
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Topics/Clinical|Repro Clinical topic]], [[Repro/Study Material/Topics/Physiology|Repro Physiology topic]], and [[Repro/Study Material/Topics/Pharmacology|Repro Pharmacology topic]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Clinical|Repro Clinical topic]], [[Repro - Physiology|Repro Physiology topic]], and [[Repro - Pharmacology|Repro Pharmacology topic]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]

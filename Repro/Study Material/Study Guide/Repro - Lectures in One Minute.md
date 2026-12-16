@@ -4,12 +4,12 @@ type: lecture-summary-review
 system: Repro
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Repro Lectures in One Minute
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro/Lecture/Lecture Index|Lecture Index]] · [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Lecture Index|Repro - Lecture Index]] · [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 
 > [!info] How this is organized
 > Each lecture's own "in one minute" summary is regrouped here **by subject**, so overlapping lectures sit side by side

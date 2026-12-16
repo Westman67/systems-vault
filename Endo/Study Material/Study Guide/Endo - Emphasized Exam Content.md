@@ -4,7 +4,7 @@ type: emphasized-exam-content
 system: Endo
 status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Endo Emphasized Exam Content
@@ -14,7 +14,7 @@ cssclasses:
 > - **Bold** marks the thing to know, and the subbullet after each item links its lecture note and exact pages or transcript citations
 > - Lectures E3, E11, and E35 state no explicit lecturer emphasis (and E23 preserves a take-home slide without verified exam claims), so those sessions contribute no separate items here
 > - All twelve Scholar Rx Bricks (EX.1 to EX.12) share the [[Endo/Lecture/E0 Scholar Rx Bricks Scope|E0]] scope rule that **the Brick practice questions are quizzed while supplementary boxes are not**
-> - [[Endo/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]]
+> - [[Endo - Comprehensive Study Guide|Endo - Comprehensive Study Guide]] · [[Endo - Conditions Quick HY Review|Endo - Conditions Quick HY Review]]
 
 ## Themes the lecturers repeat
 

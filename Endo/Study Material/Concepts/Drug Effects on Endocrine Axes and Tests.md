@@ -9,8 +9,9 @@ domains:
   - pharmacology
   - diagnostics
 exam_priority: medium
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Drug Effects on Endocrine Axes and Tests
@@ -43,4 +44,4 @@ cssclasses:
 
 ## Related
 
-[[EX.10 Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results - Detailed Notes|EX.10 detailed note]] · [[Endo/Lecture/E0 Scholar Rx Bricks Scope|E0 Scholar Rx Bricks Scope]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]] · [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+[[EX.10 Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results - Detailed Notes|EX.10 detailed note]] · [[Endo/Lecture/E0 Scholar Rx Bricks Scope|E0 Scholar Rx Bricks Scope]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]] · [[Endo - Diagnostics|Diagnostics Topic]]

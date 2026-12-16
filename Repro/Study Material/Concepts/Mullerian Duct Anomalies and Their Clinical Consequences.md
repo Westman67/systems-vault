@@ -10,6 +10,8 @@ domains:
   - Gynecology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Müllerian Duct Anomalies and Their Clinical Consequences

@@ -14,6 +14,8 @@ tags:
   - action-potential
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Action Potential Duration and Rate Adaptation
 

@@ -4,9 +4,9 @@
   "buckets": [
     {
       "bucket": "Physiology",
-      "input_path": "Renal/Study Material/Topics/Physiology.md",
+      "input_path": "Renal/Study Material/Topics/Renal - Physiology.md",
       "input_sha256": "271b0b04c4858f4b2ab163c816fe2ce8ab6658918eb32777d8fb8c1c95eb518c",
-      "output_path": "Renal/Study Material/Topics/Completed/Physiology - Completed.md",
+      "output_path": "Renal/Study Material/Topics/Completed/Renal - Physiology - Completed.md",
       "output_sha256": "fcf23f98fc5e693d8707d7c278f6bfb0e748a0f0fb6bda3140e374ba1981b4e9",
       "items": [
         {
@@ -348,7 +348,7 @@
         {
           "id": "Physiology-R30-02",
           "source_marker": "R30",
-          "source_excerpt": "[[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R30 Acid-Base Balance - Detailed Notes.md|R30 detailed notes]]",
           "destination_heading": "4. Acid–base transport and compensation",
           "status": "mapped"
         },
@@ -413,9 +413,9 @@
     },
     {
       "bucket": "Pathology",
-      "input_path": "Renal/Study Material/Topics/Pathology.md",
+      "input_path": "Renal/Study Material/Topics/Renal - Pathology.md",
       "input_sha256": "d46d053a999d71c23751b79c94b7b847bf2af63674cc3bea8072c57346eec5c4",
-      "output_path": "Renal/Study Material/Topics/Completed/Pathology - Completed.md",
+      "output_path": "Renal/Study Material/Topics/Completed/Renal - Pathology - Completed.md",
       "output_sha256": "05e4717af0d819b7330849cae4000e6feed8002862186de929e19819d9df2cad",
       "items": [
         {
@@ -456,7 +456,7 @@
         {
           "id": "Pathology-R15-02",
           "source_marker": "R15",
-          "source_excerpt": "[[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R15 Urinalysis - Detailed Notes.md|R15 detailed notes]]",
           "destination_heading": "1. Biopsy method and clinical presentation",
           "status": "mapped"
         },
@@ -498,7 +498,7 @@
         {
           "id": "Pathology-R20-01",
           "source_marker": "R20",
-          "source_excerpt": "ATI/ATN, AIN, acute/chronic pyelonephritis, papillary necrosis, and light-chain cast nephropathy. See [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.m",
+          "source_excerpt": "ATI/ATN, AIN, acute/chronic pyelonephritis, papillary necrosis, and light-chain cast nephropathy. See [[Renal/Lecture/R20 Interstitial Diseases (Pathology) - Detailed Notes.m",
           "destination_heading": "3. Tubulointerstitial and vascular injury",
           "status": "mapped"
         },
@@ -519,7 +519,7 @@
         {
           "id": "Pathology-R31-02",
           "source_marker": "R31",
-          "source_excerpt": "[[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md|R31 detailed notes]]",
           "destination_heading": "1. Biopsy method and clinical presentation",
           "status": "mapped"
         },
@@ -547,7 +547,7 @@
         {
           "id": "Pathology-R29-02",
           "source_marker": "R29",
-          "source_excerpt": "[[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes.md|R29 detailed notes]]",
           "destination_heading": "5. Tumors and imaging-pathology relationships",
           "status": "mapped"
         },
@@ -620,9 +620,9 @@
     },
     {
       "bucket": "Pharmacology",
-      "input_path": "Renal/Study Material/Topics/Pharmacology.md",
+      "input_path": "Renal/Study Material/Topics/Renal - Pharmacology.md",
       "input_sha256": "944dc48dbe3a1efe43bec2c0374cf84caf465054c514e52f64a6b96c2e47bb92",
-      "output_path": "Renal/Study Material/Topics/Completed/Pharmacology - Completed.md",
+      "output_path": "Renal/Study Material/Topics/Completed/Renal - Pharmacology - Completed.md",
       "output_sha256": "2e48d641c8a3cf06938ff2984a66196f371f633d0dc57a61272e2e46abb1221a",
       "items": [
         {
@@ -656,7 +656,7 @@
         {
           "id": "Pharmacology-R7-03",
           "source_marker": "R7",
-          "source_excerpt": "| Thiazide, [[Renal/Study Material/Drugs/Hydrochlorothiazide|hydrochlorothiazide]] or chlorothiazide | Distal NCC | Gitelman-like downstream consequences. |",
+          "source_excerpt": "| Thiazide, [[Renal/Study Material/Drugs/Renal - Hydrochlorothiazide|hydrochlorothiazide]] or chlorothiazide | Distal NCC | Gitelman-like downstream consequences. |",
           "destination_heading": "2. Diuretics by nephron segment",
           "status": "mapped"
         },
@@ -747,7 +747,7 @@
         {
           "id": "Pharmacology-R31-02",
           "source_marker": "R31",
-          "source_excerpt": "[[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md|R31 detailed notes]]",
           "destination_heading": "4. CKD and stone-directed treatment",
           "status": "mapped"
         },
@@ -845,7 +845,7 @@
         {
           "id": "Pharmacology-R36-11",
           "source_marker": "R36",
-          "source_excerpt": "This is a case-retrieval map, not a frequency ranking or current prescribing guide. [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.m",
+          "source_excerpt": "This is a case-retrieval map, not a frequency ranking or current prescribing guide. [[Renal/Lecture/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes.m",
           "destination_heading": "5. Drug-related renal injury and prescribing pitfalls",
           "status": "mapped"
         },
@@ -875,9 +875,9 @@
     },
     {
       "bucket": "Diagnostics",
-      "input_path": "Renal/Study Material/Topics/Diagnostics.md",
+      "input_path": "Renal/Study Material/Topics/Renal - Diagnostics.md",
       "input_sha256": "b38cab66c2c60597dd9ac5d4260ea01d33e1483dfea0141edc8d18a967e1ecd5",
-      "output_path": "Renal/Study Material/Topics/Completed/Diagnostics - Completed.md",
+      "output_path": "Renal/Study Material/Topics/Completed/Renal - Diagnostics - Completed.md",
       "output_sha256": "0476f2c1f2edb7f0e9750f07d50aaf09dfdb9167b20b3d16dcc1b0e24b5f95da",
       "items": [
         {
@@ -1037,7 +1037,7 @@
         {
           "id": "Diagnostics-R14-03",
           "source_marker": "R14",
-          "source_excerpt": "See [[Renal/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]] and [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 detailed notes]",
+          "source_excerpt": "See [[Renal/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]] and [[Renal/Lecture/R14 Intro to Renal Pathology - Detailed Notes.md|R14 detailed notes]",
           "destination_heading": "5. Tissue recognition and biopsy pattern",
           "status": "mapped"
         },
@@ -1051,7 +1051,7 @@
         {
           "id": "Diagnostics-R15-02",
           "source_marker": "R15",
-          "source_excerpt": "[[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R15 Urinalysis - Detailed Notes.md|R15 detailed notes]]",
           "destination_heading": "2. Urinalysis and sediment",
           "status": "mapped"
         },
@@ -1163,7 +1163,7 @@
         {
           "id": "Diagnostics-R30-02",
           "source_marker": "R30",
-          "source_excerpt": "[[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R30 Acid-Base Balance - Detailed Notes.md|R30 detailed notes]]",
           "destination_heading": "3. Acid–base tests and case calculations",
           "status": "mapped"
         },
@@ -1184,7 +1184,7 @@
         {
           "id": "Diagnostics-R35-03",
           "source_marker": "R35",
-          "source_excerpt": "[[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes.md|R35 detailed notes]]",
           "destination_heading": "3. Acid–base tests and case calculations",
           "status": "mapped"
         },
@@ -1268,7 +1268,7 @@
         {
           "id": "Diagnostics-R29-02",
           "source_marker": "R29",
-          "source_excerpt": "[[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes.md|R29 detailed notes]]",
           "destination_heading": "6. Imaging, obstruction, and solid masses",
           "status": "mapped"
         },
@@ -1289,7 +1289,7 @@
         {
           "id": "Diagnostics-R31-02",
           "source_marker": "R31",
-          "source_excerpt": "[[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md|R31 detailed notes]]",
           "destination_heading": "7. CKD assessment and drug-event discrimination",
           "status": "mapped"
         },
@@ -1338,7 +1338,7 @@
         {
           "id": "Diagnostics-R36-07",
           "source_marker": "R36",
-          "source_excerpt": "Source thresholds are course teaching and require clinical context. [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36 detailed n",
+          "source_excerpt": "Source thresholds are course teaching and require clinical context. [[Renal/Lecture/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes.md|R36 detailed n",
           "destination_heading": "7. CKD assessment and drug-event discrimination",
           "status": "mapped"
         },
@@ -1432,9 +1432,9 @@
     },
     {
       "bucket": "Clinical",
-      "input_path": "Renal/Study Material/Topics/Clinical.md",
+      "input_path": "Renal/Study Material/Topics/Renal - Clinical.md",
       "input_sha256": "7b30f000ea7f560f2c44d2b7b9a9a9da8136721fe0cb1145a613d340c9a21d40",
-      "output_path": "Renal/Study Material/Topics/Completed/Clinical - Completed.md",
+      "output_path": "Renal/Study Material/Topics/Completed/Renal - Clinical - Completed.md",
       "output_sha256": "33116d2e0cb69f44e22115054309351dce9af094af02757b6949005ea2045f21",
       "items": [
         {
@@ -1615,7 +1615,7 @@
         {
           "id": "Clinical-R15-02",
           "source_marker": "R15",
-          "source_excerpt": "[[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R15 Urinalysis - Detailed Notes.md|R15 detailed notes]]",
           "destination_heading": "4. Renal presentations, syndromes, and filtration cases",
           "status": "mapped"
         },
@@ -1664,7 +1664,7 @@
         {
           "id": "Clinical-R30-02",
           "source_marker": "R30",
-          "source_excerpt": "[[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R30 Acid-Base Balance - Detailed Notes.md|R30 detailed notes]]",
           "destination_heading": "3. Acid–base presentations and escalation",
           "status": "mapped"
         },
@@ -1720,7 +1720,7 @@
         {
           "id": "Clinical-R29-02",
           "source_marker": "R29",
-          "source_excerpt": "[[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes.md|R29 detailed notes]]",
           "destination_heading": "5. Voiding, congenital anatomy, imaging, masses, and stones",
           "status": "mapped"
         },
@@ -1776,7 +1776,7 @@
         {
           "id": "Clinical-R31-02",
           "source_marker": "R31",
-          "source_excerpt": "[[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31 detailed notes]]",
+          "source_excerpt": "[[Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md|R31 detailed notes]]",
           "destination_heading": "6. Treatment, shock, and medication pitfalls",
           "status": "mapped"
         },

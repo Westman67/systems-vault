@@ -13,6 +13,8 @@ modules:
   - Cardiovascular Pharmacology
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Antithrombotic Therapy — Clot Biology, Drug Target, and Reversal
 

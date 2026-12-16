@@ -10,8 +10,9 @@ domains:
   - physiology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Clearance and Solute Handling
@@ -75,4 +76,4 @@ $$
 - What must be assumed before comparing an unknown Cx with Cinulin
 - Why does less excretion than filtered load imply net reabsorption
 
-*Further reading:* [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3]] (RLS pp. 13–19 · Notes pp. 9–11, 14–16) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 19–21 · Lecture Slides pp. 13–14 · transcript pp. 12–13) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (RLS pp. 13–19 · Notes pp. 9–11, 14–16) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 19–21 · Lecture Slides pp. 13–14 · transcript pp. 12–13) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

@@ -4,6 +4,9 @@ type: integration
 system: Pulmonary
 domains: [Diagnostics, Pathology, Microbiology, Clinical, Pharmacology]
 lectures: [P27, P28, P29, P30, P31]
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How radiology and microbiology converge on pulmonary infection
 > [!question] Integrating question
@@ -44,4 +47,4 @@ A compatible syndrome plus a new infiltrate establishes pneumonia even when feve
 Imaging defines distribution and complications; microbiology defines etiology and treatment. When they disagree, revisit sampling quality, host, timing, obstruction, and noninfectious mimics rather than forcing a diagnosis.
 
 ## Related
-- [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|P27]] · [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes|P28]] · [[Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes|P29]] · [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes|P30]] · [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes|P31]]
+- [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27]] · [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|P28]] · [[P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes|P29]] · [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30]] · [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|P31]]

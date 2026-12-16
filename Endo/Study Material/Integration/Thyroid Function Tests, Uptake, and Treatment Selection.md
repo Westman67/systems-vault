@@ -14,8 +14,9 @@ lectures:
   - E18
   - EX.6
   - EX.10
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Thyroid Function Tests, Uptake, and Treatment Selection

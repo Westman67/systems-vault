@@ -5,6 +5,8 @@ system: Pulmonary
 domains: [Physiology, Diagnostics, Clinical]
 lectures: [P8, P21]
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How sleep-disordered breathing connects airway anatomy to ventilatory control
@@ -44,4 +46,4 @@ flowchart TD
 
 OSA therefore is not failure to generate a breath. The patient tries to breathe against a closed pharynx until arousal restores tone. CSA is failure of the signal itself. This is why thoracic and abdominal effort channels are as important as airflow on a diagnostic tracing.
 
-**Lectures:** [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes.md|P8]] · [[Pulmonary/Lecture/P21 - Overview of Sleep Disorders/P21 - Detailed Notes.md|P21]]
+**Lectures:** [[P8 Control of Ventilation - Detailed Notes|P8]] · [[P21 Overview of Sleep Disorders - Detailed Notes|P21]]

@@ -11,6 +11,8 @@ lectures:
   - P19
   - P20
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How pathology explains obstructive pulmonary function patterns
@@ -30,11 +32,11 @@ P5 establishes the physiologic branch: obstruction lowers FEV1/FVC and produces 
 
 Asthma emphasizes reversible smooth-muscle narrowing and mucus. Chronic bronchitis emphasizes mucus and inflamed small airways. Emphysema adds loss of elastic recoil and gas-transfer surface. Bronchiectasis combines fixed structural dilation with dynamic collapse, retained secretions, and irregular airflow.
 
-**Lectures:** [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes.md|P5]] · [[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes.md|P19]]
+**Lectures:** [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5]] · [[P19 Obstructive Diseases and Airway Diseases - Detailed Notes|P19]]
 
 <!-- lecture:P20:start -->
 ## Imaging bridge from P20
 P20 makes the physiology visible. Increased RV and TLC become rib expansion, diaphragm flattening, retrosternal lucency, and a stretched cardiac silhouette. Expiratory HRCT shows retained low-attenuation gas, while CT localizes the structural lesion as emphysema, wall thickening, or bronchiectasis.
 
-**Lecture:** [[Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes.md|P20]]
+**Lecture:** [[P20 Radiology of Obstructive Lung Disease - Detailed Notes|P20]]
 <!-- lecture:P20:end -->

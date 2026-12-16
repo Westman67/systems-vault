@@ -9,8 +9,9 @@ tags:
   - endo/drug
   - endo/diabetes
   - endo/obesity
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Semaglutide
@@ -57,8 +58,8 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Drug Comparator|Endo - Drug Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Endo/Study Material/Drugs/Endo Drug Index|Endo Drug Index]]
 - [[Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]

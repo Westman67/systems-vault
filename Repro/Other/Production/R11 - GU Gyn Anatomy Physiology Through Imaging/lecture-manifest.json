@@ -1,195 +1,195 @@
 {
- "schema_version": 4,
- "build_scope": "notes",
- "completion_status": "notes-complete",
- "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. Only an RLS and a transcript were supplied, with no annotated Lecture Slides, objectives, Lecture Notes, or practice questions. The lecture is part one of a two part series and the next session covers pathology. The extractor set aside the drawings on RLS p. 30 as clip art, so full slide renders of RLS pp. 30 and 32 were added to the export. Pictures by Lecture is not applicable because Repro has no master library. The annotated Lecture Slides PDF (46 notes-page images with typed lecturer notes) was reconciled afterward. It adds three not-required or background cues and a few small teaching points.",
- "topic_exam_guidance_schema_version": 1,
- "pictures_by_lecture_schema_version": 1,
- "picture_quiz_extraction_schema_version": 1,
- "study_visuals_schema_version": 1,
- "system": "Repro",
- "module": "Reproductive Module",
- "lecture_id": "R11",
- "title": "GU Gyn Anatomy Physiology Through Imaging",
- "sources": [
-  {
-   "kind": "rls",
-   "path": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging RLS.pdf",
-   "size": 6027962,
-   "mtime_ns": 1793758883876858050,
-   "sha256": "4878aa02fae65d4f42eb10d85e718782120fc08f588e684b98c8a720fbc3276f",
-   "page_count": 46
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. Only an RLS and a transcript were supplied, with no annotated Lecture Slides, objectives, Lecture Notes, or practice questions. The lecture is part one of a two part series and the next session covers pathology. The extractor set aside the drawings on RLS p. 30 as clip art, so full slide renders of RLS pp. 30 and 32 were added to the export. Pictures by Lecture is not applicable because Repro has no master library. The annotated Lecture Slides PDF (46 notes-page images with typed lecturer notes) was reconciled afterward. It adds three not-required or background cues and a few small teaching points.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R11",
+  "title": "GU Gyn Anatomy Physiology Through Imaging",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging RLS.pdf",
+      "size": 6027962,
+      "mtime_ns": 1793758883876858050,
+      "sha256": "4878aa02fae65d4f42eb10d85e718782120fc08f588e684b98c8a720fbc3276f",
+      "page_count": 46
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+      "size": 100025,
+      "mtime_ns": 1793762194193343625,
+      "sha256": "554c7bfbb142a2d50ec3f33c790db324de15ec3c41dc578c2d15d8efba30783b",
+      "page_count": 16
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R11 GU_Gyn Anatomy and Physiology Through Imaging Lecture Slides.pdf",
+      "size": 18621060,
+      "mtime_ns": 1794426076729361610,
+      "sha256": "7772de0e6913a54cd9f63043563b63c8d7b219079c00cf18be8d86a0496e86a9",
+      "page_count": 53
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences.md",
+      "Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole.md",
+      "Repro/Study Material/Concepts/Testicular Descent and Torsion.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R11 - GU Gyn Anatomy Physiology Through Imaging/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Urogenital Malformations.md",
+      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
+      "Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy.md",
+      "Repro/Study Material/Conditions/Cancer.md"
+    ]
   },
-  {
-   "kind": "transcript",
-   "path": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
-   "size": 100025,
-   "mtime_ns": 1793762194193343625,
-   "sha256": "554c7bfbb142a2d50ec3f33c790db324de15ec3c41dc578c2d15d8efba30783b",
-   "page_count": 16
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-08T13:00:00-05:00",
+    "rls_reconciliation_complete": true,
+    "annotated_slides_reconciliation_complete": true
   },
-  {
-   "kind": "annotated_slides",
-   "path": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU_Gyn Anatomy and Physiology Through Imaging Lecture Slides.pdf",
-   "size": 18621060,
-   "mtime_ns": 1794426076729361610,
-   "sha256": "7772de0e6913a54cd9f63043563b63c8d7b219079c00cf18be8d86a0496e86a9",
-   "page_count": 53
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R11",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R11/_extraction_index.csv",
+    "source_sha256": {
+      "R11 GU:Gyn Anatomy:Physiology Through Imaging RLS.pdf": "4878aa02fae65d4f42eb10d85e718782120fc08f588e684b98c8a720fbc3276f"
+    },
+    "image_count": 162,
+    "reviewed_count": 162,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Amnion 7 to 8 Weeks Ultrasound - EM.png",
+      "Ampulla of Ductus Deferens MRI - EM.png",
+      "Androgen Insensitivity Syndrome Pathway - Diagram.png",
+      "Anteverted and Retroverted Uterus Transabdominal Ultrasound - EM.png",
+      "Anteverted and Retroverted Uterus Transvaginal Ultrasound - EM.png",
+      "Bicornuate Uterus Single Cervix - Diagram.png",
+      "Complete Androgen Insensitivity Syndrome - Diagram.png",
+      "Complete Mole Gross - Gross.png",
+      "Complete Mole Ultrasound Snowstorm - EM.png",
+      "Complete and Partial Mole Genetics Table - Table.png",
+      "Cryptorchid Testes in Complete AIS MRI - EM.png",
+      "Double Decidual Sign - Diagram.png",
+      "Double Decidual Sign Ultrasound - EM.png",
+      "Early Pregnancy Implantation full slide - Diagram.png",
+      "Early Proliferative Endometrium Ultrasound - EM.png",
+      "Embryo Adjacent to Yolk Sac 6 Weeks Ultrasound - EM.png",
+      "Endometrial Cycle Ultrasound Features - Table.png",
+      "Epididymis Head Body and Tail Diagram - Diagram.png",
+      "Epididymis Tunica Albuginea and Vaginalis Ultrasound - EM.png",
+      "Fallopian Tube Hysterosalpingogram - EM.png",
+      "Fallopian Tube Segments - Diagram.png",
+      "Fallopian Tube Ultrasound - EM.png",
+      "Fallopian Tube and Ovary MRI - EM.png",
+      "Follicular Phase Ovary Ultrasound - EM.png",
+      "IUD in One Horn of a Bicornuate Uterus Ultrasound - EM.png",
+      "Late Proliferative Endometrium Triple Line Ultrasound - EM.png",
+      "Luteal Phase Corpus Luteum Ultrasound - EM.png",
+      "Male Pelvis Netter Drawing and Sagittal MRI - Diagram.png",
+      "Male Urethra Anatomy and Retrograde Urethrogram - Diagram.png",
+      "Mediastinum Testis Ultrasound - EM.png",
+      "Menstrual Cycle Hormones and Endometrium - Diagram.png",
+      "Mullerian Duct Anomalies Uterus full slide - Diagram.png",
+      "Mullerian Duct Formation Fusion and Resorption - Diagram.png",
+      "Normal Ovary Follicle Stages - Diagram.png",
+      "Ovary Cortex and Medulla Diagram - Diagram.png",
+      "Ovary Transvaginal Ultrasound - EM.png",
+      "Partial Mole Gross - Gross.png",
+      "Partial Mole Ultrasound - EM.png",
+      "Partial and Complete Molar Pregnancy - Diagram.png",
+      "Path of Testicular Descent - Diagram.png",
+      "Postmenopausal Endometrium Ultrasound - EM.png",
+      "Pregnancy in One Horn of a Bicornuate Uterus Ultrasound - EM.png",
+      "Processus Vaginalis and Tunica Vaginalis - Diagram.png",
+      "Prostate Central and Peripheral Zones MRI - EM.png",
+      "Prostate Transverse Ultrasound - EM.png",
+      "Prostate and Seminal Vesicle CT - EM.png",
+      "Sagittal Pelvis MRI Uterus Labeled - EM.png",
+      "Secondary Yolk Sac 5.5 Weeks Ultrasound - EM.png",
+      "Secretory Phase Endometrium Ultrasound - EM.png",
+      "Seminal Vesicles full slide - Diagram.png",
+      "Septated vs Bicornuate Uterus full slide - Diagram.png",
+      "Sexually Indifferent Gonads to XY and XX Tracts - Diagram.png",
+      "Testicular Torsion Types and Bell Clapper Deformity - Diagram.png",
+      "Testis Anatomy Tunica Albuginea and Vaginalis - Diagram.png",
+      "Twin Pregnancy in a Bicornuate Uterus MRI - EM.png",
+      "Twin Pregnancy in a Bicornuate Uterus Ultrasound - EM.png",
+      "Umbilical Cord Insertion into Placenta Doppler - EM.png",
+      "Umbilical Cord with Herniated Bowel Ultrasound - EM.png",
+      "Uterine Didelphys Two Cervices MRI - EM.png",
+      "Uterine Didelphys with Vaginal Septum - Diagram.png",
+      "Vaginal Septum MRI - EM.png",
+      "Yolk Sac Embryo Amnion and Chorionic Cavity Ultrasound - EM.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R11",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R11",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  },
+  "third_party_photos": {
+    "lecture_folder": null,
+    "media_copy_root": "Repro/Other/Media/3rd Party/R11",
+    "embedded": [
+      "Choriocarcinoma - Histology.png",
+      "Choriocarcinoma cannonball lung metastases - Radiograph.png",
+      "Hydrocele - Clinical Photo.png",
+      "Normal testis hydrocele spermatocele varicocele and torsion - Diagram.png",
+      "Septate and bicornuate uterus hysterosalpingograms - Radiograph.png",
+      "Testicular torsion - Gross.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/Boards and Beyond Slides",
+        "files": [
+          "Testicular torsion - Gross.png"
+        ]
+      },
+      {
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Choriocarcinoma - Histology.png",
+          "Choriocarcinoma cannonball lung metastases - Radiograph.png",
+          "Hydrocele - Clinical Photo.png",
+          "Normal testis hydrocele spermatocele varicocele and torsion - Diagram.png",
+          "Septate and bicornuate uterus hysterosalpingograms - Radiograph.png"
+        ]
+      }
+    ]
   }
- ],
- "outputs": {
-  "detailed_notes": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md",
-  "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
-  "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
-  "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
-  "topics": [
-   "Repro/Study Material/Topics/Physiology.md",
-   "Repro/Study Material/Topics/Pathology.md",
-   "Repro/Study Material/Topics/Clinical.md"
-  ],
-  "concepts": [
-   "Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences.md",
-   "Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole.md",
-   "Repro/Study Material/Concepts/Testicular Descent and Torsion.md"
-  ],
-  "drugs": [],
-  "integration": [],
-  "lecturer_emphasis_ledger": "Repro/Other/Production/R11 - GU Gyn Anatomy Physiology Through Imaging/lecturer-emphasis-ledger.json",
-  "condition_comparators": [
-   "Repro/Study Material/Conditions/Disorders of Sex Development.md",
-   "Repro/Study Material/Conditions/Urogenital Malformations.md",
-   "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
-   "Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy.md",
-   "Repro/Study Material/Conditions/Cancer.md"
-  ]
- },
- "validation": {
-  "source_review_complete": true,
-  "topic_exam_guidance_complete": true,
-  "unresolved_educational_units": 0,
-  "checked_at": "2026-11-08T13:00:00-05:00",
-  "rls_reconciliation_complete": true,
-  "annotated_slides_reconciliation_complete": true
- },
- "study_visuals": {
-  "status": "complete",
-  "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R11",
-  "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R11/_extraction_index.csv",
-  "source_sha256": {
-   "R11 GU:Gyn Anatomy:Physiology Through Imaging RLS.pdf": "4878aa02fae65d4f42eb10d85e718782120fc08f588e684b98c8a720fbc3276f"
-  },
-  "image_count": 162,
-  "reviewed_count": 162,
-  "verified": true,
-  "embedded_in_detailed_note": [
-   "Amnion 7 to 8 Weeks Ultrasound - EM.png",
-   "Ampulla of Ductus Deferens MRI - EM.png",
-   "Androgen Insensitivity Syndrome Pathway - Diagram.png",
-   "Anteverted and Retroverted Uterus Transabdominal Ultrasound - EM.png",
-   "Anteverted and Retroverted Uterus Transvaginal Ultrasound - EM.png",
-   "Bicornuate Uterus Single Cervix - Diagram.png",
-   "Complete Androgen Insensitivity Syndrome - Diagram.png",
-   "Complete Mole Gross - Gross.png",
-   "Complete Mole Ultrasound Snowstorm - EM.png",
-   "Complete and Partial Mole Genetics Table - Table.png",
-   "Cryptorchid Testes in Complete AIS MRI - EM.png",
-   "Double Decidual Sign - Diagram.png",
-   "Double Decidual Sign Ultrasound - EM.png",
-   "Early Pregnancy Implantation full slide - Diagram.png",
-   "Early Proliferative Endometrium Ultrasound - EM.png",
-   "Embryo Adjacent to Yolk Sac 6 Weeks Ultrasound - EM.png",
-   "Endometrial Cycle Ultrasound Features - Table.png",
-   "Epididymis Head Body and Tail Diagram - Diagram.png",
-   "Epididymis Tunica Albuginea and Vaginalis Ultrasound - EM.png",
-   "Fallopian Tube Hysterosalpingogram - EM.png",
-   "Fallopian Tube Segments - Diagram.png",
-   "Fallopian Tube Ultrasound - EM.png",
-   "Fallopian Tube and Ovary MRI - EM.png",
-   "Follicular Phase Ovary Ultrasound - EM.png",
-   "IUD in One Horn of a Bicornuate Uterus Ultrasound - EM.png",
-   "Late Proliferative Endometrium Triple Line Ultrasound - EM.png",
-   "Luteal Phase Corpus Luteum Ultrasound - EM.png",
-   "Male Pelvis Netter Drawing and Sagittal MRI - Diagram.png",
-   "Male Urethra Anatomy and Retrograde Urethrogram - Diagram.png",
-   "Mediastinum Testis Ultrasound - EM.png",
-   "Menstrual Cycle Hormones and Endometrium - Diagram.png",
-   "Mullerian Duct Anomalies Uterus full slide - Diagram.png",
-   "Mullerian Duct Formation Fusion and Resorption - Diagram.png",
-   "Normal Ovary Follicle Stages - Diagram.png",
-   "Ovary Cortex and Medulla Diagram - Diagram.png",
-   "Ovary Transvaginal Ultrasound - EM.png",
-   "Partial Mole Gross - Gross.png",
-   "Partial Mole Ultrasound - EM.png",
-   "Partial and Complete Molar Pregnancy - Diagram.png",
-   "Path of Testicular Descent - Diagram.png",
-   "Postmenopausal Endometrium Ultrasound - EM.png",
-   "Pregnancy in One Horn of a Bicornuate Uterus Ultrasound - EM.png",
-   "Processus Vaginalis and Tunica Vaginalis - Diagram.png",
-   "Prostate Central and Peripheral Zones MRI - EM.png",
-   "Prostate Transverse Ultrasound - EM.png",
-   "Prostate and Seminal Vesicle CT - EM.png",
-   "Sagittal Pelvis MRI Uterus Labeled - EM.png",
-   "Secondary Yolk Sac 5.5 Weeks Ultrasound - EM.png",
-   "Secretory Phase Endometrium Ultrasound - EM.png",
-   "Seminal Vesicles full slide - Diagram.png",
-   "Septated vs Bicornuate Uterus full slide - Diagram.png",
-   "Sexually Indifferent Gonads to XY and XX Tracts - Diagram.png",
-   "Testicular Torsion Types and Bell Clapper Deformity - Diagram.png",
-   "Testis Anatomy Tunica Albuginea and Vaginalis - Diagram.png",
-   "Twin Pregnancy in a Bicornuate Uterus MRI - EM.png",
-   "Twin Pregnancy in a Bicornuate Uterus Ultrasound - EM.png",
-   "Umbilical Cord Insertion into Placenta Doppler - EM.png",
-   "Umbilical Cord with Herniated Bowel Ultrasound - EM.png",
-   "Uterine Didelphys Two Cervices MRI - EM.png",
-   "Uterine Didelphys with Vaginal Septum - Diagram.png",
-   "Vaginal Septum MRI - EM.png",
-   "Yolk Sac Embryo Amnion and Chorionic Cavity Ultrasound - EM.png"
-  ],
-  "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R11",
-  "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R11",
-  "secondary_crops_used": []
- },
- "pictures_by_lecture": {
-  "excluded": true,
-  "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
- },
- "picture_quiz_extraction": {
-  "excluded": true,
-  "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
-  "acquisition": "manual",
-  "status": "awaiting_user_images",
-  "image_root": null
- },
- "third_party_photos": {
-  "lecture_folder": null,
-  "media_copy_root": "Repro/Other/Media/3rd Party/R11",
-  "embedded": [
-   "Choriocarcinoma - Histology.png",
-   "Choriocarcinoma cannonball lung metastases - Radiograph.png",
-   "Hydrocele - Clinical Photo.png",
-   "Normal testis hydrocele spermatocele varicocele and torsion - Diagram.png",
-   "Septate and bicornuate uterus hysterosalpingograms - Radiograph.png",
-   "Testicular torsion - Gross.png"
-  ],
-  "returned_to_pool": [],
-  "returned_at": null,
-  "additional_sources": [
-   {
-    "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Boards and Beyond Slides",
-    "files": [
-     "Testicular torsion - Gross.png"
-    ]
-   },
-   {
-    "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
-    "files": [
-     "Choriocarcinoma - Histology.png",
-     "Choriocarcinoma cannonball lung metastases - Radiograph.png",
-     "Hydrocele - Clinical Photo.png",
-     "Normal testis hydrocele spermatocele varicocele and torsion - Diagram.png",
-     "Septate and bicornuate uterus hysterosalpingograms - Radiograph.png"
-    ]
-   }
-  ]
- }
 }

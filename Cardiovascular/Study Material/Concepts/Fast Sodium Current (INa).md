@@ -14,6 +14,8 @@ tags:
   - ionic-current
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Fast Sodium Current (INa)
 

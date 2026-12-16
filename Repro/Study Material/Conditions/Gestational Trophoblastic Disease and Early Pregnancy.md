@@ -5,7 +5,7 @@ system: Repro
 topic: Gestational trophoblastic disease and early pregnancy
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Gestational Trophoblastic Disease and Early Pregnancy
@@ -283,4 +283,4 @@ flowchart TD
 - [[Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Complete Versus Partial Hydatidiform Mole]]
 - [[Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift|hCG Rescue and the Luteal-Placental Shift]]
 - [[Urogenital Malformations|Urogenital Malformations]] for the septate uterus
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Pathology|Pathology Topic]]

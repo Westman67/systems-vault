@@ -9,8 +9,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # MEN Syndromes and Neuroendocrine Tumors Compared
@@ -52,4 +53,4 @@ cssclasses:
 
 ## Related
 
-[[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 detailed note]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 detailed note]] · [[Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid Tumors and Familial Hyperparathyroidism]]
+[[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 detailed note]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 detailed note]] · [[Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid Tumors and Familial Hyperparathyroidism]]

@@ -11,6 +11,8 @@ tags:
   - property-of-cardiac-cells
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Excitability
 

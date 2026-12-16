@@ -8,8 +8,9 @@ domains:
   - pathology
   - physiology
 exam_priority: medium
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Hypothalamic Nuclei and Lesion Syndromes
@@ -41,4 +42,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]] · [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]] · [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

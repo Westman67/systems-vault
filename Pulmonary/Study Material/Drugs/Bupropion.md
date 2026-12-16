@@ -6,6 +6,9 @@ system: Pulmonary
 class: [Non-nicotine tobacco-cessation medication]
 lecture_ids: [P15]
 tags: [pulmonary, smoking-cessation]
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Bupropion
@@ -40,5 +43,5 @@ Varenicline was presented as having greater success in the lecture comparison, b
 - Counseling and follow-up are essential rather than optional add-ons
 
 ## Related
-- [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|P15 lecture note]]
+- [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 lecture note]]
 - [[Varenicline|Varenicline]]

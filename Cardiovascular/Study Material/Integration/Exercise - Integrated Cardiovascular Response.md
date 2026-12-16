@@ -14,6 +14,8 @@ modules:
   - Cardiac Cycle
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Exercise — Integrated Cardiovascular Response
 

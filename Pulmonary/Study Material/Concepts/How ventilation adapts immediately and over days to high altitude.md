@@ -9,6 +9,9 @@ domains:
   - Physiology
   - Clinical
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How ventilation adapts immediately and over days to high altitude
@@ -26,6 +29,6 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
-- [[Pulmonary/Study Material/Topics/Clinical#P8 — Control of Ventilation|Clinical — P8]]
+- [[Pulmonary - Clinical#P8 — Control of Ventilation|Clinical — P8]]
 - [[Why the oxygen-hemoglobin dissociation curve shifts right or left|Why the oxygen-hemoglobin dissociation curve shifts right or left]]
-- [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes|Lecture note]]
+- [[P8 Control of Ventilation - Detailed Notes|Lecture note]]

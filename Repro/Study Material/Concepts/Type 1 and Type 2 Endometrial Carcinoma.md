@@ -10,6 +10,8 @@ domains:
   - Oncology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Type 1 and Type 2 Endometrial Carcinoma

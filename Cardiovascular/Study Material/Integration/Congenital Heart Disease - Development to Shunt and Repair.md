@@ -4,6 +4,8 @@ type: integration
 tags: [cardiovascular, congenital-heart-disease, integration]
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Congenital Heart Disease — Development to Shunt and Repair
 

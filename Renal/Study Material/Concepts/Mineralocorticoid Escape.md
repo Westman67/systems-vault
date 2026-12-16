@@ -5,8 +5,9 @@ type: concept
 system: Renal
 domains: [physiology, clinical]
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Mineralocorticoid Escape
@@ -63,4 +64,4 @@ flowchart LR
 - Which proximal-tubule Starling forces change with volume expansion
 - Why can hypokalemia persist after Na⁺ balance is re-established
 
-*Further reading:* [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 33–37 · Lecture Slides pp. 21–22 · transcript pp. 14–15) · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]] · [[Renal/Study Material/Topics/Physiology.md|Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]]
+*Further reading:* [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 33–37 · Lecture Slides pp. 21–22 · transcript pp. 14–15) · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]]

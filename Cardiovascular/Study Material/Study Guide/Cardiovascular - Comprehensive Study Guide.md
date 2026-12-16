@@ -5,6 +5,8 @@ system: Cardiovascular
 scope: C1-C39
 status: complete
 source: Cardiovascular/Study Material/Study Guide/Cardiovascular - Running Study Guide.md
+cssclasses:
+  - study-guide
 ---
 
 # Cardiovascular — Comprehensive Study Guide
@@ -20,27 +22,27 @@ source: Cardiovascular/Study Material/Study Guide/Cardiovascular - Running Study
 - [[Cardiovascular Drug Index|Drug Index]]
 - [[Cardiovascular - Organisms Mentioned|Organism Review]]
 - [[Cardiovascular - Running Study Guide|Running Study Guide]]
-- [[Cardiovascular/Lecture/Lecture Index|C1–C39 Lecture Index]]
+- [[Cardiovascular - Lecture Index|C1–C39 Lecture Index]]
 
 ## 1. Physiology and hemodynamics
 
-![[Cardiovascular/Study Material/Topics/Completed/Physiology - Completed]]
+![[Cardiovascular - Physiology - Completed]]
 
 ## 2. Diagnostics and tracings
 
-![[Cardiovascular/Study Material/Topics/Completed/Diagnostics - Completed]]
+![[Cardiovascular - Diagnostics - Completed]]
 
 ## 3. Pathology and morphology
 
-![[Cardiovascular/Study Material/Topics/Completed/Pathology - Completed]]
+![[Cardiovascular - Pathology - Completed]]
 
 ## 4. Pharmacology
 
-![[Cardiovascular/Study Material/Topics/Completed/Pharmacology - Completed]]
+![[Cardiovascular - Pharmacology - Completed]]
 
 ## 5. Clinical cardiology and management
 
-![[Cardiovascular/Study Material/Topics/Completed/Clinical - Completed]]
+![[Cardiovascular - Clinical - Completed]]
 
 ## 6. C39 congenital integration
 
@@ -59,7 +61,7 @@ source: Cardiovascular/Study Material/Study Guide/Cardiovascular - Running Study
 
 ## Cardiorespiratory overlap
 
-After the Cardio pass, use [[Cardiorespiratory Formative Hub|Cardiorespiratory Formative]] to retrieve pulmonary vascular resistance, gas exchange, oxygen delivery, pulmonary edema, pulmonary hypertension, PE/RV strain, and shared pharmacology.
+After the Cardio pass, use [[Pulmonary/Pulmonary Hub|Pulmonary Hub]] and [[Pulmonary/Study Material/Integration/How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension|Pulmonary Hypertension & PE Integration]] to retrieve pulmonary vascular resistance, gas exchange, oxygen delivery, pulmonary edema, pulmonary hypertension, PE/RV strain, and shared pharmacology.
 
 ## Scope limitation
 

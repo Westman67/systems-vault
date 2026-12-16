@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R32 - GU Radiology Cases/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R32 — GU Radiology Cases
@@ -472,5 +472,5 @@ cssclasses:
 - [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia]]
 - [[Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis]]
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Topics/Pathology|Repro Pathology topic]], [[Repro/Study Material/Topics/Clinical|Repro Clinical topic]], and [[Repro/Study Material/Topics/Physiology|Repro Physiology topic]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Pathology|Repro Pathology topic]], [[Repro - Clinical|Repro Clinical topic]], and [[Repro - Physiology|Repro Physiology topic]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]

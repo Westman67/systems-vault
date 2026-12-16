@@ -10,8 +10,9 @@ domains:
   - pharmacology
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Osteoporosis and Paget Disease Drug Therapy
@@ -54,4 +55,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 detailed note]] · [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed note]] · [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]] · [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 detailed note]] · [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed note]] · [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]] · [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]] · [[Endo - Pathology|Pathology Topic]]

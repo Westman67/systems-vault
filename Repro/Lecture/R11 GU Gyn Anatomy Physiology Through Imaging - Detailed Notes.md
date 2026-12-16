@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R11 - GU Gyn Anatomy Physiology Through Imaging/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R11 — GU Gyn Anatomy Physiology Through Imaging
@@ -901,9 +901,9 @@ flowchart TD
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Physiology|Physiology Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Müllerian Duct Anomalies and Their Clinical Consequences]]
 - [[Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Complete Versus Partial Hydatidiform Mole]]
 - [[Repro/Study Material/Concepts/Testicular Descent and Torsion|Testicular Descent and Torsion]]
@@ -911,5 +911,5 @@ flowchart TD
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R9 Reproductive Histology - Detailed Notes|R9 Reproductive Histology]]
 - [[R10 Gyn Pathology I - Detailed Notes|R10 Gyn Pathology I]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

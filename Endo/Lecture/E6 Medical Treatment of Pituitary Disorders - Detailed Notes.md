@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E6 - Medical Treatment of Pituitary Disorders/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E6 — Medical Treatment of Pituitary Disorders
@@ -955,18 +955,18 @@ flowchart TD
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology|Peptide and Protein Hormone Pharmacology]]
 - [[Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy|GnRH Analogs and Gonadotropin Therapy]]
 - [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]]
 - [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
 - [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Pituitary and Water Balance Disorders|Pituitary and Water Balance Condition Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 Physiology of the Hypothalamus and Pituitary]]
 - [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 Pathology of Hypothalamus and Pituitary]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

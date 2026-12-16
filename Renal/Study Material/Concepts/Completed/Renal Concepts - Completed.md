@@ -6,7 +6,7 @@ layer: Concepts
 status: complete
 source: Renal/Study Material/Concepts/
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Concepts
@@ -140,7 +140,7 @@ flowchart LR
 - Compare equally sized positive, neutral, and negative molecules
 - Explain why a small negative molecule does not violate the size-and-charge model
 
-*Further reading:* [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1 detailed notes]] (S2 pp. 2–3 · S5 p. 6 · S6 pp. 7–9 · S8 pp. 9–10) · [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3 applies this barrier to solvent drag and σ]] · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]] (S2 pp. 2–3 · S5 p. 6 · S6 pp. 7–9 · S8 pp. 9–10) · [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 applies this barrier to solvent drag and σ]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]]
 
@@ -204,7 +204,7 @@ $$
 - Why can lowering albumin raise filtration in a fixed-pressure exercise
 - How can a high σ reduce solute passage even with outward water flow
 
-*Further reading:* [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3]] (RLS pp. 9–11 · Notes pp. 3, 5–8) · [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Clinical|Clinical]]
+*Further reading:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (RLS pp. 9–11 · Notes pp. 3, 5–8) · [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]]
 
 *Individual note* [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]]
 
@@ -269,7 +269,7 @@ $$
 - What must be assumed before comparing an unknown Cx with Cinulin
 - Why does less excretion than filtered load imply net reabsorption
 
-*Further reading:* [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3]] (RLS pp. 13–19 · Notes pp. 9–11, 14–16) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 19–21 · Lecture Slides pp. 13–14 · transcript pp. 12–13) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (RLS pp. 13–19 · Notes pp. 9–11, 14–16) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 19–21 · Lecture Slides pp. 13–14 · transcript pp. 12–13) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]]
 
@@ -324,7 +324,7 @@ $$
 - What fails when PAH transport saturates
 - Why divide RPF by 1 − hematocrit to obtain RBF
 
-*Further reading:* [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes|R4]] (RLS pp. 6–8 · Notes pp. 3, 9–10 · transcript Part 2 pp. 1–2 · Quiz pp. 1–3) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]]
+*Further reading:* [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4]] (RLS pp. 6–8 · Notes pp. 3, 9–10 · transcript Part 2 pp. 1–2 · Quiz pp. 1–3) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]]
 
 *Individual note* [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]]
 
@@ -375,7 +375,7 @@ $$
 - What does the asterisk beside efferent constriction qualify
 - Why is 42 mmHg not a universal filtration threshold
 
-*Further reading:* [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes|R4]] (RLS pp. 15–20, 23–25 · Notes pp. 6–8 · transcript Part 3 pp. 2–4 · Part 4 pp. 1–3) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]]
+*Further reading:* [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4]] (RLS pp. 15–20, 23–25 · Notes pp. 6–8 · transcript Part 3 pp. 2–4 · Part 4 pp. 1–3) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]]
 
 *Individual note* [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]]
 
@@ -441,7 +441,7 @@ flowchart LR
 - What happens to each arteriole when macula-densa NaCl falls
 - Why is the low-pressure efferent response only mild
 
-*Further reading:* [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5]] (RLS pp. 6–13, 38–39 · Notes pp. 3–7 · transcript Part 2 pp. 3–6) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]]
+*Further reading:* [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]] (RLS pp. 6–13, 38–39 · Notes pp. 3–7 · transcript Part 2 pp. 3–6) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]]
 
 *Individual note* [[Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|Tubuloglomerular Feedback and the JGA]]
 
@@ -499,7 +499,7 @@ flowchart LR
 - Which volume state releases ANP, and how does its Na⁺ handling differ from AngII
 - Why can NSAID inhibition of prostaglandins lower GFR
 
-*Further reading:* [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5]] (RLS pp. 17–29 · Notes pp. 9–12 · transcript Part 3 pp. 1–6) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]]
+*Further reading:* [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]] (RLS pp. 17–29 · Notes pp. 9–12 · transcript Part 3 pp. 1–6) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]]
 
 *Individual note* [[Renal/Study Material/Concepts/Vasoactive Control of Renal Filtration|Vasoactive Control of Renal Filtration]]
 
@@ -581,7 +581,7 @@ flowchart LR
 - Why is a plasma glucose threshold not interchangeable with Tm in mg/min
 - Why can an increase in peritubular Pcap reduce Na⁺ reabsorption even if GFR is autoregulated
 
-*Further reading:* [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes|R6]] (RLS pp. 22–28 · Notes pp. 8–14) · [[Renal/Study Material/Topics/Physiology|Renal Physiology]] · [[Renal/Study Material/Topics/Diagnostics|Renal Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6]] (RLS pp. 22–28 · Notes pp. 8–14) · [[Renal - Physiology|Renal Physiology]] · [[Renal - Diagnostics|Renal Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]]
 
@@ -618,7 +618,7 @@ flowchart LR
 - Why can ADH not compensate fully for low urea or medullary washout
 - How do countercurrent multiplication and vasa-recta exchange differ
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 5–8, 11–12, 16 · Notes pp. 3–5 · transcript Part 2) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 5–8, 11–12, 16 · Notes pp. 3–5 · transcript Part 2) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|Countercurrent Gradient and Urine Concentration]]
 
@@ -693,7 +693,7 @@ flowchart LR
 - Why is a medullary gradient required even after AQP2 insertion
 - What separates central DI, nephrogenic DI, and primary polydipsia
 
-*Further reading:* [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8]] (RLS pp. 9–10, 35–36 · Notes pp. 5–6, 6, 10–11 · transcript Part 2 pp. 3–5) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 40–41) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 37–42 · transcript pp. 13–14, 17–18) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 19–24, 32–40 · Hypernatremia Guide pp. 15–17) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (RLS pp. 21–25 · Lecture Slides pp. 17–20, 28 · transcript pp. 18–23, 29) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|Countercurrent Gradient]]
+*Further reading:* [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 9–10, 35–36 · Notes pp. 5–6, 6, 10–11 · transcript Part 2 pp. 3–5) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 40–41) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 37–42 · transcript pp. 13–14, 17–18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 19–24, 32–40 · Hypernatremia Guide pp. 15–17) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (RLS pp. 21–25 · Lecture Slides pp. 17–20, 28 · transcript pp. 18–23, 29) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|Countercurrent Gradient]]
 
 *Individual note* [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH, Aquaporins and Water Balance]]
 
@@ -736,7 +736,7 @@ $$
 - Which ratio yields negative free-water clearance, and why
 - Why is a negative sign not literally negative water in the urine
 
-*Further reading:* [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8]] (RLS p. 13 · Notes pp. 7–8 · transcript Part 3 pp. 1–2) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS p. 32) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 40–42 · transcript pp. 17–18) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 32–40) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and AQP2]]
+*Further reading:* [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS p. 13 · Notes pp. 7–8 · transcript Part 3 pp. 1–2) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS p. 32) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 40–42 · transcript pp. 17–18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 32–40) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and AQP2]]
 
 *Individual note* [[Renal/Study Material/Concepts/Free Water Clearance|Free Water Clearance]]
 
@@ -804,7 +804,7 @@ flowchart LR
 - Why do raised ECF K⁺ and raised tubular flow increase renal K⁺ loss
 - Which renin and Ang II pattern separates primary from secondary aldosterone excess
 
-*Further reading:* [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8]] (RLS pp. 6, 16 · Notes pp. 4, 9 · transcript Parts 2 and 4) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 17–22 · transcript pp. 6–7, 14) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6–8, 23–25 · Lecture Slides pp. 6, 11–16 · transcript pp. 7–12) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]]
+*Further reading:* [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 6, 16 · Notes pp. 4, 9 · transcript Parts 2 and 4) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 17–22 · transcript pp. 6–7, 14) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6–8, 23–25 · Lecture Slides pp. 6, 11–16 · transcript pp. 7–12) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]]
 
 *Individual note* [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion|Aldosterone and Potassium Secretion]]
 
@@ -862,7 +862,7 @@ flowchart LR
 - Which proximal-tubule Starling forces change with volume expansion
 - Why can hypokalemia persist after Na⁺ balance is re-established
 
-*Further reading:* [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 33–37 · Lecture Slides pp. 21–22 · transcript pp. 14–15) · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]] · [[Renal/Study Material/Topics/Physiology.md|Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]]
+*Further reading:* [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 33–37 · Lecture Slides pp. 21–22 · transcript pp. 14–15) · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Mineralocorticoid Escape|Mineralocorticoid Escape]]
 
@@ -929,7 +929,7 @@ flowchart TD
 - How does α-intercalated K⁺ rescue contribute to alkalosis
 - Why does direct ENaC block spare K⁺
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 12, 14, 16, 19 · Notes pp. 12–14 · Lecture Slides pp. 13–14 · transcript Part 3) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 12, 14, 16, 19 · Notes pp. 12–14 · Lecture Slides pp. 13–14 · transcript Part 3) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]]
 
@@ -982,7 +982,7 @@ flowchart LR
 - Why can a thiazide yield low urine calcium but low serum magnesium
 - Why may potassium replacement fail until magnesium is restored
 
-*Further reading:* [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 9–14, 27–38, 46 · transcript pp. 6–8, 15–17 · pre-lecture pp. 3–6) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
+*Further reading:* [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 9–14, 27–38, 46 · transcript pp. 6–8, 15–17 · pre-lecture pp. 3–6) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]]
 
@@ -1048,7 +1048,7 @@ flowchart LR
 - Why can a loop impair both dilution and concentration while a thiazide impairs only dilution
 - Why is amiloride useful in Liddle syndrome when spironolactone is not
 
-*Further reading:* [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 5–25 · Pre Lecture p. 3) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 7–24) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 5–25 · Pre Lecture p. 3) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 7–24) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
@@ -1136,7 +1136,7 @@ $$
 - State the exact denominators of osmolality and osmolarity
 - Identify the missing membrane information before predicting tonicity from total particles
 
-*Further reading:* [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1]] (S3 pp. 1–4 · S9 pp. 5–15) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 6–10) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 7–8, 12–15) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 26–30) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1]] (S3 pp. 1–4 · S9 pp. 5–15) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 6–10) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 7–8, 12–15) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 26–30) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]]
 
@@ -1191,7 +1191,7 @@ $$
 - Why does losing hypotonic sweat create a hyperosmotic body state
 - What additional measurement is needed to establish orthostatic hypotension from one standing BP
 
-*Further reading:* [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes|R2]] (RLS pp. 29–49 · Lecture Slides pp. 24, 30 · transcript Part 6 pp. 3–7) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 27–36, 45–48) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 11–18, 41–46) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38 case]] (RLS pp. 3–5, 8, 17, 22–27 · transcript pp. 4, 7, 13–14) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 29–49 · Lecture Slides pp. 24, 30 · transcript Part 6 pp. 3–7) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 27–36, 45–48) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 11–18, 41–46) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 case]] (RLS pp. 3–5, 8, 17, 22–27 · transcript pp. 4, 7, 13–14) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]]
 
@@ -1237,7 +1237,7 @@ $$
 - Why does lowering phosphate reabsorption in acidosis permit greater H⁺ excretion
 - Which glutamine products move to lumen and blood
 
-*Further reading:* [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes|R9]] (RLS pp. 17–22 · Notes pp. 7–9 · Lecture Slides pp. 12, 15–16) · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12 detailed notes]] adds seven applied cases · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35 advanced cases]] (Pre Lecture pp. 6–10 · continued Lecture Slides pp. 8–22) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Transport]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
+*Further reading:* [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (RLS pp. 17–22 · Notes pp. 7–9 · Lecture Slides pp. 12, 15–16) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]] adds seven applied cases · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35 advanced cases]] (Pre Lecture pp. 6–10 · continued Lecture Slides pp. 8–22) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Transport]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
 
 *Individual note* [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]]
 
@@ -1278,7 +1278,7 @@ $$
 - Why do fixed-acid accumulation and bicarbonate loss affect the gap differently
 - Can the anion gap be calculated numerically for Mary from her case data
 
-*Further reading:* [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes|R9]] (RLS pp. 28–33, 36–41 · Notes pp. 11–12) · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12 detailed notes]] adds seven applied cases · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
+*Further reading:* [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (RLS pp. 28–33, 36–41 · Notes pp. 11–12) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]] adds seven applied cases · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
 
 *Individual note* [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]]
 
@@ -1349,7 +1349,7 @@ $$
 - Why can a suprasacral lesion produce either urge or overflow
 - What separates a cough-induced leak from retention with high residual urine
 
-*Further reading:* [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes|R10]] (RLS pp. 40–42 · Lecture Slides pp. 29–30 · transcript p. 22) · [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes|R11]] (Self-Study Guide pp. 5–8 · user visual review pp. 8–11 · BB pp. 23–24 · R11 Self-Study Guide p. 7) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13 case review]] (Quiz pp. 2–5 · transcript p. 1) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (RLS pp. 40–42 · Lecture Slides pp. 29–30 · transcript p. 22) · [[R11 Micturition (Self-Study) - Detailed Notes|R11]] (Self-Study Guide pp. 5–8 · user visual review pp. 8–11 · BB pp. 23–24 · R11 Self-Study Guide p. 7) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 case review]] (Quiz pp. 2–5 · transcript p. 1) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]
 
@@ -1419,7 +1419,7 @@ flowchart LR
 - Explain which paired features distinguish proximal and distal tubules
 - Trace the urinary pole and vascular pole separately
 
-*Further reading:* [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1]] (S4 pp. 1–5 · S7 pp. 2–10 · S8 pp. 2–14, the course's normal-histology examples and not disease criteria) · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1]] (S4 pp. 1–5 · S7 pp. 2–10 · S8 pp. 2–14, the course's normal-histology examples and not disease criteria) · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]]
 
@@ -1458,7 +1458,7 @@ flowchart LR
 - Which preparation asks whether Ig, complement, or light chains are deposited, and which resolves podocyte and GBM ultrastructure
 - What makes the shown PAS and Jones-silver fields normal
 
-*Further reading:* [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 detailed notes]] (RLS pp. 5–16 · transcript pp. 1–3) · [[Renal/Study Material/Topics/Pathology|Pathology]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 5–16 · transcript pp. 1–3) · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]]
 
@@ -1509,7 +1509,7 @@ flowchart LR
     - It uses legacy MPGN type I and type II wording, which is not assumed to be the exact current equivalent
     - This is a handout-only connection because no RLS was supplied
 
-*Further reading:* [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 20–40, 45–87 · transcript pp. 3–17) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 biopsy foundations]] · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 9–96 · Lecture Slides pp. 68–69) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 16–20, 30–31) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 handout notes]] (Handout pp. 12–17)
+*Further reading:* [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 20–40, 45–87 · transcript pp. 3–17) · [[R14 Intro to Renal Pathology - Detailed Notes|R14 biopsy foundations]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 9–96 · Lecture Slides pp. 68–69) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 16–20, 30–31) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout notes]] (Handout pp. 12–17)
 
 *Individual note* [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]]
 
@@ -1548,7 +1548,7 @@ flowchart LR
 - Why is RPGN not itself an etiology or one histologic diagnosis
 - Why does nephrotic-range proteinuria not always establish nephrotic syndrome
 
-*Further reading:* [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 detailed notes]] (RLS pp. 23–26 · transcript pp. 3–4) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37 case studies]] (RLS pp. 14–20, 27–37) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 handout notes]] (Handout pp. 9–14, handout-only source) · [[Renal/Study Material/Topics/Pathology|Pathology]] · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 23–26 · transcript pp. 3–4) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 case studies]] (RLS pp. 14–20, 27–37) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout notes]] (Handout pp. 9–14, handout-only source) · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]]
 
@@ -1609,7 +1609,7 @@ flowchart LR
 - What changes when the blood pad is positive but microscopy finds no RBCs
 - Which sediment clue most strongly supports the glomerular interpretation in the child case
 
-*Further reading:* [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 7–8, 11, 15, 17–28) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS clinical-presentation section) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 3, 14–17, 21–23, 27–30) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 handout notes]] (Handout pp. 5–7, handout-only source) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] (RLS pp. 17–20 · Lecture Slides pp. 17–20) · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Topics/Pathology|Pathology]]
+*Further reading:* [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 7–8, 11, 15, 17–28) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS clinical-presentation section) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 3, 14–17, 21–23, 27–30) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout notes]] (Handout pp. 5–7, handout-only source) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] (RLS pp. 17–20 · Lecture Slides pp. 17–20) · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Pathology|Renal - Pathology]]
 
 *Individual note* [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]]
 
@@ -1664,7 +1664,7 @@ flowchart LR
 - Which urine and sediment findings point from initial hypoperfusion toward tubular damage
 - Why can urine output overshoot during ATN recovery
 
-*Further reading:* [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38 case]] (RLS pp. 8, 11, 17–20, 24–27 · Lecture Slides pp. 18–19, 24) · [[Renal/Study Material/Topics/Diagnostics.md|Diagnostics]] · [[Renal/Study Material/Topics/Pathology.md|Pathology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md|EABV Reasoning]]
+*Further reading:* [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 case]] (RLS pp. 8, 11, 17–20, 24–27 · Lecture Slides pp. 18–19, 24) · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md|EABV Reasoning]]
 
 *Individual note* [[Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury|From Hypoperfusion to Acute Tubular Injury]]
 
@@ -1696,7 +1696,7 @@ flowchart LR
 - What image question requires biopsy rather than another structural scan
 - Why does mapping accessory renal arteries matter after trauma
 
-*Further reading:* [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 2, 18–31 · transcript pp. 1–10, 6–7) · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]]
+*Further reading:* [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 2, 18–31 · transcript pp. 1–10, 6–7) · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]] · [[Renal - Diagnostics|Renal - Diagnostics]]
 
 *Individual note* [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]]
 
@@ -1745,7 +1745,7 @@ flowchart LR
 - Which organ stores the 25-hydroxy precursor, and which renal enzyme creates calcitriol
 - Why might CKD cause anemia and hypocalcemia together
 
-*Further reading:* [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13]] (RLS pp. 5–10 · transcript pp. 3–6 · Lecture Slides pp. 5–6) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 5–10 · transcript pp. 3–6 · Lecture Slides pp. 5–6) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
 *Individual note* [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]]
 
@@ -1801,7 +1801,7 @@ flowchart LR
 - Why does a normal-calcium diet differ from a low-calcium diet for calcium oxalate recurrence
 - Why is a urease-positive struvite stone not managed like a uric-acid stone
 
-*Further reading:* [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 35–47 · Lecture Slides pp. 21–26 · transcript pp. 11–12) · [[Renal/Study Material/Topics/Clinical.md|Clinical]] · [[Renal/Study Material/Drugs/Potassium Citrate.md|Potassium Citrate]]
+*Further reading:* [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 35–47 · Lecture Slides pp. 21–26 · transcript pp. 11–12) · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Drugs/Potassium Citrate.md|Potassium Citrate]]
 
 *Individual note* [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry|Stone Type and Urine Chemistry]]
 

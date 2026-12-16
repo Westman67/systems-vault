@@ -11,6 +11,8 @@ tags:
   - cardiomyopathy
   - hemodynamics
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Cardiomyopathy Patterns — Structure to Hemodynamics
 

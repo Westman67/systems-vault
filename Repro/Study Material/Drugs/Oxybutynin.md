@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: antimuscarinic (M3 antagonist)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Oxybutynin

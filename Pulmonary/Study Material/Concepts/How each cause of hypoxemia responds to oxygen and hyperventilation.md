@@ -9,6 +9,9 @@ domains:
   - Physiology
   - Clinical
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How each cause of hypoxemia responds to oxygen and hyperventilation
@@ -35,6 +38,6 @@ Shunt, V/Q mismatch, and diffusion impairment can all raise PaCO2 as they worsen
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Pulmonary/Study Material/Topics/Clinical#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Clinical — P7]]
+- [[Pulmonary - Clinical#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Clinical — P7]]
 - [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia]]
-- [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes|Lecture note]]
+- [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|Lecture note]]

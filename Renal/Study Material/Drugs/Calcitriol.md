@@ -5,8 +5,9 @@ type: drug
 system: Renal
 class: active vitamin D
 tags: [renal, pharmacology]
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Calcitriol
@@ -30,4 +31,4 @@ cssclasses:
 - Which CKD problem does calcitriol address, and how does it differ from vitamin D3
 - Which other drugs share the pathway
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 18) · [[Cinacalcet|Cinacalcet]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 18) · [[Cinacalcet|Cinacalcet]] · [[Renal - Pharmacology|Renal - Pharmacology]]

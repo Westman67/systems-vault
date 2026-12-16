@@ -17,6 +17,8 @@ modules:
   - Cardiovascular Pharmacology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Organic Nitrates
 

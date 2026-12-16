@@ -9,8 +9,9 @@ tags:
   - renal
   - calcium
   - CaSR
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Lithium
@@ -72,4 +73,4 @@ flowchart LR
 - The calcium handout lists discontinuing a contributing medication as a cause-directed hypercalcemia strategy
 - The course supplies no dosing, monitoring interval, or individualized stopping rule
 
-*Further reading:* [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 13 · transcript p. 8 · Calcium Notes pp. 1–2) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (RLS pp. 21–25 · Lecture Slides pp. 19–20, 28 · transcript pp. 20–23, 29) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md|ADH and Water Balance]]
+*Further reading:* [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 13 · transcript p. 8 · Calcium Notes pp. 1–2) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (RLS pp. 21–25 · Lecture Slides pp. 19–20, 28 · transcript pp. 20–23, 29) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md|ADH and Water Balance]]

@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung Lecture Slides.pdf",
       "size": 22109599,
       "mtime_ns": 1788406926033986401,
       "sha256": "8b80c0e750c6813be3ffa957d67f4001fcfd3b2f02dceef891ad5bffead5c157",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung RLS.pdf",
       "size": 6244888,
       "mtime_ns": 1788366437084951662,
       "sha256": "39874b2c717438ab8cfc21a93bd904478bd32d4944ff37ee8726460ea7021ba6",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung Tran.pdf",
       "size": 73767,
       "mtime_ns": 1788406670276642437,
       "sha256": "6c8d82ff3ac32322fb3f7bd6483f9756183fb2be70a7daab639413026361b24e",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "supplementary-review",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.2 CXR Final Review.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P27.2 CXR Final Review.pdf",
       "size": 1878929,
       "mtime_ns": 1788368204000705425,
       "sha256": "38852f76683e8c441b3c0e72653d7487e073a15a34e1d2cf4bac31029143b4e0",
@@ -44,13 +44,13 @@
   ],
   "source_slide_count": 48,
   "outputs": {
-    "detailed_notes": "Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes.md",
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How chest radiographic patterns separate pulmonary infection from malignancy.md"
@@ -62,7 +62,7 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P27 - Radiology of Pulmonary Infections and Lung Cancer/lecturer-emphasis-ledger.json",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"

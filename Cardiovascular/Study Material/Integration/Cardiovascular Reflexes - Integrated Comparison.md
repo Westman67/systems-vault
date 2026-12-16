@@ -11,6 +11,8 @@ modules:
   - Microcirculation
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Cardiovascular Reflexes — Integrated Comparison
 

@@ -6,6 +6,8 @@ system: Pulmonary
 domains: [Pharmacology, Physiology, Pathology]
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How inhaled corticosteroids and beta2 agonists reinforce each other
@@ -33,6 +35,6 @@ LABA monotherapy can mask worsening inflammation while receptor responsiveness d
 3. Why does bronchodilation alone not control the disease process in asthma?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pharmacology]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
+- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pharmacology]]
 - [[Salmeterol|Salmeterol]] · [[Budesonide|Budesonide]]

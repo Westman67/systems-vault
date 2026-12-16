@@ -6,6 +6,8 @@ system: Pulmonary
 domains: [Physiology, Neurology, Clinical]
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How the two-process model determines sleep timing
@@ -29,5 +31,5 @@ This model explains delayed sleep-wake phase in many adolescents, advanced sleep
 3. What direction does morning bright light usually shift sleep timing?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P21 - Overview of Sleep Disorders/P21 - Detailed Notes.md|P21 lecture note]]
-- [[Pulmonary/Study Material/Topics/Physiology#P21 Overview of Sleep Disorders|Physiology P21]]
+- [[P21 Overview of Sleep Disorders - Detailed Notes|P21 lecture note]]
+- [[Pulmonary - Physiology#P21 Overview of Sleep Disorders|Physiology P21]]

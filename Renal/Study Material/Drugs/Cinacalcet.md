@@ -9,8 +9,9 @@ tags:
   - renal
   - calcium
   - parathyroid
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Cinacalcet
@@ -38,4 +39,4 @@ cssclasses:
 - It is a cause-directed option, not a substitute for deciding whether the patient has primary hyperparathyroidism or FHH
 - Neither source supplies a dose or a detailed adverse-effect list
 
-*Further reading:* [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 13–14 · transcript p. 8 · Calcium Notes p. 2) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 18) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]]
+*Further reading:* [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 13–14 · transcript p. 8 · Calcium Notes p. 2) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 18) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]]

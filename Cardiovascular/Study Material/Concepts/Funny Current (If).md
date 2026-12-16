@@ -15,6 +15,8 @@ tags:
   - pacemaker
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Funny Current (If)
 

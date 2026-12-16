@@ -26,6 +26,11 @@ views:
         - 'type == "comprehensive-study-guide"'
         - 'type == "study-guide"'
         - 'type == "study-map"'
+        - 'type == "lecture-summary-review"'
+        - 'type == "emphasized-exam-content"'
+        - 'type == "exam-guidance-index"'
+        - 'type == "quiz-study-map"'
+        - 'type == "running-study-guide"'
     order:
       - system
       - type
@@ -46,7 +51,13 @@ views:
     filters:
       or:
         - 'type == "condition-comparator"'
+        - 'type == "condition-comparator-hub"'
         - 'type == "comparator"'
+        - 'type == "drug-comparator"'
+        - 'type == "hormone-comparator"'
+        - 'type == "conditions-quick-review"'
+        - 'type == "diagnostic-flowchart-collection"'
+        - 'type == "flowchart-collection"'
         - 'file.name.contains("Comparator")'
         - 'file.name.contains("Quick HY")'
     order:

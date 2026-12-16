@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: Estrogen (nonsteroidal)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Diethylstilbestrol

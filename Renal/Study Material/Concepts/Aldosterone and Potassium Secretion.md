@@ -5,8 +5,9 @@ type: concept
 system: Renal
 domains: [physiology, clinical]
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Aldosterone and Potassium Secretion
@@ -73,4 +74,4 @@ flowchart LR
 - Why do raised ECF K⁺ and raised tubular flow increase renal K⁺ loss
 - Which renin and Ang II pattern separates primary from secondary aldosterone excess
 
-*Further reading:* [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8]] (RLS pp. 6, 16 · Notes pp. 4, 9 · transcript Parts 2 and 4) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 17–22 · transcript pp. 6–7, 14) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6–8, 23–25 · Lecture Slides pp. 6, 11–16 · transcript pp. 7–12) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]]
+*Further reading:* [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 6, 16 · Notes pp. 4, 9 · transcript Parts 2 and 4) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 17–22 · transcript pp. 6–7, 14) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6–8, 23–25 · Lecture Slides pp. 6, 11–16 · transcript pp. 7–12) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]]

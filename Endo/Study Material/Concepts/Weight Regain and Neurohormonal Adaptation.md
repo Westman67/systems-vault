@@ -9,8 +9,9 @@ domains:
   - physiology
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Weight Regain and Neurohormonal Adaptation
@@ -54,4 +55,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E22 Body Weight Control - Detailed Notes|E22 detailed note]] · [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 detailed note]] · [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] · [[Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E22 Body Weight Control - Detailed Notes|E22 detailed note]] · [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 detailed note]] · [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] · [[Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

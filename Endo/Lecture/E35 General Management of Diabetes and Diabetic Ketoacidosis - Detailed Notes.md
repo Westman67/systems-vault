@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E35 - General Management of Diabetes and Diabetic Ketoacidosis/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # General Management of Diabetes and Diabetic Ketoacidosis
@@ -551,7 +551,7 @@ flowchart TD
 
 - **The sodium effect of high glucose is named differently**
     - E35 calls it pseudohyponatremia (Filled p. 1, RLS p. 4)
-    - [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes|Renal R24]] calls the glucose effect hypertonic dilutional hyponatremia and keeps pseudohyponatremia for a laboratory error from high lipid or protein
+    - [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|Renal R24]] calls the glucose effect hypertonic dilutional hyponatremia and keeps pseudohyponatremia for a laboratory error from high lipid or protein
     - E9 used the same wording as E35
 - **SGLT2 inhibitor cardiovascular claims**
     - The filled handout says empagliflozin, dapagliflozin, and canagliflozin all reduce major adverse cardiovascular events (Filled p. 8)

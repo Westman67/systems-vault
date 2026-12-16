@@ -7,8 +7,9 @@ class: VEGF inhibitor antineoplastic
 tags:
   - renal
   - oncology
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Bevacizumab
@@ -27,4 +28,4 @@ cssclasses:
 | **Negative findings** | No immune-complex or paraprotein deposits |
 | **Clinical tradeoff** | Stopping or substituting treatment is discussed when kidney injury is severe, balancing antineoplastic benefit against renal harm |
 
-*Further reading:* [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34 detailed notes]] (RLS pp. 83–90 · transcript pp. 11–13) · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]] · [[Renal/Study Material/Topics/Pathology.md|Pathology]]
+*Further reading:* [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] (RLS pp. 83–90 · transcript pp. 11–13) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal - Pathology|Renal - Pathology]]

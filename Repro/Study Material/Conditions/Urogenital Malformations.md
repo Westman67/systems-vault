@@ -5,7 +5,7 @@ system: Repro
 topic: Urogenital malformations
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Urogenital Malformations
@@ -489,4 +489,4 @@ flowchart TD
 - [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators hub]]
 - [[Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
 - [[Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Mullerian Duct Anomalies and Their Clinical Consequences]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Clinical|Clinical Topic]]

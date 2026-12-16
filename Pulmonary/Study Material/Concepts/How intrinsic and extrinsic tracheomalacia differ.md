@@ -5,6 +5,9 @@ type: concept
 system: Pulmonary
 domains: [Physiology, Diagnostics, Clinical]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How intrinsic and extrinsic tracheomalacia differ
 > [!question] Central question
@@ -27,13 +30,13 @@ exam_priority: high
 3. Why is bronchoscopy useful in both?
 
 ## Related
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[How inspiratory expiratory and biphasic stridor localize upper-airway obstruction|Stridor localization]]
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]
 
 <!-- lecture:P37:start -->
 ## P37 workshop update
 A variable intrathoracic expiratory “knee” can identify tracheomalacia even when FVC and FEV1 are near normal. Bronchoscopy in the case shows a broad posterior membrane collapsing toward flattened cartilage; lack of albuterol response and a barking/homogeneous expiratory sound argue against asthma.
 
-**Lecture:** [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]]
+**Lecture:** [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|P37]]
 <!-- lecture:P37:end -->

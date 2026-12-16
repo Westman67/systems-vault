@@ -4,7 +4,7 @@ type: drug-index
 system: Renal
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Drug Index
@@ -19,7 +19,7 @@ cssclasses:
 | **Proximal tubule** | [[Mannitol\|Mannitol]] | Osmotic diuresis |
 | **Thick ascending limb** | [[Furosemide\|Furosemide]] | TAL loop inhibition |
 | **Thick ascending limb** | [[Ethacrynic Acid\|Ethacrynic Acid]] | **Non-sulfonamide loop exception** |
-| **Distal convoluted tubule** | [[Renal/Study Material/Drugs/Hydrochlorothiazide\|Hydrochlorothiazide]] | Distal NCC inhibition |
+| **Distal convoluted tubule** | [[Renal - Hydrochlorothiazide\|Hydrochlorothiazide]] | Distal NCC inhibition |
 | **Distal convoluted tubule** | [[Chlorthalidone\|Chlorthalidone]] | Thiazide-like NCC inhibitor |
 | **Collecting duct** | [[Amiloride\|Amiloride]] | Direct ENaC blockade |
 | **Collecting duct** | [[Spironolactone\|Spironolactone]] | Aldosterone antagonism upstream of ENaC |
@@ -46,7 +46,7 @@ cssclasses:
 ## Stones and urology
 
 - [[Potassium Citrate|Potassium Citrate]] · type-specific stone drug
-- [[Renal/Study Material/Drugs/Tamsulosin|Tamsulosin]] · passage and stent symptom adjunct
+- [[Renal - Tamsulosin|Renal - Tamsulosin]] · passage and stent symptom adjunct
 
 ## Drug-related renal injury
 
@@ -56,4 +56,4 @@ cssclasses:
 - [[Lithium|Lithium]] · nephrogenic DI
 - [[Furosemide|Furosemide]] · overdiuresis, AIN, ototoxicity
 
-*Further reading:* [[Renal/Study Material/Topics/Pharmacology|Renal Pharmacology]] · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7 detailed notes]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]]
+*Further reading:* [[Renal - Pharmacology|Renal Pharmacology]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]]

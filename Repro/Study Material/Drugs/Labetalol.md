@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: combined alpha-1 and beta blocker
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Labetalol

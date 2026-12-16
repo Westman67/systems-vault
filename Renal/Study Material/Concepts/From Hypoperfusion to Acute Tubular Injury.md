@@ -11,8 +11,9 @@ domains:
   - diagnostics
   - clinical
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # From Hypoperfusion to Acute Tubular Injury
@@ -66,4 +67,4 @@ flowchart LR
 - Which urine and sediment findings point from initial hypoperfusion toward tubular damage
 - Why can urine output overshoot during ATN recovery
 
-*Further reading:* [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38 case]] (RLS pp. 8, 11, 17–20, 24–27 · Lecture Slides pp. 18–19, 24) · [[Renal/Study Material/Topics/Diagnostics.md|Diagnostics]] · [[Renal/Study Material/Topics/Pathology.md|Pathology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md|EABV Reasoning]]
+*Further reading:* [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 case]] (RLS pp. 8, 11, 17–20, 24–27 · Lecture Slides pp. 18–19, 24) · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md|EABV Reasoning]]

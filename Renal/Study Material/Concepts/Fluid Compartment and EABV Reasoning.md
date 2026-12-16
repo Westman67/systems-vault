@@ -9,8 +9,9 @@ domains:
   - physiology
   - clinical
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Fluid Compartment and EABV Reasoning
@@ -64,4 +65,4 @@ cssclasses:
 - Why does losing hypotonic sweat create a hyperosmotic body state
 - What additional measurement is needed to establish orthostatic hypotension from one standing BP
 
-*Further reading:* [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes|R2]] (RLS pp. 29–49 · Lecture Slides pp. 24, 30 · transcript Part 6 pp. 3–7) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 27–36, 45–48) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 11–18, 41–46) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38 case]] (RLS pp. 3–5, 8, 17, 22–27 · transcript pp. 4, 7, 13–14) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 29–49 · Lecture Slides pp. 24, 30 · transcript Part 6 pp. 3–7) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 27–36, 45–48) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 11–18, 41–46) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 case]] (RLS pp. 3–5, 8, 17, 22–27 · transcript pp. 4, 7, 13–14) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

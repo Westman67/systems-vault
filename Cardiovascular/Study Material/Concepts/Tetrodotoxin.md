@@ -12,6 +12,8 @@ tags:
   - experimental-tool
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Tetrodotoxin
 

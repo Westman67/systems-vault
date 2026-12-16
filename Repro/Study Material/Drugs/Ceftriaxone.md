@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: third generation cephalosporin
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Ceftriaxone

@@ -10,8 +10,9 @@ domains:
   - diagnostics
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Adrenal Excess and Insufficiency Patterns
@@ -60,4 +61,4 @@ cssclasses:
 
 ## Related
 
-[[EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes|EX.8 detailed note]] · [[Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes|E24 detailed note]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology|Adrenal Trophic Stimulation and Gland Morphology]] · [[Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors|Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors]] · [[Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal Steroidogenesis and CAH Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes|EX.8 detailed note]] · [[Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes|E24 detailed note]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology|Adrenal Trophic Stimulation and Gland Morphology]] · [[Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors|Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors]] · [[Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal Steroidogenesis and CAH Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

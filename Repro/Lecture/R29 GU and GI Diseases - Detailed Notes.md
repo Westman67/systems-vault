@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R29 - GU and GI Diseases/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R29 — GU and GI Diseases
@@ -418,8 +418,8 @@ flowchart TD
 - [[Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions Comparator]]
 - [[Repro/Study Material/Conditions/Uterine and Ovarian Conditions|Uterine and Ovarian Conditions Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade|Prostate Cancer Risk Stratification and Gleason Grade]]
 - [[Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|Urothelial Carcinoma Grade Pathway and Invasion]]
 - [[Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin|Ovarian Tumors by Cell of Origin]]
@@ -427,5 +427,5 @@ flowchart TD
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
 - [[R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

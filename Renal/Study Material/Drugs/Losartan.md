@@ -5,8 +5,9 @@ type: drug
 system: Renal
 class: ARB
 tags: [renal, pharmacology]
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Losartan
@@ -31,4 +32,4 @@ cssclasses:
 - Which CKD problem does losartan address
 - What monitoring tradeoff goes with RAAS blockade
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 10, 12–13) · [[Sparsentan|Sparsentan]] · [[Finerenone|Finerenone]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 10, 12–13) · [[Sparsentan|Sparsentan]] · [[Finerenone|Finerenone]] · [[Renal - Pharmacology|Renal - Pharmacology]]

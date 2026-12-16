@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R31 - Pathology of the GU System Radiology/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R31 — Pathology of the GU System Radiology
@@ -788,5 +788,5 @@ cssclasses:
 - [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia]]
 - [[Repro/Study Material/Drugs/Leuprolide|Leuprolide]]
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Topics/Pathology|Repro Pathology topic]] and [[Repro/Study Material/Topics/Clinical|Repro Clinical topic]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Pathology|Repro Pathology topic]] and [[Repro - Clinical|Repro Clinical topic]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]

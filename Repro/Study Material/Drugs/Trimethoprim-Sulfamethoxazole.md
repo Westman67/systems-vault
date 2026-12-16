@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: folate synthesis inhibitor combination
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Trimethoprim-Sulfamethoxazole

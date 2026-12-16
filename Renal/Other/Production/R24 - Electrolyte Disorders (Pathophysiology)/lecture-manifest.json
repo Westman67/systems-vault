@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Lecture Slides.pdf",
       "size": 14024219,
       "mtime_ns": 1792091206475049738,
       "sha256": "38f030de005486ba496a4b419bf89b522ad2efb4213e22f60e433fa46338328b",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "supplement",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) PQs.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R24 Electrolyte Disorders (Pathophysiology) PQs.pdf",
       "size": 160107,
       "mtime_ns": 1792083110224302632,
       "sha256": "d40953fdbe6b70a466a0375c97e139ba752a3bd092f846ec5c688d22a5d33b79",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "supplement",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Quick Nugget.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R24 Electrolyte Disorders (Pathophysiology) Quick Nugget.pdf",
       "size": 1006256,
       "mtime_ns": 1792083179651528791,
       "sha256": "461803eed087dab9f77a0bbcc36598afe52a77ca87241debd72819872e34e559",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) RLS.pdf",
       "size": 4107178,
       "mtime_ns": 1792083110260914731,
       "sha256": "96abfe15cff08ec81826d4eaf758a6af272c9c6aad906c60d8a3db3bb0fcc2a4",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Tran.pdf",
       "size": 103791,
       "mtime_ns": 1792086583430767080,
       "sha256": "68486177f1aab77428f26615cfc8c3d88c7003a5affb375e2fb6740ffd328299",
@@ -51,13 +51,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
@@ -82,8 +82,8 @@
     "checked_at": "2026-10-15T18:24:15-04:00"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R24 - Electrolyte Disorders (Pathophysiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R24 - Electrolyte Disorders (Pathophysiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R24 - Electrolyte Disorders (Pathophysiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R24 - Electrolyte Disorders (Pathophysiology)/_pictures-by-lecture.json",
     "candidates_inspected": 18,
     "selected": 8,
     "exact_duplicates_skipped": 0,

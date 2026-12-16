@@ -21,6 +21,8 @@ tags:
   - anatomy
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Cardiac Conduction System
 

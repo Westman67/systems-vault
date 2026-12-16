@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 1 Tran.pdf",
       "size": 15365,
       "mtime_ns": 1790806903727664360,
       "sha256": "33a151e94d9ca337a958b9a19b40266a42d377929a420d28cd312d94595f19c4",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 2 Tran.pdf",
       "size": 14640,
       "mtime_ns": 1790807119739631237,
       "sha256": "286b30dfeffb1b9578453a64ce702b52d77fec83308cbea51dc3e075334b6f6a",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 3 Tran.pdf",
       "size": 50704,
       "mtime_ns": 1790877372151108185,
       "sha256": "d8e8492a6a3461a6d594fa33a9a323f21de75b0c3c08dcfa20de46025d666d7b",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 4 Tran.pdf",
       "size": 24155,
       "mtime_ns": 1790877746835663266,
       "sha256": "74f6160339a1945cacf83aac5dfa155ff19c423144671fba2981dbf06f71f37c",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 5 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 5 Tran.pdf",
       "size": 17897,
       "mtime_ns": 1790877924118627912,
       "sha256": "764d3096ecee55fc97cfa2a8e93d31584d0ca1b445007cc4b89d93b496968a37",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "professor-notes",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R3 Filtration & GFR (Physiology) Notes.pdf",
       "size": 657102,
       "mtime_ns": 1790806331112035200,
       "sha256": "cc95956db6beaadf7835c14f8adb3cc8952e098c421a6ba776843cfc8f368b4f",
@@ -59,7 +59,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R3 Filtration & GFR (Physiology) RLS.pdf",
       "size": 1056632,
       "mtime_ns": 1790806328590358433,
       "sha256": "9b8604ffe20b526acb88dabc3f683509d5dd78b82874271e5a9d3611beb70ee5",
@@ -67,7 +67,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration GFR (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R3 Filtration GFR (Physiology) Lecture Slides.pdf",
       "size": 7050513,
       "mtime_ns": 1790878130603171924,
       "sha256": "bb9d05e86f1e7e06f3d7bda17855501883f38773e4bf5e6558ea13aee39cc594",
@@ -75,12 +75,12 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R3 Filtration & GFR (Physiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Filtration Forces and Solvent Drag.md",
@@ -104,8 +104,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R3 - Filtration & GFR (Physiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R3 - Filtration & GFR (Physiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R3 - Filtration & GFR (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R3 - Filtration & GFR (Physiology)/_pictures-by-lecture.json",
     "candidates_inspected": 20,
     "selected": 6,
     "exact_duplicates_skipped": 0,

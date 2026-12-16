@@ -10,6 +10,8 @@ domains:
   - Endocrinology
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Flushing Differential by Systemic Cause

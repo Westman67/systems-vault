@@ -12,6 +12,8 @@ modules:
   - Microcirculation
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Net Filtration Pressure
 

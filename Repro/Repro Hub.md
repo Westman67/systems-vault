@@ -3,6 +3,8 @@ title: Repro Hub
 type: system-hub
 system: Repro
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Repro
@@ -12,7 +14,7 @@ status: active
 
 ## Start here
 
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[R0 Repro Syllabus - Detailed Notes|R0 Syllabus]]
 - [[R1 Female Physiology - Detailed Notes|R1 Female Physiology]]
 - [[R2 Male Physiology - Detailed Notes|R2 Male Physiology]]
@@ -55,7 +57,7 @@ status: active
 - [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
 - [[Repro/Study Material/Concepts/Completed/Repro Concepts - Completed|Completed Concepts]]
 - [[Repro/Study Material/Drugs/Completed/Repro Drugs - Completed|Completed Drugs]]
-- [[Repro/Study Material/Topics/Completed/Physiology - Completed|Completed Physiology]] · [[Repro/Study Material/Topics/Completed/Pathology - Completed|Completed Pathology]] · [[Repro/Study Material/Topics/Completed/Clinical - Completed|Completed Clinical]] · [[Repro/Study Material/Topics/Completed/Pharmacology - Completed|Completed Pharmacology]]
+- [[Repro - Physiology - Completed|Completed Physiology]] · [[Repro - Pathology - Completed|Completed Pathology]] · [[Repro - Clinical - Completed|Completed Clinical]] · [[Repro - Pharmacology - Completed|Completed Pharmacology]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators]]
 - [[Repro/Study Material/Conditions/All Flowcharts|All Flowcharts]]
@@ -64,10 +66,10 @@ status: active
 - [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Repro/Study Material/Topics/Pharmacology|Pharmacology Topic]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Physiology|Physiology Topic]]
+- [[Repro - Pharmacology|Pharmacology Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 
 ## Structure
 

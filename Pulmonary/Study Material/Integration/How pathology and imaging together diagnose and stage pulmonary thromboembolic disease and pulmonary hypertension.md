@@ -11,6 +11,9 @@ lectures:
   - P25
   - P26
   - P32
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension
@@ -60,4 +63,4 @@ A normal chest radiograph does not exclude PE — most emboli cause no radiograp
 
 ## Connected notes
 - [[How Goodpasture syndrome differs from granulomatosis with polyangiitis|Goodpasture syndrome versus GPA]] (the other pulmonary-vascular hemorrhage syndromes taught alongside PE/PHTN in P26)
-- [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25]] · [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]] · [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]]
+- [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25]] · [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]] · [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]

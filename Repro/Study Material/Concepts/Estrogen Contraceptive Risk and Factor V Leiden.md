@@ -10,6 +10,8 @@ domains:
   - Hematology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Estrogen Contraceptive Risk and Factor V Leiden

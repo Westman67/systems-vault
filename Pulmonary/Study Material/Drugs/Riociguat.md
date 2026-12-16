@@ -6,6 +6,8 @@ generic_name: Riociguat
 drug_class: soluble guanylate-cyclase stimulator
 lectures: [P32]
 status: active
+cssclasses:
+  - study-guide
 ---
 # Riociguat
 
@@ -19,5 +21,5 @@ Increases cGMP signaling; course places it in the NO–cGMP pathway. It is selec
 Headache, dyspepsia, dizziness, hypotension. Avoid pregnancy, nitrates, and PDE5 inhibitors; monitor blood pressure.
 
 ## Related
-- [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]]
+- [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]
 - [[How multidimensional risk assessment guides PAH treatment|PAH risk and treatment]]

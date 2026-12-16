@@ -10,8 +10,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Thyroiditis and Goiter Pathology Compared
@@ -58,4 +59,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes|E15 detailed note]] · [[Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]] · [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 detailed note]] · [[Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes|E10 detailed note]] · [[EX.6 All About the Thyroid - Detailed Notes|EX.6 detailed note]] · [[Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]] · [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]] · [[Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes|E15 detailed note]] · [[Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]] · [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 detailed note]] · [[Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes|E10 detailed note]] · [[EX.6 All About the Thyroid - Detailed Notes|EX.6 detailed note]] · [[Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]] · [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]] · [[Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

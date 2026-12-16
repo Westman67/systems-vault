@@ -4,7 +4,7 @@ type: drug-comparator
 system: Repro
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Repro Drug Comparator
@@ -44,7 +44,7 @@ R1 asks students to recognize hormonal-method categories and **not to memorize t
 | [[Repro/Study Material/Drugs/Ulipristal Acetate\|Ulipristal Acetate]] | Progesterone receptor | Selective modulator with mixed agonist and antagonist effects | Ovulation and implantation | Headache, nausea, dysmenorrhea | [[Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes\|R20]] |
 | [[Repro/Study Material/Drugs/Clomiphene\|Clomiphene]] | Estrogen receptor | SERM that blocks negative feedback | Hypothalamus | Induces ovulation in some infertile women | [[Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes\|R20]] |
 | [[Repro/Study Material/Drugs/Danazol\|Danazol]] | Androgen receptor | 17-alkylated androgen | Pituitary and complement C1 inhibitor | Liver toxicity and benign hepatic tumors | [[Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes\|R20]] |
-| [[Repro/Study Material/Drugs/Mifepristone\|Mifepristone]] | Intracellular progesterone receptor | Competitive antagonist | Uterus | At high dose it also blocks the glucocorticoid receptor | [[Repro/Lecture/R1 Female Physiology - Detailed Notes\|R1]] |
+| [[Repro - Mifepristone\|Mifepristone]] | Intracellular progesterone receptor | Competitive antagonist | Uterus | At high dose it also blocks the glucocorticoid receptor | [[Repro/Lecture/R1 Female Physiology - Detailed Notes\|R1]] |
 | [[Repro/Study Material/Drugs/Misoprostol\|Misoprostol]] | Prostaglandin receptors | PGE1 analog | Cervix and uterus, and the stomach | Also lowers gastric acid | [[Repro/Lecture/R1 Female Physiology - Detailed Notes\|R1]] |
 | [[Repro/Study Material/Drugs/Menopausal Hormone Therapy\|Menopausal Hormone Therapy]] | Estrogen receptor | Hormone replacement | Hypothalamus, vagina, bone, and mood pathways | **Does not treat cardiovascular disease or dementia** | [[Repro/Lecture/R4 Menopause - Detailed Notes\|R4]] |
 | [[Repro/Study Material/Drugs/Veozah\|Veozah]] | NK3 receptor | Antagonist, nonhormonal | Hypothalamic neurokinin B signaling | No adverse effects taught | [[Repro/Lecture/R4 Menopause - Detailed Notes\|R4]] |
@@ -56,7 +56,7 @@ R1 asks students to recognize hormonal-method categories and **not to memorize t
 | [[Repro/Study Material/Drugs/Hydralazine\|Hydralazine]] | Arteriolar endothelium and smooth muscle | Nitric oxide releasing vasodilator | Arterioles | Reflex tachycardia, fluid retention, drug-induced lupus | [[Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes\|R21]] |
 | [[Repro/Study Material/Drugs/Nifedipine\|Nifedipine]] | L-type calcium channels | Blocker | Vascular smooth muscle | No sublingual form, avoid in tachycardia | [[Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes\|R21]] |
 | [[Repro/Study Material/Drugs/Methyldopa\|Methyldopa]] | Oral antihypertensive for chronic hypertension | Agent | Blood pressure control | Sedation, depression, dizziness | [[Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes\|R21]] |
-| [[Repro/Study Material/Drugs/Tamsulosin\|Tamsulosin]] | Alpha-1A and 1D receptors | Blocker | Prostate and bladder neck smooth muscle | Orthostatic hypotension and retrograde ejaculation | [[Repro/Lecture/R22 Clinical GU I - Detailed Notes\|R22]], [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
+| [[Repro - Tamsulosin\|Tamsulosin]] | Alpha-1A and 1D receptors | Blocker | Prostate and bladder neck smooth muscle | Orthostatic hypotension and retrograde ejaculation | [[Repro/Lecture/R22 Clinical GU I - Detailed Notes\|R22]], [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
 | [[Repro/Study Material/Drugs/Finasteride\|Finasteride]] | 5-alpha reductase | Inhibitor | Prostate and scalp | Erectile dysfunction, gynecomastia, lowers PSA | [[Repro/Lecture/R22 Clinical GU I - Detailed Notes\|R22]], [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]], [[Repro/Lecture/R25 Sex Hormones Pharmacology III - Detailed Notes\|R25]] |
 | [[Repro/Study Material/Drugs/Dutasteride\|Dutasteride]] | 5-alpha reductase | Inhibitor | Prostate | Same as finasteride | [[Repro/Lecture/R22 Clinical GU I - Detailed Notes\|R22]], [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]], [[Repro/Lecture/R25 Sex Hormones Pharmacology III - Detailed Notes\|R25]] |
 | [[Repro/Study Material/Drugs/Oxybutynin\|Oxybutynin]] | M3 muscarinic receptor | Antagonist | Detrusor muscle | **Dry mouth, constipation, retention, cognitive effects** | [[Repro/Lecture/R23 Clinical GU II - Detailed Notes\|R23]], [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
@@ -69,7 +69,7 @@ R1 asks students to recognize hormonal-method categories and **not to memorize t
 | [[Repro/Study Material/Drugs/Ceftriaxone\|Ceftriaxone]] | Cell wall synthesis | Inhibitor | Kidney and bladder | IV for complicated UTI | [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
 | [[Repro/Study Material/Drugs/Ciprofloxacin\|Ciprofloxacin]] | DNA gyrase | Inhibitor | Kidney and bladder | Alternative in penicillin allergy | [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
 | [[Repro/Study Material/Drugs/Allopurinol\|Allopurinol]] | Xanthine oxidase | Inhibitor | Liver and tissues | Prevents uric acid stones | [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
-| [[Repro/Study Material/Drugs/Hydrochlorothiazide\|Hydrochlorothiazide]] | Distal tubule sodium chloride transport | Lowers urinary calcium | Kidney | Prevents calcium oxalate stones | [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
+| [[Repro - Hydrochlorothiazide\|Hydrochlorothiazide]] | Distal tubule sodium chloride transport | Lowers urinary calcium | Kidney | Prevents calcium oxalate stones | [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
 | [[Repro/Study Material/Drugs/Duloxetine\|Duloxetine]] | Serotonin and norepinephrine transporters | Reuptake inhibitor | Urethral sphincter | CYP2D6 inhibition and no approval for SUI | [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
 | [[Repro/Study Material/Drugs/Pseudoephedrine\|Pseudoephedrine]] | Adrenergic nerve endings and alpha receptors | Sympathomimetic | Bladder neck and urethra | Can cause retention and hypertension | [[Repro/Lecture/R23 Clinical GU II - Detailed Notes\|R23]], [[Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes\|R24]] |
 | [[Repro/Study Material/Drugs/Phenazopyridine\|Phenazopyridine]] | Urinary sensory nerves | Analgesic | Bladder lining | Does not treat infection | [[Repro/Lecture/R23 Clinical GU II - Detailed Notes\|R23]] |
@@ -497,4 +497,4 @@ flowchart TD
 - [[Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs|Sex Steroid Receptors and SERMs]]
 - [[Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause|Estrogen Loss Consequences After Menopause]]
 - [[Repro/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence|Severe Hypertension and Eclampsia Management Sequence]]
-- [[Repro/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Repro - Pharmacology|Pharmacology Topic]]

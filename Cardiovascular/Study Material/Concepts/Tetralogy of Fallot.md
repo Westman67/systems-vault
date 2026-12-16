@@ -15,6 +15,8 @@ modules:
   - Echocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Tetralogy of Fallot
 

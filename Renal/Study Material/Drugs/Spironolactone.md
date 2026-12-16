@@ -8,8 +8,9 @@ class: potassium-sparing diuretic
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Spironolactone
@@ -60,4 +61,4 @@ cssclasses:
 | [[Amiloride\|Amiloride]] | Direct ENaC block |
 | [[Finerenone\|Finerenone]] | Nonsteroidal, more selective MR antagonist |
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (Lecture Slides p. 14) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13]] (RLS p. 19 · transcript pp. 13–15 · Lecture Slides p. 13) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 16–20 · transcript pp. 9–12) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 7, 29–31 · Lecture Slides pp. 15, 19 · transcript pp. 13–14) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (Lecture Slides p. 14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS p. 19 · transcript pp. 13–15 · Lecture Slides p. 13) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 16–20 · transcript pp. 9–12) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 7, 29–31 · Lecture Slides pp. 15, 19 · transcript pp. 13–14) · [[Renal - Pharmacology|Renal - Pharmacology]]

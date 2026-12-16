@@ -4,7 +4,7 @@ type: conditions-quick-review
 system: Renal
 status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Conditions Quick HY Review

@@ -9,8 +9,9 @@ domains:
   - physiology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Thyroid Hormone Transport and Action

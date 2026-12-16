@@ -12,7 +12,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Desktop Download/E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
       "size": 1281740,
       "mtime_ns": 1796948311963693266,
       "sha256": "f1b29622e83ca8d370689959d486d41014c7f50bc8c6a0c705115a53889daa42",
@@ -20,7 +20,7 @@
     },
     {
       "kind": "handout",
-      "path": "/Users/chriselwell/Desktop/Desktop Download/E35 General management of Diabetes and Diabetic Ketoacidosis Blank.pdf",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E35 General management of Diabetes and Diabetic Ketoacidosis Blank.pdf",
       "size": 110733,
       "mtime_ns": 1796928117107176294,
       "sha256": "660c465971bd8de2ff4b0da3a4f2baf8b49bde20f9a4a6070ab3f11d5f020987",
@@ -28,7 +28,7 @@
     },
     {
       "kind": "handout",
-      "path": "/Users/chriselwell/Desktop/Desktop Download/E35 General management of Diabetes and Diabetic Ketoacidosis Blank Filled.pdf",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E35 General management of Diabetes and Diabetic Ketoacidosis Blank Filled.pdf",
       "size": 318716,
       "mtime_ns": 1796946758602901296,
       "sha256": "0f23b57d0512fc24ee6848d14b83f2df7f77ef5e872fdb331432f4b91451dd64",
@@ -43,19 +43,19 @@
   "outputs": {
     "detailed_notes": "Endo/Lecture/E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes.md",
     "lecturer_emphasis_ledger": "Endo/Other/Production/E35 - General Management of Diabetes and Diabetic Ketoacidosis/lecturer-emphasis-ledger.json",
-    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
-    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
-    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
-    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Endo - Drug Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
-    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Clinical.md",
-      "Endo/Study Material/Topics/Diagnostics.md",
-      "Endo/Study Material/Topics/Pharmacology.md"
+      "Endo/Study Material/Topics/Endo - Clinical.md",
+      "Endo/Study Material/Topics/Endo - Diagnostics.md",
+      "Endo/Study Material/Topics/Endo - Pharmacology.md"
     ],
     "concepts": [
       "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",

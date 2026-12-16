@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Pathology, Diagnostics, Physiology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How pathology and imaging converge across five pulmonary syndromes
 > [!question] Central question
@@ -17,4 +20,4 @@ exam_priority: high
 | Patchy bronchiolocentric opacity | Neutrophilic exudate | Debilitated febrile host | Gram stain/culture |
 | Irregular necrotic invasive mass | Squamous carcinoma | Heavy smoker | Tissue biopsy + staging |
 
-Describe distribution before naming disease, then ask whether the pathology explains the observed physiology. [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
+Describe distribution before naming disease, then ask whether the pathology explains the observed physiology. [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|P39]]

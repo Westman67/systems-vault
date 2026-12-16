@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E11 - Pituitary Diseases/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E11 — Pituitary Diseases
@@ -579,25 +579,25 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
 - [[Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement|Hypopituitarism Evaluation and Replacement]]
 - [[Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment|Acromegaly Diagnosis and Treatment]]
 - [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]]
 - [[Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Pituitary and Water Balance Disorders|Pituitary and Water Balance Disorders Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 Physiology of the Hypothalamus and Pituitary]]
 - [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 Pathology of Hypothalamus and Pituitary]]
 - [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 Medical Treatment of Pituitary Disorders]]
 - [[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 Posterior Pituitary Hormones]]
 - [[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 Physiology of Growth Hormone and Prolactin]]
 - [[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 Physiologist and Clinician Mini-Case Study Review]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

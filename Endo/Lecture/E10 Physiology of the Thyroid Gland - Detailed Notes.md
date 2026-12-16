@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E10 - Physiology of the Thyroid Gland/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E10 — Physiology of the Thyroid Gland
@@ -732,21 +732,21 @@ flowchart LR
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid Hormone Transport and Action]]
 - [[Endo/Study Material/Concepts/Thyroid Hormone Effects and Development|Thyroid Hormone Effects and Development]]
 - [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]]
 - [[Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Thyroid Disorders|Thyroid Disorders Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[EX.6 All About the Thyroid - Detailed Notes|EX.6 All About the Thyroid]]
 - [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 Physiology of the Hypothalamus and Pituitary]]
 - [[Endo/Lecture/E1 Endocrine Histology - Detailed Notes|E1 Endocrine Histology]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

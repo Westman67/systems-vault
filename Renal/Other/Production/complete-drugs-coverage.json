@@ -52,7 +52,7 @@
       "sha256": "7adf2d36dc374fd242fb40ba2faf8f02bac09d86ac5d5db85ef378d302e494f9"
     },
     {
-      "path": "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "path": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "sha256": "58b2c8c0187c38b499c3aba10bf4bb3cd41c9108d15686c42e7c8778baa1e974"
     },
     {
@@ -92,7 +92,7 @@
       "sha256": "0091111ba679ae017ee4ed8da167eb98cb5596dd6bfabff5185bd509bd86b1f6"
     },
     {
-      "path": "Renal/Study Material/Drugs/Tamsulosin.md",
+      "path": "Renal/Study Material/Drugs/Renal - Tamsulosin.md",
       "sha256": "dc9ed5a35a4dde84f0ef79e741ae1efbdb34fb80fc9fcef63bbad32543963dec"
     },
     {
@@ -399,42 +399,42 @@
     },
     {
       "id": "Drugs-hydrochlorothiazide-01",
-      "source_note": "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-02",
-      "source_note": "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Mechanism and site",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-03",
-      "source_note": "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Uses taught",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-04",
-      "source_note": "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Adverse effects and cautions",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-05",
-      "source_note": "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Case applications",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-06",
-      "source_note": "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Compare",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
@@ -672,14 +672,14 @@
     },
     {
       "id": "Drugs-tamsulosin-01",
-      "source_note": "Renal/Study Material/Drugs/Tamsulosin.md",
+      "source_note": "Renal/Study Material/Drugs/Renal - Tamsulosin.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Stone and urology drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-tamsulosin-02",
-      "source_note": "Renal/Study Material/Drugs/Tamsulosin.md",
+      "source_note": "Renal/Study Material/Drugs/Renal - Tamsulosin.md",
       "source_excerpt": "Use and limits",
       "destination_heading": "4. Stone and urology drugs",
       "status": "mapped"

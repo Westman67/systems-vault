@@ -8,8 +8,9 @@ system: Endo
 domains:
   - physiology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Appetite Hormones and Hypothalamic Nuclei
@@ -48,4 +49,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E22 Body Weight Control - Detailed Notes|E22 detailed note]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed note]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E22 Body Weight Control - Detailed Notes|E22 detailed note]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed note]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

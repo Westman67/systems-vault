@@ -9,8 +9,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Primary Secondary and Tertiary Endocrine Disorders
@@ -53,4 +54,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed note]] · [[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed note]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed note]] · [[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed note]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

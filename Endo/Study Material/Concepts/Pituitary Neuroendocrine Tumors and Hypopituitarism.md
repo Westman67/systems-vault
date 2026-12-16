@@ -10,8 +10,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Pituitary Neuroendocrine Tumors and Hypopituitarism
@@ -58,4 +59,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed note]] · [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]] · [[Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes|Hypothalamic Nuclei and Lesion Syndromes]] · [[Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues|Embryologic Origins of Endocrine Tissues]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Lecture/E11 Pituitary Diseases - Detailed Notes|E11 detailed note]] · [[Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement|Hypopituitarism Evaluation and Replacement]] · [[Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment|Acromegaly Diagnosis and Treatment]]
+[[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed note]] · [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]] · [[Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes|Hypothalamic Nuclei and Lesion Syndromes]] · [[Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues|Embryologic Origins of Endocrine Tissues]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Lecture/E11 Pituitary Diseases - Detailed Notes|E11 detailed note]] · [[Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement|Hypopituitarism Evaluation and Replacement]] · [[Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment|Acromegaly Diagnosis and Treatment]]

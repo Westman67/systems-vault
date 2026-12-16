@@ -15,6 +15,8 @@ tags:
   - autonomic-nervous-system
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Intrinsic Heart Rate
 

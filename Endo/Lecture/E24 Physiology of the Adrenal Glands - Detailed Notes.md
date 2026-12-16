@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E24 - Physiology of the Adrenal Glands/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E24 — Physiology of the Adrenal Glands
@@ -1277,18 +1277,18 @@ flowchart TD
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo - Clinical|Clinical Topic]]
 - [[Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal Steroidogenesis and CAH Patterns]]
 - [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Adrenal Disorders|Condition Comparator, Adrenal Disorders]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes|EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

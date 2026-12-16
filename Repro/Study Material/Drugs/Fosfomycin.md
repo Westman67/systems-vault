@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: cell wall synthesis inhibitor
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Fosfomycin

@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy RLS.pdf",
       "size": 6268576,
       "mtime_ns": 1794426080719259831,
       "sha256": "cca929a097110222940685e5c1958e1c59249c4873fb4524cc05c150a4a1bda6",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "practice_questions_answered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy PQs with answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy PQs with answers.pdf",
       "size": 237910,
       "mtime_ns": 1794235821386202457,
       "sha256": "19a3bc9a7e9c4a0ae04f965b85189e8cf821c34095f0d7d79dcd49fc6db54536",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "practice_questions_unanswered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy PQs without answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy PQs without answers.pdf",
       "size": 176017,
       "mtime_ns": 1794235820683256776,
       "sha256": "cbe34d3e08ec361bf9f576285c1fc8854cfcdec4a6d32d39717383fdc41609a7",
@@ -44,9 +44,9 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Clinical.md",
-      "Repro/Study Material/Topics/Pharmacology.md",
-      "Repro/Study Material/Topics/Pathology.md"
+      "Repro/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Study Material/Topics/Repro - Pharmacology.md",
+      "Repro/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity.md",
@@ -74,8 +74,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R21",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R21/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R21",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R21/_extraction_index.csv",
     "source_sha256": {
       "RLS": "cca929a097110222940685e5c1958e1c59249c4873fb4524cc05c150a4a1bda6"
     },

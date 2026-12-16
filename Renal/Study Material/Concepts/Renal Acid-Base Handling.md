@@ -9,8 +9,9 @@ domains:
   - renal physiology
   - acid-base physiology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Acid-Base Handling
@@ -55,4 +56,4 @@ cssclasses:
 - Why does lowering phosphate reabsorption in acidosis permit greater H⁺ excretion
 - Which glutamine products move to lumen and blood
 
-*Further reading:* [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes|R9]] (RLS pp. 17–22 · Notes pp. 7–9 · Lecture Slides pp. 12, 15–16) · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12 detailed notes]] adds seven applied cases · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35 advanced cases]] (Pre Lecture pp. 6–10 · continued Lecture Slides pp. 8–22) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Transport]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
+*Further reading:* [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (RLS pp. 17–22 · Notes pp. 7–9 · Lecture Slides pp. 12, 15–16) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]] adds seven applied cases · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35 advanced cases]] (Pre Lecture pp. 6–10 · continued Lecture Slides pp. 8–22) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Transport]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]

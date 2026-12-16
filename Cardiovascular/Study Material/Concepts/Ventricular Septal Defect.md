@@ -12,6 +12,8 @@ modules:
   - Echocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Ventricular Septal Defect
 

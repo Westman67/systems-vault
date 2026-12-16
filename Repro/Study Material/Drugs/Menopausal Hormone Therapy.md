@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: estrogen and estrogen-progestin preparations
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Menopausal Hormone Therapy

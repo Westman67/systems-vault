@@ -17,6 +17,8 @@ tags:
   - transporter
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Sodium-Calcium Exchanger (NCX)
 

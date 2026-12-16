@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E34 - Endocrine Mystery Illness Exercise/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Endocrine Mystery Illness Exercise

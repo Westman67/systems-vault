@@ -12,7 +12,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) RLS.pdf",
       "size": 1569626,
       "mtime_ns": 1792275401983586480,
       "sha256": "cda5f7203881fb91836afeb0f8ba728f5b4d1d58a64b3c4496e2f085c1d1a803",
@@ -20,7 +20,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Lecture Slides.pdf",
       "size": 7134441,
       "mtime_ns": 1792280269651698032,
       "sha256": "e149e30c90ae5ad12c3e3d5d1a9a233ca7e13e0d24aed8bd2ceb1a4f42bdaf04",
@@ -28,7 +28,7 @@
     },
     {
       "kind": "prelecture",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Pre Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Pre Lecture.pdf",
       "size": 727594,
       "mtime_ns": 1792275400772389743,
       "sha256": "2c9bf2a1799812155dc8575f10693507aed26c8563980eca9238034acffc09d1",
@@ -36,7 +36,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Tran.pdf",
       "size": 81929,
       "mtime_ns": 1792279102301671388,
       "sha256": "78ac6948937b761c1b47c37c11f8128495bd67afe4445c292c30be51b270e159",
@@ -44,14 +44,14 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Pharmacology.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md"
@@ -71,8 +71,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R32 - Serum Potassium Regulation (Pathophysiology)",
-    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R32 - Serum Potassium Regulation (Pathophysiology)/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Lecture Slides Photos/R32 - Serum Potassium Regulation (Pathophysiology)",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Lecture Slides Photos/R32 - Serum Potassium Regulation (Pathophysiology)/_extraction_index.csv",
     "source_sha256": {
       "RLS": "cda5f7203881fb91836afeb0f8ba728f5b4d1d58a64b3c4496e2f085c1d1a803",
       "LectureSlides": "e149e30c90ae5ad12c3e3d5d1a9a233ca7e13e0d24aed8bd2ceb1a4f42bdaf04",
@@ -83,8 +83,8 @@
     "verified": true
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R32 - Serum Potassium Regulation (Pathophysiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R32 - Serum Potassium Regulation (Pathophysiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R32 - Serum Potassium Regulation (Pathophysiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R32 - Serum Potassium Regulation (Pathophysiology)/_pictures-by-lecture.json",
     "candidates_inspected": 16,
     "selected": 9,
     "exact_duplicates_skipped": 0,

@@ -9,8 +9,9 @@ domains:
   - physiology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Proximal Tubule Transport and Glucose Handling
@@ -58,4 +59,4 @@ cssclasses:
 - Why is a plasma glucose threshold not interchangeable with Tm in mg/min
 - Why can an increase in peritubular Pcap reduce Na⁺ reabsorption even if GFR is autoregulated
 
-*Further reading:* [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes|R6]] (RLS pp. 22–28 · Notes pp. 8–14) · [[Renal/Study Material/Topics/Physiology|Renal Physiology]] · [[Renal/Study Material/Topics/Diagnostics|Renal Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6]] (RLS pp. 22–28 · Notes pp. 8–14) · [[Renal - Physiology|Renal Physiology]] · [[Renal - Diagnostics|Renal Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

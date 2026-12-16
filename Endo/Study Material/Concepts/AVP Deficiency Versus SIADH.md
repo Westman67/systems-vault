@@ -9,8 +9,9 @@ domains:
   - pathology
   - renal
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # AVP Deficiency Versus SIADH
@@ -50,4 +51,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed note]] · [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 detailed note]] · [[Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin Actions and Water Balance Regulation]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]]
+[[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed note]] · [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 detailed note]] · [[Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin Actions and Water Balance Regulation]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]]

@@ -16,6 +16,8 @@ modules:
   - Echocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Echo Image Generation and Gray Scale
 

@@ -10,8 +10,9 @@ domains:
   - pharmacology
   - physiology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Antithyroid Drugs and Thyroid Hormone Therapy
@@ -57,4 +58,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes|E15 detailed note]] · [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 detailed note]] · [[EX.6 All About the Thyroid - Detailed Notes|EX.6 detailed note]] · [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]] · [[Endo/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid Hormone Transport and Action]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes|E15 detailed note]] · [[Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 detailed note]] · [[EX.6 All About the Thyroid - Detailed Notes|EX.6 detailed note]] · [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]] · [[Endo/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid Hormone Transport and Action]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]] · [[Endo - Physiology|Physiology Topic]]

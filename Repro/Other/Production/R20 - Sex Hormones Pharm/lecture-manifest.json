@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R20 Sex Hormones Pharm RLS.pdf",
       "size": 2926783,
       "mtime_ns": 1794022060626000114,
       "sha256": "8c520c623c6033247f58743c26f5914367c0ce5b9fa8a8f634e3f8df257a25c8",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R20 Sex Hormones Pharm Lecture Slides.pdf",
       "size": 8003467,
       "mtime_ns": 1794426080431135500,
       "sha256": "33f566cf06272d77a96ac7d9eed96211eefbe000f2f6efbb2edb6c302531bc6e",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R20 Sex Hormones Pharm Tran.pdf",
       "size": 128980,
       "mtime_ns": 1794022060694873276,
       "sha256": "dff359e0bb3a1693caa8c4a725777194326eb7e7603e3395d5b518aa2028ac64",
@@ -44,7 +44,7 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Pharmacology.md"
+      "Repro/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs.md",
@@ -85,8 +85,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R20",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R20/_extraction_index_current_RLS.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R20",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R20/_extraction_index_current_RLS.csv",
     "source_sha256": {
       "R20 Sex Hormones Pharm RLS.pdf": "8c520c623c6033247f58743c26f5914367c0ce5b9fa8a8f634e3f8df257a25c8"
     },
@@ -154,7 +154,7 @@
     "returned_at": null,
     "additional_sources": [
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
         "files": [
           "Estrogen table - Diagram.png",
           "Progestins table - Diagram.png",

@@ -6,12 +6,12 @@ layer: Drugs
 status: complete
 source: Renal/Study Material/Drugs/
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Drugs
 
-*Drugs are grouped by the problem they treat or the nephron site they act on, and every drug is named in Title Case. Each individual note remains linked as the source layer. Use the [[Renal/Study Material/Drugs/Renal Drug Index|Drug Index]] for navigation and the [[Renal/Study Material/Topics/Completed/Pharmacology - Completed.md|Completed Pharmacology Topic]] for the topic-level review.*
+*Drugs are grouped by the problem they treat or the nephron site they act on, and every drug is named in Title Case. Each individual note remains linked as the source layer. Use the [[Renal/Study Material/Drugs/Renal Drug Index|Drug Index]] for navigation and the [[Renal - Pharmacology - Completed|Completed Pharmacology Topic]] for the topic-level review.*
 
 ## 1. Diuretics by nephron site
 
@@ -26,7 +26,7 @@ cssclasses:
 | **CA inhibitor** ([[Renal/Study Material/Drugs/Acetazolamide\|Acetazolamide]]) | Proximal HCO₃⁻ reclamation | Na⁺ ↑, **K⁺ ↑↑**, Ca²⁺ and Mg²⁺ unchanged | 5% |
 | **Osmotic** ([[Renal/Study Material/Drugs/Mannitol\|Mannitol]]) | Water-permeable segments | **Na⁺ ↑↑**, K⁺ ↑, Mg²⁺ ↑ | 20% |
 | **Loop** ([[Renal/Study Material/Drugs/Furosemide\|Furosemide]], [[Renal/Study Material/Drugs/Ethacrynic Acid\|Ethacrynic Acid]]) | TAL NKCC2 | **Na⁺ ↑↑↑, K⁺ ↑↑, Ca²⁺ ↑↑**, Mg²⁺ ↑ | 25% |
-| **Thiazide** ([[Renal/Study Material/Drugs/Hydrochlorothiazide\|Hydrochlorothiazide]], [[Renal/Study Material/Drugs/Chlorthalidone\|Chlorthalidone]]) | DCT NCC | Na⁺ ↑↑, K⁺ ↑, **Ca²⁺ ↓**, Mg²⁺ ↑ | 8% |
+| **Thiazide** ([[Renal - Hydrochlorothiazide\|Hydrochlorothiazide]], [[Renal/Study Material/Drugs/Chlorthalidone\|Chlorthalidone]]) | DCT NCC | Na⁺ ↑↑, K⁺ ↑, **Ca²⁺ ↓**, Mg²⁺ ↑ | 8% |
 | **MR antagonist** ([[Renal/Study Material/Drugs/Spironolactone\|Spironolactone]], [[Renal/Study Material/Drugs/Finerenone\|Finerenone]]) | MR upstream of ENaC | Na⁺ ↑, **K⁺ ↓** | 3% |
 | **ENaC blocker** ([[Renal/Study Material/Drugs/Amiloride\|Amiloride]]) | Direct ENaC block | Na⁺ ↑, **K⁺ ↓** | 3% |
 | **V2 antagonist** ([[Renal/Study Material/Drugs/Tolvaptan\|Tolvaptan]], [[Renal/Study Material/Drugs/Conivaptan\|Conivaptan]]) | Collecting-duct water | **Aquaresis** without salt wasting | not listed |
@@ -96,7 +96,7 @@ flowchart LR
     - The presenter reserved it for refractory alkalosis and said volume and chloride replacement sufficed in this patient
     - The case is not a standing instruction to give acetazolamide after intubation
 
-*Further reading:* [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 7, 9–17 · transcript pp. 3, 5–7) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 10–12 · transcript p. 6) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 7, 9–17 · transcript pp. 3, 5–7) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 10–12 · transcript p. 6) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
 *Individual note* [[Renal/Study Material/Drugs/Acetazolamide|Acetazolamide]]
 
@@ -127,7 +127,7 @@ flowchart LR
 - Mannitol is an effective extracellular osmole that can draw water out of cells and **lower measured serum sodium despite elevated tonicity**
 - This is hypertonic dilution, not the high-lipid or high-protein laboratory artifact called pseudohyponatremia
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS p. 23 · transcript Part 4 p. 1) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 18–19 · transcript pp. 7–8) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 12–14 · transcript p. 4) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS p. 23 · transcript Part 4 p. 1) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 18–19 · transcript pp. 7–8) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 12–14 · transcript p. 4) · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Mannitol|Mannitol]]
 
@@ -217,9 +217,9 @@ flowchart LR
 | Drug | Contrast |
 |---|---|
 | [[Ethacrynic Acid\|Ethacrynic Acid]] | Non-sulfonamide loop |
-| [[Renal/Study Material/Drugs/Hydrochlorothiazide\|Hydrochlorothiazide]] | DCT NCC, lowers urine Ca²⁺ |
+| [[Renal - Hydrochlorothiazide\|Hydrochlorothiazide]] | DCT NCC, lowers urine Ca²⁺ |
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 12, 23 · transcript Parts 3–4) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 20–25) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 3–6) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (transcript pp. 1, 15–16 · Lecture Slides pp. 28, 30–31) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 9, 13, 27 · transcript pp. 6–7, 16–17) · [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS pp. 15, 22, 28 · transcript pp. 6, 12–13) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 5–7, 10–12 · transcript pp. 3–6) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (RLS pp. 12–13 · Lecture Slides pp. 10–11 · transcript pp. 10–12) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] (RLS pp. 4, 11, 24, 27 · transcript pp. 13–14) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 12, 23 · transcript Parts 3–4) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 20–25) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 3–6) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (transcript pp. 1, 15–16 · Lecture Slides pp. 28, 30–31) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 9, 13, 27 · transcript pp. 6–7, 16–17) · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS pp. 15, 22, 28 · transcript pp. 6, 12–13) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 5–7, 10–12 · transcript pp. 3–6) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (RLS pp. 12–13 · Lecture Slides pp. 10–11 · transcript pp. 10–12) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] (RLS pp. 4, 11, 24, 27 · transcript pp. 13–14) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
 *Individual note* [[Renal/Study Material/Drugs/Furosemide|Furosemide]]
 
@@ -243,7 +243,7 @@ flowchart LR
 - Sulfonamide-associated AIN is less likely with it
 - Keep this as course context, not an unqualified cross-reactivity or prescribing rule
 
-*Further reading:* [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 20–22 · transcript pp. 8–9) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 20–22 · transcript pp. 8–9) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
 *Individual note* [[Renal/Study Material/Drugs/Ethacrynic Acid|Ethacrynic Acid]]
 
@@ -299,9 +299,9 @@ flowchart LR
 | [[Chlorthalidone\|Chlorthalidone]] | Thiazide-like, long half-life |
 | [[Furosemide\|Furosemide]] | TAL loop, raises urine Ca²⁺ |
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 14, 23 · Notes pp. 9, 15) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 8–12, 20 · Lecture Slides p. 20) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 13, 19–20, 35 · transcript pp. 11–12, 16–17) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 12, 15, 23–24) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 14, 23 · Notes pp. 9, 15) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 8–12, 20 · Lecture Slides p. 20) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 13, 19–20, 35 · transcript pp. 11–12, 16–17) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 12, 15, 23–24) · [[Renal - Pharmacology|Renal - Pharmacology]]
 
-*Individual note* [[Renal/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]]
+*Individual note* [[Renal - Hydrochlorothiazide|Renal - Hydrochlorothiazide]]
 
 ### Chlorthalidone
 
@@ -312,7 +312,7 @@ flowchart LR
 
 #### Mechanism and pharmacology
 
-- NCC-blocking pharmacology like [[Renal/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]]
+- NCC-blocking pharmacology like [[Renal - Hydrochlorothiazide|Renal - Hydrochlorothiazide]]
 - Long stated half-life and red-cell distribution contrast with shorter-acting thiazides
 
 #### Class effects and cautions
@@ -335,7 +335,7 @@ flowchart LR
     - **High dietary Na⁺ can overwhelm thiazide benefit**, and hypokalemia or hypocitraturia may oppose stone prevention
     - His later evidence slide questions benefit without citrate, which is source teaching and not a universal regimen
 
-*Further reading:* [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 8–12 · transcript pp. 5–8) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 25–26) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 40–41 · transcript p. 10) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 8–12 · transcript pp. 5–8) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 25–26) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 40–41 · transcript p. 10) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
 *Individual note* [[Renal/Study Material/Drugs/Chlorthalidone|Chlorthalidone]]
 
@@ -399,7 +399,7 @@ flowchart LR
     - Amiloride is **Mg²⁺-sparing** through more favorable distal Mg entry
     - ENaC blockade can also reduce lithium reabsorption
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS p. 23 · Lecture Slides p. 14) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13]] (RLS pp. 18–19 · transcript pp. 13–14) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 13–16, 20 · Lecture Slides pp. 16, 20) · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 13, 38–39 · transcript p. 17) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 29–31 · Lecture Slides pp. 19–20 · transcript p. 14) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS p. 23 · Lecture Slides p. 14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 18–19 · transcript pp. 13–14) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 13–16, 20 · Lecture Slides pp. 16, 20) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 13, 38–39 · transcript p. 17) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 29–31 · Lecture Slides pp. 19–20 · transcript p. 14) · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Amiloride|Amiloride]]
 
@@ -451,7 +451,7 @@ flowchart LR
 | [[Amiloride\|Amiloride]] | Direct ENaC block |
 | [[Finerenone\|Finerenone]] | Nonsteroidal, more selective MR antagonist |
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (Lecture Slides p. 14) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13]] (RLS p. 19 · transcript pp. 13–15 · Lecture Slides p. 13) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 16–20 · transcript pp. 9–12) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 7, 29–31 · Lecture Slides pp. 15, 19 · transcript pp. 13–14) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (Lecture Slides p. 14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS p. 19 · transcript pp. 13–15 · Lecture Slides p. 13) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 16–20 · transcript pp. 9–12) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 7, 29–31 · Lecture Slides pp. 15, 19 · transcript pp. 13–14) · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Spironolactone|Spironolactone]]
 
@@ -476,7 +476,7 @@ flowchart LR
 - In the CKD strategy it provides nonsteroidal mineralocorticoid blockade to reduce albuminuria
 - The extended comparison was treated as outside the physiology exam when first met and is developed as pharmacology content in the diuretics lecture
 
-*Further reading:* [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (transcript pp. 13–15) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (Lecture Slides p. 19 · transcript pp. 11–12) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 15) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (Lecture Slides p. 12 · transcript p. 12) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (transcript pp. 13–15) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (Lecture Slides p. 19 · transcript pp. 11–12) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 15) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (Lecture Slides p. 12 · transcript p. 12) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
 *Individual note* [[Renal/Study Material/Drugs/Finerenone|Finerenone]]
 
@@ -508,7 +508,7 @@ flowchart LR
 | [[Conivaptan\|Conivaptan]] | IV V1a/V2 antagonist |
 | [[Amiloride\|Amiloride]] | ENaC blocker, a different mechanism from a V2 antagonist |
 
-*Further reading:* [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 22–23 · transcript p. 12) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (transcript p. 34 · RLS p. 40) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 22–23 · transcript p. 12) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (transcript p. 34 · RLS p. 40) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
 *Individual note* [[Renal/Study Material/Drugs/Tolvaptan|Tolvaptan]]
 
@@ -533,7 +533,7 @@ flowchart LR
 |---|---|
 | [[Tolvaptan\|Tolvaptan]] | Oral selective V2 antagonist |
 
-*Further reading:* [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 22–23 · transcript p. 12) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 22–23 · transcript p. 12) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
 *Individual note* [[Renal/Study Material/Drugs/Conivaptan|Conivaptan]]
 
@@ -597,7 +597,7 @@ flowchart LR
 
 *Schematic · stabilize, shift, remove*
 
-*Further reading:* [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS p. 9 · transcript pp. 2–3 · Pre Lecture p. 1) · [[Renal/Study Material/Topics/Clinical.md|Clinical]] · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]]
+*Further reading:* [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS p. 9 · transcript pp. 2–3 · Pre Lecture p. 1) · [[Renal - Clinical|Renal - Clinical]] · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Calcium Gluconate|Calcium Gluconate]]
 
@@ -626,7 +626,7 @@ flowchart LR
 - It is a cause-directed option, not a substitute for deciding whether the patient has primary hyperparathyroidism or FHH
 - Neither source supplies a dose or a detailed adverse-effect list
 
-*Further reading:* [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 13–14 · transcript p. 8 · Calcium Notes p. 2) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 18) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]]
+*Further reading:* [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 13–14 · transcript p. 8 · Calcium Notes p. 2) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 18) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]]
 
 *Individual note* [[Renal/Study Material/Drugs/Cinacalcet|Cinacalcet]]
 
@@ -689,7 +689,7 @@ flowchart LR
 - The calcium handout lists discontinuing a contributing medication as a cause-directed hypercalcemia strategy
 - The course supplies no dosing, monitoring interval, or individualized stopping rule
 
-*Further reading:* [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS p. 13 · transcript p. 8 · Calcium Notes pp. 1–2) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (RLS pp. 21–25 · Lecture Slides pp. 19–20, 28 · transcript pp. 20–23, 29) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md|ADH and Water Balance]]
+*Further reading:* [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS p. 13 · transcript p. 8 · Calcium Notes pp. 1–2) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (RLS pp. 21–25 · Lecture Slides pp. 19–20, 28 · transcript pp. 20–23, 29) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md|ADH and Water Balance]]
 
 *Individual note* [[Renal/Study Material/Drugs/Lithium|Lithium]]
 
@@ -727,7 +727,7 @@ flowchart LR
 - Which CKD problem does losartan address
 - What monitoring tradeoff goes with RAAS blockade
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS pp. 10, 12–13) · [[Sparsentan|Sparsentan]] · [[Finerenone|Finerenone]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS pp. 10, 12–13) · [[Sparsentan|Sparsentan]] · [[Finerenone|Finerenone]] · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Losartan|Losartan]]
 
@@ -749,7 +749,7 @@ flowchart LR
 - Which two receptor systems does sparsentan block
 - Which other proteinuria drugs sit beside it
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 16) · [[Losartan|Losartan]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 16) · [[Losartan|Losartan]] · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Sparsentan|Sparsentan]]
 
@@ -774,7 +774,7 @@ flowchart LR
 - Which CKD problem does calcitriol address, and how does it differ from vitamin D3
 - Which other drugs share the pathway
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 18) · [[Cinacalcet|Cinacalcet]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 18) · [[Cinacalcet|Cinacalcet]] · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Calcitriol|Calcitriol]]
 
@@ -806,7 +806,7 @@ $$
 - Which CKD problem does bicarbonate address, and to what target
 - What does a small HCO₃⁻ rise after a large dose imply
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 20) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 4, 16–18) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 20) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 4, 16–18) · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Sodium Bicarbonate|Sodium Bicarbonate]]
 
@@ -827,7 +827,7 @@ $$
 
 - One option within a wider CKD strategy, not an individual treatment order
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 22) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 22) · [[Renal - Pharmacology|Renal - Pharmacology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Daprodustat|Daprodustat]]
 
@@ -840,7 +840,7 @@ $$
 | **Uric-acid stone** | [[Renal/Study Material/Drugs/Potassium Citrate\|Potassium Citrate]] | Alkalinization dissolves it |
 | **Calcium stone** | [[Renal/Study Material/Drugs/Potassium Citrate\|Potassium Citrate]], thiazide | Citrate inhibitor, thiazide if hypercalciuria |
 | **Infected struvite** | Drainage and clearance | **Potassium citrate is not sole therapy** |
-| **Passage and stent symptoms** | [[Renal/Study Material/Drugs/Tamsulosin\|Tamsulosin]] | Adjunct, **does not relieve infected obstruction** |
+| **Passage and stent symptoms** | [[Renal - Tamsulosin\|Tamsulosin]] | Adjunct, **does not relieve infected obstruction** |
 
 
 ### Potassium Citrate
@@ -887,7 +887,7 @@ flowchart LR
 - He does not treat every isolated urine abnormality
 - No universal potassium-citrate dose is supplied
 
-*Further reading:* [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 36–47 · Lecture Slides pp. 22–30 · transcript pp. 8–12) · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]] · [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone Type and Urine Chemistry]]
+*Further reading:* [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 36–47 · Lecture Slides pp. 22–30 · transcript pp. 8–12) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone Type and Urine Chemistry]]
 
 *Individual note* [[Renal/Study Material/Drugs/Potassium Citrate|Potassium Citrate]]
 
@@ -905,9 +905,9 @@ flowchart LR
 - **Drainage is urgent when the obstruction is infected**
 - No dosing schedule or patient-specific eligibility rule is supplied
 
-*Further reading:* [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 29, 32–33 · transcript pp. 5–7) · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]] · [[Renal/Study Material/Topics/Clinical.md|Clinical]]
+*Further reading:* [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 29, 32–33 · transcript pp. 5–7) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal - Clinical|Renal - Clinical]]
 
-*Individual note* [[Renal/Study Material/Drugs/Tamsulosin|Tamsulosin]]
+*Individual note* [[Renal - Tamsulosin|Renal - Tamsulosin]]
 
 ## 5. Drug-related renal injury
 
@@ -954,7 +954,7 @@ flowchart LR
 - No pantoprazole-specific molecular mechanism or dose–risk relationship is given
 - The slide does not guarantee this patient's outcome
 
-*Further reading:* [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37 Case 3]] (RLS pp. 21–26) · [[Renal/Study Material/Topics/Clinical.md|Clinical]] · [[Renal/Study Material/Topics/Diagnostics.md|Diagnostics]] · [[Renal/Study Material/Drugs/Renal Drug Index.md|Drug Index]]
+*Further reading:* [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 Case 3]] (RLS pp. 21–26) · [[Renal - Clinical|Renal - Clinical]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Drugs/Renal Drug Index.md|Drug Index]]
 
 *Individual note* [[Renal/Study Material/Drugs/Pantoprazole|Pantoprazole]]
 
@@ -974,7 +974,7 @@ flowchart LR
 | **Negative findings** | No immune-complex or paraprotein deposits |
 | **Clinical tradeoff** | Stopping or substituting treatment is discussed when kidney injury is severe, balancing antineoplastic benefit against renal harm |
 
-*Further reading:* [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34 detailed notes]] (RLS pp. 83–90 · transcript pp. 11–13) · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]] · [[Renal/Study Material/Topics/Pathology.md|Pathology]]
+*Further reading:* [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] (RLS pp. 83–90 · transcript pp. 11–13) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal - Pathology|Renal - Pathology]]
 
 *Individual note* [[Renal/Study Material/Drugs/Bevacizumab|Bevacizumab]]
 
@@ -999,10 +999,10 @@ flowchart LR
     - That illustrative approach must not replace the secondary-cause evaluation
 - The lecture gives no dose or personalized treatment instruction
 
-*Further reading:* [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 3, 12–13 · Lecture Slides p. 9 · transcript pp. 8–9) · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]] · [[Renal/Study Material/Topics/Clinical.md|Clinical]] · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]]
+*Further reading:* [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 3, 12–13 · Lecture Slides p. 9 · transcript pp. 8–9) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]]
 
 *Individual note* [[Renal/Study Material/Drugs/Ibuprofen|Ibuprofen]]
 
 ## Related
 
-[[Renal/Study Material/Drugs/Renal Drug Index|Drug Index]] · [[Renal/Study Material/Topics/Completed/Pharmacology - Completed.md|Completed Pharmacology Topic]] · [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]]
+[[Renal/Study Material/Drugs/Renal Drug Index|Drug Index]] · [[Renal - Pharmacology - Completed|Completed Pharmacology Topic]] · [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]]

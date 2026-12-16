@@ -9,8 +9,9 @@ domains:
   - physiology
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Hormone Classes and Receptor Signaling Pathways
@@ -60,4 +61,4 @@ cssclasses:
 
 ## Related
 
-[[EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 detailed note]] · [[Endo/Lecture/E3 Hormones, Receptors and Cell Signaling - Detailed Notes|E3 detailed note]] · [[Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback|Receptor Signaling Integration Amplification and Feedback]] · [[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed note]] · [[Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors|Receptor Affinity Sensitivity and Spare Receptors]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]] · [[Endo/Lecture/E13 Quiz 1 Review - Detailed Notes|E13 detailed note]]
+[[EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 detailed note]] · [[Endo/Lecture/E3 Hormones, Receptors and Cell Signaling - Detailed Notes|E3 detailed note]] · [[Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback|Receptor Signaling Integration Amplification and Feedback]] · [[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed note]] · [[Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors|Receptor Affinity Sensitivity and Spare Receptors]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]] · [[Endo/Lecture/E13 Quiz 1 Review - Detailed Notes|E13 detailed note]]

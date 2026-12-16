@@ -17,6 +17,8 @@ tags:
   - biophysics
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Ohms Law and Driving Force
 

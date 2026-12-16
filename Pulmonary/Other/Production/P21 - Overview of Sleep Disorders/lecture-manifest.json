@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P21 Obesity Related Pulmonary and Sleep Disorders (Pathology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P21 Obesity Related Pulmonary and Sleep Disorders (Pathology) RLS.pdf",
       "size": 2284661,
       "mtime_ns": 1788125911460809356,
       "sha256": "a2981ad8e5c132b1d58e1e8ded7d0e8278e4cba7977b0dc598855c755b681507",
@@ -16,7 +16,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P21 Obesity Related Pulmonary and Sleep Disorders (Pathology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P21 Obesity Related Pulmonary and Sleep Disorders (Pathology) Tran.pdf",
       "size": 70565,
       "mtime_ns": 1788125926027882616,
       "sha256": "3d2de25a954c81cc5b82ceb30e83b6f968869a17befc3c9a80fe6c1c46e8a3af",
@@ -27,11 +27,11 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How obstructive and central sleep apnea differ.md",
@@ -42,10 +42,10 @@
     ],
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P21 - Overview of Sleep Disorders/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P21 - Overview of Sleep Disorders/P21 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P21 Overview of Sleep Disorders - Detailed Notes.md"
   },
   "pictures_by_lecture": {
     "excluded": true,

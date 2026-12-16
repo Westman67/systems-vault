@@ -10,8 +10,9 @@ domains:
   - physiology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Plasma Flow and PAH Clearance
@@ -65,4 +66,4 @@ $$
 - What fails when PAH transport saturates
 - Why divide RPF by 1 − hematocrit to obtain RBF
 
-*Further reading:* [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes|R4]] (RLS pp. 6–8 · Notes pp. 3, 9–10 · transcript Part 2 pp. 1–2 · Quiz pp. 1–3) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]]
+*Further reading:* [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4]] (RLS pp. 6–8 · Notes pp. 3, 9–10 · transcript Part 2 pp. 1–2 · Quiz pp. 1–3) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]]

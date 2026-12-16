@@ -14,13 +14,13 @@
       "source_location": "RLS page 7",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P4-EMPH-01",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -33,13 +33,13 @@
       "source_location": "Transcript Part 3, page 2",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P4-EMPH-02",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     }
   ],
   "unresolved": [],

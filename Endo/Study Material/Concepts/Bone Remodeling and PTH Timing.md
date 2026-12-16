@@ -10,8 +10,9 @@ domains:
   - physiology
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Bone Remodeling and PTH Timing
@@ -59,4 +60,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 detailed note]] · [[Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]] · [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed note]] · [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 detailed note]] · [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] · [[Endo/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D Synthesis and Activation]] · [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+[[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 detailed note]] · [[Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]] · [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed note]] · [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 detailed note]] · [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] · [[Endo/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D Synthesis and Activation]] · [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]] · [[Endo - Pharmacology|Pharmacology Topic]]

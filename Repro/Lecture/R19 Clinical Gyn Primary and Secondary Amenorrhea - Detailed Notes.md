@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R19 - Clinical Gyn Primary and Secondary Amenorrhea/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R19 — Clinical Gyn Primary and Secondary Amenorrhea
@@ -959,10 +959,10 @@ cssclasses:
 - [[Menstrual and Endocrine Disorders|Menstrual and Endocrine Disorders Condition Comparator]]
 - [[Disorders of Sex Development|Disorders of Sex Development Condition Comparator]]
 - [[Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea Algorithm, Progestin Challenge, and FSH]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
+- [[Repro - Pathology|Pathology Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 Physiology of the Menstrual Cycle]]
 - [[R13 Puberty and Transgender Health - Detailed Notes|R13 Puberty and Transgender Health]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

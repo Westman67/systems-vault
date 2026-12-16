@@ -13,8 +13,8 @@
       "qualifiers": ["Do not apply this exclusion to FEV1/FVC, quality assessment, or spirometry limitations."],
       "source_file": "/Users/chriselwell/Desktop/Desktop Download/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
       "source_location": "Transcript p. 1",
-      "local_visible_destination": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md#Not Required",
-      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md", "section": "Not Required"}],
+      "local_visible_destination": "Pulmonary/Lecture/P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes.md#Not Required",
+      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md", "section": "Not Required"}],
       "verification_status": "VERIFIED"
     },
     {
@@ -27,8 +27,8 @@
       "qualifiers": [],
       "source_file": "/Users/chriselwell/Desktop/Desktop Download/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
       "source_location": "Transcript p. 4",
-      "local_visible_destination": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md#Not Required",
-      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Physiology.md", "section": "Not Required"}],
+      "local_visible_destination": "Pulmonary/Lecture/P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes.md#Not Required",
+      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md", "section": "Not Required"}],
       "verification_status": "VERIFIED"
     },
     {
@@ -41,8 +41,8 @@
       "qualifiers": ["Weight informs clinical context but has less effect on predicted spirometry."],
       "source_file": "/Users/chriselwell/Desktop/Desktop Download/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
       "source_location": "Transcript pp. 3–4; RLS slides 2 and 9",
-      "local_visible_destination": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md#Emphasized Exam Content",
-      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md", "section": "Emphasized Exam Content"}],
+      "local_visible_destination": "Pulmonary/Lecture/P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md", "section": "Emphasized Exam Content"}],
       "verification_status": "VERIFIED"
     },
     {
@@ -55,8 +55,8 @@
       "qualifiers": [],
       "source_file": "/Users/chriselwell/Desktop/Desktop Download/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
       "source_location": "Transcript p. 6; RLS slides 13 and 24–26",
-      "local_visible_destination": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md#Emphasized Exam Content",
-      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md", "section": "Emphasized Exam Content"}],
+      "local_visible_destination": "Pulmonary/Lecture/P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md", "section": "Emphasized Exam Content"}],
       "verification_status": "VERIFIED"
     },
     {
@@ -69,8 +69,8 @@
       "qualifiers": [],
       "source_file": "/Users/chriselwell/Desktop/Desktop Download/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
       "source_location": "Transcript pp. 5–7; RLS slides 12–15",
-      "local_visible_destination": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md#Emphasized Exam Content",
-      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Physiology.md", "section": "Emphasized Exam Content"}],
+      "local_visible_destination": "Pulmonary/Lecture/P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md", "section": "Emphasized Exam Content"}],
       "verification_status": "VERIFIED"
     },
     {
@@ -83,8 +83,8 @@
       "qualifiers": [],
       "source_file": "/Users/chriselwell/Desktop/Desktop Download/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
       "source_location": "Transcript pp. 4 and 7; RLS slides 6–8 and 16",
-      "local_visible_destination": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md#Emphasized Exam Content",
-      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Physiology.md", "section": "Emphasized Exam Content"}],
+      "local_visible_destination": "Pulmonary/Lecture/P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md", "section": "Emphasized Exam Content"}],
       "verification_status": "VERIFIED"
     },
     {
@@ -97,8 +97,8 @@
       "qualifiers": ["The exact rare diagnoses remain lower priority under P37-EMPH-01."],
       "source_file": "/Users/chriselwell/Desktop/Desktop Download/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
       "source_location": "Transcript pp. 9–16; RLS slides 20, 22–35",
-      "local_visible_destination": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md#Emphasized Exam Content",
-      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md", "section": "Emphasized Exam Content"}],
+      "local_visible_destination": "Pulmonary/Lecture/P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md", "section": "Emphasized Exam Content"}],
       "verification_status": "VERIFIED"
     }
   ],

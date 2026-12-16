@@ -15,6 +15,9 @@ lecture_ids:
   - P34
   - P37
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Albuterol
@@ -47,18 +50,18 @@ Albuterol is short acting and fast. Salmeterol and formoterol are long acting. S
 - β2 agonism relieves bronchoconstriction but is not a substitute for anti-inflammatory control in persistent asthma.
 
 ## Related links
-- [[Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes.md|P2 lecture note]]
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
+- [[P2 Structure and Volumes - Detailed Notes|P2 lecture note]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
 - [[How inhaled corticosteroids and beta2 agonists reinforce each other|ICS and β2 synergy]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 uses albuterol as the representative SABA: rapid symptom relief, not a substitute for an ICS-containing asthma strategy.
-- **Lecture:** [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
+- **Lecture:** [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
 <!-- lecture:P34:end -->
 
 <!-- lecture:P37:start -->
 ## P37 workshop update
 P37 uses albuterol as a diagnostic perturbation: a 34% FEV1 increase with larger post-bronchodilator curves strongly supports reversible asthma physiology, while absent response redirects attention to VCD/ILO, fixed obstruction, or tracheomalacia.
 
-**Lecture:** [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]]
+**Lecture:** [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|P37]]
 <!-- lecture:P37:end -->

@@ -7,6 +7,8 @@ type: drug
 system: Repro
 class: antihistamine with vitamin B6 for nausea and vomiting of pregnancy
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Doxylamine and Pyridoxine

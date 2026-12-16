@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R9 - Reproductive Histology/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R9 — Reproductive Histology
@@ -797,10 +797,10 @@ flowchart TD
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Physiology|Physiology Topic]]
+- [[Repro - Pathology|Pathology Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 Physiology of the Menstrual Cycle]]
 - [[R2 Male Physiology - Detailed Notes|R2 Male Physiology]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

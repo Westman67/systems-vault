@@ -12,6 +12,8 @@ modules:
   - Venous System
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Resistance to Venous Return
 

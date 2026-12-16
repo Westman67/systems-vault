@@ -14,6 +14,8 @@ modules:
   - Lymphatic System
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Ascites and Portal Hypertension
 

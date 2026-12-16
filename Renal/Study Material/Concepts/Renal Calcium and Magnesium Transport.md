@@ -8,8 +8,9 @@ domains:
   - Physiology
   - Pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Calcium and Magnesium Transport
@@ -61,4 +62,4 @@ flowchart LR
 - Why can a thiazide yield low urine calcium but low serum magnesium
 - Why may potassium replacement fail until magnesium is restored
 
-*Further reading:* [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 9–14, 27–38, 46 · transcript pp. 6–8, 15–17 · pre-lecture pp. 3–6) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
+*Further reading:* [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 9–14, 27–38, 46 · transcript pp. 6–8, 15–17 · pre-lecture pp. 3–6) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]

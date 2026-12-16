@@ -8,8 +8,9 @@ domains:
   - Diagnostics
   - Clinical
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Choosing Renal Imaging by Question
@@ -40,4 +41,4 @@ cssclasses:
 - What image question requires biopsy rather than another structural scan
 - Why does mapping accessory renal arteries matter after trauma
 
-*Further reading:* [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 2, 18–31 · transcript pp. 1–10, 6–7) · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]]
+*Further reading:* [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 2, 18–31 · transcript pp. 1–10, 6–7) · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]] · [[Renal - Diagnostics|Renal - Diagnostics]]

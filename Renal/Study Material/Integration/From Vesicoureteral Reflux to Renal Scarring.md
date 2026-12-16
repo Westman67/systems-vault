@@ -9,6 +9,8 @@ domains:
 lectures:
   - R20
   - R22
+cssclasses:
+  - study-guide
 ---
 
 # From Vesicoureteral Reflux to Renal Scarring
@@ -19,4 +21,4 @@ R22 describes vesicoureteral reflux as retrograde bladder-to-ureter/kidney flow 
 
 **Study path** Faulty ureterovesical junction → reflux → increased opportunity for ascending infection → recurrent pyelonephritis → possible chronic tubulointerstitial and calyceal scarring. R20 also teaches chronic obstruction as another route; R22 distinguishes reflux from UPJ or outlet obstruction when interpreting hydronephrosis. (R20 RLS pp. 35–41; R22 RLS pp. 31–40)
 
-See [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22 congenital anatomy]] and [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20 interstitial pathology]].
+See [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 congenital anatomy]] and [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 interstitial pathology]].

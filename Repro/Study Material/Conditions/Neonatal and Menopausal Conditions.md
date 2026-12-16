@@ -5,7 +5,7 @@ system: Repro
 topic: Neonatal and menopausal conditions
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Neonatal and Menopausal Conditions
@@ -286,4 +286,4 @@ flowchart TD
 - [[Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism|Neonatal Bilirubin Metabolism]]
 - [[Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause|Estrogen Loss Consequences After Menopause]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] for the menopause and bone drugs
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
+- [[Repro - Physiology|Physiology Topic]]

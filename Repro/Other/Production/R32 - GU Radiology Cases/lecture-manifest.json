@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R32 GU Radiology Cases.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R32 GU Radiology Cases.pdf",
       "size": 27442975,
       "mtime_ns": 1794586167240594322,
       "sha256": "0580f56c3ae773708644464bfcfd38a5797e3ab1028b6af21e7ef28df011b175",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R32 GU Radiology Cases Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R32 GU Radiology Cases Tran.pdf",
       "size": 79119,
       "mtime_ns": 1794601289468905249,
       "sha256": "e7afc8ca1a98841166885cf7e7ebd3ff7bbdd44dd638010e8bb089000baeb55c",
@@ -36,9 +36,9 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md",
-      "Repro/Study Material/Topics/Clinical.md",
-      "Repro/Study Material/Topics/Physiology.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Study Material/Topics/Repro - Physiology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
@@ -66,8 +66,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R32",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R32/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R32",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R32/_extraction_index.csv",
     "source_sha256": {
       "R32 GU-Gyn Path Through Imaging Clinical Cases Review RLS.pdf": "0580f56c3ae773708644464bfcfd38a5797e3ab1028b6af21e7ef28df011b175"
     },

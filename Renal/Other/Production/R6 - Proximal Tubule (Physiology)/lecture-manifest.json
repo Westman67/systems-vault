@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R6 Proximal Tubule (Physiology) RLS.pdf",
       "size": 1385181,
       "mtime_ns": 1790987697490997860,
       "sha256": "3068b178bb02244d4b32410e5a1cca374e75b541f40fc3bd808d9a37c747afea",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "professor-notes",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R6 Proximal Tubule (Physiology) Notes.pdf",
       "size": 1163191,
       "mtime_ns": 1790987698072119064,
       "sha256": "7ee69c4c4468e967ba360378dce3d28a5d52f938e39b32b6be88a8cf48d108e0",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R6 Proximal Tubule (Physiology) Lecture Slides.pdf",
       "size": 7918356,
       "mtime_ns": 1791063077538270414,
       "sha256": "0cb58974a6c29751821c4d48a48ee77f037b212ab60c8d55ce7fed8a4f59df35",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 1 Tran.pdf",
       "size": 26717,
       "mtime_ns": 1791046357204253970,
       "sha256": "3fc9ebc68e20d88c6dac23afeff73e7ea7bba4c692c23bf2d3fd0b23aab19adc",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 2 Tran.pdf",
       "size": 21523,
       "mtime_ns": 1791049079723715116,
       "sha256": "bcf9feb63c0f1ba9ab8f8afa0ab7051e3ec145c793dc6bb4b63601cc4bda57b9",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 3 Tran.pdf",
       "size": 27942,
       "mtime_ns": 1791049898819708818,
       "sha256": "7529673f9a34031440665f5dbd980983b38d95d202ab255c526ac6c7b6da4188",
@@ -59,7 +59,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 4 Tran.pdf",
       "size": 39811,
       "mtime_ns": 1791062979350512097,
       "sha256": "f6a61d82795241fc3f837e321095fd174d08563b23e3b27ad32e0f23b538b775",
@@ -67,7 +67,7 @@
     },
     {
       "kind": "quiz",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 and R7 Quiz.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R6 and R7 Quiz.pdf",
       "size": 266418,
       "mtime_ns": 1790988445263265328,
       "sha256": "62260b1788260903e6274b7c1007515b207efbdfd3ca406c413d528ffd0873b5",
@@ -75,12 +75,12 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R6 Proximal Tubule (Physiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Diagnostics.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling.md"
@@ -103,8 +103,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R6 - Proximal Tubule (Physiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R6 - Proximal Tubule (Physiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R6 - Proximal Tubule (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R6 - Proximal Tubule (Physiology)/_pictures-by-lecture.json",
     "candidates_inspected": 8,
     "selected": 4,
     "exact_duplicates_skipped": 0,

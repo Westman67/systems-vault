@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Microbiology, Clinical, Diagnostics, Pharmacology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How acquisition setting and host factors narrow bacterial pneumonia
 > [!question] Central question
@@ -16,4 +19,4 @@ CAP favors pneumococcus, nontypeable *H. influenzae*, *Moraxella*, and atypicals
 Context only sets prior probability. Confirm with morphology and laboratory biology: optochin, BCYE, X/V factors, oxidase, lactose fermentation plus additional biochemistry, or nucleic-acid/antigen tests.
 
 ## Related
-- [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes|P28]]
+- [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|P28]]

@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E31 - Diabetes from a Clinician's Perspective/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Diabetes from a Clinician's Perspective

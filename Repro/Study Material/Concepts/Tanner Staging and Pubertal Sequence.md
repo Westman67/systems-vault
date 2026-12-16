@@ -11,6 +11,8 @@ domains:
   - Clinical skills
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Tanner Staging and Pubertal Sequence

@@ -14,6 +14,8 @@ tags:
   - pathophysiology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Ischemia and Hyperkalemia in the Myocardium
 

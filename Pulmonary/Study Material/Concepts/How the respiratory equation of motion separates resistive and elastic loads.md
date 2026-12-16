@@ -9,6 +9,9 @@ domains:
   - Physiology
   - Clinical
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How the respiratory equation of motion separates resistive and elastic loads
@@ -37,7 +40,7 @@ ALS illustrates a different mechanism: the lungs, airways, and chest wall may ha
 3. Why can ALS have normal mechanics after ventilation begins?
 
 ## Related
-- [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]]
+- [[P35 Acute Respiratory Failure - Detailed Notes|P35]]
 - [[How positive pressure ventilation changes lung pressures|Positive-pressure ventilation]]
 - [[How pressure changes drive a normal breath|Normal breath pressures]]
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]

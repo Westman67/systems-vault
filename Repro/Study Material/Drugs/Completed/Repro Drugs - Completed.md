@@ -6,7 +6,7 @@ layer: Drugs
 status: complete
 source: Repro/Study Material/Drugs/
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Repro Drugs - Completed
@@ -253,7 +253,7 @@ It also lists prevention of medication-associated ulcers through reduced gastric
 
 In R25 misoprostol 400 micrograms orally 2 days after mifepristone stimulates uterine contractions to expel the embryo if it has not yet passed, and dinoprostone (PGE2) as a 1 mg vaginal suppository could also be used. [R25 RLS p. 69, transcript pp. 8–9]
 
-*Further reading:* [[Repro/Study Material/Drugs/Levonorgestrel|Levonorgestrel]] · [[Repro/Study Material/Drugs/Ulipristal Acetate|Ulipristal Acetate]] · [[Repro/Study Material/Drugs/Mifepristone|Mifepristone]] · [[Repro/Study Material/Drugs/Misoprostol|Misoprostol]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
+*Further reading:* [[Repro/Study Material/Drugs/Levonorgestrel|Levonorgestrel]] · [[Repro/Study Material/Drugs/Ulipristal Acetate|Ulipristal Acetate]] · [[Repro - Mifepristone|Repro - Mifepristone]] · [[Repro/Study Material/Drugs/Misoprostol|Misoprostol]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
 
 ## 3. SERMs, antiestrogens, and aromatase inhibitors
 
@@ -653,7 +653,7 @@ It also acts on the cerebral endothelium, where lower cell calcium blocks endoth
 - Switching the prenatal vitamin to a folate-only supplement is a dietary step and not part of this drug pair
 - Thiamine is a precaution before dextrose and not a treatment for the vomiting itself
 
-*Further reading:* [[Repro/Study Material/Drugs/Labetalol|Labetalol]] · [[Repro/Study Material/Drugs/Nifedipine|Nifedipine]] · [[Repro/Study Material/Drugs/Hydralazine|Hydralazine]] · [[Repro/Study Material/Drugs/Methyldopa|Methyldopa]] · [[Repro/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]] · [[Repro/Study Material/Drugs/Magnesium Sulfate|Magnesium Sulfate]] · [[Repro/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
+*Further reading:* [[Repro/Study Material/Drugs/Labetalol|Labetalol]] · [[Repro/Study Material/Drugs/Nifedipine|Nifedipine]] · [[Repro/Study Material/Drugs/Hydralazine|Hydralazine]] · [[Repro/Study Material/Drugs/Methyldopa|Methyldopa]] · [[Repro - Hydrochlorothiazide|Repro - Hydrochlorothiazide]] · [[Repro/Study Material/Drugs/Magnesium Sulfate|Magnesium Sulfate]] · [[Repro/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
 
 ## 7. Urinary infection, stones, and symptom relief
 
@@ -826,7 +826,7 @@ After aspiration of trapped blood, intracavernosal phenylephrine reduces arteria
 
 It acts peripherally, partly by releasing catecholamines, giving alertness without amphetamine-like euphoria, and it can worsen hypertension. In R23 Sudafed tightens the bladder neck and can precipitate retention in a man with a large prostate. [R24 RLS p. 11, transcript p. 4, R23 transcript p. 9]
 
-*Further reading:* [[Repro/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Study Material/Drugs/Trospium|Trospium]] · [[Repro/Study Material/Drugs/Mirabegron|Mirabegron]] · [[Repro/Study Material/Drugs/Botulinum Toxin A|Botulinum Toxin A]] · [[Repro/Study Material/Drugs/Duloxetine|Duloxetine]] · [[Repro/Study Material/Drugs/Tamsulosin|Tamsulosin]] · [[Repro/Study Material/Drugs/Phenylephrine|Phenylephrine]] · [[Repro/Study Material/Drugs/Pseudoephedrine|Pseudoephedrine]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]]
+*Further reading:* [[Repro/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Study Material/Drugs/Trospium|Trospium]] · [[Repro/Study Material/Drugs/Mirabegron|Mirabegron]] · [[Repro/Study Material/Drugs/Botulinum Toxin A|Botulinum Toxin A]] · [[Repro/Study Material/Drugs/Duloxetine|Duloxetine]] · [[Repro - Tamsulosin|Repro - Tamsulosin]] · [[Repro/Study Material/Drugs/Phenylephrine|Phenylephrine]] · [[Repro/Study Material/Drugs/Pseudoephedrine|Pseudoephedrine]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]]
 
 ## Related
 

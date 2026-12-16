@@ -4,6 +4,8 @@ type: integration-index
 system: Cardiovascular
 scope: C1-C39
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Cardiovascular Integration
@@ -36,5 +38,5 @@ status: active
 
 ## Cross-system bridge
 
-- [[Cardiorespiratory Formative Hub|Cardiorespiratory Formative]]
+- [[Pulmonary/Pulmonary Hub|Pulmonary Hub]] · [[Renal/Renal Hub|Renal Hub]] · [[Endo/Endo Hub|Endo Hub]]
 

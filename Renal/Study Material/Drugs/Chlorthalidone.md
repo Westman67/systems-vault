@@ -7,8 +7,9 @@ class: thiazide-like diuretic
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Chlorthalidone
@@ -20,7 +21,7 @@ cssclasses:
 
 ## Mechanism and pharmacology
 
-- NCC-blocking pharmacology like [[Renal/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]]
+- NCC-blocking pharmacology like [[Renal - Hydrochlorothiazide|Renal - Hydrochlorothiazide]]
 - Long stated half-life and red-cell distribution contrast with shorter-acting thiazides
 
 ## Class effects and cautions
@@ -43,4 +44,4 @@ cssclasses:
     - **High dietary Na⁺ can overwhelm thiazide benefit**, and hypokalemia or hypocitraturia may oppose stone prevention
     - His later evidence slide questions benefit without citrate, which is source teaching and not a universal regimen
 
-*Further reading:* [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 8–12 · transcript pp. 5–8) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (Hyponatremia Guide pp. 25–26) · [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 40–41 · transcript p. 10) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 8–12 · transcript pp. 5–8) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (Hyponatremia Guide pp. 25–26) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 40–41 · transcript p. 10) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]

@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R15 Urinalysis RLS.pdf",
       "size": 3062913,
       "mtime_ns": 1791836245321328851,
       "sha256": "687fcc5d238c9d2800f27a1fda3eb9e3b42e4e89c7b077906f97e274c70d2c9f",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R15 Urinalysis Lecture Slides.pdf",
       "size": 10116881,
       "mtime_ns": 1791842447608584658,
       "sha256": "0c205874941674e6e9eac1f6f7c1a5659ab8c7a21ab12cdb8f33086317dccb65",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R15 Urinalysis Tran.pdf",
       "size": 42093,
       "mtime_ns": 1791842306955401127,
       "sha256": "a07a0af7cd72d0f565d2e25a6814b9d595afa3442e89fb4c6a0c82ee71c4b32e",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "pre_lecture",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Pre Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R15 Urinalysis Pre Lecture.pdf",
       "size": 1962262,
       "mtime_ns": 1791836238942518035,
       "sha256": "eb189c6ce3f050a1f38faac9f12c7762d5db1d3927a724932e4f3c601ced6bbc",
@@ -43,13 +43,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R15 Urinalysis - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Pathology.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Urinalysis Pattern Localization.md"
@@ -71,8 +71,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R15 - Urinalysis",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R15 - Urinalysis/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R15 - Urinalysis",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R15 - Urinalysis/_pictures-by-lecture.json",
     "candidates_inspected": 16,
     "selected": 10,
     "exact_duplicates_skipped": 0,

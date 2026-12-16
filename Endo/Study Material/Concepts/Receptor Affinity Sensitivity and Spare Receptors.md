@@ -9,8 +9,9 @@ domains:
   - physiology
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Receptor Affinity Sensitivity and Spare Receptors
@@ -59,4 +60,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed note]] · [[Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]] · [[Endo/Lecture/E13 Quiz 1 Review - Detailed Notes|E13 detailed note]]
+[[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed note]] · [[Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]] · [[Endo/Lecture/E13 Quiz 1 Review - Detailed Notes|E13 detailed note]]

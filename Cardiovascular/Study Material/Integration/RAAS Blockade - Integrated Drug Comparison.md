@@ -11,6 +11,8 @@ modules:
   - Cardiovascular Pathology
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # RAAS Blockade — Integrated Drug Comparison
 

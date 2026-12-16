@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E25 - Adrenal Pathology/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E25 — Adrenal Pathology
@@ -1157,13 +1157,13 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Topics/Clinical|Clinical Topic]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo - Clinical|Clinical Topic]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Adrenal Disorders|Condition Comparator, Adrenal Disorders]]
 - [[E24 Physiology of the Adrenal Glands - Detailed Notes|E24 Physiology of the Adrenal Glands]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

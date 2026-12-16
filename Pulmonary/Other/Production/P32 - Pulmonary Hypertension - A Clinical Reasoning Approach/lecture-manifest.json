@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P32 Pulmonary Hypertension RLS.pdf",
       "size": 5809418,
       "mtime_ns": 1788968093909225175,
       "sha256": "5d78a9addbe24d864377af93444bf28bb629c3973e3bb6e7abf2fa3d300f795b",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
       "size": 70455,
       "mtime_ns": 1788980245122086993,
       "sha256": "1c5e91383b8f136a586f027c8b72d5922be77344f48bfb5fc7b4a51069589fb0",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P32 Pulmonary Hypertension Lecture Slides.pdf",
       "size": 12597773,
       "mtime_ns": 1788981154343682880,
       "sha256": "88283ba7e2a8c440b1e0536e7645a08b31f904335f67ba040a5f492fc00d7300",
@@ -40,16 +40,16 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
-    "detailed_notes": "Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How hemodynamics distinguish PH PAH and pre-capillary from post-capillary disease.md",

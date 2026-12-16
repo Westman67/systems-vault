@@ -9,6 +9,8 @@ domains:
   - Pharmacology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Hormonal Contraceptive Methods Compared

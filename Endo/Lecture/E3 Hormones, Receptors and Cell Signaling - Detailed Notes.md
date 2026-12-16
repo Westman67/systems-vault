@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E3 - Hormones, Receptors and Cell Signaling/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E3 — Hormones, Receptors and Cell Signaling
@@ -461,16 +461,16 @@ flowchart TD
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]]
 - [[Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback|Receptor Signaling Integration Amplification and Feedback]]
 - [[Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy|Receptor Signaling Dysregulation and Targeted Therapy]]
 - [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 General Principles Brick]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

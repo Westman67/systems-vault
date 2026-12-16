@@ -9,6 +9,9 @@ domains:
   - Pathology
   - Diagnostics
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How smoking status, location, and IHC markers distinguish the major lung cancer histologies
@@ -57,5 +60,5 @@ TTF-1 alone does not separate adenocarcinoma from small cell carcinoma, since bo
 3. What distinguishes carcinoid from small cell carcinoma histologically despite both being neuroendocrine? — Carcinoid shows uniform "salt and pepper" cells in organized cords/trabeculae with minimal atypia (low-grade); small cell shows a diffuse sheet of hyperchromatic, molded, mitotically active cells with necrosis (high-grade).
 
 ## Related
-- [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]]
-- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]]
+- [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]]
+- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]]

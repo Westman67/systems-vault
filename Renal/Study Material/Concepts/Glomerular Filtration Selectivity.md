@@ -5,8 +5,9 @@ type: concept
 system: Renal
 domains: ["Anatomy", "Physiology"]
 exam_priority: lecturer-emphasized
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Glomerular Filtration Selectivity
@@ -72,4 +73,4 @@ cssclasses:
 - Compare equally sized positive, neutral, and negative molecules
 - Explain why a small negative molecule does not violate the size-and-charge model
 
-*Further reading:* [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1 detailed notes]] (S2 pp. 2–3 · S5 p. 6 · S6 pp. 7–9 · S8 pp. 9–10) · [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3 applies this barrier to solvent drag and σ]] · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]] (S2 pp. 2–3 · S5 p. 6 · S6 pp. 7–9 · S8 pp. 9–10) · [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 applies this barrier to solvent drag and σ]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

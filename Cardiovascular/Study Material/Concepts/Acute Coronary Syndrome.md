@@ -17,6 +17,8 @@ modules:
   - Clinical Cardiology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Acute Coronary Syndrome
 

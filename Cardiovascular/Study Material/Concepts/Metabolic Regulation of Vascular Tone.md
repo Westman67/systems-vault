@@ -14,6 +14,8 @@ modules:
   - Microcirculation
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Metabolic Regulation of Vascular Tone
 

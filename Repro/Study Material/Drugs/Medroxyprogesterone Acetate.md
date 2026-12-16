@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: Progestin (21-carbon)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Medroxyprogesterone Acetate

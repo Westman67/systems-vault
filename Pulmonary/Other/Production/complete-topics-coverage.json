@@ -2,9 +2,9 @@
   "buckets": [
     {
       "bucket": "Physiology",
-      "input_path": "Pulmonary/Study Material/Topics/Physiology.md",
+      "input_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
       "input_sha256": "87836a3c8266f675ce9a7ff134a6dcab89f469cfa4fdec6cba83cec91351f06c",
-      "output_path": "Pulmonary/Study Material/Topics/Completed/Physiology - Completed.md",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Pulmonary - Physiology - Completed.md",
       "output_sha256": "86a6109b123d5d227eb1d5cbbab40dfe40cfbb78e3333efaf21b7afec6d9273d",
       "items": [
         {
@@ -396,9 +396,9 @@
     },
     {
       "bucket": "Pathology",
-      "input_path": "Pulmonary/Study Material/Topics/Pathology.md",
+      "input_path": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
       "input_sha256": "17a6c2168f5b0e926e40bc69382110a7ffc0a54c8a2e7e532e683e0b5fd501d3",
-      "output_path": "Pulmonary/Study Material/Topics/Completed/Pathology - Completed.md",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Pulmonary - Pathology - Completed.md",
       "output_sha256": "8b489325b7af8793560943e4746c3e42ea0a12abd4854b987717e0bf2c0dcae3",
       "items": [
         {
@@ -814,9 +814,9 @@
     },
     {
       "bucket": "Pharmacology",
-      "input_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "input_path": "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
       "input_sha256": "fa3326c91a87bf9866cfca0ede9a19dfe701fc25474e0b2d56465e497b114831",
-      "output_path": "Pulmonary/Study Material/Topics/Completed/Pharmacology - Completed.md",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Pulmonary - Pharmacology - Completed.md",
       "output_sha256": "6ae6aedf7f6cf5e693d35b15f44c064e5d64fcd1583e508a0183c4a29e2dc09d",
       "items": [
         {
@@ -1022,9 +1022,9 @@
     },
     {
       "bucket": "Diagnostics",
-      "input_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "input_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
       "input_sha256": "a9149a8b3eed148880b26b2f41ce255b6413f49cde058e2189fa95f68b884771",
-      "output_path": "Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed.md",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Pulmonary - Diagnostics - Completed.md",
       "output_sha256": "bb21c14806f5d13344a8251dc9a8162bd61e502e528772cc18a5e47252a7f011",
       "items": [
         {
@@ -1536,9 +1536,9 @@
     },
     {
       "bucket": "Clinical",
-      "input_path": "Pulmonary/Study Material/Topics/Clinical.md",
+      "input_path": "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
       "input_sha256": "3bd9fa26a4ca96c9c6ad99bd99d4bf3bcebb866cc4aa5300ba9da6dd6a6118f0",
-      "output_path": "Pulmonary/Study Material/Topics/Completed/Clinical - Completed.md",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Pulmonary - Clinical - Completed.md",
       "output_sha256": "2961f2f386c91aaca28c45c28e60732b3e9699a8f6bc997732518d04f9b3ed99",
       "items": [
         {

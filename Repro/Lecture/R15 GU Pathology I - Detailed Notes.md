@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R15 - GU Pathology I/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R15 — GU Pathology I
@@ -924,11 +924,11 @@ flowchart TD
 - [[Cancer|Cancer Condition Comparator]]
 - [[Urogenital Malformations|Urogenital Malformations Condition Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R10 Gyn Pathology I - Detailed Notes|R10 Gyn Pathology I]]
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
 - [[R9 Reproductive Histology - Detailed Notes|R9 Reproductive Histology]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

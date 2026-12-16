@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E9 — Physiologist and Clinician Mini-Case Study Review
@@ -1049,18 +1049,18 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns|Endocrine Case Reasoning Patterns]]
 - [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]]
 - [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
 - [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
 - [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, Secondary, and Tertiary Endocrine Disorders]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 Physiology of Growth Hormone and Prolactin]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

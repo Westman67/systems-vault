@@ -5,8 +5,9 @@ type: concept
 system: Renal
 domains: [physiology, diagnostics]
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Free Water Clearance
@@ -48,4 +49,4 @@ $$
 - Which ratio yields negative free-water clearance, and why
 - Why is a negative sign not literally negative water in the urine
 
-*Further reading:* [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8]] (RLS p. 13 · Notes pp. 7–8 · transcript Part 3 pp. 1–2) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS p. 32) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 40–42 · transcript pp. 17–18) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 32–40) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and AQP2]]
+*Further reading:* [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS p. 13 · Notes pp. 7–8 · transcript Part 3 pp. 1–2) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS p. 32) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 40–42 · transcript pp. 17–18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 32–40) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and AQP2]]

@@ -16,6 +16,8 @@ modules:
   - Echocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Ultrasound Physics
 

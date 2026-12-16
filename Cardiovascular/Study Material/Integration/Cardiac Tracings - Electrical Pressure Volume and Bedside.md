@@ -13,6 +13,8 @@ modules:
   - Clinical Cardiology
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Cardiac Tracings — Electrical, Pressure, Volume, and Bedside Alignment
 

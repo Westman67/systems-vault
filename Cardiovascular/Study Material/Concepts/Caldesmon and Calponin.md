@@ -12,6 +12,8 @@ modules:
   - Cardiac and Vascular Muscle
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Caldesmon and Calponin
 

@@ -15,6 +15,8 @@ modules:
   - Microcirculation
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Flow-Induced Dilation
 

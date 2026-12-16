@@ -8,8 +8,9 @@ class: Alpha-glucosidase inhibitor
 tags:
   - endo/drug
   - endo/diabetes
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Acarbose
@@ -54,7 +55,7 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
+- [[Endo - Drug Comparator|Endo - Drug Comparator]]
 - [[Endo/Study Material/Drugs/Endo Drug Index|Endo Drug Index]]
 - [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]

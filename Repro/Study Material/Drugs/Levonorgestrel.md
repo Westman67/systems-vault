@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: progestin emergency contraceptive
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Levonorgestrel

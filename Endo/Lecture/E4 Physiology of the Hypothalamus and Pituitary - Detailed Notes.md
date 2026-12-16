@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E4 - Physiology of the Hypothalamus and Pituitary/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E4 — Physiology of the Hypothalamus and Pituitary
@@ -473,16 +473,16 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Pathology|Pathology Topic]]
 - [[Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary Control by Hypothalamic Factors and Feedback]]
 - [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]]
 - [[Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones]]
 - [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary Secondary and Tertiary Endocrine Disorders]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes|EX.4 Hypothalamic-Pituitary Axis Brick]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

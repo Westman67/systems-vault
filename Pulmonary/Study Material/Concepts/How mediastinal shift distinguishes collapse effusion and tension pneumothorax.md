@@ -5,6 +5,8 @@ system: Pulmonary
 domains: [Diagnostics, Radiology, Pathology]
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How mediastinal shift distinguishes collapse effusion and tension pneumothorax
@@ -53,4 +55,4 @@ Always judge rotation before trusting the apparent tracheal position. For pneumo
 2. What converts a pneumothorax from simple to tension on a chest radiograph?
 3. Why can consolidation be white without causing major mediastinal shift?
 
-**Source:** [[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes.md|P18 lecture note]]
+**Source:** [[P18 Basic Interpretation of Chest X-Ray - Detailed Notes|P18 lecture note]]

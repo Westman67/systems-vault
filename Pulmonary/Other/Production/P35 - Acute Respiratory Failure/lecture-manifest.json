@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) RLS.pdf",
       "size": 1384423,
       "mtime_ns": 1788968149006180334,
       "sha256": "a9fe788fe952a6ffa3b5fe19cf89f8237cf96b11758db20f43dc5e123915656e",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Lecture Slides.pdf",
       "size": 6306520,
       "mtime_ns": 1789087547499301274,
       "sha256": "60a40aca2402b00cf54f3e905583a1b5057ceb042bfc7846a15d6dff67ac9710",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
       "size": 79097,
       "mtime_ns": 1789087560490354490,
       "sha256": "09a64b128578c1490abef7ee25e5696ae38170bf1dc31a1e0c71b022e6afa566",
@@ -40,14 +40,14 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
-    "detailed_notes": "Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P35 Acute Respiratory Failure - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How alveolar ventilation determines PaCO2.md",

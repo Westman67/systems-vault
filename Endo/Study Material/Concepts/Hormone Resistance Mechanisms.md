@@ -9,8 +9,9 @@ domains:
   - pathology
   - physiology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Hormone Resistance Mechanisms
@@ -48,4 +49,4 @@ cssclasses:
 
 ## Related
 
-[[EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 detailed note]] · [[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed note]] · [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary Secondary and Tertiary Endocrine Disorders]] · [[Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 detailed note]] · [[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed note]] · [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary Secondary and Tertiary Endocrine Disorders]] · [[Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

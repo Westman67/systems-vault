@@ -13,6 +13,9 @@ lecture_ids:
   - P33
   - P34
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Dupilumab
@@ -48,11 +51,11 @@ It blocks two cytokine pathways through a shared receptor subunit, unlike anti-I
 P33 presents dupilumab as a severe chronic-rhinosinusitis-with-nasal-polyps option, particularly when surgery is unsuitable. The lecturer's local journal-club conclusion favored well-performed endoscopic sinus surgery over dupilumab for polyp control.
 
 ## Related links
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes.md|P33 lecture note]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
+- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33 lecture note]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 identifies dupilumab/Dupixent as IL-4/IL-13-pathway therapy for eosinophilic or oral-steroid-dependent asthma and as a selected COPD option when chronic bronchitis is present.
-- **Lecture:** [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
+- **Lecture:** [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
 <!-- lecture:P34:end -->

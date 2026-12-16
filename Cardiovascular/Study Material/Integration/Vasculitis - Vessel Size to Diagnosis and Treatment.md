@@ -13,6 +13,8 @@ tags:
 status: active
 source-control: "Standard board references (First Aid for the USMLE Step 1, Robbins & Cotran Pathologic Basis of Disease, Pathoma) — not reconciled against a specific course transcript. See source boundary note below."
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Vasculitis — Vessel Size to Diagnosis and Treatment
 

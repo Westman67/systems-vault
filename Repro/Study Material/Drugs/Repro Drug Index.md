@@ -3,6 +3,8 @@ title: Repro Drug Index
 type: drug-index
 system: Repro
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Repro Drug Index
@@ -28,7 +30,7 @@ These are source-backed course notes, not current treatment guidance. Product sp
 - [[Repro/Study Material/Drugs/Drospirenone|Drospirenone]]
 - [[Repro/Study Material/Drugs/Ulipristal Acetate|Ulipristal Acetate]]
 - [[Repro/Study Material/Drugs/Clomiphene|Clomiphene]]
-- [[Repro/Study Material/Drugs/Mifepristone|Mifepristone]]
+- [[Repro - Mifepristone|Repro - Mifepristone]]
 - [[Repro/Study Material/Drugs/Misoprostol|Misoprostol]]
 
 ## Male physiology and GnRH applications
@@ -61,7 +63,7 @@ These are source-backed course notes, not current treatment guidance. Product sp
 
 ## Genitourinary disorders
 
-- [[Repro/Study Material/Drugs/Tamsulosin|Tamsulosin]]
+- [[Repro - Tamsulosin|Repro - Tamsulosin]]
 - [[Repro/Study Material/Drugs/Finasteride|Finasteride]]
 - [[Repro/Study Material/Drugs/Dutasteride|Dutasteride]]
 - [[Repro/Study Material/Drugs/Oxybutynin|Oxybutynin]]
@@ -78,7 +80,7 @@ These are source-backed course notes, not current treatment guidance. Product sp
 - [[Repro/Study Material/Drugs/Ceftriaxone|Ceftriaxone]]
 - [[Repro/Study Material/Drugs/Ciprofloxacin|Ciprofloxacin]]
 - [[Repro/Study Material/Drugs/Allopurinol|Allopurinol]]
-- [[Repro/Study Material/Drugs/Hydrochlorothiazide|Hydrochlorothiazide]]
+- [[Repro - Hydrochlorothiazide|Repro - Hydrochlorothiazide]]
 
 ## Sex hormone antagonists and breast cancer
 

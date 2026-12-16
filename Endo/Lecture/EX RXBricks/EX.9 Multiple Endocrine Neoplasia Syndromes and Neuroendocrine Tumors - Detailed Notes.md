@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.9 - Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # EX.9 — Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors
@@ -123,10 +123,10 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]] and [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Pathology|Pathology Topic]] and [[Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]]
 - [[Endo/Lecture/E0 Scholar Rx Bricks Scope|Scholar Rx Bricks Scope]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

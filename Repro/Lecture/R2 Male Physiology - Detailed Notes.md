@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R2 - Male Physiology/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R2 — Male Physiology
@@ -571,8 +571,8 @@ flowchart TD
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
+- [[Repro - Physiology|Physiology Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

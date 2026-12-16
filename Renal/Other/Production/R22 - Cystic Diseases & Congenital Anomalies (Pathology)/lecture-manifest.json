@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) - Congenital Anomalies Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) - Congenital Anomalies Tran.pdf",
       "size": 55197,
       "mtime_ns": 1792024742828106804,
       "sha256": "089fa9c6793809a37e8c0d1b4f1d2d0f8fbfaa171b4153df6b93e0be22bd9ca6",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) - Cystic Kidney Diseases Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) - Cystic Kidney Diseases Tran.pdf",
       "size": 47695,
       "mtime_ns": 1792021987747522832,
       "sha256": "9f130731d725aecb09ed63ccc86d253731ab433e2d7e2b499d290bf3b73e3865",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "atlas",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) Atlas.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) Atlas.pdf",
       "size": 2625392,
       "mtime_ns": 1792015290028850161,
       "sha256": "016a1a945151b84ceabfdf2c180f895bf085037a69d1d470552324e77d06266d",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf",
       "size": 1054105,
       "mtime_ns": 1792015288755260905,
       "sha256": "7575eabeec4115adae37a099a984714dda60f8774ed52caea1fb47e3418c1ded",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases _ Congenital Anomalies (Pathology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R22 Renal Pathology - Cystic Diseases _ Congenital Anomalies (Pathology) Lecture Slides.pdf",
       "size": 8688501,
       "mtime_ns": 1792024670908312371,
       "sha256": "16789aeb0052ee0bae91ada9101cc7a4d2bcc70775cf5368ca90dc0eee577e2b",
@@ -51,13 +51,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": null,
     "topics": [
-      "Renal/Study Material/Topics/Pathology.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [],
     "drugs": [],
@@ -78,8 +78,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R22 - Cystic Diseases & Congenital Anomalies (Pathology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R22 - Cystic Diseases & Congenital Anomalies (Pathology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/_pictures-by-lecture.json",
     "candidates_inspected": 79,
     "selected": 8,
     "exact_duplicates_skipped": 0,

@@ -5,6 +5,8 @@ system: Pulmonary
 domains: [Microbiology, Pathology, Diagnostics, Clinical]
 lectures: [P30, P33]
 status: active
+cssclasses:
+  - study-guide
 ---
 # How host status and vascular invasion distinguish invasive fungal sinusitis from pulmonary fungal disease
 
@@ -43,6 +45,6 @@ flowchart TD
 
 ## Related
 - [[How morphology geography and host status distinguish pulmonary mycoses|Pulmonary mycoses]]
-- [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes|P30]]
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]
-- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]
+- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]

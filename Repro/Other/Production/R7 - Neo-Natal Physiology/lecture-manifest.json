@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R7 Neo-Natal Physiology RLS.pdf",
       "size": 2241527,
       "mtime_ns": 1793203053756674743,
       "sha256": "4655391e18cd8da52304142ceaed3f896fba44d04bd85a6a157a256a86fa17c1",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R7 Neo-Natal Physiology Lecture Slides.pdf",
       "size": 3550588,
       "mtime_ns": 1794426083874986937,
       "sha256": "8b69384224c02b4e9d0952c30059ca279d702de5934abb4b6892703a3a980139",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Lecture Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R7 Neo-Natal Physiology Lecture Notes.pdf",
       "size": 232012,
       "mtime_ns": 1793203052865213631,
       "sha256": "165d05e08ac3c980f3455ee44ab5074453fc3099e96fb21ef951ae3dcb5d3b3d",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
       "size": 77824,
       "mtime_ns": 1793649680137410204,
       "sha256": "f05ee9876454fc5272c6c474d246ffa4803e942238432e54238d3f69cb0a97df",
@@ -46,7 +46,7 @@
     },
     {
       "kind": "objectives",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R7 Neo-Natal Physiology LO.pdf",
       "size": 56798,
       "mtime_ns": 1793203050943989803,
       "sha256": "9da92675b45c8b7bc7856961fc5e1177fb7783199c90ca2ba05b6414562f1d09",
@@ -54,7 +54,7 @@
     },
     {
       "kind": "practice_questions_unanswered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology PQ no answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R7 Neo-Natal Physiology PQ no answers.pdf",
       "size": 172380,
       "mtime_ns": 1793203055173396721,
       "sha256": "3d639afc89ef68154c2e1f4777371c6f8cbc9dbd616bfcf73a5b07cb63faa375",
@@ -62,7 +62,7 @@
     },
     {
       "kind": "practice_questions_answered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology PQ with answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R7 Neo-Natal Physiology PQ with answers.pdf",
       "size": 245681,
       "mtime_ns": 1793203054085535191,
       "sha256": "ec975f454ccc5998b466b8a30639c5c872560e4a3575d7e8959ea657d5493290",
@@ -75,9 +75,9 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Clinical.md",
-      "Repro/Study Material/Topics/Pharmacology.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition.md",
@@ -111,8 +111,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R7",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R7/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R7",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R7/_extraction_index.csv",
     "source_sha256": {
       "R7 Neo-Natal Physiology RLS.pdf": "4655391e18cd8da52304142ceaed3f896fba44d04bd85a6a157a256a86fa17c1"
     },

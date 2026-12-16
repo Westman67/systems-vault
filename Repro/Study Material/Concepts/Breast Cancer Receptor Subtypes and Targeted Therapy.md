@@ -12,6 +12,8 @@ domains:
   - Pharmacology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Breast Cancer Receptor Subtypes and Targeted Therapy

@@ -4,7 +4,7 @@ type: conditions-study-review
 system: Repro
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Repro Conditions Study Review

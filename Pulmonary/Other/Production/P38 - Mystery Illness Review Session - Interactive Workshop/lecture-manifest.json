@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "supplement",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Extra.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Extra.pdf",
       "size": 433333,
       "mtime_ns": 1789066701936008833,
       "sha256": "7904c8b02acefb10e53093c2e7a0657d52269709a615d9ca90ac154f302196c7",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf",
       "size": 4698846,
       "mtime_ns": 1789066557964419369,
       "sha256": "f3dd9cf04cbe595e135aaef1382841df1b3aa6030672752d8f65b32bf74eecac",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf",
       "size": 135501,
       "mtime_ns": 1789217522182542652,
       "sha256": "50ee75bfc4115aad7d3ff65e8650952a373c4ccf36f02a2b988d49e938eddf12",
@@ -40,15 +40,15 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
-    "detailed_notes": "Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How cystic fibrosis connects genetics obstruction infection and gas exchange.md",

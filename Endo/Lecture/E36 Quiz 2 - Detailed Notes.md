@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E36 - Quiz 2/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E36 Quiz 2
@@ -18,7 +18,7 @@ cssclasses:
 > - **Connect low insulin in fasting to adipose lipolysis and hepatic ketogenesis, and distinguish hepatic export of glucose from local skeletal-muscle glycogen use**
 > - **The closing review contrasts primary with secondary adrenal insufficiency and hypotensive 21-hydroxylase deficiency with DOC-associated hypertension in 11-hydroxylase deficiency**
 
-[Slide-per-page PDF](file:///Users/chriselwell/Desktop/Endo/Lectures/E36%20Quiz%202.pdf) · [Source handout](file:///Users/chriselwell/Desktop/Endo/Lectures/E36%20Quiz%202%20Source%20Handout.pdf)
+External sources: `E36 Quiz 2.pdf` (slide-per-page PDF) · `E36 Quiz 2 Source Handout.pdf` (source handout)
 
 The supplied review starts at Q4 and ends at Q30, followed by two recap slides. Page references below are to the 36-page split PDF unless labeled handout.
 
@@ -708,5 +708,5 @@ The two Step labels are source emphasis cues. The recap does not give a separate
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]] · [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Quiz 2 Study Map|Endo - Quiz 2 Study Map]] · [[Endo - Running Study Guide|Endo - Running Study Guide]] · [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection|Thyroid function tests and treatment]] · [[Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup|Hypercalcemia workup]] · [[Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy|Fuel switching and energy homeostasis]]

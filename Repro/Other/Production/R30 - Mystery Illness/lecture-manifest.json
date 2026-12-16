@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R30 Mystery Illness RLS.pdf",
       "size": 2158132,
       "mtime_ns": 1794491615116010959,
       "sha256": "ae714b306f9a3e25ea77b69a9657e314a7092de1be6d5ff281dfaffe568dd84c",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R30 Mystery Illness Lecture Slides.pdf",
       "size": 20053070,
       "mtime_ns": 1794491615108843118,
       "sha256": "36f2a126ec1fbd91f11b048705477f612dccdacd6409611ae2952c71e4191327",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R30 Mystery Illness Tran.pdf",
       "size": 111062,
       "mtime_ns": 1794491615112210396,
       "sha256": "b487e8f1ca463a55f396ae5263b83c3ca7617fa004509456160309f35afcec31",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "video_transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Intro Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R30 Mystery Illness Intro Tran.pdf",
       "size": 21059,
       "mtime_ns": 1794491615081152572,
       "sha256": "f2b7425ec3c73ff6b3c4bcef6dcf5a6e95be98a2916cd05072053a50c72475d8",
@@ -46,7 +46,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Intro Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R30 Mystery Illness Intro Notes.pdf",
       "size": 97246,
       "mtime_ns": 1794491615076728770,
       "sha256": "0cd78ec139eccffbbbfad4ba4b58ac2f74e84916971f2fafb5dd8770257ab211",
@@ -63,9 +63,9 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Clinical.md",
-      "Repro/Study Material/Topics/Pharmacology.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Flushing Differential by Systemic Cause.md",
@@ -92,8 +92,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R30",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R30/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R30",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R30/_extraction_index.csv",
     "source_sha256": {
       "RLS": "ae714b306f9a3e25ea77b69a9657e314a7092de1be6d5ff281dfaffe568dd84c"
     },

@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Diagnostics, Pathology, Radiology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How radiographic patterns localize pulmonary pathology
@@ -31,19 +34,19 @@ Distribution refines the differential. Upper-lung disease favors processes such 
 3. How does distribution refine a pattern-based differential?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P14 - Introduction to Pulmonary Pathophysiology/P14 - Detailed Notes.md|P14 lecture note]]
-- [[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes.md|P17 lecture note]]
-- [[Pulmonary/Study Material/Topics/Diagnostics#P17 Introduction to Respiratory Pathophysiology|Diagnostics P17]]
+- [[P14 Introduction to Pulmonary Pathophysiology - Detailed Notes|P14 lecture note]]
+- [[P17 Introduction to Respiratory Pathophysiology - Detailed Notes|P17 lecture note]]
+- [[Pulmonary - Diagnostics#P17 Introduction to Respiratory Pathophysiology|Diagnostics P17]]
 ## P18 technique and density refinement
 
 P18 adds a quality gate before the pattern map. Poor inspiration makes the heart and lung markings appear more prominent, underexposure makes the film too white, and overexposure makes it too dark. For unilateral opacity, mediastinal shift distinguishes volume loss from added pleural volume. For hyperlucency, a pleural line and absent peripheral markings distinguish pneumothorax from obstructive hyperinflation.
 
-- [[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes.md|P18 lecture note]]
+- [[P18 Basic Interpretation of Chest X-Ray - Detailed Notes|P18 lecture note]]
 
 <!-- lecture:P20:start -->
 ## P20 obstructive imaging refinement
 
 P20 adds an expiratory branch to the pattern map. Hyperinflation is diffuse when chronic expiratory flow limitation affects both lungs but can be unilateral when a focal ball-valve obstruction traps gas. HRCT distinguishes emphysema distribution and shows expiratory low attenuation from air trapping. Bronchiectasis is recognized when a bronchus is larger than its accompanying pulmonary artery, fails to taper, or remains visible near the pleural surface.
 
-- [[Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes.md|P20 lecture note]]
+- [[P20 Radiology of Obstructive Lung Disease - Detailed Notes|P20 lecture note]]
 <!-- lecture:P20:end -->

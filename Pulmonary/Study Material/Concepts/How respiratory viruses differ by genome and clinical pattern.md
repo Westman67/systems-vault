@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Microbiology, Clinical, Pharmacology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How respiratory viruses differ by genome and clinical pattern
 > [!question] Central question
@@ -18,4 +21,4 @@ exam_priority: high
 | Rhinovirus | Nonenveloped +RNA | Mild URI, many serotypes, cool nasopharyngeal replication |
 
 ## Related
-- [[Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes|P29]]
+- [[P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes|P29]]

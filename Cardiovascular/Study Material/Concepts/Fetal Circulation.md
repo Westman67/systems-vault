@@ -7,6 +7,8 @@ tags: [concept, congenital-heart-disease, physiology]
 modules: [Clinical Cardiology]
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Fetal Circulation
 

@@ -7,8 +7,9 @@ class: carbonic anhydrase inhibitor
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Acetazolamide
@@ -69,4 +70,4 @@ flowchart LR
     - The presenter reserved it for refractory alkalosis and said volume and chloride replacement sufficed in this patient
     - The case is not a standing instruction to give acetazolamide after intubation
 
-*Further reading:* [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 7, 9–17 · transcript pp. 3, 5–7) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 10–12 · transcript p. 6) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 7, 9–17 · transcript pp. 3, 5–7) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 10–12 · transcript p. 6) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]

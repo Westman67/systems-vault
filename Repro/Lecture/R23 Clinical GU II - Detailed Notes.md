@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R23 - Clinical GU II/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R23 — Clinical GU II
@@ -408,9 +408,9 @@ cssclasses:
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R22 Clinical GU I - Detailed Notes|R22 Clinical GU I]]
 - [[R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

@@ -2755,17 +2755,17 @@
       {
         "status": "provenance-only",
         "item": "Two different COPD Group E exacerbation thresholds on the source slides",
-        "retained_in": "Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes.md"
+        "retained_in": "Pulmonary/Lecture/P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes.md"
       },
       {
         "status": "provenance-only",
         "item": "Two different blood gas readings printed for the same case",
-        "retained_in": "Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes.md"
+        "retained_in": "Pulmonary/Lecture/P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes.md"
       },
       {
         "status": "provenance-only",
         "item": "Haller index printed with a cm unit although it is a ratio",
-        "retained_in": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md"
+        "retained_in": "Pulmonary/Lecture/P36 Pulmonary Developmental Anomalies - Detailed Notes.md"
       }
     ]
   }

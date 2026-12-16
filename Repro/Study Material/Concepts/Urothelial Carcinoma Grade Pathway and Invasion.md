@@ -10,6 +10,8 @@ domains:
   - Oncology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Urothelial Carcinoma Grade Pathway and Invasion

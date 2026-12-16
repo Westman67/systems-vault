@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) RLS.pdf",
       "size": 6895698,
       "mtime_ns": 1788294175498188766,
       "sha256": "0bad02504ba8bb9d16475c802df334bc600289690b61efb6dcb61cc903b9dd65",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Lecture Slides.pdf",
       "size": 27575551,
       "mtime_ns": 1788361105302428348,
       "sha256": "d1263519fb77540ef030488b0e4a3b1f7fdf2d5398fbb27cf34b88955e4b5591",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Tran.pdf",
       "size": 127196,
       "mtime_ns": 1788360712823562906,
       "sha256": "a6c8bdab4c7cbdfe5abf3563ad5b87d275a8c70b925c0db8ddff42e3b3a83b36",
@@ -36,14 +36,14 @@
   ],
   "source_slide_count": 66,
   "outputs": {
-    "detailed_notes": "Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes.md",
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How intrinsic and extrinsic restrictive lung disease differ.md",
@@ -59,7 +59,7 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/lecturer-emphasis-ledger.json",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"

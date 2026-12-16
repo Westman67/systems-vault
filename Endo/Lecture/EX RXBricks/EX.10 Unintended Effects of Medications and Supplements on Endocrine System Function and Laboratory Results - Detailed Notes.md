@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.10 - Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # EX.10 — Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results
@@ -89,10 +89,10 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]] and [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Pharmacology|Pharmacology Topic]] and [[Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests|Drug Effects on Endocrine Axes and Tests]]
 - [[Endo/Lecture/E0 Scholar Rx Bricks Scope|Scholar Rx Bricks Scope]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

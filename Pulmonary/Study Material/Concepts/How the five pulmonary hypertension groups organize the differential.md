@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Pathology, Diagnostics, Clinical]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How the five pulmonary hypertension groups organize the differential
 > [!question] Central question
@@ -22,4 +25,4 @@ exam_priority: high
 
 ## Related
 - [[How hemodynamics distinguish PH PAH and pre-capillary from post-capillary disease|Hemodynamic distinction]]
-- [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]]
+- [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]

@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection Lecture Slides.pdf",
       "size": 3949174,
       "mtime_ns": 1788384337558203951,
       "sha256": "4a3bac15739bd8e28b7fdbceacadc3963deec11673270d6aa592dfd96c2b4564",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection RLS.pdf",
       "size": 814072,
       "mtime_ns": 1788366450091535678,
       "sha256": "3ce0207d11aabbc941b7cd558164b355c13d54761a04d0739c06e0593ed410ea",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection Tran.pdf",
       "size": 58560,
       "mtime_ns": 1788384074487278416,
       "sha256": "0cdad320c6be6ee4bc0f62729e3667fd0cf1daf5edf510eded88adb7bb08a55c",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "practice-questions",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Questions.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Questions.pdf",
       "size": 43659,
       "mtime_ns": 1788366451156394777,
       "sha256": "725e295d72fee71eb181fe9f17101998e899a60740263a541cf2eb1a992a03c3",
@@ -44,13 +44,13 @@
   ],
   "source_slide_count": 19,
   "outputs": {
-    "detailed_notes": "Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes.md",
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How acquisition setting and host factors narrow bacterial pneumonia.md"
@@ -62,7 +62,7 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P28 - Microbiology of Pneumonia - Bacterial Infections/lecturer-emphasis-ledger.json",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"

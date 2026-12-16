@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) - Pre-Lecture Prep Video (Fluid & Na+) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) - Pre-Lecture Prep Video (Fluid & Na+) Tran.pdf",
       "size": 24712,
       "mtime_ns": 1792078588244955611,
       "sha256": "aeb23f8444e42eb2435f1940bc3d9ce6c4adcfcb753e72dee85dbdefb69faea8",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "supplement",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) PQ.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R23 Fluid Regulation Disorders (Pathophysiology) PQ.pdf",
       "size": 160877,
       "mtime_ns": 1792077378318976032,
       "sha256": "3602f9b2d0352a91b8eafbb0f5282dee28ea3722f47b088ada6cec9d60a91e0f",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Pre Lecture Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Pre Lecture Lecture Slides.pdf",
       "size": 16248515,
       "mtime_ns": 1792084134740600630,
       "sha256": "1655ce4a8a8ee5a9639dfab33ebc4f75b6ab0404b3d128cc0b4c7029d16b7778",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "supplement",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Pre Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Pre Lecture.pdf",
       "size": 1529524,
       "mtime_ns": 1792077376005803599,
       "sha256": "0916815ab30c7eb4c0fffc6b2a92dabc071ffd26ff6e53277dfb1e80369e7ae3",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf",
       "size": 4483233,
       "mtime_ns": 1792077377666062890,
       "sha256": "5fbc73a2e3005cdf9def3b32410f4bd4eb194e02f32b704486dfeded13c50e1d",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Tran.pdf",
       "size": 104701,
       "mtime_ns": 1792082726201261179,
       "sha256": "79ceaaed12de9a28b151fa67966a6125115dbaf8d9642ac7b60ad799cb6733b1",
@@ -59,13 +59,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
@@ -87,8 +87,8 @@
     "checked_at": "2026-10-15T18:11:02-04:00"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R23 - Fluid Regulation Disorders (Pathophysiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R23 - Fluid Regulation Disorders (Pathophysiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R23 - Fluid Regulation Disorders (Pathophysiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R23 - Fluid Regulation Disorders (Pathophysiology)/_pictures-by-lecture.json",
     "candidates_inspected": 9,
     "selected": 7,
     "exact_duplicates_skipped": 0,

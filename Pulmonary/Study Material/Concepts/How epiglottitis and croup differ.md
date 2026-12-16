@@ -5,6 +5,9 @@ type: concept
 system: Pulmonary
 domains: [Pathology, Diagnostics, Clinical, Pharmacology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How epiglottitis and croup differ
 > [!question] Central question
@@ -27,6 +30,6 @@ exam_priority: high
 3. Which treatment belongs to croup?
 
 ## Related
-- [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 - [[Epinephrine]]
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]

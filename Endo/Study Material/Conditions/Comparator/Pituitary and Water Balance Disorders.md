@@ -5,12 +5,12 @@ system: Endo
 topic: pituitary and water balance disorders
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Pituitary and Water Balance Disorders
 
-[[Endo/Endo Hub|Endo Hub]] · [[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 
 > [!info] How to use this note
 > - It puts the conditions the Endo lectures teach side by side, with a matrix, a clue-to-condition flowchart, and exam discriminators
@@ -188,4 +188,4 @@ flowchart TD
 
 ## Related
 
-[[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]] · [[Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]] · [[Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary Control by Hypothalamic Factors and Feedback]] · [[Endo/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and Polydipsia Workup]] · [[Endo/Study Material/Concepts/Postoperative Triphasic AVP Response|Postoperative Triphasic AVP Response]] · [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]
+[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]] · [[Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]] · [[Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary Control by Hypothalamic Factors and Feedback]] · [[Endo/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and Polydipsia Workup]] · [[Endo/Study Material/Concepts/Postoperative Triphasic AVP Response|Postoperative Triphasic AVP Response]] · [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]

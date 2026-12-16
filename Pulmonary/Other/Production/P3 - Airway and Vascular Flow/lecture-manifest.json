@@ -7,7 +7,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Airway & Vascular Flow RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P3 Airway & Vascular Flow RLS.pdf",
       "size": 2830289,
       "mtime_ns": 1787080607659088277,
       "sha256": "242f25bd5fbf7687b4eb739cab74595c2f27ee0dce88abc147643ff8ca127650",
@@ -15,7 +15,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Airway & Vascular Flow Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P3 Airway & Vascular Flow Notes.pdf",
       "size": 800439,
       "mtime_ns": 1787080607830205739,
       "sha256": "a728dd19c93be32a8f60696f13837d150928740ddf07195ad2293bc7efdf5fb8",
@@ -23,7 +23,7 @@
     },
     {
       "kind": "duplicate-export",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Airway and Vascular Flow Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P3 Airway and Vascular Flow Lecture Slides.pdf",
       "size": 11937922,
       "mtime_ns": 1787249038400052041,
       "sha256": "9aa6315c581c6c8160eab701ef75b5cf83c12825c84eaa6afc6862e9a87b7f28",
@@ -32,7 +32,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 1 Tran.pdf",
       "size": 11569,
       "mtime_ns": 1787080830483597207,
       "sha256": "be0722ba0153cca813eff69f0f472437be93f14c413ead26908ebd47615c38fd",
@@ -40,7 +40,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 2 Tran.pdf",
       "size": 37211,
       "mtime_ns": 1787080938594505899,
       "sha256": "9d184698a48208ef57eb7a7358ddc3444839c8c6a70157203482ffd963f55b8e",
@@ -48,7 +48,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 3 Tran.pdf",
       "size": 23226,
       "mtime_ns": 1787080956835799560,
       "sha256": "697289e8ee7734b3bd9f72ec0be48907fda327b616318c70f45a9d27c91a7b00",
@@ -56,7 +56,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 4 Tran.pdf",
       "size": 41295,
       "mtime_ns": 1787080983288151594,
       "sha256": "c54521d5e55dac3150272e14abcdd8acc525d48dcdaf6c50412c675ebe432d5e",
@@ -67,10 +67,10 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md",
-      "Pulmonary/Study Material/Topics/Pathology.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How surfactant stabilizes differently sized alveoli.md",
@@ -79,13 +79,13 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "integration": [
       "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P3 - Airway and Vascular Flow/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P3 - Airway and Vascular Flow/P3 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P3 Airway and Vascular Flow - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": false,

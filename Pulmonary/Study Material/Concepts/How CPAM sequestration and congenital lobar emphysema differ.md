@@ -10,6 +10,9 @@ domains:
   - radiology
   - clinical medicine
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How do CPAM, sequestration, and congenital lobar emphysema differ?
@@ -39,6 +42,6 @@ Hybrid CPAM–sequestration lesions exist, so contrast-enhanced CT/CTA must iden
 3. What radiographic detail argues against pneumothorax in CLE?
 
 ## Related
-- [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
-- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]]
+- [[P36 Pulmonary Developmental Anomalies - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
+- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]]
 - [[How mediastinal shift distinguishes collapse effusion and tension pneumothorax]]

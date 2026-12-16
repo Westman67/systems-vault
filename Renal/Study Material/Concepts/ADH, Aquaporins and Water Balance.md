@@ -5,8 +5,9 @@ type: concept
 system: Renal
 domains: [physiology, clinical]
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # ADH, Aquaporins and Water Balance
@@ -80,4 +81,4 @@ flowchart LR
 - Why is a medullary gradient required even after AQP2 insertion
 - What separates central DI, nephrogenic DI, and primary polydipsia
 
-*Further reading:* [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8]] (RLS pp. 9–10, 35–36 · Notes pp. 5–6, 6, 10–11 · transcript Part 2 pp. 3–5) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 40–41) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 37–42 · transcript pp. 13–14, 17–18) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 19–24, 32–40 · Hypernatremia Guide pp. 15–17) · [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36]] (RLS pp. 21–25 · Lecture Slides pp. 17–20, 28 · transcript pp. 18–23, 29) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|Countercurrent Gradient]]
+*Further reading:* [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 9–10, 35–36 · Notes pp. 5–6, 6, 10–11 · transcript Part 2 pp. 3–5) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 40–41) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 37–42 · transcript pp. 13–14, 17–18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 19–24, 32–40 · Hypernatremia Guide pp. 15–17) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36]] (RLS pp. 21–25 · Lecture Slides pp. 17–20, 28 · transcript pp. 18–23, 29) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|Countercurrent Gradient]]

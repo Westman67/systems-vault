@@ -7,7 +7,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) RLS.pdf",
       "size": 3605603,
       "mtime_ns": 1787081123204554986,
       "sha256": "1f5b60438e77e81f9040da21e8e90db20628828de1f6a24ebba4bd0aa6c18672",
@@ -15,7 +15,7 @@
     },
     {
       "kind": "lecture-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Lecture Slides.pdf",
       "size": 20200490,
       "mtime_ns": 1787335436632557471,
       "sha256": "3102b855b31ad2460aea9317536e63899f47fa35f2e6040713300aa72897ca0f",
@@ -23,7 +23,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Notes.pdf",
       "size": 1432120,
       "mtime_ns": 1787081125397610826,
       "sha256": "b6f1e55ae9a59461143a0087c5fe1cc5a5c40b5e74b63f0caacff0c8aef567b4",
@@ -31,7 +31,7 @@
     },
     {
       "kind": "handout",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Forced Expiration.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Forced Expiration.pdf",
       "size": 447879,
       "mtime_ns": 1787081334698757130,
       "sha256": "7de563292be126e0be6168b926d83e4b2af812f8000c1e269c21450ced3d043a",
@@ -39,7 +39,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 1 Tran.pdf",
       "size": 17423,
       "mtime_ns": 1787081194131290652,
       "sha256": "8d1042a818aa2dd03b14a59a13af768e8858f538866cfad48cf3351a0cd5bc98",
@@ -47,7 +47,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 2 Tran.pdf",
       "size": 83892,
       "mtime_ns": 1787149007067158641,
       "sha256": "edbe9dbd80123c2aab02224bedad8e033eea7ca406edc5c0288718eb97d14985",
@@ -55,7 +55,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 3 Tran.pdf",
       "size": 43712,
       "mtime_ns": 1787081264487248111,
       "sha256": "464b4093ea19c8e729f0e6489e7dd199d6bb9daf41d1b94b4999e1dd55ac0446",
@@ -63,7 +63,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 4 Tran.pdf",
       "size": 28243,
       "mtime_ns": 1787081353839981287,
       "sha256": "ed2bacb37d54f6eafaa414b89c13803e76c8c44017127bed629bbe1424e653f5",
@@ -71,7 +71,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 5 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 5 Tran.pdf",
       "size": 24155,
       "mtime_ns": 1787081424505668576,
       "sha256": "445b1b9f5a88e8dfc6f611a8ef86b06ab75d7b239e27243aa1e19e696b169857",
@@ -79,7 +79,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 6 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 6 Tran.pdf",
       "size": 27620,
       "mtime_ns": 1787081534924373558,
       "sha256": "68c30fc14564199ebfa67981c5773167e80be590430f94a20aa24ad54aace57f",
@@ -87,7 +87,7 @@
     },
     {
       "kind": "practice",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test without answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test without answers.pdf",
       "size": 513821,
       "mtime_ns": 1787081125872702997,
       "sha256": "820398b9549ee3887d9cdec7ff979e15ed5e1ce856002b05be7f757a40dd8d5b",
@@ -95,7 +95,7 @@
     },
     {
       "kind": "practice-answers",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test Answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test Answers.pdf",
       "size": 164137,
       "mtime_ns": 1787081126574603408,
       "sha256": "4ce8e4e0feacd62efc55d752dee9792957acc082966f65df8194f8062bb91922",
@@ -103,7 +103,7 @@
     },
     {
       "kind": "duplicate-export",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/PP/PP5 Obstructive and Restrictive Pulmonary Diseases.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/PP/PP5 Obstructive and Restrictive Pulmonary Diseases.pdf",
       "size": 34537666,
       "mtime_ns": 1787335548955945340,
       "sha256": "a1c7dd80e956a5034d2ad5c793c3030c3a636c7295f65ccfefaebf77831772ac",
@@ -115,10 +115,10 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How spirometry separates obstructive from restrictive disease.md",
@@ -128,13 +128,13 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "integration": [
       "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": false,

@@ -5,7 +5,7 @@ system: Repro
 topic: urinary-tract-infection-and-incontinence
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Urinary Tract Infection and Incontinence
@@ -260,4 +260,4 @@ flowchart TD
 - [[Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]]
 - [[Repro/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Clinical|Clinical Topic]]

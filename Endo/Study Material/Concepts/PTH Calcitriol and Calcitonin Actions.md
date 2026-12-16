@@ -9,8 +9,9 @@ domains:
   - physiology
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # PTH Calcitriol and Calcitonin Actions
@@ -58,4 +59,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 detailed note]] · [[Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]] · [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 detailed note]] · [[Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum Calcium Fractions and pH Effects]] · [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed note]] · [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]] · [[Endo/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D Synthesis and Activation]] · [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]] · [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 detailed note]] · [[Endo/Study Material/Concepts/Hypocalcemia Causes and Management|Hypocalcemia Causes and Management]] · [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism]]
+[[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 detailed note]] · [[Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]] · [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 detailed note]] · [[Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum Calcium Fractions and pH Effects]] · [[Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed note]] · [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]] · [[Endo/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D Synthesis and Activation]] · [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]] · [[Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 detailed note]] · [[Endo/Study Material/Concepts/Hypocalcemia Causes and Management|Hypocalcemia Causes and Management]] · [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism]]

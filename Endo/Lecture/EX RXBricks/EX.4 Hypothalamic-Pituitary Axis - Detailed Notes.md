@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/EX.4 - Hypothalamic-Pituitary Axis/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # EX.4 — Hypothalamic-Pituitary Axis
@@ -120,11 +120,11 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]], [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]], and [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]], [[Endo - Pharmacology|Pharmacology Topic]], and [[Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones]]
 - [[Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]]
 - [[Endo/Lecture/E0 Scholar Rx Bricks Scope|Scholar Rx Bricks Scope]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

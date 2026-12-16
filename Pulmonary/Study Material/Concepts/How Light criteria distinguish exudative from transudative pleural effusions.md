@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Diagnostics, Pathology, Clinical]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How Light criteria distinguish exudative from transudative pleural effusions
@@ -30,5 +33,5 @@ The lecture also presents a pleural-fluid-only three-test combination as an alte
 3. Why must serum and pleural-fluid values be paired?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|P15 lecture note]]
-- [[Pulmonary/Study Material/Topics/Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]
+- [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 lecture note]]
+- [[Pulmonary - Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]

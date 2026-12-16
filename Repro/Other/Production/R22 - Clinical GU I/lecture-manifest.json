@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R22 Clinical GU I RLS.pdf",
       "size": 5519308,
       "mtime_ns": 1794259320211531910,
       "sha256": "8bfb3455d2bf8883c1924088e02c8ba370305c499b664accf4760784d0a1c24c",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R22 Clinical GU I Lecture Slides.pdf",
       "size": 11835016,
       "mtime_ns": 1794426080952055878,
       "sha256": "e9cbd943bf0bda087af608536fa95e61ee7eb93983d6e0e29afd1c61ce398860",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R22 Clinical GU I Tran.pdf",
       "size": 88853,
       "mtime_ns": 1794262563224393276,
       "sha256": "7cd18ea5ce8c260d10c9f581c11662bbab468e4d8dd6eb3c37cc7bc4bb4b66ae",
@@ -45,7 +45,7 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade.md",
@@ -68,8 +68,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R22",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R22/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R22",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R22/_extraction_index.csv",
     "source_sha256": {
       "RLS": "8bfb3455d2bf8883c1924088e02c8ba370305c499b664accf4760784d0a1c24c"
     },

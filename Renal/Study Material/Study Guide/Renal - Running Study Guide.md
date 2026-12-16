@@ -3,6 +3,8 @@ title: Renal - Running Study Guide
 type: running-study-guide
 system: Renal
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Renal Running Study Guide
@@ -11,70 +13,70 @@ For a cross-lecture, course-only map of filtration, tubular solute handling, med
 
 ## Lecture index
 
-- [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41 detailed notes]]
+- [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]]
 
-- [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39 detailed notes]]
+- [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39 detailed notes]]
 
-- [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38 detailed notes]]
+- [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]]
 
-- [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 handout-only review, complete]]
+- [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout-only review, complete]]
 
-- [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37 detailed notes]]
+- [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 detailed notes]]
 
-- [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|R36 detailed notes]]
+- [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36 detailed notes]]
 
-- [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34 detailed notes]]
+- [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]]
 
-- [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32 detailed notes]]
-- [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33 detailed notes]]
+- [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32 detailed notes]]
+- [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33 detailed notes]]
 
-- [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35 detailed notes]]
-- [[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29 detailed notes]]
-- [[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30 detailed notes]]
-- [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31 detailed notes]]
+- [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35 detailed notes]]
+- [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29 detailed notes]]
+- [[R30 Acid-Base Balance - Detailed Notes|R30 detailed notes]]
+- [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31 detailed notes]]
 
-- [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28 detailed notes]]
+- [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]]
 
-- [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26 detailed notes]]
+- [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 detailed notes]]
 
-- [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25 detailed notes]]
+- [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25 detailed notes]]
 
-- [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24 detailed notes]]
+- [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24 detailed notes]]
 
-- [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27 detailed notes]]
+- [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27 detailed notes]]
 
-- [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23 detailed notes]]
+- [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23 detailed notes]]
 
-- [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18 detailed notes]]
+- [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 detailed notes]]
 
-- [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16 detailed notes]]
-- [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17 detailed notes]]
+- [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 detailed notes]]
+- [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]]
 
-- [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 detailed notes]]
+- [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]]
 
-- [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12 detailed notes]]
+- [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]]
 
-- [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13 detailed notes]]
+- [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]]
 
-- [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes|R11 detailed notes]]
+- [[R11 Micturition (Self-Study) - Detailed Notes|R11 detailed notes]]
 
-- [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes|R10 detailed notes]]
+- [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]]
 
-- [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes|R9 detailed notes]]
+- [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9 detailed notes]]
 
-- [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8 detailed notes]]
+- [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 detailed notes]]
 
-- [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7 detailed notes]]
+- [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]]
 
-- [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes|R6 detailed notes]]
+- [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]]
 
-- [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5 detailed notes]]
+- [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]]
 
-- [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes|R4 detailed notes]]
+- [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]]
 
-- [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1 detailed notes]]
-- [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes|R2 detailed notes]]
-- [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3 detailed notes]]
+- [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]]
+- [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2 detailed notes]]
+- [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]]
 
 <!-- lecture:R39:start -->
 ## R39 — Renal Mystery Illness Questions for Discussion
@@ -94,7 +96,7 @@ The renal K⁺ loss is not explained by diet or GI symptoms, and daily ibuprofen
 > [!warning] Common trap
 > Normal-range creatinine does not mean normal renal *transport* or endocrine regulation. Mineralocorticoid escape restores Na⁺ balance through lower proximal reabsorption, ANP, and less renal sympathetic activity, but leaves higher BP/ECF and does not erase K⁺/H⁺ effects. The RLS does not identify Simon's exact adrenal lesion or final treatment. (RLS pp. 29–37)
 
-Review [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39 detailed notes]], [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|aldosterone and potassium]], [[Renal/Study Material/Concepts/Mineralocorticoid Escape.md|mineralocorticoid escape]], and [[Amiloride|Amiloride]] versus [[Spironolactone|Spironolactone]].
+Review [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39 detailed notes]], [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|aldosterone and potassium]], [[Renal/Study Material/Concepts/Mineralocorticoid Escape.md|mineralocorticoid escape]], and [[Amiloride|Amiloride]] versus [[Spironolactone|Spironolactone]].
 <!-- lecture:R39:end -->
 
 <!-- lecture:R40:start -->
@@ -113,7 +115,7 @@ Review [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 
 > [!warning] Interpretation traps
 > BUN:creatinine ratios are clues, not diagnoses. Heme-positive urine without RBCs suggests free hemoglobin or myoglobin rather than ordinary hematuria. Dipstick mg/dL concentration categories do not directly establish g/day protein excretion. The handout's legacy MPGN types and imprecise ANCA percentage should not be promoted to exact current classification or prevalence. (Handout pp. 4–7, 13, 16–17)
 
-Review [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 detailed notes]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md|nephritic versus nephrotic presentations]], and [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md|biopsy pattern logic]].
+Review [[R40 Renal Diseases Review Notes - Detailed Notes|R40 detailed notes]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md|nephritic versus nephrotic presentations]], and [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md|biopsy pattern logic]].
 <!-- lecture:R40:end -->
 
 <!-- lecture:R16:start -->
@@ -131,7 +133,7 @@ Review [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md
 > [!warning] Common traps
 > The arrows in class tables describe urine excretion, not plasma levels. Do not attribute loop K⁺ loss simply to potassium slipping past NKCC2; distal ENaC-linked secretion is central. CA-inhibitor efficacy wanes as plasma/filtered bicarbonate falls. CA-plus-loop may oppose acid–base effects yet compound K⁺ depletion. The lecturer says CA pharmacokinetic minutiae and the alternative osmotic agents are not test targets. (RLS pp. 10–19, 22–25; transcript pp. 6–10)
 
-Review [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16 detailed notes]], [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]], and [[Acetazolamide|Acetazolamide]].
+Review [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 detailed notes]], [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]], and [[Acetazolamide|Acetazolamide]].
 <!-- lecture:R16:end -->
 
 <!-- lecture:R17:start -->
@@ -150,7 +152,7 @@ Review [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|
 > [!warning] Common traps
 > Loop-plus-thiazide may rescue diuretic resistance but increases K⁺ loss, not K⁺ retention. The lecturer's AI-derived suggestion about amiloride/HCTZ in lithium DI is not a regimen endorsement; the user-authored slide cautions that HCTZ can increase lithium concentration. ADH antagonists are aquaretic rather than a repeat of ENaC/MR salt blockade. (Lecture Slides pp. 15, 20–23; transcript pp. 9, 12–13)
 
-Review [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17 detailed notes]], [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]], and [[Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs|Diuretic Resistance and Electrolyte Tradeoffs]].
+Review [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]], [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]], and [[Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs|Diuretic Resistance and Electrolyte Tradeoffs]].
 <!-- lecture:R17:end -->
 
 <!-- lecture:R14:start -->
@@ -172,7 +174,7 @@ Azotemia is raised BUN/creatinine, often from reduced GFR but potentially affect
 > [!warning] Common traps
 > RBC casts support a glomerular source, but the lecturer cautions that dysmorphic urine RBCs alone are not highly sensitive or specific. An isolated creatinine value does not distinguish acute from chronic injury. The RLS's ~11% US CKD prevalence and transcript's global IgA-nephropathy statement are dated/unsupported course-source claims, not current epidemiology. The lecturer asks students to be familiar with presentation terms and recognize that CKD and AKI can coexist. (RLS p. 29; transcript pp. 3–5)
 
-Review [[Renal/Study Material/Concepts/Renal Biopsy Modalities|biopsy modalities]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|nephritic versus nephrotic presentations]], and [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 detailed notes]] for the full normal-histology features, slide-only CKD/uremia manifestation table, and source qualifications.
+Review [[Renal/Study Material/Concepts/Renal Biopsy Modalities|biopsy modalities]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|nephritic versus nephrotic presentations]], and [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] for the full normal-histology features, slide-only CKD/uremia manifestation table, and source qualifications.
 <!-- lecture:R14:end -->
 
 <!-- lecture:R12:start -->
@@ -194,7 +196,7 @@ Review [[Renal/Study Material/Concepts/Renal Biopsy Modalities|biopsy modalities
 > [!warning] Common traps
 > A falling CO₂ in metabolic acidosis is compensation, not the primary disorder. Volume contraction can produce alkalosis via RAAS, but severe hypoperfusion or diarrhea can outweigh it with lactate or bicarbonate loss. The RLS gives case 3 pO₂ 60 mm Hg while the transcript says 53; both are low. The mixed aspirin case is awareness-level, not a required physiology exam diagnosis. (RLS pp. 28–30, 33, 63–66; transcript pp. 11–12, 19)
 
-Review [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], and [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12 detailed notes]].
+Review [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], and [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]].
 <!-- lecture:R12:end -->
 
 <!-- lecture:R13:start -->
@@ -215,7 +217,7 @@ Review [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interp
 > [!warning] Common traps
 > Do not equate edema with adequate arterial filling, confuse RBC count with hematocrit, call high-ADH dilute urine “central” DI, or read the crossed-out 1,500/2,500 mL numbers in Susan's source table. The finerenone LVEF sign conflicts between RLS and transcript and is not a settled study value. (RLS pp. 19, 37, 40; transcript pp. 13–14)
 
-Review [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]], [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]], and [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13 detailed notes]].
+Review [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]], [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]], and [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]].
 <!-- lecture:R13:end -->
 
 <!-- lecture:R11:start -->
@@ -236,7 +238,7 @@ Stress incontinence is exertional leakage from outlet-support failure. Urge is i
 > [!warning] Common trap
 > Do not classify every cord injury as urge. Identify whether the sacral reflex persists and whether the sphincter opens with detrusor contraction. Also distinguish initial filling sensation from strong urge and extreme-fullness override.
 
-Review [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]] and [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes|R11 detailed notes]].
+Review [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]] and [[R11 Micturition (Self-Study) - Detailed Notes|R11 detailed notes]].
 <!-- lecture:R11:end -->
 
 <!-- lecture:R8:start -->
@@ -257,7 +259,7 @@ The low-pressure figure adds myogenic and TGF afferent dilation, renin–Ang II 
 > [!warning] Common trap
 > Dilute urine does not distinguish central DI, nephrogenic DI, and excessive drinking without testing the source of ADH or response to ADH/water deprivation. The Uosm/Posm ratio is a clearance-sign clue, not a stand-alone diagnosis of volume status.
 
-Review [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]], [[Renal/Study Material/Concepts/Free Water Clearance|Free Water Clearance]], [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion|Aldosterone and K⁺ secretion]], and [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8 detailed notes]] for full source qualifications.
+Review [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]], [[Renal/Study Material/Concepts/Free Water Clearance|Free Water Clearance]], [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion|Aldosterone and K⁺ secretion]], and [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 detailed notes]] for full source qualifications.
 <!-- lecture:R8:end -->
 
 <!-- lecture:R1:start -->
@@ -294,7 +296,7 @@ Charge concentration follows mEq/L = mmol/L × absolute valence. Thus 2.5 mmol/L
 > [!warning] Common trap
 > Total osmoles alone do not establish tonicity. Likewise, counting two capillary beds does not establish two filtering beds.
 
-Sources and all course-specific qualifiers are in [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1 detailed notes]], S1 pp. 1–4, S2 pp. 1–3, S4 pp. 1–5, and S9 pp. 5–15.
+Sources and all course-specific qualifiers are in [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]], S1 pp. 1–4, S2 pp. 1–3, S4 pp. 1–5, and S9 pp. 5–15.
 <!-- lecture:R1:end -->
 
 <!-- lecture:R2:start -->
@@ -318,7 +320,7 @@ Mr. Krank’s isotonic diarrhea causes severe volume depletion (12% weight loss,
 > [!warning] Common trap
 > Hypotonic *fluid lost* can cause a *hyperosmotic* remaining body fluid. Do not generalize Mr. Krank’s isotonic diarrhea to every diarrhea mechanism or treat the case’s fluid examples as a patient-specific protocol.
 
-Review [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]], [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]], and the full source qualifications in [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes|R2 detailed notes]].
+Review [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]], [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]], and the full source qualifications in [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2 detailed notes]].
 <!-- lecture:R2:end -->
 
 <!-- lecture:R3:start -->
@@ -343,7 +345,7 @@ Clinical teaching uses about 120–125 mL/min as a healthy young-adult GFR illus
 > [!warning] Common traps
 > A clearance calculated for any solute is not automatically GFR. Protein leakage may rise while total GFR falls. The supplemental Notes’ 20 and 7 mmHg net pressures average to 13.5, although their printed answer uses 13 and reports 54.6 nL/min. FENa and urine specific gravity remain source teaching but are explicitly not on the in-house exam.
 
-Use [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]], [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]], and [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3 detailed notes]] for the full worked examples and source qualifiers.
+Use [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]], [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]], and [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]] for the full worked examples and source qualifiers.
 <!-- lecture:R3:end -->
 
 [[Renal/Renal Hub|Renal Hub]]
@@ -367,7 +369,7 @@ Water follows Na⁺ via constitutive AQP1 and a roughly 25% paracellular contrib
 > [!warning] Common trap
 > TF/P above 1 does not alone prove secretion; compare its change to inulin. Glucose threshold is a plasma concentration, while Tm is a rate. Impaired PT secretion can lower drug clearance, but the lecture names drugs as examples rather than assigning all to one transporter.
 
-The complete case, source-specific pathway details, and numerical qualifications are in [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes|R6 detailed notes]]. See [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]].
+The complete case, source-specific pathway details, and numerical qualifications are in [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]]. See [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]].
 <!-- lecture:R6:end -->
 
 <!-- lecture:R4:start -->
@@ -395,7 +397,7 @@ The afferent changes can leave FF unchanged if GFR and RPF change proportionally
 > [!warning] Common traps
 > PAH secretion saturates at the course's 80 mg/min maximum, so clearance cannot stand in for total RPF if appreciable PAH remains in renal-vein plasma. Lecture Notes p. 6 incorrectly says afferent dilation raises FF in one prose sentence; its table and transcript say it falls slightly. Quiz calculations use printed, nonreference concentrations. Mr. Krank has reduced RPF tendency but no measured RPF/GFR or specified compensatory arteriole response.
 
-Use [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]], [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]], and [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes|R4 detailed notes]] for full derivations, quiz options, and source caveats.
+Use [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]], [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]], and [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]] for full derivations, quiz options, and source caveats.
 <!-- lecture:R4:end -->
 
 <!-- lecture:R5:start -->
@@ -416,14 +418,14 @@ The JGA comprises macula-densa tubular cells, renin-releasing JG arteriolar cell
 > [!warning] Common traps
 > The 180→225 L/day, 46.5-L/day urine example is deliberately counterfactual. The plotted plateau is not perfectly flat. Mr. Krank's severe diarrhea lowers perfusion before compensation; autoregulation attempts afferent dilation/efferent constriction but cannot guarantee a normal GFR. The separate hemorrhage example is *probable* AKI, not lab-confirmed. Specific AKI cutoffs appear only in the user-curated Lecture Slides and are not independently verified here.
 
-Full source figures, quiz options, and case qualifiers are in [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5 detailed notes]].
+Full source figures, quiz options, and case qualifiers are in [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]].
 <!-- lecture:R5:end -->
 
 <!-- lecture:R7:start -->
 ## R7 · Countercurrent mechanism and distal nephron
 
 > [!summary] Exam core
-> A hyperosmotic medulla and segment-specific permeability make concentrated or dilute urine possible. TAL Na⁺/K⁺/2Cl⁻ transport, distal NCC/ENaC, principal-cell K⁺ secretion, and α-intercalated H⁺/HCO₃⁻ handling are the key transporter distinctions. The lecturer explicitly emphasizes the linked hypokalemia–metabolic-alkalosis mechanism. [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7 detailed notes]], RLS pp. 5–8, 11–19; transcript Part 3.
+> A hyperosmotic medulla and segment-specific permeability make concentrated or dilute urine possible. TAL Na⁺/K⁺/2Cl⁻ transport, distal NCC/ENaC, principal-cell K⁺ secretion, and α-intercalated H⁺/HCO₃⁻ handling are the key transporter distinctions. The lecturer explicitly emphasizes the linked hypokalemia–metabolic-alkalosis mechanism. [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]], RLS pp. 5–8, 11–19; transcript Part 3.
 
 | Site | What to retrieve |
 |---|---|
@@ -437,7 +439,7 @@ Urea supplies about half of the inner-medullary gradient; ADH increases inner-me
 > [!warning] Common trap
 > Loop/Bartter and thiazide/Gitelman begin with upstream salt-transport loss; Liddle begins with ENaC gain. The first two raise downstream NaCl/H₂O delivery and flow; all can increase ENaC-supported K⁺ secretion. α-Intercalated K⁺ salvage secretes H⁺ and returns HCO₃⁻, favoring alkalosis. Amiloride blocks ENaC directly; spironolactone reduces its aldosterone drive indirectly. [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]]
 
-The RLS teaches urine near 40–1200 mOsm/L; the latter requires both ADH and a strong gradient. Mr. Krank's full hormone response is deferred to R8. For detailed source cautions and the five supplied manual captures, see [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7 detailed notes]].
+The RLS teaches urine near 40–1200 mOsm/L; the latter requires both ADH and a strong gradient. Mr. Krank's full hormone response is deferred to R8. For detailed source cautions and the five supplied manual captures, see [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]].
 <!-- lecture:R7:end -->
 
 <!-- lecture:R9:start -->
@@ -457,14 +459,14 @@ Mary’s type 1 diabetes, fruity breath, glucose 400 mg/dL, and pH 7.25 point to
 > [!warning] Common traps
 > “New” and recycled bicarbonate differ by the fate of secreted H⁺. A normal gap does not exclude metabolic acidosis. Acidosis does not guarantee high serum K⁺: diarrhea can lose K⁺ in stool, and DKA can show elevated serum K⁺ alongside depleted total-body stores. (RLS pp. 20–25, 33; Lecture Slides p. 28)
 
-Study [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], and [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes|R9 detailed notes]].
+Study [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], and [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9 detailed notes]].
 <!-- lecture:R9:end -->
 
 <!-- lecture:R10:start -->
 ## R10 — Renal Physiology Lecture Review
 
 > [!summary] Exam core
-> Use this review to connect renal mechanisms rather than re-memorize R1–R9 as isolated lists. Predict the direction of compartment water shifts, glomerular pressure, GFR/RPF, distal K⁺/H⁺ excretion, urine concentration, and ABG changes. R10 also adds explicit bladder storage/voiding self-study. [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes|R10 detailed notes]]
+> Use this review to connect renal mechanisms rather than re-memorize R1–R9 as isolated lists. Predict the direction of compartment water shifts, glomerular pressure, GFR/RPF, distal K⁺/H⁺ excretion, urine concentration, and ABG changes. R10 also adds explicit bladder storage/voiding self-study. [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]]
 
 | If the question changes… | Follow this chain |
 |---|---|
@@ -482,7 +484,7 @@ Related retrieval: [[Renal/Study Material/Concepts/Fluid Compartment and EABV Re
 ## R15 — Urinalysis
 
 > [!summary] Exam core
-> Interpret dipstick and sediment together. Urine specific gravity changes the apparent protein concentration; albumin-sensitive dipsticks miss some tubular proteins. First-morning versus upright UPC distinguishes orthostatic proteinuria. Dysmorphic RBCs, substantial protein, and RBC casts strongly favor glomerular bleeding, while positive blood dipstick without RBCs suggests hemoglobin or myoglobin. [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15 detailed notes]] (RLS pp. 7–8, 11–23; transcript pp. 3–7)
+> Interpret dipstick and sediment together. Urine specific gravity changes the apparent protein concentration; albumin-sensitive dipsticks miss some tubular proteins. First-morning versus upright UPC distinguishes orthostatic proteinuria. Dysmorphic RBCs, substantial protein, and RBC casts strongly favor glomerular bleeding, while positive blood dipstick without RBCs suggests hemoglobin or myoglobin. [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] (RLS pp. 7–8, 11–23; transcript pp. 3–7)
 
 | Urinary clue | Most useful lecture interpretation |
 |---|---|
@@ -497,7 +499,7 @@ Related retrieval: [[Renal/Study Material/Concepts/Fluid Compartment and EABV Re
 > [!warning] Common traps
 > Red/brown color does not localize bleeding. A nitrite-negative dipstick does not exclude UTI; the lecturer requires culture rather than dipstick diagnosis. A crystal does not prove a metabolic stone cause. RLS p. 23 allows rare nonglomerular RBC-cast formation while the transcript calls casts “100%” glomerular; use them as a strong clue, not an absolute law. The RLS incorrectly includes *Staphylococcus* in a “Gram-negative” list. (RLS pp. 23, 29–35; transcript pp. 7–10)
 
-For mechanisms and cross-lecture localization, use [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] and [[Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization|From Urinalysis to Renal Lesion Localization]]. For thresholds, cases, drug crystals, pigmenturia, and microscopy method, see [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15 detailed notes]].
+For mechanisms and cross-lecture localization, use [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] and [[Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization|From Urinalysis to Renal Lesion Localization]]. For thresholds, cases, drug crystals, pigmenturia, and microscopy method, see [[R15 Urinalysis - Detailed Notes|R15 detailed notes]].
 <!-- lecture:R15:end -->
 
 <!-- lecture:R18:start -->
@@ -512,14 +514,14 @@ For mechanisms and cross-lecture localization, use [[Renal/Study Material/Concep
 | Alport vs thin GBM? | Basket-weave splitting with hearing/eye findings vs uniform thinning without those findings |
 | Lupus? | Class-dependent lesions; classic, not universal, full-house IF |
 
-Do not confuse RPGN (rapid clinical course) or MPGN (morphologic pattern) with unique diseases. Focal/diffuse refers to how many glomeruli; segmental/global to how much of each tuft. RLS pp. 20–25, 41–87; transcript pp. 3–17. See [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18 detailed notes]] and [[Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy|urine-to-biopsy integration]].
+Do not confuse RPGN (rapid clinical course) or MPGN (morphologic pattern) with unique diseases. Focal/diffuse refers to how many glomeruli; segmental/global to how much of each tuft. RLS pp. 20–25, 41–87; transcript pp. 3–17. See [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 detailed notes]] and [[Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy|urine-to-biopsy integration]].
 <!-- lecture:R18:end -->
 
 <!-- lecture:R19:start -->
 ## R19 — Nephrotic glomerular disease
 
 > [!important] Exam-core comparison
-> A full nephrotic syndrome is proteinuria ≥3.5 g/day plus low serum albumin, edema, hyperlipidemia, and lipiduria. Nephrotic-range proteinuria alone is not the entire syndrome. The lecturer particularly associates the classic full syndrome with MCD and primary FSGS. [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|Read source-reconciled teaching]].
+> A full nephrotic syndrome is proteinuria ≥3.5 g/day plus low serum albumin, edema, hyperlipidemia, and lipiduria. Nephrotic-range proteinuria alone is not the entire syndrome. The lecturer particularly associates the classic full syndrome with MCD and primary FSGS. [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|Read source-reconciled teaching]].
 
 | Pattern | LM | IF | EM / discriminator |
 |---|---|---|---|
@@ -536,7 +538,7 @@ Do not mistake the linear staining of diabetes for anti-GBM disease without the 
 ## R20 — Tubular and interstitial pathology
 
 > [!important] Exam-core comparison
-> Acute tubular injury (ATI) is an epithelial injury spectrum; acute tubular necrosis is its severe end. Acute interstitial nephritis (AIN) is interstitial inflammation, commonly drug associated. Acute pyelonephritis puts neutrophils into tubules and may produce WBC casts. [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|Detailed R20 teaching]].
+> Acute tubular injury (ATI) is an epithelial injury spectrum; acute tubular necrosis is its severe end. Acute interstitial nephritis (AIN) is interstitial inflammation, commonly drug associated. Acute pyelonephritis puts neutrophils into tubules and may produce WBC casts. [[R20 Interstitial Diseases (Pathology) - Detailed Notes|Detailed R20 teaching]].
 
 | Lesion | Key context | Morphologic/urine clue |
 |---|---|---|
@@ -553,7 +555,7 @@ The ATI phase mnemonic is initiation, maintenance with low output/hyperkalemia/a
 ## R21 — Renal vascular disease
 
 > [!important] Exam-core comparison
-> Start with vessel caliber and acuity. Acute endothelial injury can yield swelling, fibrin thrombi, or fibrinoid necrosis. Chronic/recurrent injury yields organized thrombi, double contours, sclerosis, and downstream hypoperfusion and tubular atrophy. Hypertension may be a cause or consequence. [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|Detailed R21 teaching]].
+> Start with vessel caliber and acuity. Acute endothelial injury can yield swelling, fibrin thrombi, or fibrinoid necrosis. Chronic/recurrent injury yields organized thrombi, double contours, sclerosis, and downstream hypoperfusion and tubular atrophy. Hypertension may be a cause or consequence. [[R21 Vascular Diseases (Pathology) - Detailed Notes|Detailed R21 teaching]].
 
 | Setting | Main discriminator |
 |---|---|
@@ -572,7 +574,7 @@ Keep renal artery stenosis separate from renal vein thrombosis and embolic occlu
 ## R22 — Cysts and congenital anomalies
 
 > [!important] Exam-core comparison
-> Separate cyst-generating inherited disease from malformed renal/urinary anatomy. ADPKD causes progressive bilateral cysts and extrarenal complications; ARPKD commonly presents earlier with collecting-duct ectasia and congenital hepatic fibrosis. CAKUT can reduce nephron endowment or obstruct/reflux urine. [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|Detailed R22 teaching]].
+> Separate cyst-generating inherited disease from malformed renal/urinary anatomy. ADPKD causes progressive bilateral cysts and extrarenal complications; ARPKD commonly presents earlier with collecting-duct ectasia and congenital hepatic fibrosis. CAKUT can reduce nephron endowment or obstruct/reflux urine. [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|Detailed R22 teaching]].
 
 | Pattern | Retrieval clue |
 |---|---|
@@ -604,7 +606,7 @@ A low-EABV kidney raises filtration fraction as renal flow falls more than GFR; 
 > [!warning] Trap
 > Do not infer volume from serum [Na⁺]. D5W becomes free water after dextrose metabolism. Severe hypotonicity can coexist with high ADH when EABV is low. Ratliff's MDMA, beer-potomania, and tea-and-toast examples are prep illustrations, not evidence of Garrick-specific exam emphasis. (Pre Lecture Lecture Slides pp. 1–6)
 
-Review [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23 detailed notes]] and [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27 cases]].
+Review [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23 detailed notes]] and [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27 cases]].
 <!-- lecture:R23:end -->
 
 <!-- lecture:R24:start -->
@@ -624,7 +626,7 @@ Low EABV raises filtration fraction and proximal reclamation even when absolute 
 > [!warning] Common traps
 > Do not prescribe saline or diuretics from sodium and a CHF label alone. Hyperglycemic hyponatremia is truly hypertonic, unlike laboratory pseudohyponatremia with normal measured osmolality. After restoring EABV, ADH can switch off and serum sodium can rise rapidly, so the course emphasizes monitoring rather than a fixed correction formula. The RLS's printed 500-mL free-water compartment arithmetic is internally inconsistent; use its stated fractions. (RLS pp. 12–15, 36, 45–48; transcript pp. 17–18)
 
-Review [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24 detailed notes]].
+Review [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24 detailed notes]].
 <!-- lecture:R24:end -->
 
 
@@ -646,7 +648,7 @@ Review [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detai
 > [!warning] Trap
 > Case 5's concentrated urine argues against simple polydipsia, and normal saline alone may worsen its SIADH physiology. But case 3 needs ECF perfusion restored. Hyperglycemia-associated low sodium is not hypotonic hyponatremia. The supplied guides extend this framework to pseudohyponatremia, cerebral salt wasting, low-solute intake, DI, and primary aldosteronism; their long SIADH/DI cause lists are familiarity rather than memorization targets. (RLS pp. 24–40; Hyponatremia Guide p. 41; Hypernatremia Guide p. 17)
 
-Review [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27 detailed notes]] and [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23 physiology]].
+Review [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27 detailed notes]] and [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23 physiology]].
 <!-- lecture:R27:end -->
 
 <!-- lecture:R25:start -->
@@ -665,7 +667,7 @@ Review [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detai
 > [!warning] Common trap
 > DMSA cortical scar despite a normal ultrasound, or an unperfused kidney after avulsed renal artery, cannot be reduced to a generic “abnormal imaging” label. Match modality to physiology. The lecturer explicitly excludes memorizing DTPA-versus-DMSA details and trauma grade numbers.
 
-[[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|Canonical R25 note]]
+[[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|Canonical R25 note]]
 
 Further retrieval: [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]].
 <!-- lecture:R25:end -->
@@ -685,7 +687,7 @@ Further retrieval: [[Renal/Study Material/Concepts/Choosing Renal Imaging by Que
 > [!warning] Common trap
 > FHH has high serum but low urine calcium and can mimic primary hyperparathyroidism. Calcium oxalate stones in Crohn disease follow enteric oxalate absorption when fat binds gut calcium. Do not use the RLS case's inconsistent serum-calcium unit for calculation.
 
-[[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|Canonical R26 note]]
+[[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|Canonical R26 note]]
 
 Further retrieval: [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns|Diuretics and Divalent Cation Patterns]].
 <!-- lecture:R26:end -->
@@ -706,7 +708,7 @@ Further retrieval: [[Renal/Study Material/Concepts/Renal Calcium and Magnesium T
 
 For a localized mass, the slides teach T1a as <4 cm and T1b as >4 to ≤7 cm, and T2 >7 cm in the lecturer's size framework. A 5-cm case is T1b; surveillance, partial nephrectomy, or radical nephrectomy may each be discussable depending on biology, anatomy, comorbidity, contralateral kidney, and preference. Small selected masses may be ablated. Extensive IVC thrombus is not automatically distant metastasis. For metastatic disease, risk group helps determine whether surgery is useful alongside systemic treatment. (RLS pp. 20–53; transcript pp. 10–14)
 
-Common trap: **size does not prove malignancy or surgical ease**. Another trap: renal cortical RCC is not renal-pelvis urothelial carcinoma. Review [[Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md|R28 detailed notes]]. (RLS pp. 6–9; transcript pp. 2–3)
+Common trap: **size does not prove malignancy or surgical ease**. Another trap: renal cortical RCC is not renal-pelvis urothelial carcinoma. Review [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]]. (RLS pp. 6–9; transcript pp. 2–3)
 <!-- lecture:R28:end -->
 
 
@@ -726,7 +728,7 @@ Common trap: **size does not prove malignancy or surgical ease**. Another trap: 
 
 Common traps: oncocytoma can enhance and mimic RCC; a left varicocele arising suddenly in an older man may reflect renal-vein obstruction; upper-tract cancer can be missed by kidney/bladder US. This radiology lecture uses simplified RCC stage diagrams; use the R28 note for finer T-category limits. Exact displayed HU numbers are explicitly not tested, and the full hematuria differential or renal CT phase protocol need not be memorized. (Transcript pp. 4–5; RLS pp. 5–6, 19–22, 24, 33)
 
-[[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29 detailed notes]]
+[[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29 detailed notes]]
 
 <!-- lecture:R29:end -->
 
@@ -746,7 +748,7 @@ Common traps: oncocytoma can enhance and mimic RCC; a left varicocele arising su
 
 UAG = urine Na⁺ + K⁺ − Cl⁻. For metabolic acidosis, check anion gap and Winter's expected pCO₂ = 1.5×HCO₃⁻ + 8 ± 2; unexpected compensation implies a second disorder. For alkalosis, determine generation versus maintenance, then use urine chloride below or above 20 mEq/L in context. The workshop sepsis example (HCO₃⁻ 10, pCO₂ 23) has appropriate respiratory compensation. The professor explicitly says understand, not memorize, the full glutamine reaction. (RLS pp. 36–49; pre-lecture pp. 3–6; transcript p. 5)
 
-[[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30 detailed notes]]
+[[R30 Acid-Base Balance - Detailed Notes|R30 detailed notes]]
 
 <!-- lecture:R30:end -->
 
@@ -766,7 +768,7 @@ UAG = urine Na⁺ + K⁺ − Cl⁻. For metabolic acidosis, check anion gap and 
 
 The lecture illustrates losartan, SGLT2 inhibition, finerenone and sparsentan as proteinuria approaches, and targets bicarbonate above 22 if possible with sodium/potassium tradeoffs. Its transplant survival percentages are historical teaching figures, not interchangeable individualized forecasts. (RLS pp. 10–16, 20, 31–35)
 
-[[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31 detailed notes]]
+[[R31 Treatment Strategies & Dialysis - Detailed Notes|R31 detailed notes]]
 
 
 Drug anchors: [[Losartan|Losartan]], [[Sparsentan|Sparsentan]], [[Daprodustat|Daprodustat]], [[Calcitriol|Calcitriol]], [[Sodium Bicarbonate|Sodium Bicarbonate]].
@@ -788,7 +790,7 @@ Drug anchors: [[Losartan|Losartan]], [[Sparsentan|Sparsentan]], [[Daprodustat|Da
 > [!warning] Calculation traps
 > The extra sepsis case's printed 136 − (98 + 10) equals **28**, not its answer key's 18. The extra diarrhea case's 138 − (119 + 14) equals **5**, not 9. Both remain in the answer key's intended high-gap and normal-gap categories, respectively. The multiple-myeloma case has a truly low AG of 2 despite a spoken “normal” label. Recompute from the displayed labs. (Continued Lecture Slides pp. 6–9, 16–17)
 
-For RTA, the course flowchart starts with non-diarrheal normal-gap acidosis, then serum K⁺ and urine pH. Low K⁺ with persistently high pH supports distal/type 1 pump failure; low K⁺ with pH changing after bicarbonate loading supports proximal/type 2; high K⁺ with high pH supports the course's distal voltage pattern; high K⁺ with acidic urine and positive UAG supports type 4. [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35 detailed notes]] preserves all thirteen case analyses and source limitations. (Pre Lecture pp. 8–10; continued Lecture Slides pp. 10–22)
+For RTA, the course flowchart starts with non-diarrheal normal-gap acidosis, then serum K⁺ and urine pH. Low K⁺ with persistently high pH supports distal/type 1 pump failure; low K⁺ with pH changing after bicarbonate loading supports proximal/type 2; high K⁺ with high pH supports the course's distal voltage pattern; high K⁺ with acidic urine and positive UAG supports type 4. [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35 detailed notes]] preserves all thirteen case analyses and source limitations. (Pre Lecture pp. 8–10; continued Lecture Slides pp. 10–22)
 <!-- lecture:R35:end -->
 
 <!-- lecture:R36:start -->
@@ -806,7 +808,7 @@ For RTA, the course flowchart starts with non-diarrheal normal-gap acidosis, the
 | Hypotension/oliguria and low K⁺ after diuresis; possible WBC casts or hearing loss | Furosemide | Overdiuresis is commoner; AIN and ototoxicity are additional possible effects. |
 | Postoperative 6 L/day urine, Na⁺ 154, urine osm 120 with no desmopressin response | Lithium-associated AVP resistance | First obtain urine osmolality; an intubated patient can no longer compensate by drinking. |
 
-Additional traps: iodinated IV CT contrast and gadolinium MRI carry different taught complication patterns; drug-timed AIN has WBC casts, whereas glomerulonephritis suggests RBC casts; atazanavir-class protease inhibitors can cause crystals; oxycodone plus oxybutynin can produce retention and hydronephrosis. AI advice must be checked against full patient context, source evidence, privacy requirements, and the clinician's independent plan. [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md|ADH and water balance]] connects the lithium case to the older physiology. The [[Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md|canonical lecture note]] preserves all thirteen cases, numeric details, source conflicts, and lecturer caveats. (RLS pp. 2–38; Lecture Slides pp. 1–28)
+Additional traps: iodinated IV CT contrast and gadolinium MRI carry different taught complication patterns; drug-timed AIN has WBC casts, whereas glomerulonephritis suggests RBC casts; atazanavir-class protease inhibitors can cause crystals; oxycodone plus oxybutynin can produce retention and hydronephrosis. AI advice must be checked against full patient context, source evidence, privacy requirements, and the clinician's independent plan. [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md|ADH and water balance]] connects the lithium case to the older physiology. The [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|canonical lecture note]] preserves all thirteen cases, numeric details, source conflicts, and lecturer caveats. (RLS pp. 2–38; Lecture Slides pp. 1–28)
 <!-- lecture:R36:end -->
 
 <!-- lecture:R32:start -->
@@ -826,7 +828,7 @@ Additional traps: iodinated IV CT contrast and gadolinium MRI carry different ta
 > [!warning] Traps
 > Do not confuse plasma K⁺ with whole-body K⁺ or assume high aldosterone must cause K⁺ loss when angiotensin II limits distal Na⁺ delivery. RLS DKA Cl⁻ 19 is suspect and case 3 K⁺ differs between RLS and spoken recap. (RLS pp. 8, 26; transcript pp. 11, 14)
 
-Review [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32 detailed notes]] and [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]].
+Review [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32 detailed notes]] and [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]].
 <!-- lecture:R32:end -->
 
 <!-- lecture:R33:start -->
@@ -845,7 +847,7 @@ Review [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - 
 > [!warning] Traps
 > A small obstructing stone can hurt or threaten a kidney more than a large nonobstructing stone. ESWL is not simply “small stone = shock wave”; distance, density and lower-pole location matter. Low-calcium diets may raise oxalate absorption. (RLS pp. 6, 9, 14, 39; transcript pp. 2–3, 9–10)
 
-Review [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33 detailed notes]] and [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone Type and Urine Chemistry]].
+Review [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33 detailed notes]] and [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone Type and Urine Chemistry]].
 <!-- lecture:R33:end -->
 
 <!-- lecture:R34:start -->
@@ -862,7 +864,7 @@ First classify the presentation, then inspect LM and ask IF/EM or special-stain 
 | Antibiotic AIN | Eosinophil-rich interstitium, rash/eosinophilia and little urinary blood/protein. |
 | Lambda AL amyloid | Congo red birefringence, lambda-restricted IF and randomly arranged fibrils. |
 
-Case 4's age is **7 years in RLS** but spoken as 70; use the RLS case data. The IgA prognostic biopsy score, detailed myeloma criteria and SPEP/IFE methods are explicitly low priority here. [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34 detailed notes]] preserves all ten case values, images and source conflicts. (RLS pp. 44, 56–105; transcript pp. 7, 9–16; Lecture Slides pp. 68–69)
+Case 4's age is **7 years in RLS** but spoken as 70; use the RLS case data. The IgA prognostic biopsy score, detailed myeloma criteria and SPEP/IFE methods are explicitly low priority here. [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] preserves all ten case values, images and source conflicts. (RLS pp. 44, 56–105; transcript pp. 7, 9–16; Lecture Slides pp. 68–69)
 <!-- lecture:R34:end -->
 
 <!-- lecture:R37:start -->
@@ -882,7 +884,7 @@ Case 4's age is **7 years in RLS** but spoken as 70; use the RLS case data. The 
 > [!warning] Traps
 > Nonoliguric output does not make Case 1's AKI mild. Normal complement and negative ANA do not finalize Case 2. Case 4's extensive edema can coexist with low effective intravascular volume and BP. Case 5's question says “18 years earlier,” conflicting with its 16-year history. The final survival graphs are historical cohort plots and do not demonstrate a causal HD-versus-PD benefit. (RLS pp. 4, 16–20, 32, 33–37)
 
-Review [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37 detailed notes]], [[Renal/Study Material/Concepts/Urinalysis Pattern Localization.md|urinalysis localization]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md|presentation patterns]] and [[Pantoprazole|Pantoprazole]].
+Review [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 detailed notes]], [[Renal/Study Material/Concepts/Urinalysis Pattern Localization.md|urinalysis localization]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md|presentation patterns]] and [[Pantoprazole|Pantoprazole]].
 <!-- lecture:R37:end -->
 
 <!-- lecture:R38:start -->
@@ -901,7 +903,7 @@ Review [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 
 > [!warning] Traps
 > Foley drainage of 350 mL documents retention but does not explain the subsequently low production with a draining catheter. The ECG's potassium thresholds are a schematic progression; this K 7 patient has only mildly peaked T waves. The RLS's historical ATN mortality percentages are source-specific, not current patient-level predictions. (RLS pp. 13, 15–18, 24, 29–30)
 
-Review [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38 detailed notes]], [[Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md|hypoperfusion to ATN]], and [[Renal/Study Material/Concepts/Urinalysis Pattern Localization.md|urinalysis localization]].
+Review [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]], [[Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md|hypoperfusion to ATN]], and [[Renal/Study Material/Concepts/Urinalysis Pattern Localization.md|urinalysis localization]].
 <!-- lecture:R38:end -->
 
 
@@ -909,7 +911,7 @@ Review [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed 
 ## R41 — Renal Gross Specimen Review
 
 > [!summary] Exam-core case map
-> Describe the visible tissue before naming the disease. The five cases move from glomerular inflammatory patterns to ischemic tubular injury and a stone-associated upper-tract infection. This is a source-based retrieval summary, not a verified lecturer exam-priority statement. [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41 detailed notes]] (RLS pp. 5–36; follow-up guide pp. 1–10)
+> Describe the visible tissue before naming the disease. The five cases move from glomerular inflammatory patterns to ischemic tubular injury and a stone-associated upper-tract infection. This is a source-based retrieval summary, not a verified lecturer exam-priority statement. [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]] (RLS pp. 5–36; follow-up guide pp. 1–10)
 
 | Case | Decisive chain | Avoid the trap |
 |---|---|---|
@@ -919,5 +921,5 @@ Review [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed 
 | 4, ischemic ATI | Severe hypotension and oliguria → injured tubules with sloughed debris and mitoses → regeneration with possible high-volume diuresis. | Renal filtration can recover before tubular reabsorption, risking volume and electrolyte depletion. |
 | 5, stone with pyelonephritis | Branching staghorn calculus and acute renal inflammation → struvite/urease-linked infection, classically *Proteus* in this source. | Stone obstruction can foster infection, but ascending or hematogenous infection is also possible. |
 
-The guide describes cellular versus sclerotic crescents as a prognosis clue, reports childhood PIGN recovery near 95%, and warns that post-ATI diuresis may lose several liters daily for weeks. These are source-level teaching figures, not individual predictions or a management plan. For the full morphology, serology, extrarenal findings, source caveats, and organism inventory, review [[Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md|R41 detailed notes]].
+The guide describes cellular versus sclerotic crescents as a prognosis clue, reports childhood PIGN recovery near 95%, and warns that post-ATI diuresis may lose several liters daily for weeks. These are source-level teaching figures, not individual predictions or a management plan. For the full morphology, serology, extrarenal findings, source caveats, and organism inventory, review [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]].
 <!-- lecture:R41:end -->

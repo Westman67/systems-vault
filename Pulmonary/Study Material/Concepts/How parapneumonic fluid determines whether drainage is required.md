@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Diagnostics, Clinical, Pathology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How parapneumonic fluid determines whether drainage is required
 > [!question] Central question
@@ -23,4 +26,4 @@ The pH is the most useful early discriminator because bacterial/metabolic acid p
 ## Related
 - [[How Light criteria distinguish exudative from transudative pleural effusions|Light criteria]]
 - [[How fremitus and percussion distinguish pneumonia from pleural effusion|Examination distinction]]
-- [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes|P31]]
+- [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|P31]]

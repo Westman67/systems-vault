@@ -5,187 +5,427 @@
   "input_notes": [
     {
       "path": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
-      "sha256": "ed2d43c7a602345e5c14774d3fee18fa9c07cc1d530c4dae5126a9d410ee7235"
+      "sha256": "6c64859d3645a0e9dc568c50079972aafd39bf4e83a4ff61283121dbc95b7970"
     },
     {
       "path": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
-      "sha256": "b8e9e310858d27255755f4cac8280a9648c541754d779c65789709cfa3151c8a"
+      "sha256": "38f5e6621f12df5fad93b9007390b315d953a1ce5a1e9ca3ca7ef64c11b588a4"
     },
     {
       "path": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
-      "sha256": "427e16fc28e6efc6b4eedbb18089eb66711a590ef9614a464835a40cabd654b2"
+      "sha256": "9e00deef0cc638e38aaa8a349c72b6a01666a330c801b178b101fb05a4788302"
+    },
+    {
+      "path": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "sha256": "0969b4830e4f275844fc8a8d0c87b1db3baa95275ace0979a9c5e3729122ea87"
+    },
+    {
+      "path": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "sha256": "90ac8a64818578cf96e14455b908491d5034253ecfb9c4820d45d05980834259"
+    },
+    {
+      "path": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "sha256": "0698133ddb9a1614c9b7b4c581c415f4a136b1a0eb715049937339c122acd68c"
+    },
+    {
+      "path": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "sha256": "6ddee6fa3407a63ff0a0dcede9e169d1039fbe97090f9804413b192485ad5b53"
     }
   ],
   "output_path": "Endo/Study Material/Integration/Completed/Endo Integration - Completed.md",
-  "output_sha256": "4797bd0452e591fb9df6faa98b13b9a895493ad17fbe1ad587953ad19ef3b736",
+  "output_sha256": "bcbc081d9600f5011328fab320196416c543f6a38494359120a67c605246ff35",
   "source_visuals": [],
   "items": [
     {
-      "id": "Integration-energy-homeostasis-fuel-switching-and-an-01",
+      "id": "Integration-energy-homeostasis-01",
       "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
       "status": "mapped"
     },
     {
-      "id": "Integration-energy-homeostasis-fuel-switching-and-an-02",
+      "id": "Integration-energy-homeostasis-02",
       "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
       "source_excerpt": "Mental model",
       "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
       "status": "mapped"
     },
     {
-      "id": "Integration-energy-homeostasis-fuel-switching-and-an-03",
+      "id": "Integration-energy-homeostasis-03",
       "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
-      "source_excerpt": "Part A: Fuel-switching states (E20 & EX.12)",
+      "source_excerpt": "Master synthesis",
       "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
       "status": "mapped"
     },
     {
-      "id": "Integration-energy-homeostasis-fuel-switching-and-an-04",
-      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
-      "source_excerpt": "Part B: Appetite signaling & where anti-obesity drugs intervene (E21, E22 & EX.12)",
-      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
-      "status": "mapped"
-    },
-    {
-      "id": "Integration-energy-homeostasis-fuel-switching-and-an-05",
+      "id": "Integration-energy-homeostasis-04",
       "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
       "source_excerpt": "Why the pattern occurs",
       "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
       "status": "mapped"
     },
     {
-      "id": "Integration-energy-homeostasis-fuel-switching-and-an-06",
+      "id": "Integration-energy-homeostasis-05",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-energy-homeostasis-06",
       "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
       "source_excerpt": "Common confusions and exceptions",
       "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
       "status": "mapped"
     },
     {
-      "id": "Integration-energy-homeostasis-fuel-switching-and-an-07",
+      "id": "Integration-energy-homeostasis-07",
       "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
       "status": "mapped"
     },
     {
-      "id": "Integration-energy-homeostasis-fuel-switching-and-an-08",
+      "id": "Integration-energy-homeostasis-08",
       "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
       "source_excerpt": "Sources",
       "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
       "status": "mapped"
     },
     {
-      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-01",
+      "id": "Integration-hypercalcemia-01",
       "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Calcium, PTH, and phosphate workup",
       "status": "mapped"
     },
     {
-      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-02",
+      "id": "Integration-hypercalcemia-02",
       "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
       "source_excerpt": "Mental model",
       "destination_heading": "1. Calcium, PTH, and phosphate workup",
       "status": "mapped"
     },
     {
-      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-03",
+      "id": "Integration-hypercalcemia-03",
       "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
       "source_excerpt": "Master synthesis",
       "destination_heading": "1. Calcium, PTH, and phosphate workup",
       "status": "mapped"
     },
     {
-      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-04",
+      "id": "Integration-hypercalcemia-04",
       "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
       "source_excerpt": "Why the pattern occurs",
       "destination_heading": "1. Calcium, PTH, and phosphate workup",
       "status": "mapped"
     },
     {
-      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-05",
+      "id": "Integration-hypercalcemia-05",
       "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
       "source_excerpt": "What changes when...",
       "destination_heading": "1. Calcium, PTH, and phosphate workup",
       "status": "mapped"
     },
     {
-      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-06",
+      "id": "Integration-hypercalcemia-06",
       "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
       "source_excerpt": "Common confusions and exceptions",
       "destination_heading": "1. Calcium, PTH, and phosphate workup",
       "status": "mapped"
     },
     {
-      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-07",
+      "id": "Integration-hypercalcemia-07",
       "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Calcium, PTH, and phosphate workup",
       "status": "mapped"
     },
     {
-      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-08",
+      "id": "Integration-hypercalcemia-08",
       "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
       "source_excerpt": "Sources",
       "destination_heading": "1. Calcium, PTH, and phosphate workup",
       "status": "mapped"
     },
     {
-      "id": "Integration-thyroid-function-tests-uptake-and-treatm-01",
+      "id": "Integration-thyroid-01",
       "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
       "status": "mapped"
     },
     {
-      "id": "Integration-thyroid-function-tests-uptake-and-treatm-02",
+      "id": "Integration-thyroid-02",
       "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
       "source_excerpt": "Mental model",
       "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
       "status": "mapped"
     },
     {
-      "id": "Integration-thyroid-function-tests-uptake-and-treatm-03",
+      "id": "Integration-thyroid-03",
       "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
       "source_excerpt": "Master synthesis",
       "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
       "status": "mapped"
     },
     {
-      "id": "Integration-thyroid-function-tests-uptake-and-treatm-04",
+      "id": "Integration-thyroid-04",
       "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
       "source_excerpt": "Why the pattern occurs",
       "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
       "status": "mapped"
     },
     {
-      "id": "Integration-thyroid-function-tests-uptake-and-treatm-05",
+      "id": "Integration-thyroid-05",
       "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
       "source_excerpt": "What changes when...",
       "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
       "status": "mapped"
     },
     {
-      "id": "Integration-thyroid-function-tests-uptake-and-treatm-06",
+      "id": "Integration-thyroid-06",
       "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
       "source_excerpt": "Common confusions and exceptions",
       "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
       "status": "mapped"
     },
     {
-      "id": "Integration-thyroid-function-tests-uptake-and-treatm-07",
+      "id": "Integration-thyroid-07",
       "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
       "status": "mapped"
     },
     {
-      "id": "Integration-thyroid-function-tests-uptake-and-treatm-08",
+      "id": "Integration-thyroid-08",
       "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
       "source_excerpt": "Sources",
       "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-water-balance-01",
+      "source_note": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. SIADH, diabetes insipidus, and water balance workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-water-balance-02",
+      "source_note": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "4. SIADH, diabetes insipidus, and water balance workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-water-balance-03",
+      "source_note": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "4. SIADH, diabetes insipidus, and water balance workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-water-balance-04",
+      "source_note": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "4. SIADH, diabetes insipidus, and water balance workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-water-balance-05",
+      "source_note": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "4. SIADH, diabetes insipidus, and water balance workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-water-balance-06",
+      "source_note": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "4. SIADH, diabetes insipidus, and water balance workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-water-balance-07",
+      "source_note": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "4. SIADH, diabetes insipidus, and water balance workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-water-balance-08",
+      "source_note": "Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "4. SIADH, diabetes insipidus, and water balance workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-adrenal-hpa-01",
+      "source_note": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "5. Cushing syndrome and adrenal insufficiency workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-adrenal-hpa-02",
+      "source_note": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "5. Cushing syndrome and adrenal insufficiency workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-adrenal-hpa-03",
+      "source_note": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "5. Cushing syndrome and adrenal insufficiency workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-adrenal-hpa-04",
+      "source_note": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "5. Cushing syndrome and adrenal insufficiency workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-adrenal-hpa-05",
+      "source_note": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "5. Cushing syndrome and adrenal insufficiency workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-adrenal-hpa-06",
+      "source_note": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "5. Cushing syndrome and adrenal insufficiency workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-adrenal-hpa-07",
+      "source_note": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "5. Cushing syndrome and adrenal insufficiency workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-adrenal-hpa-08",
+      "source_note": "Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "5. Cushing syndrome and adrenal insufficiency workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dka-hhs-diabetes-01",
+      "source_note": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. DKA, HHS, and diabetes therapy escalation",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dka-hhs-diabetes-02",
+      "source_note": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "6. DKA, HHS, and diabetes therapy escalation",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dka-hhs-diabetes-03",
+      "source_note": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "6. DKA, HHS, and diabetes therapy escalation",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dka-hhs-diabetes-04",
+      "source_note": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "6. DKA, HHS, and diabetes therapy escalation",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dka-hhs-diabetes-05",
+      "source_note": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "6. DKA, HHS, and diabetes therapy escalation",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dka-hhs-diabetes-06",
+      "source_note": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "6. DKA, HHS, and diabetes therapy escalation",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dka-hhs-diabetes-07",
+      "source_note": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. DKA, HHS, and diabetes therapy escalation",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-dka-hhs-diabetes-08",
+      "source_note": "Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "6. DKA, HHS, and diabetes therapy escalation",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-men-nets-01",
+      "source_note": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "7. MEN syndromes and neuroendocrine tumor pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-men-nets-02",
+      "source_note": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "7. MEN syndromes and neuroendocrine tumor pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-men-nets-03",
+      "source_note": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "7. MEN syndromes and neuroendocrine tumor pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-men-nets-04",
+      "source_note": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "7. MEN syndromes and neuroendocrine tumor pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-men-nets-05",
+      "source_note": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "7. MEN syndromes and neuroendocrine tumor pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-men-nets-06",
+      "source_note": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "7. MEN syndromes and neuroendocrine tumor pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-men-nets-07",
+      "source_note": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "7. MEN syndromes and neuroendocrine tumor pathways",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-men-nets-08",
+      "source_note": "Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "7. MEN syndromes and neuroendocrine tumor pathways",
       "status": "mapped"
     }
   ],
@@ -193,5 +433,5 @@
   "unresolved": [],
   "ambiguous": [],
   "validated": true,
-  "validation_timestamp_utc": "2026-12-13T15:37:42Z"
+  "validation_timestamp_utc": "2026-12-16T19:25:33Z"
 }

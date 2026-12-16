@@ -5,8 +5,9 @@ type: drug
 system: Renal
 class: alkali
 tags: [renal, pharmacology]
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Sodium Bicarbonate
@@ -37,4 +38,4 @@ $$
 - Which CKD problem does bicarbonate address, and to what target
 - What does a small HCO₃⁻ rise after a large dose imply
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 20) · [[Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md|R35]] (RLS pp. 4, 16–18) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 20) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] (RLS pp. 4, 16–18) · [[Renal - Pharmacology|Renal - Pharmacology]]

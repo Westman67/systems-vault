@@ -9,8 +9,9 @@ domains:
   - pathology
   - pharmacology
 exam_priority: medium
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Receptor Signaling Dysregulation and Targeted Therapy
@@ -46,4 +47,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E3 Hormones, Receptors and Cell Signaling - Detailed Notes|E3 detailed note]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+[[Endo/Lecture/E3 Hormones, Receptors and Cell Signaling - Detailed Notes|E3 detailed note]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]]

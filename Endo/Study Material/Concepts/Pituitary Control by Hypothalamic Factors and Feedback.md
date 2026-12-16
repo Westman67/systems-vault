@@ -9,8 +9,9 @@ domains:
   - physiology
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Pituitary Control by Hypothalamic Factors and Feedback
@@ -50,4 +51,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 detailed note]] · [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 detailed note]] · [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]] · [[Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Releasing and Inhibiting Hormones]] · [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, Secondary, Tertiary]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 detailed note]] · [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 detailed note]] · [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]] · [[Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Releasing and Inhibiting Hormones]] · [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, Secondary, Tertiary]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

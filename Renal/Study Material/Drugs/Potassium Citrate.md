@@ -5,8 +5,9 @@ type: drug
 system: Renal
 class: urinary alkalinizer and citrate supplement
 tags: [renal, stones]
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Potassium Citrate
@@ -53,4 +54,4 @@ flowchart LR
 - He does not treat every isolated urine abnormality
 - No universal potassium-citrate dose is supplied
 
-*Further reading:* [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33]] (RLS pp. 36–47 · Lecture Slides pp. 22–30 · transcript pp. 8–12) · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]] · [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone Type and Urine Chemistry]]
+*Further reading:* [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33]] (RLS pp. 36–47 · Lecture Slides pp. 22–30 · transcript pp. 8–12) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone Type and Urine Chemistry]]

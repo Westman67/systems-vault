@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: Estrogen (conjugated)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Conjugated Estrogens

@@ -9,8 +9,9 @@ domains:
   - histology
   - physiology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Endocrine Gland Histology Recognition
@@ -53,4 +54,4 @@ cssclasses:
 
 ## Related
 
-[[EX.2 Histology of the Endocrine System - Detailed Notes|EX.2 detailed note]] · [[Endo/Lecture/E1 Endocrine Histology - Detailed Notes|E1 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[EX.2 Histology of the Endocrine System - Detailed Notes|EX.2 detailed note]] · [[Endo/Lecture/E1 Endocrine Histology - Detailed Notes|E1 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

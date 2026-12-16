@@ -5,8 +5,9 @@ type: drug
 system: Renal
 class: HIF-pathway anemia drug
 tags: [renal, pharmacology]
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Daprodustat
@@ -26,4 +27,4 @@ cssclasses:
 
 - One option within a wider CKD strategy, not an individual treatment order
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 22) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 22) · [[Renal - Pharmacology|Renal - Pharmacology]]

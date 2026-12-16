@@ -5,7 +5,7 @@ system: Repro
 topic: uterine and ovarian conditions
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Uterine and Ovarian Conditions
@@ -402,4 +402,4 @@ flowchart TD
 - [[Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|Type 1 and Type 2 Endometrial Carcinoma]]
 - [[Repro/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia|Unopposed Estrogen and Endometrial Neoplasia]]
 - [[Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin|Ovarian Tumors by Cell of Origin]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Pathology|Pathology Topic]]

@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "lecture-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P17 Introduction to Respiratory Pathophysiology (Pathology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P17 Introduction to Respiratory Pathophysiology (Pathology) Lecture Slides.pdf",
       "size": 10064911,
       "mtime_ns": 1788197585422463206,
       "sha256": "b12637101dad76defa2534fe9ac6bd87e55b46dad1b8c16d49516bea1b10f08f",
@@ -16,7 +16,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P17 Introduction to Respiratory Pathophysiology (Pathology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P17 Introduction to Respiratory Pathophysiology (Pathology) RLS.pdf",
       "size": 5938110,
       "mtime_ns": 1788125547066420509,
       "sha256": "158ee72350b585f451f5e258be8152735aec1020e5bbc5bcf7295d4b11517d52",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
       "size": 91098,
       "mtime_ns": 1788125557973490637,
       "sha256": "2b8ad3eb558b93998786728d31395174db66b1c88bc3a47f739a9df8829da951",
@@ -36,12 +36,12 @@
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How type II pneumocytes repair alveolar injury.md",
@@ -51,7 +51,7 @@
       "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P17 - Introduction to Respiratory Pathophysiology/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P17 Introduction to Respiratory Pathophysiology - Detailed Notes.md",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
   },
   "cache_reuse": {

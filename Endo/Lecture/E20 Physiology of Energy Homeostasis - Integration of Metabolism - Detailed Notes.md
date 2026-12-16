@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E20 — Physiology of Energy Homeostasis, Integration of Metabolism
@@ -452,15 +452,15 @@ Read approximately from the graph, blood glucose starts near 90 mg/dL, cortisol 
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
 - [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]]
 - [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]]
 - [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite]]
 - [[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 Physiology of Growth Hormone and Prolactin]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

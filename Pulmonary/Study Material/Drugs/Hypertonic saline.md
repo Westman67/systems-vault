@@ -6,6 +6,8 @@ generic_name: Hypertonic saline
 drug_class: osmotic airway-hydration therapy
 lectures: [P38]
 status: active
+cssclasses:
+  - study-guide
 ---
 # Hypertonic saline
 > [!important] Rapid recall
@@ -18,5 +20,5 @@ Draws water into airway surface liquid to improve mucus hydration and clearance.
 Use the agent-specific prescribing information; CFTR modulators require interaction and hepatic review, while inhaled airway-clearance therapies may provoke bronchospasm and should be sequenced within the clearance regimen.
 
 ## Related
-- [[Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes|P38]]
+- [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes|P38]]
 - [[How CFTR mutation class predicts modulator responsiveness]]

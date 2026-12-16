@@ -14,6 +14,8 @@ modules:
   - Cardiovascular Pharmacology
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Clinical Cardiology — Presentation to Testing and Management
 

@@ -10,6 +10,8 @@ domains:
   - Diagnostics
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Case Review Immunostains and Basal Cell Markers

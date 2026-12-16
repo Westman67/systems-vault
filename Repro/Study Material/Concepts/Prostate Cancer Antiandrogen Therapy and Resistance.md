@@ -10,6 +10,8 @@ domains:
   - Oncology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Prostate Cancer Antiandrogen Therapy and Resistance

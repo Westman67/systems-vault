@@ -9,8 +9,9 @@ domains:
   - physiology
   - clinical
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Micturition and Bladder Control
@@ -80,4 +81,4 @@ cssclasses:
 - Why can a suprasacral lesion produce either urge or overflow
 - What separates a cough-induced leak from retention with high residual urine
 
-*Further reading:* [[Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes|R10]] (RLS pp. 40–42 · Lecture Slides pp. 29–30 · transcript p. 22) · [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes|R11]] (Self-Study Guide pp. 5–8 · user visual review pp. 8–11 · BB pp. 23–24 · R11 Self-Study Guide p. 7) · [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13 case review]] (Quiz pp. 2–5 · transcript p. 1) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] (RLS pp. 40–42 · Lecture Slides pp. 29–30 · transcript p. 22) · [[R11 Micturition (Self-Study) - Detailed Notes|R11]] (Self-Study Guide pp. 5–8 · user visual review pp. 8–11 · BB pp. 23–24 · R11 Self-Study Guide p. 7) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 case review]] (Quiz pp. 2–5 · transcript p. 1) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

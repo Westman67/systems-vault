@@ -7,6 +7,9 @@ class: [Anti-IL-5 monoclonal antibody]
 tags: [pulmonary, pharmacology, asthma]
 lecture_ids: [P34]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Reslizumab
@@ -38,6 +41,6 @@ Shares the IL-5 ligand target with mepolizumab and depemokimab; benralizumab ins
 - Select biologics by inflammatory phenotype, not by symptom severity alone.
 
 ## Related links
-- [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
-- [[Mepolizumab]] · [[Benralizumab]] · [[Depemokimab]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
+- [[Mepolizumab]] · [[Benralizumab]] · [[Depemokimab]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 

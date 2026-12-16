@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: CYP19 aromatase inhibitors (anastrozole, letrozole, exemestane)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Aromatase Inhibitors

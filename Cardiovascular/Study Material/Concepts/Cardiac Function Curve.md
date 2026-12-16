@@ -11,6 +11,8 @@ modules:
   - Cardiac Output and Venous Return
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Cardiac Function Curve
 

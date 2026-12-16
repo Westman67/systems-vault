@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 1 Tran.pdf",
       "size": 15406,
       "mtime_ns": 1790987506249024977,
       "sha256": "81504d4990560032fe9cc2610fd9455c98f5f9eb207a717ac14a2fe8113e5a7d",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 2 Tran.pdf",
       "size": 44856,
       "mtime_ns": 1790987571355369599,
       "sha256": "d915944e9b7d60afe3002705e72a22886a3be1ae467c159bba806740170b4920",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 3 Tran.pdf",
       "size": 38914,
       "mtime_ns": 1790974225516314667,
       "sha256": "265a7d33dc424d253da2cc5f56d7cbb9ff352f1184d4b12931bbb799fd0c1aa7",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 4 Tran.pdf",
       "size": 24788,
       "mtime_ns": 1790980810467203678,
       "sha256": "cce0ac0c3785f6c6b4372f7358f367b9ada7e092a4a5b4e338fe22fc0aff70df",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "professor-notes",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R5 Autoregulation & Renal Hemodynamics (Physiology) Notes.pdf",
       "size": 1226773,
       "mtime_ns": 1790896287807952168,
       "sha256": "5312775e65e29ff05c997cf35cc8607666fc89fb79f7f12161e637056118c150",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "quiz",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) Quiz.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R5 Autoregulation & Renal Hemodynamics (Physiology) Quiz.pdf",
       "size": 257432,
       "mtime_ns": 1790896288648159150,
       "sha256": "0cdf07d6e39e5e1eaab495c5c52928a6541dc06c648d35df07e5daed3852a534",
@@ -59,7 +59,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) RLS.pdf",
       "size": 1465080,
       "mtime_ns": 1790896287211948398,
       "sha256": "23718db074cef36d37db37ca429e984c17407e96aaedea4ac49f58cb720653b2",
@@ -67,7 +67,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation Renal Hemodynamics (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R5 Autoregulation Renal Hemodynamics (Physiology) Lecture Slides.pdf",
       "size": 10129310,
       "mtime_ns": 1790987826618341175,
       "sha256": "b4d5a4712498faea7f040de981bc814cafa04cd440dd21a0be16dfc68c28978e",
@@ -75,13 +75,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Pharmacology.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA.md",
@@ -104,8 +104,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R5 - Autoregulation & Renal Hemodynamics (Physiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R5 - Autoregulation & Renal Hemodynamics (Physiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R5 - Autoregulation & Renal Hemodynamics (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R5 - Autoregulation & Renal Hemodynamics (Physiology)/_pictures-by-lecture.json",
     "candidates_inspected": 23,
     "selected": 5,
     "exact_duplicates_skipped": 0,

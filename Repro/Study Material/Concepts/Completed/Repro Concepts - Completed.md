@@ -6,7 +6,7 @@ layer: Concepts
 status: complete
 source: Repro/Study Material/Concepts/
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Repro Concepts - Completed

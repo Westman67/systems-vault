@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R38 Nephrology Clinical Case Discussion RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R38 Nephrology Clinical Case Discussion RLS.pdf",
       "size": 1746296,
       "mtime_ns": 1792519132659317167,
       "sha256": "17fc68d1e246fed953b9964d7ae8c6c82cb827da72c02313bdc1ce196cc80847",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R38 Nephrology Clinical Case Discussion Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R38 Nephrology Clinical Case Discussion Lecture Slides.pdf",
       "size": 6520589,
       "mtime_ns": 1792543978307792750,
       "sha256": "eef02178dad99a0bf04314ff8078d4f702628a138c42eabe08b3c6cbfd10ae9c",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R38 Nephrology Clinical Case Discussion Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R38 Nephrology Clinical Case Discussion Tran.pdf",
       "size": 102963,
       "mtime_ns": 1792543811650946046,
       "sha256": "cf83eb8519e8c7735686fc7d48cdbdcba5ae437c6bfb69b1009c6a218b742d3f",
@@ -35,13 +35,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R38 Nephrology Clinical Case Discussion - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Pathology.md",
-      "Renal/Study Material/Topics/Physiology.md"
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Study Material/Topics/Renal - Physiology.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md",
@@ -63,8 +63,8 @@
     "checked_at": "2026-10-20T21:32:58-04:00"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R38 - Nephrology Clinical Case Discussion",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R38 - Nephrology Clinical Case Discussion/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R38 - Nephrology Clinical Case Discussion",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R38 - Nephrology Clinical Case Discussion/_pictures-by-lecture.json",
     "candidates_inspected": 16,
     "selected": 4,
     "exact_duplicates_skipped": 0,

@@ -7,7 +7,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) RLS.pdf",
       "size": 2421996,
       "mtime_ns": 1787081000375098910,
       "sha256": "9265cb43281ec8114037591d6d5a5235526209c5f893bbf9a4201b9e943aeadd",
@@ -15,7 +15,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
       "size": 940639,
       "mtime_ns": 1787081002136158631,
       "sha256": "bf5fc3782ed77484335fe8161714051667a44e71d65d7475fd26799f0cac713d",
@@ -23,7 +23,7 @@
     },
     {
       "kind": "duplicate-export",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Mechanics, Compliance And Ventilation Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P4 Mechanics, Compliance And Ventilation Lecture Slides.pdf",
       "size": 11583975,
       "mtime_ns": 1787283738070313232,
       "sha256": "add935f3610c2a3c65e5844e82c9c11554472777381706acca74bb4a52fc2ffd",
@@ -32,7 +32,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 1 Tran.pdf",
       "size": 12096,
       "mtime_ns": 1787283860232767325,
       "sha256": "6888b146b8297464b251f6e32277ab2085dccb551bc70cd52c39e2cf38ddfe3b",
@@ -40,7 +40,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
       "size": 48648,
       "mtime_ns": 1787283842244324519,
       "sha256": "43d771fb4fac29d4c20c0f268e5c1fb635cebf41dc7f24dbce7b911d440f191d",
@@ -48,7 +48,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
       "size": 34224,
       "mtime_ns": 1787283923397469585,
       "sha256": "3ef12818c32830bbb871fba3bbe19061e835dc5aed774f6bebd2fb53b36a83b8",
@@ -56,7 +56,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
       "size": 36289,
       "mtime_ns": 1787283815504715399,
       "sha256": "27f776d036189450d4c0e4f95bf72745f07a10ea5da18ac826c2657811623e3b",
@@ -64,7 +64,7 @@
     },
     {
       "kind": "handout",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Breathing Animation.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P4 Breathing Animation.pdf",
       "size": 509936,
       "mtime_ns": 1787081103849424903,
       "sha256": "ac4e56e211b625731ae46e0baa639a6f6307cd9d0c8f0d66d79f5b9d00a99251",
@@ -75,10 +75,10 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md",
-      "Pulmonary/Study Material/Topics/Pathology.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How pressure changes drive a normal breath.md",
@@ -88,13 +88,13 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "integration": [
       "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P4 - Mechanics, Compliance and Ventilation/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/P4 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P4 Mechanics, Compliance and Ventilation - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": false,

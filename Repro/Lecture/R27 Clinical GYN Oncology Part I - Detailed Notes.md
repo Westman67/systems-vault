@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R27 - Clinical GYN Oncology Part I/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R27 — Clinical GYN Oncology Part I
@@ -730,11 +730,11 @@ flowchart TD
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro/Study Material/Conditions/Cancer|Cancer Condition Comparator]]
 - [[Repro/Study Material/Conditions/Uterine and Ovarian Conditions|Uterine and Ovarian Conditions Comparator]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary Gynecologic Cancer BRCA and Lynch]]
 - [[Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Ovarian Tumor Markers and Eponymous Histology]]
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
 - [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 Clinical Breast Diseases A Surgeon Perspective I]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

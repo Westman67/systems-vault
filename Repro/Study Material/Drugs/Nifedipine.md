@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: calcium channel blocker
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Nifedipine

@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
       "size": 586732,
       "mtime_ns": 1791293590905102757,
       "sha256": "5beb57ec5afb24cab685629ed9c64831af7e7606319295a98828627dd3984f95",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "prior-module-lecture",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R11 BB Micturition.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R11 BB Micturition.pdf",
       "size": 3568944,
       "mtime_ns": 1791298682675784891,
       "sha256": "6f58113c3b7cdfff52092621a3c34be74fa11d67390a7c023ce98087c1aae3b1",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R11 Micturition.pdf",
       "size": 1931441,
       "mtime_ns": 1791294709086889802,
       "sha256": "fd169634e461b2b00740c9ebe631741d42785ee4554545cbfde8de71ebbc2379",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "background-reading",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Review Paper.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R11 Micturition Review Paper.pdf",
       "size": 1096844,
       "mtime_ns": 1791293590290369226,
       "sha256": "3017944e413565e7b772a524df310964681df0205df8721434577168ba63d48a",
@@ -43,12 +43,12 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R11 Micturition (Self-Study) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Micturition and Bladder Control.md"
@@ -70,8 +70,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R11 - Micturition (Self-Study)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R11 - Micturition (Self-Study)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R11 - Micturition (Self-Study)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R11 - Micturition (Self-Study)/_pictures-by-lecture.json",
     "candidates_inspected": 19,
     "selected": 11,
     "exact_duplicates_skipped": 0,

@@ -14,6 +14,8 @@ modules:
   - Blood Pressure Control
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Valsalva Maneuver
 

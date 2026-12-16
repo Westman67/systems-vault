@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: antimuscarinic (quaternary amine)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Trospium

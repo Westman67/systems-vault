@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R15 GU Pathology I RLS.pdf",
       "size": 6122429,
       "mtime_ns": 1794194854761229799,
       "sha256": "0d5a28c43fa0edc76ff0667a94ddb3569411249b561418bc8c51d7fd981a1b46",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R15 GU Pathology I Lecture Slides.pdf",
       "size": 17076569,
       "mtime_ns": 1794426078373516730,
       "sha256": "29d44ec4e906872b3dd008603b6ab732c42ae22546b6d35af3dca033c2970599",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "rls_extra",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I RLS Extra.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R15 GU Pathology I RLS Extra.pdf",
       "size": 12272903,
       "mtime_ns": 1794194854747662361,
       "sha256": "a2d626c031f03256057aafc052654f7e1c024a7f6e2aa3fc196e9355a3f5a555",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R15 GU Pathology I Tran.pdf",
       "size": 73992,
       "mtime_ns": 1794194854762802191,
       "sha256": "e48a6541fa0063b3bc042000ea0ecb672d745abc9500c70833a7a7672ee72020",
@@ -53,8 +53,8 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md",
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion.md"
@@ -76,8 +76,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R15",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R15/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R15",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R15/_extraction_index.csv",
     "source_sha256": {
       "R15 GU Pathology I RLS.pdf": "0d5a28c43fa0edc76ff0667a94ddb3569411249b561418bc8c51d7fd981a1b46",
       "R15 GU Pathology I RLS Extra.pdf": "a2d626c031f03256057aafc052654f7e1c024a7f6e2aa3fc196e9355a3f5a555"

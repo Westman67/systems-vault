@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R8 - GU Gyn Breast Anatomy and Embryology Review/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R8 — GU Gyn Breast Anatomy and Embryology Review
@@ -1216,12 +1216,12 @@ flowchart TD
 ## Related
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Repro Running Study Guide]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
 - [[Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH|Alternative Androgen Pathway and CAH]]
 - [[Repro/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]]
-- [[Repro/Study Material/Topics/Physiology|Repro Physiology topic]]
-- [[Repro/Study Material/Topics/Pathology|Repro Pathology topic]]
+- [[Repro - Physiology|Repro Physiology topic]]
+- [[Repro - Pathology|Repro Pathology topic]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Repro Conditions Index]]
 - [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 sexual differentiation teaching]]
 - [[R2 Male Physiology - Detailed Notes|R2 male physiology]]

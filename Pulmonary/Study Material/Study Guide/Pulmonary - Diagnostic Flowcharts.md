@@ -3,6 +3,8 @@ title: Pulmonary - Diagnostic Flowcharts
 type: diagnostic-flowchart-collection
 system: Pulmonary
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Pulmonary — Diagnostic Flowcharts
@@ -128,8 +130,8 @@ flowchart LR
 - Hemoptysis plus hematuria should retrieve pulmonary–renal syndromes such as Goodpasture syndrome and granulomatosis with polyangiitis.
 
 ## Related course material
-- [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes|P15 clinical approach]]
-- [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes|P31 pneumonia review]]
+- [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 clinical approach]]
+- [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|P31 pneumonia review]]
 - [[How history examination and initial tests localize pulmonary dyspnea|Dyspnea localization]]
 - [[How fremitus and percussion distinguish pneumonia from pleural effusion|Pneumonia versus effusion examination]]
 - [[How Light criteria distinguish exudative from transudative pleural effusions|Light criteria]]

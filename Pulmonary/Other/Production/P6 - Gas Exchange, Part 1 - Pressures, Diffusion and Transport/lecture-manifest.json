@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P6 Gas Exchange RLS.pdf",
       "size": 2869614,
       "mtime_ns": 1787108482497830373,
       "sha256": "6b1c47232f0dc646e639dbd49aec07b695270f5f8876abf4b27108d56160b182",
@@ -16,7 +16,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P6 Gas Exchange Notes.pdf",
       "size": 1500237,
       "mtime_ns": 1787108483151864815,
       "sha256": "200d89f25271c2f866d9843e51601a1b55fa054e218958a6c59c22616234e5cb",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "lecture-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Pressure, Diffusion and Transport Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P6 Pressure, Diffusion and Transport Lecture Slides.pdf",
       "size": 10042097,
       "mtime_ns": 1787346902611486444,
       "sha256": "979b34eaa7ea56c5447cbb3517b758d2c94d7be8eaa246e60373d73d99cc7937",
@@ -33,7 +33,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 1 Tran.pdf",
       "size": 19784,
       "mtime_ns": 1787108501777008700,
       "sha256": "d045de9c7687636b813bd2d384385973cbe40de21f0a496d65dc3d3d6d7a275a",
@@ -41,7 +41,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 2 Tran.pdf",
       "size": 29272,
       "mtime_ns": 1787148480979166205,
       "sha256": "fdadceef0ca79f306f8a600f8d4d3f97473fef5fbb7d6f5f933edd6e629a73f9",
@@ -49,7 +49,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 3 Tran.pdf",
       "size": 21667,
       "mtime_ns": 1787148534271726174,
       "sha256": "542a1d096092170d0a4fc4018ffdeac95a5b2728167d795c76d92ef56f2ae7af",
@@ -57,7 +57,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 4 Tran.pdf",
       "size": 23037,
       "mtime_ns": 1787148599689349600,
       "sha256": "a7f157a436eed6312edce8f9f08e16b829fa65b5d30bc345a1ced916fcb3509b",
@@ -65,7 +65,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 5 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 5 Tran.pdf",
       "size": 35770,
       "mtime_ns": 1787148632513624869,
       "sha256": "0f5389d3523fb3b3496bc7f796091a64a0106b7bf506bbd470d5ec0a6c42b81f",
@@ -76,8 +76,8 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How perfusion-limited and diffusion-limited gas transport differ.md",
@@ -87,13 +87,13 @@
     ],
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "integration": [
       "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/P6 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P6 Gas Exchange, Part 1 - Pressures, Diffusion and Transport - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": false,

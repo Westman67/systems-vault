@@ -6,6 +6,8 @@ generic_name: Epoprostenol
 drug_class: parenteral prostacyclin analogue
 lectures: [P32]
 status: active
+cssclasses:
+  - study-guide
 ---
 # Epoprostenol
 
@@ -19,5 +21,5 @@ Restores prostacyclin signaling in PAH; IV therapy is a potent option for high-r
 Prostanoid effects: flushing, headache, jaw pain, nausea/vomiting, diarrhea. Sudden parenteral interruption can be life-threatening.
 
 ## Related
-- [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]]
+- [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]
 - [[How multidimensional risk assessment guides PAH treatment|PAH risk and treatment]]

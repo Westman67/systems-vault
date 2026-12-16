@@ -12,6 +12,9 @@ lecture_ids:
   - P22-23
   - P34
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Formoterol
@@ -44,10 +47,10 @@ It is faster in onset than salmeterol but remains a LABA, not the lecture's prot
 - The RLS identifies the Symbicort steroid partner inconsistently; later material identifies formoterol-budesonide.
 
 ## Related links
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
+- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 reinforces formoterol as the LABA used in the preferred ICS–formoterol reliever track and as part of LABA/LAMA COPD treatment.
-- **Lecture:** [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
+- **Lecture:** [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
 <!-- lecture:P34:end -->

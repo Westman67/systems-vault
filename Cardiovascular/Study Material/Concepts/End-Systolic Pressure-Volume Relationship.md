@@ -18,6 +18,8 @@ modules:
   - Cardiac Output and Venous Return
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # End-Systolic Pressure-Volume Relationship
 

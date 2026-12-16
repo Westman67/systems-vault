@@ -9,8 +9,9 @@ domains:
   - diagnostics
   - clinical
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Diabetic Complications and Screening

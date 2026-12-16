@@ -8,6 +8,9 @@ domains:
   - Anatomy
   - Physiology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How conducting and respiratory zones differ
@@ -25,5 +28,5 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P2 — Structure and Volumes|Running Study Guide — P2]]
-- [[Pulmonary/Study Material/Topics/Physiology#P2 — Structure and Volumes|Physiology — P2]]
-- [[Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes|Lecture note]]
+- [[Pulmonary - Physiology#P2 — Structure and Volumes|Physiology — P2]]
+- [[P2 Structure and Volumes - Detailed Notes|Lecture note]]

@@ -9,8 +9,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: medium
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Biopsy Modalities
@@ -48,4 +49,4 @@ cssclasses:
 - Which preparation asks whether Ig, complement, or light chains are deposited, and which resolves podocyte and GBM ultrastructure
 - What makes the shown PAS and Jones-silver fields normal
 
-*Further reading:* [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 detailed notes]] (RLS pp. 5–16 · transcript pp. 1–3) · [[Renal/Study Material/Topics/Pathology|Pathology]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 5–16 · transcript pp. 1–3) · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

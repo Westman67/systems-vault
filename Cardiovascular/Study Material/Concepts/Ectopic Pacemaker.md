@@ -13,6 +13,8 @@ tags:
   - pathophysiology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Ectopic Pacemaker
 

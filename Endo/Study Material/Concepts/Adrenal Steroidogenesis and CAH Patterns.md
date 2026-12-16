@@ -9,8 +9,9 @@ domains:
   - physiology
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Adrenal Steroidogenesis and CAH Patterns
@@ -56,4 +57,4 @@ cssclasses:
 
 ## Related
 
-[[EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes|EX.8 detailed note]] · [[Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes|E24 detailed note]] · [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes|EX.8 detailed note]] · [[Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes|E24 detailed note]] · [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

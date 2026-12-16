@@ -6,6 +6,9 @@ domains:
   - Physiology
   - Pathology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Why forced expiration compresses obstructed airways
@@ -41,6 +44,6 @@ Loss of elastic recoil in emphysema lowers the pressure available to hold small 
 
 ## Connected notes
 
-* [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes.md|P5 lecture note]]
-* [[Pulmonary/Study Material/Topics/Physiology#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Physiology]]
+* [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5 lecture note]]
+* [[Pulmonary - Physiology#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Physiology]]
 * [[How pressure changes drive a normal breath|How pressure changes drive a normal breath]]

@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea RLS.pdf",
       "size": 6019636,
       "mtime_ns": 1794190561137862844,
       "sha256": "5c108fa697f31af4a367d45a4d6674928cdffae39169e0e1421b471a65d978bc",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Lecture Slides.pdf",
       "size": 22994086,
       "mtime_ns": 1794426079878981282,
       "sha256": "d12df777c22fe3c9a2185639270d90f156c415a988106d466a97fca81c8f8aed",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
       "size": 141280,
       "mtime_ns": 1794190561140606771,
       "sha256": "6fde1ffbf4432430925d1c452acc028c8e4a3944debd1f0fd1c36dc2b8414d3f",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "practice_questions_answered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea PQs with answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea PQs with answers.pdf",
       "size": 214623,
       "mtime_ns": 1794190561130585120,
       "sha256": "d37ead97dba15accb7be3c07d0ea7d7923d8688ca03ab015562fc6124cc87f29",
@@ -46,7 +46,7 @@
     },
     {
       "kind": "practice_questions_unanswered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea PQs without answers.pdf.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea PQs without answers.pdf.pdf",
       "size": 188548,
       "mtime_ns": 1794190561132530902,
       "sha256": "5c3b78fb2060972f27e38c04edd10232ccf91ae64b4938ef079fb62d7d93be65",
@@ -60,8 +60,8 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Clinical.md",
-      "Repro/Study Material/Topics/Pathology.md"
+      "Repro/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH.md"
@@ -84,8 +84,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R19",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R19/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R19",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R19/_extraction_index.csv",
     "source_sha256": {
       "R19 Clinical Gyn Primary and Secondary Amenorrhea RLS.pdf": "5c108fa697f31af4a367d45a4d6674928cdffae39169e0e1421b471a65d978bc"
     },

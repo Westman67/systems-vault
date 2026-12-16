@@ -5,7 +5,7 @@ system: Repro
 topic: cancer
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Cancer
@@ -764,5 +764,5 @@ The R0 orientation names further Step 1 and clerkship targets. R12 has taught ce
 - [[Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|Gestational Trophoblastic Neoplasia Clues and Molar Management]]
 - [[Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions]]
 - [[Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Pathology|Pathology Topic]]
 - [[Skin and Breast Development|Skin and Breast Development]]

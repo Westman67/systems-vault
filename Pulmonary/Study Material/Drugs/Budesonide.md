@@ -13,6 +13,9 @@ lecture_ids:
   - P22-23
   - P33
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Budesonide
@@ -48,6 +51,6 @@ It controls inflammation rather than providing immediate rescue. It has much low
 P33 uses topical budesonide in sinonasal irrigations and as a selected topical anti-inflammatory adjunct in subglottic-stenosis care. This broadens route/site, not the underlying glucocorticoid mechanism.
 
 ## Related links
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes.md|P33 lecture note]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
+- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33 lecture note]]

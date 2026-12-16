@@ -12,7 +12,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R31 Treatment Strategies & Dialysis RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R31 Treatment Strategies & Dialysis RLS.pdf",
       "size": 3522107,
       "mtime_ns": 1792179003294681304,
       "sha256": "d9271f033afe4585132ca20f04d5fb67c8ab1b35fa911951099f2475e74a930b",
@@ -20,7 +20,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R31 Treatment Strategies Dialysis Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R31 Treatment Strategies Dialysis Lecture Slides.pdf",
       "size": 7744427,
       "mtime_ns": 1792181819400323128,
       "sha256": "382b77d68ecfec0f25f851027aa741471f8104228ee84f71b806532e5bb6fa35",
@@ -28,7 +28,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R31 Treatment Strategies and Dialysis Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R31 Treatment Strategies and Dialysis Tran.pdf",
       "size": 76880,
       "mtime_ns": 1792181326861510382,
       "sha256": "3af32b66bd32296a45d17c773384a53b949c403a75fd1ce16d642cdfb506bf26",
@@ -36,15 +36,15 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Pathology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Pharmacology.md"
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [],
     "drugs": [
@@ -68,8 +68,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R31 - Treatment Strategies & Dialysis",
-    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R31 - Treatment Strategies & Dialysis/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Lecture Slides Photos/R31 - Treatment Strategies & Dialysis",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Lecture Slides Photos/R31 - Treatment Strategies & Dialysis/_extraction_index.csv",
     "source_sha256": {
       "RLS": "d9271f033afe4585132ca20f04d5fb67c8ab1b35fa911951099f2475e74a930b",
       "LectureSlides": "382b77d68ecfec0f25f851027aa741471f8104228ee84f71b806532e5bb6fa35"
@@ -79,8 +79,8 @@
     "verified": true
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R31 - Treatment Strategies & Dialysis",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R31 - Treatment Strategies & Dialysis/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R31 - Treatment Strategies & Dialysis",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R31 - Treatment Strategies & Dialysis/_pictures-by-lecture.json",
     "candidates_inspected": 11,
     "selected": 8,
     "exact_duplicates_skipped": 0,

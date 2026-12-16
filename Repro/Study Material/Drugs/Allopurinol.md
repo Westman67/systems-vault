@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: xanthine oxidase inhibitor
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Allopurinol

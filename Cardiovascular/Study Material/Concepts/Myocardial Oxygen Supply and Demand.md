@@ -15,6 +15,8 @@ modules:
   - Cardiovascular Pharmacology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Myocardial Oxygen Supply and Demand
 

@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R16 - GU Pathology II/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R16 — GU Pathology II
@@ -548,9 +548,9 @@ cssclasses:
 - [[Cancer|Cancer Condition Comparator]]
 - [[Scrotal and Testicular Conditions|Scrotal and Testicular Conditions Condition Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Pathology|Pathology Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

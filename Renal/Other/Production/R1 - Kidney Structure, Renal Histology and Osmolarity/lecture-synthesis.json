@@ -13,13 +13,13 @@
     "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology.pdf": "3636356c86bc8b86e4ac579e0fde04f36fa0f62ae91afc2b050913860843e522",
     "/Users/chriselwell/Desktop/Renal/Lectures/R1.3 Review - Osmolarity and Osmolarity Biochemistry.pdf": "9f40e036b0ecd639e8da0045767a7533ce12473d054dada2ae83dd97dcc1fd0c"
   },
-  "canonical_note": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md",
+  "canonical_note": "Renal/Lecture/R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes.md",
   "routes": {
-    "detailed_notes": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Diagnostics.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Glomerular Filtration Selectivity.md",

@@ -10,6 +10,8 @@ domains:
   - Obstetrics
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Parturition and Lactation Positive Feedback

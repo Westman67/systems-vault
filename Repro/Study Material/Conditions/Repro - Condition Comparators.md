@@ -4,7 +4,7 @@ type: condition-comparator-hub
 system: Repro
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Repro Condition Comparators
@@ -89,5 +89,5 @@ R0 names further Step 1 and clerkship targets for later lectures, so these remai
 - [[Repro/Repro Hub|Repro Hub]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] for every named condition
 - [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] for the full entries
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]

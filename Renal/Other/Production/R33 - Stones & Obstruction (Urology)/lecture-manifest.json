@@ -12,7 +12,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R33 Stones & Obstruction (Urology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R33 Stones & Obstruction (Urology) RLS.pdf",
       "size": 2667616,
       "mtime_ns": 1792280329032106222,
       "sha256": "67b1fd343e2ebb38d8e15772cfd0dc9a8fb09a8059961e293ee875acd12c6f4b",
@@ -20,7 +20,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R33 Stones Obstruction (Urology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R33 Stones Obstruction (Urology) Lecture Slides.pdf",
       "size": 19133876,
       "mtime_ns": 1792286278616853014,
       "sha256": "4d1caf66483d846de1fd58025818630c4167755e68763e359b2badfee99683d8",
@@ -28,7 +28,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R33 Stones and Obstruction (Urology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R33 Stones and Obstruction (Urology) Tran.pdf",
       "size": 92090,
       "mtime_ns": 1792285205435514227,
       "sha256": "a0764c6431f9b8250d4450ea0ba5a65f70c70697d0b545ff5f097aab9134fe6d",
@@ -36,21 +36,21 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R33 Stones & Obstruction (Urology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Pharmacology.md"
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md"
     ],
     "drugs": [
       "Renal/Study Material/Drugs/Potassium Citrate.md",
-      "Renal/Study Material/Drugs/Tamsulosin.md",
+      "Renal/Study Material/Drugs/Renal - Tamsulosin.md",
       "Renal/Study Material/Drugs/Chlorthalidone.md"
     ],
     "integration": [],
@@ -65,8 +65,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R33 - Stones & Obstruction (Urology)",
-    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R33 - Stones & Obstruction (Urology)/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Lecture Slides Photos/R33 - Stones & Obstruction (Urology)",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Lecture Slides Photos/R33 - Stones & Obstruction (Urology)/_extraction_index.csv",
     "source_sha256": {
       "RLS": "67b1fd343e2ebb38d8e15772cfd0dc9a8fb09a8059961e293ee875acd12c6f4b",
       "LectureSlides": "4d1caf66483d846de1fd58025818630c4167755e68763e359b2badfee99683d8"
@@ -76,8 +76,8 @@
     "verified": true
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R33 - Stones & Obstruction (Urology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R33 - Stones & Obstruction (Urology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R33 - Stones & Obstruction (Urology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R33 - Stones & Obstruction (Urology)/_pictures-by-lecture.json",
     "candidates_inspected": 15,
     "selected": 10,
     "exact_duplicates_skipped": 0,

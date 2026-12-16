@@ -11,6 +11,8 @@ domains:
   - Genetics
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Hereditary Gynecologic Cancer BRCA and Lynch

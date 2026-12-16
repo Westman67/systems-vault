@@ -5,7 +5,7 @@ system: Repro
 topic: hypertensive-disorders-of-pregnancy
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Hypertensive Disorders of Pregnancy
@@ -208,4 +208,4 @@ flowchart TD
 - [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators hub]]
 - [[Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy]] for the placental pathology
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Clinical|Clinical Topic]]

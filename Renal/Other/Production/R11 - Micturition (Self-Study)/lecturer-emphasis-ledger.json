@@ -13,8 +13,8 @@
       "qualifiers": ["The guide provides approximately 200 mL for reflex activation and over 800–1000 mL for extreme-fullness override; the user visual review provides other approximate landmarks."],
       "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
       "source_location": "Self-Study Guide p. 1",
-      "local_visible_destination": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md#Emphasized Exam Content",
-      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Physiology.md", "section": "Emphasized Exam Content"}],
+      "local_visible_destination": "Renal/Lecture/R11 Micturition (Self-Study) - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Renal - Physiology.md", "section": "Emphasized Exam Content"}],
       "verification_status": "VERIFIED"
     },
     {
@@ -27,8 +27,8 @@
       "qualifiers": [],
       "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
       "source_location": "Self-Study Guide p. 1",
-      "local_visible_destination": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md#Emphasized Exam Content",
-      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Clinical.md", "section": "Emphasized Exam Content"}],
+      "local_visible_destination": "Renal/Lecture/R11 Micturition (Self-Study) - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Renal - Clinical.md", "section": "Emphasized Exam Content"}],
       "verification_status": "VERIFIED"
     },
     {
@@ -41,8 +41,8 @@
       "qualifiers": ["The paper is an optional explanatory reference, not an exam-content replacement."],
       "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
       "source_location": "Self-Study Guide p. 2",
-      "local_visible_destination": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md#Not Required",
-      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Physiology.md", "section": "Not Required"}],
+      "local_visible_destination": "Renal/Lecture/R11 Micturition (Self-Study) - Detailed Notes.md#Not Required",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Renal - Physiology.md", "section": "Not Required"}],
       "verification_status": "VERIFIED"
     }
   ],

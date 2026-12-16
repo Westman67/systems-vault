@@ -8,6 +8,9 @@ class: tyrosine kinase inhibitor antifibrotic
 tags:
   - pulmonary/drug
   - pulmonary/ild
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Nintedanib
@@ -26,5 +29,5 @@ Oral antifibrotic tyrosine-kinase inhibitor that **slows decline/progression** i
 P24 names nintedanib as a TKI approved to slow chronic fibrosing ILD progression and contrasts antifibrotic targeting with the failure of routine inflammation-directed therapy to stop stable IPF.
 
 ## Related
-- [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes|P24]]
+- [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24]]
 - [[How exposure and pathology separate major interstitial lung diseases|Major ILD discriminators]]

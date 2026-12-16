@@ -40,14 +40,14 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
-    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
-    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "condition_comparators": [],
-    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
-    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Physiology.md"
+      "Endo/Study Material/Topics/Endo - Physiology.md"
     ],
     "concepts": [
       "Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",

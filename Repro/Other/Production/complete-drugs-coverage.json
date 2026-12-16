@@ -104,7 +104,7 @@
       "sha256": "8226c12e8abfedee20ea189628ac177f934a1b0b1226693c2240f65ce8c7cc26"
     },
     {
-      "path": "Repro/Study Material/Drugs/Hydrochlorothiazide.md",
+      "path": "Repro/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
       "sha256": "8bef6684a6b91d514749f5b7bc532584819009b40835efe62d5aa868f0726790"
     },
     {
@@ -140,7 +140,7 @@
       "sha256": "77fef51594b29a61bfb688e21b7b143e40ed67fc3e01760306e44a06379c4110"
     },
     {
-      "path": "Repro/Study Material/Drugs/Mifepristone.md",
+      "path": "Repro/Study Material/Drugs/Repro - Mifepristone.md",
       "sha256": "22510d169ab4d3f77e60d159f152fe63757407385a3e2fdf06ebf0997101cfab"
     },
     {
@@ -200,7 +200,7 @@
       "sha256": "a46c05d545e419dc1edbdee9d58d1ec235f9686aa2a4f3da5ac059527d4de685"
     },
     {
-      "path": "Repro/Study Material/Drugs/Tamsulosin.md",
+      "path": "Repro/Study Material/Drugs/Repro - Tamsulosin.md",
       "sha256": "b9abf39d2edc143ae42287e3f394e93d8f1b7a2cfb3c623448398558043e3951"
     },
     {
@@ -619,14 +619,14 @@
     },
     {
       "id": "Drugs-hydrochlorothiazide-01",
-      "source_note": "Repro/Study Material/Drugs/Hydrochlorothiazide.md",
+      "source_note": "Repro/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-02",
-      "source_note": "Repro/Study Material/Drugs/Hydrochlorothiazide.md",
+      "source_note": "Repro/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
@@ -752,14 +752,14 @@
     },
     {
       "id": "Drugs-mifepristone-01",
-      "source_note": "Repro/Study Material/Drugs/Mifepristone.md",
+      "source_note": "Repro/Study Material/Drugs/Repro - Mifepristone.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-mifepristone-02",
-      "source_note": "Repro/Study Material/Drugs/Mifepristone.md",
+      "source_note": "Repro/Study Material/Drugs/Repro - Mifepristone.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
@@ -962,14 +962,14 @@
     },
     {
       "id": "Drugs-tamsulosin-01",
-      "source_note": "Repro/Study Material/Drugs/Tamsulosin.md",
+      "source_note": "Repro/Study Material/Drugs/Repro - Tamsulosin.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-tamsulosin-02",
-      "source_note": "Repro/Study Material/Drugs/Tamsulosin.md",
+      "source_note": "Repro/Study Material/Drugs/Repro - Tamsulosin.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"

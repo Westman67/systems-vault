@@ -5,6 +5,9 @@ system: Pulmonary
 domains: [Physiology, Diagnostics, Clinical]
 lectures: [P33, P34, P37]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How symptoms and flow-volume loops distinguish asthma from upper-airway obstruction
 
@@ -24,7 +27,7 @@ P34 establishes reversible diffuse lower-airway obstruction as asthma; P33 local
 A normal summary table does not exclude clinically important central-airway disease. Conversely, a noisy episode is not automatically upper-airway obstruction: reconcile respiratory phase, loop morphology, reversibility, oxygenation, and direct airway evaluation.
 
 ## Related
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]
-- [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
-- [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]
+- [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
+- [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|P37]]
 - [[How inspiratory and expiratory flow-volume limbs localize airway obstruction]]

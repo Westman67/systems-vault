@@ -10,6 +10,9 @@ domains:
   - physiology
   - clinical medicine
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How does congenital diaphragmatic hernia cause pulmonary hypertension and change initial management?
@@ -40,6 +43,6 @@ Clues include left posterolateral Bochdalek location, bowel in the chest, an ent
 3. Which defect is remembered as “back-to-left”?
 
 ## Related
-- [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[P36 Pulmonary Developmental Anomalies - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[How the five pulmonary hypertension groups organize the differential]]

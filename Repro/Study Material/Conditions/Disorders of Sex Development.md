@@ -5,7 +5,7 @@ system: Repro
 topic: Disorders of sex development
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Disorders of Sex Development
@@ -297,4 +297,4 @@ flowchart TD
 - [[Repro/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]]
 - [[Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH|Alternative Androgen Pathway and CAH]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] for the steroid pathway
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
+- [[Repro - Physiology|Physiology Topic]]

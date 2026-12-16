@@ -8,8 +8,9 @@ system: Endo
 domains:
   - physiology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # GH IGF-1 Growth and Metabolic Actions
@@ -54,4 +55,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 detailed note]] · [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]] · [[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed note]] · [[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 detailed note]] · [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]] · [[Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection|Lactation Hormonal Control and Milk Ejection]] · [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 detailed note]] · [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]] · [[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed note]] · [[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 detailed note]] · [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]] · [[Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection|Lactation Hormonal Control and Milk Ejection]] · [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

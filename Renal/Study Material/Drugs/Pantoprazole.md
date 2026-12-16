@@ -8,8 +8,9 @@ class: proton pump inhibitor
 tags:
   - renal
   - acute-interstitial-nephritis
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Pantoprazole
@@ -35,4 +36,4 @@ cssclasses:
 - No pantoprazole-specific molecular mechanism or dose–risk relationship is given
 - The slide does not guarantee this patient's outcome
 
-*Further reading:* [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37 Case 3]] (RLS pp. 21–26) · [[Renal/Study Material/Topics/Clinical.md|Clinical]] · [[Renal/Study Material/Topics/Diagnostics.md|Diagnostics]] · [[Renal/Study Material/Drugs/Renal Drug Index.md|Drug Index]]
+*Further reading:* [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 Case 3]] (RLS pp. 21–26) · [[Renal - Clinical|Renal - Clinical]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Drugs/Renal Drug Index.md|Drug Index]]

@@ -9,6 +9,9 @@ domains:
   - Pathology
   - Physiology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How diffuse alveolar damage produces the phases and outcome of ARDS
@@ -35,8 +38,8 @@ P26 taught ~40–50% mortality and often near-normal function by about one year 
 3. What does a P/F ratio below 100 signify in this lecture?
 
 ## Related
-- [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]]
-- [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]]
+- [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]]
+- [[P35 Acute Respiratory Failure - Detailed Notes|P35]]
 - [[How type II pneumocytes repair alveolar injury|Type II pneumocyte repair]]
 - [[Why shunt causes hypoxemia that supplemental oxygen cannot fully correct|Shunt]]
-- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Physiology|Physiology]]
+- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Physiology|Pulmonary - Physiology]]

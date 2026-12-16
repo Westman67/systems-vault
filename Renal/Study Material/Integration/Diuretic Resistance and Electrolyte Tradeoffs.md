@@ -9,6 +9,9 @@ lectures:
   - R7
   - R16
   - R17
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Diuretic Resistance and Electrolyte Tradeoffs
@@ -23,4 +26,4 @@ Loop NKCC2 blockade increases distal Na⁺ delivery, but RAAS activation and ald
 | Loop + MR antagonist | Reduce aldosterone-driven principal-cell uptake | K⁺ sparing can offset some loop K⁺ loss, but hyperkalemia remains possible. |
 | Loop + CA inhibitor | Increase proximal escape of NaHCO₃ to distal targets | Opposing acid–base effects may help selected alkalosis cases, but both may waste K⁺. |
 
-The point is causal prediction, not an unsupervised treatment algorithm. Drug combination decisions require clinical assessment and monitoring beyond these lecture sources. [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Transporter logic]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]]
+The point is causal prediction, not an unsupervised treatment algorithm. Drug combination decisions require clinical assessment and monitoring beyond these lecture sources. [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Transporter logic]] · [[Renal - Pharmacology|Renal - Pharmacology]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]]

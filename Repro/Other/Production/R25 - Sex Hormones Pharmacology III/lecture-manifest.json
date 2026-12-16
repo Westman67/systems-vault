@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R25 Sex Hormones - Pharmacology III RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R25 Sex Hormones - Pharmacology III RLS.pdf",
       "size": 2617089,
       "mtime_ns": 1794278635678871074,
       "sha256": "34d00c6db3e0a7b8c58c2ec1e6503b8537b7feba0cd3dc25eaf0b47c9e5468f7",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R25 Sex Hormones - Pharmacology III Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R25 Sex Hormones - Pharmacology III Tran.pdf",
       "size": 68956,
       "mtime_ns": 1794283545780242035,
       "sha256": "583ea063ad8a4f2366d954e2329921e1d4b38255604aa2ab39727d492c963ecf",
@@ -36,7 +36,7 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Pharmacology.md"
+      "Repro/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant.md",
@@ -49,7 +49,7 @@
       "Repro/Study Material/Drugs/Aromatase Inhibitors.md",
       "Repro/Study Material/Drugs/Androgen Receptor Antagonists.md",
       "Repro/Study Material/Drugs/Abiraterone.md",
-      "Repro/Study Material/Drugs/Mifepristone.md",
+      "Repro/Study Material/Drugs/Repro - Mifepristone.md",
       "Repro/Study Material/Drugs/Misoprostol.md",
       "Repro/Study Material/Drugs/Clomiphene.md"
     ],
@@ -66,8 +66,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R25",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R25/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R25",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R25/_extraction_index.csv",
     "source_sha256": {
       "RLS": "34d00c6db3e0a7b8c58c2ec1e6503b8537b7feba0cd3dc25eaf0b47c9e5468f7"
     },

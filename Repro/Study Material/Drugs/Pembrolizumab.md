@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: anti-PD-1 immune checkpoint antibody
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Pembrolizumab

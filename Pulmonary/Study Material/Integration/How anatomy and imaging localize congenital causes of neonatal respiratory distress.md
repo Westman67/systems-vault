@@ -11,6 +11,8 @@ lectures:
   - P33
   - P36
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How do anatomy and imaging localize congenital causes of neonatal respiratory distress?
@@ -53,8 +55,8 @@ flowchart TD
 P33 localizes obstruction by **airway level and respiratory phase**. P36 localizes parenchymal/chest lesions by **developmental anatomy, hemithorax volume, opacity/lucency, airway communication, and vascular supply**. Together they prevent two dangerous shortcuts: calling every noisy neonate “croup” and calling every hyperlucent hemithorax “pneumothorax.”
 
 ## Related
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33 — Upper Airway Pathology]]
-- [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33 — Upper Airway Pathology]]
+- [[P36 Pulmonary Developmental Anomalies - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
 - [[How inspiratory expiratory and biphasic stridor localize upper-airway obstruction]]
 - [[How CPAM sequestration and congenital lobar emphysema differ]]
-- [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]

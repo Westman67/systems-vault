@@ -10,6 +10,8 @@ domains:
   - Oncology
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Cervical Cancer Staging and Treatment by Extent

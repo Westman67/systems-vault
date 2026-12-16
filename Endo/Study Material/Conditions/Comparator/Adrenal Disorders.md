@@ -5,12 +5,12 @@ system: Endo
 topic: adrenal disorders
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Adrenal Disorders
 
-[[Endo/Endo Hub|Endo Hub]] · [[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 
 > [!info] How to use this note
 > - It puts the conditions the Endo lectures teach side by side, with a matrix, a clue-to-condition flowchart, and exam discriminators
@@ -191,4 +191,4 @@ flowchart TD
 
 ## Related
 
-[[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal Steroidogenesis and CAH Patterns]] · [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]
+[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal Steroidogenesis and CAH Patterns]] · [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]

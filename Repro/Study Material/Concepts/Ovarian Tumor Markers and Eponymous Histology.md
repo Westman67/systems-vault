@@ -11,6 +11,8 @@ domains:
   - Oncology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Ovarian Tumor Markers and Eponymous Histology

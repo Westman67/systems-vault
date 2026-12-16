@@ -9,8 +9,9 @@ domains:
   - embryology
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Embryologic Origins of Endocrine Tissues
@@ -56,4 +57,4 @@ cssclasses:
 
 ## Related
 
-[[EX.1 Development of the Endocrine System - Detailed Notes|EX.1 detailed note]] · [[Endo/Lecture/E1 Endocrine Histology - Detailed Notes|E1 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]] · [[Endo/Lecture/E13 Quiz 1 Review - Detailed Notes|E13 detailed note]]
+[[EX.1 Development of the Endocrine System - Detailed Notes|EX.1 detailed note]] · [[Endo/Lecture/E1 Endocrine Histology - Detailed Notes|E1 detailed note]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed note]] · [[Endo/Lecture/E13 Quiz 1 Review - Detailed Notes|E13 detailed note]]

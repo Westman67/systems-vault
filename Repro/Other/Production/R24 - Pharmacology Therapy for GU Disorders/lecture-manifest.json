@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders RLS.pdf",
       "size": 578970,
       "mtime_ns": 1794259444731163246,
       "sha256": "47cc3cc69476601126d706449dd4d096e62bc9524e7de304d623cef1d424ab33",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders Lecture Slides.pdf",
       "size": 3340868,
       "mtime_ns": 1794426081402990888,
       "sha256": "004f614e6f5c94905cd8f91b57f18bde6214b631d5cad09a83f5cb459f52f435",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders Tran.pdf",
       "size": 55118,
       "mtime_ns": 1794278119290195939,
       "sha256": "4cf656e266ea674e308c09dc4b3661c5b83a823770d34af1186d0a928110e397",
@@ -45,11 +45,11 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Pharmacology.md"
+      "Repro/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [],
     "drugs": [
-      "Repro/Study Material/Drugs/Tamsulosin.md",
+      "Repro/Study Material/Drugs/Repro - Tamsulosin.md",
       "Repro/Study Material/Drugs/Finasteride.md",
       "Repro/Study Material/Drugs/Dutasteride.md",
       "Repro/Study Material/Drugs/Oxybutynin.md",
@@ -62,7 +62,7 @@
       "Repro/Study Material/Drugs/Ceftriaxone.md",
       "Repro/Study Material/Drugs/Ciprofloxacin.md",
       "Repro/Study Material/Drugs/Allopurinol.md",
-      "Repro/Study Material/Drugs/Hydrochlorothiazide.md",
+      "Repro/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
       "Repro/Study Material/Drugs/Duloxetine.md",
       "Repro/Study Material/Drugs/Pseudoephedrine.md"
     ],
@@ -81,8 +81,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R24",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R24/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R24",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R24/_extraction_index.csv",
     "source_sha256": {
       "RLS": "47cc3cc69476601126d706449dd4d096e62bc9524e7de304d623cef1d424ab33"
     },

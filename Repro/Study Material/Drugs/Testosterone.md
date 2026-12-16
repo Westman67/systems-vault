@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: androgen hormone and exogenous androgen
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Testosterone

@@ -14,21 +14,25 @@ cssclasses:
 
 ## Start here (Final Exam — Thu Dec 17, 70%)
 
-- **High-yield final review:** [[Endo/Study Material/Study Guide/Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content|Emphasized Exam Content]] · [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- **Side-by-side comparators:** [[Endo/Study Material/Conditions/Comparator/Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Endo/Study Material/Conditions/Conditions Quick HY Review|Conditions Quick HY Review]]
-- **Completed topic & concept roll-ups:** [[Endo/Study Material/Topics/Completed/Physiology - Completed|Physiology]] · [[Endo/Study Material/Topics/Completed/Pathology - Completed|Pathology]] · [[Endo/Study Material/Topics/Completed/Pharmacology - Completed|Pharmacology]] · [[Endo/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics]] · [[Endo/Study Material/Topics/Completed/Clinical - Completed|Clinical]] · [[Endo/Study Material/Concepts/Completed/Endo Concepts - Completed|Completed Concepts]] · [[Endo/Study Material/Drugs/Completed/Endo Drugs - Completed|Completed Drugs]]
-- **Integration pathways (Week 3):**
+- **High-yield final review:** [[Endo - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content|Emphasized Exam Content]] · [[Endo - Lectures in One Minute|Lectures in One Minute]]
+- **Side-by-side comparators:** [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Drug Comparator|Drug Comparator]] · [[Endo - Hormone Comparator|Hormone Comparator]] · [[Endo - Conditions Quick HY Review|Conditions Quick HY Review]]
+- **Completed topic & concept roll-ups:** [[Endo - Physiology - Completed|Physiology]] · [[Endo - Pathology - Completed|Pathology]] · [[Endo - Pharmacology - Completed|Pharmacology]] · [[Endo - Diagnostics - Completed|Diagnostics]] · [[Endo - Clinical - Completed|Clinical]] · [[Endo/Study Material/Concepts/Completed/Endo Concepts - Completed|Completed Concepts]] · [[Endo/Study Material/Drugs/Completed/Endo Drugs - Completed|Completed Drugs]]
+- **Integration pathways (Weeks 2–4):**
+  - [[Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup|SIADH, Diabetes Insipidus, and Water Balance Workup]]
   - [[Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup|Hypercalcemia and Calcium-Phosphate Workup]]
   - [[Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection|Thyroid Function Tests, Uptake, and Treatment Selection]]
   - [[Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy|Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy]]
-  - *Note:* Week 4 Adrenal & Diabetes synthesis is covered in [[Endo/Study Material/Conditions/Comparator/Adrenal Disorders|Adrenal Disorders]], [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Diabetes Mellitus]], and Sections 14–22 of the Comprehensive Study Guide. For Pituitary/Thyroid/Bone/Adrenal pharmacology, use [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] (only 19 individual drugs sit in `Drugs/`).
+  - [[Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup|Cushing Syndrome and Adrenal Insufficiency Workup]]
+  - [[Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation|DKA, HHS, and Diabetes Therapy Escalation]]
+  - [[Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways|MEN Syndromes and Neuroendocrine Tumor Pathways]]
+  - *Note:* Use [[Endo - Drug Comparator|Drug Comparator]] and [[Endo - Hormone Comparator|Hormone Comparator]] for cross-class drug lookups (19 standalone drug notes live in `Drugs/`).
 
 > [!note]- Reference, earlier quiz maps & archive layers
-> - [[Endo/Lecture/Lecture Index|Lecture Index]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Study Material/Topics/Endo Topics Index|Topics Index]]
-> - [[Endo/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]] · [[Endo/Study Material/Study Guide/Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
+> - [[Endo - Lecture Index|Lecture Index]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Study Material/Topics/Endo Topics Index|Topics Index]]
+> - [[Endo - Quiz 1 Study Map|Quiz 1 Study Map]] · [[Endo - Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo - Running Study Guide|Running Study Guide]]
 > - [[Endo/Study Material/Integration/Completed/Endo Integration - Completed|Completed Integration]]
-> - [[Endo/Study Material/Conditions/Conditions Index|Conditions Index]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
-> - [[Endo/Study Material/Organisms/Organisms Mentioned|Organism Review]]
+> - [[Endo - Conditions Index|Conditions Index]] · [[Endo - Conditions Study Review|Conditions Study Review]]
+> - [[Endo - Organisms Mentioned|Organism Review]]
 > - `Endo/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures
@@ -89,8 +93,8 @@ Source *E0 Syllabus pp. 7–8, Roadmap RLS p. 12*
 
 | Assessment | Date | Weight | Format |
 |---|---|---:|---|
-| **Quiz 1** | Mon Nov 30, 1:00–1:45 pm | 5% | Open book, in person at the small-group tables, 30 questions, covers Nov 20 to 25 — see [[Endo/Study Material/Study Guide/Quiz 1 Study Map\|Quiz 1 Study Map]] |
-| **Quiz 2** | Mon Dec 7, 9:00–9:45 am | 25% | Proctored in person, 30 questions, covers Nov 30 to Dec 4 — see [[Endo/Study Material/Study Guide/Quiz 2 Study Map\|Quiz 2 Study Map]] |
+| **Quiz 1** | Mon Nov 30, 1:00–1:45 pm | 5% | Open book, in person at the small-group tables, 30 questions, covers Nov 20 to 25 — see [[Endo - Quiz 1 Study Map\|Quiz 1 Study Map]] |
+| **Quiz 2** | Mon Dec 7, 9:00–9:45 am | 25% | Proctored in person, 30 questions, covers Nov 30 to Dec 4 — see [[Endo - Quiz 2 Study Map\|Quiz 2 Study Map]] |
 | **Final exam** | Thu Dec 17, 9:00–11:30 am | 70% | Proctored in person, 100 questions, cumulative, **65% required to pass** |
 
 Exam-scope cues from the introduction and roadmap are in [[Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes|E0]]. The Brick practice questions are quizzed and the boxed supplementary material is not, cell signaling and thyroid cancer details are not tested but the basics are, only material presented in the Endocrine module is examined, and a good share of the final focuses on the adrenal, the pancreas, and the topics after Dec 4.
@@ -113,22 +117,16 @@ Small-group sessions fall in weeks 3 and 4 and are listed here because they are 
 
 | Role | Location | Status |
 |---|---|---|
-| **Processed lecture & Brick sources** | `/Users/chriselwell/Desktop/Endo/Lectures/` | Holds processed E0–E36 lecture sources and EX.1–EX.12 Scholar Rx Brick PDFs (read-only external sources) |
-| **NotebookLM bundles** | `/Users/chriselwell/Desktop/Endo/EE/` | `EE` combined copies made for NotebookLM; derivatives, not recorded as manifest sources |
-| **Pictures** | `/Users/chriselwell/Desktop/Endo Pictures/` | Slide exports and curated lecture libraries for E1–E35 plus RXBricks crops |
-| **Picture Quiz material** | `/Users/chriselwell/Desktop/Picture Quiz/Endocrine/` | Manual captures supplied for 29 lectures; 17 guide-only/case/Brick units pending or N/A |
+| **Processed lecture & Brick sources** | External Endo archive (`Lectures/`, read-only) | Holds processed E0–E36 lecture sources and EX.1–EX.12 Scholar Rx Brick PDFs (paths tracked in `Endo/Other/Production/`) |
+| **NotebookLM bundles** | External Endo archive (`EE/`, read-only) | `EE` combined copies made for NotebookLM; derivatives, not recorded as manifest sources |
+| **Pictures** | External Endo Pictures archive (`Endo Pictures/`, read-only) | Slide exports and curated lecture libraries for E1–E35 plus RXBricks crops |
+| **Picture Quiz material** | External Picture Quiz archive (`Endocrine/`, read-only) | Manual captures supplied for 29 lectures; 17 guide-only/case/Brick units pending or N/A |
 
-Course sources stay outside the vault and read-only. Picture Quiz captures are manual, so each lecture manifest starts at `awaiting_user_images`. Slide study-visual exports go to `/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/<lecture-id>`.
+Course sources stay outside the vault and read-only (exact local paths live in `Endo/Other/Production/*/lecture-manifest.json`). Picture Quiz captures are manual, so each lecture manifest starts at `awaiting_user_images`. Slide study-visual exports live in the external `Endo Pictures/Lecture Slides/<lecture-id>` archive.
 
 ## Week 4 integration coverage note
 
-The Week 3 candidates (Hypercalcemia workup, TFT/Uptake/Treatment, and Energy Homeostasis/Anti-Obesity) are built as standalone notes in `Endo/Study Material/Integration/`. The Week 4 integration topics below are covered across the Condition Comparators and Comprehensive Study Guide rather than standalone Integration notes:
-
-- Cushing syndrome, ACTH-dependent vs ACTH-independent, and testing sequence → [[Endo/Study Material/Conditions/Comparator/Adrenal Disorders|Adrenal Disorders]]
-- Adrenal insufficiency, primary vs secondary → [[Endo/Study Material/Conditions/Comparator/Adrenal Disorders|Adrenal Disorders]]
-- DKA vs hyperosmolar hyperglycemic state → [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Diabetes Mellitus]]
-- SIADH vs diabetes insipidus and water-balance workup → [[Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders|Pituitary and Water Balance Disorders]] & [[Renal/Renal Hub|Renal]]
-- MEN syndromes across parathyroid, pituitary, pancreas, and adrenal → [[Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors]]
+All 7 Week 2–4 integration candidates now have standalone pathways in `Endo/Study Material/Integration/` (and are rolled into [[Endo/Study Material/Integration/Completed/Endo Integration - Completed|Completed Integration]]), paired with the organ-grouped [[Endo/Study Material/Conditions/Comparator/Endo - Condition Comparators|Condition Comparators]].
 
 ## Cross-system integration priorities
 

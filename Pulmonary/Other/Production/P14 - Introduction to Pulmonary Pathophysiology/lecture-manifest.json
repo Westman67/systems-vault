@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "lecture-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P14 Intro To Pulmonary Pathology Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P14 Intro To Pulmonary Pathology Lecture Slides.pdf",
       "size": 4833070,
       "mtime_ns": 1788118607206945491,
       "sha256": "2b2d51e9a0d967bff93863c87b6bea0bdaa52fceba67007a39f31137b6a8a235",
@@ -16,7 +16,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P14 Intro To Pulmonary Pathology RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P14 Intro To Pulmonary Pathology RLS.pdf",
       "size": 1490428,
       "mtime_ns": 1787767175051124267,
       "sha256": "236135ae3ca2c23acbfcbc07dab3d1809fed812aca77801dff7d693265dcf562",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P14 Intro To Pulmonary Pathology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P14 Intro To Pulmonary Pathology Tran.pdf",
       "size": 36379,
       "mtime_ns": 1788118766139057436,
       "sha256": "6d32a206ee0d9c8134756d60d1abf52378e7eb78ca665a49123999be914c0b55",
@@ -36,19 +36,19 @@
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How radiographic patterns localize pulmonary pathology.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P14 - Introduction to Pulmonary Pathophysiology/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P14 - Introduction to Pulmonary Pathophysiology/P14 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P14 Introduction to Pulmonary Pathophysiology - Detailed Notes.md",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
   },
   "cache_reuse": {

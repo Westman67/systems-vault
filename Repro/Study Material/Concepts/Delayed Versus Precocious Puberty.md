@@ -11,6 +11,8 @@ domains:
   - Pediatrics
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Delayed Versus Precocious Puberty

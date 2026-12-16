@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E27 - Corticosteroids Medical Treatment of Hypercortisolism/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E27 — Corticosteroids Medical Treatment of Hypercortisolism

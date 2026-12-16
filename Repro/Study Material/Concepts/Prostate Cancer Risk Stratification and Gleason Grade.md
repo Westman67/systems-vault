@@ -10,6 +10,8 @@ domains:
   - Clinical
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Prostate Cancer Risk Stratification and Gleason Grade

@@ -16,6 +16,8 @@ tags:
   - autonomic-nervous-system
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Autonomic Control of Heart Rate
 

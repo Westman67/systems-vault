@@ -16,6 +16,8 @@ modules:
   - Microcirculation
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Endothelium-Derived Relaxing Factors
 

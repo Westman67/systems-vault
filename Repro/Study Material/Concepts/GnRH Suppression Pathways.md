@@ -3,6 +3,8 @@ title: GnRH Suppression Pathways
 type: concept
 system: Repro
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # GnRH Suppression Pathways

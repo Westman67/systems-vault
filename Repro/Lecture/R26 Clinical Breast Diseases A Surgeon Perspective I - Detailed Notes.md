@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R26 - Clinical Breast Diseases A Surgeon Perspective I/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R26 — Clinical Breast Diseases A Surgeon Perspective I
@@ -451,9 +451,9 @@ cssclasses:
 - [[Repro/Study Material/Conditions/Cancer|Cancer Condition Comparator]]
 - [[Repro/Study Material/Conditions/Skin and Breast Development|Skin and Breast Development Condition Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R18 Pathology of Breast Diseases - Detailed Notes|R18 Pathology of Breast Diseases]]
 - [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 Sex Hormones Pharmacology III]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

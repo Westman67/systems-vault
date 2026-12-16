@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R22 - Clinical GU I/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R22 — Clinical GU I
@@ -520,8 +520,8 @@ cssclasses:
 - [[Repro/Study Material/Conditions/Cancer|Cancer Condition Comparator]]
 - [[Repro/Study Material/Conditions/Scrotal and Testicular Conditions|Scrotal and Testicular Conditions Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

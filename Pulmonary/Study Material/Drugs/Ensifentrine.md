@@ -7,6 +7,9 @@ class: [Dual PDE3/PDE4 inhibitor]
 tags: [pulmonary, pharmacology, copd]
 lecture_ids: [P34]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Ensifentrine
@@ -38,6 +41,6 @@ Ensifentrine appears on the **dyspnea** branch; roflumilast appears on the **rec
 - Do not add a medication before correcting device/technique and investigating other causes of breathlessness.
 
 ## Related links
-- [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
-- [[Roflumilast]] · [[Tiotropium]] · [[Formoterol]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
+- [[Roflumilast]] · [[Tiotropium]] · [[Formoterol]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 

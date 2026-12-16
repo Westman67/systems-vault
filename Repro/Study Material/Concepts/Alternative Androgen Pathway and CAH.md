@@ -10,6 +10,8 @@ domains:
   - Endocrinology
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Alternative Androgen Pathway and CAH

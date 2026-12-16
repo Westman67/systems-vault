@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Microbiology, Pathology, Diagnostics, Clinical]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How morphology geography and host status distinguish pulmonary mycoses
 > [!question] Central question
@@ -15,4 +18,4 @@ exam_priority: high
 3. **Host:** endemic fungi may infect immunocompetent people; invasive mold/encapsulated yeast disease rises with neutropenia, transplant, steroids, HIV, or DKA.
 
 ## Related
-- [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes|P30]]
+- [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30]]

@@ -12,6 +12,9 @@ lecture_ids:
   - P22-23
   - P34
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Mepolizumab
@@ -44,10 +47,10 @@ Unlike omalizumab it targets IL-5 rather than IgE. Unlike benralizumab it binds 
 - It can facilitate oral corticosteroid weaning.
 
 ## Related links
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
+- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 identifies mepolizumab/Nucala as anti-IL-5 therapy for severe eosinophilic asthma and also displays it as a selected 2026 COPD biologic option after triple therapy.
-- **Lecture:** [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
+- **Lecture:** [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
 <!-- lecture:P34:end -->

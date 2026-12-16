@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E13 - Quiz 1 Review/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E13 — Quiz 1 Review
@@ -464,13 +464,13 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Study Guide/Quiz 1 Study Map|Quiz 1 Study Map]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Quiz 1 Study Map|Endo - Quiz 1 Study Map]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo - Pharmacology|Pharmacology Topic]]
 - [[Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues|Embryologic Origins of Endocrine Tissues]]
 - [[Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin Actions and Water Balance Regulation]]
 - [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]]
@@ -480,8 +480,8 @@ cssclasses:
 - [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
 - [[Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment|Acromegaly Diagnosis and Treatment]]
 - [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, Secondary, and Tertiary Endocrine Disorders]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes|E0 Introduction to the Endocrinology Module]]
 - [[Endo/Lecture/E1 Endocrine Histology - Detailed Notes|E1 Endocrine Histology]]
 - [[Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes|E2 Introduction to Endocrine Physiology]]
@@ -489,5 +489,5 @@ cssclasses:
 - [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 Physiology of the Hypothalamus and Pituitary]]
 - [[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 Posterior Pituitary Hormones]]
 - [[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 Physiology of Growth Hormone and Prolactin]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

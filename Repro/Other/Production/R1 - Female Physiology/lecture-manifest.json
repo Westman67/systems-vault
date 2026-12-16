@@ -13,7 +13,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R1 Female Physiology RLS.pdf",
       "size": 2066720,
       "mtime_ns": 1793202477959921948,
       "sha256": "6e973689e23f488824061141b2550e4f207442ce438a3666ffaa46697c0182c3",
@@ -21,7 +21,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R1 Female Physiology Tran.pdf",
       "size": 146455,
       "mtime_ns": 1793213212000912908,
       "sha256": "1721ff90650b59b7fce5aef2fe6e33b2688cf1ccfa730ef8709864b4eb81d42b",
@@ -29,7 +29,7 @@
     },
     {
       "kind": "lecture_video",
-      "path": "/Users/chriselwell/Desktop/Repro/Videos/R1 Female Physiology Lecture.mp4",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Videos/R1 Female Physiology Lecture.mp4",
       "size": 42632316,
       "mtime_ns": 1793203354148743705,
       "sha256": "9f94b08051a8b17f36323fdb4e4f90576dfdcb065752c32790b689a9b651f281",
@@ -42,8 +42,8 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Pharmacology.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
@@ -52,7 +52,7 @@
     "drugs": [
       "Repro/Study Material/Drugs/Norgestrel.md",
       "Repro/Study Material/Drugs/Levonorgestrel.md",
-      "Repro/Study Material/Drugs/Mifepristone.md",
+      "Repro/Study Material/Drugs/Repro - Mifepristone.md",
       "Repro/Study Material/Drugs/Misoprostol.md"
     ],
     "integration": [],
@@ -80,8 +80,8 @@
   "study_visuals_schema_version": 1,
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R1",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R1/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R1",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R1/_extraction_index.csv",
     "source_sha256": {
       "R1 Female Physiology RLS.pdf": "6e973689e23f488824061141b2550e4f207442ce438a3666ffaa46697c0182c3"
     },
@@ -108,7 +108,7 @@
     ]
   },
   "third_party_photos": {
-    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R1",
+    "lecture_folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/Lecture Specific/R1",
     "media_copy_root": "Repro/Other/Media/3rd Party/R1",
     "embedded": [
       "Antiprogestins table - Diagram.png",
@@ -138,7 +138,7 @@
     "returned_at": null,
     "additional_sources": [
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
         "files": [
           "Antiprogestins table - Diagram.png",
           "Estrogen table - Diagram.png"

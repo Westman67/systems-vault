@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E29 - Medical Treatment of Diabetes/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E29 — Medical Treatment of Diabetes
@@ -768,22 +768,22 @@ flowchart LR
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
-- [[Endo/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Pharmacology|Pharmacology Topic]]
+- [[Endo - Clinical|Clinical Topic]]
 - [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
 - [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
-- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Drug Comparator|Endo - Drug Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Endo/Study Material/Drugs/Endo Drug Index|Endo Drug Index]]
 - [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Diabetes Mellitus Condition Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
-- [[Endo/Study Material/Conditions/Conditions Index|Conditions Index]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
+- [[Endo - Conditions Index|Endo - Conditions Index]]
 - [[Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 Diabetes Mellitus]]
 - [[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 Mini-Case Study Review]]
 - [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 Energy Homeostasis]]
 - [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 Obesity Medicine]]
 - [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 Medical Treatment of Pituitary Disorders]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

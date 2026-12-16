@@ -13,6 +13,8 @@ tags:
   - hypertension
   - shock
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Cardiovascular Management Decision Flowchart
 

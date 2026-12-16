@@ -14,6 +14,8 @@ modules:
   - Cardiovascular Pharmacology
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Heart Failure — From Hemodynamics to Drug Targets
 

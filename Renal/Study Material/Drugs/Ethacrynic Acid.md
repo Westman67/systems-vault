@@ -7,8 +7,9 @@ class: loop diuretic
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Ethacrynic Acid
@@ -31,4 +32,4 @@ cssclasses:
 - Sulfonamide-associated AIN is less likely with it
 - Keep this as course context, not an unqualified cross-reactivity or prescribing rule
 
-*Further reading:* [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 20–22 · transcript pp. 8–9) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 20–22 · transcript pp. 8–9) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]

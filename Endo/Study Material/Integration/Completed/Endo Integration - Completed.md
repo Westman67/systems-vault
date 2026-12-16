@@ -6,7 +6,7 @@ layer: Integration
 status: complete
 source: Endo/Study Material/Integration/
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Endo Integration
@@ -24,13 +24,17 @@ config:
     padding: 6
 ---
 flowchart LR
-    C["<b>1. Calcium and phosphate</b><br/>confirm → PTH → urine Ca → action"] --> T["<b>2. Thyroid</b><br/>TSH/fT4 → uptake → mechanism-matched drug"]
-    T --> E["<b>3. Energy balance</b><br/>fuel switching → appetite → anti-obesity therapy"]
+    C["<b>1. Calcium & PO₄</b><br/>PTH → urine Ca"] --> T["<b>2. Thyroid</b><br/>TSH/fT4 → RAIU"]
+    T --> E["<b>3. Energy Balance</b><br/>fuel → incretins"]
+    E --> W["<b>4. Water Balance</b><br/>DI vs SIADH"]
+    W --> A["<b>5. Adrenal HPA</b><br/>ACTH → CAH/crisis"]
+    A --> D["<b>6. DKA / HHS & DM</b><br/>NS→K→insulin · SGLT2/GLP-1"]
+    D --> M["<b>7. MEN & NETs</b><br/>RET/pheo α→β · PNETs"]
     classDef a fill:#eaf2ff,stroke:#6366f1,stroke-width:2px,color:#111827
-    class C,T,E a
+    class C,T,E,W,A,D,M a
 ```
 
-*Schematic · the three reasoning chains*
+*Schematic · the seven reasoning chains*
 
 ## 1. Calcium, PTH, and phosphate workup
 
@@ -304,3 +308,54 @@ flowchart TD
 - Rank orlistat, naltrexone/bupropion, phentermine/topiramate, semaglutide, tirzepatide, and bariatric surgery by approximate weight-loss efficacy, and name one unique safety limit for each
 
 *Further reading:* [[Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy|Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] · [[Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation|Weight Regain and Neurohormonal Adaptation]] · [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20]] · [[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21]] · [[Endo/Lecture/E22 Body Weight Control - Detailed Notes|E22]] · [[Endo/Lecture/EX RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12]] (review questions 1–14 on ghrelin, leptin, adiponectin, VMH and LH nuclei, GLP-1 and GIP, sprint, fasting, and exercise fuel switching, and GLUT4) · [[Endo/Lecture/E36 Quiz 2 - Detailed Notes#Question routes by topic|E36 Quiz 2 review]] (Q11, Q16, Q19, and Q26–Q29 connect fed and fasting switches, local versus exported glucose, and leptin-linked appetite and energy expenditure)
+
+## 4. SIADH, diabetes insipidus, and water balance workup
+
+*Split dysnatremias and polyuria through one collecting-duct receptor switch (V2 → AQP2), then pair desmopressin/copeptin testing with slow chronic correction rules*
+
+### SIADH, Diabetes Insipidus, and Water Balance Workup
+
+> [!abstract]
+> - AVP (made in SON/PVN, co-released with **copeptin**) responds to a **1–2% osmolality rise** before thirst (~288–294 mOsm/kg), inserting apical **AQP2** via V<sub>2</sub>/cAMP/PKA.
+> - **Central DI** (↓ AVP, U<sub>osm</sub> ~doubles post-dDAVP, stimulated copeptin <4.9 pmol/L) separates from **nephrogenic DI** (↑↑ copeptin >21.4 pmol/L, minimal dDAVP response; lithium, hypercalcemia, hypokalemia) and **primary polydipsia**.
+> - **SIADH** causes euvolemic hypotonic hyponatremia with concentrated urine and ↑ U<sub>Na</sub> (SCLC, CNS/lung, SSRIs/carbamazepine/cyclophosphamide/NSAIDs); avoid early long-acting dDAVP in the **post-op triphasic response** (DI → SIADH → permanent DI).
+
+*Further reading:* [[Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup|SIADH, Diabetes Insipidus, and Water Balance Workup]] · [[Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders|Pituitary and Water Balance Disorders]] · [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]] · [[Endo/Study Material/Concepts/Postoperative Triphasic AVP Response|Postoperative Triphasic AVP Response]] · [[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7]] · [[Endo/Lecture/E11 Pituitary Diseases - Detailed Notes|E11]] · [[Endo/Lecture/EX RXBricks/EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5]] · [[Renal/Renal Hub|Renal Hub]] · [[Pulmonary/Pulmonary Hub|Pulmonary Hub]]
+
+## 5. Cushing syndrome and adrenal insufficiency workup
+
+*Confirm cortisol excess or deficiency first, use plasma ACTH to separate pituitary/ectopic from adrenal disease, and pair aldosterone/K⁺ with CAH precursor blocks*
+
+### Cushing Syndrome and Adrenal Insufficiency Workup
+
+> [!abstract]
+> - Confirm Cushing with ≥2 abnormal screens (1 mg overnight DST >1.8 µg/dL, 24h UFC, late-night salivary cortisol) after excluding exogenous steroids, then branch on **ACTH** (<5 pg/mL = adrenal; >20 pg/mL = pituitary Cushing disease vs. ectopic ACTH on high-dose DST/IPSS).
+> - **Primary AI (Addison)** loses cortisol + aldosterone (↓ Na⁺, ↑ K⁺, ↑↑ ACTH/MSH hyperpigmentation → hydrocortisone + fludrocortisone); **central AI** preserves aldosterone (glucocorticoid only). Treat acute crisis immediately with **IV NS + D5 + high-dose IV hydrocortisone**.
+> - CAH blocks split cleanly: **21-OH** (↑ 17-OHP, salt-wasting + virilization), **11β-OH** (↑ DOC → HTN, ↓ K⁺ + virilization), **17α-OH** (↑ DOC → HTN, ↓ K⁺ + ↓ sex steroids).
+
+*Further reading:* [[Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup|Cushing Syndrome and Adrenal Insufficiency Workup]] · [[Endo/Study Material/Conditions/Comparator/Adrenal Disorders|Adrenal Disorders]] · [[Endo/Study Material/Drugs/Endo - Drug Comparator|Endo - Drug Comparator]] · [[Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes|E24]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25]] · [[Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes|E27]] · [[Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes|E30]] · [[Endo/Lecture/EX RXBricks/EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes|EX.8]]
+
+## 6. DKA, HHS, and diabetes therapy escalation
+
+*Separate insulin-absent ketoacidosis (DKA) from insulin-sufficient hyperosmolarity (HHS), sequence resuscitation safely, and choose T2DM drugs by cardiorenal goals*
+
+### DKA, HHS, and Diabetes Therapy Escalation
+
+> [!abstract]
+> - **DKA** (↑ AG metabolic acidosis, ↑ ketones/β-hydroxybutyrate; or euglycemic DKA on SGLT2i) vs. **HHS** (extreme glucose/osmolality without significant ketosis); treat in strict order: **IV normal saline first → verify/replace K⁺ → IV regular insulin infusion (no pediatric bolus) → dextrose when glucose falls**.
+> - Escalate T2DM therapy around organ protection: **metformin** (1st-line E29, hold if eGFR <30), **SGLT2i** (HF + CKD; watch Fournier's gangrene & euglycemic DKA), **GLP-1/GIP agonists** (ASCVD + weight + CKD; thyroid C-cell/MTC boxed warning), **DPP-4i** (weight neutral), **SUs** (prolonged hypoglycemia → octreotide; masked by propranolol), **TZDs** (worsen CHF, fractures).
+
+*Further reading:* [[Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation|DKA, HHS, and Diabetes Therapy Escalation]] · [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Diabetes Mellitus]] · [[Endo/Study Material/Drugs/Endo - Drug Comparator|Endo - Drug Comparator]] · [[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28]] · [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29]] · [[Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31]] · [[Endo/Lecture/E32 Interactive Case-Based Diabetes Review - Detailed Notes|E32]] · [[Endo/Lecture/E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35]] · [[Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11]]
+
+## 7. MEN syndromes and neuroendocrine tumor pathways
+
+*Link germline tumor-suppressor vs. RET gain-of-function genetics to mandatory pre-op pheochromocytoma screening and functional PNET/carcinoid markers*
+
+### MEN Syndromes and Neuroendocrine Tumor Pathways
+
+> [!abstract]
+> - **MEN 1** (*MEN1*/menin, 11q13: parathyroid, pituitary, pancreatic NETs) & **MEN 4** (*CDKN1B*/p27) vs. **HPT-JT** (*CDC73*/parafibromin: 10–15% parathyroid carcinoma, jaw lesions) vs. **MEN 2A/2B** (*RET* 10q11.2 gain-of-function RTK: MTC + pheochromocytoma ± parathyroid in 2A vs. mucosal neuromas + marfanoid + normal Ca²⁺ in 2B).
+> - **MTC rule:** Offer germline *RET* testing to all MTC patients, follow **calcitonin/CEA** (I-131 & Tg useless), **exclude pheochromocytoma before thyroid surgery**, and treat pheochromocytoma with **α-blockade (phenoxybenzamine) BEFORE β-blockade**.
+> - Functional NET clues: **insulinoma** (↑ insulin + ↑ C-peptide), **exogenous insulin** (↑ insulin + ↓ C-peptide), **glucagonoma** (necrolytic migratory erythema), **VIPoma** (WDHA), **carcinoid** (flushing, diarrhea, wheezing, tricuspid murmur, ↑ 5-HIAA).
+
+*Further reading:* [[Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways|MEN Syndromes and Neuroendocrine Tumor Pathways]] · [[Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors]] · [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17]] · [[Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes|E18]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25]] · [[Endo/Lecture/EX RXBricks/EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9]] · [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]]

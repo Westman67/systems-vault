@@ -4,6 +4,8 @@ type: system-hub
 system: Cardiovascular
 scope: C1-C39
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Cardiovascular
@@ -20,11 +22,11 @@ status: active
 - [[Cardiovascular Drug Index|Cardiovascular Drug Index]]
 - [[Cardiovascular Integration Index|Cardiovascular Integration Index]]
 - [[Cardiovascular - Organisms Mentioned|Cardiovascular Organism Review]]
-- [[Cardiovascular/Lecture/Lecture Index|C1–C39 Lecture Index]]
+- [[Cardiovascular - Lecture Index|C1–C39 Lecture Index]]
 
 ## Cardiorespiratory bridge
 
-- [[Cardiorespiratory Formative Hub|Cardiorespiratory Formative Hub]] — focused cardiac–pulmonary overlap and retrieval drill.
+- [[Pulmonary/Pulmonary Hub|Pulmonary Hub]] — cross-system cardiac–pulmonary overlap (pulmonary vascular resistance, pulmonary edema, pulmonary hypertension, PE/RV strain, and respiratory acid–base compensation).
 
 ## Scope
 

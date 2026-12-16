@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: 17-hydroxylase inhibitor
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Abiraterone

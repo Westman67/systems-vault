@@ -10,8 +10,9 @@ domains:
   - diagnostics
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Acromegaly Diagnosis and Treatment
@@ -45,4 +46,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E11 Pituitary Diseases - Detailed Notes|E11 detailed note]] · [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]] · [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+[[Endo/Lecture/E11 Pituitary Diseases - Detailed Notes|E11 detailed note]] · [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]] · [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Diagnostics|Diagnostics Topic]]

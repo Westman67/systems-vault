@@ -11,6 +11,8 @@ domains:
   - Physiology
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis

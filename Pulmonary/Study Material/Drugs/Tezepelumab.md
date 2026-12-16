@@ -7,6 +7,9 @@ class: [Anti-TSLP monoclonal antibody]
 tags: [pulmonary, pharmacology, asthma]
 lecture_ids: [P34]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Tezepelumab
@@ -38,6 +41,6 @@ Its upstream TSLP target separates it from anti-IgE, anti-IL-5/IL-5R, and IL-4/I
 - Retrieval anchor: **tezepelumab → TSLP**.
 
 ## Related links
-- [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
-- [[Omalizumab]] · [[Dupilumab]] · [[Mepolizumab]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
+- [[Omalizumab]] · [[Dupilumab]] · [[Mepolizumab]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 

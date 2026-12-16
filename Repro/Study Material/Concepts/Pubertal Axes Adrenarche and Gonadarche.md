@@ -10,6 +10,8 @@ domains:
   - Endocrinology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Pubertal Axes Adrenarche and Gonadarche

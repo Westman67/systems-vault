@@ -52,7 +52,7 @@
       "sha256": "1f4abaed93989c15de108934e0e2b48a745bce73a757568ef7a019a5b2f3226e"
     },
     {
-      "path": "Endo/Study Material/Drugs/Mifepristone.md",
+      "path": "Endo/Study Material/Drugs/Endo - Mifepristone.md",
       "sha256": "e868c054eeef69331910f0ec60304f2c584a13ca242daed6dc4c27c7a9569d0a"
     },
     {
@@ -611,7 +611,7 @@
     },
     {
       "id": "Drugs-mifepristone-01",
-      "source_note": "Endo/Study Material/Drugs/Mifepristone.md",
+      "source_note": "Endo/Study Material/Drugs/Endo - Mifepristone.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Lowering or blocking cortisol",
       "status": "mapped"

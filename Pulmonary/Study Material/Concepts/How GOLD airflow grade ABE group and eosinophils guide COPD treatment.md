@@ -7,6 +7,9 @@ type: concept
 system: Pulmonary
 domains: [Diagnostics, Clinical, Pharmacology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How GOLD airflow grade, ABE group, and eosinophils guide COPD treatment
@@ -37,7 +40,7 @@ The RLS contains a version mismatch: one ABE figure uses ≥2 moderate or ≥1 h
 3. Which two findings in P34 most strongly favor adding ICS?
 
 ## Connections
-- [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34 cases]]
+- [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34 cases]]
 - [[How asthma and COPD drug strategies differ]]
 - [[Roflumilast]] · [[Azithromycin]] · [[Dupilumab]] · [[Mepolizumab]]
-- [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]

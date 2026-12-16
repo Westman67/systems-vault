@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "atlas",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) Atlas.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R21 Renal Pathology - Vascular Diseases (Pathology) Atlas.pdf",
       "size": 5300259,
       "mtime_ns": 1792012790119712938,
       "sha256": "8152b5cbf7ea5cbba74a77eabc3da4023c97e15a9d3e18efbb11e99a73f188f4",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) Lecture Slides.pdf",
       "size": 20332735,
       "mtime_ns": 1792015091937685966,
       "sha256": "45652d0d24a4e861b54dabcbc1dcd848c634644b8e3dc3444b42abee68517bb9",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) RLS.pdf",
       "size": 4282281,
       "mtime_ns": 1792012789233485318,
       "sha256": "d140f8b7a8b384948f93260f557a97d4507a47cdc31ccabb0b21ee9b2903b336",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) Tran.pdf",
       "size": 46722,
       "mtime_ns": 1792158949736998010,
       "sha256": "c9a2a1f12e698685c7af5630bdbe8a3e3d068c96f45214b591b58747e4511c94",
@@ -43,13 +43,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R21 Vascular Diseases (Pathology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Pathology.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [],
     "drugs": [],
@@ -68,8 +68,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R21 - Vascular Diseases (Pathology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R21 - Vascular Diseases (Pathology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R21 - Vascular Diseases (Pathology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R21 - Vascular Diseases (Pathology)/_pictures-by-lecture.json",
     "candidates_inspected": 88,
     "selected": 7,
     "exact_duplicates_skipped": 0,

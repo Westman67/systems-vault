@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Histology, Pathology, Physiology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How type II pneumocytes repair alveolar injury
@@ -36,6 +39,6 @@ When the basement membrane remains intact and injury is limited, regeneration ca
 3. What shifts repair from regeneration toward fibrosis?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes.md|P17 lecture note]]
+- [[P17 Introduction to Respiratory Pathophysiology - Detailed Notes|P17 lecture note]]
 - [[What forms the blood-air barrier|What forms the blood-air barrier]]
-- [[Pulmonary/Study Material/Topics/Pathology#P17 Introduction to Respiratory Pathophysiology|Pathology P17]]
+- [[Pulmonary - Pathology#P17 Introduction to Respiratory Pathophysiology|Pathology P17]]

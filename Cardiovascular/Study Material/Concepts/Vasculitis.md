@@ -26,6 +26,8 @@ modules:
   - Cardiovascular Pathology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Vasculitis
 
@@ -153,7 +155,7 @@ imaging findings summarized.*
 
 | Giant cell aortitis | Takayasu angiography | Takayasu gross cross-section |
 |---|---|---|
-| ![[Cardiovascular/Media/c14-gca-aortitis-angiogram-crop.jpg|420]] | ![[Cardiovascular/Media/c14-takayasu-angiogram-crop.jpg|420]] | ![[Cardiovascular/Media/c14-takayasu-gross-crosssection-crop.jpg|420]] |
+| ![[Cardiovascular/Other/Media/c14-gca-aortitis-angiogram-crop.jpg|420]] | ![[Cardiovascular/Other/Media/c14-takayasu-angiogram-crop.jpg|420]] | ![[Cardiovascular/Other/Media/c14-takayasu-gross-crosssection-crop.jpg|420]] |
 
 ![[c14-gca-aortitis-giant-cells-crop.jpg|700]]
 *Supplemental giant-cell histology crop.*
@@ -162,7 +164,7 @@ imaging findings summarized.*
 
 | PAN angiography | Buerger angiography | Kawasaki coronary complication |
 |---|---|---|
-| ![[Cardiovascular/Media/bootcamp-pan-angiogram-crop.jpg|400]] | ![[Cardiovascular/Media/bootcamp-buerger-angiogram-crop.jpg|400]] | ![[Cardiovascular/Media/kawasaki-coronary-aneurysm-illustration-crop.jpg|400]] |
+| ![[Cardiovascular/Other/Media/bootcamp-pan-angiogram-crop.jpg|400]] | ![[Cardiovascular/Other/Media/bootcamp-buerger-angiogram-crop.jpg|400]] | ![[Cardiovascular/Other/Media/kawasaki-coronary-aneurysm-illustration-crop.jpg|400]] |
 
 ### ANCA-associated small-vessel vasculitis
 
@@ -171,11 +173,11 @@ imaging findings summarized.*
 
 | GPA c-ANCA | MPA p-ANCA | GPA/MPA chest radiograph examples |
 |---|---|---|
-| ![[Cardiovascular/Media/bootcamp-gpa-c-anca-if-crop.jpg|350]] | ![[Cardiovascular/Media/bootcamp-mpa-p-anca-if-crop.jpg|350]] | ![[Cardiovascular/Media/bootcamp-gpa-cxr-crop.jpg|330]] ![[Cardiovascular/Media/bootcamp-mpa-cxr-crop.jpg|330]] |
+| ![[Cardiovascular/Other/Media/bootcamp-gpa-c-anca-if-crop.jpg|350]] | ![[Cardiovascular/Other/Media/bootcamp-mpa-p-anca-if-crop.jpg|350]] | ![[Cardiovascular/Other/Media/bootcamp-gpa-cxr-crop.jpg|330]] ![[Cardiovascular/Other/Media/bootcamp-mpa-cxr-crop.jpg|330]] |
 
 | EGPA histology crop | Higher-resolution eosinophilic vasculitis histology |
 |---|---|
-| ![[Cardiovascular/Media/bootcamp-egpa-histology-crop.jpg|500]] | ![[Cardiovascular/Media/egpa-histology-eosinophilic-vasculitis-CC-BY-SA-Bonert.jpg|700]] |
+| ![[Cardiovascular/Other/Media/bootcamp-egpa-histology-crop.jpg|500]] | ![[Cardiovascular/Other/Media/egpa-histology-eosinophilic-vasculitis-CC-BY-SA-Bonert.jpg|700]] |
 
 ![[egpa-three-phase-clinical-features-table.webp|1000]]
 *Supplemental EGPA phase table; use the course-controlled C14/C33 text above as first-line.*
@@ -191,11 +193,11 @@ imaging findings summarized.*
 
 | GPA histology 1 | GPA histology 2 |
 |---|---|
-| ![[Cardiovascular/Media/c14-gpa-histology-1-crop.jpg|520]] | ![[Cardiovascular/Media/c14-gpa-histology-2-crop.jpg|520]] |
+| ![[Cardiovascular/Other/Media/c14-gpa-histology-1-crop.jpg|520]] | ![[Cardiovascular/Other/Media/c14-gpa-histology-2-crop.jpg|520]] |
 
 | MPA histology 1 | MPA histology 2 | Cutaneous gross example |
 |---|---|---|
-| ![[Cardiovascular/Media/c14-mpa-histology-1-crop.jpg|420]] | ![[Cardiovascular/Media/c14-mpa-histology-2-crop.jpg|420]] | ![[Cardiovascular/Media/c14-mpa-cutaneous-gross-crop.jpg|420]] |
+| ![[Cardiovascular/Other/Media/c14-mpa-histology-1-crop.jpg|420]] | ![[Cardiovascular/Other/Media/c14-mpa-histology-2-crop.jpg|420]] | ![[Cardiovascular/Other/Media/c14-mpa-cutaneous-gross-crop.jpg|420]] |
 
 ## Appears in
 

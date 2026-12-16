@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R23 Clinical GU II RLS.pdf",
       "size": 4229187,
       "mtime_ns": 1794259397204634124,
       "sha256": "606f0b0bf448aa12191946fc32e325f578e99de4abf5e23c24af482fa582f979",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R23 Clinical GU II.pdf",
       "size": 9729561,
       "mtime_ns": 1794426081380765282,
       "sha256": "c879099b8b7f9d9fbd7080a42e704da653ef3da5b005b0fd122cb0d97ecc3ba5",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R23 Clinical GU II Tran.pdf",
       "size": 84670,
       "mtime_ns": 1794268896433155282,
       "sha256": "aa216850bce2557cf043fac516b5ba71573756bbadad285fa171c9dc29fd119a",
@@ -45,7 +45,7 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Urinary Tract Infection Types and Management.md",
@@ -70,8 +70,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R23",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R23/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R23",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R23/_extraction_index.csv",
     "source_sha256": {
       "RLS": "606f0b0bf448aa12191946fc32e325f578e99de4abf5e23c24af482fa582f979"
     },

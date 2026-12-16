@@ -7,6 +7,9 @@ class: [Anti-IL-5 monoclonal antibody]
 tags: [pulmonary, pharmacology, asthma]
 lecture_ids: [P34]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Depemokimab
@@ -38,6 +41,6 @@ It belongs with mepolizumab/reslizumab at the IL-5 ligand; benralizumab targets 
 - Learn the target–phenotype pair rather than treating all asthma biologics as interchangeable.
 
 ## Related links
-- [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
-- [[Mepolizumab]] · [[Reslizumab]] · [[Benralizumab]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
+- [[Mepolizumab]] · [[Reslizumab]] · [[Benralizumab]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 

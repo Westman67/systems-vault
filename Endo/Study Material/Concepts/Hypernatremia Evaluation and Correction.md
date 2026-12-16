@@ -9,8 +9,9 @@ domains:
   - physiology
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Hypernatremia Evaluation and Correction
@@ -43,4 +44,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed note]] · [[Endo/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and Polydipsia Workup]] · [[Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin Actions and Water Balance Regulation]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
+[[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed note]] · [[Endo/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and Polydipsia Workup]] · [[Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin Actions and Water Balance Regulation]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]]

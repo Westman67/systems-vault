@@ -5,6 +5,8 @@ system: Pulmonary
 domains: [Pathology, Pharmacology, Clinical]
 lectures: [P19, P22-23, P34]
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How obstructive pathology determines asthma and COPD drug choice
@@ -48,13 +50,13 @@ flowchart TD
 
 This map explains why a preserved or reduced DLCO helps characterize obstruction but does not by itself choose a drug. Pharmacotherapy follows the active, modifiable mechanism. An inhaler can relax smooth muscle or reduce inflammation. It cannot rebuild destroyed alveolar septa or reverse established fibrotic remodeling.
 
-**Lectures:** [[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes.md|P19]] · [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23]]
+**Lectures:** [[P19 Obstructive Diseases and Airway Diseases - Detailed Notes|P19]] · [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23]]
 
-**Detailed notes:** [[How asthma and COPD drug strategies differ|Asthma versus COPD strategy]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+**Detailed notes:** [[How asthma and COPD drug strategies differ|Asthma versus COPD strategy]] · [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 
 <!-- lecture:P34:start -->
 ## P34 clinical application
 Case 1 shows a modifiable asthma phenotype: marked reversibility, normal DLCO, and eosinophilia support an ICS-containing regimen and biologic selection by IgE, IL-5/IL-5R, IL-4/13, or TSLP when severe. Case 2 shows fixed COPD with emphysematous recoil loss: LABA/LAMA improves airflow and symptoms but cannot restore destroyed septa. Exacerbation history and blood eosinophils—not FEV1 alone—determine whether to add ICS or selected roflumilast, azithromycin, or biologic therapy.
 
-**Lecture:** [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
+**Lecture:** [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
 <!-- lecture:P34:end -->

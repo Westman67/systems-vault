@@ -5,6 +5,9 @@ type: concept
 system: Pulmonary
 domains: [Clinical, Diagnostics, Pharmacology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How multidimensional risk assessment guides PAH treatment
 > [!question] Central question
@@ -34,6 +37,6 @@ The lecturer explicitly did **not** require memorization of every cell. Understa
 3. What finding changes the initial branch to high-dose CCB?
 
 ## Related
-- [[Pulmonary/Study Material/Topics/Clinical|Clinical]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 - [[Sotatercept]]
-- [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]]
+- [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]

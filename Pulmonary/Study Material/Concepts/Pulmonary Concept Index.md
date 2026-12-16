@@ -3,6 +3,8 @@ title: Pulmonary Concept Index
 type: concept-index
 system: Pulmonary
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Pulmonary Concepts

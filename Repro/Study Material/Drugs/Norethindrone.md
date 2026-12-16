@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: Progestin (19-nortestosterone)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Norethindrone

@@ -11,6 +11,8 @@ domains:
   - Oncology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Ovarian Tumors by Cell of Origin

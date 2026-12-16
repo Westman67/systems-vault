@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R30 - Mystery Illness/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R30 — Mystery Illness
@@ -535,9 +535,9 @@ flowchart TD
 - [[Repro/Study Material/Conditions/Neonatal and Menopausal Conditions|Neonatal and Menopausal Conditions Comparator]]
 - [[Repro/Study Material/Conditions/Menstrual and Endocrine Disorders|Menstrual and Endocrine Disorders Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Repro/Study Material/Topics/Pharmacology|Pharmacology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Physiology|Physiology Topic]]
+- [[Repro - Pharmacology|Pharmacology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing Differential by Systemic Cause]]
 - [[Repro/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications|Hormone Therapy Timing Hypothesis and Contraindications]]
 - [[Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause|Estrogen Loss Consequences After Menopause]]
@@ -545,5 +545,5 @@ flowchart TD
 - [[Repro/Study Material/Drugs/Menopausal Hormone Therapy|Menopausal Hormone Therapy]]
 - [[R4 Menopause - Detailed Notes|R4 Menopause]]
 - [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 Clinical Gyn Primary and Secondary Amenorrhea]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

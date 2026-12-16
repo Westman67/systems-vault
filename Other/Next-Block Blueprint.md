@@ -93,3 +93,11 @@ Before marking a block complete in [[Medical School Dashboard|Medical School Das
 - [[Other/Bases/Vault Lectures.base|Vault Lectures]] — filterable table of all canonical lectures across every system (by system, exam unit, and status).
 - [[Other/Bases/Study Material Tracker.base|Study Material Tracker]] — hubs, guides, comparators, integration pathways, concepts, and drugs across the vault.
 - Global skill alignment checklist: [[Other/Production/Skill Integration/Skillshare Patch and Consolidation Guide|Skillshare Patch & Consolidation Guide]].
+
+## 6. Handoff & Step 1 Review Standard (Endo+)
+
+> [!tip] Shareable, Self-Contained Block Standardization
+> - **Primary goal:** Produce a clean, self-contained Obsidian vault tuned for Step 1 review and easy handoff to another student.
+> - **Zero personal paths in public notes:** Never leave `/Users/...` local filesystem paths in public study notes; external source paths belong strictly in `Other/Production/` manifests.
+> - **Completed-block target surfaces:** `<System> Hub`, flat `Lecture/` notes, `<System> - Comprehensive Study Guide`, `<System> - Lectures in One Minute` (≤100 words/lecture), `<System> - Emphasized Exam Content`, `<System> - Condition Comparators` + `Comparator/` sub-sheets + `<System> - Conditions Quick HY Review`, `<System> - Drug Comparator` (+ optional Hormone/Physiology comparator), and populated `Integration/` pathways. Skip backfilling 50k+ word alphabetical `Conditions Index` / `Conditions Study Review` dumps and old Quiz Maps on completed blocks.
+> - **Vault hygiene:** Zero basename collisions (`<System> - ` prefixes on all generic/shared filenames), `cssclasses: [study-guide]` across all public notes, and WebP media under `<System>/Other/Media/`.

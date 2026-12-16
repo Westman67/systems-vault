@@ -13,7 +13,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R2 Male Physiology RLS.pdf",
       "size": 4725461,
       "mtime_ns": 1793202527465179890,
       "sha256": "704a748f12c10426f1507a8b548418e91fd2f2c4155ae086b129709dde325255",
@@ -21,7 +21,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R2 Male Physiology Lecture Slides.pdf",
       "size": 6970721,
       "mtime_ns": 1794426080227153828,
       "sha256": "ce2f88f60286aaa001ad7eaaf99baedf212c3674c04dc16d1b13d15d2e397e68",
@@ -29,7 +29,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Lecture Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R2 Male Physiology Lecture Notes.pdf",
       "size": 630886,
       "mtime_ns": 1793202526256821521,
       "sha256": "ec32608710143ee35571f98ef55fcaa51423ce817fa9ea5f4b637e533988dc25",
@@ -37,7 +37,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R2 Male Physiology Tran.pdf",
       "size": 70992,
       "mtime_ns": 1793212778951463966,
       "sha256": "286f988f1c67547eb278dfb1412504a5baff252e2cb70c3642453b371ad2564d",
@@ -45,7 +45,7 @@
     },
     {
       "kind": "objectives",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R2 Male Physiology LO.pdf",
       "size": 59837,
       "mtime_ns": 1793202525420719582,
       "sha256": "09fe5088b95b114611baf6a0a21ad0c24e642666c8f0865aa85b514fbf8ee764",
@@ -53,7 +53,7 @@
     },
     {
       "kind": "practice_questions_unanswered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology PQ no answer.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R2 Male Physiology PQ no answer.pdf",
       "size": 108293,
       "mtime_ns": 1793202529639673236,
       "sha256": "6c44d7efde14cdc4d5dd9047ecb7eb4ea8a0fd3cf4dcc51c6939612aa636200d",
@@ -61,7 +61,7 @@
     },
     {
       "kind": "practice_questions_answered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology PQ with answer.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R2 Male Physiology PQ with answer.pdf",
       "size": 166627,
       "mtime_ns": 1793202528339670954,
       "sha256": "201dfe0780b1bf4cdce5f68cf25a0553dd1130e80dd0b400314c9d25dcdae5d6",
@@ -74,7 +74,7 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
@@ -115,8 +115,8 @@
   "study_visuals_schema_version": 1,
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R2",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R2/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R2",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R2/_extraction_index.csv",
     "source_sha256": {
       "R2 Male Physiology RLS.pdf": "704a748f12c10426f1507a8b548418e91fd2f2c4155ae086b129709dde325255"
     },
@@ -147,7 +147,7 @@
     "secondary_crops_used": []
   },
   "third_party_photos": {
-    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R2",
+    "lecture_folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/Lecture Specific/R2",
     "media_copy_root": "Repro/Other/Media/3rd Party/R2",
     "embedded": [
       "5-alpha reductase deficiency - Table.png",
@@ -172,7 +172,7 @@
     "returned_at": null,
     "additional_sources": [
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
         "files": [
           "Gonadotropin-releasing hormone analogs table - Diagram.png",
           "Testosterone, methyltestosterone table - Diagram.png"

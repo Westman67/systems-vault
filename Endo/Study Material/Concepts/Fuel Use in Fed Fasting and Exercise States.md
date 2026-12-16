@@ -8,8 +8,9 @@ system: Endo
 domains:
   - physiology
 exam_priority: medium
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Fuel Use in Fed Fasting and Exercise States
@@ -52,4 +53,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 detailed note]] · [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 detailed note]] · [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed note]] · [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 detailed note]] · [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 detailed note]] · [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed note]] · [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

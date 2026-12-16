@@ -10,8 +10,9 @@ domains:
   - diagnostics
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Hypopituitarism Evaluation and Replacement
@@ -45,4 +46,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E11 Pituitary Diseases - Detailed Notes|E11 detailed note]] · [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]] · [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary Secondary and Tertiary Endocrine Disorders]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+[[Endo/Lecture/E11 Pituitary Diseases - Detailed Notes|E11 detailed note]] · [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]] · [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary Secondary and Tertiary Endocrine Disorders]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]] · [[Endo - Diagnostics|Diagnostics Topic]]

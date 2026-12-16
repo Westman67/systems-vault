@@ -17,6 +17,8 @@ modules:
   - Cardiovascular Pharmacology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Atrial Natriuretic Peptide
 

@@ -5,7 +5,7 @@ system: Repro
 topic: cancer
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Cancer Molecular Markers Chart

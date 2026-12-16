@@ -5,12 +5,12 @@ system: Endo
 topic: men syndromes and neuroendocrine tumors
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # MEN Syndromes and Neuroendocrine Tumors
 
-[[Endo/Endo Hub|Endo Hub]] · [[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 
 > [!info] How to use this note
 > - It puts the conditions the Endo lectures teach side by side, with a matrix, a clue-to-condition flowchart, and exam discriminators
@@ -103,4 +103,4 @@ flowchart TD
 
 ## Related
 
-[[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]
+[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]

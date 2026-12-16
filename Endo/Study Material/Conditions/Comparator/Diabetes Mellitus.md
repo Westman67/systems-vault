@@ -5,12 +5,12 @@ system: Endo
 topic: diabetes mellitus
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Diabetes Mellitus
 
-[[Endo/Endo Hub|Endo Hub]] · [[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 
 > [!info] How to use this note
 > - It puts the diabetes conditions the Endo lectures teach side by side, with a matrix, a clue-to-condition flowchart, and exam discriminators
@@ -182,4 +182,4 @@ flowchart TD
 
 ## Related
 
-[[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Study Material/Concepts/Diabetic Complications and Screening|Diabetic Complications and Screening]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]
+[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Study Material/Concepts/Diabetic Complications and Screening|Diabetic Complications and Screening]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]

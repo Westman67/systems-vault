@@ -14,6 +14,8 @@ modules:
   - Cardiac Cycle
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Jugular Venous Pulse
 

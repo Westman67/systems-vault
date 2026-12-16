@@ -13,8 +13,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Nephron Solute Handling Map
@@ -377,6 +378,6 @@ $$
 - Percentages are rounded course examples with different denominators, so they are not added as independent exact mass-balance measurements
 - Specific gaps are a full urate transporter map, exact segmental handling for citrate, oxalate, and sulfate, and a molecular secretory-carrier assignment for every named drug
 
-*Further reading:* [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md|R1 filter]] · [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md|R3 filtration and clearance]] · [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes.md|R4 PAH]] · [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md|R6 proximal tubule]] · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md|R7 loop and distal]] · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md|R8 hormones]] · [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md|R9 acid-base]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16 diuretics I]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17 diuretics II]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26 calcium and magnesium]]
+*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 filter]] · [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 filtration and clearance]] · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 PAH]] · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 proximal tubule]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 loop and distal]] · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 hormones]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9 acid-base]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 diuretics I]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 diuretics II]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 calcium and magnesium]]
 
 [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Clearance equations]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Drug segment logic]] · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Divalent transport]] · [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Acid-base handling]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

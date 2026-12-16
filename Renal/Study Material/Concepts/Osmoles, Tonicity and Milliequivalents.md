@@ -5,8 +5,9 @@ type: concept
 system: Renal
 domains: ["Biochemistry", "Physiology"]
 exam_priority: foundational
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Osmoles, Tonicity and Milliequivalents
@@ -63,4 +64,4 @@ $$
 - State the exact denominators of osmolality and osmolarity
 - Identify the missing membrane information before predicting tonicity from total particles
 
-*Further reading:* [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1]] (S3 pp. 1–4 · S9 pp. 5–15) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 6–10) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 7–8, 12–15) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 26–30) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1]] (S3 pp. 1–4 · S9 pp. 5–15) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 6–10) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 7–8, 12–15) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 26–30) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

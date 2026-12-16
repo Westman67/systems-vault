@@ -10,8 +10,9 @@ domains:
   - physiology
   - biophysics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Filtration Forces and Solvent Drag
@@ -74,4 +75,4 @@ $$
 - Why can lowering albumin raise filtration in a fixed-pressure exercise
 - How can a high σ reduce solute passage even with outward water flow
 
-*Further reading:* [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3]] (RLS pp. 9–11 · Notes pp. 3, 5–8) · [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Clinical|Clinical]]
+*Further reading:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (RLS pp. 9–11 · Notes pp. 3, 5–8) · [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]]

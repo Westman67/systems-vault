@@ -7,7 +7,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P2 Respiration Basics RLS.pdf",
       "size": 4669141,
       "mtime_ns": 1787080580667969369,
       "sha256": "dfed46e001c6918a0b0ffa643f04732fc8e05a6b150ef310fdde8fed75da3a44",
@@ -15,7 +15,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P2 Respiration Basics Notes.pdf",
       "size": 1162859,
       "mtime_ns": 1787080581491683930,
       "sha256": "cb063846ea63f49cd001ebbf8ca495ecde0ddaa540b2d11bfdc546b6d2260639",
@@ -23,7 +23,7 @@
     },
     {
       "kind": "reference-export",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P2 Respiration Basics Lecture Slides.pdf",
       "size": 13957720,
       "mtime_ns": 1787330774332135171,
       "sha256": "92dca0565d32f46f7910249be1052e95e8ea1fa31be78f13c7946d73d9da3934",
@@ -32,7 +32,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 1 Tran.pdf",
       "size": 11212,
       "mtime_ns": 1787080594587865557,
       "sha256": "63e886ea9b4996b579e6097f2900fb423fe7e177adce98af624bd189b16ca5d1",
@@ -40,7 +40,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 2 Tran.pdf",
       "size": 52670,
       "mtime_ns": 1787080625474659746,
       "sha256": "0b14d0108a86be1fc8d41f80fc476a695db622b45604eb4730d251f75511c83c",
@@ -48,7 +48,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 3 Tran.pdf",
       "size": 31409,
       "mtime_ns": 1787080800072087190,
       "sha256": "52ad0c0c16a3ed422368245e5bb97c8bc6c8e338a70a3c7b220a3c5928a950f4",
@@ -56,7 +56,7 @@
     },
     {
       "kind": "handout",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics Abbreviations.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P2 Respiration Basics Abbreviations.pdf",
       "size": 235251,
       "mtime_ns": 1787080578430731391,
       "sha256": "68bd486f8f052666a3522b20de2a57443c979f1e9adba3e3c4590dbaed128cb5",
@@ -64,7 +64,7 @@
     },
     {
       "kind": "handout",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics Equations.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P2 Respiration Basics Equations.pdf",
       "size": 319685,
       "mtime_ns": 1787080579467835925,
       "sha256": "a1bc05b88680fa6d9fc898a3b61236fc8c068a18245240454ba59fd6f3a5e3e5",
@@ -75,9 +75,9 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How conducting and respiratory zones differ.md",
@@ -86,7 +86,7 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "integration": [
       "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
@@ -95,7 +95,7 @@
       "Pulmonary/Study Material/Drugs/Albuterol.md"
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P2 - Structure and Volumes/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P2 Structure and Volumes - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": true,

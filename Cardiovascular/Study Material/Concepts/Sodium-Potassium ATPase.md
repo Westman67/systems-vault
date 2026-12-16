@@ -14,6 +14,8 @@ tags:
   - transporter
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Sodium-Potassium ATPase
 

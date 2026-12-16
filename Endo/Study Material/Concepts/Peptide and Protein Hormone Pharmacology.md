@@ -8,8 +8,9 @@ system: Endo
 domains:
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Peptide and Protein Hormone Pharmacology
@@ -58,4 +59,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy|GnRH Analogs and Gonadotropin Therapy]] · [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+[[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy|GnRH Analogs and Gonadotropin Therapy]] · [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]]

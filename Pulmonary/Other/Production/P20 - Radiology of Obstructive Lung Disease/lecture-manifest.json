@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P20 Radiology of Obstructive Disease RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P20 Radiology of Obstructive Disease RLS.pdf",
       "size": 5957691,
       "mtime_ns": 1788125864370955060,
       "sha256": "57c883852b03af39c15a94162f46021f2c5f352e41f482107d6d868b16af381e",
@@ -16,7 +16,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P20 Radiology of Obstructive Disease Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P20 Radiology of Obstructive Disease Tran.pdf",
       "size": 74558,
       "mtime_ns": 1788125877256153821,
       "sha256": "f21d7b12e69f3068b218e75d17a864bee07298a016b01659044206bb848dfdd4",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P20 Radiology of Obstructive Disease Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P20 Radiology of Obstructive Disease Lecture Slides.pdf",
       "size": 18756019,
       "mtime_ns": 1788289335510504949,
       "sha256": "096660c79099cf7c6171199b443bc83da8594d61fa22a9f024034c08608b196c",
@@ -35,10 +35,10 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Clinical.md",
-      "Pulmonary/Study Material/Topics/Physiology.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How inspiratory and expiratory imaging reveals air trapping.md",
@@ -50,10 +50,10 @@
     ],
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P20 - Radiology of Obstructive Lung Disease/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P20 Radiology of Obstructive Lung Disease - Detailed Notes.md",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
   },
   "pictures_by_lecture": {

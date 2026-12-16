@@ -13,7 +13,7 @@
   "sources": [
     {
       "kind": "handout",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R40 Dr Lento's Review Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R40 Dr Lento's Review.pdf",
       "size": 358605,
       "mtime_ns": 1792534922634647746,
       "sha256": "fec500c2cb165a0103e06cde3c4f858b731ee27589945573ffdba25189307d23",
@@ -21,13 +21,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R40 Renal Diseases Review Notes - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Pathology.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md",

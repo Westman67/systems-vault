@@ -7,6 +7,9 @@ system: Pulmonary
 domains:
   - Physiology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How perfusion-limited and diffusion-limited gas transport differ
@@ -24,5 +27,5 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Running Study Guide — P6]]
-- [[Pulmonary/Study Material/Topics/Physiology#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Physiology — P6]]
-- [[Pulmonary/Lecture/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/P6 - Detailed Notes|Lecture note]]
+- [[Pulmonary - Physiology#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Physiology — P6]]
+- [[P6 Gas Exchange, Part 1 - Pressures, Diffusion and Transport - Detailed Notes|Lecture note]]

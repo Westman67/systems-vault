@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E28 - Physiology of the Endocrine Pancreas/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Physiology of the Endocrine Pancreas
@@ -667,7 +667,7 @@ cssclasses:
 - The slide says insulin synthesis is sufficient in type 2 diabetes with impaired release (RLS p. 24), while the notes say synthesis is often insufficient (Notes p. 16)
 - The transcript gives dose-response values in milligrams per liter (Tran p. 6), while the slide and notes give mg/dL (RLS p. 15, Notes p. 10), which this note uses
 - The lecturer said falling insulin in a marathon leads to increased lipid formation (Tran p. 12), while the slide says increased lipolysis (RLS p. 44), which this note uses
-- For hyperkalemia the lecturer gave his understanding that a glucose bolus is used rather than insulin (Tran p. 7), while [[R32 - Detailed Notes|the Renal potassium lecture]] teaches insulin with dextrose
+- For hyperkalemia the lecturer gave his understanding that a glucose bolus is used rather than insulin (Tran p. 7), while [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|the Renal potassium lecture]] teaches insulin with dextrose
 - Not covered by the E28 sources although listed in the objectives are a disease of insulin over-secretion and an onset and duration time course for insulin action beyond its half-life (RLS p. 2)
 
 ## Practice Question Topic Inventory
@@ -770,12 +770,12 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Condition Comparator, Diabetes Mellitus]]
 - [[E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 Energy Homeostasis]]
 - [[E29 Medical Treatment of Diabetes - Detailed Notes|E29 Medical Treatment of Diabetes]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

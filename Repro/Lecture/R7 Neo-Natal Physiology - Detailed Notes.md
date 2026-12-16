@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R7 - Neo-Natal Physiology/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R7 — Neo-Natal Physiology
@@ -618,13 +618,13 @@ $$
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
-- [[Repro/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Repro - Physiology|Physiology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
+- [[Repro - Pharmacology|Pharmacology Topic]]
 - [[Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition|Fetal to Neonatal Circulatory Transition]]
 - [[Repro/Study Material/Concepts/Non-Shivering Thermogenesis|Non-Shivering Thermogenesis]]
 - [[Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism|Neonatal Bilirubin Metabolism]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 Physiology of Pregnancy (Part 1 and 2)]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

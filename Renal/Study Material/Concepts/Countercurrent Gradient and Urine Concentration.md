@@ -9,8 +9,9 @@ domains:
   - renal physiology
   - fluid balance
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Countercurrent Gradient and Urine Concentration
@@ -46,4 +47,4 @@ cssclasses:
 - Why can ADH not compensate fully for low urea or medullary washout
 - How do countercurrent multiplication and vasa-recta exchange differ
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 5–8, 11–12, 16 · Notes pp. 3–5 · transcript Part 2) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 5–8, 11–12, 16 · Notes pp. 3–5 · transcript Part 2) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

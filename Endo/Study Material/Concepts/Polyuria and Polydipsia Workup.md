@@ -9,8 +9,9 @@ domains:
   - diagnostics
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Polyuria and Polydipsia Workup
@@ -49,4 +50,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed note]] · [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]] · [[Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction|Hypernatremia Evaluation and Correction]] · [[Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone Processing and Surrogate Markers]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+[[Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed note]] · [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]] · [[Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction|Hypernatremia Evaluation and Correction]] · [[Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone Processing and Surrogate Markers]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Diagnostics|Diagnostics Topic]]

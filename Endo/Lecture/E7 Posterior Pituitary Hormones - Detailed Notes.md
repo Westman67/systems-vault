@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E7 - Posterior Pituitary Hormones/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # E7 — Posterior Pituitary Hormones
@@ -735,21 +735,21 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 
 ## Related
 
-- [[Endo/Study Material/Study Guide/Running Study Guide|Running Study Guide]]
-- [[Endo/Study Material/Study Guide/Lectures in One Minute|Lectures in One Minute]]
-- [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Endo/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Endo/Study Material/Topics/Diagnostics|Diagnostics Topic]]
+- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
+- [[Endo - Physiology|Physiology Topic]]
+- [[Endo - Pathology|Pathology Topic]]
+- [[Endo - Diagnostics|Diagnostics Topic]]
 - [[Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin Actions and Water Balance Regulation]]
 - [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]]
 - [[Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction|Hypernatremia Evaluation and Correction]]
 - [[Endo/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and Polydipsia Workup]]
 - [[Endo/Study Material/Concepts/Postoperative Triphasic AVP Response|Postoperative Triphasic AVP Response]]
 - [[Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone Processing and Surrogate Markers]]
-- [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+- [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Pituitary and Water Balance Disorders|Pituitary and Water Balance Condition Comparator]]
-- [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]]
+- [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH]]
 - [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 Medical Treatment of Pituitary Disorders]]
-- [[Endo/Lecture/Lecture Index|Lecture Index]]
+- [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

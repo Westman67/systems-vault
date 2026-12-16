@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P36 Pulmonary Developmental Anomalies RLS.pdf",
       "size": 11206935,
       "mtime_ns": 1788968155575152128,
       "sha256": "e04e7f9cd750103fa563ac09642427beaa40e932e692845f948ee7ecf90eed6c",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Lecture Slides.pdf",
       "size": 29146865,
       "mtime_ns": 1789172340887622064,
       "sha256": "fba09b9ebb1c0692e6cf022228152f4f379a67fb6d5ebc7a93efc2c6df410bff",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Tran.pdf",
       "size": 90424,
       "mtime_ns": 1789168776270529986,
       "sha256": "01c251f53edf6ceeb1266e3660dc1d9159702a124c221cfa9362ce70bd1ff6fa",
@@ -40,14 +40,14 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
-    "detailed_notes": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P36 Pulmonary Developmental Anomalies - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How developmental timing shapes congenital lung disease.md",

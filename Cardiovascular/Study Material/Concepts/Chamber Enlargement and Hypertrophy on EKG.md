@@ -19,6 +19,8 @@ modules:
   - Electrocardiography
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Chamber Enlargement and Hypertrophy on EKG
 

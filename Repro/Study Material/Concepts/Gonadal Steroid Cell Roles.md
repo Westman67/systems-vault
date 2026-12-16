@@ -3,6 +3,8 @@ title: Gonadal Steroid Cell Roles
 type: concept
 system: Repro
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Gonadal Steroid Cell Roles

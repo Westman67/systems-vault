@@ -7,8 +7,9 @@ class: vasopressin V2 receptor antagonist
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Tolvaptan
@@ -39,4 +40,4 @@ cssclasses:
 | [[Conivaptan\|Conivaptan]] | IV V1a/V2 antagonist |
 | [[Amiloride\|Amiloride]] | ENaC blocker, a different mechanism from a V2 antagonist |
 
-*Further reading:* [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 22–23 · transcript p. 12) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (transcript p. 34 · RLS p. 40) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 22–23 · transcript p. 12) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (transcript p. 34 · RLS p. 40) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]

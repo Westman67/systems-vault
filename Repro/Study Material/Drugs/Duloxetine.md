@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: serotonin and norepinephrine reuptake inhibitor
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Duloxetine

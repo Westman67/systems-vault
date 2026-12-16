@@ -7,8 +7,9 @@ class: vasopressin V1a/V2 receptor antagonist
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Conivaptan
@@ -32,4 +33,4 @@ cssclasses:
 |---|---|
 | [[Tolvaptan\|Tolvaptan]] | Oral selective V2 antagonist |
 
-*Further reading:* [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 22–23 · transcript p. 12) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 22–23 · transcript p. 12) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]

@@ -5,6 +5,8 @@ system: Pulmonary
 domains: [Genetics, Physiology, Pathology, Microbiology, Pharmacology, Clinical]
 lectures: [P19, P20, P28, P38]
 status: active
+cssclasses:
+  - study-guide
 ---
 # How does cystic fibrosis connect genotype to bedside physiology and precision therapy?
 
@@ -51,4 +53,4 @@ Correctors improve folding/trafficking; potentiators improve opening of channel 
 - Chronic *Pseudomonas* is a consequence and amplifier of mucus disease, not the initiating genetic lesion.
 
 ## Sources
-[[Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes|P19]] · [[Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes|P20]] · [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes|P28]] · [[Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes|P38]]
+[[P19 Obstructive Diseases and Airway Diseases - Detailed Notes|P19]] · [[P20 Radiology of Obstructive Lung Disease - Detailed Notes|P20]] · [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|P28]] · [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes|P38]]

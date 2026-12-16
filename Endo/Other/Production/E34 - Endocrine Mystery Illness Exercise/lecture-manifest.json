@@ -13,7 +13,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E34 Endocrine Mystery Illness Exercise RLS.pdf",
       "size": 1126043,
       "mtime_ns": 1796925854643943923,
       "sha256": "ec5731b4054a90ab65eeafbc8014ce5d651fa91efae0b8d8632ee92e995a7b26",
@@ -21,7 +21,7 @@
     },
     {
       "kind": "notes",
-      "path": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E34 Endocrine Mystery Illness Exercise Notes.pdf",
       "size": 219412,
       "mtime_ns": 1796925814587162687,
       "sha256": "fb42c677c56bde37bae94c9b0bf8f092552f493399502be310689f0b9b1aa958",
@@ -29,7 +29,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E34 Endocrine Mystery Illness Exercise Tran.pdf",
       "size": 30780,
       "mtime_ns": 1796925776306241397,
       "sha256": "51d15c30cbf4d4e406827d03af2174e2263bbfc588e7d5efb0c125b202fc0e63",
@@ -38,20 +38,20 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
-    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
-    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
-    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Endo - Drug Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md",
       "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
-    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Clinical.md",
-      "Endo/Study Material/Topics/Pathology.md",
-      "Endo/Study Material/Topics/Pharmacology.md"
+      "Endo/Study Material/Topics/Endo - Clinical.md",
+      "Endo/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Study Material/Topics/Endo - Pharmacology.md"
     ],
     "concepts": [],
     "drugs": [

@@ -4,6 +4,9 @@ type: integration
 system: Pulmonary
 lectures: [P12, P13, P15, P16, P18]
 domains: [Clinical, Diagnostics, Pathology]
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How history, examination, and initial tests localize pulmonary dyspnea
@@ -39,8 +42,8 @@ D --> E[Use targeted sampling only if needed]
 > Do not allow one risk factor, one old normal radiograph, or one isolated examination sign to outweigh the trajectory and the complete physiologic pattern.
 
 ## Lecture trail
-- [[Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/P12 - Detailed Notes.md|P12 examination framework]]
-- [[Pulmonary/Lecture/P13 - Pulmonary Problem Solving Exercise Part 1/P13 - Detailed Notes.md|P13 applied case]]
-- [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|P15 diagnostic ladder]]
-- [[Pulmonary/Lecture/P16 - Mystery Illness Review Video/P16 - Detailed Notes.md|P16 chronic productive-cough pattern and transcript-only uncertainty]]
-- [[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes.md|P18 chest radiograph interpretation]]
+- [[P12 Approach to Pulmonary Abnormalities - Detailed Notes|P12 examination framework]]
+- [[P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes|P13 applied case]]
+- [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 diagnostic ladder]]
+- [[P16 Mystery Illness Review Video - Detailed Notes|P16 chronic productive-cough pattern and transcript-only uncertainty]]
+- [[P18 Basic Interpretation of Chest X-Ray - Detailed Notes|P18 chest radiograph interpretation]]

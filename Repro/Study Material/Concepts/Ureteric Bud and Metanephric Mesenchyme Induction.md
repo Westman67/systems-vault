@@ -10,6 +10,8 @@ domains:
   - Renal
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Ureteric Bud and Metanephric Mesenchyme Induction

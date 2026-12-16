@@ -10,6 +10,9 @@ domains:
   - physiology
   - pathology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How does developmental timing shape congenital lung disease?
@@ -36,6 +39,6 @@ Type I pneumocytes establish the thin diffusion surface. Type II pneumocytes beg
 3. Which cell and product explain the 24-week viability landmark?
 
 ## Related
-- [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]]
+- [[P36 Pulmonary Developmental Anomalies - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Pathology|Pulmonary - Pathology]]
 - [[How type II pneumocytes repair alveolar injury]]

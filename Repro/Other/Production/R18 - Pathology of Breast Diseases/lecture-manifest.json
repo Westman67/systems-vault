@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R18 Pathology of Breast Diseases RLS.pdf",
       "size": 9238490,
       "mtime_ns": 1794235617566693804,
       "sha256": "2072be44adbc637b619633252159fadac259f7c9ac8d88d420a0fe6a987786a8",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R18 Pathology of Breast Diseases.pdf",
       "size": 31933087,
       "mtime_ns": 1794426079610783341,
       "sha256": "03f6a4cf472ff1704780d851d944628ff545a3cb074232699f544e67ae20f4e0",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
       "size": 93023,
       "mtime_ns": 1794253589496818000,
       "sha256": "cd0b41524d934ced308d4b62c71b25ce5d9f230b3914253b152406d124fe96f9",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "practice_questions_answered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases PQs with answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R18 Pathology of Breast Diseases PQs with answers.pdf",
       "size": 62986,
       "mtime_ns": 1794235619006947579,
       "sha256": "0a42b32f8b24bfa1fc390d003e9b70abe1ecf7bcc5405e46bbe98dc698aea071",
@@ -46,7 +46,7 @@
     },
     {
       "kind": "practice_questions_unanswered",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases PQs without answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R18 Pathology of Breast Diseases PQs without answers.pdf",
       "size": 60243,
       "mtime_ns": 1794235617813295812,
       "sha256": "0c97823f38cc47bde5adb3bf95e26a75f3f49f86dd74f0c0671f9e29168d653a",
@@ -61,7 +61,7 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics.md",
@@ -84,8 +84,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R18",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R18/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R18",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R18/_extraction_index.csv",
     "source_sha256": {
       "RLS": "2072be44adbc637b619633252159fadac259f7c9ac8d88d420a0fe6a987786a8"
     },

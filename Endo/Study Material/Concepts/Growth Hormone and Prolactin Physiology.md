@@ -8,8 +8,9 @@ system: Endo
 domains:
   - physiology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Growth Hormone and Prolactin Physiology
@@ -53,4 +54,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 detailed note]] · [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 detailed note]] · [[Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary Control by Hypothalamic Factors and Feedback]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Physiology|Physiology Topic]]
+[[Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 detailed note]] · [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 detailed note]] · [[Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary Control by Hypothalamic Factors and Feedback]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Physiology|Physiology Topic]]

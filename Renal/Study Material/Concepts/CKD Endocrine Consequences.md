@@ -9,8 +9,9 @@ domains:
   - physiology
   - clinical
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # CKD Endocrine Consequences
@@ -58,4 +59,4 @@ flowchart LR
 - Which organ stores the 25-hydroxy precursor, and which renal enzyme creates calcitriol
 - Why might CKD cause anemia and hypocalcemia together
 
-*Further reading:* [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes|R13]] (RLS pp. 5–10 · transcript pp. 3–6 · Lecture Slides pp. 5–6) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (RLS pp. 5–10 · transcript pp. 3–6 · Lecture Slides pp. 5–6) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

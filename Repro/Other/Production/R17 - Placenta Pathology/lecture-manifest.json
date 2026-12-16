@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R17 Placenta Pathology RLS.pdf",
       "size": 4667241,
       "mtime_ns": 1794235613086098676,
       "sha256": "0d939f409a92f2fd659c3e4d2a23741bb82f5af6660fab3e01f35cea18a0bb21",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R17 Placenta Pathology Lecture Slides.pdf",
       "size": 13276921,
       "mtime_ns": 1794426078998936909,
       "sha256": "01b8d48b14946a63d58ed06b5365525beec0246e53b6ae25c575b5af79071e45",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R17 Placenta Pathology Tran.pdf",
       "size": 82927,
       "mtime_ns": 1794246618611832787,
       "sha256": "159c3d093b53f5bbaa00b80d4dfb07e191836818f9795553da8e8029bedb4aee",
@@ -45,7 +45,7 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole.md"
@@ -66,8 +66,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R17",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R17/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R17",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R17/_extraction_index.csv",
     "source_sha256": {
       "RLS": "0d939f409a92f2fd659c3e4d2a23741bb82f5af6660fab3e01f35cea18a0bb21"
     },

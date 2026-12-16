@@ -4,6 +4,8 @@ type: comprehensive-study-guide
 system: Pulmonary
 status: complete
 source: Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md
+cssclasses:
+  - study-guide
 ---
 
 # Pulmonary — Comprehensive Study Guide
@@ -73,7 +75,7 @@ Every cell in pseudostratified epithelium contacts the basement membrane, so des
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — conducting-to-respiratory transition**
 
-![[Conducting-and-Respiratory-Zone-Histology-Overview.webp|700]]
+![[Pulmonary/Other/Media/Comprehensive Study Guide/Conducting-and-Respiratory-Zone-Histology-Overview.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 2. Lung volumes and capacities
@@ -96,7 +98,7 @@ For a spherical alveolus, P = 2T/r: collapsing pressure rises as radius falls. S
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — surfactant offsets small-alveolus collapse**
 
-![[Alveolus-Size-Surfactant-Collapsing-Pressure.webp|700]]
+![[Pulmonary/Other/Media/Comprehensive Study Guide/Alveolus-Size-Surfactant-Collapsing-Pressure.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 
@@ -141,7 +143,7 @@ Compliance = ΔVolume/ΔPressure, the pressure-volume curve's slope. Surfactant 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — pressure changes during tidal breathing**
 
-![[Alveolar-and-Pleural-Pressures-Tidal-Breathing.webp|650]]
+![[Pulmonary/Other/Media/Comprehensive Study Guide/Alveolar-and-Pleural-Pressures-Tidal-Breathing.webp|650]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 6. Ventilation, dead space, and volumes to know
@@ -289,7 +291,7 @@ E --> L[Low inspired pO2]
 | High altitude (Everest) | Low inspired pO2 | Normal | Low (hyperventilation) | PIO2 ≈ 42 mm Hg drives peripheral-chemoreceptor hyperventilation; left-shifted curve initially, 2,3-DPG right-shifts it back over days |
 | Moderate exercise | Normal | Normal | Normal | Feedforward (cortex + proprioceptors) then chemoreceptor-matched ventilation keeps gases normal despite ↑CO2 production |
 
-P10 adds six mechanism-focused applications. Opioid overdose has a normal A-a gradient from hypoventilation; air travel lowers inspired oxygen; pulmonary AVM creates a true right-to-left shunt; bleomycin fibrosis becomes more diffusion limited during exercise; a foreign body can progress from ball-valve trapping to functional shunt; and pulmonary embolism creates local dead space while redirected perfusion produces hypoxemic low V-Q regions elsewhere. P11 then tests the same framework through 22 graph- and calculation-based questions. See [[Pulmonary/Lecture/P10 - Physiology Six-Case Workshop/P10 - Detailed Notes.md|P10]] and [[Pulmonary/Lecture/P11 - Physiology Practice Question Review/P11 - Detailed Notes.md|P11]].
+P10 adds six mechanism-focused applications. Opioid overdose has a normal A-a gradient from hypoventilation; air travel lowers inspired oxygen; pulmonary AVM creates a true right-to-left shunt; bleomycin fibrosis becomes more diffusion limited during exercise; a foreign body can progress from ball-valve trapping to functional shunt; and pulmonary embolism creates local dead space while redirected perfusion produces hypoxemic low V-Q regions elsewhere. P11 then tests the same framework through 22 graph- and calculation-based questions. See [[P10 Physiology Six-Case Workshop - Detailed Notes|P10]] and [[P11 Physiology Practice Question Review - Detailed Notes|P11]].
 
 Both Mr. Smoke and Shipbuilder Bob would benefit from supplemental O2 (neither has a pure shunt); neither's hypoxemia is explained by hypoventilation or low inspired pO2 alone. Other classic hypoxia/hypoxemia vignettes: CO poisoning (left-shifts and caps the curve) and anemia (normal curve/saturation, but reduced total O2 content from less hemoglobin).
 
@@ -328,7 +330,7 @@ Both Mr. Smoke and Shipbuilder Bob would benefit from supplemental O2 (neither h
 | A-a gradient = PAO2 − PaO2 | Hypoxemia localization |
 | V/Q = V̇ / Q̇ | Ventilation-perfusion ratio (normal ≈ 0.8) |
 
-See [[Pulmonary/Lecture/P9 - Pulmonary Physiology Review/P9 - Detailed Notes|P9's full 13-equation reference]] for the complete list including gas-pressure conversions.
+See [[P9 Pulmonary Physiology Review - Detailed Notes|P9's full 13-equation reference]] for the complete list including gas-pressure conversions.
 
 ---
 
@@ -350,7 +352,7 @@ Dullness alone cannot separate pneumonia from pleural fluid; fremitus can. Press
 
 P13 demonstrates anti-anchoring: smoking and prolonged expiration make obstruction plausible, but progressive dry cough, failed bronchodilators, basal fine crackles, reduced expansion, and rounded nails redirect toward a parenchymal/interstitial process. A prior clear radiograph does not veto progressive disease.
 
-P16 provides a transcript-only chronic productive-cough case. Recurrent infections, purulent sputum, one small hemoptysis episode, weight loss, exertional decline, and acquired clubbing raise concern for chronic structural or suppurative lung disease. Because the transcript ends before the prior-test review, the correct endpoint is a prioritized differential—not an inferred final diagnosis. See [[Pulmonary/Lecture/P16 - Mystery Illness Review Video/P16 - Detailed Notes|P16 detailed notes]].
+P16 provides a transcript-only chronic productive-cough case. Recurrent infections, purulent sputum, one small hemoptysis episode, weight loss, exertional decline, and acquired clubbing raise concern for chronic structural or suppurative lung disease. Because the transcript ends before the prior-test review, the correct endpoint is a prioritized differential—not an inferred final diagnosis. See [[P16 Mystery Illness Review Video - Detailed Notes|P16 detailed notes]].
 
 P15 extends the evaluation to pleural fluid, tuberculosis, and prevention. Any positive Light criterion (pleural/serum protein >0.5, pleural/serum LDH >0.6, or pleural LDH > two-thirds the serum laboratory upper limit) makes an effusion exudative. TST and IGRA test immune sensitization but do not by themselves establish active tuberculosis.
 
@@ -436,7 +438,7 @@ Paired inspiratory-expiratory views expose focal ball-valve obstruction: the nor
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — opacity plus volume loss pulls the mediastinum toward the lesion**
 
-![[Large-Volume-Atelectasis-with-Ipsilateral-Mediastinal-Shift-Frontal.webp|700]]
+![[Pulmonary/Other/Media/Comprehensive Study Guide/Large-Volume-Atelectasis-with-Ipsilateral-Mediastinal-Shift-Frontal.webp|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 16. Obstructive airway diseases
@@ -491,7 +493,7 @@ STOP-BANG is sensitive rather than specific. Polysomnography records EEG, airflo
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchor — obstructive apnea preserves respiratory effort while airflow stops**
 
-![[Obstructive-Sleep-Apnea.jpg|700]]
+![[Pulmonary/Other/Media/Comprehensive Study Guide/Obstructive-Sleep-Apnea.jpg|700]]
 <!-- pictures:comprehensive-guide:end -->
 
 ## 18. Asthma and COPD pharmacology
@@ -547,7 +549,7 @@ HRCT pattern families are reticular, nodular, increased attenuation, and decreas
 
 ![[12 - Restrictive Lung Disease Localization Flow.webp]]
 
-Sources: [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes|P24]] · [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25]]
+Sources: [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24]] · [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — UIP pattern and asbestos exposure marker**
@@ -584,7 +586,7 @@ Drug depth: [[Bosentan]], [[Sildenafil]], [[Riociguat]], [[Epoprostenol]], [[Sel
 
 ![[11 - Pulmonary Embolism and Hypertension Diagnostic Flow.webp]]
 
-Sources: [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25]] · [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]] · [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
+Sources: [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25]] · [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]] · [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]] · [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|P39]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — CTPA filling defect and plexiform arteriopathy**
@@ -627,7 +629,7 @@ Use [[How acquisition setting and host factors narrow bacterial pneumonia|settin
 
 ![[13 - Pulmonary Infection Radiology and Microbiology Flow.webp]]
 
-Organism-centered review: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organism Review]]. Sources: [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|P27]] · [[Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes|P28]] · [[Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes|P29]] · [[Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes|P30]] · [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes|P31]]
+Organism-centered review: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organism Review]]. Sources: [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27]] · [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|P28]] · [[P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes|P29]] · [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30]] · [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|P31]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — consolidation, alveolar exudate, and organism morphology**
@@ -656,7 +658,7 @@ Pulmonary-renal syndrome comparison: anti-GBM disease produces diffuse alveolar 
 
 ![[05 - Lung Cancer Histology Classification Flow.webp]]
 
-Sources: [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]] · [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|P27]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
+Sources: [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]] · [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27]] · [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|P39]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — major lung-cancer histologies**
@@ -716,7 +718,7 @@ Localize stridor before naming disease: inspiratory suggests supraglottic/glotti
 
 ![[33 - P36 Congenital Diaphragmatic Hernia Physiology Flow.webp]]
 
-Sources: [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]] · [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36]]
+Sources: [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]] · [[P36 Pulmonary Developmental Anomalies - Detailed Notes|P36]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — upper-airway emergency and congenital thoracic anatomy**
@@ -752,7 +754,7 @@ $\dot V_A=f(V_T-V_D)$ links effective ventilation to PaCO2. $P_{peak}=V_T(1/C_{r
 
 ![[15 - Alveolar Ventilation Integrated Mechanics Flow.webp]]
 
-Sources: [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]] · [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
+Sources: [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]] · [[P35 Acute Respiratory Failure - Detailed Notes|P35]] · [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|P39]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — ARDS radiology and diffuse alveolar damage**
@@ -810,7 +812,7 @@ P39 supplies the final [[How pathology and imaging converge across five pulmonar
 
 ![[36 - P39 Clinicopathologic Image Interpretation Flow.webp]]
 
-Sources: [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]] · [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]] · [[Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes|P38]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
+Sources: [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]] · [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|P37]] · [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes|P38]] · [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|P39]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — workshop pattern recognition and monitoring**
@@ -828,8 +830,8 @@ Sources: [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - 
 
 Lecturer guidance is kept separate from ordinary high-yield synthesis so importance is not mistaken for an explicit exam promise.
 
-- [[Emphasized Exam Content|Emphasized Exam Content]] — only verified statements that material is testable, crucial, or explicitly emphasized.
-- [[Not Required|Not Required]] — only verified statements that material is not tested, need not be memorized, or is background only.
+- [[Pulmonary - Emphasized Exam Content|Emphasized Exam Content]] — only verified statements that material is testable, crucial, or explicitly emphasized.
+- [[Pulmonary - Not Required|Not Required]] — only verified statements that material is not tested, need not be memorized, or is background only.
 
 Each running Topic also contains its own top-level `## Emphasized Exam Content` and `## Not Required` sections when that domain has routed items. P16 has no explicit guidance cues in its available transcript, so none were inferred.
 
@@ -854,17 +856,17 @@ Each running Topic also contains its own top-level `## Emphasized Exam Content` 
 
 ### Completed Topics
 
-- [[Pulmonary/Study Material/Topics/Completed/Physiology - Completed|Physiology]]
-- [[Pulmonary/Study Material/Topics/Completed/Pathology - Completed|Pathology]]
-- [[Pulmonary/Study Material/Topics/Completed/Pharmacology - Completed|Pharmacology]]
-- [[Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed|Diagnostics]]
-- [[Pulmonary/Study Material/Topics/Completed/Clinical - Completed|Clinical]]
+- [[Pulmonary - Physiology - Completed|Physiology]]
+- [[Pulmonary - Pathology - Completed|Pathology]]
+- [[Pulmonary - Pharmacology - Completed|Pharmacology]]
+- [[Pulmonary - Diagnostics - Completed|Diagnostics]]
+- [[Pulmonary - Clinical - Completed|Clinical]]
 
 ### Focused retrieval
 
 - [[Pulmonary Concept Index|Concept Index]] — mechanism and discriminator notes.
 - [[Pulmonary Drug Index|Drug Index]] — individual generic drugs.
-- [[Pulmonary/Lecture/Lecture Index|Lecture Index]] — canonical detailed lecture notes.
+- [[Pulmonary - Lecture Index|Pulmonary - Lecture Index]] — canonical detailed lecture notes.
 - [[Pulmonary - Running Study Guide|Running Study Guide]] — lecture-ordered audit trail.
 
 The comprehensive guide is the first-pass exam surface; completed Topics deepen one academic lens, Integration notes reduce cross-domain assembly, and detailed lecture notes preserve source chronology and professor-specific teaching.

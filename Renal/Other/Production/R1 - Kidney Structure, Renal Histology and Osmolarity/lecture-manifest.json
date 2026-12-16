@@ -11,7 +11,7 @@
   "sources": [
     {
       "code": "S1",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Kidney Structure Quiz.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R1 Kidney Structure Quiz.pdf",
       "size": 401205,
       "mtime_ns": 1790698168662238947,
       "sha256": "49ab6b2b379bffec064205cd00dedb27ae9d9dbcd002a7f61a72fe0b18bf3d09",
@@ -20,7 +20,7 @@
     },
     {
       "code": "S2",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Kidney Structure Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R1 Review - Kidney Structure Tran.pdf",
       "size": 27181,
       "mtime_ns": 1790698194229791194,
       "sha256": "005bf8c3fc57a43b7479263baab42cf20e3071b1d07809cc2892bb4506575b45",
@@ -29,7 +29,7 @@
     },
     {
       "code": "S3",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Osmolarity and Osmolarity Biochemistry Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R1 Review - Osmolarity and Osmolarity Biochemistry Tran.pdf",
       "size": 29754,
       "mtime_ns": 1790698335266096152,
       "sha256": "a0beb67a429e3d95b06b237234f63fddd04e1299534d387c17e76669c20a16c1",
@@ -38,7 +38,7 @@
     },
     {
       "code": "S4",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Renal Histology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R1 Review - Renal Histology Tran.pdf",
       "size": 38352,
       "mtime_ns": 1790698275763360883,
       "sha256": "25b87e3e96d267e52239909519ad6c3244282f8f64860f460236df00ab04eff8",
@@ -47,7 +47,7 @@
     },
     {
       "code": "S5",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R1.1 Review - Kidney Structure Lecture Slides.pdf",
       "size": 6028581,
       "mtime_ns": 1790700694048402269,
       "sha256": "409b118492bca8e1a60299f815eaa72b40b27c01bd45a7dc8c6c2c1bc7969db9",
@@ -56,7 +56,7 @@
     },
     {
       "code": "S6",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R1.1 Review - Kidney Structure.pdf",
       "size": 1518887,
       "mtime_ns": 1790698168508595123,
       "sha256": "8513256d8e58a00687b8090829e4e03f114f564dabff91e30e3edef203b92091",
@@ -65,7 +65,7 @@
     },
     {
       "code": "S7",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R1.2 Review - Renal Histology Lecture Slides.pdf",
       "size": 24941250,
       "mtime_ns": 1790702031053084011,
       "sha256": "72aa1b397db0edf64b6f3838179b511e0baef4d9ca4b98845ae98f5536d5a4fe",
@@ -74,7 +74,7 @@
     },
     {
       "code": "S8",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R1.2 Review - Renal Histology.pdf",
       "size": 1968652,
       "mtime_ns": 1790698170175053315,
       "sha256": "3636356c86bc8b86e4ac579e0fde04f36fa0f62ae91afc2b050913860843e522",
@@ -83,7 +83,7 @@
     },
     {
       "code": "S9",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.3 Review - Osmolarity and Osmolarity Biochemistry.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R1.3 Review - Osmolarity and Osmolarity Biochemistry.pdf",
       "size": 1348155,
       "mtime_ns": 1790698170649061327,
       "sha256": "9f40e036b0ecd639e8da0045767a7533ce12473d054dada2ae83dd97dcc1fd0c",
@@ -92,11 +92,11 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Diagnostics.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Glomerular Filtration Selectivity.md",
@@ -139,8 +139,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R1 - Kidney Structure, Renal Histology and Osmolarity",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R1 - Kidney Structure, Renal Histology and Osmolarity/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R1 - Kidney Structure, Renal Histology and Osmolarity",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R1 - Kidney Structure, Renal Histology and Osmolarity/_pictures-by-lecture.json",
     "candidates_inspected": 52,
     "selected": 8,
     "exact_duplicates_skipped": 0,
@@ -161,7 +161,7 @@
   },
   "visual_assets": [
     {
-      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Anatomy & Histology/Kidney Anatomy - Diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Anatomy & Histology/Kidney Anatomy - Diagram.png",
       "vault_path": "Renal/Other/Media/R1 - Kidney Anatomy - Diagram.png",
       "sha256": "6fde436f5e3ca1f3ca72a37ce26be9d429686868dc69c6364d61a2f7787925ab",
       "caption": "Kidney regions and collecting route. Existing master-library image, used only to anchor the anatomy taught in S6 pp. 2–3.",
@@ -169,7 +169,7 @@
       "destination_visual_review": "passed"
     },
     {
-      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Renal Physiology/Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Renal Physiology/Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png",
       "vault_path": "Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png",
       "sha256": "1cdc77c4a03224f46a53d01f76769417eaf2ec6fca80d7928e1f17e67bcccac5",
       "caption": "Cortical versus juxtamedullary nephron positions and loop lengths. Existing UWorld-labeled library illustration, aligned to S1 p. 4. Both glomeruli remain in cortex.",
@@ -177,7 +177,7 @@
       "destination_visual_review": "passed"
     },
     {
-      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Renal Physiology/Glomerular Filtration - Diagram.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Renal Physiology/Glomerular Filtration - Diagram.jpg",
       "vault_path": "Renal/Other/Media/R1 - Glomerular Filtration - Diagram.jpg",
       "sha256": "3a9ea131e81f3fdb473d3308e34b2771672d9ff00dc5c25ab70d658d0a6c697a",
       "caption": "Blood-to-urinary-space orientation through endothelium, basement membrane, and podocyte layer. Existing UWorld-labeled library image, aligned to S6 p. 7.",
@@ -185,7 +185,7 @@
       "destination_visual_review": "passed"
     },
     {
-      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Renal Physiology/Juxtaglomerular Apparatus - Diagram (2).jpg",
+      "source_path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Renal Physiology/Juxtaglomerular Apparatus - Diagram (2).jpg",
       "vault_path": "Renal/Other/Media/R1 - Juxtaglomerular Apparatus - Diagram (2).jpg",
       "sha256": "b3056a805d8ec69f4b3774c4df973b78af23c1dbfef16f24d66a8ccea588fb14",
       "caption": "Vascular-pole relationships of macula densa, juxtaglomerular cells, and extraglomerular mesangium. Existing UWorld-labeled library image, aligned to S8 pp. 1 and 6–8.",
@@ -193,7 +193,7 @@
       "destination_visual_review": "passed"
     },
     {
-      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Fluids & Electrolytes/Tonicity.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/Fluids & Electrolytes/Tonicity.jpg",
       "vault_path": "Renal/Other/Media/R1 - Tonicity.jpg",
       "sha256": "428f2bf4b67526eb10452473dc8f442c251d53751868c826578167407d8833d4",
       "caption": "Isotonic, hypertonic, and hypotonic effects on cell volume. Existing master-library image, aligned to S9 pp. 12–13. The comparison assumes the relevant solutes remain effective across the illustrated membrane.",

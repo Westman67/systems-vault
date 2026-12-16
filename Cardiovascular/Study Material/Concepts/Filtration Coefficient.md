@@ -13,6 +13,8 @@ modules:
   - Microcirculation
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Filtration Coefficient (K<sub>fc</sub>)
 

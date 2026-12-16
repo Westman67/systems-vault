@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: neurokinin 3 receptor antagonist
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Veozah

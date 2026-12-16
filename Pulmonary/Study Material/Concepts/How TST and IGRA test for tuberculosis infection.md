@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Diagnostics, Immunology, Clinical]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How TST and IGRA test for tuberculosis infection
@@ -55,5 +58,5 @@ A positive screening test must be followed by assessment for active disease befo
 3. What essential distinction can neither TST nor IGRA make?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|P15 lecture note]]
-- [[Pulmonary/Study Material/Topics/Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]
+- [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 lecture note]]
+- [[Pulmonary - Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]

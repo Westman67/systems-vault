@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Rls.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Rls.pdf",
       "size": 8211056,
       "mtime_ns": 1791321779758856284,
       "sha256": "f64570a71dc6eddeab5135d0a31b1e6a4f3e9ffd59ac0ed2af8a12516d4f8e1c",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
       "size": 126850,
       "mtime_ns": 1791300281754649930,
       "sha256": "c9940edae33f58b430c1cb89d7cafb453029e5f6cf3a113181f16a21eca88a5f",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Lecture Slides.pdf",
       "size": 12770317,
       "mtime_ns": 1791321622199782092,
       "sha256": "0d2b0831d505aa588f68f4b901edf60611ecdb6777d6f0a239efa4abeb452842",
@@ -35,12 +35,12 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Diagnostics.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Micturition and Bladder Control.md"
@@ -61,8 +61,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R10 - Renal Physiology Lecture Review (Physiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R10 - Renal Physiology Lecture Review (Physiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R10 - Renal Physiology Lecture Review (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R10 - Renal Physiology Lecture Review (Physiology)/_pictures-by-lecture.json",
     "candidates_inspected": 28,
     "selected": 14,
     "exact_duplicates_skipped": 0,

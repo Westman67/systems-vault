@@ -5,8 +5,9 @@ type: drug
 system: Renal
 class: dual endothelin/angiotensin receptor antagonist
 tags: [renal, pharmacology]
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Sparsentan
@@ -27,4 +28,4 @@ cssclasses:
 - Which two receptor systems does sparsentan block
 - Which other proteinuria drugs sit beside it
 
-*Further reading:* [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 16) · [[Losartan|Losartan]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 16) · [[Losartan|Losartan]] · [[Renal - Pharmacology|Renal - Pharmacology]]

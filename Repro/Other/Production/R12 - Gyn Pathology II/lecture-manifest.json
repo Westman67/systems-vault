@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R12 Gyn Pathology II RLS.pdf",
       "size": 20834276,
       "mtime_ns": 1793983303898753589,
       "sha256": "3c711ef40f21609bf1905bc84a940ef719803689e5dba5a41cd06d172b525442",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R12 Gyn Pathology II Lecture Slides.pdf",
       "size": 50883638,
       "mtime_ns": 1794426077447681058,
       "sha256": "530f00bd932b18ebea26fb7997f765b874ffbee9f9c58fb20cb7bc827adc9809",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
       "size": 146689,
       "mtime_ns": 1793983303904056547,
       "sha256": "ea20565d7c5093df797500b0558984c71584e700765193f7ae01dabf3652f38f",
@@ -45,8 +45,8 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md",
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin.md",
@@ -72,8 +72,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R12",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R12/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R12",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R12/_extraction_index.csv",
     "source_sha256": {
       "R12 Gyn Pathology II RLS.pdf": "3c711ef40f21609bf1905bc84a940ef719803689e5dba5a41cd06d172b525442"
     },

@@ -9,8 +9,9 @@ system: Endo
 domains:
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Anti-Obesity Medication Mechanisms and Efficacy
@@ -49,4 +50,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 detailed note]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+[[Endo/Lecture/E21 Obesity Medicine - Detailed Notes|E21 detailed note]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]]

@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P18 Radiology - Basic Interpretation of Chest X-Ray RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P18 Radiology - Basic Interpretation of Chest X-Ray RLS.pdf",
       "size": 4203052,
       "mtime_ns": 1788125781750897325,
       "sha256": "b2dbf015a3c908888cfc1fbbb07a57a55a7421db5b5f40a867c1bc3edb5b0d50",
@@ -16,7 +16,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P18 Radiology - Basic Interpretation of Chest X-Ray Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P18 Radiology - Basic Interpretation of Chest X-Ray Tran.pdf",
       "size": 75402,
       "mtime_ns": 1788125793045973113,
       "sha256": "1dc2dbd195834b0da18688f02715b6449add12a3072f5b23f047e4138f6cd873",
@@ -27,9 +27,9 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How mediastinal shift distinguishes collapse effusion and tension pneumothorax.md",
@@ -40,10 +40,10 @@
     ],
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P18 - Basic Interpretation of Chest X-Ray/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P18 Basic Interpretation of Chest X-Ray - Detailed Notes.md"
   },
   "pictures_by_lecture": {
     "excluded": true,

@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R5 - Physiology of Pregnancy (Part 1 and 2)/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R5 — Physiology of Pregnancy (Part 1 and 2)
@@ -1185,12 +1185,12 @@ flowchart TD
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Physiology|Physiology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]]
 - [[Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift|hCG Rescue and the Luteal-Placental Shift]]
 - [[Repro/Study Material/Concepts/Fetoplacental Estriol Synthesis|Fetoplacental Estriol Synthesis]]
 - [[Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback|Parturition and Lactation Positive Feedback]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

@@ -6,6 +6,8 @@ generic_name: Bosentan
 drug_class: endothelin-receptor antagonist
 lectures: [P32]
 status: active
+cssclasses:
+  - study-guide
 ---
 # Bosentan
 
@@ -19,5 +21,5 @@ Blocks endothelin-driven vasoconstriction/remodeling in PAH. It is selected with
 Peripheral edema, nasal congestion, anemia; avoid pregnancy and monitor hemoglobin; liver monitoring is specifically important for bosentan.
 
 ## Related
-- [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]]
+- [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]
 - [[How multidimensional risk assessment guides PAH treatment|PAH risk and treatment]]

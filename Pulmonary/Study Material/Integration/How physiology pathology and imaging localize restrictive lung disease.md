@@ -12,6 +12,9 @@ lectures:
   - P24
   - P25
   - P35
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How physiology, pathology, and imaging localize restrictive lung disease
@@ -64,4 +67,4 @@ A restrictive-looking spirometry trace is only a screening pattern. Air trapping
 - [[How exposure and pathology separate major interstitial lung diseases|Major ILD discriminators]]
 - [[How the respiratory equation of motion separates resistive and elastic loads|Equation of motion]]
 - [[How controller pump and gas exchanger failure localize acute respiratory failure|Acute respiratory failure localization]]
-- [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes|P5]] · [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes|P24]] · [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25]] · [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]]
+- [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5]] · [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24]] · [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25]] · [[P35 Acute Respiratory Failure - Detailed Notes|P35]]

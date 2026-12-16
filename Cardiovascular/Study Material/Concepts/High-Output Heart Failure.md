@@ -12,6 +12,8 @@ modules:
   - Cardiovascular Pathology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # High-Output Heart Failure
 

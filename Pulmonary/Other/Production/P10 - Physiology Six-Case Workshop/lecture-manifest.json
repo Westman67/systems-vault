@@ -7,7 +7,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) RLS.pdf",
       "size": 6165129,
       "mtime_ns": 1787683994266642224,
       "sha256": "0fda3a2043400b4c82b4b7b9db676addf1ed9b5d7743255bec7e0ebd7b56e507",
@@ -15,7 +15,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P10-11 Interactive Workshop Physiologist & Physician Mini-Case Study Review (Physiology) Tran.pdf",
       "size": 143889,
       "mtime_ns": 1787683949309724071,
       "sha256": "8df8b4c87539bbd9c6df4bcc7a7971f867d1cae285d8b55cd8517ea5bf3f5960",
@@ -25,7 +25,7 @@
   "source_slide_count": 57,
   "discovered_derivatives": [
     {
-      "path": "/Users/chriselwell/Desktop/Pulm/PP/PP10-11 Physiology Cases and Practice Question Review Session.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/PP/PP10-11 Physiology Cases and Practice Question Review Session.pdf",
       "kind": "compiled transcript derivative",
       "page_count": 145,
       "sha256": "397ccb05ca30d7377b9bfa093cee18367464d88e699d1b29885d234a65fbfb12",
@@ -42,9 +42,9 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia.md",
@@ -55,10 +55,10 @@
     "integration": [
       "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
     ],
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P10 - Physiology Six-Case Workshop/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P10 - Physiology Six-Case Workshop/P10 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P10 Physiology Six-Case Workshop - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": false,

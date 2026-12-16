@@ -9,8 +9,9 @@ domains:
   - acid-base physiology
   - clinical reasoning
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Anion Gap Interpretation
@@ -50,4 +51,4 @@ $$
 - Why do fixed-acid accumulation and bicarbonate loss affect the gap differently
 - Can the anion gap be calculated numerically for Mary from her case data
 
-*Further reading:* [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes|R9]] (RLS pp. 28–33, 36–41 · Notes pp. 11–12) · [[Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md|R12 detailed notes]] adds seven applied cases · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
+*Further reading:* [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (RLS pp. 28–33, 36–41 · Notes pp. 11–12) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]] adds seven applied cases · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]

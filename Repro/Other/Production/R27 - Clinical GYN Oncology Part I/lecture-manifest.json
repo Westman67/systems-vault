@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R27 Clinical GYN Oncology Part I RLS.pdf",
       "size": 2999319,
       "mtime_ns": 1794418966043155313,
       "sha256": "8153801d600ae96964ce57a4034c33d403d7e70193583f143614411d4b232d56",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R27 Clinical GYN Oncology Part I Lecture Slides.pdf",
       "size": 10514101,
       "mtime_ns": 1794449145451360353,
       "sha256": "7d57756a5804ec5524d87d3c41659d6fdfdca0301311bb5e95d24309a01a14b5",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
       "size": 89531,
       "mtime_ns": 1794449145454367637,
       "sha256": "f9eec226ffd0e6cb2113f1d6a535bcec36dc4ae7ba07d7128c4bf309a63ff33b",
@@ -45,9 +45,9 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md",
-      "Repro/Study Material/Topics/Clinical.md",
-      "Repro/Study Material/Topics/Pharmacology.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch.md",
@@ -71,8 +71,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R27",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R27/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R27",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R27/_extraction_index.csv",
     "source_sha256": {
       "RLS": "8153801d600ae96964ce57a4034c33d403d7e70193583f143614411d4b232d56"
     },

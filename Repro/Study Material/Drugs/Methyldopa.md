@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: centrally acting antihypertensive
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Methyldopa

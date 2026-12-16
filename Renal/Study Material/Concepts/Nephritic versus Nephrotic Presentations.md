@@ -9,8 +9,9 @@ domains:
   - pathology
   - clinical
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Nephritic versus Nephrotic Presentations
@@ -48,4 +49,4 @@ cssclasses:
 - Why is RPGN not itself an etiology or one histologic diagnosis
 - Why does nephrotic-range proteinuria not always establish nephrotic syndrome
 
-*Further reading:* [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 detailed notes]] (RLS pp. 23–26 · transcript pp. 3–4) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37 case studies]] (RLS pp. 14–20, 27–37) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 handout notes]] (Handout pp. 9–14, handout-only source) · [[Renal/Study Material/Topics/Pathology|Pathology]] · [[Renal/Study Material/Topics/Clinical|Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 23–26 · transcript pp. 3–4) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 case studies]] (RLS pp. 14–20, 27–37) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout notes]] (Handout pp. 9–14, handout-only source) · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

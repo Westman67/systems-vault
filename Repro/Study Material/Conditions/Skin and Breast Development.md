@@ -5,7 +5,7 @@ system: Repro
 topic: Skin and breast development
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Skin and Breast Development
@@ -311,5 +311,5 @@ flowchart TD
 - [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators hub]]
 - [[Neonatal and Menopausal Conditions|Neonatal and Menopausal Conditions]] for thyroid autoimmunity
 - [[Cancer|Cancer]] for breast carcinoma
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
+- [[Repro - Pathology|Pathology Topic]]

@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "pre_lecture_transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Pre-Lecture Prep Video Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Pre-Lecture Prep Video Tran.pdf",
       "size": 32631,
       "mtime_ns": 1791944772121619384,
       "sha256": "8a28d6e807eceeb5ff7ec0fe4a366dfcb7283bf6647b52916c067e81d2f8d652",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "atlas",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Atlas.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Atlas.pdf",
       "size": 6174182,
       "mtime_ns": 1791940682462026260,
       "sha256": "ddb930d673f3cb461d27eba577765a5e64c2192a37c634b960f50c539eb497c0",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Lecture Slides.pdf",
       "size": 42946082,
       "mtime_ns": 1791996906020677885,
       "sha256": "cde4437ab17bf68ec070a15f8992a0590bc4fadf6b296c7e28d37f902def2e9a",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "pre_lecture",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Pre Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Pre Lecture.pdf",
       "size": 2379246,
       "mtime_ns": 1791940677314824840,
       "sha256": "e1006c1a8cc9848efcd240a989d9eb0fd7d3eb7646492d2e28326b82a89f314e",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) RLS.pdf",
       "size": 11330662,
       "mtime_ns": 1791940683316347523,
       "sha256": "40af33662363ec26e2a1fe70a7b06e6f8cf46b8ed74943bf5486ca59c212a28d",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
       "size": 97767,
       "mtime_ns": 1791996530236655031,
       "sha256": "9c83bc20a36290c8bf686dcc10bee66d3d0d674f13daec4f349b408a772161fd",
@@ -59,12 +59,12 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Pathology.md",
-      "Renal/Study Material/Topics/Diagnostics.md"
+      "Renal/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md"
@@ -88,8 +88,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/_pictures-by-lecture.json",
     "candidates_inspected": 36,
     "selected": 11,
     "exact_duplicates_skipped": 0,

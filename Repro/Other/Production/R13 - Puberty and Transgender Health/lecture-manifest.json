@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Puberty:Transgender Health RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R13 Puberty:Transgender Health RLS.pdf",
       "size": 3390929,
       "mtime_ns": 1794007070301407122,
       "sha256": "7504fa6c45124c1539d5be60c8f19158c8f5ddbc8dfccab61b26e5524e37be19",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Puberty and Transgender Health Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R13 Puberty and Transgender Health Lecture Slides.pdf",
       "size": 27009277,
       "mtime_ns": 1794426077974119285,
       "sha256": "a598b9d09a8e65818bf95107d702155ee8e7b6ec84847fb115d4fe9070278455",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R13 Pubertal Development Tran.pdf",
       "size": 92983,
       "mtime_ns": 1794007069926027462,
       "sha256": "ceb87508286ee84bab63aa38829cd9d832acf43d49c34789add02aff8d6a56b1",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "practice_questions",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Puberty:Transgender Health PQs with Answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R13 Puberty:Transgender Health PQs with Answers.pdf",
       "size": 148267,
       "mtime_ns": 1794007070225532479,
       "sha256": "f88e090f5a0d58e4c2a4b6057b9a19b0bab6972f1f2974ed609e4be1dd2008af",
@@ -46,7 +46,7 @@
     },
     {
       "kind": "practice_questions",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Puberty:Transgender Health PQs without Answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R13 Puberty:Transgender Health PQs without Answers.pdf",
       "size": 122858,
       "mtime_ns": 1794007070264211452,
       "sha256": "c659ef27ea77990771a3c11046968cd837c52f111826b51cdbf3bc3a363a3a3c",
@@ -60,8 +60,8 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche.md",
@@ -86,8 +86,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R13",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R13/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R13",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R13/_extraction_index.csv",
     "source_sha256": {
       "R13 Puberty:Transgender Health RLS.pdf": "7504fa6c45124c1539d5be60c8f19158c8f5ddbc8dfccab61b26e5524e37be19"
     },
@@ -163,7 +163,7 @@
     "returned_at": null,
     "additional_sources": [
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
         "files": [
           "Tanner stages of sexual development table - Diagram.png",
           "Delayed puberty table - Diagram.png",
@@ -173,7 +173,7 @@
         ]
       },
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Boards and Beyond Slides",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/Boards and Beyond Slides",
         "files": [
           "Gynecomastia - Clinical Photo.png"
         ]

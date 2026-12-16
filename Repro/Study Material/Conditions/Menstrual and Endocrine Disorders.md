@@ -5,7 +5,7 @@ system: Repro
 topic: Menstrual and endocrine disorders
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Menstrual and Endocrine Disorders
@@ -509,4 +509,4 @@ flowchart TD
 - [[Repro/Study Material/Concepts/GnRH Suppression Pathways|GnRH Suppression Pathways]]
 - [[Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG Axis Feedback and Pulsatility]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] for the feedback axes
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
+- [[Repro - Physiology|Physiology Topic]]

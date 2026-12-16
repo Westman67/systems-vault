@@ -7,8 +7,9 @@ class: nonsteroidal mineralocorticoid receptor antagonist
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Finerenone
@@ -32,4 +33,4 @@ cssclasses:
 - In the CKD strategy it provides nonsteroidal mineralocorticoid blockade to reduce albuminuria
 - The extended comparison was treated as outside the physiology exam when first met and is developed as pharmacology content in the diuretics lecture
 
-*Further reading:* [[Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md|R13]] (transcript pp. 13–15) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (Lecture Slides p. 19 · transcript pp. 11–12) · [[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31]] (RLS p. 15) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (Lecture Slides p. 12 · transcript p. 12) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13]] (transcript pp. 13–15) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (Lecture Slides p. 19 · transcript pp. 11–12) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31]] (RLS p. 15) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (Lecture Slides p. 12 · transcript p. 12) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]

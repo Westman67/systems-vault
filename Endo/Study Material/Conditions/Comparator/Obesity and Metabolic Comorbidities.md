@@ -5,12 +5,12 @@ system: Endo
 topic: obesity and metabolic comorbidities
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Obesity and Metabolic Comorbidities
 
-[[Endo/Endo Hub|Endo Hub]] · [[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Conditions/Conditions Study Review|Conditions Study Review]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 
 > [!info] How to use this note
 > - It puts obesity and the conditions that cause it or travel with it side by side, with a matrix, an exam-clue flowchart, the preclinical versus clinical contrast, and the weight loss thresholds
@@ -203,4 +203,4 @@ flowchart LR
 
 ## Related
 
-[[Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]] · [[Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo/Study Material/Concepts/BMI Limits and Body Composition|BMI Limits and Body Composition]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Diabetes Mellitus|Diabetes Mellitus comparator]] · [[Adrenal Disorders|Adrenal Disorders comparator]]
+[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]] · [[Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo/Study Material/Concepts/BMI Limits and Body Composition|BMI Limits and Body Composition]] · [[Endo - Pathology|Pathology Topic]] · [[Diabetes Mellitus|Diabetes Mellitus comparator]] · [[Adrenal Disorders|Adrenal Disorders comparator]]

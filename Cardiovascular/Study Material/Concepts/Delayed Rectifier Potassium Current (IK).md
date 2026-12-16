@@ -15,6 +15,8 @@ tags:
   - ionic-current
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Delayed Rectifier Potassium Current (IK)
 

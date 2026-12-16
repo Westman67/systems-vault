@@ -10,6 +10,8 @@ domains:
   - Pathology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Cervical Transformation Zone and HPV Susceptibility

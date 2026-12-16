@@ -16,7 +16,7 @@
       "local_visible_destination": "Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes.md#Emphasized Exam Content",
       "topic_routes": [
         {
-          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "topic_path": "Repro/Study Material/Topics/Repro - Clinical.md",
           "section": "Emphasized Exam Content"
         }
       ],
@@ -35,7 +35,7 @@
       "local_visible_destination": "Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes.md#Not Required",
       "topic_routes": [
         {
-          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "topic_path": "Repro/Study Material/Topics/Repro - Pathology.md",
           "section": "Not Required"
         }
       ],
@@ -54,7 +54,7 @@
       "local_visible_destination": "Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes.md#Not Required",
       "topic_routes": [
         {
-          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "topic_path": "Repro/Study Material/Topics/Repro - Pathology.md",
           "section": "Not Required"
         }
       ],

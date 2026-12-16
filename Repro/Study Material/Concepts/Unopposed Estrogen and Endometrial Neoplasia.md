@@ -10,6 +10,8 @@ domains:
   - Physiology
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Unopposed Estrogen and Endometrial Neoplasia

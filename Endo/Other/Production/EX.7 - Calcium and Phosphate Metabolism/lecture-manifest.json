@@ -72,14 +72,14 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
-    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
-    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
-    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
+    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Physiology.md",
-      "Endo/Study Material/Topics/Pathology.md",
-      "Endo/Study Material/Topics/Diagnostics.md"
+      "Endo/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Study Material/Topics/Endo - Diagnostics.md"
     ],
     "concepts": [
       "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
@@ -90,7 +90,7 @@
     "integration": [],
     "lecturer_emphasis_ledger": "Endo/Other/Production/EX.7 - Calcium and Phosphate Metabolism/lecturer-emphasis-ledger.json",
     "photo_integration": "Endo/Other/Production/EX.7 - Calcium and Phosphate Metabolism/photo-integration.json",
-    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md"
     ]

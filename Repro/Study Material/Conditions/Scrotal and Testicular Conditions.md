@@ -5,7 +5,7 @@ system: Repro
 topic: Scrotal and testicular conditions
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Scrotal and Testicular Conditions
@@ -377,4 +377,4 @@ flowchart TD
 - [[Repro/Study Material/Conditions/Repro - Condition Comparators|Condition Comparators hub]]
 - [[Repro/Study Material/Concepts/Testicular Descent and Torsion|Testicular Descent and Torsion]]
 - [[Disorders of Sex Development|Disorders of Sex Development]] for AIS and 5α-reductase deficiency
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Clinical|Clinical Topic]]

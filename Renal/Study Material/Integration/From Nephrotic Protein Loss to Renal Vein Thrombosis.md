@@ -9,6 +9,8 @@ domains:
 lectures:
   - R19
   - R21
+cssclasses:
+  - study-guide
 ---
 
 # From Nephrotic Protein Loss to Renal Vein Thrombosis
@@ -19,4 +21,4 @@ R19 links podocyte injury to substantial urinary protein loss. Its full nephroti
 
 **Study path** Podocyte/barrier injury → nephrotic protein loss → altered coagulation balance → possible renal vein thrombosis. R21 also lists malignancy, extrinsic compression, infection, and trauma as alternative contexts, so keep the vascular differential open. (R21 RLS pp. 22–24)
 
-See [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19 nephrotic pathology]] and [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21 vascular pathology]].
+See [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 nephrotic pathology]] and [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 vascular pathology]].

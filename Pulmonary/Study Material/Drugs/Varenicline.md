@@ -6,6 +6,9 @@ system: Pulmonary
 class: [Partial nicotinic acetylcholine receptor agonist, Tobacco-cessation medication]
 lecture_ids: [P15]
 tags: [pulmonary, smoking-cessation]
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Varenicline
@@ -39,5 +42,5 @@ The lecturer states that varenicline has greater cessation success than bupropio
 - Brief clinician counseling remains valuable
 
 ## Related
-- [[Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md|P15 lecture note]]
+- [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 lecture note]]
 - [[Bupropion|Bupropion]]

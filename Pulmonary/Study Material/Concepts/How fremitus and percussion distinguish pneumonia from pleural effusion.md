@@ -7,6 +7,8 @@ domains:
   - Clinical
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How do fremitus and percussion distinguish pneumonia from pleural effusion
@@ -44,4 +46,4 @@ E[Pleural fluid separates lung from chest wall] --> F[Vibration transmission dec
 
 ## Lecture link
 
-[[Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/P12 - Detailed Notes.md|P12 Approach to Pulmonary Abnormalities]]
+[[P12 Approach to Pulmonary Abnormalities - Detailed Notes|P12 Approach to Pulmonary Abnormalities]]

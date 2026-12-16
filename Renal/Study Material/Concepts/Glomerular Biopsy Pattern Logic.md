@@ -4,7 +4,7 @@ type: concept
 system: Renal
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Glomerular Biopsy Pattern Logic
@@ -54,4 +54,4 @@ cssclasses:
     - It uses legacy MPGN type I and type II wording, which is not assumed to be the exact current equivalent
     - This is a handout-only connection because no RLS was supplied
 
-*Further reading:* [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18]] (RLS pp. 20–40, 45–87 · transcript pp. 3–17) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14 biopsy foundations]] · [[Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md|R34]] (RLS pp. 9–96 · Lecture Slides pp. 68–69) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 16–20, 30–31) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 handout notes]] (Handout pp. 12–17)
+*Further reading:* [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18]] (RLS pp. 20–40, 45–87 · transcript pp. 3–17) · [[R14 Intro to Renal Pathology - Detailed Notes|R14 biopsy foundations]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34]] (RLS pp. 9–96 · Lecture Slides pp. 68–69) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 16–20, 30–31) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout notes]] (Handout pp. 12–17)

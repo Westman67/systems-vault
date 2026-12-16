@@ -7,6 +7,9 @@ class: [Macrolide antibiotic]
 tags: [pulmonary, pharmacology, copd]
 lecture_ids: [P34]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Azithromycin
@@ -38,5 +41,5 @@ Azithromycin is a selected exacerbation-prevention option; roflumilast is favore
 - The source reports reduced exacerbation frequency/quality-of-life benefit overall but no significant extra benefit in the baseline chronic-bronchitis subgroup.
 
 ## Related links
-- [[Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes|P34]]
-- [[Roflumilast]] · [[How GOLD airflow grade ABE group and eosinophils guide COPD treatment]] · [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
+- [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
+- [[Roflumilast]] · [[How GOLD airflow grade ABE group and eosinophils guide COPD treatment]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]

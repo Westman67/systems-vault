@@ -7,7 +7,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P1 Review Histology of the Lungs RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P1 Review Histology of the Lungs RLS.pdf",
       "size": 5529313,
       "mtime_ns": 1787080536423605188,
       "sha256": "42fcbc793a950954e0569d4b884d5b72a5817e9dffceb6784efc6aeba6d8336b",
@@ -15,7 +15,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P1 Review Histology of the Lungs Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P1 Review Histology of the Lungs Lecture Slides.pdf",
       "size": 10109822,
       "mtime_ns": 1787243720416364350,
       "sha256": "2de3724d8a4117caea43db9a751e8bf843bbb16ec31039cd1ae4c104df07c655",
@@ -23,7 +23,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P1 Review Histology of the Lungs Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P1 Review Histology of the Lungs Tran.pdf",
       "size": 37236,
       "mtime_ns": 1787080552605465134,
       "sha256": "d92d7d46796f32dee2eeaad636de9107b675330ba75023d840c4046b7c4214d8",
@@ -31,22 +31,22 @@
     },
     {
       "kind": "duplicate-export",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P1 Review Histology of the Lungs.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P1 Review Histology of the Lungs.pdf",
       "size": 10101021,
       "mtime_ns": 1787169597061133208,
       "sha256": "a54f8fefb465acc5be4929dbca2d2ecb25439d9825d310550b9e02b3d5e16c2c",
       "page_count": 16,
       "classification_note": "Visually and textually identical at rendered-page comparison to the annotated-slides export; retained in provenance so no scoped P1 source is silently ignored.",
-      "duplicate_of": "/Users/chriselwell/Desktop/Desktop Download/P1 Review Histology of the Lungs Lecture Slides.pdf"
+      "duplicate_of": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P1 Review Histology of the Lungs Lecture Slides.pdf"
     }
   ],
   "source_slide_count": 17,
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How airway histology changes from trachea to alveolus.md",
@@ -56,10 +56,10 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P1 - Histology of the Respiratory System Review/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/P1 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P1 Histology of the Respiratory System Review - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": true,

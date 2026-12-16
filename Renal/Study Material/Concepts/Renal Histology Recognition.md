@@ -5,8 +5,9 @@ type: concept
 system: Renal
 domains: ["Histology", "Diagnostics"]
 exam_priority: foundational
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Histology Recognition
@@ -46,4 +47,4 @@ cssclasses:
 - Explain which paired features distinguish proximal and distal tubules
 - Trace the urinary pole and vascular pole separately
 
-*Further reading:* [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1]] (S4 pp. 1–5 · S7 pp. 2–10 · S8 pp. 2–14, the course's normal-histology examples and not disease criteria) · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1]] (S4 pp. 1–5 · S7 pp. 2–10 · S8 pp. 2–14, the course's normal-histology examples and not disease criteria) · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

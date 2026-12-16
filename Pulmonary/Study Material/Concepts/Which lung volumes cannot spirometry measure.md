@@ -8,6 +8,9 @@ domains:
   - Diagnostics
   - Physiology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Which lung volumes cannot spirometry measure
@@ -25,12 +28,12 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P2 — Structure and Volumes|Running Study Guide — P2]]
-- [[Pulmonary/Study Material/Topics/Physiology#P2 — Structure and Volumes|Physiology — P2]]
-- [[Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes|Lecture note]]
+- [[Pulmonary - Physiology#P2 — Structure and Volumes|Physiology — P2]]
+- [[P2 Structure and Volumes - Detailed Notes|Lecture note]]
 
 <!-- lecture:P37:start -->
 ## P37 workshop update
 P37 reinforces that RV cannot be exhaled into a spirometer, so FRC and TLC also require a static lung-volume method. The body box was contextualized but its detailed mechanics were not required.
 
-**Lecture:** [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]]
+**Lecture:** [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|P37]]
 <!-- lecture:P37:end -->

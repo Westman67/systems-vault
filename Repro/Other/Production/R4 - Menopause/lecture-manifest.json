@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R4 Menopause RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R4 Menopause RLS.pdf",
       "size": 3763923,
       "mtime_ns": 1793202664386888589,
       "sha256": "6d0528007907aa3d51980e475fa7cf8592aaa07a1efe23ce5d8ff890a7c48e00",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R4 Menopause Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R4 Menopause Lecture Slides.pdf",
       "size": 22733729,
       "mtime_ns": 1794426083088320751,
       "sha256": "137549deb72bfbc7583c49cfad164aa365d8694fca473f84f7daa8f4545b83d9",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R4 Menopause Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R4 Menopause Tran.pdf",
       "size": 111880,
       "mtime_ns": 1793224427359004904,
       "sha256": "5ff799efadccedea2890c368f1031a46e67a40e4a8cff5454f787dccc88f64fc",
@@ -38,7 +38,7 @@
     },
     {
       "kind": "lecture_video",
-      "path": "/Users/chriselwell/Desktop/Repro/Videos/R4 Menopause Movie.mp4",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Videos/R4 Menopause Movie.mp4",
       "size": 35144804,
       "mtime_ns": 1793203401765707253,
       "sha256": "493dfdb77b6c3015b4dd98bad500ef1a815015eca81bf78af22ee61d270c293f",
@@ -51,9 +51,9 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Pharmacology.md",
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Pharmacology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
@@ -94,8 +94,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R4",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R4/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R4",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R4/_extraction_index.csv",
     "source_sha256": {
       "R4 Menopause RLS.pdf": "6d0528007907aa3d51980e475fa7cf8592aaa07a1efe23ce5d8ff890a7c48e00"
     },
@@ -117,7 +117,7 @@
     "secondary_crops_used": []
   },
   "third_party_photos": {
-    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R4",
+    "lecture_folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/Lecture Specific/R4",
     "media_copy_root": "Repro/Other/Media/3rd Party/R4",
     "embedded": [
       "Estrogen and thrombosis risk - Pearl.png",
@@ -134,7 +134,7 @@
     "returned_at": null,
     "additional_sources": [
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
         "files": [
           "Hormone replacement therapy table - Diagram.png"
         ]

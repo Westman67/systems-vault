@@ -12,8 +12,9 @@ lectures:
   - E21
   - E22
   - EX.12
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy

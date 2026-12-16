@@ -13,6 +13,8 @@ modules:
   - Cardiac and Vascular Muscle
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Myosin Light Chain Kinase
 

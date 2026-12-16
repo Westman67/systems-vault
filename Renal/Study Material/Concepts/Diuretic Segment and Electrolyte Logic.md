@@ -8,8 +8,9 @@ domains:
   - pharmacology
   - physiology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Diuretic Segment and Electrolyte Logic
@@ -74,4 +75,4 @@ cssclasses:
 - Why can a loop impair both dilution and concentration while a thiazide impairs only dilution
 - Why is amiloride useful in Liddle syndrome when spironolactone is not
 
-*Further reading:* [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 5–25 · Pre Lecture p. 3) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (RLS pp. 7–24) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 5–25 · Pre Lecture p. 3) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (RLS pp. 7–24) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]

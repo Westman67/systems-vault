@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R17 - Placenta Pathology/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R17 — Placenta Pathology
@@ -433,10 +433,10 @@ cssclasses:
 - [[Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy Condition Comparator]]
 - [[Cancer|Cancer Condition Comparator]]
 - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Pathology|Pathology Topic]]
 - [[Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Complete Versus Partial Hydatidiform Mole]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 GU Gyn Anatomy Physiology Through Imaging]]
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

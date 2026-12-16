@@ -5,8 +5,9 @@ type: drug
 system: Renal
 class: intravenous calcium salt
 tags: [renal, electrolytes]
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Calcium Gluconate
@@ -42,4 +43,4 @@ flowchart LR
 
 *Schematic · stabilize, shift, remove*
 
-*Further reading:* [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32]] (RLS p. 9 · transcript pp. 2–3 · Pre Lecture p. 1) · [[Renal/Study Material/Topics/Clinical.md|Clinical]] · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]]
+*Further reading:* [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32]] (RLS p. 9 · transcript pp. 2–3 · Pre Lecture p. 1) · [[Renal - Clinical|Renal - Clinical]] · [[Renal - Pharmacology|Renal - Pharmacology]]

@@ -6,7 +6,7 @@ layer: Drugs
 status: complete
 source: Endo/Study Material/Drugs/
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Endo Drugs
@@ -562,7 +562,7 @@ flowchart LR
 
 *Sources* [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29]] RLS pp. 42, 44, Lecture Slides pp. 42–44, Transcript Part 2 pp. 5–6 · [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6]] · [[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9]]
 
-*Further reading:* [[Endo/Study Material/Drugs/Bromocriptine|Bromocriptine]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]]
+*Further reading:* [[Endo/Study Material/Drugs/Bromocriptine|Bromocriptine]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 
 ## 6. Lowering or blocking cortisol
 
@@ -676,7 +676,7 @@ flowchart TD
 | **Etomidate** | 11β-hydroxylase at subhypnotic doses | **Rapid IV in emergencies** | Off-label and adrenal suppression |
 | **Mifepristone** | Glucocorticoid receptor | Cushing-related hyperglycemia | **Cortisol stays high** and exclude pregnancy |
 
-*Further reading:* [[Endo/Study Material/Drugs/Ketoconazole|Ketoconazole]] · [[Endo/Study Material/Drugs/Metyrapone|Metyrapone]] · [[Endo/Study Material/Drugs/Etomidate|Etomidate]] · [[Endo/Study Material/Drugs/Mifepristone|Mifepristone]] · [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
+*Further reading:* [[Endo/Study Material/Drugs/Ketoconazole|Ketoconazole]] · [[Endo/Study Material/Drugs/Metyrapone|Metyrapone]] · [[Endo/Study Material/Drugs/Etomidate|Etomidate]] · [[Endo - Mifepristone|Endo - Mifepristone]] · [[Endo - Drug Comparator|Endo - Drug Comparator]]
 
 ## Drug-to-adverse-effect map
 
@@ -702,4 +702,4 @@ flowchart TD
 - Contrast pioglitazone with the SGLT2 inhibitors in heart failure
 - Why is severe sulfonylurea overdose treated with octreotide
 
-*Further reading:* [[Endo/Study Material/Drugs/Endo Drug Index|Endo Drug Index]] · [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]] · [[Endo/Study Material/Drugs/Hormone Comparator|Hormone Comparator]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+*Further reading:* [[Endo/Study Material/Drugs/Endo Drug Index|Endo Drug Index]] · [[Endo - Drug Comparator|Endo - Drug Comparator]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo - Pharmacology|Pharmacology Topic]]

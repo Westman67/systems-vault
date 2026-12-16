@@ -10,6 +10,8 @@ domains:
   - Infectious Disease
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Urinary Tract Infection Types and Management

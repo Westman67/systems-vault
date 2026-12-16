@@ -7,6 +7,9 @@ system: Pulmonary
 domains:
   - Physiology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How FRC balances lung and chest wall recoil
@@ -24,5 +27,5 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P4 — Mechanics, Compliance and Ventilation|Running Study Guide — P4]]
-- [[Pulmonary/Study Material/Topics/Physiology#P4 — Mechanics, Compliance and Ventilation|Physiology — P4]]
-- [[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/P4 - Detailed Notes|Lecture note]]
+- [[Pulmonary - Physiology#P4 — Mechanics, Compliance and Ventilation|Physiology — P4]]
+- [[P4 Mechanics, Compliance and Ventilation - Detailed Notes|Lecture note]]

@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: urinary analgesic
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Phenazopyridine

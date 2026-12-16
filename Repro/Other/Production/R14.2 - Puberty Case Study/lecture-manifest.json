@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R14.2 Puberty Case Study RLS.pdf",
       "size": 15230658,
       "mtime_ns": 1794007070419524228,
       "sha256": "0ebc805b3b07e2a4f9f09a3ad845e6c1643b83c01754e1868f3fdca32eca2855",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R14.2 Puberty Case Study.pdf",
       "size": 9630510,
       "mtime_ns": 1794007070602419107,
       "sha256": "147ace65fb688100f9f5e6d443152d813078a1a60896765ec2ed71912bbb0966",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
       "size": 131745,
       "mtime_ns": 1794007070562949798,
       "sha256": "ae7fa48e53a08f46e80dcdfda2b2221afe264148840ae7504acebb55ce7506bf",
@@ -44,9 +44,9 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Clinical.md",
-      "Repro/Study Material/Topics/Pharmacology.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence.md",
@@ -72,8 +72,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R14.2",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R14.2/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R14.2",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R14.2/_extraction_index.csv",
     "source_sha256": {
       "R14.2 Puberty Case Study RLS.pdf": "0ebc805b3b07e2a4f9f09a3ad845e6c1643b83c01754e1868f3fdca32eca2855"
     },
@@ -113,7 +113,7 @@
     "returned_at": null,
     "additional_sources": [
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
         "files": [
           "Gonadotropin-releasing hormone analogs table - Diagram.png"
         ]

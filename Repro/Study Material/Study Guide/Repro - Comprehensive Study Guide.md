@@ -6,14 +6,14 @@ status: complete
 source: Repro/Study Material/Study Guide/Repro - Running Study Guide.md
 scope: full-repro-system
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Repro comprehensive study guide
 
 > [!abstract] How to use this guide
 > - Start here for the integrated, topic-organized Repro review
-> - Use the linked **Concept** notes for depth, the completed topics ([[Repro/Study Material/Topics/Completed/Physiology - Completed|Physiology]], [[Repro/Study Material/Topics/Completed/Pathology - Completed|Pathology]], [[Repro/Study Material/Topics/Completed/Clinical - Completed|Clinical]], and [[Repro/Study Material/Topics/Completed/Pharmacology - Completed|Pharmacology]]) for subject rundowns, the [[Repro/Study Material/Concepts/Completed/Repro Concepts - Completed|completed Concepts]] and [[Repro/Study Material/Drugs/Completed/Repro Drugs - Completed|completed Drugs]] reviews, the [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]], and the canonical **lecture detailed notes** for source-grounded orientation
+> - Use the linked **Concept** notes for depth, the completed topics ([[Repro - Physiology - Completed|Physiology]], [[Repro - Pathology - Completed|Pathology]], [[Repro - Clinical - Completed|Clinical]], and [[Repro - Pharmacology - Completed|Pharmacology]]) for subject rundowns, the [[Repro/Study Material/Concepts/Completed/Repro Concepts - Completed|completed Concepts]] and [[Repro/Study Material/Drugs/Completed/Repro Drugs - Completed|completed Drugs]] reviews, the [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]], and the canonical **lecture detailed notes** for source-grounded orientation
 > - Sections 17 to 32 extend the review through pathology, clinical reasoning, imaging, nutrition, and pharmacology
 > - Original lecture images keep their source captions
 > - **Bold** marks high-yield points such as course-emphasized mechanisms, thresholds, discriminators, and board-style clues
@@ -421,7 +421,7 @@ flowchart TD
 
 *3rd Party, R1 · Table · Emergency contraception*
 
-*Further reading:* [[Repro/Study Material/Drugs/Levonorgestrel|levonorgestrel]] · [[Repro/Study Material/Drugs/Norgestrel|norgestrel]] · [[Repro/Study Material/Drugs/Mifepristone|mifepristone]] · [[Repro/Study Material/Drugs/Misoprostol|misoprostol]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]]
+*Further reading:* [[Repro/Study Material/Drugs/Levonorgestrel|levonorgestrel]] · [[Repro/Study Material/Drugs/Norgestrel|norgestrel]] · [[Repro - Mifepristone|mifepristone]] · [[Repro/Study Material/Drugs/Misoprostol|misoprostol]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]]
 
 ## 8. Menopause
 
@@ -1911,7 +1911,7 @@ flowchart TD
 > [!note] What the lecturer stresses
 > - The lecturer polls alpha-1 signaling, ceftriaxone and gyrase mechanisms, and norepinephrine at beta-3 receptors
 
-*Further reading:* [[Repro/Study Material/Drugs/Tamsulosin|Tamsulosin]] · [[Repro/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]]
+*Further reading:* [[Repro - Tamsulosin|Repro - Tamsulosin]] · [[Repro/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]]
 
 ## 33. Retrieval checklist and scope limits
 
@@ -1968,4 +1968,4 @@ flowchart TD
 | **Tamsulosin, finasteride, and dutasteride** | Alpha blocker and 5-alpha reductase inhibitors | Benign prostatic hyperplasia |
 | **Antimuscarinics, mirabegron, and botulinum toxin A** | Bladder drugs | Urge incontinence |
 
-*Further reading:* [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]] · [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organisms Mentioned]] · [[Repro/Lecture/Lecture Index|Lecture Index]]
+*Further reading:* [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]] · [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organisms Mentioned]] · [[Repro - Lecture Index|Repro - Lecture Index]]

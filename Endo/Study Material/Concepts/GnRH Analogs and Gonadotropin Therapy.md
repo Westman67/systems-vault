@@ -8,8 +8,9 @@ system: Endo
 domains:
   - pharmacology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # GnRH Analogs and Gonadotropin Therapy
@@ -52,4 +53,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology|Peptide and Protein Hormone Pharmacology]] · [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+[[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed note]] · [[Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology|Peptide and Protein Hormone Pharmacology]] · [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pharmacology|Pharmacology Topic]]

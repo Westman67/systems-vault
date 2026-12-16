@@ -9,6 +9,9 @@ domains:
   - Physiology
   - Diagnostics
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How intrinsic and extrinsic restrictive lung disease differ
@@ -33,7 +36,7 @@ Both reduce TLC and often reduce FEV1 and FVC proportionally, preserving or incr
 3. What ratio is usually normal or high? — FEV1/FVC.
 
 ## Related
-- [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes|P5]]
-- [[Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes|P24]]
-- [[Pulmonary/Lecture/P25 - Radiology of Restrictive Lung Disease and Extras/P25 - Detailed Notes|P25]]
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]]
+- [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5]]
+- [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24]]
+- [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]]

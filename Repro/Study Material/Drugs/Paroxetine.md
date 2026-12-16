@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: selective serotonin reuptake inhibitor
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Paroxetine

@@ -10,8 +10,9 @@ domains:
   - physiology
   - histology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Tubuloglomerular Feedback and the JGA
@@ -76,4 +77,4 @@ flowchart LR
 - What happens to each arteriole when macula-densa NaCl falls
 - Why is the low-pressure efferent response only mild
 
-*Further reading:* [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5]] (RLS pp. 6–13, 38–39 · Notes pp. 3–7 · transcript Part 2 pp. 3–6) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]]
+*Further reading:* [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]] (RLS pp. 6–13, 38–39 · Notes pp. 3–7 · transcript Part 2 pp. 3–6) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]]

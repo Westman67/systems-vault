@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: prostaglandin E1 analog
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Misoprostol

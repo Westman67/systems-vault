@@ -4,6 +4,8 @@ type: concept-index
 system: Cardiovascular
 scope: C1-C39
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Cardiovascular Concepts

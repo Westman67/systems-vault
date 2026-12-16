@@ -8,6 +8,9 @@ domains:
   - Physiology
   - Pathology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How surfactant stabilizes differently sized alveoli
@@ -25,5 +28,5 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P3 — Airway and Vascular Flow|Running Study Guide — P3]]
-- [[Pulmonary/Study Material/Topics/Physiology#P3 — Airway and Vascular Flow|Physiology — P3]]
-- [[Pulmonary/Lecture/P3 - Airway and Vascular Flow/P3 - Detailed Notes|Lecture note]]
+- [[Pulmonary - Physiology#P3 — Airway and Vascular Flow|Physiology — P3]]
+- [[P3 Airway and Vascular Flow - Detailed Notes|Lecture note]]

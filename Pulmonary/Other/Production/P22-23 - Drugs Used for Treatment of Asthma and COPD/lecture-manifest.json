@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P22-23 Drugs Used for Treatment of Asthma and COPD RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P22-23 Drugs Used for Treatment of Asthma and COPD RLS.pdf",
       "size": 5668952,
       "mtime_ns": 1788126037377944127,
       "sha256": "ffb8d0d197270f03e6af768c5b8d40b1b24b7bca04d788bb36f8e554c9184faa",
@@ -16,7 +16,7 @@
     },
     {
       "kind": "lecture-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P22-23 Drugs Used for Treatment of Asthma and COPD Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P22-23 Drugs Used for Treatment of Asthma and COPD Lecture Slides.pdf",
       "size": 16449437,
       "mtime_ns": 1788319381621096692,
       "sha256": "0f1f7b5e7840e30d1c9f00168dd2771a3de92eed9eb03954784d490ab982f8e9",
@@ -24,7 +24,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 1.pdf",
       "size": 72418,
       "mtime_ns": 1788311087482304762,
       "sha256": "67e996836f67ef6c3b69b1494d9c47d4067a03b3c1dc0bf8a6cbe5a4c4230025",
@@ -32,7 +32,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
       "size": 96463,
       "mtime_ns": 1788319032016191065,
       "sha256": "fa3890dade1a57a00b4a606d131f080c6803fe1d525f148555ec374d64a229d6",
@@ -43,11 +43,11 @@
   "outputs": {
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Physiology.md",
-      "Pulmonary/Study Material/Topics/Clinical.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How inhaled corticosteroids and beta2 agonists reinforce each other.md",
@@ -76,10 +76,10 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P22-23 - Drugs Used for Treatment of Asthma and COPD/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": false,

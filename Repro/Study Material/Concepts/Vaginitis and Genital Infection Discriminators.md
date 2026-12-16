@@ -10,6 +10,8 @@ domains:
   - Microbiology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Vaginitis and Genital Infection Discriminators

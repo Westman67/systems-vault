@@ -8,7 +8,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P9 Pulmonary Physiology Lecture Review (Physiology) RLS.pdf",
       "size": 8061083,
       "mtime_ns": 1787260329006499629,
       "sha256": "f6311dfc45dd2fba3f8184068d00f68c41cc41cd0a5ced572b015b0bad8d9213",
@@ -20,11 +20,11 @@
     "study_guide": null,
     "topics": [],
     "concepts": [],
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "integration": [],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P9 - Pulmonary Physiology Review/lecturer-emphasis-ledger.json",
-    "detailed_notes": "Pulmonary/Lecture/P9 - Pulmonary Physiology Review/P9 - Detailed Notes.md"
+    "detailed_notes": "Pulmonary/Lecture/P9 Pulmonary Physiology Review - Detailed Notes.md"
   },
   "cache_reuse": {
     "reused": false,

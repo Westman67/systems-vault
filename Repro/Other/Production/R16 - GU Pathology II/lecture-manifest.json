@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R16 GU Pathology II RLS.pdf",
       "size": 9644500,
       "mtime_ns": 1794235608700872045,
       "sha256": "54f5b3f3bb5dc2983a1e22d16e2d987503c2daba6ed392fbd5c44c488e296c3e",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "annotated_slides",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R16 GU Pathology II Lecture Slides.pdf",
       "size": 21224787,
       "mtime_ns": 1794426078761586308,
       "sha256": "cd56f6cab2e84adedb4eb1645006eabbec5266abbcfbc215780fda255231dcec",
@@ -30,7 +30,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R16 GU Pathology II Tran.pdf",
       "size": 85565,
       "mtime_ns": 1794240415999970482,
       "sha256": "790fa6bfe1edbf1848f934cdf30bfd7690985b541d47ffab0298f7974eea0610",
@@ -45,7 +45,7 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Pathology.md"
+      "Repro/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage.md"
@@ -67,8 +67,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R16",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R16/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R16",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R16/_extraction_index.csv",
     "source_sha256": {
       "RLS": "54f5b3f3bb5dc2983a1e22d16e2d987503c2daba6ed392fbd5c44c488e296c3e"
     },

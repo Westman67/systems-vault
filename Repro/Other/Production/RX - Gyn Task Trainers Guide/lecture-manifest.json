@@ -13,7 +13,7 @@
   "sources": [
     {
       "kind": "student_guide",
-      "path": "/Users/chriselwell/Desktop/Repro/Extra/RX Guide 2 Gyn Task Trainers .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Extra/RX Guide 2 Gyn Task Trainers .pdf",
       "size": 415878,
       "mtime_ns": 1793314057630640123,
       "sha256": "7af74068b807493ee44e1be850aa623500bddf234746d80172ca7cad972970ed",
@@ -21,7 +21,7 @@
     },
     {
       "kind": "reading",
-      "path": "/Users/chriselwell/Desktop/Repro/Extra/RX Guide Gyn Task Trainers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Extra/RX Guide Gyn Task Trainers.pdf",
       "size": 169130,
       "mtime_ns": 1793314000267296487,
       "sha256": "0d33abe87ab99cfdbab5d84b52a84f98068c2f5bcd198dcfb8d70a7724ba1dd1",
@@ -29,14 +29,14 @@
     },
     {
       "kind": "web_capture",
-      "path": "/Users/chriselwell/Desktop/Repro/Extra/RX Guide Gyn Task Trainers Stanford.png",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Extra/RX Guide Gyn Task Trainers Stanford.png",
       "size": 8704805,
       "mtime_ns": 1793314285866454254,
       "sha256": "c83d18ee0aff3c14fa4b70cd0a9f8555322854626359a21e2cfe0be1e37eefa6"
     },
     {
       "kind": "lecture_video",
-      "path": "/Users/chriselwell/Desktop/Repro/Videos/RX Guide Pelvic Exam.mp4",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Videos/RX Guide Pelvic Exam.mp4",
       "size": 36087496,
       "mtime_ns": 1793314520234515403,
       "sha256": "9d03986cdcc1a0cbb76b4761a1373c3cbe7026c7969b4e43ea24e12461b3683f",
@@ -44,7 +44,7 @@
     },
     {
       "kind": "lecture_video",
-      "path": "/Users/chriselwell/Desktop/Repro/Videos/RX Guide Breast Exam.mp4",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Videos/RX Guide Breast Exam.mp4",
       "size": 8859270,
       "mtime_ns": 1793314486512613088,
       "sha256": "b4707d8c51bb314042bbdebe454f1a7e7d45f4570f06c63e92463bb0dbb8e2ae",
@@ -132,7 +132,7 @@
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Breast and Pelvic Exam Sequence.md"

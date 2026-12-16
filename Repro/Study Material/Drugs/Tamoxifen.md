@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: selective estrogen receptor modulator
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Tamoxifen

@@ -10,6 +10,8 @@ domains:
   - Radiology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Scrotal and Groin Swelling Imaging Discriminators

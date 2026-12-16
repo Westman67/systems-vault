@@ -6,7 +6,7 @@ layer: Integration
 status: complete
 source: Renal/Study Material/Integration/
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Renal Integration
@@ -60,7 +60,7 @@ flowchart LR
     - CHF with high total-body sodium and low effective perfusion
 - The first osmotic branch must exclude glucose-related hypertonicity and protein or lipid pseudohyponatremia
 
-*Further reading:* [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]] · [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1]] · [[Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes|R2]] (RLS pp. 23–26, 34–49 · transcript Part 6 pp. 3–7) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 13–16) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 12–19, 40–48) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 11–18, 32–46) · [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]]
+*Further reading:* [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]] · [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1]] · [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2]] (RLS pp. 23–26, 34–49 · transcript Part 6 pp. 3–7) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 13–16) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 12–19, 40–48) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 11–18, 32–46) · [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]]
 
 ### Volume Contraction and Glomerular Filtration
 
@@ -120,7 +120,7 @@ flowchart LR
     - Peritubular hydrostatic and oncotic pressures change from 13/32 to 8/38 mmHg
     - **Lower absolute GFR can coexist with greater FF and proximal reclamation**, and these are not measurements from Mr. Krank
 
-*Further reading:* [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]] · [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes|R4]] (RLS p. 3 · Lecture Slides p. 2) · [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5]] (RLS pp. 32–39 · transcript Part 4 pp. 1–3) · [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes|R6]] (RLS pp. 3, 14–17, 22–23 · transcript Parts 1 and 3) · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 3, 5–8, 11–16 · transcript Part 1) · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8]] (RLS pp. 20, 24–29 · transcript Parts 5–6) · [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23]] (RLS pp. 36–41) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (Quick Nugget pp. 2–5) · [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27]] (RLS pp. 7–18 · transcript p. 16) · [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]] · [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]] · [[Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|Tubuloglomerular Feedback and the JGA]] · [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]]
+*Further reading:* [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]] · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4]] (RLS p. 3 · Lecture Slides p. 2) · [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]] (RLS pp. 32–39 · transcript Part 4 pp. 1–3) · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6]] (RLS pp. 3, 14–17, 22–23 · transcript Parts 1 and 3) · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 3, 5–8, 11–16 · transcript Part 1) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 20, 24–29 · transcript Parts 5–6) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23]] (RLS pp. 36–41) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (Quick Nugget pp. 2–5) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27]] (RLS pp. 7–18 · transcript p. 16) · [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]] · [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]] · [[Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|Tubuloglomerular Feedback and the JGA]] · [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]]
 
 ### Why Low GFR Can Coexist with Proteinuria
 
@@ -136,7 +136,7 @@ flowchart LR
 - A person can have low GFR without proteinuria, and not every kidney disease produces it
 - The lecturer says this explanatory question itself is not in the in-house exam
 
-*Further reading:* [[Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria|Why Low GFR Can Coexist with Proteinuria]] · [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1]] · [[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3]] (RLS pp. 23–25 · transcript Part 4 p. 2) · [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]]
+*Further reading:* [[Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria|Why Low GFR Can Coexist with Proteinuria]] · [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1]] · [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] (RLS pp. 23–25 · transcript Part 4 p. 2) · [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]]
 
 ## 2. Electrolytes, diuretics, and acid–base
 
@@ -156,7 +156,7 @@ flowchart LR
 - The lecturer calls **low urine calcium a thiazide-style board clue** and **high urine calcium a loop-style clue**
 - Thiazide-associated hypercalcemia may uncover **primary hyperparathyroidism**, as in the stone case
 
-*Further reading:* [[Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns|Diuretics and Divalent Cation Patterns]] · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] · [[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|R26]] (RLS pp. 9, 13, 19–20, 27, 35 · transcript pp. 6–7, 11–12, 14, 16–17) · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]]
+*Further reading:* [[Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns|Diuretics and Divalent Cation Patterns]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26]] (RLS pp. 9, 13, 19–20, 27, 35 · transcript pp. 6–7, 11–12, 14, 16–17) · [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]]
 
 ### Diuretic Resistance and Electrolyte Tradeoffs
 
@@ -173,7 +173,7 @@ flowchart LR
 | **Loop + MR antagonist** | Reduce aldosterone-driven principal-cell uptake | K⁺ sparing offsets some loss, but **hyperkalemia remains possible** |
 | **Loop + CA inhibitor** | Increase proximal escape of NaHCO₃ to distal targets | Opposing acid–base effects may help selected alkalosis, but **both may waste K⁺** |
 
-*Further reading:* [[Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs|Diuretic Resistance and Electrolyte Tradeoffs]] · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 12–23) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 22–25) · [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17]] (transcript pp. 4–5) · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
+*Further reading:* [[Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs|Diuretic Resistance and Electrolyte Tradeoffs]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 12–23) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 22–25) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]] (transcript pp. 4–5) · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]]
 
 ### Acid-Base and Potassium Reasoning
 
@@ -204,7 +204,7 @@ flowchart LR
 - **Acidemic AKI hyperkalemia and mineralocorticoid hypokalemic alkalosis cannot be explained by serum pH alone**
 - Use the measured serum K⁺ and the whole clinical context, because the acid–base category cannot quantify total-body stores
 
-*Further reading:* [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]] · [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS pp. 17–19) · [[Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes|R8]] (RLS pp. 31–34) · [[Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes|R9]] (RLS p. 25) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] (RLS pp. 6, 12, 22 · transcript pp. 3, 5, 12) · [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 6–7, 23–28 · transcript pp. 5–7, 11–14) · [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]]
+*Further reading:* [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS pp. 17–19) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8]] (RLS pp. 31–34) · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] (RLS p. 25) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] (RLS pp. 6, 12, 22 · transcript pp. 3, 5, 12) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 6–7, 23–28 · transcript pp. 5–7, 11–14) · [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]]
 
 ## 3. Glomerular localization and complications
 
@@ -245,7 +245,7 @@ flowchart LR
 | **Rising creatinine after trauma** | **Muddy-brown granular cast** supports ATN | Tubular injury and AKI rather than a primary glomerular presentation | Myoglobin contribution is plausible, not measured |
 | **Blood pad without RBCs** | Hemoglobin or myoglobin can explain positive heme chemistry | Avoid calling all dipstick blood glomerular hematuria | Requires clinical and laboratory context |
 
-*Further reading:* [[Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization|From Urinalysis to Renal Lesion Localization]] · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS pp. 2–13) · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 7–28) · [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] · [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]]
+*Further reading:* [[Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization|From Urinalysis to Renal Lesion Localization]] · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS pp. 2–13) · [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 7–28) · [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] · [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]]
 
 ### From Nephritic Urine to Glomerular Biopsy
 
@@ -256,7 +256,7 @@ flowchart LR
 - A **low-C3 with normal-C4 postinfectious context** is one branch, not a stand-alone diagnostic rule
 - **Necrotizing crescents** require separating linear anti-GBM from pauci-immune ANCA and immune-complex disease
 
-*Further reading:* [[Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy|From Nephritic Urine to Glomerular Biopsy]] · [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15 urinalysis]] (RLS pp. 23–24, 40–41) · [[Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md|R18 detailed notes]] (RLS pp. 41–87) · [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]]
+*Further reading:* [[Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy|From Nephritic Urine to Glomerular Biopsy]] · [[R15 Urinalysis - Detailed Notes|R15 urinalysis]] (RLS pp. 23–24, 40–41) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 detailed notes]] (RLS pp. 41–87) · [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]]
 
 ### From Nephrotic Protein Loss to Renal Vein Thrombosis
 
@@ -270,7 +270,7 @@ flowchart LR
 - Malignancy, extrinsic compression, infection, and trauma are alternative contexts, so the vascular differential stays open
 - This is a mechanism-to-complication link, not a claim that every nephrotic patient develops thrombosis or that thrombosis proves a specific glomerular histology
 
-*Further reading:* [[Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis|From Nephrotic Protein Loss to Renal Vein Thrombosis]] · [[Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md|R19 nephrotic pathology]] (RLS pp. 2–6 · transcript p. 1) · [[Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md|R21 vascular pathology]] (RLS pp. 22–24)
+*Further reading:* [[Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis|From Nephrotic Protein Loss to Renal Vein Thrombosis]] · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 nephrotic pathology]] (RLS pp. 2–6 · transcript p. 1) · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 vascular pathology]] (RLS pp. 22–24)
 
 ## 4. Congenital anatomy, reflux, and scarring
 
@@ -296,7 +296,7 @@ flowchart LR
 | **Is the renal unit functional** | A separate renal functional study when management depends on contribution |
 | **Is this inherited or syndromic** | Bilaterality, extrarenal cysts, associated lesions, and family or pathology context |
 
-*Further reading:* [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]] · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22]] · [[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|R25]] (RLS pp. 39–45 · transcript p. 13) · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Topics/Pathology|Pathology]] · [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]]
+*Further reading:* [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22]] · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25]] (RLS pp. 39–45 · transcript p. 13) · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]]
 
 ### From Vesicoureteral Reflux to Renal Scarring
 
@@ -329,7 +329,7 @@ flowchart LR
 - **Chronic obstruction** is another route, and UPJ or outlet obstruction is distinguished from reflux when interpreting hydronephrosis
 - Reflux is a risk pathway, not proof that every patient has infection or scarring
 
-*Further reading:* [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|From Vesicoureteral Reflux to Renal Scarring]] · [[Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md|R20 interstitial pathology]] (RLS pp. 31–41 · transcript pp. 5–7) · [[Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md|R22 congenital anatomy]] (RLS pp. 31–40 · congenital transcript pp. 5–6)
+*Further reading:* [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|From Vesicoureteral Reflux to Renal Scarring]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 interstitial pathology]] (RLS pp. 31–41 · transcript pp. 5–7) · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 congenital anatomy]] (RLS pp. 31–40 · congenital transcript pp. 5–6)
 
 ## Related
 

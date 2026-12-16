@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: alpha-1 adrenergic agonist
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Phenylephrine

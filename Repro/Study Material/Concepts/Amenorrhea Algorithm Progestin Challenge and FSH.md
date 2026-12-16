@@ -11,6 +11,8 @@ domains:
   - Endocrinology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Amenorrhea Algorithm Progestin Challenge and FSH

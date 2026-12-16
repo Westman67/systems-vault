@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: Estrogen (synthetic steroidal)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Ethinyl Estradiol

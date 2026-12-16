@@ -15,8 +15,9 @@ lectures:
   - E23
   - EX.7
   - EX.9
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Hypercalcemia and Calcium-Phosphate Workup

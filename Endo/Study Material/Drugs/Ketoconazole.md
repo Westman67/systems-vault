@@ -4,7 +4,7 @@ type: drug
 system: Endo
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Ketoconazole
@@ -18,4 +18,4 @@ cssclasses:
 
 ## Related
 
-- [[Endo/Study Material/Drugs/Drug Comparator|Drug Comparator]]
+- [[Endo - Drug Comparator|Endo - Drug Comparator]]

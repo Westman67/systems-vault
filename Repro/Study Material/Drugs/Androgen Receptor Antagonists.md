@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: non-steroidal antiandrogens (flutamide, bicalutamide, nilutamide, enzalutamide)
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Androgen Receptor Antagonists

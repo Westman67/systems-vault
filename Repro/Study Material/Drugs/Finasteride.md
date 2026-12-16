@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: 5-alpha reductase inhibitor
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Finasteride

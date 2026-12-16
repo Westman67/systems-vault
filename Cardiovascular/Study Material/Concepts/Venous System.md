@@ -15,6 +15,8 @@ modules:
   - Venous System
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Venous System
 

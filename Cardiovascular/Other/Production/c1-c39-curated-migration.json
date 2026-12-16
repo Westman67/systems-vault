@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "C1-C39",
-  "legacy_source": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24",
+  "legacy_source": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24",
   "concepts": [
     "Preload",
     "Afterload",
@@ -151,7 +151,7 @@
   "media_tree_sha256": "6dbc82e55d6e224f2add0d32db1d7f8302b9c19f2da9db5e20c3dcbc01255ada",
   "key_output_hashes": {
     "Cardiovascular/Cardiovascular Hub.md": "c7f60ac217b47d0a4a7ba4e8a42004de8432886c17ef00ee897ab82c53962743",
-    "Cardiovascular/Lecture/Lecture Index.md": "9025ae763782954c0e005eb7ebd11af21c1fe20c0d061c39cce808d09bb2cc40",
+    "Cardiovascular/Lecture/Cardiovascular - Lecture Index.md": "9025ae763782954c0e005eb7ebd11af21c1fe20c0d061c39cce808d09bb2cc40",
     "Cardiovascular/Study Material/Study Guide/Cardiovascular - Running Study Guide.md": "428070b7de37880d615a9420873ab78ac18de808a2fee670e4d6a53109eaa9b3",
     "Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide.md": "ee57ced8b9219039ddc917a369c50f7a8859d4ba021545ca0d4c3b86bd86e118",
     "Cardiovascular/Study Material/Concepts/Cardiovascular Concept Index.md": "3d5e7a046623bce0cdaed36469a81bc1929d927751cd918b11b7e17a9c92543a",

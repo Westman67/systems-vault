@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R0 - Repro Syllabus/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R0 — Repro Syllabus
@@ -407,12 +407,12 @@ cssclasses:
 
 ## Related
 
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
-- [[Repro/Study Material/Topics/Physiology|Physiology Topic]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Pharmacology|Pharmacology Topic]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
+- [[Repro - Physiology|Physiology Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Pharmacology|Pharmacology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
 - [[Repro/Repro Hub|Repro Hub]]

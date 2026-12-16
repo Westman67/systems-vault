@@ -10,6 +10,8 @@ domains:
   - Clinical Reasoning
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Hormone Therapy Timing Hypothesis and Contraindications

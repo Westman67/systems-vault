@@ -11,6 +11,8 @@ domains:
   - Oncology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Cervical Squamous Lesions Screening and Vaccination

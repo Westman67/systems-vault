@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: pure estrogen receptor antagonist
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Fulvestrant

@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "reading",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R8 GU:Gyn:Breast Anatomy and Embryology Review Integumentary System.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R8 GU:Gyn:Breast Anatomy and Embryology Review Integumentary System.pdf",
       "size": 2245975,
       "mtime_ns": 1794426084030063385,
       "sha256": "109e41fdb5534767440d52983d38b84d21e396b8380a628feca8efa946623ee8",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "reading",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R8 GU:Gyn:Breast Anatomy and Embryology Review Urogenital System.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R8 GU:Gyn:Breast Anatomy and Embryology Review Urogenital System.pdf",
       "size": 9990579,
       "mtime_ns": 1794426084185537333,
       "sha256": "add50dc67d69ab09863e6027c034319df78cbe058dcff22f42c239a84b783155",
@@ -35,8 +35,8 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Pathology.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction.md",
@@ -97,7 +97,7 @@
     "returned_at": null,
     "additional_sources": [
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
         "files": [
           "Androgen insensitivity syndrome table - Diagram.png",
           "Congenital penile abnormalities table - Diagram.png",

@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R21 - Clinical Obstetrics Hypertension in Pregnancy/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R21 — Clinical Obstetrics Hypertension in Pregnancy
@@ -454,13 +454,13 @@ cssclasses:
 
 - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Topics/Clinical|Clinical Topic]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
-- [[Repro/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Repro - Clinical|Clinical Topic]]
+- [[Repro - Pathology|Pathology Topic]]
+- [[Repro - Pharmacology|Pharmacology Topic]]
 - [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 Physiology of Pregnancy (Part 1 and 2)]]
 - [[R17 Placenta Pathology - Detailed Notes|R17 Placenta Pathology]]
 - [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 Clinical Gyn Primary and Secondary Amenorrhea]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

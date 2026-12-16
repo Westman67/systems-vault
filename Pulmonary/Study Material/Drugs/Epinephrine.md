@@ -7,6 +7,9 @@ class: adrenergic agonist
 tags: [pulmonary, pharmacology, croup, upper-airway]
 lecture_ids: [P33]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # Epinephrine
 > [!important] Rapid recall
@@ -32,5 +35,5 @@ Barking cough + steeple sign → croup branch → racemic epinephrine and steroi
 
 ## Related
 - [[How epiglottitis and croup differ|Epiglottitis versus croup]]
-- [[Pulmonary/Study Material/Topics/Pharmacology|Pharmacology]]
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]
+- [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]

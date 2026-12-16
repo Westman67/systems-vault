@@ -5,6 +5,8 @@ system: Pulmonary
 domains: [Pathology, Diagnostics, Physiology, Microbiology, Clinical]
 lectures: [P18, P26, P27, P31, P32, P35, P39]
 status: active
+cssclasses:
+  - study-guide
 ---
 # How should pulmonary images be connected to pathology, physiology, and confirmation?
 
@@ -41,4 +43,4 @@ A picture describes structure, not etiology by itself. The same bilateral opacit
 Related retrieval: [[How pathology and imaging converge across five pulmonary syndromes]].
 
 ## Sources
-[[Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes|P18]] · [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]] · [[Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes|P27]] · [[Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes|P31]] · [[Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes|P32]] · [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]] · [[Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes|P39]]
+[[P18 Basic Interpretation of Chest X-Ray - Detailed Notes|P18]] · [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]] · [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27]] · [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|P31]] · [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]] · [[P35 Acute Respiratory Failure - Detailed Notes|P35]] · [[P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|P39]]

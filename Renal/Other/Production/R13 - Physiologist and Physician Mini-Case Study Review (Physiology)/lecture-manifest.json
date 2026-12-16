@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf",
       "size": 1640945,
       "mtime_ns": 1791324895085096087,
       "sha256": "68d0b5918ebcb6e7e55b1f566ff332503fbd67f1f724c4529aa73e317a09a763",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R13 Physiologist and Physician Mini-Case Study Review (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R13 Physiologist and Physician Mini-Case Study Review (Physiology) Lecture Slides.pdf",
       "size": 10182544,
       "mtime_ns": 1791337608743473971,
       "sha256": "2dde6bd0db347ab8d6ad40d39d5c59f80eaaa41b064402bc5c5a35ad09c8ca1d",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R13 Interactive Workshop - Physiologist and Physician Mini-Case Study Review (Physiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R13 Interactive Workshop - Physiologist and Physician Mini-Case Study Review (Physiology) Tran.pdf",
       "size": 172558,
       "mtime_ns": 1791336745524682358,
       "sha256": "77bcefb4badbf0de62c632b71f51f43782388567c6c21b81350b8df126516031",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "quiz",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R13 Physiologist and Physician Mini-Case Study Review (Physiology) Quiz.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R13 Physiologist and Physician Mini-Case Study Review (Physiology) Quiz.pdf",
       "size": 127156,
       "mtime_ns": 1791324895580597581,
       "sha256": "1ac4263b3f82763c2a305ee9eb0f1717cc54f1b7181ad206d234ea58bfd012d7",
@@ -43,14 +43,14 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Pharmacology.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/CKD Endocrine Consequences.md",
@@ -76,8 +76,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/_pictures-by-lecture.json",
     "candidates_inspected": 48,
     "selected": 12,
     "exact_duplicates_skipped": 0,

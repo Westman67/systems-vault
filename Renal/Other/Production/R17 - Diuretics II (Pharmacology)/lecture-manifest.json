@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R17 Diuretics II (Pharmacology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R17 Diuretics II (Pharmacology) RLS.pdf",
       "size": 2089662,
       "mtime_ns": 1791901554943452839,
       "sha256": "7fd9f21caa78dee237219cfe50374abb9f2a89d0bdbb9be1243ef01e78870ef4",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R17 Diuretics II (Pharmacology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R17 Diuretics II (Pharmacology) Lecture Slides.pdf",
       "size": 7420676,
       "mtime_ns": 1791940580151970645,
       "sha256": "93a533785dc05dcca22e40c5bf75dfc2fe9b778a319e4ad4a37a978e123c7014",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R17 Diuretics II (Pharmacology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R17 Diuretics II (Pharmacology) Tran.pdf",
       "size": 77975,
       "mtime_ns": 1791939939674930879,
       "sha256": "785d79c15dc3b7fbb9a823980aee9e1057aaed516f7ea6936512332dd0e76177",
@@ -35,19 +35,19 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R17 Diuretics II (Pharmacology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": null,
     "topics": [
-      "Renal/Study Material/Topics/Pharmacology.md",
-      "Renal/Study Material/Topics/Clinical.md",
-      "Renal/Study Material/Topics/Physiology.md"
+      "Renal/Study Material/Topics/Renal - Pharmacology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Study Material/Topics/Renal - Physiology.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "Renal/Study Material/Drugs/Chlorthalidone.md",
       "Renal/Study Material/Drugs/Amiloride.md",
       "Renal/Study Material/Drugs/Spironolactone.md",
@@ -71,8 +71,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R17 - Diuretics II (Pharmacology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R17 - Diuretics II (Pharmacology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R17 - Diuretics II (Pharmacology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R17 - Diuretics II (Pharmacology)/_pictures-by-lecture.json",
     "candidates_inspected": 20,
     "selected": 4,
     "exact_duplicates_skipped": 0,

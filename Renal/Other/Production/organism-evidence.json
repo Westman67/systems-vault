@@ -5,7 +5,7 @@
   "purpose": "Machine-readable provenance for the organism-centered review.",
   "lectures": {
     "R39": {
-      "detailed_note": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R39 Renal Mystery Illness Questions for Discussion - Detailed Notes.md",
       "rows": [
         {
           "group": "Virus",
@@ -18,7 +18,7 @@
       ]
     },
     "R40": {
-      "detailed_note": "Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R40 Renal Diseases Review Notes - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -63,7 +63,7 @@
       ]
     },
     "R37": {
-      "detailed_note": "Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -76,7 +76,7 @@
       ]
     },
     "R13": {
-      "detailed_note": "Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Virus",
@@ -89,7 +89,7 @@
       ]
     },
     "R11": {
-      "detailed_note": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R11 Micturition (Self-Study) - Detailed Notes.md",
       "rows": [
         {
           "group": "Virus",
@@ -102,7 +102,7 @@
       ]
     },
     "R15": {
-      "detailed_note": "Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R15 Urinalysis - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -179,7 +179,7 @@
       ]
     },
     "R18": {
-      "detailed_note": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -224,7 +224,7 @@
       ]
     },
     "R19": {
-      "detailed_note": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Virus",
@@ -245,7 +245,7 @@
       ]
     },
     "R20": {
-      "detailed_note": "Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R20 Interstitial Diseases (Pathology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -394,7 +394,7 @@
       ]
     },
     "R21": {
-      "detailed_note": "Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R21 Vascular Diseases (Pathology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -423,7 +423,7 @@
       ]
     },
     "R27": {
-      "detailed_note": "Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -444,7 +444,7 @@
       ]
     },
     "R29": {
-      "detailed_note": "Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -473,7 +473,7 @@
       ]
     },
     "R31": {
-      "detailed_note": "Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md",
       "rows": [
         {
           "group": "Virus",
@@ -486,7 +486,7 @@
       ]
     },
     "R33": {
-      "detailed_note": "Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R33 Stones & Obstruction (Urology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -523,7 +523,7 @@
       ]
     },
     "R34": {
-      "detailed_note": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -552,7 +552,7 @@
       ]
     },
     "R36": {
-      "detailed_note": "Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -629,7 +629,7 @@
       ]
     },
     "R41": {
-      "detailed_note": "Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md",
+      "detailed_note": "Renal/Lecture/R41 Renal Gross Specimen Review - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",

@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral Infections of Respiratory Track RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral Infections of Respiratory Track RLS.pdf",
       "size": 3160820,
       "mtime_ns": 1788366448412971088,
       "sha256": "b172e9509d9e0a40b7d806845cb130e53b3c48f504d8b08068a05c4f981367b3",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral Infections of Respiratory Track Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral Infections of Respiratory Track Tran.pdf",
       "size": 64077,
       "mtime_ns": 1788382192309332585,
       "sha256": "fbfa6e49570c5d9635ea5983731c9506422ffbfa5f8b3cafe24687bbf0c7e7cd",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "practice-questions",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral questions.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral questions.pdf",
       "size": 136832,
       "mtime_ns": 1788366448723478947,
       "sha256": "ba6e772be1f6acec14eebd91c0d1b22ca377a7c73b8cc1b153b6f157ae72b35e",
@@ -36,13 +36,13 @@
   ],
   "source_slide_count": 42,
   "outputs": {
-    "detailed_notes": "Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes.md",
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How respiratory viruses differ by genome and clinical pattern.md"
@@ -54,7 +54,7 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/lecturer-emphasis-ledger.json",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"

@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: urinary antimicrobial
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Nitrofurantoin

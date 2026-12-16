@@ -6,6 +6,8 @@ tags: [concept, congenital-heart-disease, cyanotic-heart-disease]
 modules: [Clinical Cardiology]
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # D-Transposition of the Great Arteries
 

@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: RANKL antibody
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Denosumab

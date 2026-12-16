@@ -13,6 +13,8 @@ modules:
   - Cardiac Output and Venous Return
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Respiratory Effects on Venous Return
 

@@ -9,6 +9,9 @@ domains:
   - Pathology
   - Clinical
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How Goodpasture syndrome differs from granulomatosis with polyangiitis
@@ -35,5 +38,5 @@ GP is an anti-glomerular-basement-membrane (anti-GBM) disease: antibodies agains
 3. Why are both classified as "pulmonary-renal syndromes"? — Both simultaneously injure the alveolar-capillary bed (hemorrhage or vasculitis) and the glomerular capillary bed (necrotizing GN), producing combined lung and kidney disease.
 
 ## Related
-- [[Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes|P26]]
-- [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]]
+- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]

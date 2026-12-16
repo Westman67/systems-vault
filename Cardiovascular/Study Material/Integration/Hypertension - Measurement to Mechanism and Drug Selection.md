@@ -13,6 +13,8 @@ modules:
   - Clinical Cardiology
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Hypertension — Measurement to Mechanism and Drug Selection
 

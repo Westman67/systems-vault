@@ -6,6 +6,8 @@ system: Pulmonary
 domains: [Pharmacology, Pathology, Clinical]
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How asthma and COPD drug strategies differ
@@ -35,6 +37,6 @@ The distinction is not that COPD never responds to β2 agonists or steroids. It 
 3. What does increasing SABA use imply about asthma control?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pharmacology]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
+- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pharmacology]]
 - [[How obstructive pathology determines asthma and COPD drug choice|Pathology to drug choice]]

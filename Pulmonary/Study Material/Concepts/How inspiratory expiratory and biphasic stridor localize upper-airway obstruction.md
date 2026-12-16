@@ -5,6 +5,9 @@ type: concept
 system: Pulmonary
 domains: [Physiology, Diagnostics, Clinical]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How inspiratory expiratory and biphasic stridor localize upper-airway obstruction
 > [!question] Central question
@@ -27,6 +30,6 @@ Do not use timing in isolation. Feeding-associated cyanosis/dysphagia points tow
 3. What feeding clue suggests extrinsic compression?
 
 ## Related
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Diagnostics|Diagnostics]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[How intrinsic and extrinsic tracheomalacia differ|Tracheomalacia]]
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]

@@ -6,6 +6,8 @@ generic_name: Ivacaftor
 drug_class: CFTR potentiator
 lectures: [P38]
 status: active
+cssclasses:
+  - study-guide
 ---
 # Ivacaftor
 > [!important] Rapid recall
@@ -18,5 +20,5 @@ Increases opening of surface CFTR, especially gating/residual-function variants 
 Use the agent-specific prescribing information; CFTR modulators require interaction and hepatic review, while inhaled airway-clearance therapies may provoke bronchospasm and should be sequenced within the clearance regimen.
 
 ## Related
-- [[Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes|P38]]
+- [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes|P38]]
 - [[How CFTR mutation class predicts modulator responsiveness]]

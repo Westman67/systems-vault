@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "practice-answers",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Answers.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Answers.pdf",
       "size": 117879,
       "mtime_ns": 1788366458489267016,
       "sha256": "cb6839e28dc8062172678c7c392631a946b09acc78254df8f674f7099f640df7",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Infections RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Infections RLS.pdf",
       "size": 2111763,
       "mtime_ns": 1788366454421157156,
       "sha256": "7ac3dd8b0cc54357c8fd8b4ef7c10115ab026e3b13cb399744f593b215d103b2",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Infections Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Infections Tran.pdf",
       "size": 57120,
       "mtime_ns": 1788387517498732327,
       "sha256": "3e1419eb3c60b861bc2d84d18e199587537f1d1f91dfdaba50d0a36abe42e62f",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "practice-questions",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Questions.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Questions.pdf",
       "size": 87220,
       "mtime_ns": 1788366457676102220,
       "sha256": "52a86700560d6d3e8d13ce74eb49ca6e0172dbd9fa07bc0bfdc9bd290e2141dd",
@@ -44,13 +44,13 @@
   ],
   "source_slide_count": 35,
   "outputs": {
-    "detailed_notes": "Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes.md",
     "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How morphology geography and host status distinguish pulmonary mycoses.md"
@@ -65,7 +65,7 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P30 - Microbiology of Pneumonia - Fungal Infections/lecturer-emphasis-ledger.json",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"

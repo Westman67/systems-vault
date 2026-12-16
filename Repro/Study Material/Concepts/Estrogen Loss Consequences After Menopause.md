@@ -3,6 +3,8 @@ title: Estrogen Loss Consequences After Menopause
 type: concept
 system: Repro
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Estrogen Loss Consequences After Menopause

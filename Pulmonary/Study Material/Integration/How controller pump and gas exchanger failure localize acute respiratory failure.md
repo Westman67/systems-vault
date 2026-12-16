@@ -13,6 +13,9 @@ lectures:
   - P21
   - P26
   - P35
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How controller, pump, and gas-exchanger failure localize acute respiratory failure
@@ -53,4 +56,4 @@ P4 supplies compliance and pressure mechanics; P7 supplies the hypoxemia mechani
 - [[How the respiratory equation of motion separates resistive and elastic loads|Equation of motion]]
 - [[How diffuse alveolar damage produces the phases and outcome of ARDS|DAD and ARDS]]
 - [[How positive pressure ventilation changes lung pressures|Positive-pressure ventilation]]
-- [[Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes|P35]]
+- [[P35 Acute Respiratory Failure - Detailed Notes|P35]]

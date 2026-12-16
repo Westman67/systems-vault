@@ -10,6 +10,8 @@ domains:
   - Pathology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Ovarian Mass Imaging Cystic Versus Solid Pattern

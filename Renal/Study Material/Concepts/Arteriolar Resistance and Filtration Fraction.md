@@ -10,8 +10,9 @@ domains:
   - physiology
   - biophysics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Arteriolar Resistance and Filtration Fraction
@@ -61,4 +62,4 @@ $$
 - What does the asterisk beside efferent constriction qualify
 - Why is 42 mmHg not a universal filtration threshold
 
-*Further reading:* [[Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes|R4]] (RLS pp. 15–20, 23–25 · Notes pp. 6–8 · transcript Part 3 pp. 2–4 · Part 4 pp. 1–3) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]]
+*Further reading:* [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4]] (RLS pp. 15–20, 23–25 · Notes pp. 6–8 · transcript Part 3 pp. 2–4 · Part 4 pp. 1–3) · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]]

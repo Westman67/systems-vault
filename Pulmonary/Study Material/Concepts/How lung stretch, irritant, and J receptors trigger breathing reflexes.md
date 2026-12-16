@@ -10,6 +10,9 @@ domains:
   - Physiology
   - Clinical
 exam_priority: medium
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How lung stretch, irritant, and J receptors trigger breathing reflexes
@@ -27,5 +30,5 @@ exam_priority: medium
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
-- [[Pulmonary/Study Material/Topics/Physiology#P8 — Control of Ventilation|Physiology — P8]]
-- [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes|Lecture note]]
+- [[Pulmonary - Physiology#P8 — Control of Ventilation|Physiology — P8]]
+- [[P8 Control of Ventilation - Detailed Notes|Lecture note]]

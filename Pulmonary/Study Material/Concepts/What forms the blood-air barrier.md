@@ -9,6 +9,9 @@ domains:
   - Histology
   - Physiology
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # What forms the blood-air barrier
@@ -32,6 +35,6 @@ Type II pneumocytes are distinct cuboidal alveolar cells. They occupy much less 
 3. Why does fusion of the basal laminae improve gas exchange?
 
 ## Connected notes
-- [[Pulmonary/Study Material/Topics/Physiology#P1 — Histology of the Respiratory System Review|Physiology — P1]]
+- [[Pulmonary - Physiology#P1 — Histology of the Respiratory System Review|Physiology — P1]]
 - [[Pulmonary - Running Study Guide#P1 — Histology of the Respiratory System Review|Running Study Guide — P1]]
-- [[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/P1 - Detailed Notes|Lecture note]]
+- [[P1 Histology of the Respiratory System Review - Detailed Notes|Lecture note]]

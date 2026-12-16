@@ -11,6 +11,8 @@ domains:
   - Obstetrics
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Gestational Trophoblastic Neoplasia Clues and Molar Management

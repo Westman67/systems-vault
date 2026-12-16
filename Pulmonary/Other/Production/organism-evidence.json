@@ -6,7 +6,7 @@
   "purpose": "Machine-readable provenance for the organism-centered study review; exact lecture rows remain canonical in detailed notes.",
   "lectures": {
     "P12": {
-      "detailed_note": "Pulmonary/Lecture/P12 - Approach to Pulmonary Abnormalities/P12 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P12 Approach to Pulmonary Abnormalities - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -19,7 +19,7 @@
       ]
     },
     "P14": {
-      "detailed_note": "Pulmonary/Lecture/P14 - Introduction to Pulmonary Pathophysiology/P14 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P14 Introduction to Pulmonary Pathophysiology - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -144,7 +144,7 @@
       ]
     },
     "P15": {
-      "detailed_note": "Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -285,7 +285,7 @@
       ]
     },
     "P17": {
-      "detailed_note": "Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P17 Introduction to Respiratory Pathophysiology - Detailed Notes.md",
       "rows": [
         {
           "group": "Fungus",
@@ -298,7 +298,7 @@
       ]
     },
     "P19": {
-      "detailed_note": "Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P19 Obstructive Diseases and Airway Diseases - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -343,7 +343,7 @@
       ]
     },
     "P20": {
-      "detailed_note": "Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P20 Radiology of Obstructive Lung Disease - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -380,7 +380,7 @@
       ]
     },
     "P24": {
-      "detailed_note": "Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -417,7 +417,7 @@
       ]
     },
     "P26": {
-      "detailed_note": "Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -550,7 +550,7 @@
       ]
     },
     "P27": {
-      "detailed_note": "Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -643,7 +643,7 @@
       ]
     },
     "P28": {
-      "detailed_note": "Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -848,7 +848,7 @@
       ]
     },
     "P29": {
-      "detailed_note": "Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -1037,7 +1037,7 @@
       ]
     },
     "P30": {
-      "detailed_note": "Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes.md",
       "rows": [
         {
           "group": "Virus",
@@ -1122,7 +1122,7 @@
       ]
     },
     "P31": {
-      "detailed_note": "Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -1407,7 +1407,7 @@
       ]
     },
     "P32": {
-      "detailed_note": "Pulmonary/Lecture/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/P32 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes.md",
       "rows": [
         {
           "group": "Virus",
@@ -1436,7 +1436,7 @@
       ]
     },
     "P33": {
-      "detailed_note": "Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P33 Otolaryngology - Upper Airway Pathology - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -1649,7 +1649,7 @@
       ]
     },
     "P34": {
-      "detailed_note": "Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -1694,7 +1694,7 @@
       ]
     },
     "P38": {
-      "detailed_note": "Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",
@@ -1715,7 +1715,7 @@
       ]
     },
     "P39": {
-      "detailed_note": "Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes.md",
+      "detailed_note": "Pulmonary/Lecture/P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes.md",
       "rows": [
         {
           "group": "Bacterium",

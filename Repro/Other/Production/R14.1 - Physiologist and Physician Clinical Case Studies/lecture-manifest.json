@@ -14,7 +14,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R14.1 Physiologist & Physician Clinical Case Studies - Interactive Lecture RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R14.1 Physiologist & Physician Clinical Case Studies - Interactive Lecture RLS.pdf",
       "size": 2218351,
       "mtime_ns": 1794007070362414454,
       "sha256": "7abdbc3f0b7253ddbf0081f3d99b14bc767339efd85db6cf414189f03fc6580b",
@@ -22,7 +22,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
       "size": 131745,
       "mtime_ns": 1794007070562949798,
       "sha256": "ae7fa48e53a08f46e80dcdfda2b2221afe264148840ae7504acebb55ce7506bf",
@@ -36,8 +36,8 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
       "Repro/Study Material/Concepts/Labor Definition Cervical Change and Station.md",
@@ -57,8 +57,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R14.1",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R14.1/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R14.1",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R14.1/_extraction_index.csv",
     "source_sha256": {
       "R14.1 Physiologist & Physician Clinical Case Studies - Interactive Lecture RLS.pdf": "7abdbc3f0b7253ddbf0081f3d99b14bc767339efd85db6cf414189f03fc6580b"
     },
@@ -111,7 +111,7 @@
     "returned_at": null,
     "additional_sources": [
       {
-        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "folder": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/3rd Party/First Aid",
         "files": [
           "Apgar score table - Diagram.png",
           "Hormone levels across gestation - Diagram.png"

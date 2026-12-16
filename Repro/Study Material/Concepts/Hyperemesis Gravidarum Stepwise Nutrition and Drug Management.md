@@ -11,6 +11,8 @@ domains:
   - Pharmacology
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Hyperemesis Gravidarum Stepwise Nutrition and Drug Management

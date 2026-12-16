@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) RLS.pdf",
       "size": 1552470,
       "mtime_ns": 1790988443173684298,
       "sha256": "ca50759a8866ae8e12f54eddb5bacbed1ecdf0e3439754ce383224629aa42c5a",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "professor-notes",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Notes.pdf",
       "size": 1377223,
       "mtime_ns": 1790988444621481090,
       "sha256": "5b08f813d35d56224456e2ddc2241d23c1084760304a3cb3fb5399553b4fe07c",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Lecture Slides.pdf",
       "size": 7123951,
       "mtime_ns": 1791137576664238868,
       "sha256": "a82cf2ff14b66bbba236190b389400fe3404ec2ef7155beaf0ce9d217e3cef2b",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 1 Tran.pdf",
       "size": 15180,
       "mtime_ns": 1791123830112013514,
       "sha256": "ded13fec8827749943ee7d67874958c83603f59ea2f6339ef59f4809c461ff28",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 2 Tran.pdf",
       "size": 26264,
       "mtime_ns": 1791133339957316969,
       "sha256": "603655b51734c0382a36c32253a5edbea4138834b3a5bc1beca7722cd6e40e50",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 3 Tran.pdf",
       "size": 53763,
       "mtime_ns": 1791137301127925764,
       "sha256": "3cc29d89c8138c941e3c9b30432dd1290de261a1e2b6c6b02cbddb39070b0061",
@@ -59,7 +59,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 4 Tran.pdf",
       "size": 16324,
       "mtime_ns": 1791137473727717678,
       "sha256": "faa8b89294740ddfeb6ac68488b6dd9680a96931b3a8ffa97dec8af20a484d29",
@@ -67,7 +67,7 @@
     },
     {
       "kind": "quiz",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Quiz.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Quiz.pdf",
       "size": 250363,
       "mtime_ns": 1790988509690165553,
       "sha256": "74baa5e848eac1e89ceafc04c8420496c13e87a3b9f41d5e7346820c66b2cc57",
@@ -75,12 +75,12 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Pharmacology.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Pharmacology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration.md",
@@ -88,7 +88,7 @@
     ],
     "drugs": [
       "Renal/Study Material/Drugs/Furosemide.md",
-      "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "Renal/Study Material/Drugs/Amiloride.md",
       "Renal/Study Material/Drugs/Spironolactone.md",
       "Renal/Study Material/Drugs/Mannitol.md"
@@ -111,8 +111,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/_pictures-by-lecture.json",
     "candidates_inspected": 32,
     "selected": 5,
     "exact_duplicates_skipped": 0,

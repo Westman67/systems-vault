@@ -10,6 +10,9 @@ domains:
   - Physiology
   - Clinical
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Why shunt causes hypoxemia that supplemental oxygen cannot fully correct
@@ -27,6 +30,6 @@ exam_priority: high
 
 ## Connected notes
 - [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Pulmonary/Study Material/Topics/Pathology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Pathology — P7]]
+- [[Pulmonary - Pathology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Pathology — P7]]
 - [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia]]
-- [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes|Lecture note]]
+- [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|Lecture note]]

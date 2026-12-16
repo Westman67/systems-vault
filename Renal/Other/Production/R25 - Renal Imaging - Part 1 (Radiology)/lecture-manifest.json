@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "lecture_slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Lecture Slides.pdf",
       "size": 20671140,
       "mtime_ns": 1792122256537160775,
       "sha256": "eac98c99723e239184d3e29877ca978e20fd294efba7be0147488ce7bc5110cc",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) RLS.pdf",
       "size": 6340874,
       "mtime_ns": 1792091275047791389,
       "sha256": "2bd34ea415801c48cc2fc05f3d64f451ce990ab5b3f1ad86b5019cd9dc5b4291",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Tran.pdf",
       "size": 87412,
       "mtime_ns": 1792116366456249087,
       "sha256": "be92e18f2ef0552ae44d9216ba04b3040a24df9de9beff7422b61acb50ff4976",
@@ -35,13 +35,13 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Diagnostics.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/Choosing Renal Imaging by Question.md"
@@ -59,8 +59,8 @@
     "checked_at": "2026-10-16T09:55:14-04:00"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R25 - Renal Imaging - Part 1 (Radiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R25 - Renal Imaging - Part 1 (Radiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R25 - Renal Imaging - Part 1 (Radiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R25 - Renal Imaging - Part 1 (Radiology)/_pictures-by-lecture.json",
     "candidates_inspected": 19,
     "selected": 10,
     "exact_duplicates_skipped": 0,

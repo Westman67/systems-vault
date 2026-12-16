@@ -9,8 +9,9 @@ domains:
   - physiology
   - pharmacology
 exam_priority: medium
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # POMC Derivatives and Melanocortin Signaling

@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Endo/Other/Production/E32 - Interactive Case-Based Diabetes Review/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Interactive Case-Based Diabetes Review

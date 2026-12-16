@@ -10,6 +10,9 @@ domains:
   - vascular pathology
   - clinical medicine
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How do pulmonary AVMs cause hypoxemia and neurologic complications?
@@ -36,6 +39,6 @@ Pulmonary AVMs are strongly associated with **hereditary hemorrhagic telangiecta
 3. Which history and skin/mucosal findings suggest HHT?
 
 ## Related
-- [[Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
-- [[Pulmonary/Study Material/Topics/Physiology|Physiology]] · [[Pulmonary/Study Material/Topics/Pathology|Pathology]] · [[Pulmonary/Study Material/Topics/Clinical|Clinical]]
+- [[P36 Pulmonary Developmental Anomalies - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
+- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[Why shunt causes hypoxemia that supplemental oxygen cannot fully correct]]

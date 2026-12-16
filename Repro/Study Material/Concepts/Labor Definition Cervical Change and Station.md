@@ -12,6 +12,8 @@ domains:
   - Clinical skills
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Labor Definition Cervical Change and Station

@@ -9,8 +9,9 @@ domains:
   - pathology
   - diagnostics
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Type 1 Versus Type 2 Diabetes Mellitus
@@ -89,4 +90,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29 detailed note]] · [[Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 detailed note]] · [[Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 detailed note]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Diabetes Mellitus|Diabetes Mellitus Condition Comparator]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Topics/Pathology|Pathology Topic]] · [[Endo/Lecture/E32 Interactive Case-Based Diabetes Review - Detailed Notes|E32 detailed note]] · [[Endo/Lecture/E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 detailed note]]
+[[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29 detailed note]] · [[Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 detailed note]] · [[Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 detailed note]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Diabetes Mellitus|Diabetes Mellitus Condition Comparator]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Lecture/E32 Interactive Case-Based Diabetes Review - Detailed Notes|E32 detailed note]] · [[Endo/Lecture/E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 detailed note]]

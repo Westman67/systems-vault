@@ -9,13 +9,16 @@ domains:
 lectures:
   - R1
   - R3
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Why Low GFR Can Coexist with Proteinuria
 
 > [!question] How can total filtration fall while abnormal protein passage increases?
 
-This combines the size/charge barrier taught in [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1]] with R3’s filtration and clinical-marker reasoning. It is a study comparison, not a claim that every reduced-GFR disease produces proteinuria.
+This combines the size/charge barrier taught in [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1]] with R3’s filtration and clinical-marker reasoning. It is a study comparison, not a claim that every reduced-GFR disease produces proteinuria.
 
 | Mechanism | Effect on small freely filtered creatinine and overall GFR | Effect on protein |
 |---|---|---|
@@ -27,4 +30,4 @@ The two directions refer to different quantities. **GFR** is total volume filter
 
 ## Related
 
-[[Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes|R3 detailed notes]] · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Topics/Clinical|Clinical]]
+[[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Clinical|Renal - Clinical]]

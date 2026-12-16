@@ -5,7 +5,7 @@ system: Repro
 topic: Vulvovaginal infections and lesions
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Vulvovaginal Infections and Lesions
@@ -416,4 +416,4 @@ flowchart TD
 - [[Repro/Study Material/Concepts/Vaginitis and Genital Infection Discriminators|Vaginitis and Genital Infection Discriminators]]
 - [[Repro/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia|HPV-Positive and HPV-Negative Vulvar Neoplasia]]
 - [[Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility|Cervical Transformation Zone and HPV Susceptibility]]
-- [[Repro/Study Material/Topics/Pathology|Pathology Topic]]
+- [[Repro - Pathology|Pathology Topic]]

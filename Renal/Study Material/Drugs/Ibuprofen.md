@@ -5,8 +5,9 @@ type: drug
 system: Renal
 class: nonsteroidal anti-inflammatory drug
 tags: [renal, NSAID]
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Ibuprofen
@@ -30,4 +31,4 @@ cssclasses:
     - That illustrative approach must not replace the secondary-cause evaluation
 - The lecture gives no dose or personalized treatment instruction
 
-*Further reading:* [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39]] (RLS pp. 3, 12–13 · Lecture Slides p. 9 · transcript pp. 8–9) · [[Renal/Study Material/Topics/Pharmacology.md|Pharmacology]] · [[Renal/Study Material/Topics/Clinical.md|Clinical]] · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]]
+*Further reading:* [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] (RLS pp. 3, 12–13 · Lecture Slides p. 9 · transcript pp. 8–9) · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md|Aldosterone and Potassium Secretion]]

@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: osteoclast-toxic antiresorptive class
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Bisphosphonates

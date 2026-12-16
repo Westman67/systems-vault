@@ -13,6 +13,8 @@ modules:
   - Clinical Cardiology
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Atherosclerotic Risk — Lipids, Pressure, Plaque and Prevention
 

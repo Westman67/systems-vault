@@ -5,6 +5,8 @@ type: drug
 system: Repro
 class: anti-HER2 monoclonal antibody
 status: source-specific
+cssclasses:
+  - study-guide
 ---
 
 # Trastuzumab

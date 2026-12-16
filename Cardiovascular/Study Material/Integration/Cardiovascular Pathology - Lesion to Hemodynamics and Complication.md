@@ -12,6 +12,8 @@ modules:
   - Electrocardiography
 status: active
 system: Cardiovascular
+cssclasses:
+  - study-guide
 ---
 # Cardiovascular Pathology — Lesion to Hemodynamics and Complication
 

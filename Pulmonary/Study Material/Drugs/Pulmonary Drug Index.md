@@ -3,6 +3,8 @@ title: Pulmonary Drug Index
 type: drug-index
 system: Pulmonary
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Pulmonary Drugs

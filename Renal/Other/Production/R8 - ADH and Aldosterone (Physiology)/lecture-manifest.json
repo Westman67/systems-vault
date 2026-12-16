@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH and Aldosterone (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R8 ADH and Aldosterone (Physiology) RLS.pdf",
       "size": 1647733,
       "mtime_ns": 1790988507854408506,
       "sha256": "b5131952ff1c2da0762fda86b13974a8a655217c6396679c7c34a42234bdbe01",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "professor-notes",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH and Aldosterone (Physiology) Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Extra/R8 ADH and Aldosterone (Physiology) Notes.pdf",
       "size": 637201,
       "mtime_ns": 1790988509041565305,
       "sha256": "20ab3bfe658fb70e44ed964bfb45557152e466162e09328593244f97c32d2620",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "annotated-slides",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH and Aldosterone (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R8 ADH and Aldosterone (Physiology) Lecture Slides.pdf",
       "size": 8733644,
       "mtime_ns": 1791164605544060836,
       "sha256": "7e57c9329b9d806985ec21664ff448e506f5514b94179d4654061c19b2d8d616",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 1 Tran.pdf",
       "size": 14857,
       "mtime_ns": 1791142549719694965,
       "sha256": "13cff05ac490c2a6121a075a821fd7c9bf42716275ddd81c02cb25df32a3b3c3",
@@ -43,7 +43,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 2 Tran.pdf",
       "size": 35813,
       "mtime_ns": 1791143999156714231,
       "sha256": "3c844141d5032c493d37e6fdf84c540a28367e8a86a6d2fa983a7a1fa572ae41",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 3 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 3 Tran.pdf",
       "size": 18312,
       "mtime_ns": 1791144377005200724,
       "sha256": "83c189cb41fd2a4158850a15a57391d7be3b885812ec7e7457be1f3717de524f",
@@ -59,7 +59,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 4 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 4 Tran.pdf",
       "size": 25532,
       "mtime_ns": 1791163113712618578,
       "sha256": "60d696b0ffd8a31388042e860e7ede63221b79cd3080df213801a75f8d3966fc",
@@ -67,7 +67,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 5 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 5 Tran.pdf",
       "size": 21621,
       "mtime_ns": 1791163352632482062,
       "sha256": "7400b5934f181caded45d24285ddca157ebea78568495420a478cfb62429b20a",
@@ -75,7 +75,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 6 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 6 Tran.pdf",
       "size": 25373,
       "mtime_ns": 1791164332019689695,
       "sha256": "54720f141f58c7b5c820b4b8be8bc3d7b9eddd8002dcd60dccc08dc829089b4c",
@@ -83,11 +83,11 @@
     }
   ],
   "outputs": {
-    "detailed_notes": "Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md",
+    "detailed_notes": "Renal/Lecture/R8 ADH and Aldosterone (Physiology) - Detailed Notes.md",
     "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Physiology.md",
-      "Renal/Study Material/Topics/Clinical.md"
+      "Renal/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
       "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
@@ -112,8 +112,8 @@
     ]
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Renal Pictures/R8 - ADH and Aldosterone (Physiology)",
-    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R8 - ADH and Aldosterone (Physiology)/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R8 - ADH and Aldosterone (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Renal/Renal Pictures/R8 - ADH and Aldosterone (Physiology)/_pictures-by-lecture.json",
     "candidates_inspected": 35,
     "selected": 4,
     "exact_duplicates_skipped": 0,

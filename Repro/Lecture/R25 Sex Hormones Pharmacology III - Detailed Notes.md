@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R25 - Sex Hormones Pharmacology III/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R25 — Sex Hormones Pharmacology III
@@ -256,9 +256,9 @@ cssclasses:
 - [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
-- [[Repro/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Repro - Pharmacology|Pharmacology Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R20 Sex Hormones Pharm - Detailed Notes|R20 Sex Hormones Pharm]]
 - [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 Pharmacology Therapy for GU Disorders]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

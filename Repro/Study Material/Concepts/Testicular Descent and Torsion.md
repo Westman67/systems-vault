@@ -10,6 +10,8 @@ domains:
   - Urology
 exam_priority: medium
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Testicular Descent and Torsion

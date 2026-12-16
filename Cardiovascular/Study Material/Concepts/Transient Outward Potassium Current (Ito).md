@@ -13,6 +13,8 @@ tags:
   - ionic-current
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Transient Outward Potassium Current (Ito)
 

@@ -13,6 +13,8 @@ tags:
   - biophysics
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Voltage-Gated Ion Channels
 

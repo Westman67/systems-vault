@@ -4,7 +4,7 @@ type: flowchart-collection
 system: Repro
 status: active
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # All Flowcharts
@@ -4090,7 +4090,7 @@ flowchart TD
 
 ### Physiology Completed topic
 
-[[Repro/Study Material/Topics/Completed/Physiology - Completed|Open the note]]
+[[Repro - Physiology - Completed|Open the note]]
 
 #### Pulsatile signals and the two feedback directions
 

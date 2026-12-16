@@ -8,8 +8,9 @@ domains:
   - diagnostics
   - pathology
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Urinalysis Pattern Localization
@@ -69,4 +70,4 @@ cssclasses:
 - What changes when the blood pad is positive but microscopy finds no RBCs
 - Which sediment clue most strongly supports the glomerular interpretation in the child case
 
-*Further reading:* [[Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md|R15]] (RLS pp. 7–8, 11, 15, 17–28) · [[Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md|R14]] (RLS clinical-presentation section) · [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37]] (RLS pp. 3, 14–17, 21–23, 27–30) · [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 handout notes]] (Handout pp. 5–7, handout-only source) · [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38]] (RLS pp. 17–20 · Lecture Slides pp. 17–20) · [[Renal/Study Material/Topics/Diagnostics|Diagnostics]] · [[Renal/Study Material/Topics/Pathology|Pathology]]
+*Further reading:* [[R15 Urinalysis - Detailed Notes|R15]] (RLS pp. 7–8, 11, 15, 17–28) · [[R14 Intro to Renal Pathology - Detailed Notes|R14]] (RLS clinical-presentation section) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37]] (RLS pp. 3, 14–17, 21–23, 27–30) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout notes]] (Handout pp. 5–7, handout-only source) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] (RLS pp. 17–20 · Lecture Slides pp. 17–20) · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Pathology|Renal - Pathology]]

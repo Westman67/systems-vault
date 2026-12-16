@@ -13,7 +13,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R0 Repro Module Orientation RLS.pdf",
       "size": 6922588,
       "mtime_ns": 1793311621724779257,
       "sha256": "183edd160caa67e652ef6a0e95f3cca0de6c78227dd7ff8883540e95539aefa5",
@@ -21,7 +21,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
       "size": 75388,
       "mtime_ns": 1793311643793187230,
       "sha256": "2e2b05ad14030349d3d58ceb9c67d79dabc85ebd13858fd8e8d189b221e0cbd5",
@@ -29,7 +29,7 @@
     },
     {
       "kind": "syllabus",
-      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Syllabus.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Lectures/R0 Repro Syllabus.pdf",
       "size": 829788,
       "mtime_ns": 1793203298494877670,
       "sha256": "e67baa87b1cabce3a80d9b1aa39f853c776a1567002222ad648ff8923ab61752",
@@ -42,10 +42,10 @@
     "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Physiology.md",
-      "Repro/Study Material/Topics/Pharmacology.md",
-      "Repro/Study Material/Topics/Pathology.md",
-      "Repro/Study Material/Topics/Clinical.md"
+      "Repro/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Study Material/Topics/Repro - Pharmacology.md",
+      "Repro/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [],
     "drugs": [],
@@ -73,8 +73,8 @@
   "study_visuals_schema_version": 1,
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R0",
-    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R0/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R0",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Repro/Repro Pictures/Lecture Slides/R0/_extraction_index.csv",
     "source_sha256": {
       "R0 Repro Module Orientation RLS.pdf": "183edd160caa67e652ef6a0e95f3cca0de6c78227dd7ff8883540e95539aefa5"
     },

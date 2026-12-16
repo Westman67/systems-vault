@@ -11,8 +11,9 @@ domains:
   - pharmacology
   - clinical reasoning
 exam_priority: high
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Vasoactive Control of Renal Filtration
@@ -69,4 +70,4 @@ flowchart LR
 - Which volume state releases ANP, and how does its Na⁺ handling differ from AngII
 - Why can NSAID inhibition of prostaglandins lower GFR
 
-*Further reading:* [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5]] (RLS pp. 17–29 · Notes pp. 9–12 · transcript Part 3 pp. 1–6) · [[Renal/Study Material/Topics/Physiology|Physiology]] · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]] · [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]]
+*Further reading:* [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]] (RLS pp. 17–29 · Notes pp. 9–12 · transcript Part 3 pp. 1–6) · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]]

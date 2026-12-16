@@ -40,19 +40,19 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
-    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
-    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Thyroid Disorders.md",
       "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
-    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Pathology.md",
-      "Endo/Study Material/Topics/Diagnostics.md",
-      "Endo/Study Material/Topics/Pharmacology.md"
+      "Endo/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Study Material/Topics/Endo - Diagnostics.md",
+      "Endo/Study Material/Topics/Endo - Pharmacology.md"
     ],
     "concepts": [
       "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",

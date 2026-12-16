@@ -6,6 +6,9 @@ system: Pulmonary
 domains: [Physiology, Diagnostics, Clinical]
 lecture_ids: [P33, P37]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 # How inspiratory and expiratory flow-volume limbs localize airway obstruction
 
@@ -30,6 +33,6 @@ The direction follows transmural pressure: inspiration tends to narrow a collaps
 3. What separates tracheomalacia from diffuse asthma on the expiratory loop?
 
 ## Related
-- [[Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes|P37]]
-- [[Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes|P33]]
+- [[P37 Advanced Spirometry Review - Interactive Workshop - Detailed Notes|P37]]
+- [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]
 - [[How intrinsic and extrinsic tracheomalacia differ]]

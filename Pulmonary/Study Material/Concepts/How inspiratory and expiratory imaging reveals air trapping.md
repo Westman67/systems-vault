@@ -6,6 +6,8 @@ system: Pulmonary
 domains: [Diagnostics, Radiology, Physiology]
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # How inspiratory and expiratory imaging reveals air trapping
@@ -34,6 +36,6 @@ Do not confuse this with tension pneumothorax. Foreign-body obstruction traps ai
 3. Why is bronchoscopy both diagnostic and therapeutic?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes.md|P20 lecture note]]
+- [[P20 Radiology of Obstructive Lung Disease - Detailed Notes|P20 lecture note]]
 - [[How mediastinal shift distinguishes collapse effusion and tension pneumothorax|Mediastinal shift]]
-- [[Pulmonary/Study Material/Topics/Diagnostics#P20 Radiology of Obstructive Lung Disease|Diagnostics P20]]
+- [[Pulmonary - Diagnostics#P20 Radiology of Obstructive Lung Disease|Diagnostics P20]]

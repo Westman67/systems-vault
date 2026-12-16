@@ -18,6 +18,9 @@ domains:
   - Histology
   - Physiology
   - Pathology
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How structure, surfactant, resistance, and mechanics keep alveoli ventilated
@@ -97,19 +100,19 @@ P10 turns the integrated pathway into six clinical stress tests. Opioid overdose
 P17 reconnects this integrated pathway to introductory pathology. Its fibroelastic framework explains both alveolar interdependence and small-airway tethering, while its layered epithelial defenses show how the exchange surface is protected. It then closes the injury cycle: surviving type II pneumocytes can repopulate a preserved alveolar scaffold, but severe or repetitive injury produces organization, collagen deposition, and fibrosis. Radiographic airspace, interstitial, nodular, and near-normal patterns are structural readouts of which link has failed.
 
 ## Lecture trail
-- [[Pulmonary/Lecture/P1 - Histology of the Respiratory System Review/P1 - Detailed Notes.md|P1 — histologic substrate]]
-- [[Pulmonary/Lecture/P2 - Structure and Volumes/P2 - Detailed Notes.md|P2 — structure and volume compartments]]
-- [[Pulmonary/Lecture/P3 - Airway and Vascular Flow/P3 - Detailed Notes.md|P3 — stability and resistance]]
-- [[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/P4 - Detailed Notes.md|P4 — mechanics and effective ventilation]]
-* [[Pulmonary/Lecture/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/P5 - Detailed Notes.md|P5 functional patterns and positive pressure ventilation]]
-* [[Pulmonary/Lecture/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/P6 - Detailed Notes.md|P6 diffusion and blood transport]]
-* [[Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes.md|P7 causes of hypoxemia and the A-a gradient]]
-* [[Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes.md|P8 neural control of ventilation]]
+- [[P1 Histology of the Respiratory System Review - Detailed Notes|P1 — histologic substrate]]
+- [[P2 Structure and Volumes - Detailed Notes|P2 — structure and volume compartments]]
+- [[P3 Airway and Vascular Flow - Detailed Notes|P3 — stability and resistance]]
+- [[P4 Mechanics, Compliance and Ventilation - Detailed Notes|P4 — mechanics and effective ventilation]]
+* [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5 functional patterns and positive pressure ventilation]]
+* [[P6 Gas Exchange, Part 1 - Pressures, Diffusion and Transport - Detailed Notes|P6 diffusion and blood transport]]
+* [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|P7 causes of hypoxemia and the A-a gradient]]
+* [[P8 Control of Ventilation - Detailed Notes|P8 neural control of ventilation]]
 
-* [[Pulmonary/Lecture/P10 - Physiology Six-Case Workshop/P10 - Detailed Notes.md|P10 six-case mechanism application]]
-* [[Pulmonary/Lecture/P11 - Physiology Practice Question Review/P11 - Detailed Notes.md|P11 practice-question synthesis]]
+* [[P10 Physiology Six-Case Workshop - Detailed Notes|P10 six-case mechanism application]]
+* [[P11 Physiology Practice Question Review - Detailed Notes|P11 practice-question synthesis]]
 
-* [[Pulmonary/Lecture/P17 - Introduction to Respiratory Pathophysiology/P17 - Detailed Notes.md|P17 structure, defense, radiographic patterns, and repair]]
+* [[P17 Introduction to Respiratory Pathophysiology - Detailed Notes|P17 structure, defense, radiographic patterns, and repair]]
 
 ## Connected concepts
 - [[How conducting and respiratory zones differ|How conducting and respiratory zones differ]]

@@ -7,7 +7,7 @@ type: detailed-lecture-note
 status: complete
 source_manifest: Repro/Other/Production/R20 - Sex Hormones Pharm/lecture-manifest.json
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # R20 — Sex Hormones Pharm
@@ -758,10 +758,10 @@ flowchart TD
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
 - [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
-- [[Repro/Study Material/Topics/Pharmacology|Pharmacology Topic]]
+- [[Repro - Pharmacology|Pharmacology Topic]]
 - [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R1 Female Physiology - Detailed Notes|R1 Female Physiology]]
 - [[R4 Menopause - Detailed Notes|R4 Menopause]]
 - [[R13 Puberty and Transgender Health - Detailed Notes|R13 Puberty and Transgender Health]]
-- [[Repro/Lecture/Lecture Index|Lecture Index]]
+- [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

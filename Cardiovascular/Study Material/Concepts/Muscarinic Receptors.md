@@ -15,6 +15,8 @@ modules:
   - Autonomic Pharmacology
 system: Cardiovascular
 status: active
+cssclasses:
+  - study-guide
 ---
 # Muscarinic Receptors
 

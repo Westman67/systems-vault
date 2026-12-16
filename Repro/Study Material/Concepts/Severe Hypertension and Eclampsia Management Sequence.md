@@ -11,6 +11,8 @@ domains:
   - Clinical
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Severe Hypertension and Eclampsia Management Sequence

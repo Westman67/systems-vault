@@ -11,6 +11,8 @@ domains:
   - Neonatology
 exam_priority: high
 status: active
+cssclasses:
+  - study-guide
 ---
 
 # Non-Shivering Thermogenesis

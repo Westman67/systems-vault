@@ -11,7 +11,7 @@
   "sources": [
     {
       "kind": "rls",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) RLS.pdf",
       "size": 4202080,
       "mtime_ns": 1788911115573671084,
       "sha256": "fced8cd4c97baa7d74c424367372bed870a1c12b99668c73d188dacf3b82f325",
@@ -19,7 +19,7 @@
     },
     {
       "kind": "transcript",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
       "size": 81739,
       "mtime_ns": 1788967740007993500,
       "sha256": "9a6ceecb76f81268a80d2eafcc5e5c337e6d83248480793b30c2e44a6f52a137",
@@ -27,7 +27,7 @@
     },
     {
       "kind": "professor-notes",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) Chart.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) Chart.pdf",
       "size": 365406,
       "mtime_ns": 1788911215853583010,
       "sha256": "34dfe936a751e4170ff743ca6064b7502d72aaf7ec17ab92ad2d4ecb69435a94",
@@ -35,7 +35,7 @@
     },
     {
       "kind": "lecture-slides",
-      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P31 Review of Pneumonia Pathology and Pharmacology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/Lectures/P31 Review of Pneumonia Pathology and Pharmacology.pdf",
       "size": 24196582,
       "mtime_ns": 1788969120794033533,
       "sha256": "b4d27bb4d6533451637c4b73994dcce70ee25e576a678134dff23b3eeeb876ac",
@@ -48,15 +48,15 @@
     "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
-    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
-    "detailed_notes": "Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes.md",
+    "detailed_notes": "Pulmonary/Lecture/P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pathology.md",
-      "Pulmonary/Study Material/Topics/Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Clinical.md"
+      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How clinical findings and imaging establish pneumonia without positive cultures.md",

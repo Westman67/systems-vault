@@ -12,11 +12,11 @@ R1 notes are complete. Picture Quiz is not generated or approved.
 
 ## Open the study material
 
-- [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1 detailed notes]]
+- [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]]
 - [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 - [[Renal/Study Material/Topics/Renal Topics Index|Two running Topics]]
 - [[Renal/Study Material/Concepts/Renal Concept Index|Three Concepts]]
-- [[Renal/Renal Hub|Renal Hub]] and [[Renal/Lecture/Lecture Index|Lecture Index]] updated
+- [[Renal/Renal Hub|Renal Hub]] and [[Renal - Lecture Index|Renal - Lecture Index]] updated
 
 The detailed note contains five captioned library images. Source originals remain external and unchanged. No new lecture deck or assembled PDF was created.
 

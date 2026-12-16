@@ -12,6 +12,9 @@ tags: [pulmonary, pharmacology, asthma-copd]
 lecture_ids:
   - P22-23
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # Montelukast
@@ -44,5 +47,5 @@ Unlike zileuton, it blocks the receptor rather than leukotriene synthesis and do
 - It produced faster benefit than an older inhaled steroid in the aspirin-sensitive comparison taught.
 
 ## Related links
-- [[Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md|P22-23 lecture note]]
-- [[Pulmonary/Study Material/Topics/Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
+- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]

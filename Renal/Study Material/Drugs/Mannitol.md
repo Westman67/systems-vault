@@ -8,8 +8,9 @@ class: osmotic diuretic
 tags:
   - renal
   - diuretic
+status: complete
 cssclasses:
-  - renal-guide
+  - study-guide
 ---
 
 # Mannitol
@@ -39,4 +40,4 @@ cssclasses:
 - Mannitol is an effective extracellular osmole that can draw water out of cells and **lower measured serum sodium despite elevated tonicity**
 - This is hypertonic dilution, not the high-lipid or high-protein laboratory artifact called pseudohyponatremia
 
-*Further reading:* [[Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes|R7]] (RLS p. 23 · transcript Part 4 p. 1) · [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16]] (RLS pp. 18–19 · transcript pp. 7–8) · [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24]] (RLS pp. 12–14 · transcript p. 4) · [[Renal/Study Material/Topics/Pharmacology|Pharmacology]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7]] (RLS p. 23 · transcript Part 4 p. 1) · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]] (RLS pp. 18–19 · transcript pp. 7–8) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 12–14 · transcript p. 4) · [[Renal - Pharmacology|Renal - Pharmacology]]

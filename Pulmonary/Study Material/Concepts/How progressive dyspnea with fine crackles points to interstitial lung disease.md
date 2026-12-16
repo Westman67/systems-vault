@@ -4,6 +4,9 @@ type: concept
 system: Pulmonary
 domains: [Clinical, Diagnostics, Pathology]
 exam_priority: high
+status: complete
+cssclasses:
+  - study-guide
 ---
 
 # How progressive dyspnea with fine crackles points to interstitial lung disease
@@ -32,5 +35,5 @@ P13 deliberately preserves diagnostic uncertainty. An earlier clear radiograph a
 3. What should failure of albuterol and tiotropium trigger?
 
 ## Connected notes
-- [[Pulmonary/Lecture/P13 - Pulmonary Problem Solving Exercise Part 1/P13 - Detailed Notes.md|P13 lecture note]]
-- [[Pulmonary/Study Material/Topics/Clinical#P13 Pulmonary Problem Solving Exercise Part 1|Clinical P13]]
+- [[P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes|P13 lecture note]]
+- [[Pulmonary - Clinical#P13 Pulmonary Problem Solving Exercise Part 1|Clinical P13]]
