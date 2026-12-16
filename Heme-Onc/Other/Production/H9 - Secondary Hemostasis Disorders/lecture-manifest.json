@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H9",
+  "title": "Secondary Hemostasis Disorders",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 2 - Hemostasis, Thrombosis and Transfusion",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!9 Secondary Hemostatis Disorders Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!9 Secondary Hemostatis Disorders Transcript.pdf",
+      "size_bytes": 43189,
+      "sha256": "b123a2475f94c3dc49fa0d8404626276d3574e141da3064535b67d48bab40cc6"
+    },
+    {
+      "filename": "!9 RS_Secondary_Hemostasis_Disorders_2026.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!9 RS_Secondary_Hemostasis_Disorders_2026.pdf",
+      "size_bytes": 1142599,
+      "sha256": "ee5d9e5a2dd647dcabcc496bc49c4dc8ba3a8f0634f3e6d72578f39fcec78442"
+    },
+    {
+      "filename": "R NB Secondary Hemostasis Disorders.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Secondary Hemostasis Disorders.pdf",
+      "size_bytes": 110986,
+      "sha256": "a5c1db3bd3e306170bcab708cf325f12282515a87a9c8198f609ab546e4d5a82"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H9 Secondary Hemostasis Disorders - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H15",
+  "title": "Benign Hematology TBL and Hematopathology Lab",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 1 - Benign Hematology and Bone Marrow Failure",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "15 Benign_Heme_TBL_Student.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/15 Benign_Heme_TBL_Student.pdf",
+      "size_bytes": 133395,
+      "sha256": "c3719c6f3f86a92c02af3f13c00d97fc6ca8143972e115a4cd75dc6410492830"
+    },
+    {
+      "filename": "Hematopathology_Lab_Student.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Other/Hematopathology_Lab_Student.docx",
+      "size_bytes": 1046324,
+      "sha256": "2a4d369adb133ff34baec529b5b37a88a96c7be4b2d20c03125fbe8ac74da37d"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H15 Benign Hematology TBL and Hematopathology Lab - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

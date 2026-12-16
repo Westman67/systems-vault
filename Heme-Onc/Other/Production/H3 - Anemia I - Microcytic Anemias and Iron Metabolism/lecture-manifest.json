@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H3",
+  "title": "Anemia I - Microcytic Anemias and Iron Metabolism",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 1 - Benign Hematology and Bone Marrow Failure",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!3 Anemia I Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!3 Anemia I Transcript.pdf",
+      "size_bytes": 43158,
+      "sha256": "d66cc6ebb3d4441b2eaa924dc34bee159279be473b4b4b264ec8ed2035ce9b68"
+    },
+    {
+      "filename": "!3:4 Anemia I:II .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!3:4 Anemia I:II .pdf",
+      "size_bytes": 27560807,
+      "sha256": "dd469795aca75c82a5628097b7faf4d95d7c9066e4e9ddec0a2f8f58c549c2ef"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H3 Anemia I - Microcytic Anemias and Iron Metabolism - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

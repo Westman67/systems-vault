@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H6",
+  "title": "Bone Marrow Failure Syndromes",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 1 - Benign Hematology and Bone Marrow Failure",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!6 Bone Marrow Failure.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!6 Bone Marrow Failure.pdf",
+      "size_bytes": 40543,
+      "sha256": "caeee5226357a7d663a3fe2b94fe0e3948f86d9ef27e04decf593c5f2716d481"
+    },
+    {
+      "filename": "!6 BMF_hematology_module.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!6 BMF_hematology_module.pdf",
+      "size_bytes": 3476380,
+      "sha256": "b3addcdd2152818ad607e4b38a9197c26bd01926e1f72bc6d054771359c698d4"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H6 Bone Marrow Failure Syndromes - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

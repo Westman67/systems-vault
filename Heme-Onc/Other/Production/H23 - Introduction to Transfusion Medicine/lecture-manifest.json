@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H23",
+  "title": "Introduction to Transfusion Medicine",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 2 - Hemostasis, Thrombosis and Transfusion",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "23 Transfusion.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/23 Transfusion.pdf",
+      "size_bytes": 44237,
+      "sha256": "5a0ec4b487986b5c7ae130e7b9335e2f4a3c69fd2c77c1a60ed61c273743a035"
+    },
+    {
+      "filename": "23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/23 Introduction_to_Transfusion_Medicine_3-12-2026.pdf",
+      "size_bytes": 989536,
+      "sha256": "c29779125f563ce0ac9aa0003b649c0777c84dc0bec3cf234ec0d44e08c794fc"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H23 Introduction to Transfusion Medicine - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

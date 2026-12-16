@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H12",
+  "title": "Anticoagulants, Thrombolytics and Antiplatelet Drugs",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 2 - Hemostasis, Thrombosis and Transfusion",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "12 Anticoagulants, Thrombolytics & Anti-Platelet Drugs.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/12 Anticoagulants, Thrombolytics & Anti-Platelet Drugs.pdf",
+      "size_bytes": 81274,
+      "sha256": "8d153af0bcf0de4aecd1773071459bb7661e405cd3f56887dcae8660711295ad"
+    },
+    {
+      "filename": "12 Anticoagulants_Thrombolytics_2026_w_PE_Qs.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/12 Anticoagulants_Thrombolytics_2026_w_PE_Qs.pdf",
+      "size_bytes": 1559698,
+      "sha256": "dde2014765d684c93bc5d82ef5b4ed7be240180351e1903ce2d554732823402c"
+    },
+    {
+      "filename": "R NB Anticoagulants, Anti-Platelets, and Thrombolytics (1).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Anticoagulants, Anti-Platelets, and Thrombolytics (1).pdf",
+      "size_bytes": 106928,
+      "sha256": "ca7ecd630ef333942ed6a0c3fae44aa7e9fdf213ae35902fbb012272213b516e"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H12 Anticoagulants, Thrombolytics and Antiplatelet Drugs - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

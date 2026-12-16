@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H5",
+  "title": "Anemia III - Macrocytic and Megaloblastic Anemias",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 1 - Benign Hematology and Bone Marrow Failure",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!5 Anemia III transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!5 Anemia III transcript.pdf",
+      "size_bytes": 41132,
+      "sha256": "35f65947df4ed2134b506e78aec6107e0b78808b1b26d364281dd5e6572c97b7"
+    },
+    {
+      "filename": "!5 Anemia III.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!5 Anemia III.pdf",
+      "size_bytes": 10415510,
+      "sha256": "62bb2bb646b1a2dbca3f21632ed6a8803d9809291e34d54feacec6d4b841435e"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H5 Anemia III - Macrocytic and Megaloblastic Anemias - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

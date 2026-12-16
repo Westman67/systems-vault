@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H7",
+  "title": "Coagulation Cascades",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 2 - Hemostasis, Thrombosis and Transfusion",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!7 Coagulation Cascades.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!7 Coagulation Cascades.pdf",
+      "size_bytes": 47169,
+      "sha256": "cc7106e4841001703303748a1c18fb12d273fcbc306e8cabc231a6fb5e7a2055"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H7 Coagulation Cascades - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

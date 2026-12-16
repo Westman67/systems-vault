@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H19",
+  "title": "Introduction to Radiation Oncology",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 4 - Neoplasia, Oncology and Chemotherapy",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "19 Radiation Oncology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/19 Radiation Oncology.pdf",
+      "size_bytes": 39522,
+      "sha256": "46720d57fb32404d8d8af914a85b2ba378b4c7738c582ec6149ba8727b92c011"
+    },
+    {
+      "filename": "19 Medical_Student_Rad_Onc_Presentation_03.11.26_1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/19 Medical_Student_Rad_Onc_Presentation_03.11.26_1.pdf",
+      "size_bytes": 2905922,
+      "sha256": "f7cfcfa9503220b555ed938acda005eaa4062c92eda0cfeb9dce99954bfcb989"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H19 Introduction to Radiation Oncology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

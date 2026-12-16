@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H13",
+  "title": "Principles of Neoplasia I",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 4 - Neoplasia, Oncology and Chemotherapy",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "13 Intro to Neoplasia.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/13 Intro to Neoplasia.pdf",
+      "size_bytes": 75041,
+      "sha256": "1ffd1d2dfb292dafe4ea484e898b0800eda5c2bd12652cef597db944c02c4550"
+    },
+    {
+      "filename": "13 ._Neoplasia_Overview_M1_Dr._Lento_Lecture_1_Student_version_2026.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/13 ._Neoplasia_Overview_M1_Dr._Lento_Lecture_1_Student_version_2026.pdf",
+      "size_bytes": 6319560,
+      "sha256": "7960e174ec6ed8abddd2eb9c1e28d659afa3fdd130df192560c29a9f95db6abe"
+    },
+    {
+      "filename": "R NB Principles of Neoplasia and Carcinogenesis.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Principles of Neoplasia and Carcinogenesis.pdf",
+      "size_bytes": 108067,
+      "sha256": "155397f3d105e6862ced819c5eacf25e5dc558e2f209f6d030f5ac2827471be1"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H13 Principles of Neoplasia I - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

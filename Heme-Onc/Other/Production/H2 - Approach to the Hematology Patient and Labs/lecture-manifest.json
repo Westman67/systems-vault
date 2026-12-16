@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H2",
+  "title": "Approach to the Hematology Patient and Labs",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 1 - Benign Hematology and Bone Marrow Failure",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!2 Approach to the Patient & Labs Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!2 Approach to the Patient & Labs Transcript.pdf",
+      "size_bytes": 45736,
+      "sha256": "c443753b622def45bab0fc9ec301a992f5c9b8fb8bcbcdd9858eeb45f9c34ab2"
+    },
+    {
+      "filename": "!2 Approach to the Patient and Labs .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!2 Approach to the Patient and Labs .pdf",
+      "size_bytes": 2865883,
+      "sha256": "416e89c30f396ac4637c5afd472290897aadd95eec4fd0f67bbf1cf88d9401db"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H2 Approach to the Hematology Patient and Labs - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

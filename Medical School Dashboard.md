@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-16T17:49:32-05:00
+generated_at: 2026-12-16T18:05:28-05:00
 cssclasses:
   - study-guide
 ---
@@ -16,7 +16,7 @@ cssclasses:
 
 ## Vault overview
 
-5 systems · 208 lecture manifests · 0 blocking items · 1 provisional/actionable items
+6 systems · 234 lecture manifests · 0 blocking items · 1 provisional/actionable items
 
 | System | Lectures | Source-ready | Blocking | Concepts | Drugs | Integration | Comprehensive guide |
 |---|---:|---:|---:|---:|---:|---|---|
@@ -25,8 +25,9 @@ cssclasses:
 | [[Renal/Renal Hub\|Renal]] | 41 | 41 | 0 | 31 | 24 | 11 notes | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|validated]] |
 | [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | 6 notes | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
 | [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|validated]] |
+| [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | 26 | 26 | 0 | 0 | 5 | 6 notes | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide\|validated]] |
 
-## Year 2 Endo+ study surfaces
+## Endo+ study surfaces
 
 | System | Comprehensive guide | Condition comparators | Quick HY review | Drug comparator | Lectures in one minute | Emphasized exam content |
 |---|---|---|---|---|---|---|
@@ -35,10 +36,11 @@ cssclasses:
 | [[Renal/Renal Hub\|Renal]] | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|Comprehensive Guide]] | [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators\|Condition Comparators]] | [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review\|Quick HY Review]] | [[Renal/Study Material/Drugs/Renal - Drug Comparator\|Drug Comparator]] | [[Renal/Study Material/Study Guide/Renal - Lectures in One Minute\|One-Minute Review]] | [[Renal/Study Material/Study Guide/Renal - Emphasized Exam Content\|Emphasized Content]] |
 | [[Repro/Repro Hub\|Repro]] | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|Comprehensive Guide]] | [[Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators\|Condition Comparators]] | [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review\|Quick HY Review]] | [[Repro/Study Material/Drugs/Repro - Drug Comparator\|Drug Comparator]] | [[Repro/Study Material/Study Guide/Repro - Lectures in One Minute\|One-Minute Review]] | [[Repro/Study Material/Study Guide/Repro - Emphasized Exam Content\|Emphasized Content]] |
 | [[Endo/Endo Hub\|Endo]] | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|Comprehensive Guide]] | [[Endo/Study Material/Conditions/Comparator/Endo - Condition Comparators\|Condition Comparators]] | [[Endo/Study Material/Conditions/Endo - Conditions Quick HY Review\|Quick HY Review]] | [[Endo/Study Material/Drugs/Endo - Drug Comparator\|Drug Comparator]] | [[Endo/Study Material/Study Guide/Endo - Lectures in One Minute\|One-Minute Review]] | [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content\|Emphasized Content]] |
+| [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide\|Comprehensive Guide]] | [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators\|Condition Comparators]] | [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review\|Quick HY Review]] | [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator\|Drug Comparator]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute\|One-Minute Review]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Emphasized Exam Content\|Emphasized Content]] |
 
 ## Actionable attention
 
-> [!success] Zero blocking manifest or source-validation issues across all 208 processed lectures.
+> [!success] Zero blocking manifest or source-validation issues across all 234 processed lectures.
 
 | System | Lecture | Note |
 |---|---|---|
@@ -55,6 +57,7 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 | [[Renal/Renal Hub\|Renal]] | 19 | 21 | 0 | 1 | 60 |
 | [[Repro/Repro Hub\|Repro]] | 30 | 4 | 2 | 0 | 0 |
 | [[Endo/Endo Hub\|Endo]] | 29 | 4 | 13 | 1 | 119 |
+| [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | 0 | 0 | 0 | 26 | 0 |
 
 ## Per-system manifest ledgers
 
@@ -292,3 +295,35 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 > | [[Endo/Lecture/EX RXBricks/EX.10 Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results - Detailed Notes\|EX.10 · Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results]] | guide-only | complete | excluded | awaiting_user_images |
 > | [[Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes\|EX.11 · Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications]] | guide-only | complete | excluded | awaiting_user_images |
 > | [[Endo/Lecture/EX RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes\|EX.12 · Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite]] | guide-only | complete | excluded | awaiting_user_images |
+
+### Heme-Onc (26 lectures)
+
+> [!note]- View all 26 lecture manifests · Open [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]
+> | Lecture | Scope | Source review | Library curation | Picture Quiz |
+> |---|---|---|---|---|
+> | [[Heme-Onc/Lecture/H1 Introduction to Hematology and Neoplasia - Detailed Notes\|H1 · Introduction to Hematology and Neoplasia]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H2 Approach to the Hematology Patient and Labs - Detailed Notes\|H2 · Approach to the Hematology Patient and Labs]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H3 Anemia I - Microcytic Anemias and Iron Metabolism - Detailed Notes\|H3 · Anemia I - Microcytic Anemias and Iron Metabolism]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H4 Anemia II - Normocytic and Hemolytic Anemias - Detailed Notes\|H4 · Anemia II - Normocytic and Hemolytic Anemias]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H5 Anemia III - Macrocytic and Megaloblastic Anemias - Detailed Notes\|H5 · Anemia III - Macrocytic and Megaloblastic Anemias]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H6 Bone Marrow Failure Syndromes - Detailed Notes\|H6 · Bone Marrow Failure Syndromes]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H7 Coagulation Cascades - Detailed Notes\|H7 · Coagulation Cascades]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H8 Primary Hemostasis Disorders - Detailed Notes\|H8 · Primary Hemostasis Disorders]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H9 Secondary Hemostasis Disorders - Detailed Notes\|H9 · Secondary Hemostasis Disorders]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H10 Thrombosis and Thrombophilia - Detailed Notes\|H10 · Thrombosis and Thrombophilia]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H11 Hematology Review and Anemia Case Study - Detailed Notes\|H11 · Hematology Review and Anemia Case Study]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H12 Anticoagulants, Thrombolytics and Antiplatelet Drugs - Detailed Notes\|H12 · Anticoagulants, Thrombolytics and Antiplatelet Drugs]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H13 Principles of Neoplasia I - Detailed Notes\|H13 · Principles of Neoplasia I]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H14 Pathology of Malignant Hematology - Detailed Notes\|H14 · Pathology of Malignant Hematology]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H15 Benign Hematology TBL and Hematopathology Lab - Detailed Notes\|H15 · Benign Hematology TBL and Hematopathology Lab]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H16 Introduction to Clinical Oncology (Grasso Module) - Detailed Notes\|H16 · Introduction to Clinical Oncology (Grasso Module)]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H17 Principles of Neoplasia II - Detailed Notes\|H17 · Principles of Neoplasia II]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H18 Clinical Oncology Cases and Q&A - Detailed Notes\|H18 · Clinical Oncology Cases and Q&A]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H19 Introduction to Radiation Oncology - Detailed Notes\|H19 · Introduction to Radiation Oncology]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H20 Leukemias and Lymphomas - Detailed Notes\|H20 · Leukemias and Lymphomas]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H21 Plasma Cell Dyscrasias - Detailed Notes\|H21 · Plasma Cell Dyscrasias]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H22 Myeloproliferative Neoplasms - Detailed Notes\|H22 · Myeloproliferative Neoplasms]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H23 Introduction to Transfusion Medicine - Detailed Notes\|H23 · Introduction to Transfusion Medicine]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H24 Inherited Cancer Predisposition Syndromes - Detailed Notes\|H24 · Inherited Cancer Predisposition Syndromes]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes\|H25 · Cancer Chemotherapy and Pharmacology of Malignancy]] | notes | complete | excluded | not_recorded |
+> | [[Heme-Onc/Lecture/H26 Hematology and Oncology NBME Review and Neoplasia TBL - Detailed Notes\|H26 · Hematology and Oncology NBME Review and Neoplasia TBL]] | notes | complete | excluded | not_recorded |

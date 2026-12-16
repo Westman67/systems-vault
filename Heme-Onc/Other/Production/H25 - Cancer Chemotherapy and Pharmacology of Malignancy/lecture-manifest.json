@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H25",
+  "title": "Cancer Chemotherapy and Pharmacology of Malignancy",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 4 - Neoplasia, Oncology and Chemotherapy",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "25 Pharmacology of Malignancy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/25 Pharmacology of Malignancy.pdf",
+      "size_bytes": 91015,
+      "sha256": "b4af62322edd8a6bf90884c460f6e44ef37ada188d0fa50fe955ea0d89a90fc5"
+    },
+    {
+      "filename": "25 2026_M1_Heme_Neoplasis_Cancer_Chemo_Guo.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/25 2026_M1_Heme_Neoplasis_Cancer_Chemo_Guo.pdf",
+      "size_bytes": 1503609,
+      "sha256": "0ce78706baedb5ea9ed15bbf8119c829acfdb8104e84f5e94c5e60f55ddd76c4"
+    },
+    {
+      "filename": "R NB Cancer Chemotherapy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Cancer Chemotherapy.pdf",
+      "size_bytes": 103764,
+      "sha256": "9c5f06f20cb04724b3160f4301cdff31f148572665a213e4ce96cf85758666a9"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

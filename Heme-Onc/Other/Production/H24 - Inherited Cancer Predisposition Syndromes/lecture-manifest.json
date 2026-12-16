@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H24",
+  "title": "Inherited Cancer Predisposition Syndromes",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 4 - Neoplasia, Oncology and Chemotherapy",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "24 Inherited Cancer Predisposition Syndromes TS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/24 Inherited Cancer Predisposition Syndromes TS.pdf",
+      "size_bytes": 43746,
+      "sha256": "34b1001909045b8c697d088a6ab05b96b5944b2fecacb3a96de0c3bef510d979"
+    },
+    {
+      "filename": "24 Inherited Cancer Predisposition Syndromes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/24 Inherited Cancer Predisposition Syndromes.pdf",
+      "size_bytes": 2128204,
+      "sha256": "1b9d15ef84c61a6d0a6beef5714279c952baf354e3e9bd43e288beb35d4f4dac"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H24 Inherited Cancer Predisposition Syndromes - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

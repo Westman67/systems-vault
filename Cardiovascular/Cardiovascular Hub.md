@@ -123,3 +123,4 @@ Source *C0 Syllabus pp. 9–10*
 - [[Renal/Renal Hub|Renal Hub]] — RAAS efferent glomerular regulation, diuretic nephron sites (`NKCC2/NCC/ENaC`), EABV volume shifts, bilateral RAS AKI on ACEIs, and IE/vasculitic glomerulonephritis.
 - [[Endo/Endo Hub|Endo Hub]] — secondary hypertension (pheochromocytoma α-first rule, primary aldosteronism, Cushing, thyroid heart), ASCVD–diabetes pharmacology (`SGLT2i`), and metabolic syndrome.
 - [[Repro/Repro Hub|Repro Hub]] — pregnancy-safe HTN drugs (`labetalol, nifedipine, methyldopa`; teratogenic RAAS CI), peripartum cardiomyopathy, and fetal-to-neonatal circulatory transitions.
+- [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] — shared antithrombotic/antiplatelet pharmacology & `HIT`/`APS` (`C23` ↔ `H10`/`H12`), `AL` cardiac amyloidosis (`C21`/`C37` ↔ `H21`), and anthracycline/trastuzumab cardiotoxicity (`H25`).

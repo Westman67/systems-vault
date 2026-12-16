@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H21",
+  "title": "Plasma Cell Dyscrasias",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 3 - Hematologic Malignancies",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "21 Plasma Cell Dyscrasias.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/21 Plasma Cell Dyscrasias.pdf",
+      "size_bytes": 33649,
+      "sha256": "3971c33f448d3b6995b8cb29d371555fe940837ab81f480d96bca7144be1c1ba"
+    },
+    {
+      "filename": "21 PlasmaCell2026.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/21 PlasmaCell2026.pdf",
+      "size_bytes": 1412890,
+      "sha256": "b9ec1dfa8b510230113dda094f547e09d4bc25c1295355c3d7983409826118fb"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H21 Plasma Cell Dyscrasias - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

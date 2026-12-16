@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H10",
+  "title": "Thrombosis and Thrombophilia",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 2 - Hemostasis, Thrombosis and Transfusion",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "10 Thrombosis.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/10 Thrombosis.pdf",
+      "size_bytes": 42674,
+      "sha256": "e7118f56ce73bdfaf1a742125d4cfc55424aaf57951e886856206409c86047e8"
+    },
+    {
+      "filename": "10 RS_Thrombosis_2026.V1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/10 RS_Thrombosis_2026.V1.pdf",
+      "size_bytes": 1324854,
+      "sha256": "71ec6412bfd51d9caf7f1c90f6d89ed436456e6d9fa7bd441702a45d3b5dc706"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H10 Thrombosis and Thrombophilia - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H20",
+  "title": "Leukemias and Lymphomas",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 3 - Hematologic Malignancies",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "20 Leukemia & Lymphoma.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/20 Leukemia & Lymphoma.pdf",
+      "size_bytes": 46330,
+      "sha256": "eb7784369bc7053b89573a7abb479bbfef400f98805ffb278cf6b33c63c7be93"
+    },
+    {
+      "filename": "20 Leukemia26.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/20 Leukemia26.pdf",
+      "size_bytes": 2128465,
+      "sha256": "bdba3411e43dca929565f9b7526617241d3a78cd8ca8dd06a6d973c969e88a2a"
+    },
+    {
+      "filename": "20 Lymphoma26.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/20 Lymphoma26.pdf",
+      "size_bytes": 1309264,
+      "sha256": "61998054e1eba21b4c22def754bfdcd65610473eccd6bf7b6dc5c792653dc4fd"
+    },
+    {
+      "filename": "R NB Leukemias.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Leukemias.pdf",
+      "size_bytes": 108580,
+      "sha256": "9b10307df43d71dc43fb296ded3a902ff5ff4478e7103be466934f84548e5028"
+    },
+    {
+      "filename": "R NB Lymphoma.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Lymphoma.pdf",
+      "size_bytes": 92237,
+      "sha256": "83aeb41ac38385492b19fb511546c7d2499a0488d2a6a342b09617f27ce3848c"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H20 Leukemias and Lymphomas - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H4",
+  "title": "Anemia II - Normocytic and Hemolytic Anemias",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 1 - Benign Hematology and Bone Marrow Failure",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!4 Anemia II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!4 Anemia II.pdf",
+      "size_bytes": 40694,
+      "sha256": "5cb78c625332af595236ade17d0793d5f369185334c10ce832ff177bfe0c691e"
+    },
+    {
+      "filename": "!3:4 Anemia I:II .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!3:4 Anemia I:II .pdf",
+      "size_bytes": 27560807,
+      "sha256": "dd469795aca75c82a5628097b7faf4d95d7c9066e4e9ddec0a2f8f58c549c2ef"
+    },
+    {
+      "filename": "R NB Anemia.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Anemia.pdf",
+      "size_bytes": 125162,
+      "sha256": "915079e46401a30c36c63a0e97d557a5a3ec8386a03e74c246afdefd8f156f60"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H4 Anemia II - Normocytic and Hemolytic Anemias - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

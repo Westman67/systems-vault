@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H11",
+  "title": "Hematology Review and Anemia Case Study",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 1 - Benign Hematology and Bone Marrow Failure",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "11 Anemia - A Case Study.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/11 Anemia - A Case Study.pdf",
+      "size_bytes": 51275,
+      "sha256": "4f4a4590582418471da685a322ee98b9b13dce0e1b5b1ef34468208f391f8f55"
+    },
+    {
+      "filename": "11 Hematology_Review_-_updated_3-2-2026.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/11 Hematology_Review_-_updated_3-2-2026.pdf",
+      "size_bytes": 471198,
+      "sha256": "43d34945a227d7150cc92382b6d46182d1030cb914849a062c0ffe3a61245053"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H11 Hematology Review and Anemia Case Study - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

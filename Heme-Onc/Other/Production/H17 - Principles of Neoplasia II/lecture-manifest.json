@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H17",
+  "title": "Principles of Neoplasia II",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 4 - Neoplasia, Oncology and Chemotherapy",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "17 Neoplasia II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/17 Neoplasia II.pdf",
+      "size_bytes": 83309,
+      "sha256": "4c5336f37c59036d2fd8e0934afc87ad15acd437bb64dc79d6297c4e7fd58797"
+    },
+    {
+      "filename": "17 ._Neoplasia_Overview_Lecture_2_M1_Redesign_Dr._Lento_Student_FINAL_2026.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/17 ._Neoplasia_Overview_Lecture_2_M1_Redesign_Dr._Lento_Student_FINAL_2026.pdf",
+      "size_bytes": 5534379,
+      "sha256": "f2c92e33d7b521231d278dd57114635794a9fdad7f126a065c7ed063e131bb7a"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H17 Principles of Neoplasia II - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

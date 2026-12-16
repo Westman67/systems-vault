@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H14",
+  "title": "Pathology of Malignant Hematology",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 3 - Hematologic Malignancies",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "14 Pathology of Malignant Hematology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/14 Pathology of Malignant Hematology.pdf",
+      "size_bytes": 64246,
+      "sha256": "c90db8ae7e5c2df5f2d7bdf85f78961939849944be98d1af5b8539c01d832bdb"
+    },
+    {
+      "filename": "14 Pathology of Malignant Hematology Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/14 Pathology of Malignant Hematology Lecture.pdf",
+      "size_bytes": 6883032,
+      "sha256": "ce9a090bb00c53be4c2600dca6f2522f768c6375fc6b80321ae94b0d4da2d8e1"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H14 Pathology of Malignant Hematology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

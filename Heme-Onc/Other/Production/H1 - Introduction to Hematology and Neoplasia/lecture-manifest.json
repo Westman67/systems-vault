@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H1",
+  "title": "Introduction to Hematology and Neoplasia",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 1 - Benign Hematology and Bone Marrow Failure",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!1 Intro to Heme & Neo Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!1 Intro to Heme & Neo Transcript.pdf",
+      "size_bytes": 45800,
+      "sha256": "7df8f8f0a838f9a371e25935e5d9f9eb2123a366b6f16bda6c8ea5107693a253"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H1 Introduction to Hematology and Neoplasia - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H8",
+  "title": "Primary Hemostasis Disorders",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 2 - Hemostasis, Thrombosis and Transfusion",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "!8 Primary Hemostatis Disorders.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!8 Primary Hemostatis Disorders.pdf",
+      "size_bytes": 42821,
+      "sha256": "ad806bd9580d0c088fe438950cae9517c21073990ec9c2b51456aa232b61a1ae"
+    },
+    {
+      "filename": "!8 RS_Primary_Hemostasis_Disorders.V1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/!8 RS_Primary_Hemostasis_Disorders.V1.pdf",
+      "size_bytes": 1792921,
+      "sha256": "e87b0c22fc3ec46aad2272a63bf5a3e4dd93aff79e37622a382df6f3a62902db"
+    },
+    {
+      "filename": "R NB Primary Hemostasis Disorders (1).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Primary Hemostasis Disorders (1).pdf",
+      "size_bytes": 110761,
+      "sha256": "5000685ad5848a1876e71aece216ad7428e3ed0e22d31fed230abb3efd506bcf"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H8 Primary Hemostasis Disorders - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

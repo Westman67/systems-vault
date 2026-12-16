@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H16",
+  "title": "Introduction to Clinical Oncology (Grasso Module)",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 4 - Neoplasia, Oncology and Chemotherapy",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "16.1 Intro to Cancer.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/16.1 Intro to Cancer.pdf",
+      "size_bytes": 22442,
+      "sha256": "6cc078dd412f4c3af40a4e0897b5940de82c7a8c126160bf58c38a1e9bfbc1b6"
+    },
+    {
+      "filename": "16.2 Intro to Cancer.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/16.2 Intro to Cancer.pdf",
+      "size_bytes": 26007,
+      "sha256": "624484f166bed906de18c2ebdf119b2e365d2c022f5e2ac5f6e6eba35ab7c277"
+    },
+    {
+      "filename": "16.3 Intro to Cancer.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/16.3 Intro to Cancer.pdf",
+      "size_bytes": 25269,
+      "sha256": "e1be26c86dc36ef64bde752b680ce2a726c248ed52a3a50ef97ddc431d932195"
+    },
+    {
+      "filename": "16.4 Intro to Cancer.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/16.4 Intro to Cancer.pdf",
+      "size_bytes": 35080,
+      "sha256": "33a8f3ef81b10ddb45ded044a89ef681c90e8871e16122ccaf67e72e49b6340f"
+    },
+    {
+      "filename": "16.5 Intro to Cancer.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/16.5 Intro to Cancer.pdf",
+      "size_bytes": 23289,
+      "sha256": "82ba8e836ecb5735583e45b655b69bf9ea5ea2a4f29316cf6f64222354ec0a69"
+    },
+    {
+      "filename": "16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/16 Intro_to_Cancer_-_Grasso_Lectures_-_An_Introduction_to_Oncology_for_Students_of_Medicine.pdf",
+      "size_bytes": 17008155,
+      "sha256": "b4d4816350c9e382fcef82933820779dccb3ddd8d87d5968247b8df31fe0bafa"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H16 Introduction to Clinical Oncology (Grasso Module) - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

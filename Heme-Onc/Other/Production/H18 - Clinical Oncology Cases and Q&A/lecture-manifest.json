@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H18",
+  "title": "Clinical Oncology Cases and Q&A",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 4 - Neoplasia, Oncology and Chemotherapy",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "18 Cancer Cases And Q&A.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/18 Cancer Cases And Q&A.pdf",
+      "size_bytes": 37163,
+      "sha256": "0c4bd6c936b61a21fe2ea9bd346a1e732cd7f53c5ac5e77e7122c8e63521443e"
+    },
+    {
+      "filename": "18 Oncology_examples_for_medical_students_2026.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/18 Oncology_examples_for_medical_students_2026.pdf",
+      "size_bytes": 4202417,
+      "sha256": "0cf17130c07da870a6f0ec7e1d9e2db79906a8575e05b1edc3ed64e8927acd16"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H18 Clinical Oncology Cases and Q&A - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H22",
+  "title": "Myeloproliferative Neoplasms",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 3 - Hematologic Malignancies",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "22 MPN.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/22 MPN.pdf",
+      "size_bytes": 30644,
+      "sha256": "0cfcccd123e3bda776c541722ff7aa6857bdec1f5dd2c260c04c681652028d40"
+    },
+    {
+      "filename": "22 MPN2026.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/22 MPN2026.pdf",
+      "size_bytes": 1609280,
+      "sha256": "cebc7f527af0d5b354522fb902746e00f9f373932fddb5c8100213f1b7fe21b9"
+    },
+    {
+      "filename": "R NB Myeloproliferative Neoplasms (1).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Report/R NB Myeloproliferative Neoplasms (1).pdf",
+      "size_bytes": 100140,
+      "sha256": "fda82025044865ecbab79557b80375c4b7be3adde3c62566bbb327bf1ad7ff9d"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H22 Myeloproliferative Neoplasms - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

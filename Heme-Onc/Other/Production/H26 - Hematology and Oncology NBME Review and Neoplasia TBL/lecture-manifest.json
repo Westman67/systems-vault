@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "H26",
+  "title": "Hematology and Oncology NBME Review and Neoplasia TBL",
+  "module": "Heme-Onc",
+  "system": "Heme-Onc",
+  "exam_unit": "Unit 4 - Neoplasia, Oncology and Chemotherapy",
+  "build_scope": "year1-sem2-endo-plus-hybrid",
+  "sources": [
+    {
+      "filename": "26 Intro to NBME.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/26 Intro to NBME.pdf",
+      "size_bytes": 49460,
+      "sha256": "cae557380c6cac037517cd3f4b30c773bcd4810b5c834c935ded3eb9f499da43"
+    },
+    {
+      "filename": "Neoplasia_TBL_Student_2026.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/Heme:Onc/Other/Neoplasia_TBL_Student_2026.docx",
+      "size_bytes": 44279,
+      "sha256": "463b8fde31181579e8a6758dcfb37b3b09b95183f7d627fcc2eca9286f00b574"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Heme-Onc/Lecture/H26 Hematology and Oncology NBME Review and Neoplasia TBL - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "hom_excluded": true
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}
