@@ -283,8 +283,8 @@ def main() -> int:
     args = parser.parse_args()
 
     system = args.system.strip()
-    if not system or "/" in system or "\\" in system:
-        print("Error: system name must be a clean folder name without slashes.", file=sys.stderr)
+    if not system or any(ch in system for ch in "/\\<>:"):
+        print("Error: pass an actual block name (e.g., GI, Neuro) without slashes or placeholder brackets.", file=sys.stderr)
         return 1
 
     ext_sources = args.external_sources or f"/Users/chriselwell/Desktop/{system}/Lectures/"
