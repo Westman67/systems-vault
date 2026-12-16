@@ -1,0 +1,138 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E18",
+  "title": "Thyroid Neoplasms - Histopath Molecular Genetics",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E18 Thyroid Neoplasms - Histopath Molecular Genetics RLS.pdf",
+      "size": 4236085,
+      "mtime_ns": 1796140385119995809,
+      "sha256": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e",
+      "page_count": 38,
+      "note": "38-slide deck on thyroid neoplasms covering classification, histology, molecular drivers, nodule work-up, staging, treatment, and six poll questions, with slide figures."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E18 Thyroid Neoplasms - Molecular Genetics Lecture Slides.pdf",
+      "size": 10240570,
+      "mtime_ns": 1796234296768051080,
+      "sha256": "332b2aa914d197cdd4760a692cf001096cedfd20108ab51de72281a0b39aed2c",
+      "page_count": 28,
+      "note": "28-page user-annotated slide set with typed notes under each slide, including faculty emphasis and the poll answers."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "size": 76575,
+      "mtime_ns": 1796228820103487818,
+      "sha256": "9573993aaa29c9d6527c6d37ef0a0afe3799c1e3e87e72abbd7b646bc0ad0376",
+      "page_count": 11,
+      "note": "Machine-generated transcript of the recorded lecture and a closing question session with a second faculty member, with speech-recognition errors preserved such as Orphan NEI for Orphan Annie and MENTU for MEN2."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Thyroid Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
+      "Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
+      "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-02T13:06:18-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E18",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E18/_extraction_index.csv",
+    "source_sha256": {
+      "E18 RLS": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e"
+    },
+    "image_count": 45,
+    "reviewed_count": 45,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "AJCC TNM Staging and ATA Recurrence Risk - Diagram.png",
+      "Anaplastic Thyroid Carcinoma Giant Cell - Histology.png",
+      "Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo.png",
+      "Classification of Thyroid Tumors by Cellular Origin - Diagram.png",
+      "Diagnostic Approach to a Thyroid Nodule - Algorithm.png",
+      "Emerging Approaches in Thyroid Cancers - Diagram.png",
+      "Follicular Thyroid Carcinoma Vascular Invasion - Histology.png",
+      "Key Take-home Messages Thyroid Neoplasms - Diagram.png",
+      "Laboratory Investigations in Thyroid Nodules - Diagram.png",
+      "MEN2 RET-associated Key Outline - Diagram.png",
+      "Medullary Carcinoma Anatomy and Local Invasion - Diagram.png",
+      "Medullary Thyroid Carcinoma - Histology.png",
+      "Medullary and Anaplastic Cancer Treatment - Diagram.png",
+      "Molecular Drivers in Thyroid Neoplasm - Diagram.png",
+      "Oncocytic Thyroid Carcinoma - Histology.png",
+      "Papillary Thyroid Carcinoma High Power Inset - Histology.png",
+      "Papillary Thyroid Carcinoma Histology Panels - Histology.png",
+      "Primary Thyroid Lymphoma Enlarged Gland - Gross.png",
+      "Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.png",
+      "Primary Thyroid Lymphoma Neck Mass - Clinical Photo.png",
+      "Primary Thyroid Lymphoma Tracheal Compression - CT.png",
+      "Radionuclide Scanning in Thyroid Nodules - Diagram.png",
+      "Rare Thyroid Symptoms Infographic - Diagram.png",
+      "Risk-Adapted Management of Differentiated Thyroid Cancer - Diagram.png",
+      "Targeted Therapy Pathways RET RAS BRAF - Diagram.png",
+      "Thyroid Neoplasm Gross Specimen - Gross.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E18 - Thyroid Neoplasms - Histopath Molecular Genetics",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/_pictures-by-lecture.json",
+    "candidates_inspected": 140,
+    "selected": 31,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of anaplastic carcinoma neck swelling or airway devices",
+      "No library image of primary thyroid lymphoma gross, CT, or histology",
+      "No library image of oncocytic carcinoma histology",
+      "No library image of the Bethesda categories, AJCC staging, or ATA recurrence risk groups",
+      "No library image of the RAS BRAF MEK ERK targeted therapy pathway or the RET inhibitors",
+      "No library image of risk-adapted differentiated thyroid cancer management or redifferentiation"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E18",
+    "note": "22 captures in the folder and 9 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

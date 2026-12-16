@@ -1,0 +1,166 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E5",
+  "title": "Pathology of Hypothalamus and Pituitary",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary RLS.pdf",
+      "size": 12307170,
+      "mtime_ns": 1795540726707158463,
+      "sha256": "4f4f65502d4cd4144feccdaa4500300c8995d4a94a0193d7d4f0e60a694f3a6d",
+      "page_count": 56
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Lecture Slides.pdf",
+      "size": 22765896,
+      "mtime_ns": 1795553646533408437,
+      "sha256": "d9fa37191ac10ba4a86f4998d00fd480520982de6d7dad5965a49c556ce0d52d",
+      "page_count": 37
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "size": 91563,
+      "mtime_ns": 1795552801016879052,
+      "sha256": "292275d0a0779ab55d7a11df5fdf08e3ceeb5983e2f3d934f412b2658383c1cd",
+      "page_count": 14
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
+      "Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
+      "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E5 - Pathology of Hypothalamus and Pituitary/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-25T13:17:40-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E5",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E5/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "4f4f65502d4cd4144feccdaa4500300c8995d4a94a0193d7d4f0e60a694f3a6d"
+    },
+    "image_count": 134,
+    "reviewed_count": 134,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "ACTH Axis Hypothalamic Pituitary Regulation - Diagram.png",
+      "Acromegaly Clinical Features Body Diagram - Diagram.png",
+      "Acromegaly Management Algorithm - Algorithm.png",
+      "Adamantinomatous Craniopharyngioma Histology - Histology.png",
+      "Alobar Holoprosencephaly MRI and Face - Clinical Photo.png",
+      "Anterior Pituitary Cell Zone Distribution - Diagram.png",
+      "Anterior Pituitary Histology Acidophils Basophils Chromophobes - Histology.png",
+      "Central vs Nephrogenic Diabetes Insipidus Pathogenesis - Diagram.png",
+      "Craniopharyngioma Lateral and Inferior Views - Diagram.png",
+      "Craniopharyngioma MRI and CT - Radiograph.png",
+      "Diabetes Insipidus Comparison Table - Diagram.png",
+      "Ectopic Posterior Pituitary MRI - Radiograph.png",
+      "Empty Sella MRI - Radiograph.png",
+      "GH Excess Photo Group of Men - Clinical Photo.png",
+      "GH Excess Photo Tall Man With Two Women - Clinical Photo.png",
+      "GH Excess Photo Two Facial Portraits - Clinical Photo.png",
+      "Gonadotropin Axis Hypothalamic Pituitary Regulation - Diagram.png",
+      "Growth Hormone Axis Hypothalamic Pituitary Regulation - Diagram.png",
+      "Hyperprolactinemia Workup Algorithm - Algorithm.png",
+      "Hypothalamic Nuclei Anatomy - Diagram.png",
+      "Hypothalamic Nuclei Functions and Lesion Manifestations Table - Diagram.png",
+      "Hypothalamic Releasing Hormones and Anterior Pituitary Effects Table - Diagram.png",
+      "Hypothalamic Tumors Classification - Diagram.png",
+      "Kallmann Syndrome GnRH Neuron Migration Defect - Diagram.png",
+      "Lactotroph Tumor Clinical Manifestations Boxes - Diagram.png",
+      "Lactotroph Tumor Treatment Algorithm - Algorithm.png",
+      "Lobar Holoprosencephaly MRI and Face - Clinical Photo.png",
+      "Lymphocytic Hypophysitis Histology - Histology.png",
+      "Lymphocytic Hypophysitis MRI - Radiograph.png",
+      "Middle Interhemispheric Fusion Holoprosencephaly MRI and Face - Clinical Photo.png",
+      "Neural Impulses and Posterior Pituitary Effects Table - Diagram.png",
+      "Normal vs Empty Sella - Diagram.png",
+      "Papillary Craniopharyngioma Histology - Histology.png",
+      "PitNET Frequency Adults vs Children Table - Diagram.png",
+      "PitNET Histology and IHC Panels by Subtype - Histology.png",
+      "PitNET MRI Microadenoma Macroadenoma Giant Adenoma - Radiograph.png",
+      "Pituitary Adenoma Gross Brain - Gross.png",
+      "Pituitary Aplasia Hypoplasia Stalk Interruption Types - Diagram.png",
+      "Pituitary Apoplexy Mass Effects - Diagram.png",
+      "Pituitary Embryology Rathke Pouch - Diagram.png",
+      "Pituitary Incidentaloma Evaluation and Management Algorithm - Algorithm.png",
+      "Pituitary Mass Bitemporal Hemianopia Visual Pathway - Diagram.png",
+      "Pituitary Neuroendocrine Tumor Histology - Histology.png",
+      "Posterior Pituitary Histology - Histology.png",
+      "Posterior Pituitary Hormone Actions - Diagram.png",
+      "Primary and Secondary Brain Vesicles - Diagram.png",
+      "Prolactin Axis Hypothalamic Pituitary Regulation - Diagram.png",
+      "Rathke Cleft Cyst Histology - Histology.png",
+      "Rathke Cleft Cyst MRI - Radiograph.png",
+      "Reticulin Stain Hyperplasia vs Neoplasia - Histology.png",
+      "SIAD Treatment Algorithm - Algorithm.png",
+      "Secretory Disorders Clinical Manifestations Table - Diagram.png",
+      "Semilobar Holoprosencephaly MRI and Face - Clinical Photo.png",
+      "Septo Optic Dysplasia MRI - Radiograph.png",
+      "Septo Optic Dysplasia Presenting Features Pyramid - Diagram.png",
+      "Sheehan Syndrome Pathogenesis - Diagram.png",
+      "TSH Axis Hypothalamic Pituitary Regulation - Diagram.png",
+      "Vaptan Mechanism of Action Collecting Duct - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E5 - Pathology of Hypothalamus and Pituitary",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E5 - Pathology of Hypothalamus and Pituitary/_pictures-by-lecture.json",
+    "candidates_inspected": 300,
+    "selected": 35,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of septo-optic dysplasia, holoprosencephaly, or Kallmann syndrome",
+      "No library image of lymphocytic hypophysitis, Sheehan syndrome, or pituitary apoplexy",
+      "No library image of PitNET lineage histology or reticulin staining",
+      "No library image of hypothalamic tumor classification",
+      "No library image of Rathke cleft cyst histology"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E5",
+    "note": "76 captures in the folder and 11 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

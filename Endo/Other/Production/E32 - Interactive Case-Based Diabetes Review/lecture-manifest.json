@@ -1,0 +1,115 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E32",
+  "title": "Interactive Case-Based Diabetes Review",
+  "lecturer": "Stephen Moshman, MD",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E32 Interactive Case-Based Diabetes Review RLS.pdf",
+      "size": 1417651,
+      "mtime_ns": 1796925546900895195,
+      "sha256": "013b9c0fcef205779f1e438d2de48ef8c457a56872e381c533e1258c995107e8",
+      "page_count": 38
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E32 Interactive Case-Based Diabetes Review Lecture Slides.pdf",
+      "size": 8051082,
+      "mtime_ns": 1796945674834536473,
+      "sha256": "61dd34ae7d25f6394e7115de2e06a1933b76b2fcfe243fd23e4a4b1512c266a4",
+      "page_count": 39
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E32 Interactive Case-Based Diabetes Review Tran.pdf",
+      "size": 63815,
+      "mtime_ns": 1796939311085014109,
+      "sha256": "adb100003c5ca60591aa6b331b8263ca21c72a36813da254e6d7438b3985097c",
+      "page_count": 21
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E32 Interactive Case-Based Diabetes Review - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Clinical.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "Endo/Study Material/Concepts/Diabetic Complications and Screening.md"
+    ],
+    "drugs": [
+      "Endo/Study Material/Drugs/Metformin.md",
+      "Endo/Study Material/Drugs/Exenatide.md",
+      "Endo/Study Material/Drugs/Insulin.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E32 - Interactive Case-Based Diabetes Review/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-10T18:44:15-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E32",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E32/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "013b9c0fcef205779f1e438d2de48ef8c457a56872e381c533e1258c995107e8"
+    },
+    "image_count": 10,
+    "reviewed_count": 10,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Daily Blood Sugar Diabetic vs Optimal - Diagram.png",
+      "Glucose Tolerance Curve Normal vs Type 2 Diabetes - Diagram.png",
+      "Insulin Profile Obese vs Normal BMI - Diagram.png",
+      "Physiologic 24-Hour Insulin and Glucose Profile - Diagram.png",
+      "Proliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E32 - Interactive Case-Based Diabetes Review",
+    "note": "Export made earlier on 2026-12-10 was reused after hash and edge checks"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E32 - Interactive Case-Based Diabetes Review",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E32 - Interactive Case-Based Diabetes Review/_pictures-by-lecture.json",
+    "candidates_inspected": 38,
+    "selected": 13,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image for an inferior wall MI EKG, foot osteomyelitis, or efferent arteriole dilation by ACE inhibitors and ARBs"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E32",
+    "note": "10 PNG captures are present in the manual E32 folder. Recorded as supplied only, not reviewed or approved for quiz use, and no quiz questions generated"
+  }
+}

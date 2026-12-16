@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E8",
+  "generated_at": "2026-11-25T23:21:54-05:00",
+  "items": [
+    {
+      "emphasis_id": "E8-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "GH synthesis is stimulated by GHRH from the hypothalamus, and cutting the hypothalamic connection lowers GH",
+      "source_wording": "Key thing is, synthesis is stimulated by growth hormone releasing hormone from the hypothalamus. If you break the connection between the hypothalamus and the pituitary, growth hormone levels fall",
+      "exact_scope": "GHRH stimulation of GH synthesis and tonic hypothalamic stimulation",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E8 Physiology of Growth Hormone and Prolactin Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E8-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understand the difference between a primary lack of GH, which gives short stature, and cretinism from thyroid hormone lack",
+      "source_wording": "So, understand the difference between just a primary lack of growth hormone, leading to short stature, versus cretinism, which involves the lack of thyroid hormone",
+      "exact_scope": "Isolated GH deficiency versus cretinism",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E8 Physiology of Growth Hormone and Prolactin Tran.pdf",
+      "source_location": "Transcript p. 2",
+      "local_visible_destination": "Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E8-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "GH and IGF-1 are not the only requirements for normal growth, since nutrition and other hormones are absolutely required",
+      "source_wording": "I also want to emphasize that lots of other factors are important ... Nutritional and other hormones, absolutely required for normal growth ... don't go away thinking the only thing you need is growth hormone and IGF-1",
+      "exact_scope": "Other determinants of growth beyond GH and IGF-1",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E8 Physiology of Growth Hormone and Prolactin Tran.pdf",
+      "source_location": "Transcript p. 8, Lecture Slides annotation at RLS p. 12",
+      "local_visible_destination": "Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E8-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Prolactin is under inhibitory hypothalamic control, and breaking the hypothalamus-pituitary connection raises it while lowering every other pituitary hormone",
+      "source_wording": "I can't overemphasize this. This is the one exception. If you break the connection between the hypothalamus and the pituitary, all of the pituitary hormones go down. Except for prolactin",
+      "exact_scope": "Prolactin as the exception to hypothalamic stimulation",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E8 Physiology of Growth Hormone and Prolactin Tran.pdf",
+      "source_location": "Transcript p. 10, Lecture Slides annotation at RLS p. 22",
+      "local_visible_destination": "Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

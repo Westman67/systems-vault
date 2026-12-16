@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.12",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Leptin Binding.png",
+      "sha256": "dbf2c906c2d92bb2a48ae6926dca294f64cb0dc54afdca50f7a64c2e8645a1c0",
+      "status": "excluded",
+      "teaching_role": "leptin pathway figure, flagged as not for the module exam in the text",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Leptin signaling in the arcuate nucleus.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Lesion of the lateral hypothalamus.png",
+      "sha256": "edf38c1b9df9c7b14c867bb8086a0f4091205f2141e5b519ea38cf3063b1278f",
+      "status": "integrated",
+      "teaching_role": "lesion outcomes",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

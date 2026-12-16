@@ -1,0 +1,192 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R14.2",
+  "generated_at": "2026-11-06T22:26:01-05:00",
+  "items": [
+    {
+      "emphasis_id": "R14.2-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pick two or three reference stages and estimate the rest because every exact value need not be memorized",
+      "source_wording": "pick at least two of these that you're going to remember, and you can figure out the rest in between",
+      "exact_scope": "SMR staging reference stages",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 15; Lecture Slides p. 3",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.2-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For stages 4 and 5 of pubic hair, five goes to the thighs",
+      "source_wording": "you'll be tested on this at some point, is that 5 goes to the thighs",
+      "exact_scope": "Pubic hair stage 4 versus 5",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 16; Lecture Slides p. 3",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.2-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "SMR 1 is prepubertal and there is no stage zero",
+      "source_wording": "There's no zero. It's 1 through 5",
+      "exact_scope": "Tanner staging scale",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 17; Lecture Slides p. 5",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.2-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Mound on mound is the usual test phrase for breast Tanner stage 4",
+      "source_wording": "this is almost universally on a test question",
+      "exact_scope": "Breast Tanner stage 4",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 18",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.2-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "GnRH agonists are started only after central puberty begins, at Tanner 2 or 3",
+      "source_wording": "You actually have to already have started puberty to start something like a GnRH agonist",
+      "exact_scope": "Timing of GnRH agonist start",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 19; Lecture Slides p. 9",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.2-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Expect a board question on how puberty starts, whose answer is pulsatile GnRH release overnight",
+      "source_wording": "you are going to get a question about how puberty starts, and it is going to ask you about the pulsatile release of GnRH",
+      "exact_scope": "Pulsatile GnRH at night",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 20",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.2-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Sex hormones are needed for bone mineralization so puberty blockers cannot be used indefinitely",
+      "source_wording": "you cannot suppress sex hormones indefinitely ... you do need those sex hormones for bone mineralization",
+      "exact_scope": "Duration of puberty suppression",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript pp. 20–21; Lecture Slides p. 11",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.2-EMPH-08",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The exact testicular volume at each stage does not need to be memorized",
+      "source_wording": "You're probably not going to be able to remember exactly. At Tanner Stage 4, the testes are 16 milliliters",
+      "exact_scope": "Stage by stage testicular volumes",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 15; Lecture Slides p. 3",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.2-EMPH-09",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Reference ranges for LH, FSH, and sex steroids are beyond what medical students need to know",
+      "source_wording": "this is beyond the scope of what I'd expect from medical students to know",
+      "exact_scope": "Hormone reference ranges used to judge puberty or suppression",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 20; Lecture Slides p. 11",
+      "local_visible_destination": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

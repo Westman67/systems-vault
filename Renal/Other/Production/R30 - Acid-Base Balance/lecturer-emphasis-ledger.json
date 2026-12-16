@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R30",
+  "generated_at": "2026-10-16T16:34:02-04:00",
+  "items": [
+    {
+      "emphasis_id": "R30-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Adaptable renal ammonium production and excretion are central to replacing bicarbonate consumed by fixed acid.",
+      "source_wording": "That\u2019s critically important.",
+      "exact_scope": "Focus on adjustable NH4 generation and its regulation, not memorizing the whole glutamine reaction.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R30 Acid-Base Balance Tran.pdf",
+      "source_location": "Transcript pp. 5\u20137",
+      "local_visible_destination": "Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-02",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the full glutamine/glutaminase chemical equation; know its proximal-tubule NH4 and bicarbonate products.",
+      "source_wording": "You don\u2019t have to memorize that equation, I promise you.",
+      "exact_scope": "Only complete reaction memorization is excluded.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R30 Acid-Base Balance Tran.pdf",
+      "source_location": "Transcript p. 5",
+      "local_visible_destination": "Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

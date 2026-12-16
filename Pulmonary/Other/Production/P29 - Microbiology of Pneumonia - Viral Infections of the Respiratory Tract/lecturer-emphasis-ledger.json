@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P29",
+  "generated_at": "2026-09-08T12:24:03-04:00",
+  "items": [
+    {
+      "emphasis_id": "P29-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the distinct functions of influenza hemagglutinin and neuraminidase: HA binds/fuses and NA cleaves sialic acid to escape mucin and release progeny.",
+      "source_wording": "The functions of hemagglutinin and neuraminidase are “very important.”",
+      "exact_scope": "Applies to influenza entry, mucin-decoy escape, and progeny release.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P29 Microbiology of Pneumonia - Viral Infections of Respiratory Track Tran.pdf",
+      "source_location": "transcript pages 2–3; RLS influenza structure section",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P29-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish antigenic drift (gradual HA/NA mutation in influenza A and B) from antigenic shift (abrupt reassortment in influenza A only with pandemic potential).",
+      "source_wording": "Antigenic shift versus antigenic drift was emphasized as important.",
+      "exact_scope": "Applies to the lecture comparison of mechanism, virus type, and outbreak scale.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P29 Microbiology of Pneumonia - Viral Infections of Respiratory Track Tran.pdf",
+      "source_location": "transcript pages 3–4; RLS drift/shift section",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

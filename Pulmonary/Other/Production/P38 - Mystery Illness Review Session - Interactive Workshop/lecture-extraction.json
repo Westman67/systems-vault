@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P38",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Extra.pdf": "7904c8b02acefb10e53093c2e7a0657d52269709a615d9ca90ac154f302196c7",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf": "f3dd9cf04cbe595e135aaef1382841df1b3aa6030672752d8f65b32bf74eecac",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf": "50ee75bfc4115aad7d3ff65e8650952a373c4ccf36f02a2b988d49e938eddf12"
+  },
+  "chronology": [
+    "mystery-patient H&P and differential",
+    "CF confirmation and inheritance",
+    "spirometry and air trapping",
+    "hypoxemia and A–a gradient",
+    "airway clearance",
+    "pneumothorax",
+    "multiorgan CF and precision therapy"
+  ],
+  "explicit_emphasis_ids": [
+    "P38-EMPH-01",
+    "P38-EMPH-02",
+    "P38-EMPH-03",
+    "P38-EMPH-04"
+  ],
+  "organisms": [
+    "Pseudomonas aeruginosa",
+    "Burkholderia cepacia complex"
+  ],
+  "source_conflicts": [],
+  "unresolved_educational_units": []
+}

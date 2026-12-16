@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P36",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies RLS.pdf": "e04e7f9cd750103fa563ac09642427beaa40e932e692845f948ee7ecf90eed6c",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Lecture Slides.pdf": "fba09b9ebb1c0692e6cf022228152f4f379a67fb6d5ebc7a93efc2c6df410bff",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Tran.pdf": "01c251f53edf6ceeb1266e3660dc1d9159702a124c221cfa9362ce70bd1ff6fa"
+  },
+  "chronology": [
+    "lung embryology and three laws",
+    "systematic congenital-lesion approach",
+    "agenesis/aplasia/hypoplasia",
+    "bronchogenic cyst",
+    "CPAM and PPB/DICER1 risk",
+    "pulmonary sequestration",
+    "congenital lobar emphysema",
+    "pulmonary AVM and HHT",
+    "diaphragmatic hernia/eventration",
+    "pectus excavatum/carinatum"
+  ],
+  "explicit_emphasis_ids": [
+    "P36-EMPH-01",
+    "P36-EMPH-02",
+    "P36-EMPH-03",
+    "P36-EMPH-04",
+    "P36-EMPH-05",
+    "P36-EMPH-06",
+    "P36-EMPH-07",
+    "P36-EMPH-08"
+  ],
+  "organisms": [],
+  "source_conflicts": [
+    {
+      "issue": "Haller index units",
+      "resolution": "RLS prints cm, but lecturer defines a transverse/AP ratio; note preserves values and flags the unit as a source-label error."
+    },
+    {
+      "issue": "CPAM type in pneumonia-like infant case",
+      "resolution": "Transcript self-corrects type 2 to type 3; RLS and pathology label type 3."
+    },
+    {
+      "issue": "Asymptomatic CPAM surgery timing",
+      "resolution": "Preserved RLS 6\u201312 months plus transcript moving range 4\u201312 months and center-specific 4\u20136 month practice."
+    }
+  ],
+  "unresolved_educational_units": []
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R2",
+  "title": "Male Physiology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology RLS.pdf",
+      "size": 4725461,
+      "mtime_ns": 1793202527465179890,
+      "sha256": "704a748f12c10426f1507a8b548418e91fd2f2c4155ae086b129709dde325255",
+      "page_count": 33
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Lecture Slides.pdf",
+      "size": 6970721,
+      "mtime_ns": 1794426080227153828,
+      "sha256": "ce2f88f60286aaa001ad7eaaf99baedf212c3674c04dc16d1b13d15d2e397e68",
+      "page_count": 46
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Lecture Notes.pdf",
+      "size": 630886,
+      "mtime_ns": 1793202526256821521,
+      "sha256": "ec32608710143ee35571f98ef55fcaa51423ce817fa9ea5f4b637e533988dc25",
+      "page_count": 9
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Tran.pdf",
+      "size": 70992,
+      "mtime_ns": 1793212778951463966,
+      "sha256": "286f988f1c67547eb278dfb1412504a5baff252e2cb70c3642453b371ad2564d",
+      "page_count": 11
+    },
+    {
+      "kind": "objectives",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology LO.pdf",
+      "size": 59837,
+      "mtime_ns": 1793202525420719582,
+      "sha256": "09fe5088b95b114611baf6a0a21ad0c24e642666c8f0865aa85b514fbf8ee764",
+      "page_count": 1
+    },
+    {
+      "kind": "practice_questions_unanswered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology PQ no answer.pdf",
+      "size": 108293,
+      "mtime_ns": 1793202529639673236,
+      "sha256": "6c44d7efde14cdc4d5dd9047ecb7eb4ea8a0fd3cf4dcc51c6939612aa636200d",
+      "page_count": 2
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology PQ with answer.pdf",
+      "size": 166627,
+      "mtime_ns": 1793202528339670954,
+      "sha256": "201dfe0780b1bf4cdce5f68cf25a0553dd1130e80dd0b400314c9d25dcdae5d6",
+      "page_count": 3
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R2 Male Physiology - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "Repro/Study Material/Concepts/Gonadal Steroid Cell Roles.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Leuprolide.md",
+      "Repro/Study Material/Drugs/Goserelin.md",
+      "Repro/Study Material/Drugs/Testosterone.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R2 - Male Physiology/lecturer-emphasis-ledger.json",
+    "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-28T15:02:47-04:00",
+    "rls_reconciliation_complete": true
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R2"
+  },
+  "study_visuals_schema_version": 1,
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R2",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R2/_extraction_index.csv",
+    "source_sha256": {
+      "R2 Male Physiology RLS.pdf": "704a748f12c10426f1507a8b548418e91fd2f2c4155ae086b129709dde325255"
+    },
+    "image_count": 53,
+    "reviewed_count": 53,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Androgenic Effects of Testosterone - Diagram.png",
+      "Clinical Significance of HPG Feedback Control - Diagram.png",
+      "Events of Male Puberty - Diagram.png",
+      "Kisspeptin and GnRH Neuron Pathway - Diagram.png",
+      "Leydig Cells and Seminiferous Tubules - Histology.png",
+      "Male Reproductive System Sagittal Section - Diagram.png",
+      "Mechanism of Penile Erection - Diagram.png",
+      "Negative Feedback Control of HPT Axis - Diagram.png",
+      "Penis Sagittal and Cross Section - Diagram.png",
+      "Reproductive System Genetic Gonadal Phenotypic Sex - Diagram.png",
+      "Seminal Vesicle Sagittal Section - Diagram.png",
+      "Seminiferous Tubules Site of Spermatogenesis - Diagram.png",
+      "Sertoli Cells in Seminiferous Tubule - Diagram.png",
+      "Sex Hormone Synthesis Pathways in Testes - Diagram.png",
+      "Spermatogenesis Germ Cell Stages - Diagram.png",
+      "Testis and Epididymis Structure - Diagram.png",
+      "Testosterone and Gonadotropins Across Lifespan - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R2",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R2",
+    "secondary_crops_used": []
+  },
+  "third_party_photos": {
+    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R2",
+    "media_copy_root": "Repro/Other/Media/3rd Party/R2",
+    "embedded": [
+      "5-alpha reductase deficiency - Table.png",
+      "Convoluted seminiferous tubule - Histology.png",
+      "Descent of testes - Diagram.jpg",
+      "Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg",
+      "Efferent duct of the epididymis - Histology.png",
+      "Ejaculatory pathway mnemonic (SEVEN UP) - Pearl.png",
+      "Gonadotropin-releasing hormone analogs table - Diagram.png",
+      "Leydig and Sertoli cell roles - Pearl.png",
+      "Male sexual maturity rating (Tanner stages) - Diagram.jpg",
+      "Male sexual response innervation mnemonic (Point, Squeeze, Shoot) - Pearl.png",
+      "Normal pubertal growth in boys - Diagram.jpg",
+      "Overview of androgens - Table.png",
+      "Page 648 - Seminiferous Tubule Regulation - Diagram.png",
+      "Page 649 - Spermatogenesis and Spermiogenesis - Diagram.png",
+      "Sperm production pathway - Diagram.png",
+      "Spermiogenesis - Diagram.png",
+      "Testosterone, methyltestosterone table - Diagram.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Gonadotropin-releasing hormone analogs table - Diagram.png",
+          "Testosterone, methyltestosterone table - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

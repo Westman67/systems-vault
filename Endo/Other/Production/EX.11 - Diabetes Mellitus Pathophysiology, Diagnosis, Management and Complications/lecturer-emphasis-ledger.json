@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "lecture_id": "EX.11",
+  "generated_at": "2026-11-25T13:17:53-05:00",
+  "items": [
+    {
+      "emphasis_id": "EX.11-EMPH-01",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The flowchart for investigation of suspected type 1 diabetes in newly diagnosed adults is just for information and not for exams",
+      "source_wording": "JUST FYI: Not for exams",
+      "exact_scope": "Covers only the adult type 1 investigation flowchart. It does not cover type 1 diagnosis or islet autoantibodies in general.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications.pdf",
+      "source_location": "EX.11 Brick, flowchart caption",
+      "local_visible_destination": "Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E28",
+  "title": "Physiology of the Endocrine Pancreas",
+  "lecturer": "Carl Thompson, PhD",
+  "sources": [
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Notes.pdf",
+      "size": 2085155,
+      "mtime_ns": 1796663599063503192,
+      "sha256": "76737db605b8f56089814b07f7cb8ed4aee70e045d7806044e04f9f84073528e",
+      "page_count": 20
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas RLS.pdf",
+      "size": 2403191,
+      "mtime_ns": 1796663598616405293,
+      "sha256": "bcda472db154947d5564c1361c352900b6d72eac40c9a84693b779cba9195794",
+      "page_count": 45
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "size": 81760,
+      "mtime_ns": 1796867615083406826,
+      "sha256": "b502e29658219c9db176745d45219984c7305e2da4ebd1098e16a04d4d9c8da3",
+      "page_count": 12
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
+      "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E28 - Physiology of the Endocrine Pancreas/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-09T22:03:22-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E28",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E28/_extraction_index.csv",
+    "source_sha256": {
+      "E28 RLS": "bcda472db154947d5564c1361c352900b6d72eac40c9a84693b779cba9195794"
+    },
+    "image_count": 55,
+    "reviewed_count": 55,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Actions of Insulin Stop and Go full slide - Diagram.png",
+      "Adipose Lipid Storage and Insulin - Diagram.png",
+      "Alpha Cell Glucagon Secretion Model full slide - Diagram.png",
+      "Beta Cell Glucose-Stimulated Insulin Secretion - Diagram.png",
+      "Biphasic Insulin Secretion full slide - Diagram.png",
+      "Chronic Hyperglycemia Neuropathy Pathway - Diagram.png",
+      "Glucagon and FFA Effects on Liver - Diagram.png",
+      "Glucagon and Insulin Blood Glucose Regulation - Diagram.png",
+      "Glucose and Incretin Stimulation of Beta Cell - Diagram.png",
+      "Glucose and Potentiator Insulin Secretion Curve - Diagram.png",
+      "Hepatic Glucagon Metabolic Pathways - Diagram.png",
+      "Human Pancreatic Islet - Immunofluorescence.png",
+      "Insulin Deficiency Metabolic Flowchart - Diagram.png",
+      "Insulin Energy and Glucose Homeostasis Model - Diagram.png",
+      "Insulin and C-peptide Kinetics - Diagram.png",
+      "Insulin and Glucagon Counter-Regulation - Diagram.png",
+      "Integrated Control of Glucagon Secretion - Diagram.png",
+      "Integrated Control of Insulin Secretion - Diagram.png",
+      "Isolated Islet Insulin Secretion Curve full slide - Diagram.png",
+      "Oral vs IV Glucose GIP and GLP-1 Response - Diagram.png",
+      "Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.png",
+      "Pancreatic Islet Panels - Histology.png",
+      "Proinsulin Processing to Insulin and C-peptide full slide - Diagram.png",
+      "Prolonged Insulin Deficiency Complications - Diagram.png",
+      "Secondary Insulin Secretagogue Pathways - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas",
+    "note": "The existing export matched the RLS hash. All images were viewed on contact sheets and the embedded figures were examined at readable size, with full-slide variants used where a crop clipped content. The final 30 axis label is clipped on source slides pp. 14 and 16, and arrows hide some labels on p. 34. Two unused crops from an earlier draft remain in the media copy folder"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E28 - Physiology of the Endocrine Pancreas",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E28 - Physiology of the Endocrine Pancreas/_pictures-by-lecture.json",
+    "candidates_inspected": 42,
+    "selected": 21,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image outside the E28 slide export covers biphasic secretion, the glucose dose-response curve, oral versus intravenous glucose, the alpha cell channel model, or human islet immunofluorescence, all of which are embedded in the detailed note",
+      "Exercise fuel graphs exist only as slide exports and were not duplicated here"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E28",
+    "note": "29 PNG captures are present directly in the manual E28 folder. Recorded as supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

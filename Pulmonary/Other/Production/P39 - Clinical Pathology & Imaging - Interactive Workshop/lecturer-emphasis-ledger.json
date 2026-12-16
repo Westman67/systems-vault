@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P39",
+  "generated_at": "2026-09-12T08:54:46-04:00",
+  "items": [
+    {
+      "emphasis_id": "P39-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize hyaline membranes and alveolar collapse in neonatal RDS and diffuse alveolar damage in the appropriate clinical context.",
+      "source_wording": "These hyaline membranes are really sort of pathognomonic and characteristic of diffuse alveolar damage.",
+      "exact_scope": "Premature neonatal surfactant failure versus adult acute permeability injury.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P39 Clinical Pathology & Imaging - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript pp. 7\u201310, 32\u201333; RLS pp. 4\u201312, 19\u201325",
+      "local_visible_destination": "Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P39-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish ARDS from cardiogenic edema and pleural fluid by imaging distribution and hemodynamics.",
+      "source_wording": "That wedge pressure is very important.",
+      "exact_scope": "Diffuse noncardiogenic ARDS pattern, cardiomegaly/dependent edema, and pleural meniscus.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P39 Clinical Pathology & Imaging - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript pp. 38\u201349; RLS pp. 23\u201326",
+      "local_visible_destination": "Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P39-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Connect organized pulmonary thromboemboli to pulmonary hypertension and use V/Q imaging for chronic thromboembolic disease.",
+      "source_wording": "Do you want a nuclear medicine scan, or do you want a CT...",
+      "exact_scope": "Chronic thromboembolic PH, vascular pathology, Hampton hump, and imaging choice.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P39 Clinical Pathology & Imaging - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript pp. 58\u201370; RLS pp. 31\u201339",
+      "local_visible_destination": "Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P39-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Integrate pneumonia morphology and host context with Gram stain, culture, and local susceptibility data.",
+      "source_wording": "You need to be cognizant of the sensitivity profile in the hospital and the community.",
+      "exact_scope": "Bronchopneumonia organisms, cavitation, microbiologic confirmation, and resistance-aware treatment.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P39 Clinical Pathology & Imaging - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript pp. 75\u201386; RLS pp. 42\u201361",
+      "local_visible_destination": "Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P39-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the five workshop cases to practice image-to-pathology-to-mechanism reasoning.",
+      "source_wording": "It is the discussion here that is most important.",
+      "exact_scope": "RDS, ARDS, thromboembolic PH, pneumonia/emphysema, and squamous carcinoma.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P39 Clinical Pathology & Imaging - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript p. 71; RLS pp. 1\u201379",
+      "local_visible_destination": "Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

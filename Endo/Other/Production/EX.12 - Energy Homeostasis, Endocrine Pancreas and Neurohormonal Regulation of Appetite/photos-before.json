@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+  "system": "Endo",
+  "lecture_id": "EX.12",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite",
+  "asset_count": 2,
+  "exact_duplicate_groups": [],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 0,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 2
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": "Leptin Binding.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Leptin Binding.png",
+      "sha256": "dbf2c906c2d92bb2a48ae6926dca294f64cb0dc54afdca50f7a64c2e8645a1c0",
+      "bytes": 1094589,
+      "mtime_ns": 1795316150494314067,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Lesion of the lateral hypothalamus.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Lesion of the lateral hypothalamus.png",
+      "sha256": "edf38c1b9df9c7b14c867bb8086a0f4091205f2141e5b519ea38cf3063b1278f",
+      "bytes": 110358,
+      "mtime_ns": 1795316136620346443,
+      "status": "unreviewed"
+    }
+  ]
+}

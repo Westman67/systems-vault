@@ -1,0 +1,123 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E8",
+  "title": "Physiology of Growth Hormone and Prolactin",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E8 Physiology of Growth Hormone and Prolactin RLS.pdf",
+      "size": 1662488,
+      "mtime_ns": 1795657839253433704,
+      "sha256": "9e66cff6571469cb3aca534521bdd6d483d50b7f780e31baaee5d85104ac3de2",
+      "page_count": 32
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E8 Physiology of Growth Hormone and Prolactin.pdf",
+      "size": 5246360,
+      "mtime_ns": 1795660412680506238,
+      "sha256": "c00abffc6cd7ede58314948594a6a09c3d94c98b6f06873d3fda37816189c8b2",
+      "page_count": 23,
+      "note": "The annotated Lecture Slides PDF carries no Lecture Slides suffix in its file name, was identified by its contents, and its annotations are image text read visually."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E8 Physiology of Growth Hormone and Prolactin Tran.pdf",
+      "size": 81034,
+      "mtime_ns": 1795660223936624532,
+      "sha256": "853e8de063f1c7b9cd4f48eb03368e8e2d799acd27f1c9b5fd161406afe4fefe",
+      "page_count": 12
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E8 Physiology of Growth Hormone and Prolactin - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
+      "Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
+      "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E8 - Physiology of Growth Hormone and Prolactin/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-25T23:21:54-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E8",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E8/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "9e66cff6571469cb3aca534521bdd6d483d50b7f780e31baaee5d85104ac3de2"
+    },
+    "image_count": 32,
+    "reviewed_count": 32,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Control of Prolactin Secretion and Milk Letdown - Diagram.png",
+      "GH Insulin and IGF-1 Interactions - Diagram.png",
+      "GH Receptor JAK STAT Signaling - Diagram.png",
+      "GH Secretion Across the Lifespan - Diagram.png",
+      "GH Secretion Peripheral and Central Regulation - Diagram.png",
+      "GH Secretion Pulsatility in Males and Females - Diagram.png",
+      "GH and IGF-1 Actions in Fed vs Fasting States - Diagram.png",
+      "GH and IGF-1 Effects on Bone Growth - Diagram.png",
+      "Hormonal Control of Breast Development - Diagram.png",
+      "Major Actions of GH Direct and Indirect - Diagram.png",
+      "Mammary Alveolus Cell Types - Diagram.png",
+      "Physiological Actions of IGF-1 - Diagram.png",
+      "Prolactin Actions and Hypothalamic Regulation - Diagram.png",
+      "Prolactin Release in Response to Nursing - Diagram.png",
+      "Prolactin in Pregnancy and Lactation - Diagram.png",
+      "Target Tissue Responses to GH - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E8 - Physiology of Growth Hormone and Prolactin",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E8 - Physiology of Growth Hormone and Prolactin/_pictures-by-lecture.json",
+    "candidates_inspected": 180,
+    "selected": 28,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the GH secretion lifespan curve or pubertal peak",
+      "No library image of fed versus fasting GH and IGF-1 actions",
+      "No library image of GH receptor JAK-STAT signaling",
+      "No library image of breast development steps or the alveolus cell types",
+      "No library image of prolactin release in response to nursing",
+      "No library image of the placental hormones and permissive hormones in lactation"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E8",
+    "note": "10 captures in the folder and 7 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R3",
+  "title": "Filtration & GFR (Physiology)",
+  "sources": [
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 1 Tran.pdf",
+      "size": 15365,
+      "mtime_ns": 1790806903727664360,
+      "sha256": "33a151e94d9ca337a958b9a19b40266a42d377929a420d28cd312d94595f19c4",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 2 Tran.pdf",
+      "size": 14640,
+      "mtime_ns": 1790807119739631237,
+      "sha256": "286b30dfeffb1b9578453a64ce702b52d77fec83308cbea51dc3e075334b6f6a",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 3 Tran.pdf",
+      "size": 50704,
+      "mtime_ns": 1790877372151108185,
+      "sha256": "d8e8492a6a3461a6d594fa33a9a323f21de75b0c3c08dcfa20de46025d666d7b",
+      "page_count": 7
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 4 Tran.pdf",
+      "size": 24155,
+      "mtime_ns": 1790877746835663266,
+      "sha256": "74f6160339a1945cacf83aac5dfa155ff19c423144671fba2981dbf06f71f37c",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 5 Tran.pdf",
+      "size": 17897,
+      "mtime_ns": 1790877924118627912,
+      "sha256": "764d3096ecee55fc97cfa2a8e93d31584d0ca1b445007cc4b89d93b496968a37",
+      "page_count": 2
+    },
+    {
+      "kind": "professor-notes",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) Notes.pdf",
+      "size": 657102,
+      "mtime_ns": 1790806331112035200,
+      "sha256": "cc95956db6beaadf7835c14f8adb3cc8952e098c421a6ba776843cfc8f368b4f",
+      "page_count": 16
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) RLS.pdf",
+      "size": 1056632,
+      "mtime_ns": 1790806328590358433,
+      "sha256": "9b8604ffe20b526acb88dabc3f683509d5dd78b82874271e5a9d3611beb70ee5",
+      "page_count": 40
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration GFR (Physiology) Lecture Slides.pdf",
+      "size": 7050513,
+      "mtime_ns": 1790878130603171924,
+      "sha256": "bb9d05e86f1e7e06f3d7bda17855501883f38773e4bf5e6558ea13aee39cc594",
+      "page_count": 25
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Filtration Forces and Solvent Drag.md",
+      "Renal/Study Material/Concepts/Renal Clearance and Solute Handling.md",
+      "Renal/Study Material/Concepts/Glomerular Filtration Selectivity.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R3 - Filtration & GFR (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-01T15:56:20-04:00",
+    "source_conflicts": [
+      "Notes p. 8 arithmetic for mean net filtration force and SNGFR",
+      "Transcript Part 2 versus Lecture Slides p. 4 erythropoiesis rate"
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R3 - Filtration & GFR (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R3 - Filtration & GFR (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 20,
+    "selected": 6,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No master-library diagram reproduces the lecture’s size-and-charge dextran filterability curves or σ/solvent-drag relationship.",
+      "No master-library visual reproduces the Notes’ capillary-length 20-to-7 mmHg worked-force example."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User confirmed R3 has no appropriate RLS photos for Picture Quiz, so no manual captures are expected; automatic extraction remains disabled.",
+    "user_confirmed_at": "2026-10-01T15:56:20-04:00"
+  }
+}

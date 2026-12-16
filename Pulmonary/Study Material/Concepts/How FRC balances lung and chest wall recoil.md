@@ -1,0 +1,28 @@
+---
+title: How FRC balances lung and chest wall recoil
+aliases:
+  - Functional residual capacity recoil balance
+type: concept
+system: Pulmonary
+domains:
+  - Physiology
+exam_priority: high
+---
+
+# How FRC balances lung and chest wall recoil
+
+> [!question] Central question
+> How FRC balances lung and chest wall recoil?
+
+> [!important] 15-second answer
+> At functional residual capacity, inward elastic recoil of the lung equals outward recoil of the chest wall. Alveolar pressure equals atmospheric pressure, so there is no airflow, while intrapleural pressure remains negative because the opposed recoils pull the pleural layers in opposite directions.
+
+## Retrieval prompts
+1. What is the mechanism in one sentence?
+2. What changes when the key variable increases or decreases?
+3. What is the most likely exam trap?
+
+## Connected notes
+- [[Pulmonary - Running Study Guide#P4 — Mechanics, Compliance and Ventilation|Running Study Guide — P4]]
+- [[Physiology#P4 — Mechanics, Compliance and Ventilation|Physiology — P4]]
+- [[Pulmonary/Lecture/P4 - Mechanics, Compliance and Ventilation/P4 - Detailed Notes|Lecture note]]

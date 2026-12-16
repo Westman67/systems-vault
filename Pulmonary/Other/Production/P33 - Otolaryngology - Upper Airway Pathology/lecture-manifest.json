@@ -1,0 +1,137 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P33",
+  "title": "Otolaryngology - Upper Airway Pathology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases RLS.pdf",
+      "size": 12189390,
+      "mtime_ns": 1788968067846792137,
+      "sha256": "662956bd4b5a1dbae8557b5d7b5b296f46f7b9fcb97c1624bc8a72a41d4a605a",
+      "page_count": 52
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases Tran.pdf",
+      "size": 83634,
+      "mtime_ns": 1788972454476821741,
+      "sha256": "debff0b6404c09a7f9fb44af1bdc00529ea0d16edcdd3edcda24a0ce1f2db89b",
+      "page_count": 13
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT_Airway Diseases Lecture Slides.pdf",
+      "size": 10629330,
+      "mtime_ns": 1788972644010292058,
+      "sha256": "539066ed03163612059d104b94120d6d73b3a60e542f13cffed8b7ee5620a65b",
+      "page_count": 50
+    }
+  ],
+  "source_slide_count": 52,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
+    "detailed_notes": "Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How inspiratory expiratory and biphasic stridor localize upper-airway obstruction.md",
+      "Pulmonary/Study Material/Concepts/How epiglottitis and croup differ.md",
+      "Pulmonary/Study Material/Concepts/How intrinsic and extrinsic tracheomalacia differ.md"
+    ],
+    "drugs": [
+      "Pulmonary/Study Material/Drugs/Budesonide.md",
+      "Pulmonary/Study Material/Drugs/Dupilumab.md",
+      "Pulmonary/Study Material/Drugs/Epinephrine.md",
+      "Pulmonary/Study Material/Drugs/Oxymetazoline.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How host status and vascular invasion distinguish invasive fungal sinusitis from pulmonary fungal disease.md"
+    ],
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P33 - Otolaryngology - Upper Airway Pathology/lecturer-emphasis-ledger.json",
+    "lecture_extraction": "Pulmonary/Other/Production/P33 - Otolaryngology - Upper Airway Pathology/lecture-extraction.json",
+    "lecture_synthesis": "Pulmonary/Other/Production/P33 - Otolaryngology - Upper Airway Pathology/lecture-synthesis.json"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "Built from the complete P33 RLS, transcript, and independent Lecture Slides source set."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P33",
+      "result": "PASS",
+      "checked_at": "2026-09-09T17:53:48-04:00"
+    }
+  },
+  "integration_candidates": [],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "added the P33 marker-bounded exam-core section"
+    ],
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Diagnostics",
+      "Clinical",
+      "Pharmacology"
+    ],
+    "concepts": [
+      "How inspiratory expiratory and biphasic stridor localize upper-airway obstruction",
+      "How epiglottitis and croup differ",
+      "How intrinsic and extrinsic tracheomalacia differ"
+    ],
+    "drugs": [
+      "Budesonide",
+      "Dupilumab",
+      "Epinephrine",
+      "Oxymetazoline"
+    ],
+    "integration": [
+      "How host status and vascular invasion distinguish invasive fungal sinusitis from pulmonary fungal disease"
+    ],
+    "organisms": [
+      "added P33 evidence and merged upper-airway organisms into the organism-centered review"
+    ],
+    "diagrams": [
+      "P33 Stridor Localization and First Branch Flow",
+      "P33 Acute Upper-Airway Infection Discriminator Flow",
+      "P33 Upper-Airway Organism Retrieval Flow",
+      "P30 and P33 Angioinvasive Fungal Disease Flow",
+      "Fixed P33 stridor flow: safety screen now precedes phase-based localization; removed barky cough from expiratory-stridor branch.",
+      "Regenerated diagrams 25–28 with explicit node-edge arrow anchors and the established Pulmonary flowchart styling.",
+      "Verified every connector in diagrams 25–28 starts and ends on its source/destination node boundary; 19/19 boundary checks passed."
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

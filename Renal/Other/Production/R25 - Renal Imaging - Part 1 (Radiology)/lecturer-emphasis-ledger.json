@@ -1,0 +1,144 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R25",
+  "generated_at": "2026-10-16T09:33:08-04:00",
+  "items": [
+    {
+      "emphasis_id": "R25-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Horseshoe kidney association with Turner syndrome and arrest at the inferior mesenteric artery is a Step 1/UWorld point.",
+      "source_wording": "Why is that important? Well, for step one. ... horseshoe kidney is can be associated with Turner syndrome. ... IMA.",
+      "exact_scope": "Horseshoe-kidney Turner/IMA association, not all renal migrational anomalies",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Tran.pdf",
+      "source_location": "transcript page 6",
+      "local_visible_destination": "Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R25-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Congenital causes of hydronephrosis, especially posterior urethral valves, are Step 1-relevant.",
+      "source_wording": "you see those congenital anomalies ... that little step one yellow box",
+      "exact_scope": "Congenital anomalies shown in the yellow-box slides, not all stones/tumors",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Tran.pdf",
+      "source_location": "transcript pages 11–13; RLS pages 35, 38–41",
+      "local_visible_destination": "Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R25-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Hairy kidney appearance of Erdheim–Chester disease is a Step 1/UWorld association.",
+      "source_wording": "hairy kidney sign ... in Erdheim, Chester ... UWorld questions and Step 1 questions",
+      "exact_scope": "Specific hairy-kidney/Erdheim–Chester pairing",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Tran.pdf",
+      "source_location": "transcript page 10; RLS page 33",
+      "local_visible_destination": "Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R25-EMPH-04",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Exact distinction among DTPA and DMSA nuclear studies is not required now; understand physiologic reasons for choosing a tracer.",
+      "source_wording": "I'm not going to ask you the difference between a DTPA and a DMSA study",
+      "exact_scope": "Agent names/details, not the purpose of functional nuclear imaging",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Tran.pdf",
+      "source_location": "transcript pages 6–7",
+      "local_visible_destination": "Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R25-EMPH-05",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The illustrative grade number of the avulsion injury is not required.",
+      "source_wording": "Do you have to know that? No.",
+      "exact_scope": "Only renal trauma grading number, not perfusion/arterial anatomy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Tran.pdf",
+      "source_location": "transcript page 5",
+      "local_visible_destination": "Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R25-EMPH-06",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The five individual grades of reflux are not taught here.",
+      "source_wording": "There's five grades of reflux. I'm not gonna go through that with you.",
+      "exact_scope": "Individual VUR grades only, not reflux mechanism/consequences",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) Tran.pdf",
+      "source_location": "transcript page 11",
+      "local_visible_destination": "Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R25-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Inherited cystic/angiomyolipoma renal-contour comparison is Step 1-relevant, while the slide’s ARPKD inheritance heading conflicts with its name.",
+      "source_wording": "All Autosomal Dominant Inherited Traits (Step 1)",
+      "exact_scope": "ADPKD, VHL, tuberous sclerosis, ARPKD contour comparison; does not imply ARPKD is autosomal dominant",
+      "qualifiers": [
+        "RLS p. 44 heading conflicts with ARPKD nomenclature and transcript p. 14"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R25 Renal Imaging - Part 1 (Radiology) RLS.pdf",
+      "source_location": "RLS pages 44–45; transcript pages 14–15",
+      "local_visible_destination": "Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

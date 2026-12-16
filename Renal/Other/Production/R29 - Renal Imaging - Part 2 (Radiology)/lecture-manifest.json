@@ -1,0 +1,91 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R29",
+  "title": "Renal Imaging - Part 2 (Radiology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R29 Renal Imaging - Part 2 (Radiology) RLS.pdf",
+      "size": 5989111,
+      "mtime_ns": 1792163895681430697,
+      "sha256": "3e9e5a35d83ac4c96b4cad5b9a8eb6ea745762a397b8401e02767d7be6f29f06",
+      "page_count": 45
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R29 Renal Imaging - Part 2 (Radiology) Lecture Slides.pdf",
+      "size": 18222030,
+      "mtime_ns": 1792169703077416315,
+      "sha256": "f98aa5f6f518ba333755885dd62a6332fdf1bda899831e4c2c156b17cba198b0",
+      "page_count": 45
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R29 Renal Imaging - Part 2 (Radiology) Tran.pdf",
+      "size": 96690,
+      "mtime_ns": 1792169337337956359,
+      "sha256": "157a27238c1f142a698fb7c7a0738998b09ec99a0935de24c3afb166576b7ec5",
+      "page_count": 16
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R29 - Renal Imaging - Part 2 (Radiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-17T12:36:43-04:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R29 - Renal Imaging - Part 2 (Radiology)",
+    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R29 - Renal Imaging - Part 2 (Radiology)/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "3e9e5a35d83ac4c96b4cad5b9a8eb6ea745762a397b8401e02767d7be6f29f06",
+      "LectureSlides": "f98aa5f6f518ba333755885dd62a6332fdf1bda899831e4c2c156b17cba198b0"
+    },
+    "image_count": 93,
+    "reviewed_count": 93,
+    "verified": true
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R29 - Renal Imaging - Part 2 (Radiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R29 - Renal Imaging - Part 2 (Radiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 11,
+    "selected": 10,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No separate course-aligned local master image for varicocele, nephrocalcinosis, or prostate-artery embolization; the RLS study visuals cover these."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R34",
+  "generated_at": "2026-10-18T14:12:01-04:00",
+  "items": [
+    {
+      "emphasis_id": "R34-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Necrotizing crescentic GN with pauci-immune IF strongly supports ANCA-associated GN in this workshop.",
+      "source_wording": "Really, the takeaway point is that if you have a crescentic and necrotizing glomerulonephritis pattern by light microscopy and immunofluorescence microscopy is negative.",
+      "exact_scope": "The case 1 LM/IF combination, while allowing ANCA GN superimposed on another disease.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R34 Renal Pathology - Renal Diseases - Slide Review Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R34-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Linear glomerular capillary-wall IgG is the anti-GBM discriminator; crescents alone do not identify it.",
+      "source_wording": "But for what you really need to know is that no other disease will have linear staining along glomerular basement membranes like this.",
+      "exact_scope": "Linear polyclonal IgG IF in the case 2 pattern, not a crescent in isolation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R34 Renal Pathology - Renal Diseases - Slide Review Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R34-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize the large nodular mesangial expansion in diabetic glomerulosclerosis with associated multi-compartment scarring.",
+      "source_wording": "There is really one process that you guys have to [know] that causes this massive nodular expansion of the mesangium.",
+      "exact_scope": "Case 6 nodular diabetic pattern; transcript verb is garbled, scope confirmed by RLS final diagnosis.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R34 Renal Pathology - Renal Diseases - Slide Review Tran.pdf",
+      "source_location": "Transcript pp. 10–11",
+      "local_visible_destination": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R34-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know AL amyloidosis as a kidney disease caused by amyloidogenic monoclonal light chains.",
+      "source_wording": "The kidney [disease] that you probably should know about is AL amyloidosis.",
+      "exact_scope": "Case 10 biopsy constellation, not every monoclonal light-chain lesion.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R34 Renal Pathology - Renal Diseases - Slide Review Tran.pdf",
+      "source_location": "Transcript p. 15",
+      "local_visible_destination": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R34-EMPH-05",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Do not memorize the prognostic IgA-nephropathy biopsy score shown in the final case-3 slide.",
+      "source_wording": "We look at certain features in the biopsy, and we provide a score that is prognosticative ... that is not important for you guys to know.",
+      "exact_scope": "Only the prognostic score, not IgA morphology or IgA nephropathy versus vasculitis.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R34 Renal Pathology - Renal Diseases - Slide Review Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R34-EMPH-06",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Detailed myeloma manifestation criteria are outside this renal pathology workshop.",
+      "source_wording": "Including bony lytic lesions, increased calcium ... You do not need to know that, but just understand that you are dealing with a patient with an underlying plasma cell cancer.",
+      "exact_scope": "Case 10 background myeloma manifestations, not the monoclonal lambda renal mechanism.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R34 Renal Pathology - Renal Diseases - Slide Review Tran.pdf",
+      "source_location": "Transcript p. 14",
+      "local_visible_destination": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R34-EMPH-07",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Detailed SPEP and immunofixation methods are deferred; use the supplied free-lambda result in case 10.",
+      "source_wording": "SPEP immunofixation. Do not worry, we will learn about that kind of testing in the future.",
+      "exact_scope": "Testing mechanics, not the significance of a restricted free lambda protein.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R34 Renal Pathology - Renal Diseases - Slide Review Tran.pdf",
+      "source_location": "Transcript pp. 14–15",
+      "local_visible_destination": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

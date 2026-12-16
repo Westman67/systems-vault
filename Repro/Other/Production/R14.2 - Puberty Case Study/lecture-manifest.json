@@ -1,0 +1,123 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes and routed layers completed from the RLS, annotated Lecture Slides, and the shared case study transcript pp. 14-22. The RLS is a screen recording export of slides with poll results.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R14.2",
+  "title": "Puberty Case Study",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study RLS.pdf",
+      "size": 15230658,
+      "mtime_ns": 1794007070419524228,
+      "sha256": "0ebc805b3b07e2a4f9f09a3ad845e6c1643b83c01754e1868f3fdca32eca2855",
+      "page_count": 25
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study.pdf",
+      "size": 9630510,
+      "mtime_ns": 1794007070602419107,
+      "sha256": "147ace65fb688100f9f5e6d443152d813078a1a60896765ec2ed71912bbb0966",
+      "page_count": 12
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "size": 131745,
+      "mtime_ns": 1794007070562949798,
+      "sha256": "ae7fa48e53a08f46e80dcdfda2b2221afe264148840ae7504acebb55ce7506bf",
+      "page_count": 22
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R14.2 Puberty Case Study - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Clinical.md",
+      "Repro/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence.md",
+      "Repro/Study Material/Concepts/GnRH Agonist Mechanism and Monitoring.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Leuprolide.md"
+    ],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md"
+    ],
+    "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
+    "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R14.2 - Puberty Case Study/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-06T22:26:01.522846-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R14.2",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R14.2/_extraction_index.csv",
+    "source_sha256": {
+      "R14.2 Puberty Case Study RLS.pdf": "0ebc805b3b07e2a4f9f09a3ad845e6c1643b83c01754e1868f3fdca32eca2855"
+    },
+    "image_count": 10,
+    "reviewed_count": 10,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Breast SMR Stages Line Drawings - Diagram.png",
+      "Breast SMR Stages Photos - Clinical Photo.png",
+      "HPG Axis - Diagram.png",
+      "SMR Female Breast and Pubic Hair Stages - Diagram.png",
+      "SMR Male Genital Stages with Testicular Volume - Diagram.png",
+      "Timing of Pubertal Events Girls and Boys - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R14.2",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R14.2",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R14.2"
+  },
+  "third_party_photos": {
+    "lecture_folder": null,
+    "media_copy_root": "Repro/Other/Media/3rd Party/R14.2",
+    "embedded": [
+      "Gonadotropin-releasing hormone analogs table - Diagram.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Gonadotropin-releasing hormone analogs table - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

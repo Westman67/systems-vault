@@ -1,0 +1,199 @@
+{
+ "schema_version": 2,
+ "lecture_id": "E22",
+ "generated_at": "2026-12-03T23:56:15-05:00",
+ "items": [
+  {
+   "emphasis_id": "E22-EMPH-01",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "The GLP-1 drugs, shown in red on the FDA-approved list, are the class to notice, because GLP-1 was first used for diabetes and its 2-minute half-life had to be lengthened.",
+   "source_wording": "What I wanted you to see was down here. All of these in red down here, these are all in this new class of drugs, the GLP-1",
+   "exact_scope": "The GLP-1 drugs on the approved list and the half-life point only, not the other listed drugs",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript pp. 2\u20133, Lecture Slides p. 4, RLS p. 6",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-02",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "An ideal body weight must be judged against an outcome, and the lecture focuses on ideal for health and mortality, so ask ideal for what.",
+   "source_wording": "The key is that when you talk about ideal, you gotta ask, ideal for what? And, we are going to focus on ideal for, health",
+   "exact_scope": "The definition of ideal body weight by outcome, with health and mortality as the focus",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript pp. 3\u20134, Lecture Slides p. 6, RLS p. 9",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-03",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "BMI is a good start and the most used index but is not sufficient, so a high BMI means other measures are needed to find the cause.",
+   "source_wording": "I'm gonna try to convince you this morning that that's not sufficient. It's a good start.",
+   "exact_scope": "BMI as a screening index and the need for an index of fat, not the specific cutoffs",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript pp. 4, 8\u201310, Lecture Slides pp. 6, 14\u201317, RLS pp. 10, 25\u201329",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-04",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Sarcopenic obesity, with muscle replaced by fat and unchanged weight, is something students should really be aware of.",
+   "source_wording": "There's something called sarcopenic obesity that you should really be aware of.",
+   "exact_scope": "Sarcopenic obesity only, not hypermuscular obesity",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript p. 8, Lecture Slides p. 14, RLS p. 25",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-05",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Nutrition and the nutritional composition of the diet are a major contributor to weight gain.",
+   "source_wording": "Nutrition is a biggie to do this",
+   "exact_scope": "Nutrition as a contributor to weight gain among the listed contributors",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript p. 10, Lecture Slides p. 18, RLS p. 30",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-06",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "The big difference in percent body fat between males and females is mainly essential body fat.",
+   "source_wording": "So the big difference between percent body fat in males and females is really in this essential body fat.",
+   "exact_scope": "The sex difference in percent body fat only",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript p. 10, Lecture Slides p. 19, RLS p. 32",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-07",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Neuropeptide Y is a major hypothalamic appetite stimulator.",
+   "source_wording": "This is a biggie, neuropeptide Y, and this is found in the hypothalamus",
+   "exact_scope": "NPY among the listed appetite stimulators",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript p. 14, Lecture Slides p. 29, RLS p. 45",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-08",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "GLP-1 suppresses appetite, and its appetite suppression has become an important therapeutic target.",
+   "source_wording": "down here is our buddy from slide 3 of GLP-1. So, this has become really important as a therapeutic",
+   "exact_scope": "GLP-1 among the listed appetite suppressors",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript p. 14, Lecture Slides pp. 29\u201330, RLS pp. 46\u201347",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-09",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Overweight and obesity bring risk in as much as 1 in 6 US deaths and make almost any disease worse, and this is risk and not causation.",
+   "source_wording": "this is the one that I particularly focus on, and every year I focus on it more",
+   "exact_scope": "The risk of death and disease in overweight, with the risk versus causation caution",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript p. 7, Lecture Slides p. 11, RLS p. 20",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E22-EMPH-10",
+   "polarity": "negative",
+   "category": "background_only",
+   "statement": "Adiponectin was skipped because it was probably more important in rats than in humans.",
+   "source_wording": "I'm gonna skip talking about adiponectin ... It probably was more important in rats than it is in humans.",
+   "exact_scope": "Adiponectin discussion only, with leptin and the other hormones still taught",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E22 Body Weight Control Tran.pdf",
+   "source_location": "Transcript p. 13, Lecture Slides p. 26, RLS p. 41",
+   "local_visible_destination": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md#Not Required",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Physiology.md",
+     "section": "Not Required"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  }
+ ],
+ "unresolved": [],
+ "verified": true
+}

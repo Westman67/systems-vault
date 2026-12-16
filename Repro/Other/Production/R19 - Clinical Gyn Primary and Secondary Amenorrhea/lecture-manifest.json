@@ -1,0 +1,159 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, transcript, and the answered and unanswered practice questions reconciled into the canonical note and routed study layers. The lecture names no bacterium, virus, fungus, or parasite as an organism. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R19",
+  "title": "Clinical Gyn Primary and Secondary Amenorrhea",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea RLS.pdf",
+      "size": 6019636,
+      "mtime_ns": 1794190561137862844,
+      "sha256": "5c108fa697f31af4a367d45a4d6674928cdffae39169e0e1421b471a65d978bc",
+      "page_count": 187
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Lecture Slides.pdf",
+      "size": 22994086,
+      "mtime_ns": 1794426079878981282,
+      "sha256": "d12df777c22fe3c9a2185639270d90f156c415a988106d466a97fca81c8f8aed",
+      "page_count": 94
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "size": 141280,
+      "mtime_ns": 1794190561140606771,
+      "sha256": "6fde1ffbf4432430925d1c452acc028c8e4a3944debd1f0fd1c36dc2b8414d3f",
+      "page_count": 23
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea PQs with answers.pdf",
+      "size": 214623,
+      "mtime_ns": 1794190561130585120,
+      "sha256": "d37ead97dba15accb7be3c07d0ea7d7923d8688ca03ab015562fc6124cc87f29",
+      "page_count": 12
+    },
+    {
+      "kind": "practice_questions_unanswered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea PQs without answers.pdf.pdf",
+      "size": 188548,
+      "mtime_ns": 1794190561132530902,
+      "sha256": "5c3b78fb2060972f27e38c04edd10232ccf91ae64b4938ef079fb62d7d93be65",
+      "page_count": 8
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Clinical.md",
+      "Repro/Study Material/Topics/Pathology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Urogenital Malformations.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R19 - Clinical Gyn Primary and Secondary Amenorrhea/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T09:52:06.185555-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R19",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R19/_extraction_index.csv",
+    "source_sha256": {
+      "R19 Clinical Gyn Primary and Secondary Amenorrhea RLS.pdf": "5c108fa697f31af4a367d45a4d6674928cdffae39169e0e1421b471a65d978bc"
+    },
+    "image_count": 105,
+    "reviewed_count": 105,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Androgen Insensitivity X Linked Inheritance - Diagram.png",
+      "Asherman Syndrome Cavity Hysteroscopy with caption - Clinical Photo.png",
+      "Asherman Syndrome HSG Filling Defects with caption - Radiograph.png",
+      "Asherman Syndrome Risk Factors Table - Diagram.png",
+      "Common Causes of Secondary Amenorrhea Table - Diagram.png",
+      "Dilation and Curettage - Diagram.png",
+      "Dysgerminoma Histology in Swyer Syndrome - Histology.png",
+      "Dysgerminoma Pelvic MRI in Swyer Syndrome - Radiograph.png",
+      "Functional Hypothalamic Amenorrhea HPO Axis - Diagram.png",
+      "HPO Axis Feedback Regulation - Diagram.png",
+      "HPO Axis and Reproductive Tract Levels - Diagram.png",
+      "Hypothyroidism Hyperprolactinemia and Anovulation Mechanism - Diagram.png",
+      "Hysteroscopy - Diagram.png",
+      "Imperforate Hymen - Diagram.png",
+      "Insulin Resistance Pathway to PCOS - Diagram.png",
+      "Kallmann Syndrome Hormones and Effects - Diagram.png",
+      "Menstrual Cycle Hormones Ovary and Endometrium - Diagram.png",
+      "Mullerian Agenesis MRI Absent Uterus and Vagina with caption - Radiograph.png",
+      "Mullerian Agenesis Vaginal Dimple with caption - Clinical Photo.png",
+      "Normal Hysterosalpingogram with caption - Radiograph.png",
+      "Normal Intrauterine Cavity Hysteroscopy with caption - Clinical Photo.png",
+      "Normal Uterus vs Asherman Syndrome - Diagram.png",
+      "Normal vs Polycystic Ovary Follicle Development - Diagram.png",
+      "PCOS Diagnosis 2023 Guideline Table - Diagram.png",
+      "PCOS Laparoscopic View of Ovaries - Gross.png",
+      "PMOS Morbidities Across the Lifespan - Diagram.png",
+      "Pituitary Causes of Amenorrhea Table - Diagram.png",
+      "Pituitary Microadenoma Macroadenoma and Empty Sella MRI with caption - Radiograph.png",
+      "Polycystic Ovary Pelvic Ultrasound - Radiograph.png",
+      "Premature Ovarian Failure Workup - Diagram.png",
+      "Primary Amenorrhea Algorithm - Algorithm.png",
+      "Primary Amenorrhea Algorithm Absent Uterus - Algorithm.png",
+      "RED-S Low Energy Availability Health Effects - Diagram.png",
+      "Rotterdam Criteria for PCOS - Diagram.png",
+      "Secondary Amenorrhea Algorithm Hypergonadotropic Branch - Algorithm.png",
+      "Secondary Amenorrhea Algorithm Hypogonadotropic Branch - Algorithm.png",
+      "Secondary Amenorrhea Algorithm Hypothyroidism Branch - Algorithm.png",
+      "Secondary Amenorrhea Algorithm No Withdrawal Bleed to Asherman - Algorithm.png",
+      "Secondary Amenorrhea Algorithm Pituitary Branch - Algorithm.png",
+      "Secondary Amenorrhea Algorithm Withdrawal Bleed to PMOS - Algorithm.png",
+      "Sharp Curettage Causing Asherman Syndrome - Diagram.png",
+      "Sheehan Syndrome Anterior Pituitary Infarction - Diagram.png",
+      "Sheehan Syndrome Pathophysiology - Diagram.png",
+      "Streak Gonads with caption - Gross.png",
+      "Transverse Vaginal Septum Frontal View - Diagram.png",
+      "Turner Syndrome Features - Diagram.png",
+      "Visual Pathway Lesions and Field Defects - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R19",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R19",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R19"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "assessment": "Quiz 1",
+  "recorded_at": "2026-11-25T21:37:23-05:00",
+  "provenance": "Supplied by the student in chat as Quiz 1 guidance. It is not a lecture-source cue and is not a lecturer-emphasis ledger item.",
+  "high_yield": [
+    "Go through practice questions in histology",
+    "Development of the pituitary, pancreas, and adrenal",
+    "Feedback loops",
+    "Different types of hormones",
+    "Signaling",
+    "Hypothalamus and pituitary"
+  ],
+  "not_required": [
+    "Physiology and hormone biosynthesis of the thyroid"
+  ],
+  "personal_study_time_topics": [
+    "Embryology",
+    "Physiology",
+    "Cell signaling",
+    "Principles of hormone action",
+    "Receptors",
+    "Hypothalamus and pituitary"
+  ],
+  "output": "Endo/Study Material/Study Guide/Quiz 1 Study Map.md"
+}

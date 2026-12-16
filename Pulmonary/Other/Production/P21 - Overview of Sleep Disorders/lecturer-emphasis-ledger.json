@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P21",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For suspected obstructive sleep apnea, look for cardinal symptoms but remember that snoring alone does not establish the diagnosis.",
+      "source_wording": "What are the cardinal features you have to look out for? Snoring is a big component, but snoring does not equal sleep apnea.",
+      "exact_scope": "The cue applies to symptom recognition and the specific warning that snoring is not diagnostic by itself.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P21 Obesity Related Pulmonary and Sleep Disorders (Pathology) Tran.pdf",
+      "source_location": "Transcript page 6",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P21-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the detailed list of neurotransmitters involved in sleep and wakefulness.",
+      "source_wording": "This is not something necessarily for you to remember; it is just a brief, incomplete list of neurotransmitters.",
+      "exact_scope": "The exclusion applies to the detailed transmitter list, not the broader sleep-wake regulatory concepts taught in the lecture.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P21 Obesity Related Pulmonary and Sleep Disorders (Pathology) Tran.pdf",
+      "source_location": "Transcript page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P21-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required; Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

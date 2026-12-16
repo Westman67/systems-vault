@@ -1,0 +1,251 @@
+{
+ "schema_version": 2,
+ "lecture_id": "R9",
+ "generated_at": "2026-11-08T12:00:00-05:00",
+ "items": [
+  {
+   "emphasis_id": "R9-EMPH-01",
+   "polarity": "positive",
+   "category": "explicitly_testable",
+   "statement": "Recognize ovarian structures histologically and connect their appearance and location to physiological function, with exam questions that may give terminology alone, labeled images, or unlabeled images",
+   "source_wording": "The lecturer explicitly emphasizes that students must recognize ovarian structures histologically",
+   "exact_scope": "Ovarian cells and structures in the testing example, including granulosa cells expressing aromatase",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript pp. 3–4"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 5",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-02",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Whether a Graafian follicle holds a primary or secondary oocyte depends on timing relative to the LH surge",
+   "source_wording": "The lecturer emphasizes an important distinction when identifying the oocyte within a Graafian follicle",
+   "exact_scope": "Primary oocyte before the LH surge, secondary oocyte arrested in metaphase II after it",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript p. 5"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides pp. 8–9",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-03",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Recognize the menstrual cycle phase from histological sections by the changes in the endometrial glands",
+   "source_wording": "The lecturer emphasizes recognizing the menstrual cycle phase from histological sections",
+   "exact_scope": "Gland changes across the proliferative, secretory, and menstrual phases",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript pp. 8–9"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 17",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-04",
+   "polarity": "positive",
+   "category": "explicitly_testable",
+   "statement": "Distinguish proliferative from secretory endometrium, mainly by the change from relatively straight glands to coiled glands",
+   "source_wording": "The lecturer explicitly expects students to distinguish proliferative from secretory endometrium",
+   "exact_scope": "Straight against coiled glands as the main discriminator",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript pp. 8–9"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 17",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-05",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Subnuclear secretory vacuoles with a piano-key pattern are an important recognition feature of early secretory endometrium",
+   "source_wording": "The lecturer highlights subnuclear secretory vacuoles as an important histological recognition feature",
+   "exact_scope": "Early secretory endometrium and staging within the secretory phase",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript p. 9"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 18",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-06",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Understand the squamocolumnar junction as the interface between endocervical and ectocervical epithelia that keeps remodeling",
+   "source_wording": "The lecturer explicitly emphasizes understanding the squamocolumnar junction as the interface",
+   "exact_scope": "The cervical lining does not cycle like the endometrium, and the SCJ is the remodeling region",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript p. 9"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 19",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-07",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "The cervical transformation zone is a remodeling region and a site susceptible to HPV infection",
+   "source_wording": "The lecturer emphasizes the significance of this remodeling region as a site susceptible to HPV infection",
+   "exact_scope": "Transformation zone between the original and new squamocolumnar junctions",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript pp. 9–10"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides pp. 19–20",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-08",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Be familiar with the E6, E7, p53, and RB nomenclature that links HPV infection to its cancers",
+   "source_wording": "The lecturer ties HPV infection and associated cancers to previously studied molecular regulators and emphasizes familiarity with this nomenclature",
+   "exact_scope": "E6, E7, p53, RB, and p21 as named on the slide",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript p. 10"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 20",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-09",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "In a Pap smear evaluate nuclear size and staining characteristics and recognize abnormal changes in intermediate and superficial cells",
+   "source_wording": "The lecturer emphasizes evaluating nuclear size and staining characteristics",
+   "exact_scope": "Exfoliated ectocervical cells on a Pap smear",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript p. 10"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 21",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-10",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Recognize normal seminiferous tubule histology as the basis for identifying pathological change such as testicular atrophy",
+   "source_wording": "The lecturer explicitly emphasizes recognizing normal seminiferous tubule histology as the basis for identifying pathological changes",
+   "exact_scope": "Normal against atrophic tubule comparison",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript pp. 12–13"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 25",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R9-EMPH-11",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Use the absence of p63 basal cell staining around prostate glands to identify areas needing further pathological evaluation",
+   "source_wording": "The lecturer emphasizes recognizing this contrast and using the absence of basal cell staining to identify areas requiring further pathological evaluation",
+   "exact_scope": "Second prostate case with smaller crowded glands lacking p63 staining, which is not a diagnosis by itself",
+   "qualifiers": [
+    "annotation attributing the emphasis to the lecturer",
+    "transcript corroborates, Transcript p. 13"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 27",
+   "local_visible_destination": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  }
+ ],
+ "unresolved": [],
+ "verified": true
+}

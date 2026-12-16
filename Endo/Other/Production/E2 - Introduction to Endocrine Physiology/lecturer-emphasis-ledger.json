@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E2",
+  "generated_at": "2026-11-24T11:53:55-05:00",
+  "items": [
+    {
+      "emphasis_id": "E2-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A cell is a target tissue only if it has the receptor",
+      "source_wording": "The key thing is that target tissues have receptors. No receptor. It's not a target tissue",
+      "exact_scope": "Receptor presence defines a target",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E2-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Peptides are fast responders with short action and steroids are slow with long action",
+      "source_wording": "the key thing is down here. Peptides, in general, are fast responders ... Steroids! Slow",
+      "exact_scope": "Peptide versus steroid speed and duration",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript p. 12",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E2-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Steroid synthesis rate is proportional to secretory rate, so there is no formal storage",
+      "source_wording": "the key thing is synthesis rate is proportional to the secretory rate",
+      "exact_scope": "Steroid synthesis and storage",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript p. 9",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E2-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "During secretion both active hormone and inactive cleavage products are released",
+      "source_wording": "The key thing is that during the secretory phase of hormone, both the active hormone and even inactive cleavage products ... are secreted",
+      "exact_scope": "Peptide cleavage products",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript pp. 8–9",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E2-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Affinity and sensitivity must be understood as different",
+      "source_wording": "important you understand the difference in these terms. Affinity is chemistry",
+      "exact_scope": "Affinity versus sensitivity",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript p. 13",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E2-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Hormone concentration determines the fraction of receptors bound",
+      "source_wording": "the key thing is ... the hormone concentration is determining the fraction of receptors that are bound",
+      "exact_scope": "Fraction bound only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript p. 14",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E2-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Insulin has effects beyond glucose",
+      "source_wording": "don't get in the habit of saying, insulin, glucose. Because it can do other things",
+      "exact_scope": "Insulin actions",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E2-EMPH-08",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The hormones in the Hormones Produced by the Endocrine System diagram do not need to be read or memorized",
+      "source_wording": "No, I don't want you to read every one of these and memorize it",
+      "exact_scope": "The hormones in that diagram only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E2-EMPH-09",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Typical peptide hormone synthesis biochemistry is not reviewed here",
+      "source_wording": "You already had this in the biochemistry sections ... so we're not going to go through this",
+      "exact_scope": "Peptide synthesis biochemistry only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

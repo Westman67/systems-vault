@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P39",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/P39 Clinical Pathology & Imaging - Interactive Workshop RLS.pdf": "871593d4ba62fe8d45b8f7297a6cf3e26003ec23aec75ddcfc336965e2896202",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/P39 Clinical Pathology & Imaging - Interactive Workshop Tran.pdf": "f5814352d80925dddc8401a45beaa900d5791fa4a415de0d71ea6095c97de972"
+  },
+  "exam_core": [
+    "hyaline membrane context",
+    "DAD and noncardiogenic edema",
+    "organized emboli and PH",
+    "bronchopneumonia morphology/microbiology",
+    "squamous carcinoma diagnosis"
+  ],
+  "topic_routes": [
+    "Physiology",
+    "Pathology",
+    "Diagnostics",
+    "Clinical"
+  ],
+  "concepts": [
+    "How pathology and imaging converge across five pulmonary syndromes",
+    "How diffuse alveolar damage produces the phases and outcome of ARDS"
+  ],
+  "integration": [
+    "How clinicopathologic cases connect mechanism imaging and confirmation"
+  ],
+  "drugs": [],
+  "organisms": [
+    "group B Streptococcus",
+    "pneumococcus",
+    "Haemophilus influenzae",
+    "staphylococci",
+    "Legionella pneumophila",
+    "Klebsiella pneumoniae",
+    "Pseudomonas",
+    "Streptococcus pyogenes",
+    "Mycoplasma",
+    "Mycobacterium tuberculosis",
+    "RSV",
+    "SARS-CoV-2",
+    "Aspergillus"
+  ],
+  "visual_targets": [
+    "hyaline membrane context",
+    "DAD and noncardiogenic edema",
+    "organized emboli and PH",
+    "bronchopneumonia morphology/microbiology",
+    "squamous carcinoma diagnosis"
+  ],
+  "unresolved": []
+}

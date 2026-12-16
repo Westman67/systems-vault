@@ -1,0 +1,107 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS and transcript reconciled into the canonical note and routed study layers. RLS pages 1 to 55 repeat the sex hormone decks processed in R20, and no annotated Lecture Slides were supplied. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R25",
+  "title": "Sex Hormones Pharmacology III",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R25 Sex Hormones - Pharmacology III RLS.pdf",
+      "size": 2617089,
+      "mtime_ns": 1794278635678871074,
+      "sha256": "34d00c6db3e0a7b8c58c2ec1e6503b8537b7feba0cd3dc25eaf0b47c9e5468f7",
+      "page_count": 73
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R25 Sex Hormones - Pharmacology III Tran.pdf",
+      "size": 68956,
+      "mtime_ns": 1794283545780242035,
+      "sha256": "583ea063ad8a4f2366d954e2329921e1d4b38255604aa2ab39727d492c963ecf",
+      "page_count": 10
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R25 Sex Hormones Pharmacology III - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant.md",
+      "Repro/Study Material/Concepts/Prostate Cancer Antiandrogen Therapy and Resistance.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Tamoxifen.md",
+      "Repro/Study Material/Drugs/Raloxifene.md",
+      "Repro/Study Material/Drugs/Fulvestrant.md",
+      "Repro/Study Material/Drugs/Aromatase Inhibitors.md",
+      "Repro/Study Material/Drugs/Androgen Receptor Antagonists.md",
+      "Repro/Study Material/Drugs/Abiraterone.md",
+      "Repro/Study Material/Drugs/Mifepristone.md",
+      "Repro/Study Material/Drugs/Misoprostol.md",
+      "Repro/Study Material/Drugs/Clomiphene.md"
+    ],
+    "integration": [],
+    "condition_comparators": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R25 - Sex Hormones Pharmacology III/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T23:24:41.567926-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R25",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R25/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "34d00c6db3e0a7b8c58c2ec1e6503b8537b7feba0cd3dc25eaf0b47c9e5468f7"
+    },
+    "image_count": 152,
+    "reviewed_count": 152,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "ANTIANDROGENS = Androgen receptor (AR) antagonists - Diagram.png",
+      "ANTIESTROGENS AROMATASE INHIBITORS All can evoke - Diagram.png",
+      "Aromatase Inhibitors Mechanism - Diagram.png",
+      "Aromatase inhibitors now considered 1 st -line agents - Diagram.png",
+      "Clomiphene Similar to tamoxifen but only used for the - Diagram.png",
+      "Drugs inhibiting androgen synthesis - Diagram.png",
+      "Exemestane Structure - Diagram.png",
+      "Finasteride Structure - Diagram.png",
+      "Fulvestrant Structure - Diagram.png",
+      "Letrozole Structure - Diagram.png",
+      "Mifepristone Structure - Diagram.png",
+      "Tamoxifen Potent ER antagonist on breast; effective Rx - Diagram.png",
+      "➢ bicalutamide, nilutamide, enzalutamide used - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R25",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R25",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R25"
+  }
+}

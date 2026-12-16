@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E15",
+  "generated_at": "2026-12-01T20:14:58-05:00",
+  "items": [
+    {
+      "emphasis_id": "E15-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Focus on the basic physiology and the pharmacology of the agents and what they are used for clinically",
+      "source_wording": "I want you to focus more on the basic physiology and the pharmacology of the agents and what they're used clinically for",
+      "exact_scope": "Thyroid physiology and pharmacology",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 6, Lecture Slides p. 9, RLS pp. 8–9",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E15-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Iodination and coupling are the synthesis steps to remember, because thyroid peroxidase mediates both and propylthiouracil and methimazole inhibit them, which delays their effect until stored iodinated thyroglobulin is used up",
+      "source_wording": "ones that you should need to be remember… need to be aware of, in particular, are the iodination and the coupling reactions",
+      "exact_scope": "Iodination and coupling by thyroid peroxidase and their inhibitors",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 3, Lecture Slides pp. 6, 17, RLS pp. 6, 17",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E15-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Aluminum-containing antacids, carbamazepine, and amiodarone are the drug interactions with levothyroxine that the lecturer emphasizes, acting by impaired absorption, increased hepatic metabolism, and blocked T4 to T3 conversion",
+      "source_wording": "I'm only going to mention a few of these",
+      "exact_scope": "Drug interactions with oral levothyroxine",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 8, Lecture Slides p. 10, RLS p. 10",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E15-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Many patients take thyroid hormone without hypothyroidism, and the lecturer stresses that there is no real scientific evidence for uses such as weight reduction or low energy",
+      "source_wording": "this is not that there's any real scientific evidence in favor of this",
+      "exact_scope": "Off-label thyroid hormone use",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 2, Lecture Slides p. 5, RLS p. 5",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E15-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer stresses the considerable cost of teprotumumab as a limitation of therapy",
+      "source_wording": "Actually horribly expensive, if you really want to look at it",
+      "exact_scope": "Teprotumumab cost",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 15, Lecture Slides p. 25, RLS p. 25",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E15-EMPH-06",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The detailed transcriptional machinery of the thyroid hormone receptor, including corepressors, coactivators, HATs, and HDACs, is deemphasized, and the lecturer wants the focus on physiology and drug pharmacology",
+      "source_wording": "I don't think I want to ask you a lot of questions relating to this on exams",
+      "exact_scope": "Thyroid hormone receptor transcriptional machinery",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 6, Lecture Slides p. 9, RLS p. 8",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E15-EMPH-07",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The tissue distribution of TR alpha and TR beta is background that explains mechanism and has no major role in treating a patient",
+      "source_wording": "this is not really something that's going to have a major role in terms of when you're treating someone",
+      "exact_scope": "TR alpha and TR beta tissue distribution",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 7, Lecture Slides p. 9, RLS p. 9",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E15-EMPH-08",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The TSH reference range of 0.5 to 2.5 mU/L is not to be memorized for a test, because assays and units vary between hospitals, and the aim is a physiologic TSH",
+      "source_wording": "This is not a number that I'm going to ask you to memorize for a purpose of a test",
+      "exact_scope": "TSH target range for levothyroxine dosing",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 10, Lecture Slides p. 13, RLS p. 13",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E15-EMPH-09",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The detailed pharmacokinetic values in the antithyroid drug table do not need to be memorized",
+      "source_wording": "You don't need to worry about all of these pharmacokinetics",
+      "exact_scope": "Antithyroid drug pharmacokinetic table",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "source_location": "Tran p. 12, Lecture Slides p. 17, RLS p. 17",
+      "local_visible_destination": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

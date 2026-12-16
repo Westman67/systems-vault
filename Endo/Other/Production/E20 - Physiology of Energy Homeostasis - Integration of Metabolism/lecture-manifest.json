@@ -1,0 +1,120 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E20",
+  "title": "Physiology of Energy Homeostasis - Integration of Metabolism",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E20 Physiology of Energy Homeostasis - Integration of Metabolism RLS.pdf",
+      "size": 1294054,
+      "mtime_ns": 1796226444614558849,
+      "sha256": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0",
+      "page_count": 35,
+      "note": "35-slide deck on the integration of metabolism taught by Carl Thompson, PhD, with figure-only slides for the exercise graphs and the energy expenditure chart."
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E20 Physiology of Energy Homeostasis - Integration of Metabolism Notes.pdf",
+      "size": 463308,
+      "mtime_ns": 1796226444974150248,
+      "sha256": "90b5e118d82e4f3bfadd68d9af017200ebed476c7fd5390206e2d7d0b6da4d31",
+      "page_count": 6,
+      "note": "6-page lecture notes handout with the objectives, fuller text, and figure legends."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E20 Physiology of Energy Homeostasis - Integration of Metabolism Tran.pdf",
+      "size": 79156,
+      "mtime_ns": 1796316929128046670,
+      "sha256": "d7e6450a9fca2f2f0b67d8d0a2f05ca191e8d0bb7558749ec53a99049413fcf3",
+      "page_count": 12,
+      "note": "Machine-generated transcript of the recorded lecture with speech-recognition errors preserved such as Rhabdell for rhabdomyolysis."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
+      "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
+      "Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-03T12:48:16-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E20",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E20/_extraction_index.csv",
+    "source_sha256": {
+      "E20 RLS": "559e37c1bb427fe25da8f066ec1a3149dc000168cc4525654db1cb4e88c642b0"
+    },
+    "image_count": 29,
+    "reviewed_count": 29,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Energy Balance Overview of Energy Metabolism - Diagram.png",
+      "Energy Expenditure During Physical Activities - Diagram.png",
+      "Energy Utilization in the Fasting Phase - Diagram.png",
+      "Exercise Intensity CHO-loaded vs CHO-depleted - Diagram.png",
+      "Glucose Utilization in the Digestive Phase - Diagram.png",
+      "Hormone Interactions on Blood Glucose - Diagram.png",
+      "Intramuscular Lipid and Glycogen Repletion in Trained vs Untrained Muscle - Diagram.png",
+      "Leg Glucose Uptake by Exercise Intensity - Diagram.png",
+      "Nutrients Available to Meet Energy Demands Table - Diagram.png",
+      "Plasma 3-Hydroxybutyrate During Exercise CHO-loaded vs CHO-depleted - Diagram.png",
+      "Plasma Glucose During Exercise CHO-loaded vs CHO-depleted - Diagram.png",
+      "Plasma Glucose During Exercise at 50 Percent VO2 max - Diagram.png",
+      "Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.png",
+      "Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png",
+      "Serum Fatty Acids During Exercise CHO-loaded vs CHO-depleted - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E20 - Physiology of Energy Homeostasis - Integration of Metabolism",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/_pictures-by-lecture.json",
+    "candidates_inspected": 120,
+    "selected": 19,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of fuel use in exercise, the respiratory quotient, or carbohydrate-loaded versus depleted plasma glucose, fatty acids, and 3-hydroxybutyrate",
+      "No library image of hormone synergy on blood glucose or the digestive and fasting phase fuel maps",
+      "No library image of leg glucose uptake by exercise intensity or energy expenditure by sport",
+      "No library image of the fuel store table or intramuscular lipid and glycogen repletion"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E20",
+    "note": "15 captures in the folder and 1 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

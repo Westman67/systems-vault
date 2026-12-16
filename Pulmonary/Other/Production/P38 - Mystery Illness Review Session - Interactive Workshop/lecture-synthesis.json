@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P38",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Extra.pdf": "7904c8b02acefb10e53093c2e7a0657d52269709a615d9ca90ac154f302196c7",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf": "f3dd9cf04cbe595e135aaef1382841df1b3aa6030672752d8f65b32bf74eecac",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf": "50ee75bfc4115aad7d3ff65e8650952a373c4ccf36f02a2b988d49e938eddf12"
+  },
+  "exam_core": [
+    "late CF recognition",
+    "conditional carrier risk",
+    "pseudo-restriction from air trapping",
+    "ABG/A–a calculation",
+    "genotype-directed modulators"
+  ],
+  "topic_routes": [
+    "Physiology",
+    "Pathology",
+    "Pharmacology",
+    "Diagnostics",
+    "Clinical"
+  ],
+  "concepts": [
+    "How cystic fibrosis connects genetics obstruction infection and gas exchange",
+    "How CFTR mutation class predicts modulator responsiveness"
+  ],
+  "integration": [
+    "How cystic fibrosis integrates genetics physiology infection and precision therapy"
+  ],
+  "drugs": [
+    "Dornase alfa",
+    "Hypertonic saline",
+    "Elexacaftor-tezacaftor-ivacaftor",
+    "Tezacaftor-ivacaftor",
+    "Lumacaftor-ivacaftor",
+    "Vanzacaftor-tezacaftor-deutivacaftor",
+    "Ivacaftor"
+  ],
+  "organisms": [
+    "Pseudomonas aeruginosa",
+    "Burkholderia cepacia complex"
+  ],
+  "visual_targets": [
+    "late CF recognition",
+    "conditional carrier risk",
+    "pseudo-restriction from air trapping",
+    "ABG/A–a calculation",
+    "genotype-directed modulators"
+  ],
+  "unresolved": []
+}

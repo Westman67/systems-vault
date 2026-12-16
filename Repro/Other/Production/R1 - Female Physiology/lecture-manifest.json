@@ -1,0 +1,149 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R1",
+  "title": "Female Physiology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology RLS.pdf",
+      "size": 2066720,
+      "mtime_ns": 1793202477959921948,
+      "sha256": "6e973689e23f488824061141b2550e4f207442ce438a3666ffaa46697c0182c3",
+      "page_count": 40
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology Tran.pdf",
+      "size": 146455,
+      "mtime_ns": 1793213212000912908,
+      "sha256": "1721ff90650b59b7fce5aef2fe6e33b2688cf1ccfa730ef8709864b4eb81d42b",
+      "page_count": 12
+    },
+    {
+      "kind": "lecture_video",
+      "path": "/Users/chriselwell/Desktop/Repro/Videos/R1 Female Physiology Lecture.mp4",
+      "size": 42632316,
+      "mtime_ns": 1793203354148743705,
+      "sha256": "9f94b08051a8b17f36323fdb4e4f90576dfdcb065752c32790b689a9b651f281",
+      "duration_seconds": 1925.746667
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R1 Female Physiology - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "Repro/Study Material/Concepts/Gonadal Steroid Cell Roles.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Norgestrel.md",
+      "Repro/Study Material/Drugs/Levonorgestrel.md",
+      "Repro/Study Material/Drugs/Mifepristone.md",
+      "Repro/Study Material/Drugs/Misoprostol.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R1 - Female Physiology/lecturer-emphasis-ledger.json",
+    "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-28T15:02:47-04:00",
+    "rls_reconciliation_complete": true
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R1"
+  },
+  "study_visuals_schema_version": 1,
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R1",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R1/_extraction_index.csv",
+    "source_sha256": {
+      "R1 Female Physiology RLS.pdf": "6e973689e23f488824061141b2550e4f207442ce438a3666ffaa46697c0182c3"
+    },
+    "image_count": 26,
+    "reviewed_count": 26,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Female Reproductive System Sagittal Section - Diagram.png",
+      "Follicular Phase HPO Axis Feedback - Diagram.png",
+      "Hormonal Changes During Menstrual Cycle - Diagram.png",
+      "Hypothalamic and Pituitary Hormones - Diagram.png",
+      "LH and FSH Secretion Throughout Life - Diagram.png",
+      "Luteal Phase HPO Axis Feedback - Diagram.png",
+      "Menstrual Cycle of the Uterine Endometrium - Diagram.png",
+      "Ovarian Steroid Synthesis Pathway - Diagram.png",
+      "Ovarian and Endometrial Cycle Phases - Diagram.png",
+      "Synthesis of Ovarian Progesterone - Diagram.png",
+      "Two Cell Two Gonadotropin Hypothesis - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R1",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R1",
+    "secondary_crops_used": [
+      "Hormonal Changes During Menstrual Cycle - Diagram.png"
+    ]
+  },
+  "third_party_photos": {
+    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R1",
+    "media_copy_root": "Repro/Other/Media/3rd Party/R1",
+    "embedded": [
+      "Antiprogestins table - Diagram.png",
+      "Contraception methods & adverse effects - Table.png",
+      "Contraindications for the use of combined hormonal contraceptives - Table.png",
+      "Copper IUD - Diagram.jpg",
+      "Diaphragm contraceptive - Diagram.jpg",
+      "Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg",
+      "Early menstrual cycles and HPG axis immaturity - Pearl.png",
+      "Emergency contraception - Table.png",
+      "Estrogen and thrombosis risk - Pearl.png",
+      "Estrogen table - Diagram.png",
+      "Female sexual maturity rating (Tanner stages) - Diagram.jpg",
+      "Levonorgestrel IUD - Diagram.jpg",
+      "Normal pubertal growth in girls - Diagram.jpg",
+      "Overview of combined hormonal contraceptives - Table.png",
+      "Overview of female sex hormones - Table.png",
+      "Ovulation - Diagram.png",
+      "Physiological effects of LH and FSH - Table.png",
+      "Primary oocytes as ovarian reserve - Pearl.png",
+      "Proliferative endometrium - Histology.png",
+      "Secretory endometrium - Histology.png",
+      "Steps of folliculogenesis - Table.png",
+      "Subdermal progestin implant - Diagram.jpg"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Antiprogestins table - Diagram.png",
+          "Estrogen table - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

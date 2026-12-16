@@ -1,0 +1,126 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers. A duplicate copy of the Lecture Slides file was supplied and identified by hash. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R26",
+  "title": "Clinical Breast Diseases A Surgeon Perspective I",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I RLS.pdf",
+      "size": 1758264,
+      "mtime_ns": 1794278337252580168,
+      "sha256": "2a121d48a99f3d61a3ba6a22121490ac1a9ab4f076138a85cec0f61b802911fe",
+      "page_count": 61
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Lecture Slides.pdf",
+      "size": 19584721,
+      "mtime_ns": 1794426082296966301,
+      "sha256": "202badb76339c2d1eee3822886abd1c2f25541aacb3107a56466a334ade878bf",
+      "page_count": 61
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
+      "size": 109646,
+      "mtime_ns": 1794281955406783015,
+      "sha256": "8db5772705e464e29d5565cbe3a10a02fde63418c13e831d674e4eaa27ddc519",
+      "page_count": 17
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS.md",
+      "Repro/Study Material/Concepts/Breast Cancer Surgery and Adjuvant Therapy Sequence.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Trastuzumab.md",
+      "Repro/Study Material/Drugs/Pembrolizumab.md"
+    ],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Skin and Breast Development.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R26 - Clinical Breast Diseases A Surgeon Perspective I/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T23:24:41.594297-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R26",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R26/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "2a121d48a99f3d61a3ba6a22121490ac1a9ab4f076138a85cec0f61b802911fe"
+    },
+    "image_count": 66,
+    "reviewed_count": 66,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "BI-RADS Assessment Categories - Diagram.png",
+      "Blue Dye Sentinel Node Mapping - Clinical Photo.png",
+      "Breast Anatomy Cross-Section - Diagram.png",
+      "Breast Cancer Incidence by Race and Ethnicity - Diagram.png",
+      "Breast Cancer Mortality by Race - Diagram.png",
+      "Breast Conserving Surgery Intraoperative - Clinical Photo.png",
+      "Breast Lobule and Duct Anatomy - Diagram.png",
+      "Breast Mass With Skin Erythema - Clinical Photo.png",
+      "Breast Ultrasound Mass - Echo.png",
+      "Breast and Axilla Anatomy Lymphatic Drainage - Diagram.png",
+      "Clinical Breast Exam Photo - Clinical Photo.png",
+      "Core Biopsy Needle With Specimen - Clinical Photo.png",
+      "Core Needle Biopsy Procedure - Clinical Photo.png",
+      "Cost of Genome Sequencing Over Time - Diagram.png",
+      "Historical Mastectomy Photo - Clinical Photo.png",
+      "Lumpectomy Specimen With Ruler - Gross.png",
+      "Mammary Gland Development Hormones - Diagram.png",
+      "Mammogram CC View Mass - Radiograph.png",
+      "Mammogram MLO View Mass - Radiograph.png",
+      "Mastectomy Incision Types - Diagram.png",
+      "Post-Mastectomy Chest Photo - Clinical Photo.png",
+      "Prophylactic Mastectomy Rates by Age - Diagram.png",
+      "Radium Needle Breast Cancer Therapy - Clinical Photo.png",
+      "Screening Mammogram Four Views - Radiograph.png",
+      "Stage of Diagnosis Bar Chart - Diagram.png",
+      "Stage of Diagnosis Pie Chart - Diagram.png",
+      "Stereotactic Biopsy Table - Clinical Photo.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R26",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R26",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R26"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 3,
+  "lecture_id": "P19",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 RLS.pdf": "a09bf2d1fbad05af2a5739ea2defa3ad25017abb2bb47b796794eed02e8ad2d9",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf": "7002101bb8ad7747a76f3d0ddc0072b21bce669db9f94b5deb2e30b9ec476364",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases _ Airway Diseases (Pathology) - Part 1 Lecture Slides.pdf": "1ae2f826c9fe5bf16a527bcbfe0cbfa01123c376324e3c4b2c3b2c8cbf9e90ef",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/obstructive-lung-diseases.png": "06381381d8157b720ad6dfe4d58e3f07add6b248c9d2540401c0f503f0f6aa01",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/flow-volume-loop-for-small-airway-obstructive-lung-disease.jpg": "f6f8f8447b68ce0238c997696c817c42e00909f31d1ab5607b14e31744dc2cc7",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/asthma-allergen-pathophysiology.png": "657fd4d57e75e89dcaa6e7197d1c25526e3a1b4bd25ec5f7a78205ac9536aa49",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/P346_Asthma_Pathology.png": "e6bc8b53e1304ce8cf099156ca5b2e5efcec0730b8cf4231bc0d971f825fd754",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/E_Asthma_Mucus_Plug_Histology.png": "b7ffd53db038620f75daa1f3817b4e936343f2a034034104c38ed5f6a1c22758",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/F_Asthma_Curschmann_Spirals.png": "887cb6bd3ccd02534977e37e3df7b97adaa4ecdb4cef8bc9b4149d5988bfabbe",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/G_Asthma_Charcot_Leyden_Crystal.png": "032a879b33d157fdb94a42a46924f64e89f817c7b3efc9c473672fd4399b061b",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/centriacinar-vs-panacinar-emphysema.png": "bd49920669238cf5e4a4af34c698ba7eb79aaa8fa7c7c100564bb01c9b41cf59",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/emphysema-vs-normal-chest-ct.png": "7ba6300b6eb7b99615ca4d79d56a69ac3e9b0cdfb6adec58bae445b33bdfa53c",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/B_Emphysema_Alveolar_Wall_Destruction_Histology.png": "17d3840e832159ab6b7ec5ef7613ed43375b999c2e1a7927f65e74ae3b61b1fa",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/alpha-1-antitrypsin-deficiency.jpg": "81f877b88cd6f34e5d69b58ffbc346a4b33f89713b0219894378143f7dbdb393",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/P324_Chronic_Bronchitis_-_Pathophysiology.png": "100ac9f5aa5b5267149ea0d2a23f4d70e837b798774ff1c77e23abb85a160795",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/asthma-vs-copd.png": "a2491abf6ab357ae8805949ddeb3cd547ddb35ffd30f69e078c446c44518c04a",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/P349_Bronchiectasis.png": "2f8c03f034319816e03a38af4ae2bcacf3f849d70d57cfae8dd273beae86915a",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/bronchiectasis-signet-ring-sign.png": "3d7486f1a9410941b243d5b5ac782423626467a23ad380ff9f3c422ea05270a5",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/bronchiectasis-tram-track-sign.png": "fae76322e2b5eac8a58a80c1c63e23c3e4cc3791944d6dc1206ef740bef2d042",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/pathogenesis-of-bronchiectasis.jpg": "701fb0cd079048eaabdca70addcd83abeaf0d76dc066c9a49396e9910b5e1306",
+    "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P19 - Obstructive Diseases and Airway Diseases/cystic-fibrosis-sweat-duct-pathophysiology.jpg": "39f4c0d5adf133d29cf21efe7551bde422f9aaf4e70ac4218015c91f1af27f8b"
+  },
+  "rls_page_count": 81,
+  "transcript_page_count": 23,
+  "lecture_slide_count": 81,
+  "picture_count": 18,
+  "extracted_at": "2026-09-01T16:15:37.810018+00:00",
+  "generated_at": "2026-09-12T11:55:33-04:00"
+}

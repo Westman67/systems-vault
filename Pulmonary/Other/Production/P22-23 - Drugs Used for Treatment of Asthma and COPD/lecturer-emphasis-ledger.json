@@ -1,0 +1,245 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P22-23",
+  "generated_at": "2026-09-02T00:10:09-04:00",
+  "items": [
+    {
+      "emphasis_id": "P22-23-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Focus study on the major drug classes used in asthma and COPD.",
+      "source_wording": "These are the classes of agents that one should focus your studies on for the purpose of this lecture.",
+      "exact_scope": "The cue covers the major taught pharmacologic classes, not every brand, marketed indication, or dosing schedule.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 1.pdf",
+      "source_location": "Transcript part 1 page 4",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Distinguish SABA from LABA, especially albuterol from salmeterol or formoterol.",
+      "source_wording": "I'm not going to test you at that level in terms of which one is the ultra-long versus the long-acting... focusing on either SABA or LABA... salmeterol versus albuterol... salmeterol or formoterol... the 2 most important ones to be aware of for the purpose of... an exam.",
+      "exact_scope": "The tested distinction is SABA versus LABA and the named exemplar drugs; individual ultra-long classification is excluded.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 1.pdf",
+      "source_location": "Transcript part 1 pages 8-9",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Recognize the commonly used inhaled corticosteroid generic names and their anti-inflammatory role.",
+      "source_wording": "The ones that are in green are the ones I'll be asking you about on a test question... identify the inhaled steroids that are often used in management of pulmonary function.",
+      "exact_scope": "The cue applies to recognizing the highlighted inhaled corticosteroid names and class role, not memorizing systemic activity ratios.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "source_location": "Transcript part 2 page 7",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Anticholinergic agents, represented by tiotropium, are the lecture's preferred initial COPD bronchodilator therapy.",
+      "source_wording": "Anticholinergic agents are usually the preferred initial therapy for patients that have chronic obstructive pulmonary disease. That's an important point to be aware of... Tiotropium is the correct response.",
+      "exact_scope": "The emphasis is the lecturer's COPD initial-therapy framework and tiotropium answer, not a universal patient-specific prescribing rule.",
+      "qualifiers": [
+        "Professor-specific lecture framework"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "source_location": "Transcript part 2 pages 2 and 15",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-05",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Do not distinguish the ultra-long beta2 agonists from the 12-hour LABAs at the level of individual drug names; retain the SABA-versus-LABA distinction.",
+      "source_wording": "I'm not going to test you at that level in terms of which one is the ultra-long versus the long-acting... focusing on either SABA or LABA.",
+      "exact_scope": "Only the individual ultra-long versus long-acting name classification is excluded; SABA versus LABA remains required.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 1.pdf",
+      "source_location": "Transcript part 1 page 8",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-06",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize which marketed inhaler product has each specific indication.",
+      "source_wording": "I'm not expecting you to memorize that for testing purposes... basic pharmacology, not on which one has been marketed for this purpose or that purpose.",
+      "exact_scope": "The exclusion applies to marketed product indications, not generic names, drug classes, mechanisms, or broad disease roles.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 1.pdf",
+      "source_location": "Transcript part 1 page 10",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-07",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Know that methylprednisolone is predominantly glucocorticoid, but do not memorize exact glucocorticoid-to-mineralocorticoid ratios.",
+      "source_wording": "I will not expect you to know the... just know that it's mainly a glucocorticoid activity... You don't need to know the exact ratios.",
+      "exact_scope": "The qualitative activity profile remains required; only exact ratios are excluded.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "source_location": "Transcript part 2 page 6",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-08",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The lecturer presented pregnancy controller selection for general interest rather than assessment.",
+      "source_wording": "I'm not going to test you on this and ask you a question, but just for general interest... I'm not going to test you on that.",
+      "exact_scope": "The negative cue applies to the pregnancy controller algorithm, not the broader idea that pregnancy is a special prescribing context.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "source_location": "Transcript part 2 page 16",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-09",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the minor injection-site, headache, and myalgia details listed for mepolizumab.",
+      "source_wording": "Side effects, headaches, and myalgia and injection site pain... you don't need to memorize that per se.",
+      "exact_scope": "Only the minor listed adverse-effect details are de-emphasized; the drug target, severe eosinophilic-asthma role, and exacerbation benefit remain required.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "source_location": "Transcript part 2 page 13",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-10",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The severe-obstruction decision to switch from inhaled to parenteral rescue delivery was presented as awareness rather than a tested management algorithm.",
+      "source_wording": "Inhalation of a beta agonist is likely to be ineffective due to poor ventilation... I'm not going to test you on that per se, but just be aware of that.",
+      "exact_scope": "The acute delivery decision is not tested; the physiologic principle that poor ventilation can limit inhaled drug delivery remains educational content.",
+      "qualifiers": [
+        "Severe obstruction with inadequate ventilation"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "source_location": "Transcript part 2 page 7",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Connect each generic drug name to its pharmacologic class.",
+      "source_wording": "I always emphasize being able to recognize a generic drug name and link it to what class of drugs it belongs to.",
+      "exact_scope": "The cue concerns generic-name-to-class recognition and does not require every brand name.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "source_location": "Transcript part 2 pages 15-16",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P22-23-EMPH-12",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the exact puff and pump schedules of combination inhalers.",
+      "source_wording": "Some of them are two puffs once daily, others one pump. You don't need to memorize that.",
+      "exact_scope": "The exclusion applies to exact device dosing schedules, not the component drug classes or combination strategy.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "source_location": "Transcript part 2 page 3",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

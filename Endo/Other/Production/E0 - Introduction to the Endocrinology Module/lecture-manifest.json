@@ -1,0 +1,93 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_status": "notes-complete",
+  "completion_basis": "Guide-only build requested for E0, the module orientation. The sources are the syllabus (22 pages), the schedule (8 pages), the roadmap deck (14 pages), and the transcripts of the live introduction (2 pages) and the roadmap video (6 pages), all read in full as text. The roadmap deck is a student orientation guide with no teaching slides, so it is recorded as a student guide and no slide study-visual export applies. The introduction had no slides. The module content is administrative and exam-scope teaching, not disease teaching, so the note keeps the exam scope, assessments, grading standards, roadmap, content specifications, and Brick study guidance and leaves out contact lists and generic policy boilerplate. A newer syllabus docx (v4) was spot-checked for exam dates, weights, the passing standard, and content specifications and matched, but it is not a recorded source. Upgrade the same canonical files if a lecture slide deck arrives.",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E0",
+  "title": "Introduction to the Endocrinology Module",
+  "sources": [
+    {
+      "kind": "syllabus",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Introduction to the Endocrinology Module Syllabus.pdf",
+      "size": 541734,
+      "mtime_ns": 1795316829041375067,
+      "sha256": "f837e88d1c28bf06dfa6d2dc453077460503b655b5cd2255928e048c106d47d4",
+      "page_count": 22
+    },
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Schedule.pdf",
+      "size": 175887,
+      "mtime_ns": 1795118415352371936,
+      "sha256": "3bdedb4ed20a2ac787755eba39c8dbb68ab12955e7bd3e2e16b24905ae231f9d",
+      "page_count": 8
+    },
+    {
+      "kind": "student_guide",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Roadmap to Endocrine Module RLS.pdf",
+      "size": 1435846,
+      "mtime_ns": 1795119471447061692,
+      "sha256": "1f6a22d147f74e71af971822486d3e1856f54ce453930dc08f2ec7e26fa39a18",
+      "page_count": 14
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Introduction to the Endocrinology Module Tran.pdf",
+      "size": 25578,
+      "mtime_ns": 1795316781646712855,
+      "sha256": "2382a9ac7388c72311a3dca39a8e6ae5fb0eb37ec25d0db6cf96dd6e46d7e0c5",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Roadmap to Endocrine Module Tran.pdf",
+      "size": 31402,
+      "mtime_ns": 1795119055077218263,
+      "sha256": "83d2f81ae1af7bad0830a3de62126d7de43a65a582cf32fa8a555543b353f5ef",
+      "page_count": 6
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E0 - Introduction to the Endocrinology Module/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-22T13:19:56-05:00"
+  },
+  "study_visuals": {
+    "status": "not_applicable",
+    "reason": "The roadmap deck is an orientation guide with no teaching visuals, the introduction had no slides, and the syllabus and schedule are administrative documents."
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Endo has no master picture library to curate, and the E0 sources carry no educational pictures."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

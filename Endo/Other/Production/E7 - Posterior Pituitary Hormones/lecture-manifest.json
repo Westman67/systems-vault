@@ -1,0 +1,133 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E7",
+  "title": "Posterior Pituitary Hormones",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E7 Posterior Pituitary Hormones RLS.pdf",
+      "size": 9003198,
+      "mtime_ns": 1795544299674420649,
+      "sha256": "20f0b0774d0adc070722a6eea411b274f13faf705b14a6070bd7fe0cb29f6ce6",
+      "page_count": 36
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E7 Posterior Pituitary Hormones Lecture Slides.pdf",
+      "size": 6271669,
+      "mtime_ns": 1795647172363831468,
+      "sha256": "34712ce3f5a8ba1b0d80e44df304753dda56c1aa13caa2476f6b09fdb6cb46bb",
+      "page_count": 36
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E7 Posterior Pituitary Hormones Tran.pdf",
+      "size": 241357,
+      "mtime_ns": 1795660636969962575,
+      "sha256": "01d24fc3244a0aeb08ca1647b12ffc8697b5e2a70ecf1d2cce28bda86a7efe79",
+      "note": "Timestamped caption transcript of the prerecorded lecture, lightly cleaned and not audio verified, supplied as a PDF. It begins mid-sentence and ends before the lecture was finished, and the caption errors are listed in its editorial review notes.",
+      "page_count": 16
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
+      "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
+      "Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
+      "Endo/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
+      "Endo/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
+      "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E7 - Posterior Pituitary Hormones/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-25T18:22:44-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E7",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E7/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "20f0b0774d0adc070722a6eea411b274f13faf705b14a6070bd7fe0cb29f6ce6"
+    },
+    "image_count": 47,
+    "reviewed_count": 47,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "AVP Neuron Synthesis and Secretion - Diagram.png",
+      "AVP Secretion Osmolar vs Hemodynamic Stimuli - Diagram.png",
+      "AVP Secretion and Thirst Thresholds - Diagram.png",
+      "AVP Synthesis and Secretion Hypothalamus - Diagram.png",
+      "AVP and Thirst vs Serum Sodium - Diagram.png",
+      "Acute vs Chronic Hypernatremia Therapy - Diagram.png",
+      "Familial AVP Deficiency Gene Mutations - Diagram.png",
+      "Hypernatremia Diagnostic Algorithm - Algorithm.png",
+      "Inputs to Vasopressin Secretion - Diagram.png",
+      "Molecular Actions of AVP - Diagram.png",
+      "Nephron Water Handling with Vasopressin Off - Diagram.png",
+      "Perioperative Management of AVP Deficiency - Diagram.png",
+      "Thirst and AVP Feedback Loop - Diagram.png",
+      "Triple Phase Response After Neurosurgery - Diagram.png",
+      "Urine Osmolality vs Serum Osmolality in AVP Deficiency full slide - Diagram.png",
+      "V2 Receptor Structure and Mutations - Diagram.png",
+      "Vasopressin Receptors Table - Diagram.png",
+      "Vasopressin and Desmopressin Structure - Diagram.png",
+      "Water Deprivation Test Protocol - Diagram.png",
+      "Water vs NaCl Permeability and Cell Volume - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E7 - Posterior Pituitary Hormones",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note. The E7 export crops are manual crops of the full slide scans, and the AVP and thirst versus serum sodium crop shows its citation cut at the right edge of the source slide."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E7 - Posterior Pituitary Hormones",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E7 - Posterior Pituitary Hormones/_pictures-by-lecture.json",
+    "candidates_inspected": 150,
+    "selected": 15,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the plasma osmolality formula or cell volume changes with osmolality",
+      "No library image of AVP and thirst thresholds or the osmolar versus hemodynamic stimulus curves",
+      "No library image of the AVP precursor, copeptin, or familial AVP deficiency mutations",
+      "No library image of the water deprivation test protocol or interpretation chart",
+      "No library image of the postoperative triphasic response",
+      "No library image of hypernatremia correction, idiogenic osmoles, or the free-water deficit"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E7",
+    "note": "38 captures in the folder and 2 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

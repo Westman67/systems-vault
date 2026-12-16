@@ -1,0 +1,130 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R16",
+  "title": "GU Pathology II",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II RLS.pdf",
+      "size": 9644500,
+      "mtime_ns": 1794235608700872045,
+      "sha256": "54f5b3f3bb5dc2983a1e22d16e2d987503c2daba6ed392fbd5c44c488e296c3e",
+      "page_count": 59
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Lecture Slides.pdf",
+      "size": 21224787,
+      "mtime_ns": 1794426078761586308,
+      "sha256": "cd56f6cab2e84adedb4eb1645006eabbec5266abbcfbc215780fda255231dcec",
+      "page_count": 60
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "size": 85565,
+      "mtime_ns": 1794240415999970482,
+      "sha256": "790fa6bfe1edbf1848f934cdf30bfd7690985b541d47ffab0298f7974eea0610",
+      "page_count": 13
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R16 - GU Pathology II/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T15:27:43.525269-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R16",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R16/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "54f5b3f3bb5dc2983a1e22d16e2d987503c2daba6ed392fbd5c44c488e296c3e"
+    },
+    "image_count": 172,
+    "reviewed_count": 172,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "BPH Gross Nodular Cut Surface - Gross.png",
+      "BPH Histology Nodular Hyperplasia - Histology.png",
+      "BPH vs Prostate Cancer Gross - Gross.png",
+      "Bacterial Orchiepididymitis Gross - Gross.png",
+      "Choriocarcinoma Gross with Arrow with caption - Gross.png",
+      "Choriocarcinoma Syncytiotrophoblasts and Cytotrophoblasts Histology with caption - Histology.png",
+      "Embryonal Carcinoma Hemorrhagic Necrotic Gross - Gross.png",
+      "Embryonal Carcinoma Histology - Histology.png",
+      "Germ Cell Neoplasia in Situ Histology with caption - Histology.png",
+      "Gleason Grade Groups Table - Diagram.png",
+      "Gleason Grading Patterns Diagram - Diagram.png",
+      "Gleason Grading Three Panels Histology with caption - Histology.png",
+      "Leydig Cell Tumor Gross - Gross.png",
+      "Leydig Cell Tumor Reinke Crystalloids Histology - Histology.png",
+      "Mixed Germ Cell Tumor Hemorrhagic Gross - Gross.png",
+      "Normal Prostate Basal Cells Histology with caption - Histology.png",
+      "Overview of Testicular Neoplasia Table - Diagram.png",
+      "PIN-4 Immunostain Benign vs Adenocarcinoma - Histology.png",
+      "Prostate Biopsy Schematic - Diagram.png",
+      "Prostate Cancer Incidence and Mortality by Age - Diagram.png",
+      "Prostate Zones Front and Side View - Diagram.png",
+      "Prostatic Adenocarcinoma High Power Histology - Histology.png",
+      "Seminiferous Tubules Sertoli Cells Only Medium Power - Histology.png",
+      "Seminoma Gross Cut Surface with caption - Gross.png",
+      "Seminoma Histology with caption - Histology.png",
+      "Seminoma Para-aortic Node Spread PET CT - CT.png",
+      "Sertoli Cell Tumor Gross with caption - Gross.png",
+      "Spermatocytic Tumor Gross with caption - Gross.png",
+      "Survival by Gleason Score After Surgery - Diagram.png",
+      "Teratoma Endoderm and Mesoderm Histology - Histology.png",
+      "Testicular GCT Histogenesis - Diagram.png",
+      "Testicular Torsion Hemorrhagic Infarct Gross with caption - Gross.png",
+      "Vertebral Metastases Gross - Gross.png",
+      "Yolk Sac Tumor Gross - Gross.png",
+      "Yolk Sac Tumor High Power Histology - Histology.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R16",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R16",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R16"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R16",
+  "title": "Diuretics I (Pharmacology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R16 Diuretics I (Pharmacology) RLS.pdf",
+      "size": 1205743,
+      "mtime_ns": 1791901542489003160,
+      "sha256": "aba6a263c24f8e9e1426f909e890b2385c429b4efbcfa31aa0e1454d415eb452",
+      "page_count": 25
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R16 Diuretics I (Pharmacology) Lecture Slides.pdf",
+      "size": 6825606,
+      "mtime_ns": 1791910138238706617,
+      "sha256": "adcacd6a28f01288a255afdbe2cb3be46ce82ec5b79c6e9995a7cd28750e1b70",
+      "page_count": 26
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R16 Diuretics I (Pharmacology) Tran.pdf",
+      "size": 66867,
+      "mtime_ns": 1791910256535826020,
+      "sha256": "04b11bed8ea9680d7f174097afedb89d554087246ae251b50fe96b4cfb254d22",
+      "page_count": 11
+    },
+    {
+      "kind": "pre_lecture",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R16 Diuretics I (Pharmacology) Pre Lecture.pdf",
+      "size": 1021111,
+      "mtime_ns": 1791901541757648602,
+      "sha256": "cd09ad8def4bfeb56a727eeec8a00c7c21a0ad3708d2a38765d63078b9138f38",
+      "page_count": 3
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": null,
+    "topics": [
+      "Renal/Study Material/Topics/Pharmacology.md",
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Physiology.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Acetazolamide.md",
+      "Renal/Study Material/Drugs/Mannitol.md",
+      "Renal/Study Material/Drugs/Furosemide.md",
+      "Renal/Study Material/Drugs/Ethacrynic Acid.md"
+    ],
+    "integration": [
+      "Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R16 - Diuretics I (Pharmacology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-14T10:29:01-04:00",
+    "source_cautions": [
+      "RLS and transcript differ slightly on duration of carbonic-anhydrase-inhibitor diuresis; both are retained.",
+      "Course sulfonamide-allergy grouping is not extrapolated to clinical cross-reactivity."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R16 - Diuretics I (Pharmacology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R16 - Diuretics I (Pharmacology)/_pictures-by-lecture.json",
+    "candidates_inspected": 23,
+    "selected": 6,
+    "exact_duplicates_skipped": 0,
+    "near_duplicates_skipped": 1,
+    "needs_review": 0,
+    "coverage_gaps": [],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R16",
+    "handoff_note": "6 user-supplied captures are present. Quiz generation is a separate approved task."
+  }
+}

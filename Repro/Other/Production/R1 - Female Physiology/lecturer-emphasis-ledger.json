@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R1",
+  "generated_at": "2026-10-28T15:02:47-04:00",
+  "items": [
+    {
+      "emphasis_id": "R1-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the HPO hormone production sites and that GnRH is not detected in serum in this lecture.",
+      "source_wording": "You should know where it’s produced and you should know it is not found in this serum.",
+      "exact_scope": "Know the HPO hormone production sites and that GnRH is not detected in serum in this lecture.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology Tran.pdf",
+      "source_location": "Transcript pp. 5–6",
+      "local_visible_destination": "Repro/Lecture/R1 Female Physiology - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R1-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know cholesterol as precursor of progestins, androgens, and estrogens, and the named conversion enzymes.",
+      "source_wording": "You are responsible for knowing that the progesterrogens, androgens, and estrogen are made from cholesterol.",
+      "exact_scope": "Know cholesterol as precursor of progestins, androgens, and estrogens, and the named conversion enzymes.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R1 Female Physiology - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R1-EMPH-03",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize hormone half-lives or serum concentration ranges in the RLS table.",
+      "source_wording": "You’re not responsible for the knowing their half-life values or the amounts found in serum.",
+      "exact_scope": "Do not memorize hormone half-lives or serum concentration ranges in the RLS table.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology Tran.pdf",
+      "source_location": "Transcript pp. 5–6",
+      "local_visible_destination": "Repro/Lecture/R1 Female Physiology - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R1-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize the listed hormonal contraceptives as hormonal methods.",
+      "source_wording": "Just be able to recognize that these are hormonal contraceptives.",
+      "exact_scope": "Recognize the listed hormonal contraceptives as hormonal methods.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Repro/Lecture/R1 Female Physiology - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R1-EMPH-05",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the individual hormonal contraceptive product list.",
+      "source_wording": "I do not expect you to have these memorized.",
+      "exact_scope": "Do not memorize the individual hormonal contraceptive product list.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R1 Female Physiology Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Repro/Lecture/R1 Female Physiology - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

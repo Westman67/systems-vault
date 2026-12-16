@@ -1,0 +1,98 @@
+{
+ "source_path": "/Users/chriselwell/Desktop/Repro/Videos/RX Guide Breast Exam.mp4",
+ "source_size": 8859270,
+ "source_sha256": "b4707d8c51bb314042bbdebe454f1a7e7d45f4570f06c63e92463bb0dbb8e2ae",
+ "duration_seconds": 129.642667,
+ "model": "small.en",
+ "library": "faster-whisper 1.2.1",
+ "language": "en",
+ "generated_at": "2026-11-01T18:32:44-05:00",
+ "note": "Machine transcript of the video audio. It is not a professor transcript and may contain recognition errors.",
+ "segments": [
+  {
+   "start": 1.46,
+   "end": 7.52,
+   "text": "Let's begin with the breast examination. Your patient should be dressed in a gown, ideally"
+  },
+  {
+   "start": 7.52,
+   "end": 13.02,
+   "text": "with the opening to the front, and have a sheet covering her lap. Remember to wash your hands"
+  },
+  {
+   "start": 13.02,
+   "end": 19.2,
+   "text": "in the presence of the patient. First, we'll start with the inspection. With the patient"
+  },
+  {
+   "start": 19.2,
+   "end": 26.04,
+   "text": "in the sitting position, undressed above the waist, with her arms at her sides, you will"
+  },
+  {
+   "start": 26.04,
+   "end": 31.22,
+   "text": "perform the inspection portion of the breast exam. You want to note the appearance of the"
+  },
+  {
+   "start": 31.22,
+   "end": 42.73,
+   "text": "breasts, size, symmetry. By the way, it is normal for one breast and or areola to be slightly"
+  },
+  {
+   "start": 42.73,
+   "end": 51.49,
+   "text": "larger or slightly higher than the other. Color, contour, skin changes such as dimpling, puckering,"
+  },
+  {
+   "start": 51.49,
+   "end": 56.93,
+   "text": "flattening are all things that you should be looking for. Similarly, note the appearance"
+  },
+  {
+   "start": 56.93,
+   "end": 64.31,
+   "text": "of the nipples. Symmetry, color, dimpling, retraction, any rashes or discharge should"
+  },
+  {
+   "start": 64.31,
+   "end": 71.27,
+   "text": "be noted. Positioning, you want your patient to be lying in the supine position with the"
+  },
+  {
+   "start": 71.27,
+   "end": 79.51,
+   "text": "ipsilateral arm extended over her head. Moving to palpation, you want to use the finger pads"
+  },
+  {
+   "start": 79.51,
+   "end": 84.47,
+   "text": "of your second, third, and fourth fingers, keeping your fingers slightly flexed. It"
+  },
+  {
+   "start": 84.47,
+   "end": 90.95,
+   "text": "is important to be systematic when examining the breast. Using the vertical strip method"
+  },
+  {
+   "start": 90.95,
+   "end": 96.71,
+   "text": "that we teach you from Bates, examine the entire breast parenchyma, starting lateral,"
+  },
+  {
+   "start": 96.71,
+   "end": 103.69,
+   "text": "going medial. You want to palpate with small concentric circles exerting various levels"
+  },
+  {
+   "start": 103.69,
+   "end": 109.71,
+   "text": "of pressure. Your examination should cover the entire breast, including the periphery,"
+  },
+  {
+   "start": 109.71,
+   "end": 116.79,
+   "text": "tail of spence, nipple, and axilla. A similar procedure is followed to examine the opposite"
+  }
+ ]
+}

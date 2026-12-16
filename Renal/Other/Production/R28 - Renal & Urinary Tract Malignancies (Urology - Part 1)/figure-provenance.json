@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lecture_id": "R28",
+  "figures": [
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p09.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 9,
+      "sha256": "b8f77b0ffdb31d1ed5e466b485c92f0ea1a79abfe7a82a79bdbe91d5e78cfe75"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p15.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 15,
+      "sha256": "800ff713f6fba47f0f529ee1eab4e4c7e135c9c14f8eafc9bb64f1d739ca105f"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p16.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 16,
+      "sha256": "84378700be40dad707c69b8ac2ff8628db65405436ab02e928fb0a991943843b"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p17.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 17,
+      "sha256": "9764c052fa1e37849a71b31275d96f26ca4a6a9e056ca19e3136aa72c52d0151"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p20.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 20,
+      "sha256": "6b21487a75ee329ad3d2f4a47d1f9ad48f4b2e7a64be5e52331f38131575ba2f"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p21.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 21,
+      "sha256": "7b60b0c4e2066ad818aba5316afd99c0fc6f77eece32625437d43aefd865dd8f"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p22.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 22,
+      "sha256": "39a922cb56e685f8367fb894d24fcbc6544916c7bc5326b608458166da00dc7f"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p24.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 24,
+      "sha256": "2b60e5407ab786eb170b1ee03f9495d4fd81c1ca09bc2549a16aa984e2ed936d"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p27.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 27,
+      "sha256": "306ab0931df9c81279e5395267e0ccbd792c6caff1e4bedfb1f907e4819226c4"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p31.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 31,
+      "sha256": "e722f1b94355442cff300ec8f9c5c2af2bd9df7e1aaa97f2d0262937e7c94d57"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p33.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 33,
+      "sha256": "b1ac2cd259b49cd7b2fa1f4a9988adf331e055f550402881f18f3bfe1d5d9b47"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p34.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 34,
+      "sha256": "52b95b513958e7c830991fde52f900f4d584230202ddace4aa4ac218cf461e71"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p41.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 41,
+      "sha256": "7e99359f4533cfcb64fd16330dc9c12336cead06e581cc7e007396b33f2b8a1d"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p44.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 44,
+      "sha256": "f1703656672f835085b690cf4fc630c749eb93536ff2433bd0f465ade2d116a8"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p45.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 45,
+      "sha256": "160b0149caf016623b943fecd997948a8ecadcdd1b50eeb8fd325ee742ce2f73"
+    },
+    {
+      "asset": "Renal/Other/Media/R28/R28 RLS p53.png",
+      "source_pdf": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "source_sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "source_page": 53,
+      "sha256": "3e3847c158f6412516e98c341afa031d2de6d6f5adfd7140ed08d7d627446507"
+    }
+  ]
+}

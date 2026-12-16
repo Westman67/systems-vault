@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.3",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Distinct reasons of growth hormone deficiency .png",
+      "sha256": "21111414c2611e65854678e29b412c5d56fefac7bac0997a2db73c4c3bfab7d0",
+      "status": "integrated",
+      "teaching_role": "three causes of growth failure",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Laron syndrome and short stature.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hormonal and Chemical Transmitter Actions in Homeostatic Regulation.png",
+      "sha256": "a3eec08be0a22cb29568cf24d70634108f56368491083c57a177a0cc5a4be47e",
+      "status": "integrated",
+      "teaching_role": "compare hydrophilic and lipophilic hormone structures",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone chemical classes.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hormone Level Factors.png",
+      "sha256": "6ce29373ac11ee11eeda24930a234aadfbb8cabbc72bc326ff5a8caff04fecbe",
+      "status": "irrelevant",
+      "teaching_role": "",
+      "destinations": [],
+      "derivatives": [],
+      "duplicate_of": null,
+      "reason": "Text-only crop whose adaptation, permissive, synergistic, antagonistic, and release content is already in the note's bullets"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hormone Transport.png",
+      "sha256": "9903e90826cf15b90437eea25ca48d543cb0d3864c31f12532c1dbdf024d855b",
+      "status": "irrelevant",
+      "teaching_role": "",
+      "destinations": [],
+      "derivatives": [],
+      "duplicate_of": null,
+      "reason": "Text and comparison table crop whose peptide versus steroid content is already in the note's bullets and table"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hormone transport and receptor binding.png",
+      "sha256": "ddae93c90771cbdf13bdba4af34b59a3f7ca1594807a10e7663885576394694a",
+      "status": "integrated",
+      "teaching_role": "hydrophilic versus lipophilic transport and receptors",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone transport and receptor binding.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hydorphillic Hormone Gene Activation.png",
+      "sha256": "f3b68adea040183ce6d3393603d92d5053e8231c5940837799fdcc45f1c3632c",
+      "status": "excluded",
+      "teaching_role": "GPCR and G protein subtype signaling",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hydrophilic hormone gene activation.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Peptide Hormones Receptors.png",
+      "sha256": "590406951ed8ffc6a744e5b399500f6b18f84a705ee6b4edcd275b8e5b6d84b5",
+      "status": "irrelevant",
+      "teaching_role": "",
+      "destinations": [],
+      "derivatives": [],
+      "duplicate_of": null,
+      "reason": "Text-only clinical relevance crop whose content is already in the note's bullets"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Receptor Classification.png",
+      "sha256": "95d00f6a249fb28c81e8f8c8386b881106e34f0fbbb425e3bd126536662165ab",
+      "status": "irrelevant",
+      "teaching_role": "",
+      "destinations": [],
+      "derivatives": [],
+      "duplicate_of": null,
+      "reason": "Text-only crop whose receptor classes are already in the note's bullets and table"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Steroid and thyroid hormone signaling.png",
+      "sha256": "e9ce3ce9cb7c65b818d903b650658f67ad50ff289d8aa8d9ea54c955563f4ee7",
+      "status": "excluded",
+      "teaching_role": "intracellular receptor pathway",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Steroid and thyroid hormone signaling.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

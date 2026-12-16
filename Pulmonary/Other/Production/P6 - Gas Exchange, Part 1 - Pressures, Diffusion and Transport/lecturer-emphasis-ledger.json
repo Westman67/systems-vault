@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P6",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the red-outlined normal gas partial-pressure values used across atmospheric, alveolar, arterial, and venous compartments.",
+      "source_wording": "The numbers outlined in red are the ones you need to know.",
+      "exact_scope": "The cue applies only to the red-outlined values on the gas partial-pressure slide.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2, page 4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P6-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Understand how oxygen content is calculated, but exact calculation is not required on the exam.",
+      "source_wording": "I'm not going to ask you on the exam to calculate this. It's just for your understanding.",
+      "exact_scope": "The oxygen-content mechanism and meaning remain required; only performing the exact calculation is excluded.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange - Part 1 - Pressures, Diffusion And Transport (Physiology) - Part 5 Tran.pdf",
+      "source_location": "Transcript Part 5, page 2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P6-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+    },
+    {
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the full DLO2 diffusion equation.",
+      "source_wording": "The DLO2 equation is not required for the exam.",
+      "exact_scope": "The exclusion applies to the full equation, not the conceptual determinants of diffusion.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange Notes.pdf",
+      "source_location": "Notes page 8",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P6-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+    },
+    {
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the respiratory exchange ratio and respiratory quotient equations.",
+      "source_wording": "The respiratory exchange ratio and respiratory quotient equations are not required.",
+      "exact_scope": "The exclusion applies to memorizing these equations; the meaning of R and its usual value may still be used.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P6 Gas Exchange Notes.pdf",
+      "source_location": "Notes page 11",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P6-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

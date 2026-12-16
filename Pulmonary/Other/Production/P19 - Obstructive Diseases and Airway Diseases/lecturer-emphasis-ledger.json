@@ -1,0 +1,200 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P19",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "FEV1/FVC below 70% defines an obstructive ventilatory defect.",
+      "source_wording": "Below 70%—you need to know that; less than 70% defines obstruction.",
+      "exact_scope": "The cue applies to the lecture's fixed threshold; severity grading is not included in this item.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "source_location": "Transcript page 8",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A forced expiration should continue for at least six seconds for a valid spirometry maneuver.",
+      "source_wording": "If you can't get to six seconds, that test is not valid; we want a minimum of six seconds.",
+      "exact_scope": "The cue applies to maneuver duration and validity.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "source_location": "Transcript page 9",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Asthma patients should know their personal-best peak flow; a fall below 50% of that baseline is dangerous.",
+      "source_wording": "It is important to know the baseline peak flow; danger is when the result is less than 50% of personal best.",
+      "exact_scope": "The cue applies to personal-best monitoring and the lecture's danger threshold.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 RLS.pdf",
+      "source_location": "RLS page 45",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Recognize Charcot-Leyden crystals as a Step 1 clue to asthma.",
+      "source_wording": "On Step 1, sputum may be described as having Charcot-Leyden crystals; you do need to know that to diagnose asthma.",
+      "exact_scope": "The cue applies to this board-style pathology clue, not routine clinical testing.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "source_location": "Transcript page 14",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know alpha-1 antitrypsin deficiency as the genetic emphysema syndrome for Step 1.",
+      "source_wording": "Alpha-1 antitrypsin deficiency is important that you know for the purposes of Step 1.",
+      "exact_scope": "The cue applies to recognition of the genetic condition and its emphysema association.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "source_location": "Transcript page 17",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-05",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know the ΔF508 CFTR mutation as the classic cystic-fibrosis mutation for Step 1.",
+      "source_wording": "In red is the genetic abnormality that you need to know, especially for Step 1.",
+      "exact_scope": "The cue applies to ΔF508 and its cystic-fibrosis association.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "source_location": "Transcript page 21",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-06",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Differentiate emphysema from chronic bronchitis using the parenchymal-versus-airway lesion, lung volumes, DLCO, and clinical features.",
+      "source_wording": "It is very important to understand the differences that allow us to distinguish the predominant issue.",
+      "exact_scope": "The emphasis applies to comparative discriminators, not merely the shared obstruction.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "source_location": "Transcript page 19",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-07",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Type II pneumocyte hyperplasia is an important histologic marker of alveolar injury and attempted repair.",
+      "source_wording": "Type II hyperplasia is a very important marker pathologically of injury and attempts at repair.",
+      "exact_scope": "The cue applies to interpretation of type II pneumocyte prominence, not a specific etiology.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "source_location": "Transcript page 6",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-08",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "An intact basement membrane provides the scaffold that guides epithelial regeneration after lung injury.",
+      "source_wording": "The integrity of the basement membrane is important; it serves as a guiding scaffold for regeneration.",
+      "exact_scope": "The cue applies to the repair role of basement-membrane integrity.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "source_location": "Transcript page 7",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P19-EMPH-09",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

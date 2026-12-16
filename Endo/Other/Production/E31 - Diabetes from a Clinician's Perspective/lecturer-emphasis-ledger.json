@@ -1,0 +1,293 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E31",
+  "generated_at": "2026-12-10T13:13:38-05:00",
+  "verified": true,
+  "items": [
+    {
+      "emphasis_id": "E31-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The goal of glucose control is mainly to prevent long-term complications rather than only to relieve acute symptoms.",
+      "source_wording": "really primarily to reduce the risk of the long- term complications associated with chronic hyperglycemia",
+      "exact_scope": "Purpose of glycemic control",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 1, RLS p. 6",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Do not miss the other causes of diabetes beyond type 1 and type 2.",
+      "source_wording": "we always have to keep in mind that the few percent of cases will be diabetes due to other causes, and we don't want to miss these",
+      "exact_scope": "Secondary and monogenic causes",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 3, RLS pp. 8, 98",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Diagnose monogenic diabetes correctly, because insulin is usually not needed.",
+      "source_wording": "it's important to make the proper diagnosis because insulin is usually not needed",
+      "exact_scope": "Monogenic diabetes classification",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 4, RLS p. 18",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Lifestyle behavior change is the key to preventing type 2 diabetes in prediabetes.",
+      "source_wording": "you can reduce your risk for progression to overt diabetes by lifestyle behavior change, and that's really key",
+      "exact_scope": "Type 2 prevention",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 7, RLS pp. 36, 98",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Treat hyperglycemic emergencies with aggressive fluid replacement first and foremost.",
+      "source_wording": "first and foremost is aggressive fluid replacement",
+      "exact_scope": "First step in DKA and HHS",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 9, RLS p. 49",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Screen the feet for neuropathy and arterial disease and teach patients daily foot care.",
+      "source_wording": "I can't stress enough the importance of what's shown on this slide, which is sharing the tips for healthy feet with your patients",
+      "exact_scope": "Diabetic foot examination and education",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran pp. 11–12, RLS pp. 58–59",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In type 2 diabetes, begin microvascular screening at diagnosis.",
+      "source_wording": "Really emphasizing the point that by the time someone is diagnosed with type 2 diabetes",
+      "exact_scope": "Start of retinopathy, nephropathy, and neuropathy screening",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 14, RLS pp. 60, 73",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Nutrition is the cornerstone of diabetes management.",
+      "source_wording": "Nutrition is really key. This is the cornerstone of managing diabetes",
+      "exact_scope": "Medical nutrition therapy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 16, RLS pp. 79, 98",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Incretin agonists and SGLT2 inhibitors have important benefits beyond lowering glucose.",
+      "source_wording": "I did want to highlight, because this is so important in clinical management",
+      "exact_scope": "Non-glycemic indications of the two newer classes",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran pp. 16–17, RLS pp. 86–87",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Choose type 2 therapy first by heart, kidney, and weight goals rather than metformin for everyone.",
+      "source_wording": "So this is really a paradigm shift in the management of type 2 diabetes",
+      "exact_scope": "First question in drug selection",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 17, RLS pp. 88, 98",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Hypoglycemia is the major limit on glucose control and needs awareness and management.",
+      "source_wording": "My last, take-home point is regarding hypoglycemia in diabetes",
+      "exact_scope": "Hypoglycemia in treated diabetes",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 18, RLS pp. 95, 98",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-12",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Prescribe glucagon to people at risk of hypoglycemia and train their family and friends to give it.",
+      "source_wording": "you want to make sure that you're prescribing one of these to anyone who is at risk for hypoglycemia",
+      "exact_scope": "Rescue glucagon",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 19, RLS p. 97",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-13",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The closing slide takes home A1c below 7% and time in range above 70% for most people and tight control lowering microvascular disease.",
+      "source_wording": "These are take-home messages that you can read at your leisure",
+      "exact_scope": "Closing take-home slide",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 19, RLS p. 98",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-14",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The names of the type 1 diabetes autoantibodies do not need to be known.",
+      "source_wording": "you don't need to know all those details",
+      "exact_scope": "Autoantibody names only, not the availability or meaning of antibody testing",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 2, RLS p. 12",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E31-EMPH-15",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "The details of the ADA drug-choice algorithm are not to be worried about.",
+      "source_wording": "I don't want you to, you know, worry about all the details here",
+      "exact_scope": "Algorithm detail only, not the goal-first approach",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "source_location": "Tran p. 17, RLS p. 88",
+      "local_visible_destination": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ]
+}

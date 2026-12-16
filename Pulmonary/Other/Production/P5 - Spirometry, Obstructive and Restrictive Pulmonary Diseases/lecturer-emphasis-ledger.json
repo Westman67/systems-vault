@@ -1,0 +1,70 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P5",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know FVC, FEV1, FEF25–75, and especially the FEV1/FVC ratio used to distinguish obstructive from restrictive patterns.",
+      "source_wording": "There are three spirometric volumes and flow rates that you should know along with one critical ratio.",
+      "exact_scope": "The cue applies to the four specified spirometric measurements and their pattern-level interpretation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2, page 2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P5-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The detailed residual-volume measurement techniques in the linked eight-minute video are not tested.",
+      "source_wording": "You do not need to know the content of this video for the exam; watch it once and be familiar with the techniques.",
+      "exact_scope": "Familiarity with the existence of the techniques remains useful; detailed video content is excluded.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2, page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P5-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Not%20Required"
+    },
+    {
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The optional marijuana and smoking video is not tested.",
+      "source_wording": "This is an optional video and the content will not be on the exam.",
+      "exact_scope": "Only the optional video's content is excluded; smoking-related physiology taught elsewhere remains required.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) RLS.pdf",
+      "source_location": "RLS page 52",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P5-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Not%20Required"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

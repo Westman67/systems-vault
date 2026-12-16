@@ -1,0 +1,76 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R41",
+  "title": "Renal Gross Specimen Review",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R41 Renal Gross Specimen Review RLS.pdf",
+      "size": 8361813,
+      "mtime_ns": 1792602530290928432,
+      "sha256": "66ab1aba3813b10755367a3ca61f443008f8ea2316fa4eb4de8dbddd0f66f2d6",
+      "page_count": 37
+    },
+    {
+      "kind": "supplemental_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R41 Renal Gross Specimen Review Supp.pdf",
+      "size": 688651,
+      "mtime_ns": 1792619394715825227,
+      "sha256": "65c58b47adc3246348a1304a3e81457e87dd813f01cba9f63e3ccb3d7ded369e",
+      "page_count": 4
+    },
+    {
+      "kind": "follow_up_guide",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R41 Renal Gross Specimen Review Trran.pdf",
+      "size": 9255528,
+      "mtime_ns": 1792626245000000000,
+      "sha256": "1e5f4333afa9eb9b5dc845541cbc15bcda824d85c6f75c5ccbbde16e6397e38d",
+      "page_count": 10
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R41 - Renal Gross Specimen Review/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-21T19:50:48-04:00"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R41 - Renal Gross Specimen Review",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R41 - Renal Gross Specimen Review/_pictures-by-lecture.json",
+    "candidates_inspected": 15,
+    "selected": 12,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No local image confidently depicts lupus tubuloreticular inclusions, fingerprint deposits, lupus-band skin IF, or steroid-induced adrenal atrophy."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

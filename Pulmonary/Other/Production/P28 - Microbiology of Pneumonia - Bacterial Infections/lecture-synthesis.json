@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P28",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection Lecture Slides.pdf": "4a3bac15739bd8e28b7fdbceacadc3963deec11673270d6aa592dfd96c2b4564",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection RLS.pdf": "3ce0207d11aabbc941b7cd558164b355c13d54761a04d0739c06e0593ed410ea",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection Tran.pdf": "0cdad320c6be6ee4bc0f62729e3667fd0cf1daf5edf510eded88adb7bb08a55c",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Questions.pdf": "725e295d72fee71eb181fe9f17101998e899a60740263a541cf2eb1a992a03c3"
+  },
+  "unresolved": [],
+  "destinations": {
+    "detailed_notes": "Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How acquisition setting and host factors narrow bacterial pneumonia.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P28 - Microbiology of Pneumonia - Bacterial Infections/lecturer-emphasis-ledger.json"
+  },
+  "generated_at": "2026-09-12T11:55:33-04:00"
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R26",
+  "generated_at": "2026-10-16T09:33:08-04:00",
+  "items": [
+    {
+      "emphasis_id": "R26-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Factors increasing distal TRPV5 calcium reabsorption are board-examination material.",
+      "source_wording": "that's what they love to ask on the board examination on the factors",
+      "exact_scope": "TRPV5 factors listed on RLS page 12",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology Tran.pdf",
+      "source_location": "transcript page 7; RLS page 12",
+      "local_visible_destination": "Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Urine calcium distinguishes loop from thiazide effect on board-style questions.",
+      "source_wording": "that's why they love to ask on the board examination ... If your urine calcium is low, it is thiazide. If your urine calcium is high, it is at loop diuretics.",
+      "exact_scope": "Diuretic urinary-calcium pattern, not all renal Mg diagnoses",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology Tran.pdf",
+      "source_location": "transcript pages 16–17; RLS pages 13, 35",
+      "local_visible_destination": "Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Clinical manifestations of magnesium deficiency, including refractory potassium/calcium abnormalities, are board-relevant.",
+      "source_wording": "clinical signs and symptoms of magnesium, just because they love to ask on the board examination",
+      "exact_scope": "Magnesium manifestations and refractory K/Ca consequences",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology Tran.pdf",
+      "source_location": "transcript pages 17–18; RLS pages 41–46",
+      "local_visible_destination": "Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-04",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Long genetic-channel lists on the renal magnesium loss slides are provided for reference.",
+      "source_wording": "I just left it for you guys to review ... It's more for reference.",
+      "exact_scope": "Detailed lists of uncommon channel mutations, not central transport and loop-versus-distal pattern",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology Tran.pdf",
+      "source_location": "transcript page 16; RLS pages 31–38",
+      "local_visible_destination": "Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-05",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Overall calcium/magnesium topic is less frequent on boards than some topics, but clinically useful.",
+      "source_wording": "It's not, like, very high yield in the examination, but it does come.",
+      "exact_scope": "Overall frequency qualifier; explicit board-relevant subtopics remain in scope",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R26 Serum Calcium & Magnesium Regulation Pathophysiology Tran.pdf",
+      "source_location": "transcript page 1",
+      "local_visible_destination": "Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

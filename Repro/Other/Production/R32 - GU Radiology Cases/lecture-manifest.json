@@ -1,0 +1,145 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS and transcript reconciled into the canonical note and routed study layers, with no annotated Lecture Slides, objectives, Lecture Notes, or practice questions supplied (the RLS is the case deck for the second hour of the R31 session). Study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R32",
+  "title": "GU Radiology Cases",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R32 GU Radiology Cases.pdf",
+      "size": 27442975,
+      "mtime_ns": 1794586167240594322,
+      "sha256": "0580f56c3ae773708644464bfcfd38a5797e3ab1028b6af21e7ef28df011b175",
+      "page_count": 29
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R32 GU Radiology Cases Tran.pdf",
+      "size": 79119,
+      "mtime_ns": 1794601289468905249,
+      "sha256": "e7afc8ca1a98841166885cf7e7ebd3ff7bbdd44dd638010e8bb089000baeb55c",
+      "page_count": 12
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R32 GU Radiology Cases - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md",
+      "Repro/Study Material/Topics/Clinical.md",
+      "Repro/Study Material/Topics/Physiology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
+      "Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators.md",
+      "Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia.md",
+      "Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md",
+      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
+      "Repro/Study Material/Conditions/Urogenital Malformations.md",
+      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R32 - GU Radiology Cases/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-15T18:06:59.467583-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R32",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R32/_extraction_index.csv",
+    "source_sha256": {
+      "R32 GU-Gyn Path Through Imaging Clinical Cases Review RLS.pdf": "0580f56c3ae773708644464bfcfd38a5797e3ab1028b6af21e7ef28df011b175"
+    },
+    "image_count": 68,
+    "reviewed_count": 68,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Active Ovary Doppler Ultrasound - Echo.png",
+      "Adenomyosis Illustration - Diagram.png",
+      "Bell Clapper Deformity and Torsion Illustration - Diagram.png",
+      "Bicornuate Uterus HSG - Radiograph.png",
+      "Bicornuate Uterus MRI - Radiograph.png",
+      "CAIS Blind Ending Vaginal Pouch MRI - Radiograph.png",
+      "CAIS Undescended Testes MRI - Radiograph.png",
+      "Direct Inguinal Hernia Anatomy Diagram - Diagram.png",
+      "Dominant Follicle Doppler Ultrasound - Echo.png",
+      "Endometrial Polyp Single Feeding Vessel Ultrasound - Echo.png",
+      "Endometrioma MRI - Radiograph.png",
+      "Endometriosis Illustration - Diagram.png",
+      "Endometrium Thickness Ultrasound - Echo.png",
+      "Female Inguinal Hernia Ultrasound - Echo.png",
+      "Hydrocele Fetal Ultrasound - Echo.png",
+      "Hydrocele Scrotal Swelling Photo A - Clinical Photo.png",
+      "Hydrocele Transillumination Photo B - Clinical Photo.png",
+      "Inguinal Hernia Bowel and Testis Ultrasound - Echo.png",
+      "Inguinal Hernia CT - CT.png",
+      "Inguinal Hernia Ultrasound - Echo.png",
+      "Inguinal Hernia into Groin Illustration - Diagram.png",
+      "Inguinal Hernia into Scrotum Illustration - Diagram.png",
+      "Large Abdominal Mass CT 1 - CT.png",
+      "Large Abdominal Mass CT 2 - CT.png",
+      "Left Kidney and Spleen Ultrasound - Echo.png",
+      "Left Ovary Long Ultrasound - Echo.png",
+      "Left Ovary Ultrasound - Echo.png",
+      "Left Testicle Ultrasound - Echo.png",
+      "Mature Teratoma MRI Fat Sat 1 - Radiograph.png",
+      "Mature Teratoma MRI Fat Sat 2 - Radiograph.png",
+      "Mature Teratoma Pelvic Radiograph - Radiograph.png",
+      "Mature Teratoma Pelvic Ultrasound - Echo.png",
+      "Meigs Syndrome Callout Box - Diagram.png",
+      "Meigs Syndrome Chest Radiograph - Radiograph.png",
+      "Meigs Syndrome Coronal CT - CT.png",
+      "Meigs Syndrome Ultrasound - Echo.png",
+      "Multiple Pulmonary Nodules Chest Radiograph - Radiograph.png",
+      "Ovarian Cell Types CT 1 - CT.png",
+      "Ovarian Cell Types CT 2 - CT.png",
+      "Ovarian Cell Types Ultrasound 2 - Echo.png",
+      "Postmenopausal Bleeding Transvaginal Ultrasound - Echo.png",
+      "Resting Ovary Doppler Ultrasound - Echo.png",
+      "Right Adnexa Endometrioma Ultrasound - Echo.png",
+      "Right Kidney Region Ultrasound - Echo.png",
+      "Right Ovary Long Ultrasound - Echo.png",
+      "Right Testicle Ultrasound - Echo.png",
+      "Testicular Torsion Doppler Ultrasound - Echo.png",
+      "Testicular Torsion Intraoperative Photo - Clinical Photo.png",
+      "Types of Hydrocele - Diagram.png",
+      "Typical Hemorrhagic Ovarian Cysts Ultrasound - Echo.png",
+      "Uterus Sagittal Ultrasound - Echo.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R32",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R32",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R32"
+  }
+}

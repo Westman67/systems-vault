@@ -1,0 +1,136 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers. The transcript covers only the first hour, and the second urology hour is the next lecture. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R22",
+  "title": "Clinical GU I",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I RLS.pdf",
+      "size": 5519308,
+      "mtime_ns": 1794259320211531910,
+      "sha256": "8bfb3455d2bf8883c1924088e02c8ba370305c499b664accf4760784d0a1c24c",
+      "page_count": 63
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Lecture Slides.pdf",
+      "size": 11835016,
+      "mtime_ns": 1794426080952055878,
+      "sha256": "e9cbd943bf0bda087af608536fa95e61ee7eb93983d6e0e29afd1c61ce398860",
+      "page_count": 64
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Tran.pdf",
+      "size": 88853,
+      "mtime_ns": 1794262563224393276,
+      "sha256": "7cd18ea5ce8c260d10c9f581c11662bbab468e4d8dd6eb3c37cc7bc4bb4b66ae",
+      "page_count": 14
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R22 Clinical GU I - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade.md",
+      "Repro/Study Material/Concepts/BPH Treatment by Severity and Mechanism.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R22 - Clinical GU I/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T23:12:20.647969-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R22",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R22/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "8bfb3455d2bf8883c1924088e02c8ba370305c499b664accf4760784d0a1c24c"
+    },
+    "image_count": 79,
+    "reviewed_count": 79,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "AUA Symptom Index Table - Diagram.png",
+      "Acute Epididymo-orchitis - Clinical Photo.png",
+      "Adrenergic Receptor Subtypes - Diagram.png",
+      "Alpha Receptor Distribution in Prostate - Diagram.png",
+      "BPH Bladder Prostate Urethra - Diagram.png",
+      "Common Alpha Adrenergic Receptor Blockers Table - Diagram.png",
+      "Digital Rectal Examination - Diagram.png",
+      "Enlarged Scrotum Photo - Clinical Photo.png",
+      "Epididymis Anatomy - Diagram.png",
+      "Fournier Gangrene - Clinical Photo.png",
+      "Gleason Grade Score Group - Diagram.png",
+      "Gleason Histology Panels - Histology.png",
+      "Gleason Pattern Drawings - Diagram.png",
+      "Hydrocele Ultrasound Left Testicle - Echo.png",
+      "Hydrocele Ultrasound Transverse - Echo.png",
+      "Male Pelvic Sagittal Anatomy - Diagram.png",
+      "Normal and Enlarged Prostate - Diagram.png",
+      "PSA in Prostatic Epithelium - Diagram.png",
+      "Prostate After TURP - Diagram.png",
+      "Prostate Before TURP - Diagram.png",
+      "Prostate Biopsy Cores - Gross.png",
+      "Prostate Biopsy Sites - Diagram.png",
+      "Prostate Cancer Histology (2) - Histology.png",
+      "Prostate Cancer Histology (3) - Histology.png",
+      "Prostate Cancer Histology - Histology.png",
+      "Prostate Cancer Presentation Table - Diagram.png",
+      "Prostate Cancer T1 and T2 Staging - Diagram.png",
+      "Prostate Cancer T3 Staging - Diagram.png",
+      "Prostate Composition - Histology.png",
+      "Prostate Zones - Diagram.png",
+      "Scrotal Contents Anatomy - Diagram.png",
+      "Scrotal Palpation Technique - Clinical Photo.png",
+      "Seminal Vesicle Ultrasound - Echo.png",
+      "Simple Hydrocele - Diagram.png",
+      "Spermatic Cord Coverings - Diagram.png",
+      "Symptomatic BPH Table - Diagram.png",
+      "TURP Wire Loop Resection - Diagram.png",
+      "Testicular Torsion - Diagram.png",
+      "Testis and Spermatic Cord Blood Supply - Diagram.png",
+      "Varicocele Photo - Clinical Photo.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R22",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R22",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R22"
+  }
+}

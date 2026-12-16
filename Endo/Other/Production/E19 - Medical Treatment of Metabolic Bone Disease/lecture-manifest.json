@@ -1,0 +1,120 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E19",
+  "title": "Medical Treatment of Metabolic Bone Disease",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E19 Medical Treatment of Metabolic Bone Disease RLS.pdf",
+      "size": 1834182,
+      "mtime_ns": 1796226444345333007,
+      "sha256": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e",
+      "page_count": 26,
+      "note": "26-slide pharmacology deck on drugs for osteoporosis and Paget disease, taught by C. Andrew Powers, PhD, with a text layer and slide figures, six poll questions, and a case."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E19 Medical Treatment of Metabolic Bone Disease Lecture Slides.pdf",
+      "size": 4278802,
+      "mtime_ns": 1796316885367436781,
+      "sha256": "31e872ee1044c747a3e83c40f5e44734bd47fa6c67bd2b4a715badc14462294f",
+      "page_count": 26,
+      "note": "26-page user-annotated slide set with typed notes under each slide, including lecturer emphasis and the poll answers."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "size": 85155,
+      "mtime_ns": 1796314203428741993,
+      "sha256": "69d451fb9ce5382a641bf7b9b60de077a0b088265d95f38bc243375f2a905adb",
+      "page_count": 13,
+      "note": "Machine-generated transcript of the recorded lecture with speech-recognition errors preserved such as glyndronate for ibandronate and denizumab for denosumab."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
+      "Endo/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
+      "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E19 - Medical Treatment of Metabolic Bone Disease/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-03T12:02:12-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E19",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E19/_extraction_index.csv",
+    "source_sha256": {
+      "E19 RLS": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e"
+    },
+    "image_count": 23,
+    "reviewed_count": 23,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Antiresorptive Preparations in the United States Table - Diagram.png",
+      "Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.png",
+      "Bisphosphonate Structures - Diagram.png",
+      "Bone Mineral Density Change With Osteoporosis Therapies - Diagram.png",
+      "Bone Remodeling Cycle - Diagram.png",
+      "ONJ Prevalence by Oral Bisphosphonate Duration - Diagram.png",
+      "Osteoblast RANKL Osteoclast Differentiation - Diagram.png",
+      "Osteonecrosis of the Jaw - Clinical Photo.png",
+      "Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E19 - Medical Treatment of Metabolic Bone Disease",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E19 - Medical Treatment of Metabolic Bone Disease/_pictures-by-lecture.json",
+    "candidates_inspected": 120,
+    "selected": 19,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the bisphosphonate structures or the FPPS mevalonate pathway inhibition",
+      "No library image of osteonecrosis of the jaw or its prevalence graph",
+      "No library image of Paget disease bone histology, radiographs, or scintigraphy",
+      "No library image of denosumab, teriparatide, or romosozumab mechanisms",
+      "No library image of the percent change in bone mineral density with therapies or the antiresorptive dosing table",
+      "No library image of a DEXA scan, vertebral compression fractures, or kyphosis"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E19",
+    "note": "8 captures in the folder and 1 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

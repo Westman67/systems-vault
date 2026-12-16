@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E34",
+  "generated_at": "2026-12-11T11:25:00-05:00",
+  "verified": true,
+  "items": [
+    {
+      "emphasis_id": "E34-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Don't forget metoclopramide (Reglan) alongside first-generation antipsychotics, risperidone/paliperidone, stalk compression, severe primary hypothyroidism, and renal insufficiency as causes of hyperprolactinemia.",
+      "source_wording": "don't forget under antiemetics we have metaclopramide or Reglan",
+      "exact_scope": "Drug and non-prolactinoma causes of hyperprolactinemia",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Tran.pdf",
+      "source_location": "Tran pp. 1–2, RLS pp. 7–9",
+      "local_visible_destination": "Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E34-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In men with hyperprolactinemia, galactorrhea is rare and hypogonadism (decreased libido, infertility, lower lean muscle mass) is typical, and estrogen is the active sex steroid in bone in men as well as women.",
+      "source_wording": "remember, in men, the galacterea is far less common... this is just as relevant in men",
+      "exact_scope": "Sex differences and bone loss in hyperprolactinemia",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Tran.pdf",
+      "source_location": "Tran pp. 2–3, RLS pp. 16–19",
+      "local_visible_destination": "Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E34-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Non-functioning pituitary adenomas are almost always gonadotroph adenomas; anterior pituitary compression loses gonadotrophs and somatotrophs earliest while TSH, ACTH, and posterior pituitary ADH hold out longest.",
+      "source_wording": "remember that those two things are almost always synonymous",
+      "exact_scope": "Pituitary macroadenoma pathology and axis vulnerability",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Tran.pdf",
+      "source_location": "Tran pp. 3–4, RLS pp. 21–23",
+      "local_visible_destination": "Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E34-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Dopamine agonists both lower prolactin and shrink prolactinomas, should be discontinued once pregnancy is confirmed, and pregnancy tumor growth is followed by compressive symptoms rather than serum prolactin.",
+      "source_wording": "remember that in addition to lowering the prolactin level, these drugs actually usually decrease the size of the adenoma itself",
+      "exact_scope": "Prolactinoma medical therapy and pregnancy management",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Tran.pdf",
+      "source_location": "Tran pp. 4–5, RLS pp. 26–28",
+      "local_visible_destination": "Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E34-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "GH-secreting macroadenoma before epiphyseal fusion causes gigantism, with acromegalic cardiomyopathy, refractory arthropathy, OSA, and up to 40% risk of type 2 diabetes.",
+      "source_wording": "remember that, and this is particularly relevant to adults with growth hormone excess that's untreated, acromegallic cardiomyopathy is concerning",
+      "exact_scope": "GH-secreting macroadenoma systemic complications",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Tran.pdf",
+      "source_location": "Tran pp. 5–6, RLS pp. 29–35",
+      "local_visible_destination": "Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": []
+}

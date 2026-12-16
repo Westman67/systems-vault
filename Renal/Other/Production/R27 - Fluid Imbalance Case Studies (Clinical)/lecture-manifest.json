@@ -1,0 +1,105 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R27",
+  "title": "Fluid Imbalance Case Studies (Clinical)",
+  "sources": [
+    {
+      "kind": "supplement",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) Hyponatremia.pdf",
+      "size": 1434875,
+      "mtime_ns": 1792024812734286912,
+      "sha256": "1be0ed8934c4f12688d2d7b8234978bf7e220ffbf56e759426a94534b8a001bc",
+      "page_count": 41
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) Lecture Slides.pdf",
+      "size": 10748694,
+      "mtime_ns": 1792077412971148134,
+      "sha256": "bc6f0071035e608dbd1dbde4a8856e20fd21f8d2193bf4987cfdd0ac7ae36834",
+      "page_count": 34
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) RLS.pdf",
+      "size": 2035547,
+      "mtime_ns": 1792024810907627806,
+      "sha256": "df76f11696822a0321da910a0bdb90c82d2448817380eba6fd36969193ccc57e",
+      "page_count": 46
+    },
+    {
+      "kind": "supplement",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) Study Guide Hypernatremia.pdf",
+      "size": 985213,
+      "mtime_ns": 1792024813477766385,
+      "sha256": "14fa50f80c2a59dcd8d2f9a5b62f87b5abff8852a0b85eb4533c94e2bcf6f77a",
+      "page_count": 22
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) Tran.pdf",
+      "size": 193897,
+      "mtime_ns": 1792034053285073606,
+      "sha256": "c93ce3a44619aaf978bb00a7fc76b31c6052259610791e9ed966c166a340a8b6",
+      "page_count": 34
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
+      "Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md",
+      "Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md",
+      "Renal/Study Material/Concepts/Free Water Clearance.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "Renal/Study Material/Drugs/Chlorthalidone.md",
+      "Renal/Study Material/Drugs/Tolvaptan.md"
+    ],
+    "integration": [
+      "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md",
+      "Renal/Study Material/Integration/From Osmoles to Volume Contraction.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R27 - Fluid Imbalance Case Studies (Clinical)/lecturer-emphasis-ledger.json",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-15T18:11:02-04:00"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R27 - Fluid Imbalance Case Studies (Clinical)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R27 - Fluid Imbalance Case Studies (Clinical)/_pictures-by-lecture.json",
+    "candidates_inspected": 9,
+    "selected": 6,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No case-specific image for hyperglycemic osmotic diuresis in the local master library"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

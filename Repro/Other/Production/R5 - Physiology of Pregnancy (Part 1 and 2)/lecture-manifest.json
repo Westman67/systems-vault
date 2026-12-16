@@ -1,0 +1,218 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. R5 absorbs the former R6 (Parts 3 and 4), which is an extension of this lecture: its annotated Lecture Slides (slides 24-34) and the answered practice set are recorded as sources. The supplied transcripts cover RLS pp. 1-23 only, so RLS pp. 24-34 on parturition and lactation rest on the RLS, Lecture Notes, annotated slides, objectives, and practice questions without lecturer wording. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R5",
+  "title": "Physiology of Pregnancy (Part 1 and 2)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) RLS.pdf",
+      "size": 2937638,
+      "mtime_ns": 1793202726655629237,
+      "sha256": "9468ca72e515f43a83180a96a80333cd602af4e59ad08035217f56223b6608e9",
+      "page_count": 34
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 and 2) Lecture Slides.pdf",
+      "size": 4097362,
+      "mtime_ns": 1794426083337414469,
+      "sha256": "4642dc39ad56d51ab55131f9951ad80b95bb34c3825345a6a6467ca201033132",
+      "page_count": 30
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) Lecture Notes.pdf",
+      "size": 515455,
+      "mtime_ns": 1793202723892195206,
+      "sha256": "4edd66ff7d924775945fcf66ded748a4e9e63e3616f52fd6abfd794dd52bdbbe",
+      "page_count": 11
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 1 Tran.pdf",
+      "size": 30229,
+      "mtime_ns": 1793576357416232467,
+      "sha256": "eaffdaa43d5f1db483e2146ab09a47cecf491dfe6246b2b040634fecfcc54fa1",
+      "page_count": 4
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 2 Tran.pdf",
+      "size": 58244,
+      "mtime_ns": 1793631512333685325,
+      "sha256": "86f86f6523ded4dd103d5d3e21a8075c324457c28291d41a3914005d6ad6d017",
+      "page_count": 9
+    },
+    {
+      "kind": "objectives",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) LO.pdf",
+      "size": 78263,
+      "mtime_ns": 1793202723167798704,
+      "sha256": "67f05f14adebddcee38b906b0ce0f56dab7da0e42ee3410cd2167dd27e1af1dc",
+      "page_count": 1
+    },
+    {
+      "kind": "practice_questions_unanswered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) PQ no answers.pdf",
+      "size": 172380,
+      "mtime_ns": 1793202725128034891,
+      "sha256": "3d639afc89ef68154c2e1f4777371c6f8cbc9dbd616bfcf73a5b07cb63faa375",
+      "page_count": 6
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 and 4) Lecture Slides.pdf",
+      "size": 2313072,
+      "mtime_ns": 1794426083680343167,
+      "sha256": "03ea8832315fbf3793b7b25c43581168097a1a38210c2e022e17f115c1d8fbcd",
+      "page_count": 21,
+      "scope_pages": "Lecture Slides covering RLS slides 24-34, cited by slide number"
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 & 4) PQ with answers.pdf",
+      "size": 245681,
+      "mtime_ns": 1793202952195897861,
+      "sha256": "ec975f454ccc5998b466b8a30639c5c872560e4a3575d7e8959ea657d5493290",
+      "page_count": 9,
+      "note": "Same questions as the unanswered set, with the answer key, supplied under the R6 filename"
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Phenotypic Sex Determination.md",
+      "Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift.md",
+      "Repro/Study Material/Concepts/Fetoplacental Estriol Synthesis.md",
+      "Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R5 - Physiology of Pregnancy (Part 1 and 2)/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-02T15:03:05-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R5"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R5",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R5/_extraction_index.csv",
+    "source_sha256": {
+      "R5 Physiology of Pregnancy (Part 1 & 2) RLS.pdf": "9468ca72e515f43a83180a96a80333cd602af4e59ad08035217f56223b6608e9"
+    },
+    "image_count": 45,
+    "reviewed_count": 45,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Sexual Differentiation Pathway - Diagram.png",
+      "Sexually Indifferent Duct System - Diagram.png",
+      "Male and Female Genital Tract Development - Diagram.png",
+      "Fertilization to Blastocyst Implantation - Diagram.png",
+      "Trophoblast Development and Implantation - Diagram.png",
+      "Implantation Cytotrophoblast and Syncytiotrophoblast - Diagram.png",
+      "HCG Rescue of Corpus Luteum Hormone Levels - Diagram.png",
+      "Maternal Placental Fetal Unit - Diagram.png",
+      "Placental Steroid Synthesis Mother Placenta Fetus - Diagram.png",
+      "Steroid Synthesis Cholesterol to Estriol - Diagram.png",
+      "Hormones of Pregnancy - Diagram.png",
+      "Hormone Levels During Pregnancy - Diagram.png",
+      "Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.png",
+      "Cervical Stretch Oxytocin Positive Feedback - Diagram.png",
+      "Phases of Parturition and Stages of Labor full slide - Diagram.png",
+      "Mammary Gland Structure and Milk Ejection - Diagram.png",
+      "Lactation full slide - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R5",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R5",
+    "secondary_crops_used": []
+  },
+  "third_party_photos": {
+    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R5",
+    "media_copy_root": "Repro/Other/Media/3rd Party/R5",
+    "embedded": [
+      "Androgen insensitivity syndrome - Diagram.jpg",
+      "Cervical effacement & dilation - Diagram.jpg",
+      "Cleavage to blastocyst - Diagram.png",
+      "Cross section of umbilical cord - Histology.png",
+      "Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.png",
+      "Default sex in sexual development - Pearl.png",
+      "Development of external genitalia - Table.png",
+      "Differences of sex development - Table.png",
+      "Fertilization steps - Diagram.png",
+      "Genital development - Diagram.jpg",
+      "Hematologic changes of pregnancy - Table.png",
+      "Hormone levels across gestation - Diagram.png",
+      "Human chorionic gonadotropin table - Diagram.png",
+      "Human placental lactogen table - Diagram.png",
+      "Lactation table - Diagram.png",
+      "Leydig and Sertoli cell roles - Pearl.png",
+      "Lung volume changes in pregnancy - Diagram.jpg",
+      "Maternal cardiopulmonary adaptations to pregnancy - Table.png",
+      "Mature placenta 2 - Histology.png",
+      "Milk production - Diagram.png",
+      "Normal breast - Diagram and Histology.jpg",
+      "Physiological changes in pregnancy - Diagram.jpg",
+      "Placental gas and nutrient exchange - Diagram.jpg",
+      "Placental structure and maternal fetal circulation - Diagram.png",
+      "Progesterone table - Diagram.png",
+      "Pulmonary changes in pregnancy - Table.png",
+      "Renal & urinary changes in normal pregnancy - Table.png",
+      "Renal adaptations during pregnancy - Diagram.jpg",
+      "Sexual differentiation pathways - Diagram.png",
+      "Structure of the placental barrier - Diagram.png",
+      "Umbilical vein and artery blood flow direction - Pearl.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Hormone levels across gestation - Diagram.png",
+          "Human chorionic gonadotropin table - Diagram.png",
+          "Human placental lactogen table - Diagram.png",
+          "Lactation table - Diagram.png",
+          "Placental structure and maternal fetal circulation - Diagram.png",
+          "Progesterone table - Diagram.png",
+          "Sexual differentiation pathways - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

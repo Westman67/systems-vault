@@ -1,0 +1,150 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E31",
+  "title": "Diabetes from a Clinician's Perspective",
+  "lecturer": "Michael Goldberg, MD",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinician's Perspective RLS.pdf",
+      "size": 4683182,
+      "mtime_ns": 1796664743462903588,
+      "sha256": "4d8e97af6f536e38664f75d1b3ce12ee65ee6bdcec43051ab420be26b2701e40",
+      "page_count": 98
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinician's Perspective Lecture Slides.pdf",
+      "size": 10037292,
+      "mtime_ns": 1796867566060608493,
+      "sha256": "03429cf75f143282f494d04cf617e38f7458e190b513edf6d28c7ed5030fea65",
+      "page_count": 65
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E31 Diabetes from a Clinicians Perspective Tran.pdf",
+      "size": 117685,
+      "mtime_ns": 1796862035314218408,
+      "sha256": "b3e93a8069df7f9d8764e7987301629ee12a272e3f0fc2421c69e9e7da995dec",
+      "page_count": 19
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E31 Diabetes from a Clinician's Perspective - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Clinical.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md"
+    ],
+    "drugs": [
+      "Endo/Study Material/Drugs/Teplizumab.md",
+      "Endo/Study Material/Drugs/Insulin.md",
+      "Endo/Study Material/Drugs/Metformin.md",
+      "Endo/Study Material/Drugs/Semaglutide.md",
+      "Endo/Study Material/Drugs/Tirzepatide.md",
+      "Endo/Study Material/Drugs/Empagliflozin.md",
+      "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "Endo/Study Material/Drugs/Canagliflozin.md",
+      "Endo/Study Material/Drugs/Pioglitazone.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E31 - Diabetes from a Clinician's Perspective/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-10T13:13:38-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E31",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E31/_extraction_index.csv",
+    "source_sha256": {
+      "E31 RLS": "4d8e97af6f536e38664f75d1b3ce12ee65ee6bdcec43051ab420be26b2701e40"
+    },
+    "image_count": 69,
+    "reviewed_count": 69,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Acanthosis Nigricans Neck - Clinical Photo.png",
+      "Albuminuria Classification Table - Diagram.png",
+      "CGM Time in Range Targets - Diagram.png",
+      "Continuous Glucose Monitor Placement and Display - Diagram.png",
+      "Dexcom Reading and Trend Arrow Guide - Diagram.png",
+      "Diabetes Diagnostic Test Thresholds Table - Diagram.png",
+      "Diabetes Prevalence by Race and Ethnicity - Diagram.png",
+      "Diabetic Foot Care Tips - Diagram.png",
+      "Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.png",
+      "Fingerstick Blood Glucose Monitoring - Clinical Photo.png",
+      "Glycemic Goals for Nonpregnant Adults Table - Diagram.png",
+      "Handwritten Blood Glucose Log - Diagram.png",
+      "Hybrid Closed Loop Pump and CGM - Diagram.png",
+      "Hypoglycemia Emergency Supplies - Clinical Photo.png",
+      "Hypoglycemia Symptoms and Treatment - Diagram.png",
+      "Incretin Agonist Non-Glycemic Indications Table - Diagram.png",
+      "Individualized A1C Goals by Health Status - Diagram.png",
+      "Insulin Pump Devices - Clinical Photo.png",
+      "Insulin Pump and CGM Daily Report - Diagram.png",
+      "Insulin and Counter-Regulatory Hormone Balance - Diagram.png",
+      "LibreView CGM Daily Log - Diagram.png",
+      "Non-Insulin Therapies for Type 2 Diabetes Table - Diagram.png",
+      "Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.png",
+      "Nutrition Behaviors to Encourage Table - Diagram.png",
+      "Nutrition Recommendations Table - Diagram.png",
+      "Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.png",
+      "SGLT2 Inhibitor Non-Glycemic Indications Table - Diagram.png",
+      "Subcutaneous Injection Technique - Clinical Photo.png",
+      "Teplizumab Delay of Type 1 Diabetes Progression - Diagram.png",
+      "Type 1 Diabetes Progression Stages - Diagram.png",
+      "Type 1 vs Type 2 Diabetes Comparison Table - Diagram.png",
+      "Type 2 Diabetes Glucose-Lowering Medications - Algorithm.png",
+      "US Diabetes Prevalence Maps 2004 to 2019 - Diagram.png",
+      "US Diabetes and Prediabetes Report Card - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective",
+    "note": "The export matched the RLS hash and all images were viewed. One acanthosis crop has cut-off caption text and was not embedded"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E31 - Diabetes from a Clinician's Perspective",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E31 - Diabetes from a Clinician's Perspective/_pictures-by-lecture.json",
+    "candidates_inspected": 216,
+    "selected": 32,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library picture for teplizumab and type 1 staging, screening eligibility, time in range and CGM reports, nutrition plate, goal-first drug algorithm, or glucagon products, all of which are slide figures in the detailed note"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E31",
+    "note": "22 PNG captures are present directly in the manual E31 folder. Recorded as supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E9",
+  "generated_at": "2026-11-27T19:28:00-05:00",
+  "items": [
+    {
+      "emphasis_id": "E9-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "If a bitemporal field defect shows up anywhere in the quiz, keep it in mind as the visual sign of a pituitary mass",
+      "source_wording": "pay attention to that. If it shows up anywhere in the exam quiz, keep that in mind",
+      "exact_scope": "Visual field defect of a pituitary mass",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:06:04–00:06:15, Transcript p. 1, Lecture Slides p. 2",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-12",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For exams and in real life do not send a prolactinoma to a surgeon, since cabergoline or daily bromocriptine is the treatment and surgery is very rarely needed",
+      "source_wording": "It's about your exams, real life. Please do not send them to a surgeon... It responds very well to cabergoline... Very, very rarely they need surgery",
+      "exact_scope": "Treatment of the case 1 prolactinoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:05:11–00:05:31, Transcript p. 1, Lecture Slides p. 2",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know the stimuli of GH secretion, which are the beginning of sleep, hypoglycemia, exercise, and puberty",
+      "source_wording": "This is for the test... at the beginning of sleep, hypoglycemia, exercise... puberty",
+      "exact_scope": "Stimuli of GH secretion",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:17:14–00:18:11, Transcript p. 3, Lecture Slides p. 3",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know that GH causes lipolysis and insulin resistance",
+      "source_wording": "I want to point two important things, one for the test, the lipolysis... and also it leads to insulin resistance",
+      "exact_scope": "GH actions of lipolysis and insulin resistance",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:31:34–00:31:59, Transcript p. 5, Lecture Slides p. 4",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know which glucose transporters are insulin-independent, since the brain and red blood cells need glucose without insulin, and know insulin's anabolic effects",
+      "source_wording": "You should know which ones are insulin dependent, which ones are insulin independent... the insulin-independent ones you need to know",
+      "exact_scope": "Insulin-dependent versus insulin-independent glucose transporters, and the slide annotation tagging insulin's anabolic effects as an exam point",
+      "qualifiers": [
+        "The slide annotation lists GLUT1 to 3 as insulin-independent and GLUT4 as insulin-dependent",
+        "The lecturer said he had not seen much of GLUT3"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:30:06–00:30:33 and 00:39:22–00:40:06, RLS p. 5, Lecture Slides p. 5, Transcript p. 7",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the long-acting 24-hour insulins glargine (Lantus) and detemir",
+      "source_wording": "the long-acting insulin are for the exams. Glargine, Lantus... Levemir is another one",
+      "exact_scope": "Long-acting basal insulins",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:54:04–00:54:22, Transcript p. 9, Lecture Slides p. 7",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-13",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pay attention to osmolality, because exams quiz it, and a very high osmolality over 300 with high glucose in a type 2 picture points to the hyperosmolar hyperglycemic state",
+      "source_wording": "Pay attention to osmolality. In questions... overall in exams, they like to quiz you based on that... The clue there will be the osmolality",
+      "exact_scope": "Osmolality as the clue for the hyperosmolar state versus DKA",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:52:12–00:52:51, Transcript p. 9, Lecture Slides p. 7",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-14",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Replace steroids before thyroid hormone in hypopituitarism and check cortisol and thyroid hormone before discharge after pituitary surgery, which the lecturer called very, very important for clinical practice",
+      "source_wording": "very, very important, you have to replace steroids before thyroid hormone",
+      "exact_scope": "Replacement order in hypopituitarism and the postoperative check",
+      "qualifiers": [
+        "Framed as clinical safety and not as an exam cue"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:27:27–00:28:50, Transcript p. 5, Lecture Slides p. 4",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-15",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Review the counterregulatory hormone graph from the energy homeostasis lecture for hypoglycemia, since it can help in exams",
+      "source_wording": "go back, review that slide. It teaches you a lot on hypoglycemia, and it can help in exams",
+      "exact_scope": "Counterregulatory hormone graph from the energy homeostasis lecture",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:54:57–00:55:21, Transcript p. 9",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-16",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Go through the pharmacology of the incretins before exams, since GLP-1 and GIP modify the glucose response of the beta cell",
+      "source_wording": "For exams, I always climb on the pharmacology a few hours before, just go through it",
+      "exact_scope": "Pharmacology that modifies insulin secretion, including GLP-1 and GIP",
+      "qualifiers": [
+        "Given as a study tip for exams"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:47:25–00:48:40, Transcript p. 8, Lecture Slides p. 6",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-17",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the peptide versus steroid hormone division by receptor location, and know that TSH, FSH, and LH each have two subunits with the beta subunit giving specificity",
+      "source_wording": "For your exam, know which ones are peptide hormones, which are steroid hormones... one subunit which gives a specificity, which is beta. Okay, so know that as well",
+      "exact_scope": "Peptide versus steroid receptor location, and beta subunit specificity of TSH, FSH, and LH",
+      "qualifiers": [
+        "One lecturer said to know the peptide and steroid division for the exam and the other said they might need it without committing",
+        "The beta subunit point was given with the words know that as well"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 01:50:33–01:51:42, Transcript p. 17, Lecture Slides p. 17",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-06",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The endocrine disease grid does not need to be learned and is just for information",
+      "source_wording": "You don't need to learn the endocrine disease grid. It's just for your information",
+      "exact_scope": "The endocrine disease grid only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 01:13:44–01:13:52, Transcript p. 12, Lecture Slides p. 11",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-07",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The rickets in the endocrine disease grid were not covered in this module, so do not worry about them, though FGF23 is increased in one of them",
+      "source_wording": "Do not worry about it for this module that was not covered, but you need to know the FGF23 is increased in one of them... might be useful for the steps. If not, it's just for your information",
+      "exact_scope": "Hypophosphatemic rickets in the endocrine disease grid, with FGF23 raised in one form",
+      "qualifiers": [
+        "The earlier Tran reading of hyperphosphatemic rickets is corrected to hypophosphatemic rickets from the video audio",
+        "The lecturer said to know that FGF23 is increased in one of the rickets"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 01:13:26–01:13:52, Transcript p. 12, Lecture Slides p. 11",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-08",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "A random GH level and low GH during hypoglycemia are not for the exam and matter for clinical practice only",
+      "source_wording": "this is not for the exam, but for clinical practice... do not get a random growth hormone level",
+      "exact_scope": "Random GH level and low GH during hypoglycemia",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:17:37–00:18:11, Transcript p. 3, Lecture Slides p. 3",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-09",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Carney complex and other syndromes that present like acromegaly will probably not show up on the exam, though students should know they exist",
+      "source_wording": "it's probably not going to show up in your exam, just know that there are other syndromes that can present like this",
+      "exact_scope": "Syndromes that present like acromegaly",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 00:21:03–00:22:29, Transcript p. 4, Lecture Slides p. 4",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-10",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "T3 use for depression and in cardiac surgery does not need to be known",
+      "source_wording": "T3 sometimes is also being used for depression. That's again, you don't need to know",
+      "exact_scope": "T3 for depression and cardiac surgery",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 01:26:08–01:26:19, Transcript p. 14",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-18",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The pituitary deiodinase subtype does not need to be known",
+      "source_wording": "Type 2 is in pituitary. But I don't think they need to",
+      "exact_scope": "Pituitary deiodinase subtype",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 01:22:38–01:23:14, Lecture Slides p. 12",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E9-EMPH-11",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The MC4R mutation and setmelanotide do not need to be known",
+      "source_wording": "there's a condition like you don't need to know... MC4R receptor mutation... setmelanotide",
+      "exact_scope": "MC4R mutation and setmelanotide",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "source_location": "Video transcript 01:43:28–01:43:46, Transcript p. 16",
+      "local_visible_destination": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

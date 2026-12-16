@@ -1,0 +1,92 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E27",
+  "title": "Corticosteroids Medical Treatment of Hypercortisolism",
+  "lecturer": "Dr. Nicholas R. Ferreri",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E27 Corticosteroids; Medical Treatment of Hypercortisolism RLS.pdf",
+      "size": 1610020,
+      "mtime_ns": 1796761834383973293,
+      "sha256": "9d48b9428bb1fe6b3f358eadd28c2f63a8e0af96caaa50e0235b0f8496ecfb59",
+      "page_count": 27
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E27 Corticosteroids Medical Treatment of Hypercortisolism Lecture Slides.pdf",
+      "size": 4588791,
+      "mtime_ns": 1796845725473343332,
+      "sha256": "8e52d2492108fc6dbf7e4a4671edd4d337134cf827af5afc8c082e7919901af7",
+      "page_count": 27
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E27 Corticosteroids Medical Treatment of Hypercortisolism Tran.pdf",
+      "size": 73236,
+      "mtime_ns": 1796835527370761316,
+      "sha256": "bd895ec2a7639d0f00eb7d57859c9d4952cb66f8314b5aa7eb037ee6f8fbdd22",
+      "page_count": 11
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes.md",
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E27 - Corticosteroids Medical Treatment of Hypercortisolism/lecturer-emphasis-ledger.json",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "topics": [
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Adrenal Disorders.md"
+    ],
+    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "drugs": [
+      "Endo/Study Material/Drugs/Ketoconazole.md",
+      "Endo/Study Material/Drugs/Metyrapone.md",
+      "Endo/Study Material/Drugs/Etomidate.md",
+      "Endo/Study Material/Drugs/Mifepristone.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-09T15:06:14.243678-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E27",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E27/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "9d48b9428bb1fe6b3f358eadd28c2f63a8e0af96caaa50e0235b0f8496ecfb59",
+      "Slides": "8e52d2492108fc6dbf7e4a4671edd4d337134cf827af5afc8c082e7919901af7"
+    },
+    "image_count": 103,
+    "reviewed_count": 103,
+    "verified": true
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E27 - Corticosteroids Medical Treatment of Hypercortisolism",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E27 - Corticosteroids Medical Treatment of Hypercortisolism/_pictures-by-lecture.json",
+    "candidates_inspected": 81,
+    "selected": 7,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images"
+  }
+}

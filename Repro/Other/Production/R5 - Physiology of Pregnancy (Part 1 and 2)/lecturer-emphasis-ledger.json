@@ -1,0 +1,220 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R5",
+  "generated_at": "2026-11-02T15:03:05-05:00",
+  "items": [
+    {
+      "emphasis_id": "R5-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Students should be able to answer what determines phenotypic sex, which is the presence or absence of testes and the two hormones",
+      "source_wording": "So after this part one, student should answer this question",
+      "exact_scope": "The question posed in Part 1 and its answer that phenotypic sex depends on the presence or absence of testes and two hormones (testosterone and anti-Müllerian hormone), not on ovaries",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 1 Tran.pdf",
+      "source_location": "Part 1 transcript pp. 1–4",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Sertoli cells release anti-Müllerian hormone only during embryogenesis, while Leydig cells release testosterone throughout male life",
+      "source_wording": "Here, you may pay attention here. The antimural hormone, I give the bracket",
+      "exact_scope": "The contrast in timing between anti-Müllerian hormone and testosterone release",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 1 Tran.pdf",
+      "source_location": "Part 1 transcript p. 2",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Only the Y chromosome contains the testis-determining gene and the X chromosome contains no ovary-determining gene",
+      "source_wording": "Pay attention here I mentioned only Y chromosome contain testes determined gene",
+      "exact_scope": "Location of the testis-determining gene, and absence of an ovary-determining gene on X",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 1 Tran.pdf",
+      "source_location": "Part 1 transcript p. 2",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "hCG rescues the corpus luteum, and late or insufficient hCG release could be a major cause of early miscarriage",
+      "source_wording": "Okay, so that is important",
+      "exact_scope": "hCG timing and sufficiency as a cause of early miscarriage, within the lecturer's discussion of corpus luteum rescue",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 2 Tran.pdf",
+      "source_location": "Part 2 transcript p. 3",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Students need to know the direction of umbilical blood flow and the reversed oxygenation pattern of the umbilical vein and arteries compared with systemic vessels",
+      "source_wording": "this is the student need to know",
+      "exact_scope": "Umbilical vein carries oxygenated blood and nutrients from maternal artery to fetus, and umbilical arteries carry deoxygenated blood and waste to the maternal vein",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 2 Tran.pdf",
+      "source_location": "Part 2 transcript p. 4",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The five placental hormone groups on the slide are the important ones, hCG, hPL, prostaglandins, and progesterone with estrogen",
+      "source_wording": "If you see the textbook, I think more than 10 hormones can be listed... So here, five is important",
+      "exact_scope": "The lecturer limits the hormone focus to the five slide groups and does not exclude others from other teaching",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 2 Tran.pdf",
+      "source_location": "Part 2 transcript pp. 4–5",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "hPL increasing maternal insulin resistance is its most important function, and insulin resistance is the most important pathophysiological change during pregnancy",
+      "source_wording": "most important function is to lead into the insulin... most important pathophilological changes during pregnancy",
+      "exact_scope": "hPL insulin resistance and the diabetogenicity of pregnancy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 2 Tran.pdf",
+      "source_location": "Part 2 transcript pp. 6 and 8",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Students should understand how maternal cardiac output differs across the trimesters instead of assuming it stays elevated",
+      "source_wording": "test this just that students understand",
+      "exact_scope": "Cardiac output rises about 40% in mid pregnancy and falls to only a little above normal in the last eight weeks",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 2 Tran.pdf",
+      "source_location": "Part 2 transcript p. 9",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Progesterone-increased sensitivity of the respiratory center to CO2 is the main reason for respiratory alkalosis in pregnancy",
+      "source_wording": "Okay, this is the main reason",
+      "exact_scope": "Mechanism of pregnancy respiratory alkalosis, in addition to the other two listed causes of raised ventilation",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 2 Tran.pdf",
+      "source_location": "Part 2 transcript p. 9",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-10",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The detail of how chorionic villi develop and how the full placenta forms is not taught, and the focus is placental function",
+      "source_wording": "I won't give the detail about how this virus developed, how this fully placenta forms. just focus on their functions",
+      "exact_scope": "Developmental detail of chorionic villi and placenta formation only, not the placental structure and functions that are taught",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R5 Physiology of Pregnancy (Part 1 & 2) - Part 2 Tran.pdf",
+      "source_location": "Part 2 transcript p. 3",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Cervical dilation and effacement become particularly important during active labor, although prostaglandin activity begins in earlier phases",
+      "source_wording": "The lecturer emphasizes that cervical dilation and effacement become particularly important during active labor, although prostaglandin activity begins in earlier phases",
+      "exact_scope": "Phase 3 active labor emphasis on cervical dilation and effacement, with prostaglandin activity starting earlier",
+      "qualifiers": [
+        "Wording is the user's Lecture Slides annotation attributing the emphasis to the lecturer, and no transcript covers slides 24 to 34"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 and 4) Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 30",
+      "local_visible_destination": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

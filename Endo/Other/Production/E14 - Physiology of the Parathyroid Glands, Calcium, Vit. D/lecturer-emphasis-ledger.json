@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E14",
+  "generated_at": "2026-12-01T20:04:57-05:00",
+  "items": [
+    {
+      "emphasis_id": "E14-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "PTH acting on the kidney is the single most important hormone and organ interaction for calcium homeostasis, because the kidney is the one place where calcium can be separated from phosphate",
+      "source_wording": "in the kidney, at the end of the day, it is the place where we can independently separate calcium from phosphate",
+      "exact_scope": "PTH renal actions that retain calcium and excrete phosphate",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "source_location": "Tran p. 1, Lecture Slides p. 3, RLS pp. 28–30",
+      "local_visible_destination": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E14-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Monitor free ionized calcium when a significant acidosis such as diabetic ketoacidosis is corrected, because correcting it can unmask hypocalcemia",
+      "source_wording": "one has to be very careful in treating these acidoses to monitor the free level of calcium",
+      "exact_scope": "pH-dependent albumin binding of calcium",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "source_location": "Tran p. 2, Lecture Slides p. 4, RLS p. 7",
+      "local_visible_destination": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E14-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Brief PTH exposure builds bone and prolonged exposure of 16 to 24 hours resorbs bone, and the lecturer says this will be important, because intermittent PTH is one of the few mechanisms that stimulate new bone synthesis",
+      "source_wording": "brief exposure ... leads to bone synthesis, and this this will be important",
+      "exact_scope": "Intermittent versus continuous PTH exposure and bone",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "source_location": "Tran pp. 9–10, Lecture Slides pp. 21, 24, RLS pp. 35–43",
+      "local_visible_destination": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E14-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The calcium balance slide is really important and the key to understanding bone turnover, and the lecturer says to focus on estrogen, which limits osteoclast resorption, so its loss after menopause leads to osteoporosis",
+      "source_wording": "This is really important. This is sort of the key to understanding, we have a calcium balance ... Focus on the sex steroids. Estrogen.",
+      "exact_scope": "Calcium balance, bone turnover, and estrogen",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "source_location": "Tran p. 11, Lecture Slides p. 30, RLS p. 50",
+      "local_visible_destination": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E14-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Weigh the skeletal benefit of hormone replacement against its cardiovascular and thromboembolic risk, and separate relative risk from absolute risk",
+      "source_wording": "you have to weigh the risk versus benefit ... It increased the relative risk. Absolute risk is still pretty low",
+      "exact_scope": "Hormone replacement therapy risk versus benefit",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "source_location": "Tran p. 12, Lecture Slides p. 31, RLS pp. 51–52",
+      "local_visible_destination": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E14-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Calcium supplements should come with adequate vitamin D, because vitamin D raises the percentage of calcium absorbed at any calcium load",
+      "source_wording": "If you're going to give someone calcium supplements. It's important that they have sufficient amounts of vitamin D",
+      "exact_scope": "Calcium supplementation with vitamin D",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "source_location": "Tran p. 5, RLS p. 19",
+      "local_visible_destination": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E14-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "After thyroidectomy the parathyroid glands may be stunned for several weeks, so plasma calcium has to be monitored carefully and supplemented as needed",
+      "source_wording": "you have to be a little careful about, when there's a thyroidectomy to monitor plasma levels of calcium, and supplement it, as needed",
+      "exact_scope": "Post-thyroidectomy parathyroid stunning",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "source_location": "Tran p. 6, Lecture Slides p. 14, RLS p. 23",
+      "local_visible_destination": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E14-EMPH-08",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "The broader tissue functions of vitamin D in immune, colon, and prostate tissue are to be recognized without memorizing their mechanisms",
+      "source_wording": "I'm not going to talk to you about the effect on the immune and colon and prostate, but you should be aware that vitamin D is acting in a number of places",
+      "exact_scope": "Vitamin D paracrine and intracrine tissue functions",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "source_location": "Tran p. 4, Lecture Slides p. 9, RLS p. 16",
+      "local_visible_destination": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

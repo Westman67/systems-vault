@@ -1,0 +1,129 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E2",
+  "title": "Introduction to Endocrine Physiology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology RLS.pdf",
+      "size": 1258455,
+      "mtime_ns": 1795118354300537361,
+      "sha256": "7c246722887c595d15acdfe14f0a2458f3ca86652ec24d7a2262ed94a7424dae",
+      "page_count": 35
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Notes.pdf",
+      "size": 652647,
+      "mtime_ns": 1795118354742080799,
+      "sha256": "d3dc6957c4fafd9a06e41b4a8ffbd06f3d9366782d3445da6147767ccffab87d",
+      "page_count": 14
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Lecture Slides.pdf",
+      "size": 6269842,
+      "mtime_ns": 1795538742293026720,
+      "sha256": "3bdb921a3e625751dbbb443280df9c1ab11a876e49c6ea7a15f59e33cbcf64e9",
+      "page_count": 27
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E2 Introduction to Endocrine Physiology Tran.pdf",
+      "size": 94762,
+      "mtime_ns": 1795538538351459898,
+      "sha256": "7ba49842d2a72c01ab0e909c505564f1075fe08cc344108add65e3ba0eeabc0e",
+      "page_count": 15
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
+      "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
+      "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
+      "Endo/Study Material/Concepts/Hormone Resistance Mechanisms.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E2 - Introduction to Endocrine Physiology/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-24T11:53:55-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E2",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E2/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "7c246722887c595d15acdfe14f0a2458f3ca86652ec24d7a2262ed94a7424dae"
+    },
+    "image_count": 27,
+    "reviewed_count": 27,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Circadian rhythm pathway - Diagram.png",
+      "Classical endocrine system - Diagram.png",
+      "Dose response with no spare receptors - Diagram.png",
+      "Dose response with spare receptors and down regulation - Diagram.png",
+      "Endocrine paracrine and autocrine signaling - Diagram.png",
+      "Hormones produced by the endocrine system - Diagram.png",
+      "Long loop feedback control - Diagram.png",
+      "Negative feedback control - Diagram.png",
+      "Peptide hormone cAMP action - Diagram.png",
+      "Peripheral endocrine organs - Diagram.png",
+      "Plasma GH ACTH and melatonin profiles - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E2 - Introduction to Endocrine Physiology",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note. The Long loop feedback crop has a green arrow decoration cut off by the slide edge in the source."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E2 - Introduction to Endocrine Physiology",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E2 - Introduction to Endocrine Physiology/_pictures-by-lecture.json",
+    "candidates_inspected": 300,
+    "selected": 30,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of dose response curves, Kd, EC50, or spare receptors",
+      "No library image of pulsatile or ultradian secretion profiles",
+      "No library image of the circadian clock pathway",
+      "No library image of radioimmunoassay or hormone measurement",
+      "No library image of primary, secondary, and tertiary endocrine pathology"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E2",
+    "note": "18 captures in the folder and 4 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

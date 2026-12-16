@@ -1,0 +1,118 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_status": "notes-complete",
+  "completion_basis": "Guide-only build requested for R8 from the two supplied textbook embryology chapters, Urogenital System (30 pages) and Integumentary System (6 pages). No RLS, lecture slides, transcript, objectives, or lecturer cues were supplied, so no lecturer emphasis is recorded and the anatomy half of the review title is not covered. Upgrade the same canonical files to notes scope if an authentic RLS arrives.",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Repro",
+  "module": "Repro",
+  "lecture_id": "R8",
+  "title": "GU Gyn Breast Anatomy and Embryology Review",
+  "sources": [
+    {
+      "kind": "reading",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R8 GU:Gyn:Breast Anatomy and Embryology Review Integumentary System.pdf",
+      "size": 2245975,
+      "mtime_ns": 1794426084030063385,
+      "sha256": "109e41fdb5534767440d52983d38b84d21e396b8380a628feca8efa946623ee8",
+      "page_count": 8
+    },
+    {
+      "kind": "reading",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R8 GU:Gyn:Breast Anatomy and Embryology Review Urogenital System.pdf",
+      "size": 9990579,
+      "mtime_ns": 1794426084185537333,
+      "sha256": "add50dc67d69ab09863e6027c034319df78cbe058dcff22f42c239a84b783155",
+      "page_count": 33
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Pathology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction.md",
+      "Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R8 - GU Gyn Breast Anatomy and Embryology Review/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Disorders of Sex Development.md",
+      "Repro/Study Material/Conditions/Urogenital Malformations.md",
+      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
+      "Repro/Study Material/Conditions/Skin and Breast Development.md",
+      "Repro/Study Material/Conditions/Cancer.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-02T15:40:54-05:00"
+  },
+  "study_visuals": {
+    "status": "not_applicable",
+    "reason": "No lecture slide PDF supplied for this guide-only reading set."
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate, and no lecture slide export exists for this guide-only reading set."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  },
+  "third_party_photos": {
+    "lecture_folder": null,
+    "media_copy_root": "Repro/Other/Media/3rd Party/R8",
+    "embedded": [
+      "Androgen insensitivity syndrome table - Diagram.png",
+      "Congenital penile abnormalities table - Diagram.png",
+      "Cryptorchidism - Clinical Photo.png",
+      "Descent of testes and ovaries table - Diagram.png",
+      "Genital embryology (female) - Diagram.png",
+      "Genital embryology (male) - Diagram.png",
+      "Male and female genital duct embryology - Diagram.png",
+      "Male and female genital homologs - Diagram.png",
+      "Mullerian duct anomalies normal septate bicornuate didelphys - Diagram.png",
+      "Other disorders of sex development table - Diagram.png",
+      "Sex chromosome disorders table - Diagram.png",
+      "Sexual differentiation pathways - Diagram.png",
+      "Umbilical cord vessels and allantois - Diagram.png",
+      "Urachal anomalies - Diagram.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Androgen insensitivity syndrome table - Diagram.png",
+          "Congenital penile abnormalities table - Diagram.png",
+          "Cryptorchidism - Clinical Photo.png",
+          "Descent of testes and ovaries table - Diagram.png",
+          "Male and female genital duct embryology - Diagram.png",
+          "Male and female genital homologs - Diagram.png",
+          "Mullerian duct anomalies normal septate bicornuate didelphys - Diagram.png",
+          "Other disorders of sex development table - Diagram.png",
+          "Sex chromosome disorders table - Diagram.png",
+          "Sexual differentiation pathways - Diagram.png",
+          "Umbilical cord vessels and allantois - Diagram.png",
+          "Urachal anomalies - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

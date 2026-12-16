@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.4",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/ Endocrine function of hypothalamus and pituitary gland.png",
+      "sha256": "ad653fe4a0c90a6d87564b6951e0f4251e732b17f1afc464980558b5c8c0fdd0",
+      "status": "excluded",
+      "teaching_role": "releasing and inhibiting hormones with targets",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Hypothalamus and pituitary function.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Endocrine function of anterior and posterior pituitary.png",
+      "sha256": "badcfacdde357be6caa22c37f92fa7f9795fbbd326f2aaf19f6fb0a7392f613a",
+      "status": "excluded",
+      "teaching_role": "summary of pituitary hormones and targets",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Anterior and posterior pituitary function.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Negative feedback on hypothalamus and pituitary.png",
+      "sha256": "d1da9bb5cd69ad726229e9bad8ff3a600387c258295805766df8637cc07a033b",
+      "status": "integrated",
+      "teaching_role": "feedback on hypothalamus and pituitary",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Negative feedback in the axis.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Normal anatomy and MRI imaging.png",
+      "sha256": "b34cb4de00f71e520a80bc25283c79d762031a03faa5fd1ca6a0141e6520f2ca",
+      "status": "excluded",
+      "teaching_role": "labeled MRI structures",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Pituitary anatomy and MRI.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Prolactin.png",
+      "sha256": "7c663438d875a3f7a52682d2c2cbab670f6173b2682106c474580c55db6a4d0c",
+      "status": "integrated",
+      "teaching_role": "dopamine, TRH, and prolactin regulation",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Prolactin regulation.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

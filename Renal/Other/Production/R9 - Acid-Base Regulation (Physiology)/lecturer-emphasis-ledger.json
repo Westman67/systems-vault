@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R9",
+  "generated_at": "2026-10-05T20:10:04-04:00",
+  "items": [
+    {
+      "emphasis_id": "R9-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know normal pH, pCO₂, and HCO₃⁻ values and ranges.",
+      "source_wording": "Know these values. Start committing them to memory. You absolutely need to know these values.",
+      "exact_scope": "Normal target values and ranges on RLS p. 4, not every number in the lecture.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 1 Tran.pdf",
+      "source_location": "Part 1 p. 1",
+      "local_visible_destination": "Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R9-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know and understand the reversible carbonic-anhydrase-catalyzed CO₂/H₂O–H₂CO₃–H⁺/HCO₃⁻ reaction.",
+      "source_wording": "Know and understand this equation here at the bottom of the slide ... make sure you know this equation.",
+      "exact_scope": "The reaction and direction of movement, not an unstated memorization demand for all carbonic-anhydrase isoforms.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 1 Tran.pdf",
+      "source_location": "Part 1 p. 1",
+      "local_visible_destination": "Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R9-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know that the collecting duct determines final urine pH after earlier nephron contributions.",
+      "source_wording": "An important detail to know is that, yes, earlier segments of the nephron ... contribute ... But ultimately, it is the collecting duct that determines the final pH of urine.",
+      "exact_scope": "Final urine pH, not exclusive control of every renal acid-base pathway.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Part 4 p. 1",
+      "local_visible_destination": "Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

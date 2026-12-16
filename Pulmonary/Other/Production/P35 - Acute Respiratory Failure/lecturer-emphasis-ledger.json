@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P35",
+  "generated_at": "2026-09-10T20:54:33-04:00",
+  "items": [
+    {
+      "emphasis_id": "P35-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Localize respiratory failure to the gas exchanger, ventilatory pump, or controller and choose support that matches the failed physiology.",
+      "source_wording": "\"Choose a management strategy that supports the underlying physiology.\"",
+      "exact_scope": "The three-component localization framework and physiology-matched support; not detailed device operation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
+      "source_location": "Transcript pp. 1, 12\u201313; RLS slides 4 and 25",
+      "local_visible_destination": "Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P35-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In hypoxemic failure, identify V/Q mismatch, diffusion impairment, and shunt; use PaO2/FiO2 to quantify oxygenation, with <=300 impaired and <100 severe in this lecture.",
+      "source_wording": "The P/F ratio is a \"super great clinical tool\" and <100 is when \"we really start to worry.\"",
+      "exact_scope": "Mechanism localization and the lecture thresholds for impaired/severe oxygenation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
+      "source_location": "Transcript pp. 2\u20133; RLS slides 7\u20138",
+      "local_visible_destination": "Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P35-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Alveolar ventilation is the major determinant of PaCO2; clinical hypercapnia usually reflects reduced effective ventilation rather than excess production.",
+      "source_wording": "\"That is a really, really key point.\"",
+      "exact_scope": "Relationship of effective alveolar ventilation to PaCO2 and the three mechanisms of a rise.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 5; RLS slides 12\u201314",
+      "local_visible_destination": "Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P35-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In type 2 failure, use respiratory effort to distinguish cannot-breathe pump failure from will-not-breathe controller failure.",
+      "source_wording": "Take-home: \"Can't breathe vs. won't breathe.\"",
+      "exact_scope": "The initial pump-versus-controller branch, with effort/drive as the discriminator.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
+      "source_location": "Transcript pp. 5\u20137, 12\u201313; RLS slides 15\u201316, 22\u201325",
+      "local_visible_destination": "Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P35-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the equation of motion to separate resistive from elastic load; volume control makes pressure dependent and pressure control makes tidal volume dependent.",
+      "source_wording": "Understanding the equation is \"the first step to feeling comfortable with vents.\"",
+      "exact_scope": "Conceptual mechanics and dependent-variable interpretation, not comprehensive ventilator operation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
+      "source_location": "Transcript pp. 8\u201310; RLS slides 18\u201320",
+      "local_visible_destination": "Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P35-EMPH-06",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Exhaustive operational details of oxygen devices, invasive ventilation, and ECMO were outside this introductory session.",
+      "source_wording": "\"You can give a whole talk on any of these modalities. But for today, we're just going to intro them.\"",
+      "exact_scope": "Operational detail beyond the physiologic role of each support modality.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

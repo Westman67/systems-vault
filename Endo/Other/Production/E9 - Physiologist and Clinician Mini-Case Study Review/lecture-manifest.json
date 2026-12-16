@@ -1,0 +1,140 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E9",
+  "title": "Physiologist and Clinician Mini-Case Study Review",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E9 Physiologist and Clinician Mini-Case Study Review RLS.pdf",
+      "size": 8222846,
+      "mtime_ns": 1795813262652522186,
+      "sha256": "e129102e47154cd0ac88a4b5ebfec9512cc3a0a6d068b6daca3695f81a2b7a28",
+      "page_count": 26,
+      "note": "Image-only 26-page deck that replaces the earlier 10-page case deck (sha256 6e68cfa3764eb106d6e8b7f8949988f0ee585cd652efdfc80b92e7d698a201c6). Pages 1 to 17 are the annotated lecture slides with the lecturer's red and blue answers and the video thumbnail, and pages 18 to 26 are the nine question-only case slides of the earlier deck. A byte-identical copy named E9_Endocrine_Case_Review_Completed.pdf sits in the Desktop Download folder. The slides were read visually."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E9 Physiologist and Clinician Mini-Case Study Review Lecture Slides.pdf",
+      "size": 8611223,
+      "mtime_ns": 1795971963347811319,
+      "sha256": "3b4bb4059dfec33b6f0b162870e46f46759ace65721e5320c9cca96423a39ff3",
+      "page_count": 17,
+      "note": "User-authored annotated slides, 17 pages. Each page shows the annotated RLS slide with typed notes beneath it, and the notes are image text on most pages and were read visually. The notes contain a few non-educational remarks that were ignored."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E9 Physiologist and Clinician Mini-Case Study Review Tran.pdf",
+      "size": 69344,
+      "mtime_ns": 1795713254693152348,
+      "sha256": "dea3eed9d420f2b99f8e17025346ed9497308aa7aff86e3cf2e6794a80df230e",
+      "page_count": 17,
+      "note": "Machine-generated speech-recognition text of the interactive case review with many garbled words. The video transcript below confirms the spoken teaching and corrects the Tran reading of hyperphosphatemic rickets to hypophosphatemic rickets."
+    },
+    {
+      "kind": "video_transcript",
+      "path": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/video-transcripts/Basic-Science-and-Clinician-Case-Review.transcript.txt",
+      "size": 87352,
+      "mtime_ns": 1795825516775049580,
+      "sha256": "ed3b58068bbe098eb2bacfa6c4d0e9638e7596db4a844a880ac8b8392e7468a6",
+      "derived_from_sha256": "f4831ff9e139b74efcc8851a369b36519230596b75340a2721d3bb393428134e",
+      "model": "small.en",
+      "library": "faster-whisper 1.2.1",
+      "note": "Local machine transcript of the case review video, reviewed in full against the slides and the Tran, and not a professor transcript. The video file itself is no longer tracked as a source."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/Adrenal Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/Thyroid Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
+      "Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
+      "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
+      "Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E9 - Physiologist and Clinician Mini-Case Study Review/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-27T19:28:34-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E9",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E9/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "e129102e47154cd0ac88a4b5ebfec9512cc3a0a6d068b6daca3695f81a2b7a28",
+      "Video frame (transcript record)": "ed3b58068bbe098eb2bacfa6c4d0e9638e7596db4a844a880ac8b8392e7468a6"
+    },
+    "image_count": 13,
+    "reviewed_count": 13,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "ACTH and Cortisol Negative Feedback Loop - Diagram.png",
+      "Addison Disease Diagnostic Flowchart - Algorithm.png",
+      "Causes of Hyperprolactinemia List - Diagram.png",
+      "Cortisol Actions on Muscle Liver and Adipose Tissue - Diagram.png",
+      "Hyperprolactinemia Workup Flowchart - Algorithm.png",
+      "Hypothalamic Pituitary GnRH Regulation - Diagram.png",
+      "Primary vs Secondary Hypoadrenocorticism - Diagram.png",
+      "Prolactin Effects on Ovulation Kiss1 and GnRH Neurons - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review",
+    "note": "The automatic extractor finds no figures in the 26-page RLS because the diagrams are small unlabeled images, so the export is the earlier hand crops of the Case 7 diagrams (re-pointed to RLS p. 13) plus figures cropped from frames of the case review video, with full-slide frames kept beside them. The video file is no longer tracked as a source, so the frame crops are recorded against the retained local video transcript and each index row says it is a video frame. Hash tags in the index are RLS and Video frame (transcript record). The Lecture Slides PDF re-renders the RLS slides with typed notes and adds no pictures of its own."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E9 - Physiologist and Clinician Mini-Case Study Review",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E9 - Physiologist and Clinician Mini-Case Study Review/_pictures-by-lecture.json",
+    "candidates_inspected": 230,
+    "selected": 34,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of GH stimulation or suppression testing",
+      "No library image of the HSL and lipoprotein lipase roles in insulin deficiency",
+      "No library image of the T1DM antibody stages",
+      "No library image of FGF23 regulation of phosphate and vitamin D",
+      "No library image of the postoperative steroid replacement sequence",
+      "No library image of the autoimmune polyglandular syndrome types",
+      "No library image of the very long chain fatty acid link to adrenoleukodystrophy"
+    ],
+    "verified": true,
+    "materials_reviewed": 6
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E9",
+    "note": "13 captures in the folder and 0 set aside in _Not for quiz. Recaptured on request on 2026-12-01 from the current 26-page annotated RLS and the retained video-frame figures, replacing 7 earlier captures that came from the old 9-slide RLS and the removed video file, which are kept in Picture Quiz/_old captures. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  },
+  "completion_basis": "Reran after a new 26-page annotated RLS, the Lecture Slides notes, and the lecture video were supplied. The video was transcribed locally with faster-whisper because the provided Tran is garbled, and all sources were reviewed in full."
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R7",
+  "generated_at": "2026-11-02T15:15:20-05:00",
+  "items": [
+    {
+      "emphasis_id": "R7-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Focus on comparing fetal and neonatal circulation with their transition, and on fetal versus neonatal lung function with the role of surfactant",
+      "source_wording": "focus on these two parts, compare fetal versus neonatal circulation and their transition, and also describe the difference between the fetal and the neonatal lens and the rows of suffactant",
+      "exact_scope": "Two of the five learning objectives are prioritized, while APGAR, thermoregulation, and jaundice remain objectives with less emphasis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
+      "source_location": "Transcript p. 13; Lecture Slides p. 16",
+      "local_visible_destination": "Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R7-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "High pulmonary vascular resistance raises right heart pressure and low placental resistance lowers left heart pressure, which sets up the right-to-left shunt",
+      "source_wording": "Here, students need to know that because the pulmonary vascular resistance is high, indicating the pulmonary circulatory pressure is high",
+      "exact_scope": "Pressure basis of the fetal right-to-left shunt",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
+      "source_location": "Transcript pp. 2–3; Lecture Slides p. 5",
+      "local_visible_destination": "Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R7-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Fetal breathing activity is important for lung development but is not involved in gas exchange, which is done by the placenta",
+      "source_wording": "This is also mentioned important because the gas received oxygen and release carbon dioxide in the fetus that is not due to the fetal lung, that is due to the placenta",
+      "exact_scope": "Fetal breathing versus gas exchange",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
+      "source_location": "Transcript pp. 5–6",
+      "local_visible_destination": "Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R7-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Few infants reach an APGAR of 10 at 1 minute, whereas most reach 10 at 5 minutes",
+      "source_wording": "But pay attention, very little kids, very little infant who can reach to 10 point at the first one minute, but most of the infant can reach to 10 point at 5 minutes",
+      "exact_scope": "Timing of the APGAR assessment",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R7-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The most important difference between neonatal and adult hearts is the neonatal bradycardic response to stress against the adult tachycardic response",
+      "source_wording": "So most important is the striking difference between the adult and the neonate heart",
+      "exact_scope": "Autonomic tone and stress heart rate response in neonates versus adults",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
+      "source_location": "Transcript p. 9",
+      "local_visible_destination": "Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R7-EMPH-06",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Students only need to be familiar with the names of the pathological causes of neonatal jaundice for now",
+      "source_wording": "The students only need to familiar with names",
+      "exact_scope": "Pathological examples of neonatal jaundice only, namely pathological hemolysis, ineffective erythropoiesis, and enzyme mutations",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
+      "source_location": "Transcript p. 13; Lecture Slides p. 15",
+      "local_visible_destination": "Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

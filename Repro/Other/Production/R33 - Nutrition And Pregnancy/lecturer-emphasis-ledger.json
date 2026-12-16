@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R33",
+  "generated_at": "2026-11-16T22:12:57.011570-05:00",
+  "items": [
+    {
+      "emphasis_id": "R33-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Starting folate supplementation before pregnancy is diagnosed is extremely important",
+      "source_wording": "starting that supplementation of folate before the pregnancy is diagnosed is extremely important",
+      "exact_scope": "Applies to preconception folic acid supplementation to prevent neural tube defects",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R33 Nutrition And Pregnancy Tran.pdf",
+      "source_location": "Transcript p. 2; RLS p. 7",
+      "local_visible_destination": "R33 detailed note, Neonatal outcomes, birth weight, and birth defects",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R33-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Ketogenic, very low carbohydrate, and paleo diets in pregnancy can be dangerous, and counseling that carbohydrate is the primary energy source is very important",
+      "source_wording": "It's very important to counsel the pregnant mother that carbohydrates are her primary source of energy",
+      "exact_scope": "Applies to counseling against carbohydrate restriction in pregnancy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R33 Nutrition And Pregnancy Tran.pdf",
+      "source_location": "Transcript p. 3; RLS p. 13",
+      "local_visible_destination": "R33 detailed note, Carbohydrates, fiber, and omega-3 fatty acids",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

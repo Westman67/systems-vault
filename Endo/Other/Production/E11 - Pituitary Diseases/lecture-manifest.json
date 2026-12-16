@@ -1,0 +1,118 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E11",
+  "title": "Pituitary Diseases",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E11 Pituitary Diseases RLS.pdf",
+      "size": 1328946,
+      "mtime_ns": 1796087957040558564,
+      "sha256": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d",
+      "page_count": 36,
+      "note": "36-slide Endocrinology Case Session deck dated November 30, 2026, with the case discussion slides blank and the take-home messages on slide 36."
+    },
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E11 Pituitary Diseases Blank Case Studies.pdf",
+      "size": 103972,
+      "mtime_ns": 1796068558469594361,
+      "sha256": "9b778651b2e6ee3818b21a8e97f0c86f329cc15e4d2cd742541dcadc09b858bd",
+      "page_count": 2,
+      "note": "Two-page blank case study with four cases and their questions and no answers."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E11 Pituitary Diseases - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
+      "Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
+      "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E11 - Pituitary Diseases/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-01T10:13:15-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E11",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E11/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d"
+    },
+    "image_count": 32,
+    "reviewed_count": 32,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Causes of Sellar Masses - Diagram.png",
+      "Facial Features of Acromegaly - Clinical Photo.png",
+      "Hyperprolactinemia Mechanisms by Level - Diagram.png",
+      "Hypothalamic-Pituitary Anatomy and Portal Circulation - Diagram.png",
+      "Hypothalamic-Pituitary Axes - Diagram.png",
+      "Hypothalamic-Pituitary Feedback Loops - Diagram.png",
+      "Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png",
+      "Large Sellar Mass Gadolinium MRI - MRI.png",
+      "Medications That Cause Hyperprolactinemia - Diagram.png",
+      "Normal Pituitary Coronal MRI - MRI.png",
+      "Peripheral Vision Loss with Optic Chiasm Compression - Diagram.png",
+      "Pituitary Master Gland and Target Organs - Diagram.png",
+      "Pituitary Sagittal Anatomy - Diagram.png",
+      "Presenting Clinical Features of Acromegaly - Diagram.png",
+      "Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram.png",
+      "Transsphenoidal Resection of a Pituitary Adenoma - Diagram.png",
+      "Visual Field Defects - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E11 - Pituitary Diseases",
+    "note": "Staged a fresh export with the bundled extractor, reviewed every image on contact sheets, and renamed files by eye to describe each slide. The published index hashes match the manifest RLS hash. There is no Lecture Slides file for E11."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E11 - Pituitary Diseases",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E11 - Pituitary Diseases/_pictures-by-lecture.json",
+    "candidates_inspected": 110,
+    "selected": 27,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of a medication table for hyperprolactinemia or of the serum prolactin ranges by cause",
+      "No library image of the cabergoline shrinkage series",
+      "No library image of the OGTT for GH suppression or the surgical cure rates of acromegaly",
+      "No library image of the causes of sellar masses table or the transsphenoidal resection approach"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E11",
+    "note": "23 captures in the folder and 4 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated. The folder's index hashes match the manifest RLS hash."
+  }
+}

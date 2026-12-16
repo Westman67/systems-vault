@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P37",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) RLS.pdf": "615c15a1707020b9ed387516d2492e894c86233eb116b1eaad293ed4dd38fe65",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Lecture Slides.pdf": "2ff136a3e3c730dbd3e64678e473ce8ea44d5bdee51a42b120864603412f5f38",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf": "21f6e0625d60fa1de32525df22f1ee6616524085642efbe3d94cb28f62c066ad"
+  },
+  "chronology": [
+    "spirometry indications and population variability",
+    "peak expiratory flow and personal-best monitoring",
+    "measured versus unmeasured lung volumes",
+    "forced-maneuver technique and quality artifacts",
+    "obstructive versus restrictive classification",
+    "inspiratory and expiratory loop localization",
+    "case-based interpretation across asthma, VCD/ILO, fixed obstruction, severe obstruction, ALS, tracheomalacia, and BPD"
+  ],
+  "explicit_emphasis_ids": [
+    "P37-EMPH-01",
+    "P37-EMPH-02",
+    "P37-EMPH-03",
+    "P37-EMPH-04",
+    "P37-EMPH-05",
+    "P37-EMPH-06",
+    "P37-EMPH-07"
+  ],
+  "organisms": [],
+  "source_conflicts": [
+    {
+      "issue": "Bronchodilator response threshold",
+      "resolution": "Preserved the workshop contrast between a 10% current threshold and the historically familiar 12% criterion rather than silently collapsing them."
+    },
+    {
+      "issue": "Sex/gender and race prediction language",
+      "resolution": "Preserved the lecturer\u2019s demographic-entry teaching and explicit rejection of the race-based field on the displayed older sample report."
+    }
+  ],
+  "unresolved_educational_units": []
+}

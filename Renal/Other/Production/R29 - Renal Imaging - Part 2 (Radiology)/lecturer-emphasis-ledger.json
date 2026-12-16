@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R29",
+  "generated_at": "2026-10-16T16:34:02-04:00",
+  "items": [
+    {
+      "emphasis_id": "R29-EMPH-01",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Specific numerical Hounsfield-unit values are not tested; understand CT attenuation concept.",
+      "source_wording": "Am I going to test you on specific numbers? Absolutely not.",
+      "exact_scope": "Only exact HU values are excluded, not contrast enhancement reasoning.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R29 Renal Imaging - Part 2 (Radiology) Tran.pdf",
+      "source_location": "Transcript p. 5",
+      "local_visible_destination": "Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R29-EMPH-02",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Nonradiologists need not memorize the renal-mass CT protocol phases; know that it exists and why enhancement matters.",
+      "source_wording": "Am I saying you\u2019re going to have to remember renal mass protocol? No.",
+      "exact_scope": "Phase-name memorization only; do not omit mass workup logic.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R29 Renal Imaging - Part 2 (Radiology) Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R29-EMPH-03",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The entire broad differential diagnosis of hematuria is not required.",
+      "source_wording": "I\u2019m not asking you to know all the causes of hematuria.",
+      "exact_scope": "Does not exclude renal/urinary tumor or stone examples taught elsewhere.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R29 Renal Imaging - Part 2 (Radiology) Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

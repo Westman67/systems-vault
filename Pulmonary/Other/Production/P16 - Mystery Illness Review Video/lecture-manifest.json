@@ -1,0 +1,72 @@
+{
+  "schema_version": 4,
+  "build_scope": "transcript-only",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P16",
+  "title": "Mystery Illness Review Video",
+  "sources": [
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P16 Mystery Illness Review Video Tran.pdf",
+      "size": 23473,
+      "mtime_ns": 1787684391493304210,
+      "sha256": "1ba687850d966878161517ba13d0d1784ba937857f07084af0ce11a0a52ae3d4",
+      "page_count": 4
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Pulmonary/Lecture/P16 - Mystery Illness Review Video/P16 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P16 - Mystery Illness Review Video/lecturer-emphasis-ledger.json"
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "User requested a transcript-only provisional P16 build; no RLS or other visual professor source is available yet."
+  },
+  "validation": {
+    "status": "provisional_transcript_only",
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "source_hashes_verified": true,
+    "downstream_notes_updated": true,
+    "checked_at": "2026-09-02T10:26:32-04:00"
+  },
+  "integration_candidates": [
+    {
+      "id": "P16-chronic-cough-localization",
+      "title": "How chronic productive cough, recurrent infection, and clubbing localize pulmonary disease",
+      "source_lectures": [
+        "P12",
+        "P15",
+        "P16"
+      ],
+      "domains": [
+        "Clinical",
+        "Diagnostics"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea.md"
+    }
+  ],
+  "omissions": [
+    "RLS and visual content were not supplied.",
+    "The final diagnosis and prior pulmonology test results are not disclosed in the available transcript and were not inferred."
+  ]
+}

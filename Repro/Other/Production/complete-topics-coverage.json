@@ -1,0 +1,4086 @@
+{
+  "schema_version": 1,
+  "system": "Repro",
+  "buckets": [
+    {
+      "bucket": "Physiology",
+      "input_path": "Repro/Study Material/Topics/Physiology.md",
+      "input_sha256": "336d17bea5833a9382c3f725a17ee622c81186c366abc6a277a3f13f89066966",
+      "output_path": "Repro/Study Material/Topics/Completed/Physiology - Completed.md",
+      "output_sha256": "b1f0080c31c9af156c5265627dd20424b88b11a181a61a6729da71f707b96e34",
+      "items": [
+        {
+          "id": "Physiology-R0-01",
+          "source_marker": "R0",
+          "source_excerpt": "Everything taught in the physiology lectures, including the recordings, is fair game for the physiology quiz.",
+          "destination_heading": "16. Scope boundaries",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R0-02",
+          "source_marker": "R0",
+          "source_excerpt": "The Apgar score comes up on Step 1, as the lecturer's Step 1 statement and not a statement about this module's exam.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R1-01",
+          "source_marker": "R1",
+          "source_excerpt": "Know production sites and serum-detection distinction for the principal HPO hormones.",
+          "destination_heading": "2. The female cycle",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R1-02",
+          "source_marker": "R1",
+          "source_excerpt": "Know cholesterol as the ovarian steroid precursor and the 17α-hydroxylase/17,20-desmolase and aromatase conversions.",
+          "destination_heading": "2. The female cycle",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R2-01",
+          "source_marker": "R2",
+          "source_excerpt": "Distinguish spermiogenesis from the full spermatogenesis process.",
+          "destination_heading": "3. Male reproductive physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R2-02",
+          "source_marker": "R2",
+          "source_excerpt": "Know the lecturer's three highlighted DHT roles in fetal external-genital development, contribution to testicular descent, and pubertal maturation.",
+          "destination_heading": "3. Male reproductive physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R2-03",
+          "source_marker": "R2",
+          "source_excerpt": "Distinguish pulsatile from continuous GnRH stimulation.",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-01",
+          "source_marker": "R5",
+          "source_excerpt": "Be able to answer what determines phenotypic sex, which is the presence or absence of testes and the two hormones testosterone and anti-Müllerian hormone.",
+          "destination_heading": "6. Sex determination and the development of the sex organs",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-02",
+          "source_marker": "R5",
+          "source_excerpt": "Sertoli cells release anti-Müllerian hormone only during embryogenesis, whereas Leydig cells release testosterone throughout male life.",
+          "destination_heading": "6. Sex determination and the development of the sex organs",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-03",
+          "source_marker": "R5",
+          "source_excerpt": "Only the Y chromosome contains the testis-determining gene, and the X chromosome contains no ovary-determining gene.",
+          "destination_heading": "6. Sex determination and the development of the sex organs",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-04",
+          "source_marker": "R5",
+          "source_excerpt": "hCG rescues the corpus luteum, and late or insufficient hCG release could be a major cause of early miscarriage.",
+          "destination_heading": "7. hCG, the placenta, and placental hormones",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-05",
+          "source_marker": "R5",
+          "source_excerpt": "Know the direction of umbilical blood flow and the reversed oxygenation of the umbilical vein and arteries compared with systemic vessels.",
+          "destination_heading": "7. hCG, the placenta, and placental hormones",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-06",
+          "source_marker": "R5",
+          "source_excerpt": "The five placental hormone groups on the slide are the important ones, hCG, hPL, prostaglandins, and progesterone with estrogen.",
+          "destination_heading": "7. hCG, the placenta, and placental hormones",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-07",
+          "source_marker": "R5",
+          "source_excerpt": "hPL-driven maternal insulin resistance is its most important function and the most important pathophysiological change in pregnancy.",
+          "destination_heading": "8. Maternal adaptation to pregnancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-08",
+          "source_marker": "R5",
+          "source_excerpt": "Understand how maternal cardiac output differs across the trimesters rather than assuming it stays elevated.",
+          "destination_heading": "8. Maternal adaptation to pregnancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-09",
+          "source_marker": "R5",
+          "source_excerpt": "Progesterone-increased respiratory center sensitivity to CO2 is the main reason for respiratory alkalosis in pregnancy.",
+          "destination_heading": "8. Maternal adaptation to pregnancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-10",
+          "source_marker": "R5",
+          "source_excerpt": "Cervical dilation and effacement become particularly important during active labor, although prostaglandin activity begins in earlier phases.",
+          "destination_heading": "9. Parturition and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-01",
+          "source_marker": "R7",
+          "source_excerpt": "Focus on comparing fetal and neonatal circulation with their transition, and on fetal versus neonatal lung function with the role of surfactant.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-02",
+          "source_marker": "R7",
+          "source_excerpt": "Know that high pulmonary vascular resistance raises right heart pressure and low placental resistance lowers left heart pressure, which sets up the right-to-left shunt.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-03",
+          "source_marker": "R7",
+          "source_excerpt": "Fetal breathing matters for lung development but is not involved in gas exchange, which is done by the placenta.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-04",
+          "source_marker": "R7",
+          "source_excerpt": "Few infants reach an APGAR of 10 at 1 minute, whereas most reach 10 at 5 minutes.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-05",
+          "source_marker": "R7",
+          "source_excerpt": "The most important difference between neonatal and adult hearts is the neonatal bradycardic response to stress against the adult tachycardic response.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R0-03",
+          "source_marker": "R0",
+          "source_excerpt": "Histology, radiology, and anatomy are not on the physiology quiz.",
+          "destination_heading": "16. Scope boundaries",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R1-03",
+          "source_marker": "R1",
+          "source_excerpt": "Do not memorize the half-lives or serum concentration ranges in the R1 RLS hormone table.",
+          "destination_heading": "16. Scope boundaries",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R3-01",
+          "source_marker": "R3",
+          "source_excerpt": "Understand rather than memorize the details of each genetic defect, but know that they affect the feedback loop.",
+          "destination_heading": "16. Scope boundaries",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-11",
+          "source_marker": "R5",
+          "source_excerpt": "Detail on how chorionic villi develop and how the full placenta forms is not taught, and the focus is placental function.",
+          "destination_heading": "16. Scope boundaries",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-06",
+          "source_marker": "R7",
+          "source_excerpt": "Students only need to be familiar with the names of the pathological causes of neonatal jaundice for now.",
+          "destination_heading": "16. Scope boundaries",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R1-04",
+          "source_marker": "R1",
+          "source_excerpt": "FSH and LH coordinate follicle growth, estradiol production, positive-feedback LH surge, luteinization, and progesterone secretion.",
+          "destination_heading": "2. The female cycle",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R1-05",
+          "source_marker": "R1",
+          "source_excerpt": "The uterus cycles through menses, estrogen-driven proliferation, and progesterone-driven secretion.",
+          "destination_heading": "2. The female cycle",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R1-06",
+          "source_marker": "R1",
+          "source_excerpt": "The 28-day diagram is illustrative, not a fixed duration.",
+          "destination_heading": "2. The female cycle",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R2-04",
+          "source_marker": "R2",
+          "source_excerpt": "LH activates Leydig testosterone production; FSH activates Sertoli support, androgen-binding protein, inhibin, and local aromatase.",
+          "destination_heading": "3. Male reproductive physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R2-05",
+          "source_marker": "R2",
+          "source_excerpt": "Spermatozoa mature in the epididymis.",
+          "destination_heading": "3. Male reproductive physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R2-06",
+          "source_marker": "R2",
+          "source_excerpt": "Testosterone and estradiol restrain the HPG axis, whereas inhibin B selectively restrains FSH.",
+          "destination_heading": "3. Male reproductive physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R2-07",
+          "source_marker": "R2",
+          "source_excerpt": "Pulsatile GnRH supports, and continuous stimulation eventually suppresses, gonadotropin secretion.",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R3-02",
+          "source_marker": "R3",
+          "source_excerpt": "Moderate estradiol suppresses kisspeptin neurons and sustained high estradiol stimulates them, which produces rapid GnRH pulses and the LH surge.",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R3-03",
+          "source_marker": "R3",
+          "source_excerpt": "Corpus luteum progesterone, estradiol, and inhibin keep LH and FSH near basal levels, and corpus luteum death releases FSH to start the next cycle.",
+          "destination_heading": "2. The female cycle",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R3-04",
+          "source_marker": "R3",
+          "source_excerpt": "Stress, hypothyroidism, and TRH-secreting hypothalamic tumors suppress GnRH, whereas oophorectomy removes ovarian feedback and raises GnRH, FSH, and LH.",
+          "destination_heading": "4. Disrupted feedback loops",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R4-01",
+          "source_marker": "R4",
+          "source_excerpt": "Follicle depletion lowers estrogen, inhibin, and progestins, so FSH and LH rise while the pituitary still responds to GnRH.",
+          "destination_heading": "5. Menopause",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R4-02",
+          "source_marker": "R4",
+          "source_excerpt": "The transition begins with falling inhibin B and shorter cycles that accelerate follicle loss, and estrone becomes the major estrogen.",
+          "destination_heading": "5. Menopause",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R4-03",
+          "source_marker": "R4",
+          "source_excerpt": "Falling estrogen narrows the hypothalamic thermoneutral zone through norepinephrine and alpha-2 receptor activation, which produces hot flashes.",
+          "destination_heading": "5. Menopause",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R4-04",
+          "source_marker": "R4",
+          "source_excerpt": "Estrogen loss also removes the stimulus for bone formation while osteoclast activity continues.",
+          "destination_heading": "5. Menopause",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-12",
+          "source_marker": "R5",
+          "source_excerpt": "Phenotypic sex follows the presence or absence of testes, because testicular anti-Müllerian hormone regresses the Müllerian duct and testosterone maintains the Wolffian duct. hCG from the syncytiotrop",
+          "destination_heading": "6. Sex determination and the development of the sex organs",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-13",
+          "source_marker": "R5",
+          "source_excerpt": "The placenta makes progesterone alone but needs the fetal adrenal gland and liver for estriol. hPL insulin resistance is the key maternal metabolic change, and progesterone CO2 sensitivity causes resp",
+          "destination_heading": "7. hCG, the placenta, and placental hormones",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-14",
+          "source_marker": "R5",
+          "source_excerpt": "Labor is a positive feedback cascade of prostaglandins, a rising estrogen to progesterone ratio, oxytocin, and cervical stretch, and lactation needs prolactin for synthesis and oxytocin for let-down.",
+          "destination_heading": "9. Parturition and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-15",
+          "source_marker": "R5",
+          "source_excerpt": "Clinical stage 1 covers phase 2 and most of phase 3, stage 2 is delivery of the baby, and stage 3 is delivery of the placenta.",
+          "destination_heading": "9. Parturition and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R5-16",
+          "source_marker": "R5",
+          "source_excerpt": "Estrogen acts through nuclear receptors to raise gap junction, PG synthesis, and receptor gene expression, and labor still completes without the posterior pituitary but takes longer.",
+          "destination_heading": "9. Parturition and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-07",
+          "source_marker": "R7",
+          "source_excerpt": "Fetal circulation uses the ductus venosus, foramen ovale, and ductus arteriosus because high pulmonary resistance raises right heart pressure while the low-resistance placenta lowers left heart pressu",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-08",
+          "source_marker": "R7",
+          "source_excerpt": "Cord clamping raises systemic resistance and lung expansion drops pulmonary resistance 5 to 10 times, so the foramen ovale closes as a one-way valve and the ductus arteriosus constricts as placental P",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-09",
+          "source_marker": "R7",
+          "source_excerpt": "Surfactant from type II cells at 24 to 28 weeks lowers surface tension.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-10",
+          "source_marker": "R7",
+          "source_excerpt": "Neonatal hearts are less compliant and less contractile with parasympathetic dominance, so output depends on heart rate and stress causes bradycardia.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R7-11",
+          "source_marker": "R7",
+          "source_excerpt": "Neonates make heat by brown fat non-shivering thermogenesis through UCP1, and physiologic jaundice reflects fast red cell turnover with low UGT1A1.",
+          "destination_heading": "10. Fetal and neonatal physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R8-01",
+          "source_marker": "R8",
+          "source_excerpt": "The kidney forms from metanephric mesoderm for nephrons and the ureteric bud for the collecting system, and WT1, GDNF with RET, FGF2, BMP7, WNT9B, PAX2, and WNT4 coordinate their induction.",
+          "destination_heading": "6. Sex determination and the development of the sex organs",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R8-02",
+          "source_marker": "R8",
+          "source_excerpt": "SRY with SOX9 and SF1 builds the testis, WNT4 with DAX1 builds the ovary, and Sertoli AMH, Leydig testosterone, and DHT set the ducts and external genitalia.",
+          "destination_heading": "6. Sex determination and the development of the sex organs",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R8-03",
+          "source_marker": "R8",
+          "source_excerpt": "Epidermis is ectodermal, dermis is mesenchymal, and melanocytes come from neural crest.",
+          "destination_heading": "6. Sex determination and the development of the sex organs",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-01",
+          "source_marker": "R9",
+          "source_excerpt": "Follicles sit only in the ovarian cortex and the medulla is stroma, vessels, and nerves",
+          "destination_heading": "11. Histology of the gonads and endometrium",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-02",
+          "source_marker": "R9",
+          "source_excerpt": "Primordial follicles hold a primary oocyte arrested in prophase I inside flattened follicular cells, and the Graafian follicle holds a prima",
+          "destination_heading": "11. Histology of the gonads and endometrium",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-03",
+          "source_marker": "R9",
+          "source_excerpt": "Estrogen drives proliferative endometrium with straight glands and mitoses, and progesterone drives secretory endometrium with coiled glands",
+          "destination_heading": "11. Histology of the gonads and endometrium",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-04",
+          "source_marker": "R9",
+          "source_excerpt": "The stratum functionalis sheds in menses and the stratum basalis regenerates it",
+          "destination_heading": "11. Histology of the gonads and endometrium",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-05",
+          "source_marker": "R9",
+          "source_excerpt": "The testis has Sertoli cells with FSH receptors and Leydig cells with LH receptors, and the lactating breast makes milk under prolactin and ",
+          "destination_heading": "11. Histology of the gonads and endometrium",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-EMPH-01",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-01",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-EMPH-02",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-02",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-EMPH-03",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-03",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-EMPH-04",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-04",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R9-EMPH-05",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-05",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R11-01",
+          "source_marker": "R11",
+          "source_excerpt": "The male urethra carries urine and semen, and the central zone closes the prostatic ducts in urination while the prostate and bladder sphinc",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R11-02",
+          "source_marker": "R11",
+          "source_excerpt": "Seminal vesicles make most of the semen, the ampulla of the vas stores sperm, and sperm mature along the epididymis within the tunica vagina",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R11-03",
+          "source_marker": "R11",
+          "source_excerpt": "The ovary has a follicle-bearing cortex and a medulla with neurovascular structures, and oocytes fall from 1 to 2 million at birth to under ",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R11-04",
+          "source_marker": "R11",
+          "source_excerpt": "SRY, Sertoli AMH at 6 to 7 weeks, and Leydig testosterone at 9 weeks build the XY tract, and without them the Müllerian ducts form the tubes",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R11-05",
+          "source_marker": "R11",
+          "source_excerpt": "The endometrium is thin and echogenic early proliferative, shows a triple line near ovulation, and is thick and hyperechoic in the secretory",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R11-06",
+          "source_marker": "R11",
+          "source_excerpt": "In early pregnancy the yolk sac is the first unequivocal sign at about 5.5 weeks and the umbilical cord replaces it from week 5",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R32-01",
+          "source_marker": "R32",
+          "source_excerpt": "Each month one ovary is the active ovary and the other rests, and the resting ovary shows a high-resistance waveform whereas the active ovar",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R32-02",
+          "source_marker": "R32",
+          "source_excerpt": "The dominant follicle has one of the highest blood flows in the body apart from syncytiotrophoblast and is supposed to rupture at about 14 d",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R32-03",
+          "source_marker": "R32",
+          "source_excerpt": "A trilaminar endometrium is the typical look of ovulation",
+          "destination_heading": "12. Imaging of the cycle and anatomy",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R11-EMPH-01",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-01",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R11-EMPH-02",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-02",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-01",
+          "source_marker": "R13",
+          "source_excerpt": "Adrenarche is the HPA axis and gives pubic and axillary hair, oily skin, odor, and acne, whereas gonadarche is the HPG axis and gives thelar",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-02",
+          "source_marker": "R13",
+          "source_excerpt": "Sleep-related pulsatile GnRH starts gonadarche and constant GnRH does not",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-03",
+          "source_marker": "R13",
+          "source_excerpt": "FSH acts on Sertoli cells and seminiferous tubules and LH on Leydig cells",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-04",
+          "source_marker": "R13",
+          "source_excerpt": "Estradiol drives breast development and the growth spurt and later fuses growth plates, and testosterone drives penile growth, voice deepeni",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-05",
+          "source_marker": "R13",
+          "source_excerpt": "Girls start earlier, with breast budding about 2 years before menarche, and boys have a larger peak height velocity",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-06",
+          "source_marker": "R13",
+          "source_excerpt": "Growth hormone and IGF1, leptin, thyroid hormone, and cortisol add to growth and fat",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R14.2-01",
+          "source_marker": "R14.2",
+          "source_excerpt": "Puberty is starting earlier, and the sequence is thelarche, pubic hair, growth spurt, and menarche in girls and testicular enlargement, voic",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R14.2-02",
+          "source_marker": "R14.2",
+          "source_excerpt": "Testicular enlargement or thelarche is the first definitive sign of central puberty, and pubic hair alone cannot establish it because adrena",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R14.2-03",
+          "source_marker": "R14.2",
+          "source_excerpt": "Pulsatile GnRH overnight starts puberty",
+          "destination_heading": "13. Puberty and its hormonal axes",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-EMPH-01",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-01",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-EMPH-02",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-02",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-EMPH-03",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-03",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R13-EMPH-04",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-04",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R14.2-EMPH-06",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-06",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-01",
+          "source_marker": "R30",
+          "source_excerpt": "Menopause is diagnosed retrospectively after 12 months without a period and follows follicle loss by atresia, which lowers estradiol and rai",
+          "destination_heading": "14. Menopause and hypothalamic amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-02",
+          "source_marker": "R30",
+          "source_excerpt": "FSH rises years before the final period, with over 30 as the menopause value and day 3 FSH over 10 as declining reserve",
+          "destination_heading": "14. Menopause and hypothalamic amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-03",
+          "source_marker": "R30",
+          "source_excerpt": "Vasomotor symptoms come from a narrowed thermoneutral zone, vaginal and urinary symptoms keep worsening, and estrogen loss raises osteoclast",
+          "destination_heading": "14. Menopause and hypothalamic amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-04",
+          "source_marker": "R30",
+          "source_excerpt": "In the athlete, an energy deficit suppresses pulsatile GnRH, so LH, FSH, estradiol, and leptin are low",
+          "destination_heading": "14. Menopause and hypothalamic amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-EMPH-01",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-01",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-EMPH-02",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-02",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-EMPH-03",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-03",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-EMPH-04",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-04",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R30-EMPH-06",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-06",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R14.1-01",
+          "source_marker": "R14.1",
+          "source_excerpt": "The patient moves from phase 1 to phase 2 as prostaglandins rise and the estrogen to progesterone ratio increases through CRH, ACTH, and cor",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R14.1-02",
+          "source_marker": "R14.1",
+          "source_excerpt": "Estrogen upregulates gap junctions, prostaglandin synthesis and receptors, and oxytocin receptors",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R14.1-03",
+          "source_marker": "R14.1",
+          "source_excerpt": "In phase 3 cervical stretch triggers oxytocin release through neurogenic signaling in a positive feedback loop, and oxytocin is made in the ",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-01",
+          "source_marker": "R6",
+          "source_excerpt": "Labor is a positive feedback cascade in which prostaglandins, a rising estrogen to progesterone ratio, oxytocin, and CRH each potentiate the",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-02",
+          "source_marker": "R6",
+          "source_excerpt": "PGE2 and PGI2 ripen and dilate the cervix, and PGF2α contracts the uterus",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-03",
+          "source_marker": "R6",
+          "source_excerpt": "A rising E/P ratio is functional progesterone withdrawal, and estrogen acts through nuclear receptors to raise gap junctions, PG synthesis, ",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-04",
+          "source_marker": "R6",
+          "source_excerpt": "Fetal and placental CRH drives ACTH, cortisol, and placental estrogen",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-05",
+          "source_marker": "R6",
+          "source_excerpt": "Oxytocin potentiates labor but is not essential, because labor still completes after posterior pituitary removal in animals",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-06",
+          "source_marker": "R6",
+          "source_excerpt": "Cervical stretch adds a mechanical positive feedback loop through neurogenic oxytocin release",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-07",
+          "source_marker": "R6",
+          "source_excerpt": "Four phases of parturition describe the hormones, and clinical stage 1 covers phase 2 and most of phase 3, stage 2 is delivery of the baby, ",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-08",
+          "source_marker": "R6",
+          "source_excerpt": "Falling estrogen and progesterone after delivery lift the block on prolactin, so prolactin makes milk, oxytocin ejects it, and suckling driv",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R33-01",
+          "source_marker": "R33",
+          "source_excerpt": "Maternal body water expands by about 6–8 liters from plasma, amniotic fluid, and fetal tissue, and fluid turnover rises with a higher metabo",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R33-02",
+          "source_marker": "R33",
+          "source_excerpt": "Plasma volume rises more than red cell mass, so hemodilution can lower hemoglobin, and iron demand rises",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R33-03",
+          "source_marker": "R33",
+          "source_excerpt": "Calcium crosses the placenta by active transport with demand peaking in the third trimester, and intestinal calcium absorption roughly doubl",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R33-04",
+          "source_marker": "R33",
+          "source_excerpt": "Placental hormones drive nausea and vomiting, which peak at 8–12 weeks, and progesterone relaxes the lower esophageal valve so heartburn pea",
+          "destination_heading": "15. Labor phases with the clinical case and pregnancy nutrition",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-EMPH-01",
+          "source_marker": "R6",
+          "source_excerpt": "R6-EMPH-01",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-EMPH-02",
+          "source_marker": "R6",
+          "source_excerpt": "R6-EMPH-02",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-R6-EMPH-03",
+          "source_marker": "R6",
+          "source_excerpt": "R6-EMPH-03",
+          "destination_heading": "1. The hypothalamic–pituitary–gonadal axis",
+          "status": "mapped"
+        }
+      ],
+      "source_visuals": [
+        "Repro/Other/Media/Lecture Slides Photos/R2/Kisspeptin and GnRH Neuron Pathway - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Hypothalamic and Pituitary Hormones - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/LH and FSH Secretion Throughout Life - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Ovarian and Endometrial Cycle Phases - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Hormonal Changes During Menstrual Cycle - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Follicular Phase HPO Axis Feedback - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Luteal Phase HPO Axis Feedback - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Menstrual Cycle of the Uterine Endometrium - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Two Cell Two Gonadotropin Hypothesis - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Ovarian Steroid Synthesis Pathway - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R1/Synthesis of Ovarian Progesterone - Diagram.png",
+        "Repro/Other/Media/3rd Party/R1/Estrogen synthesis - Diagram.jpg",
+        "Repro/Other/Media/3rd Party/R1/Physiological effects of LH and FSH - Table.png",
+        "Repro/Other/Media/3rd Party/R1/Overview of female sex hormones - Table.png",
+        "Repro/Other/Media/3rd Party/R1/Proliferative endometrium - Histology.png",
+        "Repro/Other/Media/3rd Party/R1/Secretory endometrium - Histology.png",
+        "Repro/Other/Media/3rd Party/R2/Androstenedione and testosterone sources - Pearl.png",
+        "Repro/Other/Media/Lecture Slides Photos/R2/Seminiferous Tubules Site of Spermatogenesis - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R2/Spermatogenesis Germ Cell Stages - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R2/Sertoli Cells in Seminiferous Tubule - Diagram.png",
+        "Repro/Other/Media/3rd Party/R2/Spermiogenesis - Diagram.png",
+        "Repro/Other/Media/3rd Party/R2/Page 649 - Spermatogenesis and Spermiogenesis - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R2/Sex Hormone Synthesis Pathways in Testes - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R2/Androgenic Effects of Testosterone - Diagram.png",
+        "Repro/Other/Media/3rd Party/R2/Overview of androgens - Table.png",
+        "Repro/Other/Media/Lecture Slides Photos/R2/Testosterone and Gonadotropins Across Lifespan - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R2/Negative Feedback Control of HPT Axis - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R2/Clinical Significance of HPG Feedback Control - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R3/Thyroid Axis Feedback Loop - Diagram.png",
+        "Repro/Other/Media/3rd Party/R3/Prolactin & amenorrhea - Diagram.jpg",
+        "Repro/Other/Media/Lecture Slides Photos/R4/Menopause Transition - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R4/Estrone Excretion Across Lifespan - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R4/Menopause Hormone Levels LH and FSH - Diagram.png",
+        "Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.png",
+        "Repro/Other/Media/Lecture Slides Photos/R4/Hot Flash Thermoregulation Medial Preoptic Area - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R4/Menopause and Osteoporosis - Diagram.png",
+        "Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.jpg",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Sexual Differentiation Pathway - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Sexually Indifferent Duct System - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Male and Female Genital Tract Development - Diagram.png",
+        "Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.png",
+        "Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.png",
+        "Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Fertilization to Blastocyst Implantation - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Trophoblast Development and Implantation - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Implantation Cytotrophoblast and Syncytiotrophoblast - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/HCG Rescue of Corpus Luteum Hormone Levels - Diagram.png",
+        "Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Maternal Placental Fetal Unit - Diagram.png",
+        "Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.png",
+        "Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.png",
+        "Repro/Other/Media/3rd Party/R5/Placental gas and nutrient exchange - Diagram.jpg",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Steroid Synthesis Cholesterol to Estriol - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Placental Steroid Synthesis Mother Placenta Fetus - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Hormones of Pregnancy - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Hormone Levels During Pregnancy - Diagram.png",
+        "Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.png",
+        "Repro/Other/Media/3rd Party/R5/Physiological changes in pregnancy - Diagram.jpg",
+        "Repro/Other/Media/3rd Party/R5/Maternal cardiopulmonary adaptations to pregnancy - Table.png",
+        "Repro/Other/Media/3rd Party/R5/Pulmonary changes in pregnancy - Table.png",
+        "Repro/Other/Media/3rd Party/R5/Lung volume changes in pregnancy - Diagram.jpg",
+        "Repro/Other/Media/3rd Party/R5/Renal adaptations during pregnancy - Diagram.jpg",
+        "Repro/Other/Media/3rd Party/R5/Hematologic changes of pregnancy - Table.png",
+        "Repro/Other/Media/3rd Party/R5/Hypercoagulability in pregnancy - Pearl.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Cervical Stretch Oxytocin Positive Feedback - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Phases of Parturition and Stages of Labor full slide - Diagram.png",
+        "Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.jpg",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Lactation full slide - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R5/Mammary Gland Structure and Milk Ejection - Diagram.png",
+        "Repro/Other/Media/3rd Party/R5/Milk production - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Fetal Circulation - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Vascular Resistance Fetus to Adult - Diagram.png",
+        "Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.png",
+        "Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Transition to Neonatal Circulation full slide - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Summary of Transition to Neonatal Circulation - Diagram.png",
+        "Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.png",
+        "Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Pulmonary Surfactant Alveolar Surface Tension - Diagram.png",
+        "Repro/Other/Media/3rd Party/R7/Stages of lung development - Diagram.jpg",
+        "Repro/Other/Media/3rd Party/R7/Antenatal glucocorticoids for fetal lung maturity - Pearl.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Thermoregulation Control Pathways in Neonates - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Non-Shivering Thermogenesis via BAT full slide - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Bilirubin Metabolism - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Unconjugated vs Conjugated Bilirubin - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R7/Neonatal Jaundice - Clinical Photo.png",
+        "Repro/Other/Media/3rd Party/R7/Calculation of the Apgar score - Table.png",
+        "Repro/Other/Media/Lecture Slides Photos/R11/Normal Ovary Follicle Stages - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R11/Menstrual Cycle Hormones and Endometrium - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R13/Adrenarche vs Gonadarche Hormonal Axes - Diagram.png"
+      ],
+      "unresolved": [],
+      "omitted": [],
+      "ambiguous": [],
+      "validated": true
+    },
+    {
+      "bucket": "Pathology",
+      "input_path": "Repro/Study Material/Topics/Pathology.md",
+      "input_sha256": "b78ce046813c62a51399db1c0bf43123f867310bddcfba0fbb93dbed0363d23a",
+      "output_path": "Repro/Study Material/Topics/Completed/Pathology - Completed.md",
+      "output_sha256": "6eca85d47cb8972c21b335e6a2244c6f1a13aea1d65ac915c92f99108bfea1f9",
+      "items": [
+        {
+          "id": "Pathology-R9-01",
+          "source_marker": "R9",
+          "source_excerpt": "Evaluate cell layers, nuclei, mitotic index, cytoplasm color, and vascular content, and ask whether basal cells are present",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-02",
+          "source_marker": "R9",
+          "source_excerpt": "In the prostate, p63 outlines basal cells around normal glands, and loss of basal cell staining in smaller crowded glands is suspicious and ",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-03",
+          "source_marker": "R9",
+          "source_excerpt": "Normal seminiferous tubules are densely populated multilayered germinal epithelium, and testicular atrophy loses that complexity",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-04",
+          "source_marker": "R9",
+          "source_excerpt": "The cervical transformation zone lies between the original and new squamocolumnar junctions and its immature squamous cells are most suscept",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-05",
+          "source_marker": "R9",
+          "source_excerpt": "Many high-grade serous ovarian carcinomas are thought to start in fimbrial secretory cells of the uterine tube, and germ cells can give rise",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-EMPH-06",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-EMPH-07",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-07",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-EMPH-08",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-08",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-EMPH-09",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-09",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-EMPH-10",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-10",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R9-EMPH-11",
+          "source_marker": "R9",
+          "source_excerpt": "R9-EMPH-11",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R8-01",
+          "source_marker": "R8",
+          "source_excerpt": "Renal anomalies include Wilms tumor and WAGR from WT1, agenesis with Potter sequence, polycystic kidney disease as ciliopathies, duplicated ",
+          "destination_heading": "2. Congenital anomalies and disorders of sex development",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R8-02",
+          "source_marker": "R8",
+          "source_excerpt": "Genital anomalies include hypospadias, cryptorchidism, indirect hernia, uterine duplications, and disorders of sex development such as CAH, ",
+          "destination_heading": "2. Congenital anomalies and disorders of sex development",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R8-03",
+          "source_marker": "R8",
+          "source_excerpt": "Skin and breast anomalies include pigmentary disorders, ichthyosis, polythelia, and polymastia",
+          "destination_heading": "2. Congenital anomalies and disorders of sex development",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R11-04",
+          "source_marker": "R11",
+          "source_excerpt": "Failed Müllerian fusion or resorption gives didelphys, bicornuate, and septate uteri, and a persistent processus vaginalis gives hernias and",
+          "destination_heading": "2. Congenital anomalies and disorders of sex development",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R19-06",
+          "source_marker": "R19",
+          "source_excerpt": "Complete androgen insensitivity is 46,XY with an androgen receptor defect and AMH regression of the Müllerian ducts",
+          "destination_heading": "2. Congenital anomalies and disorders of sex development",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R19-07",
+          "source_marker": "R19",
+          "source_excerpt": "Müllerian agenesis is 46,XX with an absent uterus and vagina and renal anomalies in a third",
+          "destination_heading": "2. Congenital anomalies and disorders of sex development",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R32-01",
+          "source_marker": "R32",
+          "source_excerpt": "CAIS has testes that carry seminoma risk after puberty but supply hormones for body shape and bone mass",
+          "destination_heading": "2. Congenital anomalies and disorders of sex development",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R32-03",
+          "source_marker": "R32",
+          "source_excerpt": "Unilateral renal agenesis accompanies Müllerian anomalies such as the bicornuate uterus",
+          "destination_heading": "2. Congenital anomalies and disorders of sex development",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-01",
+          "source_marker": "R10",
+          "source_excerpt": "Candidiasis gives a curdlike discharge, PAS-positive hyphae in keratin, and shish kebab pseudohyphae on Pap smear",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-02",
+          "source_marker": "R10",
+          "source_excerpt": "Bacterial vaginosis loses lactobacilli, has pH above 4.5, a fishy whiff test, and clue cells coated to the margins with bacteria",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-03",
+          "source_marker": "R10",
+          "source_excerpt": "Trichomonas gives a yellow-green discharge, strawberry cervix, a ghost-like organism on Pap smear, and rapid motile flagellates on wet mount",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-04",
+          "source_marker": "R10",
+          "source_excerpt": "Herpes shows the triple M of multinucleation, molding, and margination, latency in lumbosacral ganglia, and the Tzanck preparation",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-05",
+          "source_marker": "R10",
+          "source_excerpt": "Lichen sclerosus has thin epidermis and pink sclerotic dermis with slight squamous carcinoma risk, whereas lichen simplex chronicus has acan",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-06",
+          "source_marker": "R10",
+          "source_excerpt": "Condyloma acuminatum is HPV 6 and 11 with koilocytes",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-07",
+          "source_marker": "R10",
+          "source_excerpt": "About 30% of vulvar carcinoma is HPV 16 through classic VIN, and about 70% is HPV negative through differentiated VIN with p53 mutation and ",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-08",
+          "source_marker": "R10",
+          "source_excerpt": "Extramammary Paget disease is an in situ neoplasm confirmed by mucin stains, VAIN shows p16 block positivity, clear cell carcinoma follows i",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R29-02",
+          "source_marker": "R29",
+          "source_excerpt": "Trichomonas shows ghost-like organisms on Pap with smaller halos than HPV koilocytes, and endometriosis shows cyst-like spaces with columnar",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-01",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-02",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-03",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-04",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-05",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-06",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-07",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-07",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-08",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-08",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-09",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-09",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-10",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-10",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-11",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-11",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-12",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-12",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-13",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-13",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-14",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-14",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-15",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-15",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-16",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-16",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R10-EMPH-17",
+          "source_marker": "R10",
+          "source_excerpt": "R10-EMPH-17",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-01",
+          "source_marker": "R12",
+          "source_excerpt": "HPV types 6 and 11 are low risk and 16 and 18 are high risk",
+          "destination_heading": "3. Genital infections and vulvovaginal lesions",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-02",
+          "source_marker": "R12",
+          "source_excerpt": "LSIL is productive HPV infection with koilocytes that mostly regresses, and HSIL has mitoses above the lower third with 0.5 to 1% yearly pro",
+          "destination_heading": "4. HPV and cervical neoplasia",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-03",
+          "source_marker": "R12",
+          "source_excerpt": "Pap screening cut cervical cancer deaths by 70 to 80%, and HPV vaccines cannot treat established infection or replace screening",
+          "destination_heading": "4. HPV and cervical neoplasia",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-04",
+          "source_marker": "R12",
+          "source_excerpt": "Adenocarcinoma in situ of the cervix is tied to HPV 18",
+          "destination_heading": "4. HPV and cervical neoplasia",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R28-01",
+          "source_marker": "R28",
+          "source_excerpt": "Persistent high-risk HPV causes nearly all cervical cancer, with E6 degrading p53 and E7 inactivating Rb, HPV 16 tied to squamous carcinoma ",
+          "destination_heading": "4. HPV and cervical neoplasia",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R28-02",
+          "source_marker": "R28",
+          "source_excerpt": "LSIL or CIN 1 is confined to the basal third and usually regresses, whereas HSIL or CIN 2/3 reaches two-thirds to full thickness and is exci",
+          "destination_heading": "4. HPV and cervical neoplasia",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R28-03",
+          "source_marker": "R28",
+          "source_excerpt": "Vulvar cancer is mostly squamous cell carcinoma through an HPV-associated usual-type VIN pathway or an HPV-independent lichen sclerosus and ",
+          "destination_heading": "4. HPV and cervical neoplasia",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-01",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-02",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-03",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-04",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-05",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-06",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-07",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-07",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-08",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-08",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-09",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-09",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-10",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-10",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-11",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-11",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-12",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-12",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-13",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-13",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-14",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-14",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-15",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-15",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-16",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-16",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-17",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-17",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-18",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-18",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-19",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-19",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-20",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-20",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-21",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-21",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-EMPH-22",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-22",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R28-EMPH-02",
+          "source_marker": "R28",
+          "source_excerpt": "R28-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R28-EMPH-03",
+          "source_marker": "R28",
+          "source_excerpt": "R28-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-05",
+          "source_marker": "R12",
+          "source_excerpt": "Endometrial hyperplasia comes from prolonged estrogen with 1 to 3% cancer risk without atypia and 25 to 50% with atypia",
+          "destination_heading": "5. Endometrium, myometrium, and endometriosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-06",
+          "source_marker": "R12",
+          "source_excerpt": "Type 1 endometrial carcinoma is endometrioid and estrogen driven with PTEN changes, whereas type 2 serous carcinoma is TP53 mutated, aggress",
+          "destination_heading": "5. Endometrium, myometrium, and endometriosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-07",
+          "source_marker": "R12",
+          "source_excerpt": "Leiomyoma is a benign estrogen-sensitive tumor, leiomyosarcoma is rare and solitary with many mitoses, adenomyosis is endometrium in the myo",
+          "destination_heading": "5. Endometrium, myometrium, and endometriosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-05",
+          "source_marker": "R27",
+          "source_excerpt": "Endometrial cancer follows unopposed estrogen through EIN to endometrioid carcinoma, whereas serous, clear cell, carcinosarcoma, and undiffe",
+          "destination_heading": "5. Endometrium, myometrium, and endometriosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-05",
+          "source_marker": "R31",
+          "source_excerpt": "Fibroids are submucosal, intramural, or subserosal, postmenopausal bleeding is hyperplasia, carcinoma, or polyp, 70–80% of prostate cancers ",
+          "destination_heading": "5. Endometrium, myometrium, and endometriosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R32-05",
+          "source_marker": "R32",
+          "source_excerpt": "Adenomyosis is endometrial tissue in the junctional zone",
+          "destination_heading": "5. Endometrium, myometrium, and endometriosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-08",
+          "source_marker": "R12",
+          "source_excerpt": "Ovarian tumors are sorted into surface epithelial, germ cell, sex cord–stromal, and metastatic groups",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R12-09",
+          "source_marker": "R12",
+          "source_excerpt": "Type 2 high-grade serous carcinoma arises from tubal STIC, clear cell and endometrioid carcinomas link to endometriosis, dysgerminoma matche",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-01",
+          "source_marker": "R27",
+          "source_excerpt": "About 90% of ovarian cancers are epithelial with high-grade serous the most common, likely arising in the fallopian tube from a STIC lesion,",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-02",
+          "source_marker": "R27",
+          "source_excerpt": "Germ cell tumors are named by marker, so LDH is dysgerminoma, AFP is yolk sac tumor with Schiller-Duval bodies, hCG is choriocarcinoma, and ",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-03",
+          "source_marker": "R27",
+          "source_excerpt": "Granulosa cell tumor is estrogenic with inhibin B and Call-Exner bodies, Sertoli-Leydig tumor is androgenic, and SCTAT links to Peutz-Jegher",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-04",
+          "source_marker": "R27",
+          "source_excerpt": "BRCA1 and BRCA2 raise ovarian and breast risk, whereas Lynch syndrome raises endometrial and colon risk",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R29-01",
+          "source_marker": "R29",
+          "source_excerpt": "A malignant pleural effusion with a CK7, PAX8, and CA125 positive and CDX2, TTF1, and calretinin negative profile points to a Müllerian ovar",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-03",
+          "source_marker": "R31",
+          "source_excerpt": "Ovarian tumors follow the cell of origin, so epithelial tumors (65–70%) are cystic and spread to the omentum with ascites, sex cord–stromal ",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R32-04",
+          "source_marker": "R32",
+          "source_excerpt": "A solid ovarian mass with ascites and pleural effusion is Meigs syndrome from a fibroma, a polyp has a single feeding vessel unlike a myoma,",
+          "destination_heading": "6. Ovarian and adnexal tumors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R0-EMPH-04",
+          "source_marker": "R0",
+          "source_excerpt": "R0-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-EMPH-01",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-EMPH-02",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-EMPH-03",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-EMPH-04",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-EMPH-05",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-EMPH-06",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-EMPH-08",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-08",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R27-EMPH-10",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-10",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-EMPH-01",
+          "source_marker": "R31",
+          "source_excerpt": "R31-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-EMPH-02",
+          "source_marker": "R31",
+          "source_excerpt": "R31-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-EMPH-03",
+          "source_marker": "R31",
+          "source_excerpt": "R31-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-EMPH-04",
+          "source_marker": "R31",
+          "source_excerpt": "R31-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-EMPH-05",
+          "source_marker": "R31",
+          "source_excerpt": "R31-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-EMPH-06",
+          "source_marker": "R31",
+          "source_excerpt": "R31-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R19-01",
+          "source_marker": "R19",
+          "source_excerpt": "PMOS is ovarian dysfunction with failure to ovulate, mild androgen excess, and insulin resistance, with long-term risk of diabetes, cardiova",
+          "destination_heading": "7. Causes of amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R19-02",
+          "source_marker": "R19",
+          "source_excerpt": "Asherman syndrome is intrauterine adhesions that follow curettage of a pregnant uterus, with multiple HSG filling defects",
+          "destination_heading": "7. Causes of amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R19-03",
+          "source_marker": "R19",
+          "source_excerpt": "Sheehan syndrome is ischemic necrosis of the enlarged anterior pituitary after postpartum hemorrhage",
+          "destination_heading": "7. Causes of amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R19-04",
+          "source_marker": "R19",
+          "source_excerpt": "Primary ovarian insufficiency under age 40 is mostly idiopathic, with Turner mosaic, FMR1 premutation, and autoimmune oophoritis to exclude",
+          "destination_heading": "7. Causes of amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R19-05",
+          "source_marker": "R19",
+          "source_excerpt": "Turner syndrome has streak gonads, and 46,XY Swyer syndrome streak gonads carry a 25% germ cell tumor risk, most often gonadoblastoma",
+          "destination_heading": "7. Causes of amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-01",
+          "source_marker": "R17",
+          "source_excerpt": "The decidua is basalis under the placenta, capsularis around the sac, and parietalis elsewhere, and a delivered placenta is checked for inta",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-02",
+          "source_marker": "R17",
+          "source_excerpt": "Ectopic pregnancy is over 95% tubal, follows tubal damage such as PID, and ruptures at about 7 to 8 weeks with possible fatal hemorrhage",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-03",
+          "source_marker": "R17",
+          "source_excerpt": "Placenta accreta attaches to the myometrium, increta invades it, and percreta perforates the serosa, with previous cesarean delivery as the ",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-04",
+          "source_marker": "R17",
+          "source_excerpt": "About 70% of twins are dizygotic",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-05",
+          "source_marker": "R17",
+          "source_excerpt": "Placental infection is mostly ascending and sometimes hematogenous, and before 32 weeks it risks PPROM. Complete mole is paternal 46,XX or 4",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R11-01",
+          "source_marker": "R11",
+          "source_excerpt": "Gestational trophoblastic disease is benign hydatidiform mole, complete or partial, and gestational trophoblastic neoplasia that is almost a",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R11-02",
+          "source_marker": "R11",
+          "source_excerpt": "The classic mole presentation is snowstorm, hyperemesis from very high beta hCG, grape-like clusters, and early preeclampsia, treated by eva",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R11-03",
+          "source_marker": "R11",
+          "source_excerpt": "Gestational choriocarcinoma has high survival and follows a mole in 50%, miscarriage in 20%, ectopic in 2%, and term pregnancy in 20 to 30%.",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R28-04",
+          "source_marker": "R28",
+          "source_excerpt": "Complete moles are diffuse, 46,XX, and p57 negative, partial moles are focal, triploid 69,XXY, and p57 positive, and invasive mole, chorioca",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R21-01",
+          "source_marker": "R21",
+          "source_excerpt": "Cytotrophoblasts fail to remodel the spiral arteries, leaving small-caliber resistance vessels, and placental hypoxia releases sFlt1 so free",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R21-02",
+          "source_marker": "R21",
+          "source_excerpt": "Thromboxane outweighs prostacyclin, nitric oxide falls, and oxidative stress rises, giving systemic vasospasm of brain, liver, blood, kidney",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R21-03",
+          "source_marker": "R21",
+          "source_excerpt": "The kidney shows glomerular endotheliosis with proteinuria, the blood shows thrombocytopenia and microangiopathic hemolysis, and the placent",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R21-04",
+          "source_marker": "R21",
+          "source_excerpt": "HELLP and eclampsia are the severe expressions, and stroke is 64% of preeclampsia deaths",
+          "destination_heading": "8. Placental, ectopic, and trophoblastic pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R11-EMPH-04",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R11-EMPH-05",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R11-EMPH-06",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-EMPH-01",
+          "source_marker": "R17",
+          "source_excerpt": "R17-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-EMPH-02",
+          "source_marker": "R17",
+          "source_excerpt": "R17-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-EMPH-03",
+          "source_marker": "R17",
+          "source_excerpt": "R17-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-EMPH-04",
+          "source_marker": "R17",
+          "source_excerpt": "R17-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R17-EMPH-05",
+          "source_marker": "R17",
+          "source_excerpt": "R17-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-01",
+          "source_marker": "R18",
+          "source_excerpt": "The TDLU is the milk-producing, hormonally responsive unit where cancer arises, and its luminal and myoepithelial layers separate benign, in",
+          "destination_heading": "9. Breast pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-02",
+          "source_marker": "R18",
+          "source_excerpt": "Fibrocystic changes carry no added risk, proliferative change without atypia raises it 1.5 to 2 times, atypia 4 to 5 times, and carcinoma in",
+          "destination_heading": "9. Breast pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-03",
+          "source_marker": "R18",
+          "source_excerpt": "Fat necrosis, duct ectasia, sclerosing adenosis, radial scar, and fibroadenoma mimic cancer, and usual hyperplasia has streaming cells where",
+          "destination_heading": "9. Breast pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-04",
+          "source_marker": "R18",
+          "source_excerpt": "DCIS is the direct precursor with comedo necrosis and calcifications, LCIS is a bilateral risk marker, invasive ductal carcinoma is a spicul",
+          "destination_heading": "9. Breast pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-05",
+          "source_marker": "R18",
+          "source_excerpt": "Axillary nodes are the key prognostic factor, ER-positive tumors take tamoxifen, HER2-amplified tumors take trastuzumab, and inflammatory ca",
+          "destination_heading": "9. Breast pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-01",
+          "source_marker": "R31",
+          "source_excerpt": "The TDLU is the major source of intraductal breast cancer, and its age-related involution sets mammographic density and risk",
+          "destination_heading": "9. Breast pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-02",
+          "source_marker": "R31",
+          "source_excerpt": "DCIS (about 1 in 5 breast cancers) keeps an intact basement membrane whereas invasive ductal carcinoma (up to 80%) breaches it",
+          "destination_heading": "9. Breast pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-EMPH-01",
+          "source_marker": "R18",
+          "source_excerpt": "R18-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-EMPH-02",
+          "source_marker": "R18",
+          "source_excerpt": "R18-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-EMPH-03",
+          "source_marker": "R18",
+          "source_excerpt": "R18-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-EMPH-04",
+          "source_marker": "R18",
+          "source_excerpt": "R18-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-EMPH-05",
+          "source_marker": "R18",
+          "source_excerpt": "R18-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-EMPH-06",
+          "source_marker": "R18",
+          "source_excerpt": "R18-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R18-EMPH-07",
+          "source_marker": "R18",
+          "source_excerpt": "R18-EMPH-07",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-01",
+          "source_marker": "R16",
+          "source_excerpt": "Prostatitis is acute or chronic bacterial from *E. coli*, enterococci, and staphylococci, or granulomatous after BCG or TB. BPH is nodular h",
+          "destination_heading": "10. Prostate and testis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-02",
+          "source_marker": "R16",
+          "source_excerpt": "The Gleason score adds the dominant and secondary patterns, and 4+3 has a worse prognosis than 3+4",
+          "destination_heading": "10. Prostate and testis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-03",
+          "source_marker": "R16",
+          "source_excerpt": "Bone metastases are osteoblastic",
+          "destination_heading": "10. Prostate and testis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-04",
+          "source_marker": "R16",
+          "source_excerpt": "Cryptorchidism raises testicular cancer risk 3 to 5 times, torsion is a 6 hour emergency, and orchitis causes depend on age",
+          "destination_heading": "10. Prostate and testis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-05",
+          "source_marker": "R16",
+          "source_excerpt": "Germ cell tumors are 95% of testicular tumors, with seminoma undifferentiated, embryonal carcinoma CD30 positive, teratoma malignant after p",
+          "destination_heading": "10. Prostate and testis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R29-03",
+          "source_marker": "R29",
+          "source_excerpt": "BPH is dual-layered dilated glands in nodules, whereas prostate adenocarcinoma is crowded single-layered glands without basal cells (p63 and",
+          "destination_heading": "10. Prostate and testis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R31-04",
+          "source_marker": "R31",
+          "source_excerpt": "Seminoma is a homogeneous hypoechoic mass most common at 15–35, cryptorchidism raises its risk at least fourfold, and nonseminomatous tumors",
+          "destination_heading": "10. Prostate and testis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R32-02",
+          "source_marker": "R32",
+          "source_excerpt": "Intravaginal torsion is the common type with only 4 to 6 hours to save the testis, indirect inguinal hernia is the most common hernia throug",
+          "destination_heading": "10. Prostate and testis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-EMPH-01",
+          "source_marker": "R16",
+          "source_excerpt": "R16-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-EMPH-02",
+          "source_marker": "R16",
+          "source_excerpt": "R16-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-EMPH-03",
+          "source_marker": "R16",
+          "source_excerpt": "R16-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-EMPH-04",
+          "source_marker": "R16",
+          "source_excerpt": "R16-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-EMPH-05",
+          "source_marker": "R16",
+          "source_excerpt": "R16-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-EMPH-06",
+          "source_marker": "R16",
+          "source_excerpt": "R16-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R16-EMPH-07",
+          "source_marker": "R16",
+          "source_excerpt": "R16-EMPH-07",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R32-EMPH-01",
+          "source_marker": "R32",
+          "source_excerpt": "R32-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R32-EMPH-02",
+          "source_marker": "R32",
+          "source_excerpt": "R32-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-01",
+          "source_marker": "R15",
+          "source_excerpt": "Bladder congenital lesions are diverticula, vesicoureteral reflux, urachal remnants, and exstrophy, which can lead to infection, squamous me",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-02",
+          "source_marker": "R15",
+          "source_excerpt": "Brunn nests and cystitis cystica et glandularis are reactive, and adenocarcinoma at the base is tied to cystitis glandularis whereas dome ad",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-03",
+          "source_marker": "R15",
+          "source_excerpt": "Cystitis is acute with neutrophils or chronic with lymphocytes and plasma cells, and malakoplakia shows Michaelis-Gutmann bodies",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-04",
+          "source_marker": "R15",
+          "source_excerpt": "Over 95% of urinary tract tumors are urothelial carcinoma, with painless hematuria, multifocality, and recurrence",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-05",
+          "source_marker": "R15",
+          "source_excerpt": "The hyperplasia pathway gives low-grade papillary tumors with FGFR3 and the dysplasia pathway gives high-grade tumors with RAS, PI3-kinase, ",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-06",
+          "source_marker": "R15",
+          "source_excerpt": "Flat CIS sheds cells into urine and 20 to 80% progress, and staging at diagnosis is the most important prognostic factor",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-07",
+          "source_marker": "R15",
+          "source_excerpt": "Pure squamous carcinoma is 2 to 7% and tied to schistosomiasis, and bladder adenocarcinoma needs metastasis and direct extension excluded",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-08",
+          "source_marker": "R15",
+          "source_excerpt": "Penile disease includes hypospadias, epispadias, phimosis, paraphimosis, balanitis, HPV 6 and 11 condyloma, and PeIN that evolves to HPV 16 ",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R29-04",
+          "source_marker": "R29",
+          "source_excerpt": "Urothelial carcinoma is over 90% of bladder cancers, and muscle invasion on biopsy is a poor prognostic sign",
+          "destination_heading": "11. Bladder and penis",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-EMPH-01",
+          "source_marker": "R15",
+          "source_excerpt": "R15-EMPH-01",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-EMPH-02",
+          "source_marker": "R15",
+          "source_excerpt": "R15-EMPH-02",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-EMPH-03",
+          "source_marker": "R15",
+          "source_excerpt": "R15-EMPH-03",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-EMPH-04",
+          "source_marker": "R15",
+          "source_excerpt": "R15-EMPH-04",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-EMPH-05",
+          "source_marker": "R15",
+          "source_excerpt": "R15-EMPH-05",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-EMPH-06",
+          "source_marker": "R15",
+          "source_excerpt": "R15-EMPH-06",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-R15-EMPH-07",
+          "source_marker": "R15",
+          "source_excerpt": "R15-EMPH-07",
+          "destination_heading": "1. Histologic clues and normal structure",
+          "status": "mapped"
+        }
+      ],
+      "unresolved": [],
+      "omitted": [],
+      "ambiguous": [],
+      "validated": true,
+      "source_visuals": [
+        "Repro/Other/Media/Lecture Slides Photos/R9/Proliferative vs Secretory vs Premenstrual Endometrium - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate p63 Immunostain - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R32/CAIS Blind Ending Vaginal Pouch MRI - Radiograph.png",
+        "Repro/Other/Media/Lecture Slides Photos/R32/CAIS Undescended Testes MRI - Radiograph.png",
+        "Repro/Other/Media/Lecture Slides Photos/R10/Candida Shish Kebab Pap Smear - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R10/Clue Cells Wet Prep - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R10/Classic vs Differentiated VIN full slide - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R31/Germ Cell Tumor Classification Flowchart - Algorithm.png",
+        "Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma Gross - Gross.png",
+        "Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma CT - CT.png",
+        "Repro/Other/Media/Lecture Slides Photos/R17/Origin of Complete and Partial Moles Diagram with Legend - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R17/Complete Mole Vesicles Gross - Gross.png",
+        "Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.png",
+        "Repro/Other/Media/Lecture Slides Photos/R16/Testicular GCT Histogenesis - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R16/Seminoma Gross Cut Surface with caption - Gross.png",
+        "Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R15/Low Grade Papillary Urothelial Carcinoma Histology with caption - Histology.png"
+      ]
+    },
+    {
+      "bucket": "Clinical",
+      "input_path": "Repro/Study Material/Topics/Clinical.md",
+      "input_sha256": "a2507ccf634eb39d16e83e2721d9e9f2a517d2d6e2239125fe1d4c0eeba5cc0b",
+      "output_path": "Repro/Study Material/Topics/Completed/Clinical - Completed.md",
+      "output_sha256": "fbd62ee72146a29434f84292ea778e9cb2b63951d0ad9052ff4d9df42c24fb33",
+      "items": [
+        {
+          "id": "Clinical-RX-01",
+          "source_marker": "RX",
+          "source_excerpt": "The breast exam runs seated inspection, axillary node palpation in four areas, and supine palpation by vertical strips",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-RX-02",
+          "source_marker": "RX",
+          "source_excerpt": "The pelvic exam runs external inspection, speculum exam with full insertion before opening, and bimanual exam, with a rectovaginal exam in t",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-RX-03",
+          "source_marker": "RX",
+          "source_excerpt": "Cervical motion tenderness suggests cervicitis or pelvic inflammatory disease, and lichen sclerosis, yeast vulvovaginitis, and trichomonas c",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-RX-04",
+          "source_marker": "RX",
+          "source_excerpt": "Patient-centered communication and consent frame every step, with a chaperone for every pelvic exam and neutral wording",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-RX-05",
+          "source_marker": "RX",
+          "source_excerpt": "The ovaries are often not palpable even to a skilled examiner",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-RX-EMPH-01",
+          "source_marker": "RX",
+          "source_excerpt": "RX-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-RX-EMPH-02",
+          "source_marker": "RX",
+          "source_excerpt": "RX-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-RX-EMPH-03",
+          "source_marker": "RX",
+          "source_excerpt": "RX-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R0-EMPH-03",
+          "source_marker": "R0",
+          "source_excerpt": "R0-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R3-01",
+          "source_marker": "R3",
+          "source_excerpt": "Dysmenorrhea is primary when prostaglandins cause it and secondary when another condition does",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R3-02",
+          "source_marker": "R3",
+          "source_excerpt": "Premenstrual syndrome arises in the last week of the luteal phase",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R3-03",
+          "source_marker": "R3",
+          "source_excerpt": "Menorrhagia is heavy bleeding, metrorrhagia is bleeding between periods, amenorrhea is primary by age 16 or secondary after at least three m",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R3-04",
+          "source_marker": "R3",
+          "source_excerpt": "Treatment follows the cause, from over-the-counter analgesics to surgery, hormonal contraceptives, or exogenous FSH",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-01",
+          "source_marker": "R13",
+          "source_excerpt": "Tanner stage 1 is always prepubertal, breast or genitals and pubic hair are staged separately, and the first sign is thelarche or testicular",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-02",
+          "source_marker": "R13",
+          "source_excerpt": "Delayed puberty is no breasts by 13, no menses by 15, or no testicular enlargement by 14, and causes are functional hypogonadotropic hypogon",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-03",
+          "source_marker": "R13",
+          "source_excerpt": "Screen the thyroid with any abnormal period",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-04",
+          "source_marker": "R13",
+          "source_excerpt": "Precocious puberty is breast or pubic hair before 8, testicular enlargement before 9, or menarche before 10, and idiopathic central precocio",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-05",
+          "source_marker": "R13",
+          "source_excerpt": "Anovulatory cycles are normal for 2 to 4 years after menarche",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-01",
+          "source_marker": "R14.2",
+          "source_excerpt": "SMR 1 is prepubertal and there is no stage 0, 3 mL testes with no pubic hair is SMR 1, and 10 mL testes with sparse coarse hair is SMR 3",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-02",
+          "source_marker": "R14.2",
+          "source_excerpt": "Breast stage 2 is the bud and stage 4 is mound on mound, and pubic hair stage 5 goes to the thighs",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-03",
+          "source_marker": "R14.2",
+          "source_excerpt": "Test questions give concordant findings",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-04",
+          "source_marker": "R14.2",
+          "source_excerpt": "A GnRH agonist is considered only after central puberty begins at Tanner 2 or 3, and the patient is followed clinically with LH, FSH, and se",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-01",
+          "source_marker": "R19",
+          "source_excerpt": "Secondary amenorrhea is 6 months or 3 cycles without menses after menarche, and a regular cycle shows the HPO axis is working, so irregular ",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-02",
+          "source_marker": "R19",
+          "source_excerpt": "Pregnancy is the number one cause, then TSH and prolactin come before FSH and LH, then a progestin challenge sorts the cause",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-03",
+          "source_marker": "R19",
+          "source_excerpt": "Bleeding points to PMOS, no bleeding after estrogen and progestin points to Asherman syndrome, bleeding then high FSH is primary ovarian ins",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-04",
+          "source_marker": "R19",
+          "source_excerpt": "Prolactinoma gives galactorrhea, infertility, headache, and bitemporal hemianopia and is treated with dopamine agonists",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-05",
+          "source_marker": "R19",
+          "source_excerpt": "Primary amenorrhea is no menses by 15 with normal development or by 13 with none, worked up from the feet up by uterus, vagina patency, brea",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R30-03",
+          "source_marker": "R30",
+          "source_excerpt": "In secondary amenorrhea exclude pregnancy first, then check TSH and prolactin, and functional hypothalamic amenorrhea is a clinical diagnosi",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R3-EMPH-01",
+          "source_marker": "R3",
+          "source_excerpt": "R3-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-EMPH-02",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-EMPH-05",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-05",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-EMPH-06",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-06",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-EMPH-07",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-07",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-EMPH-08",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-08",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R13-EMPH-09",
+          "source_marker": "R13",
+          "source_excerpt": "R13-EMPH-09",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-EMPH-01",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-EMPH-02",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-EMPH-03",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-EMPH-04",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-04",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-EMPH-05",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-05",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-EMPH-07",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-07",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.2-EMPH-08",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-08",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-01",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-02",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-03",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-04",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-04",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-05",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-05",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-06",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-06",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-07",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-07",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-08",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-08",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-09",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-09",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-10",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-10",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-11",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-11",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-12",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-12",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-13",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-13",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-14",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-14",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R19-EMPH-15",
+          "source_marker": "R19",
+          "source_excerpt": "R19-EMPH-15",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R4-01",
+          "source_marker": "R4",
+          "source_excerpt": "Symptoms follow the HAVOCS mnemonic and run from early hot flashes and sleep change through vaginal and urinary atrophy to late osteoporosis",
+          "destination_heading": "3. Menopause in the clinic",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R4-02",
+          "source_marker": "R4",
+          "source_excerpt": "Hormone therapy relieves vasomotor and vaginal symptoms and lowers osteoporosis risk but does not treat cardiovascular disease or dementia",
+          "destination_heading": "3. Menopause in the clinic",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R4-03",
+          "source_marker": "R4",
+          "source_excerpt": "Breast tenderness and hot flashes point to menopause, whereas a high TSH with low T4 points to hypothyroidism, with antibody testing for Has",
+          "destination_heading": "3. Menopause in the clinic",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R30-01",
+          "source_marker": "R30",
+          "source_excerpt": "List about 10 causes of a symptom and rule them in or out, so flushing needs hyperthyroidism, pheochromocytoma (hypertension with spells), c",
+          "destination_heading": "3. Menopause in the clinic",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R30-02",
+          "source_marker": "R30",
+          "source_excerpt": "Menopause is a clinical diagnosis and FSH is the best blood test if wanted, bleeding heavier or more frequent than before is investigated fo",
+          "destination_heading": "3. Menopause in the clinic",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R30-EMPH-05",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-05",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R30-EMPH-11",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-11",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R30-EMPH-12",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-12",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R30-EMPH-13",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-13",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R10-01",
+          "source_marker": "R10",
+          "source_excerpt": "Many common genital infections are clinician's diseases diagnosed at the office visit, with the pathologist largely confirming",
+          "destination_heading": "4. Genital infections and vulvovaginal findings",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R10-02",
+          "source_marker": "R10",
+          "source_excerpt": "Candida risk factors are uncontrolled diabetes, immunosuppression, steroids, antibiotics, and oral contraceptives, and swab the vulva as wel",
+          "destination_heading": "4. Genital infections and vulvovaginal findings",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R10-03",
+          "source_marker": "R10",
+          "source_excerpt": "Bacterial vaginosis is diagnosed by pH, wet prep, and the KOH whiff test, and culture is falsely positive in 40 to 60%. Trichomonas wet moun",
+          "destination_heading": "4. Genital infections and vulvovaginal findings",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R10-04",
+          "source_marker": "R10",
+          "source_excerpt": "Genital herpes in a pregnant woman near term matters because neonatal infection can be life-threatening, and primary herpes has no serum ant",
+          "destination_heading": "4. Genital infections and vulvovaginal findings",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R10-05",
+          "source_marker": "R10",
+          "source_excerpt": "Bartholin duct obstruction gives a cyst or abscess treated by excision with antibiotics",
+          "destination_heading": "4. Genital infections and vulvovaginal findings",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R10-06",
+          "source_marker": "R10",
+          "source_excerpt": "Ulcerated vulvar carcinoma can mimic a sexually transmitted infection, so do not delay evaluating for cancer",
+          "destination_heading": "4. Genital infections and vulvovaginal findings",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R10-07",
+          "source_marker": "R10",
+          "source_excerpt": "Postmenopausal atrophy can make Pap cells look neoplastic, so correlate with age and the clinician",
+          "destination_heading": "4. Genital infections and vulvovaginal findings",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R29-02",
+          "source_marker": "R29",
+          "source_excerpt": "A strawberry cervix with frothy green discharge in a child is trichomoniasis, treated with one dose of metronidazole, partner treatment, STI",
+          "destination_heading": "4. Genital infections and vulvovaginal findings",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R12-01",
+          "source_marker": "R12",
+          "source_excerpt": "Cervical cytologic screening is the most successful cancer intervention because lesions progress slowly, samples are easy to obtain, and cry",
+          "destination_heading": "5. Cervical screening, vaccination, and cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R12-02",
+          "source_marker": "R12",
+          "source_excerpt": "HPV is diagnosed by Pap smear and molecular testing and not by culture or serology, and vaccinated women still follow screening guidelines b",
+          "destination_heading": "5. Cervical screening, vaccination, and cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R12-03",
+          "source_marker": "R12",
+          "source_excerpt": "Small cervical carcinomas are treated by cone biopsy and large ones by hysterectomy with lymph node dissection",
+          "destination_heading": "5. Cervical screening, vaccination, and cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R28-01",
+          "source_marker": "R28",
+          "source_excerpt": "A visible cervical lesion needs a biopsy, and screening is Pap with or without HPV testing, then colposcopy with acetowhite and Lugol-negati",
+          "destination_heading": "5. Cervical screening, vaccination, and cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R28-02",
+          "source_marker": "R28",
+          "source_excerpt": "Gardasil-9 is routine at 11–12 with 2 doses before age 15 and 3 doses after",
+          "destination_heading": "5. Cervical screening, vaccination, and cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R28-03",
+          "source_marker": "R28",
+          "source_excerpt": "Stage IIIC1r cervical cancer is treated with definitive chemoradiation and not surgery",
+          "destination_heading": "5. Cervical screening, vaccination, and cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R28-04",
+          "source_marker": "R28",
+          "source_excerpt": "Any persistent vulvar lesion needs a biopsy, groin evaluation depends on depth of invasion and distance from the midline, and vulvar Paget d",
+          "destination_heading": "5. Cervical screening, vaccination, and cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R12-EMPH-03",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R12-EMPH-15",
+          "source_marker": "R12",
+          "source_excerpt": "R12-EMPH-15",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R28-EMPH-01",
+          "source_marker": "R28",
+          "source_excerpt": "R28-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R12-04",
+          "source_marker": "R12",
+          "source_excerpt": "Abnormal uterine bleeding has anovulatory and anatomic causes in almost every age group, and postmenopausal bleeding allows early detection ",
+          "destination_heading": "6. Uterine bleeding and gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R12-05",
+          "source_marker": "R12",
+          "source_excerpt": "Ovarian cancer has no valid early detection, and 80% are found at stage III or IV, so bilateral surface masses should prompt a search for a ",
+          "destination_heading": "6. Uterine bleeding and gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R27-01",
+          "source_marker": "R27",
+          "source_excerpt": "Ovarian cancer presents late with bloating, early satiety, and urinary or bowel change from peritoneal spread, has no screening in average-r",
+          "destination_heading": "6. Uterine bleeding and gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R27-02",
+          "source_marker": "R27",
+          "source_excerpt": "BRCA carriers start breast surveillance at 25 and have risk-reducing BSO at 35 to 40 for BRCA1 and 40 to 45 for BRCA2, and Lynch carriers ha",
+          "destination_heading": "6. Uterine bleeding and gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R27-03",
+          "source_marker": "R27",
+          "source_excerpt": "Postmenopausal bleeding is always evaluated, because about 9% have endometrial cancer, with ultrasound and or endometrial sampling",
+          "destination_heading": "6. Uterine bleeding and gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R27-04",
+          "source_marker": "R27",
+          "source_excerpt": "Endometrial cancer is treated with minimally invasive hysterectomy and sentinel lymph node mapping, and surveillance is every 3 to 6 months ",
+          "destination_heading": "6. Uterine bleeding and gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R31-02",
+          "source_marker": "R31",
+          "source_excerpt": "Saline-infused sonography separates a submucosal myoma from a polyp or other endometrial lesion, and postmenopausal bleeding is worked up fo",
+          "destination_heading": "6. Uterine bleeding and gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R31-03",
+          "source_marker": "R31",
+          "source_excerpt": "Fibroids are treated by symptoms, location, and fertility goals with contraception, GnRH agonist, NSAIDs, ablation, myomectomy, hysterectomy",
+          "destination_heading": "6. Uterine bleeding and gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R27-EMPH-11",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-11",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R5-01",
+          "source_marker": "R5",
+          "source_excerpt": "hCG is detectable in urine about 9 days after ovulation and underlies the early pregnancy test and morning sickness, and late or insufficien",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R5-02",
+          "source_marker": "R5",
+          "source_excerpt": "Progesterone suppresses premature uterine contraction, and Braxton Hicks contractions are false labor in phase 1",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R5-03",
+          "source_marker": "R5",
+          "source_excerpt": "The placental barrier is incomplete, so some viruses and medicines cross in the first trimester while large agents such as tuberculosis bact",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R5-04",
+          "source_marker": "R5",
+          "source_excerpt": "Lactation suppresses the cycle but is not a reliable contraceptive, and postpartum depression can reduce milk production",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-02",
+          "source_marker": "R11",
+          "source_excerpt": "A hysterosalpingogram shows tubal patency when contrast spills into the peritoneum",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-04",
+          "source_marker": "R11",
+          "source_excerpt": "A septate uterus causes repeated first trimester loss and can be resected, a bicornuate uterus risks preterm labor, and a vaginal septum can",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-05",
+          "source_marker": "R11",
+          "source_excerpt": "A single cervix on speculum examination points to bicornuate and two cervices to didelphys, and an IUD can sit in one horn while the other c",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-06",
+          "source_marker": "R11",
+          "source_excerpt": "Factor V Leiden, antiphospholipid antibodies, and protein C antibodies are other causes of first trimester loss",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-07",
+          "source_marker": "R11",
+          "source_excerpt": "Moles are followed with serial beta hCG and birth control until clear",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R28-05",
+          "source_marker": "R28",
+          "source_excerpt": "Persistent hCG after any pregnancy, especially with lung or vaginal metastases, means GTN, the vaginal lesions are not biopsied, and a molar",
+          "destination_heading": "7. Early pregnancy, anomalies, and trophoblastic disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-EMPH-03",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-EMPH-07",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-07",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-EMPH-08",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-08",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-EMPH-09",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-09",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-EMPH-10",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-10",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-EMPH-11",
+          "source_marker": "R11",
+          "source_excerpt": "R11-EMPH-11",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R21-01",
+          "source_marker": "R21",
+          "source_excerpt": "Measure blood pressure with a cuff bladder 40% of arm circumference, seated, with a repeat reading, because a small cuff overestimates by up",
+          "destination_heading": "8. Hypertension in pregnancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R21-02",
+          "source_marker": "R21",
+          "source_excerpt": "Chronic hypertension predates pregnancy or 20 weeks, gestational hypertension is new after 20 weeks without proteinuria, and preeclampsia ad",
+          "destination_heading": "8. Hypertension in pregnancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R21-03",
+          "source_marker": "R21",
+          "source_excerpt": "Severe features are BP 160/110 or more, platelets under 100,000, transaminases twice normal, creatinine over 1.1, pulmonary edema, and heada",
+          "destination_heading": "8. Hypertension in pregnancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R21-04",
+          "source_marker": "R21",
+          "source_excerpt": "Eclampsia is a seizure in preeclampsia and magnesium comes first, with calcium gluconate for toxicity that shows as lost reflexes or respira",
+          "destination_heading": "8. Hypertension in pregnancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R21-05",
+          "source_marker": "R21",
+          "source_excerpt": "Without severe features care is outpatient monitoring with delivery at 37 weeks",
+          "destination_heading": "8. Hypertension in pregnancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R5-05",
+          "source_marker": "R5",
+          "source_excerpt": "Labor is staged clinically by observable events, stage 1 as contraction and cervical dilation through effacement, stage 2 as delivery of the",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R5-06",
+          "source_marker": "R5",
+          "source_excerpt": "In a stressed mother with engorged breasts and poor let-down, low oxytocin is the likely cause, and prolactin inhibition mainly reduces milk",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R6-01",
+          "source_marker": "R6",
+          "source_excerpt": "Clinicians stage labor by observable events, with stage 1 as uterine contraction and cervical dilation and effacement, stage 2 as delivery o",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R6-02",
+          "source_marker": "R6",
+          "source_excerpt": "The four phases of parturition describe the hormones and do not map one to one onto the stages",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R6-03",
+          "source_marker": "R6",
+          "source_excerpt": "Braxton Hicks contractions are sporadic false labor in phase 1, triggered by exercise, a full or emptied bladder, sex, baby movement, and de",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R6-04",
+          "source_marker": "R6",
+          "source_excerpt": "After delivery, oxytocin keeps the uterus contracted to constrict spiral arterioles and stop bleeding",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R6-05",
+          "source_marker": "R6",
+          "source_excerpt": "A nursing mother usually has no menstrual cycle because prolactin and oxytocin inhibit GnRH, but the suppression fades after several months,",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R6-06",
+          "source_marker": "R6",
+          "source_excerpt": "Postpartum depression or sympathetic stimulation can lower prolactin or oxytocin release",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R6-07",
+          "source_marker": "R6",
+          "source_excerpt": "Low prolactin mainly reduces milk production, and low oxytocin mainly impairs let-down, so a stressed mother with engorged breasts and poor ",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-01",
+          "source_marker": "R14.1",
+          "source_excerpt": "Labor needs regular contractions and cervical change, and contractions alone are false labor while cervical change alone suggests an incompe",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-02",
+          "source_marker": "R14.1",
+          "source_excerpt": "Contractions every 5 minutes for an hour, bleeding, fluid leakage, and fetal movement guide when to come in",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-03",
+          "source_marker": "R14.1",
+          "source_excerpt": "Leopold maneuvers find the fetal position, a fetal heart rate of 110 to 150 with variability is reassuring, and the pelvic exam records dila",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-04",
+          "source_marker": "R14.1",
+          "source_excerpt": "Stage 1 runs to full dilation, stage 2 to delivery, and stage 3 to the placenta, signaled by a lengthening cord, a gush of blood, and a chan",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-05",
+          "source_marker": "R14.1",
+          "source_excerpt": "Group B strep carriers are treated in labor",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-06",
+          "source_marker": "R14.1",
+          "source_excerpt": "The APGAR score uses appearance, pulse, grimace, activity, and respiration",
+          "destination_heading": "9. Labor, postpartum, and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-EMPH-01",
+          "source_marker": "R14.1",
+          "source_excerpt": "R14.1-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-EMPH-02",
+          "source_marker": "R14.1",
+          "source_excerpt": "R14.1-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R14.1-EMPH-03",
+          "source_marker": "R14.1",
+          "source_excerpt": "R14.1-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R33-01",
+          "source_marker": "R33",
+          "source_excerpt": "Counseling starts before conception, weight gain goals follow prepregnancy BMI and only 1 in 3 mothers meet them, and extra calories begin i",
+          "destination_heading": "10. Nutrition counseling in pregnancy and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R33-02",
+          "source_marker": "R33",
+          "source_excerpt": "Folic acid is started before pregnancy, anemia is a hemoglobin under 11 g/dL, and the daily targets are iron 27 mg, vitamin D 600 IU, and ca",
+          "destination_heading": "10. Nutrition counseling in pregnancy and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R33-03",
+          "source_marker": "R33",
+          "source_excerpt": "Avoid high-mercury fish, alcohol, caffeine over 200 mg, raw or unpasteurized foods, deli meats, raw sprouts, and home canning",
+          "destination_heading": "10. Nutrition counseling in pregnancy and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R33-04",
+          "source_marker": "R33",
+          "source_excerpt": "Morning sickness is managed with small cold meals, hyperemesis steps up from diet changes to vitamin B6 with doxylamine and IV care with thi",
+          "destination_heading": "10. Nutrition counseling in pregnancy and lactation",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R33-EMPH-01",
+          "source_marker": "R33",
+          "source_excerpt": "R33-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R33-EMPH-02",
+          "source_marker": "R33",
+          "source_excerpt": "R33-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R7-01",
+          "source_marker": "R7",
+          "source_excerpt": "The APGAR score rates appearance, pulse, grimace, activity, and respiration at 1 and 5 minutes, with 7 to 10 normal, 4 to 6 moderately depre",
+          "destination_heading": "11. Newborn assessment",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R7-02",
+          "source_marker": "R7",
+          "source_excerpt": "A patent foramen ovale or ductus arteriosus is a failure to close, and the key places the first effect on the right heart, with PDA causing ",
+          "destination_heading": "11. Newborn assessment",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R7-03",
+          "source_marker": "R7",
+          "source_excerpt": "Premature infants with too little surfactant develop respiratory distress syndrome",
+          "destination_heading": "11. Newborn assessment",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R7-04",
+          "source_marker": "R7",
+          "source_excerpt": "Physiologic jaundice is unconjugated hyperbilirubinemia above 5 mg/dl that resolves in the first week and is treated with UV phototherapy, w",
+          "destination_heading": "11. Newborn assessment",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R7-05",
+          "source_marker": "R7",
+          "source_excerpt": "Pathological causes to recognize are autoimmune hemolysis, thalassemia major, megaloblastic anemia, and UGT1A1 mutations",
+          "destination_heading": "11. Newborn assessment",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-01",
+          "source_marker": "R26",
+          "source_excerpt": "The breast is a modified apocrine sweat gland, about 90% of breast cancers are spontaneous, and mammography with BI-RADS reporting remains t",
+          "destination_heading": "12. Breast disease and screening",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-02",
+          "source_marker": "R26",
+          "source_excerpt": "A clinical breast exam and image-guided core needle biopsy are essential",
+          "destination_heading": "12. Breast disease and screening",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-03",
+          "source_marker": "R26",
+          "source_excerpt": "Spontaneous unilateral bloody discharge is usually an intraductal papilloma, rapid growth of a fibroadenoma suggests phyllodes tumor, and la",
+          "destination_heading": "12. Breast disease and screening",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R31-01",
+          "source_marker": "R31",
+          "source_excerpt": "The ACR and SBI start mammography at 40 with no stop age and annual screening, dense breasts often get supplemental ultrasound or MRI, and t",
+          "destination_heading": "12. Breast disease and screening",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-EMPH-01",
+          "source_marker": "R26",
+          "source_excerpt": "R26-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-EMPH-02",
+          "source_marker": "R26",
+          "source_excerpt": "R26-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-EMPH-03",
+          "source_marker": "R26",
+          "source_excerpt": "R26-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-EMPH-04",
+          "source_marker": "R26",
+          "source_excerpt": "R26-EMPH-04",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-EMPH-05",
+          "source_marker": "R26",
+          "source_excerpt": "R26-EMPH-05",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R26-EMPH-06",
+          "source_marker": "R26",
+          "source_excerpt": "R26-EMPH-06",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-01",
+          "source_marker": "R22",
+          "source_excerpt": "BPH narrows the prostatic urethra to cause obstructive and irritative symptoms graded by the AUA score, and the first treatment for botherso",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-02",
+          "source_marker": "R22",
+          "source_excerpt": "PSA is prostate specific and not cancer specific, so it is read against age, and a biopsy confirms cancer and gives the Gleason score that s",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-03",
+          "source_marker": "R22",
+          "source_excerpt": "Epididymo-orchitis is the common cause of scrotal pain in adults, torsion is an emergency with absent Doppler flow, and Fournier gangrene ne",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-04",
+          "source_marker": "R22",
+          "source_excerpt": "Hydrocele, varicocele, hernia, and testicular tumor present as painless masses and ultrasound diagnoses them",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-01",
+          "source_marker": "R11",
+          "source_excerpt": "Retrograde urethrogram is done after trauma or with infection to find tear or stricture, and the urogenital diaphragm separates the anterior",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R11-03",
+          "source_marker": "R11",
+          "source_excerpt": "Intravaginal testicular torsion is the common type in peripubertal males with severe pain, nausea, and vomiting, and the testis survives onl",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R29-04",
+          "source_marker": "R29",
+          "source_excerpt": "PSA screening in men 55 to 69 has small benefit and substantial overdiagnosis, and TURP samples the transition zone whereas most cancers are",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R31-04",
+          "source_marker": "R31",
+          "source_excerpt": "Cervical cancer stage IIB to IVA gets chemoradiation, a palpable solid testicular mass is a tumor, and a male urethral tear above the urogen",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R32-02",
+          "source_marker": "R32",
+          "source_excerpt": "A 13-year-old with acute testicular pain, nausea, and vomiting needs an ultrasound and an urgent urologist call for torsion, a groin swellin",
+          "destination_heading": "13. Male urology and scrotal conditions",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-EMPH-01",
+          "source_marker": "R22",
+          "source_excerpt": "R22-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-EMPH-02",
+          "source_marker": "R22",
+          "source_excerpt": "R22-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-EMPH-03",
+          "source_marker": "R22",
+          "source_excerpt": "R22-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-EMPH-04",
+          "source_marker": "R22",
+          "source_excerpt": "R22-EMPH-04",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R22-EMPH-05",
+          "source_marker": "R22",
+          "source_excerpt": "R22-EMPH-05",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R15-01",
+          "source_marker": "R15",
+          "source_excerpt": "Painless hematuria is the presenting clue of urothelial carcinoma, which is multifocal and recurrent, so evaluation cannot rest on one visib",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R15-02",
+          "source_marker": "R15",
+          "source_excerpt": "Follow-up uses cystoscopic biopsy, which gives tissue and shows invasion, or urine cytology, which gives dispersed cells and cannot show dep",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R15-03",
+          "source_marker": "R15",
+          "source_excerpt": "The cytologist's main task is to flag high-grade urothelial carcinoma, FISH is the key ancillary test, and a cytology category of Other warn",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R15-04",
+          "source_marker": "R15",
+          "source_excerpt": "Treatment follows grade and depth, from follow-up and resection to BCG, interferon, or chemotherapy and cystectomy for deep muscle invasion",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R15-05",
+          "source_marker": "R15",
+          "source_excerpt": "Cystitis presents with frequency, lower abdominal pain, and dysuria, and women are more affected because the urethra is shorter",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R15-06",
+          "source_marker": "R15",
+          "source_excerpt": "Paraphimosis is a retracted foreskin that constricts and is a urological emergency, whereas phimosis can be physiologic in young children",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R15-07",
+          "source_marker": "R15",
+          "source_excerpt": "Candida balanitis in an elderly man led to new-onset diabetes",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-01",
+          "source_marker": "R23",
+          "source_excerpt": "A UTI is bacteria plus symptoms, mostly uropathogenic *E. coli* with *S. saprophyticus* in young women, and asymptomatic bacteriuria is trea",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-02",
+          "source_marker": "R23",
+          "source_excerpt": "Incontinence is urge (detrusor overactivity), stress (weak outlet), overflow (failure to empty, caused by anticholinergics, Sudafed, or obst",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-03",
+          "source_marker": "R23",
+          "source_excerpt": "Microscopic hematuria is risk stratified so cancer is not missed, and ischemic priapism over 4 hours is an emergency treated by aspiration, ",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-04",
+          "source_marker": "R23",
+          "source_excerpt": "A voiding trial passes when more comes out than goes in and the residual does not rise",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R29-05",
+          "source_marker": "R29",
+          "source_excerpt": "Gross hematuria needs cystoscopy with biopsy, urine cytology cannot assess invasion, and high-risk non-muscle-invasive bladder cancer gets r",
+          "destination_heading": "14. Bladder, urinary infection, incontinence, and hematuria",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-EMPH-01",
+          "source_marker": "R23",
+          "source_excerpt": "R23-EMPH-01",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-EMPH-02",
+          "source_marker": "R23",
+          "source_excerpt": "R23-EMPH-02",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-EMPH-03",
+          "source_marker": "R23",
+          "source_excerpt": "R23-EMPH-03",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-EMPH-04",
+          "source_marker": "R23",
+          "source_excerpt": "R23-EMPH-04",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R23-EMPH-05",
+          "source_marker": "R23",
+          "source_excerpt": "R23-EMPH-05",
+          "destination_heading": "1. Examination and communication",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R29-01",
+          "source_marker": "R29",
+          "source_excerpt": "Work up an effusion with history, pelvic exam, CT, and ultrasound after stains place the primary",
+          "destination_heading": "15. Imaging choices and case reasoning",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R29-03",
+          "source_marker": "R29",
+          "source_excerpt": "Recurrent pneumothorax with painful periods suggests catamenial pneumothorax from pleural endometriosis",
+          "destination_heading": "15. Imaging choices and case reasoning",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R30-01",
+          "source_marker": "R30",
+          "source_excerpt": "List about 10 causes of a symptom and rule them in or out, so flushing needs hyperthyroidism, pheochromocytoma (hypertension with spells), c",
+          "destination_heading": "3. Menopause in the clinic",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R32-01",
+          "source_marker": "R32",
+          "source_excerpt": "Each case starts with a working differential and ultrasound is usually the next test because it answers most pelvic and scrotal questions",
+          "destination_heading": "15. Imaging choices and case reasoning",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R32-03",
+          "source_marker": "R32",
+          "source_excerpt": "Postmenopausal bleeding is usually vaginal atrophy, pelvic pain in a young woman asks for the last menstrual period and contraception, and C",
+          "destination_heading": "15. Imaging choices and case reasoning",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R32-04",
+          "source_marker": "R32",
+          "source_excerpt": "A CAIS patient needs a plan that balances testis location, monitoring, and hormone therapy",
+          "destination_heading": "15. Imaging choices and case reasoning",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-R21-06",
+          "source_marker": "R21",
+          "source_excerpt": "No lecturer emphasis was recorded because no transcript was supplied",
+          "destination_heading": "2. Menstrual disorders, puberty, and amenorrhea",
+          "status": "provenance-only",
+          "provenance_path": "Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes.md"
+        }
+      ],
+      "unresolved": [],
+      "omitted": [],
+      "ambiguous": [],
+      "validated": true,
+      "source_visuals": [
+        "Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.png",
+        "Repro/Other/Media/Lecture Slides Photos/R14.2/SMR Female Breast and Pubic Hair Stages - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.png",
+        "Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R14.1/Labor Curve Phases and Stages - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R33/Neural Tube Defects Before and After Folic Acid Fortification - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R22/Gleason Grade Score Group - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.png"
+      ]
+    },
+    {
+      "bucket": "Pharmacology",
+      "input_path": "Repro/Study Material/Topics/Pharmacology.md",
+      "input_sha256": "80db02af0152e9dc27abc150375e4134102dbc3684736e70c7274dd64435da87",
+      "output_path": "Repro/Study Material/Topics/Completed/Pharmacology - Completed.md",
+      "output_sha256": "125b3c378dd1ced9ac60d0b45bfded27fb10db82829d70716ae5eab0bb3b1731",
+      "items": [
+        {
+          "id": "Pharmacology-R1-01",
+          "source_marker": "R1",
+          "source_excerpt": "Combined hormonal methods suppress gonadotropins and ovulation; progestin also thickens cervical mucus",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R1-02",
+          "source_marker": "R1",
+          "source_excerpt": "The lecture distinguishes progestin-only and nonhormonal copper methods, emergency levonorgestrel, and receptor antagonist mifepristone with",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-01",
+          "source_marker": "R20",
+          "source_excerpt": "Sex steroids act through ligand-activated nuclear receptors that recruit co-activators and open chromatin",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-03",
+          "source_marker": "R20",
+          "source_excerpt": "Estradiol has poor oral bioavailability, conjugated estrogens are oral postmenopausal therapy, esterified estrogens are intramuscular depots",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-04",
+          "source_marker": "R20",
+          "source_excerpt": "Combination pills block the mid-cycle estrogen positive feedback and fail about 9% in year one, whereas IUDs and implants fail under 1%, and",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-05",
+          "source_marker": "R20",
+          "source_excerpt": "Estrogen raises VTE risk, multiplied by factor V Leiden, and pills multiply MI risk with smoking, diabetes, and hypercholesterolemia",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-06",
+          "source_marker": "R20",
+          "source_excerpt": "Hydroxyprogesterone caproate lowers preterm birth risk and tocolytics are limited to 48 hours",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-07",
+          "source_marker": "R20",
+          "source_excerpt": "Androgens come as topical, ester depot, or oral 17-alkylated forms with liver toxicity, and danazol also treats hereditary angioedema",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R27-02",
+          "source_marker": "R27",
+          "source_excerpt": "Combined oral contraceptives lower ovarian cancer risk by about 50% after 5 or more years, and young patients with EIN can be managed with a",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R1-EMPH-04",
+          "source_marker": "R1",
+          "source_excerpt": "R1-EMPH-04",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R1-EMPH-05",
+          "source_marker": "R1",
+          "source_excerpt": "R1-EMPH-05",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-EMPH-01",
+          "source_marker": "R20",
+          "source_excerpt": "R20-EMPH-01",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-EMPH-02",
+          "source_marker": "R20",
+          "source_excerpt": "R20-EMPH-02",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-EMPH-03",
+          "source_marker": "R20",
+          "source_excerpt": "R20-EMPH-03",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R20-02",
+          "source_marker": "R20",
+          "source_excerpt": "SERMs such as tamoxifen and raloxifene antagonize breast and agonize liver and bone, clomiphene blocks estrogen negative feedback to induce ",
+          "destination_heading": "2. Antagonists, modulators, and synthesis inhibitors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-01",
+          "source_marker": "R25",
+          "source_excerpt": "The -lutamide androgen receptor antagonists need a GnRH analog because testosterone rises, cause gynecomastia, and treat prostate cancer inc",
+          "destination_heading": "2. Antagonists, modulators, and synthesis inhibitors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-02",
+          "source_marker": "R25",
+          "source_excerpt": "Finasteride and dutasteride block DHT formation for BPH and baldness but not prostate cancer",
+          "destination_heading": "2. Antagonists, modulators, and synthesis inhibitors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-03",
+          "source_marker": "R25",
+          "source_excerpt": "Tamoxifen antagonizes breast but agonizes bone and uterus (uterine cancer beyond 5 years), raloxifene lacks the uterine effect and treats os",
+          "destination_heading": "2. Antagonists, modulators, and synthesis inhibitors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-04",
+          "source_marker": "R25",
+          "source_excerpt": "Aromatase inhibitors are first line for postmenopausal ER-positive breast cancer with no VTE or endometrial risk but more osteoporosis, and ",
+          "destination_heading": "2. Antagonists, modulators, and synthesis inhibitors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-05",
+          "source_marker": "R25",
+          "source_excerpt": "Mifepristone then misoprostol ends pregnancy within 7 weeks",
+          "destination_heading": "2. Antagonists, modulators, and synthesis inhibitors",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-EMPH-01",
+          "source_marker": "R25",
+          "source_excerpt": "R25-EMPH-01",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-EMPH-02",
+          "source_marker": "R25",
+          "source_excerpt": "R25-EMPH-02",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-EMPH-03",
+          "source_marker": "R25",
+          "source_excerpt": "R25-EMPH-03",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-EMPH-04",
+          "source_marker": "R25",
+          "source_excerpt": "R25-EMPH-04",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-EMPH-05",
+          "source_marker": "R25",
+          "source_excerpt": "R25-EMPH-05",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R25-EMPH-06",
+          "source_marker": "R25",
+          "source_excerpt": "R25-EMPH-06",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R4-01",
+          "source_marker": "R4",
+          "source_excerpt": "Non-hormonal hot flash drugs block neurokinin B signaling, with Veozah acting at NK3 receptors and elinzanetant at NK1 and NK3 receptors",
+          "destination_heading": "3. Menopause therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R4-02",
+          "source_marker": "R4",
+          "source_excerpt": "Herbal products vary in dose and interact with aspirin, antiplatelets, warfarin, levothyroxine, tamoxifen, raloxifene, and statins",
+          "destination_heading": "3. Menopause therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R4-03",
+          "source_marker": "R4",
+          "source_excerpt": "Hormone therapy ranges from low-dose gels and vaginal creams to oral and transdermal estrogen with or without progestin, with the side effec",
+          "destination_heading": "3. Menopause therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R4-04",
+          "source_marker": "R4",
+          "source_excerpt": "Bisphosphonates and denosumab lower bone resorption through different mechanisms",
+          "destination_heading": "3. Menopause therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R30-01",
+          "source_marker": "R30",
+          "source_excerpt": "Hormone therapy is the only approved drug class for menopausal symptoms, is used only for symptoms the patient cannot tolerate after lifesty",
+          "destination_heading": "3. Menopause therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R30-02",
+          "source_marker": "R30",
+          "source_excerpt": "Contraindications are personal breast or endometrial cancer, severe liver disease, thromboembolic disease, and undiagnosed bleeding, and BRC",
+          "destination_heading": "3. Menopause therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R30-03",
+          "source_marker": "R30",
+          "source_excerpt": "Local estrogen suits isolated vaginal symptoms",
+          "destination_heading": "3. Menopause therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R30-04",
+          "source_marker": "R30",
+          "source_excerpt": "Paroxetine is the only FDA-approved nonhormonal drug for vasomotor symptoms, venlafaxine is recommended with tamoxifen, and clomiphene is th",
+          "destination_heading": "3. Menopause therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R30-EMPH-07",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-07",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R30-EMPH-08",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-08",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R30-EMPH-09",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-09",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R30-EMPH-10",
+          "source_marker": "R30",
+          "source_excerpt": "R30-EMPH-10",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R14.2-01",
+          "source_marker": "R14.2",
+          "source_excerpt": "Leuprolide is given as 1, 3, or 6 month injections that work the same",
+          "destination_heading": "4. GnRH agonists and puberty blockers",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R14.2-02",
+          "source_marker": "R14.2",
+          "source_excerpt": "Continuous exposure first stimulates, then downregulates pituitary GnRH receptors, so LH, FSH, and sex steroids fall and puberty is suppress",
+          "destination_heading": "4. GnRH agonists and puberty blockers",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R14.2-03",
+          "source_marker": "R14.2",
+          "source_excerpt": "Treatment starts only after central puberty has begun, and LH, FSH, and sex steroids are checked at baseline and on treatment, none alone an",
+          "destination_heading": "4. GnRH agonists and puberty blockers",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R14.2-04",
+          "source_marker": "R14.2",
+          "source_excerpt": "Sex steroids are needed for bone, so treatment is not indefinite and typically lasts about 2 years before stopping or adding testosterone or",
+          "destination_heading": "4. GnRH agonists and puberty blockers",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R14.2-EMPH-05",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-05",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R14.2-EMPH-06",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-06",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R14.2-EMPH-07",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-07",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R14.2-EMPH-09",
+          "source_marker": "R14.2",
+          "source_excerpt": "R14.2-EMPH-09",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R21-01",
+          "source_marker": "R21",
+          "source_excerpt": "Magnesium sulfate prevents eclamptic seizures by antagonizing NMDA receptors and calcium channels and is loaded at 4 to 6 g then 1 to 2 g pe",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R21-02",
+          "source_marker": "R21",
+          "source_excerpt": "Labetalol blocks alpha-1 and beta receptors and is avoided in asthma, hydralazine releases nitric oxide in arterioles and causes reflex tach",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R21-03",
+          "source_marker": "R21",
+          "source_excerpt": "Methyldopa is an oral option with sedation limits and hydrochlorothiazide is second or third line",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R21-04",
+          "source_marker": "R21",
+          "source_excerpt": "Oxytocin raises myometrial calcium to cause contraction",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R33-01",
+          "source_marker": "R33",
+          "source_excerpt": "Folic acid is started before pregnancy at 600 mcg a day to prevent neural tube defects, and a prenatal vitamin should carry about 27 mg of i",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R33-02",
+          "source_marker": "R33",
+          "source_excerpt": "Hyperemesis is treated with a folate-only supplement during meal changes, then pyridoxine (vitamin B6) with doxylamine, with antihistamines ",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R33-03",
+          "source_marker": "R33",
+          "source_excerpt": "Thiamine goes in before dextrose-containing IV fluid to prevent Wernicke encephalopathy and refeeding syndrome",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R7-01",
+          "source_marker": "R7",
+          "source_excerpt": "Prostaglandin synthesis inhibitors such as indomethacin and ibuprofen promote ductus arteriosus closure in about 70% of premature infants, b",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R7-02",
+          "source_marker": "R7",
+          "source_excerpt": "Neonatal hearts are very sensitive to parasympathetic agonists with negative inotropic or chronotropic effects",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R7-03",
+          "source_marker": "R7",
+          "source_excerpt": "Phototherapy with UV light converts unconjugated bilirubin to water-soluble photoisomers excreted without conjugation",
+          "destination_heading": "5. Pregnancy and neonatal drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R0-EMPH-05",
+          "source_marker": "R0",
+          "source_excerpt": "R0-EMPH-05",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R24-01",
+          "source_marker": "R24",
+          "source_excerpt": "Thiazides lower urinary calcium and allopurinol blocks xanthine oxidase to prevent stones",
+          "destination_heading": "6. Genitourinary drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R24-02",
+          "source_marker": "R24",
+          "source_excerpt": "Uncomplicated lower UTI is treated with nitrofurantoin, trimethoprim-sulfamethoxazole (avoid in G6PD deficiency and pregnancy), or fosfomyci",
+          "destination_heading": "6. Genitourinary drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R24-03",
+          "source_marker": "R24",
+          "source_excerpt": "Urge incontinence responds to M3-blocking antimuscarinics, the beta-3 agonist mirabegron, and botulinum toxin A, no drug is approved for str",
+          "destination_heading": "6. Genitourinary drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R24-04",
+          "source_marker": "R24",
+          "source_excerpt": "Tamsulosin relaxes the prostate through alpha-1A and 1D blockade within days, and finasteride and dutasteride lower DHT over weeks",
+          "destination_heading": "6. Genitourinary drugs",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R24-EMPH-01",
+          "source_marker": "R24",
+          "source_excerpt": "R24-EMPH-01",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R24-EMPH-02",
+          "source_marker": "R24",
+          "source_excerpt": "R24-EMPH-02",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R24-EMPH-03",
+          "source_marker": "R24",
+          "source_excerpt": "R24-EMPH-03",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R27-01",
+          "source_marker": "R27",
+          "source_excerpt": "Malignant ovarian germ cell tumors are very chemosensitive and are treated with BEP (bleomycin, etoposide, cisplatin), whereas advanced epit",
+          "destination_heading": "7. Chemotherapy in gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R27-03",
+          "source_marker": "R27",
+          "source_excerpt": "The lecturer says the chemotherapy details are not needed beyond the general role of chemotherapy",
+          "destination_heading": "7. Chemotherapy in gynecologic cancer",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R27-EMPH-07",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-07",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R27-EMPH-09",
+          "source_marker": "R27",
+          "source_excerpt": "R27-EMPH-09",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-R1-03",
+          "source_marker": "R1",
+          "source_excerpt": "All schedules, efficacy figures, and clinical uses are source-specific course teaching rather than current prescribing instructions",
+          "destination_heading": "1. Sex steroids and contraceptives",
+          "status": "provenance-only",
+          "provenance_path": "Repro/Lecture/R1 Female Physiology - Detailed Notes.md"
+        }
+      ],
+      "unresolved": [],
+      "omitted": [],
+      "ambiguous": [],
+      "validated": true,
+      "source_visuals": [
+        "Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R25/Aromatase Inhibitors Mechanism - Diagram.png",
+        "Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.png"
+      ]
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": false,
+  "validation_timestamp_utc": "2026-11-17T16:55:05Z"
+}

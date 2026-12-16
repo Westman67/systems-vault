@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E36",
+  "generated_at": "2026-12-11T17:24:11-05:00",
+  "verified": true,
+  "items": [
+    {
+      "emphasis_id": "E36-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "TPO oxidation, organification and coupling",
+      "source_wording": "STEP EXAM key concept: TPO is needed for oxidation, organification and coupling.",
+      "exact_scope": "This supplied E36 review slide",
+      "qualifiers": [
+        "Review emphasis only"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E36 Quiz 2 Source Handout.pdf",
+      "source_location": "Handout p. 15, panel 2; split PDF p. 29",
+      "local_visible_destination": "Endo/Lecture/E36 Quiz 2 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E36-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Liver versus skeletal muscle glucose-6-phosphatase and blood glucose in fasting",
+      "source_wording": "Classic USMLE/STEP concept: Liver = glycogenolysis + G6Pase → raises blood glucose.",
+      "exact_scope": "This supplied E36 review slide",
+      "qualifiers": [
+        "Review emphasis only"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E36 Quiz 2 Source Handout.pdf",
+      "source_location": "Handout p. 16, panel 2; split PDF p. 31",
+      "local_visible_destination": "Endo/Lecture/E36 Quiz 2 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E36-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Diabetes acute management, DKA fluids first, and vascular complications",
+      "source_wording": "Know your acute management in the emergency room vs office setting.",
+      "exact_scope": "This supplied E36 review slide",
+      "qualifiers": [
+        "Review emphasis only"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E36 Quiz 2 Source Handout.pdf",
+      "source_location": "Handout p. 18, panel 2; split PDF p. 35",
+      "local_visible_destination": "Endo/Lecture/E36 Quiz 2 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E36-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Addison disease, Cushing syndrome, 21- versus 11-hydroxylase deficiency, and MEN recognition",
+      "source_wording": "Know your Addison’s disease and Cushing syndrome.",
+      "exact_scope": "This supplied E36 review slide",
+      "qualifiers": [
+        "Review emphasis only"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E36 Quiz 2 Source Handout.pdf",
+      "source_location": "Handout p. 19, panel 1; split PDF p. 36",
+      "local_visible_destination": "Endo/Lecture/E36 Quiz 2 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E36-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Diabetes, obesity and osteoporosis drugs, and corticosteroid actions, adverse effects, adrenal suppression and stress dosing",
+      "source_wording": "Know your Diabetes, Obesity meds, Osteoporosis meds.",
+      "exact_scope": "This supplied E36 review slide",
+      "qualifiers": [
+        "Review emphasis only"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E36 Quiz 2 Source Handout.pdf",
+      "source_location": "Handout p. 19, panel 1; split PDF p. 36",
+      "local_visible_destination": "Endo/Lecture/E36 Quiz 2 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": []
+}

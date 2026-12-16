@@ -1,0 +1,161 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, transcript, and answered and unanswered practice questions reconciled into the canonical note and routed study layers. The practice file is cumulative, so its non-breast questions are kept as cross-lecture review only. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R18",
+  "title": "Pathology of Breast Diseases",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases RLS.pdf",
+      "size": 9238490,
+      "mtime_ns": 1794235617566693804,
+      "sha256": "2072be44adbc637b619633252159fadac259f7c9ac8d88d420a0fe6a987786a8",
+      "page_count": 76
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases.pdf",
+      "size": 31933087,
+      "mtime_ns": 1794426079610783341,
+      "sha256": "03f6a4cf472ff1704780d851d944628ff545a3cb074232699f544e67ae20f4e0",
+      "page_count": 78
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "size": 93023,
+      "mtime_ns": 1794253589496818000,
+      "sha256": "cd0b41524d934ced308d4b62c71b25ce5d9f230b3914253b152406d124fe96f9",
+      "page_count": 14
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases PQs with answers.pdf",
+      "size": 62986,
+      "mtime_ns": 1794235619006947579,
+      "sha256": "0a42b32f8b24bfa1fc390d003e9b70abe1ecf7bcc5405e46bbe98dc698aea071",
+      "page_count": 11
+    },
+    {
+      "kind": "practice_questions_unanswered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases PQs without answers.pdf",
+      "size": 60243,
+      "mtime_ns": 1794235617813295812,
+      "sha256": "0c97823f38cc47bde5adb3bf95e26a75f3f49f86dd74f0c0671f9e29168d653a",
+      "page_count": 10
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics.md",
+      "Repro/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Skin and Breast Development.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R18 - Pathology of Breast Diseases/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T15:39:24.661701-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R18",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R18/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "2072be44adbc637b619633252159fadac259f7c9ac8d88d420a0fe6a987786a8"
+    },
+    "image_count": 221,
+    "reviewed_count": 221,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Atypical Ductal Hyperplasia High Power Histology - Histology.png",
+      "Benign Epithelial Lesions Three Panels Histology - Histology.png",
+      "Breast Calcifications Histology - Histology.png",
+      "Breast Cancer Rate by Age and Receptor Subtype - Diagram.png",
+      "Breast Carcinoma Bone Metastasis Histology - Histology.png",
+      "Breast Changes Over Time Histology and Mammography - Diagram.png",
+      "Breast Complaints Pie Charts - Diagram.png",
+      "Breast Embryology Clinical Photos - Clinical Photo.png",
+      "Breast Lobule Schematic and Histology - Diagram.png",
+      "Breast Lymphatic Drainage - Diagram.png",
+      "Breast Myoepithelial and Epithelial Cells Histology - Histology.png",
+      "Breast Normal Benign Malignant Lesions - Diagram.png",
+      "Breast Quadrants and Tail of Spence - Diagram.png",
+      "Breast Sagittal Anatomy Labeled - Diagram.png",
+      "Cyst with Apocrine Metaplasia Histology - Histology.png",
+      "Duct Ectasia Histology - Histology.png",
+      "Ductal Carcinoma Panels Histology and Mammography - Histology.png",
+      "Ductal Carcinoma in Situ Gross - Gross.png",
+      "Ductal Carcinoma in Situ Mammogram Calcifications - Radiograph.png",
+      "Fat Necrosis Histology - Histology.png",
+      "Fat Necrosis Mammogram - Radiograph.png",
+      "Fibroadenoma Gross Cut Surface - Gross.png",
+      "Fibroadenoma Histology Whorled Stroma - Histology.png",
+      "Fibrocystic Changes Gross - Gross.png",
+      "Gynecomastia Histology - Histology.png",
+      "HER2 FISH Amplification - Immunofluorescence.png",
+      "HER2 Immunostain Strong Membrane Staining - Histology.png",
+      "Hormone Receptor Immunostain Nuclear Staining - Histology.png",
+      "Inflammatory Carcinoma Clinical Photo - Clinical Photo.png",
+      "Invasive Carcinoma Gross - Gross.png",
+      "Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.png",
+      "Invasive Ductal Carcinoma Histology - Histology.png",
+      "Invasive Lobular Carcinoma Single File Histology - Histology.png",
+      "Lobular Carcinoma in Situ High Power Histology - Histology.png",
+      "Lobular and Ductal Carcinoma in Situ Panels - Histology.png",
+      "Major Pathways of Breast Cancer Development - Diagram.png",
+      "Medullary Carcinoma Histology - Histology.png",
+      "Mucinous Carcinoma Histology - Histology.png",
+      "Paget Disease HER2 Immunostain - Histology.png",
+      "Paget Disease of the Nipple Clinical Photo - Clinical Photo.png",
+      "Papilloma Histology - Histology.png",
+      "Phyllodes Tumor Gross - Gross.png",
+      "Phyllodes Tumor Histology - Histology.png",
+      "Radial Scar Histology - Histology.png",
+      "Relative Risk and Absolute Risk by Lesion Table - Diagram.png",
+      "Sclerosing Adenosis Histology - Histology.png",
+      "Subareolar Abscess Mammary Duct Fistula - Diagram.png",
+      "Tubular Carcinoma Histology - Histology.png",
+      "Usual Duct Hyperplasia Histology - Histology.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R18",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R18",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R18"
+  }
+}

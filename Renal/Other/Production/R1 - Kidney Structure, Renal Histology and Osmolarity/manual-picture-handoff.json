@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "lecture_id": "R1",
+  "system": "Renal",
+  "status": "supplied",
+  "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1",
+  "count": 16,
+  "quiz_review_status": "reviewed",
+  "quiz_generated": true,
+  "source_slide_coverage": "partial, microanatomy pilot",
+  "files": [
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.17.18 PM.png",
+      "size": 623290,
+      "mtime_ns": 1790698644192901731,
+      "sha256": "bb5305e9ee8304dbd27275cd47cbbd7688b78bd9d9c4e9882bb4a9a5890e23eb",
+      "width_px": 826,
+      "height_px": 762
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.17.25 PM.png",
+      "size": 441851,
+      "mtime_ns": 1790698650609454472,
+      "sha256": "83abe5fcc86b6d2153b26604eb1ba24146ec95d988c74145953d78971255bbff",
+      "width_px": 916,
+      "height_px": 632
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.17.30 PM.png",
+      "size": 2919962,
+      "mtime_ns": 1790698653363531766,
+      "sha256": "9eacc6990359e51820fdd4be8afcbfd61426e4965b7291fe45d61946bfb2ce04",
+      "width_px": 1814,
+      "height_px": 922
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.18.05 PM.png",
+      "size": 2917347,
+      "mtime_ns": 1790698691260443037,
+      "sha256": "70be6f48a58cdc5cfa49f7753653a2a289be6b713d298e0e55000a5642a74517",
+      "width_px": 1298,
+      "height_px": 1352
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.18.29 PM.png",
+      "size": 2787558,
+      "mtime_ns": 1790698715040620238,
+      "sha256": "2c726522c904af2530782fe83778aab9df783211c59521276ffb924e52426814",
+      "width_px": 1272,
+      "height_px": 1370
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.18.59 PM.png",
+      "size": 3548476,
+      "mtime_ns": 1790698784742013980,
+      "sha256": "7dcb22959e522e0c1ceeb6fbb189328845b5616ef2267d44cda7f8823b1b0e8c",
+      "width_px": 2074,
+      "height_px": 1362
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.20.34 PM.png",
+      "size": 2848468,
+      "mtime_ns": 1790698839659073524,
+      "sha256": "37174f3d550ed7d6740108bb64e77128fe50b7fd0ab07b767a79708c365ecdf5",
+      "width_px": 1828,
+      "height_px": 1190
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.20.40 PM.png",
+      "size": 1698554,
+      "mtime_ns": 1790698846530642737,
+      "sha256": "bca4f5eefadc36bd8f0f492c13023a294f32f1e4d32d3e6cb4a81ecd300d1a94",
+      "width_px": 1454,
+      "height_px": 1082
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.20.52 PM.png",
+      "size": 3504965,
+      "mtime_ns": 1790698858307854615,
+      "sha256": "f45095ab2e5ccfdfdc290f2648c59a43cbd91fdf37c413b2c82c1539eb3f97e6",
+      "width_px": 1826,
+      "height_px": 1188
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.21.00 PM.png",
+      "size": 2773351,
+      "mtime_ns": 1790698865633402926,
+      "sha256": "985f52f90e4f5d214dc2d79fca53bb92fcb6b40d4a284eb8835692fefe460e34",
+      "width_px": 1792,
+      "height_px": 950
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.21.53 PM.png",
+      "size": 385187,
+      "mtime_ns": 1790698918943809816,
+      "sha256": "db9d00d7fb3018e898d3eeac4b80ba0f4488dc787c2f227710094bdbef652dda",
+      "width_px": 856,
+      "height_px": 448
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.22.01 PM.png",
+      "size": 977887,
+      "mtime_ns": 1790698927246337693,
+      "sha256": "d5544e66440f30028322a70416e385856edf2103263ff89c1569c975fd83d069",
+      "width_px": 622,
+      "height_px": 622
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.22.15 PM.png",
+      "size": 493077,
+      "mtime_ns": 1790698940056527635,
+      "sha256": "b88445214ab8a3b0c39c60fd6ab4b353ba5b1fbd64f33936672f4970a3b137e6",
+      "width_px": 700,
+      "height_px": 982
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.22.19 PM.png",
+      "size": 425441,
+      "mtime_ns": 1790698945559899014,
+      "sha256": "8d9681c685bc0f9dfa683088c3918da4c7b166aff1230b8c1d56388afd9721ee",
+      "width_px": 1334,
+      "height_px": 710
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.22.28 PM.png",
+      "size": 1613616,
+      "mtime_ns": 1790698951632734525,
+      "sha256": "411049005636316491c13b22bb541d68ba4a91e3dda6c516ec6acc243d6a163d",
+      "width_px": 2110,
+      "height_px": 1164
+    },
+    {
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1/Screenshot 2026-09-29 at 12.57.25 PM.png",
+      "size": 2993625,
+      "mtime_ns": 1790701049135965738,
+      "sha256": "7235204b102d7762445cb6772729d54014f5510ab1fdd3cead91854c15164d00",
+      "width_px": 1704,
+      "height_px": 1132
+    }
+  ],
+  "integrity_checked_at": "2026-09-29T13:50:29-04:00",
+  "quiz_app_path": "/Users/chriselwell/Desktop/Picture Quiz/Renal Quiz App",
+  "quiz_question_count": 12,
+  "quiz_scored_source_count": 7,
+  "quiz_validation_report": "/Users/chriselwell/Desktop/Picture Quiz/Renal Quiz App/reports/validation-report.json"
+}

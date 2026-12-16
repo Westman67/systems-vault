@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R32",
+  "generated_at": "2026-11-13T15:52:50.446595-05:00",
+  "items": [
+    {
+      "emphasis_id": "R32-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Step 1 will ask direct versus indirect and femoral versus inguinal hernia questions",
+      "source_wording": "step one, will like questions related, to direct versus indirect, femoral versus inguinal",
+      "exact_scope": "Applies to distinguishing direct from indirect inguinal hernias and femoral from inguinal hernias",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R32 GU Radiology Cases Tran.pdf",
+      "source_location": "Transcript pp. 4–5; RLS p. 8",
+      "local_visible_destination": "R32 detailed note, Case 3 Inguinal hernias",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R32-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Meigs syndrome, an ovarian fibroma with ascites and pleural effusion, is loved on Step 1 though it is actually quite rare",
+      "source_wording": "they love this on step one",
+      "exact_scope": "Applies to Meigs syndrome as a Step 1 favorite and does not make metastatic ovarian cancer with effusion and ascites into Meigs syndrome",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R32 GU Radiology Cases Tran.pdf",
+      "source_location": "Transcript p. 8; RLS p. 15",
+      "local_visible_destination": "R32 detailed note, Case 6 Meigs syndrome",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

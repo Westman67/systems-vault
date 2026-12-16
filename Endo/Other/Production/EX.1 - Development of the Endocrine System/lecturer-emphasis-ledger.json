@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "lecture_id": "EX.1",
+  "generated_at": "2026-11-21T20:23:35-05:00",
+  "items": [
+    {
+      "emphasis_id": "EX.1-EMPH-01",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The neural crest versus endoderm origin of thyroid C cells and the lineage-tracing article are for information only",
+      "source_wording": "Just FYI. I am not planning to test you on this",
+      "exact_scope": "Covers only the debate over neural crest versus endodermal origin of thyroid parafollicular cells and the 2016 lineage-tracing article. It does not cover the brick's statement that C cells derive from the fourth pharyngeal pouch.",
+      "qualifiers": [
+        "Author is the module co-director who annotated the brick"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.1 Development of the Endocrine System.pdf",
+      "source_location": "EX.1 Brick, thyroid development section",
+      "local_visible_destination": "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

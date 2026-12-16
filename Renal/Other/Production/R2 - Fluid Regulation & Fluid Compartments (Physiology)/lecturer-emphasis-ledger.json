@@ -1,0 +1,139 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R2",
+  "generated_at": "2026-10-16T10:47:15-04:00",
+  "items": [
+    {
+      "emphasis_id": "R2-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Remember the key Na⁺, Cl⁻, and K⁺ ECF/ICF concentrations.",
+      "source_wording": "Key concentrations to remember",
+      "exact_scope": "The RLS p. 20 comparison, with lecturer-supplied normal ECF ranges.",
+      "qualifiers": [
+        "Na⁺ 140/15, Cl⁻ 100/10, K⁺ 4/140 mEq/L in ECF/ICF."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) RLS.pdf",
+      "source_location": "RLS p. 20; transcript Part 4 p. 1",
+      "local_visible_destination": "Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R2-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Remember the approximately 290 mOsm/kg osmotic equilibrium of the main fluid compartments.",
+      "source_wording": "You need to remember this number",
+      "exact_scope": "Approximate reference value, with source range about 275–295/300 mOsm/kg; RLS p. 21 labels 290 mOsm/L elsewhere.",
+      "qualifiers": [
+        "Do not confuse osmolality and osmolarity units."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Transcript Part 4 p. 1; RLS p. 21",
+      "local_visible_destination": "Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R2-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Predict ICF/ECF shifts after hypertonic, isotonic, and hypotonic solutions and do not confuse hypotonic loss with the hyperosmotic state it produces.",
+      "source_wording": "IMPORTANT; it is very important that you understand this",
+      "exact_scope": "Infusion shifts on RLS p. 26 and contraction distinction in the two cases.",
+      "qualifiers": [
+        "Lost-fluid tonicity and resulting body-fluid tonicity are distinct."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) RLS.pdf",
+      "source_location": "RLS p. 26; transcript Part 6 pp. 3–7",
+      "local_visible_destination": "Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R2-EMPH-04",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Understand the dilution principle but do not memorize its specific indicator substances.",
+      "source_wording": "you do not need to remember the specific dyes/factors",
+      "exact_scope": "The method is still taught; the quiz answer separately excludes its dilution-principle question from the exam.",
+      "qualifiers": [
+        "Tritiated water appears in quiz Q8 but is not an exam-memorization requirement."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) RLS.pdf",
+      "source_location": "RLS p. 14; Lecture Slides p. 10; quiz answer 8",
+      "local_visible_destination": "Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R2-EMPH-05",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Other shock categories beyond hypovolemic shock are context only for this lecture.",
+      "source_wording": "beyond the scope of this lecture ... do not need to know these other types of shock at this time",
+      "exact_scope": "Applies to the listed shock types on RLS p. 15, not hypovolemic shock.",
+      "qualifiers": [
+        "The types may be taught later."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3 p. 4; RLS p. 15",
+      "local_visible_destination": "Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R2-EMPH-06",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Understand the solute-addition and infusion examples but do not memorize the numerical calculations.",
+      "source_wording": "you do NOT need to memorize these calculations for the exam",
+      "exact_scope": "The 500 mOsm NaCl and 2 L infusion calculations in the supplemental Lecture Notes, not the fluid-shift directions.",
+      "qualifiers": [
+        "The handout still teaches how water shifts and compartment volumes change."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) Lecture Notes.pdf",
+      "source_location": "Lecture Notes p. 13",
+      "local_visible_destination": "Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R28",
+  "generated_at": "2026-10-16T14:36:46-04:00",
+  "items": [
+    {
+      "emphasis_id": "R28-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know and distinguish the malignant renal histologies and benign mimics.",
+      "source_wording": "everyone has to know the histologies",
+      "exact_scope": "Histology and tumor discrimination, not an exact five-type enumeration.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R28-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Renal mass with prior eye loss from retinal angioma cues VHL.",
+      "source_wording": "would anybody with that making your mind think of any kind of disease syndrome?",
+      "exact_scope": "Closing recall question, not universal cause of eye loss.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) Tran.pdf",
+      "source_location": "Transcript pp. 13–14",
+      "local_visible_destination": "Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R28-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Localized 5-cm renal mass is T1b in the taught size grouping; management is individualized.",
+      "source_wording": "I think that they’re gonna be on the exam",
+      "exact_scope": "Closing case and staging question.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) Tran.pdf",
+      "source_location": "Transcript p. 14",
+      "local_visible_destination": "Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R28-EMPH-04",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Testing on the specific displayed IVC-thrombus image/level is excluded.",
+      "source_wording": "we don’t want to test you on this",
+      "exact_scope": "Specific displayed thrombus image and its level only; basic venous extension and staging remain taught.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) Tran.pdf",
+      "source_location": "Transcript pp. 9–10",
+      "local_visible_destination": "Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R1",
+  "title": "Kidney Structure, Renal Histology and Osmolarity",
+  "sources": [
+    {
+      "code": "S1",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Kidney Structure Quiz.pdf",
+      "size": 401205,
+      "mtime_ns": 1790698168662238947,
+      "sha256": "49ab6b2b379bffec064205cd00dedb27ae9d9dbcd002a7f61a72fe0b18bf3d09",
+      "page_count": 4,
+      "kind": "practice-material"
+    },
+    {
+      "code": "S2",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Kidney Structure Tran.pdf",
+      "size": 27181,
+      "mtime_ns": 1790698194229791194,
+      "sha256": "005bf8c3fc57a43b7479263baab42cf20e3071b1d07809cc2892bb4506575b45",
+      "page_count": 3,
+      "kind": "transcript"
+    },
+    {
+      "code": "S3",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Osmolarity and Osmolarity Biochemistry Tran.pdf",
+      "size": 29754,
+      "mtime_ns": 1790698335266096152,
+      "sha256": "a0beb67a429e3d95b06b237234f63fddd04e1299534d387c17e76669c20a16c1",
+      "page_count": 4,
+      "kind": "transcript"
+    },
+    {
+      "code": "S4",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Renal Histology Tran.pdf",
+      "size": 38352,
+      "mtime_ns": 1790698275763360883,
+      "sha256": "25b87e3e96d267e52239909519ad6c3244282f8f64860f460236df00ab04eff8",
+      "page_count": 5,
+      "kind": "transcript"
+    },
+    {
+      "code": "S5",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure Lecture Slides.pdf",
+      "size": 6028581,
+      "mtime_ns": 1790700694048402269,
+      "sha256": "409b118492bca8e1a60299f815eaa72b40b27c01bd45a7dc8c6c2c1bc7969db9",
+      "page_count": 7,
+      "kind": "annotated-slides"
+    },
+    {
+      "code": "S6",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure.pdf",
+      "size": 1518887,
+      "mtime_ns": 1790698168508595123,
+      "sha256": "8513256d8e58a00687b8090829e4e03f114f564dabff91e30e3edef203b92091",
+      "page_count": 9,
+      "kind": "rls"
+    },
+    {
+      "code": "S7",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology Lecture Slides.pdf",
+      "size": 24941250,
+      "mtime_ns": 1790702031053084011,
+      "sha256": "72aa1b397db0edf64b6f3838179b511e0baef4d9ca4b98845ae98f5536d5a4fe",
+      "page_count": 10,
+      "kind": "annotated-slides"
+    },
+    {
+      "code": "S8",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology.pdf",
+      "size": 1968652,
+      "mtime_ns": 1790698170175053315,
+      "sha256": "3636356c86bc8b86e4ac579e0fde04f36fa0f62ae91afc2b050913860843e522",
+      "page_count": 14,
+      "kind": "rls"
+    },
+    {
+      "code": "S9",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.3 Review - Osmolarity and Osmolarity Biochemistry.pdf",
+      "size": 1348155,
+      "mtime_ns": 1790698170649061327,
+      "sha256": "9f40e036b0ecd639e8da0045767a7533ce12473d054dada2ae83dd97dcc1fd0c",
+      "page_count": 15,
+      "kind": "rls"
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Glomerular Filtration Selectivity.md",
+      "Renal/Study Material/Concepts/Renal Histology Recognition.md",
+      "Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R1 - Kidney Structure, Renal Histology and Osmolarity/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-09-29T18:07:59-04:00",
+    "structural_checker": "PASS",
+    "rendered_note_review": "Representative opening, study navigation, existing practice table, emphasis, and related sections visually inspected in Obsidian reading mode. All copied image destinations separately opened. Corrected milliequivalent equation visually verified in Obsidian after continuation.",
+    "source_pdf_count": 9,
+    "source_pdf_pages": 71,
+    "original_slide_pages": 38,
+    "organisms_named": {
+      "Bacterium": 0,
+      "Virus": 0,
+      "Fungus": 0,
+      "Parasite": 0
+    },
+    "live_link_check": {
+      "markdown_files": 12,
+      "links_and_embeds": 87,
+      "unresolved": 0
+    },
+    "external_pdf_hashes_and_page_counts": "PASS",
+    "manual_capture_integrity": "PASS, 16 unchanged files",
+    "table_and_formula_syntax": "PASS after correcting one table alias escape and a Python string escape in the formula",
+    "arithmetic": "PASS",
+    "limitations": [
+      "Manual captures supplied only. Source coverage, visual suitability for testing, and quiz readiness are not certified.",
+      "Three local-library visual coverage gaps remain documented. No web search or automatic RLS extraction used to fill them.",
+      "No external medical fact check performed. Lecturer-specific simplifications and numbers retained with caveats."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R1 - Kidney Structure, Renal Histology and Osmolarity",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R1 - Kidney Structure, Renal Histology and Osmolarity/_pictures-by-lecture.json",
+    "candidates_inspected": 52,
+    "selected": 8,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No selected local image reproduces the lecture size-and-charge filterability curves with complete axes.",
+      "The screened set did not supply a sufficiently complete high-resolution normal cortical PCT-versus-DCT and medullary segment comparison. Use original histology slides.",
+      "No selected library figure covers the full osmolality, osmolarity, dissociation and mEq worked examples. Use the note tables and original biochemistry slides."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/manual/R1"
+  },
+  "visual_assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Anatomy & Histology/Kidney Anatomy - Diagram.png",
+      "vault_path": "Renal/Other/Media/R1 - Kidney Anatomy - Diagram.png",
+      "sha256": "6fde436f5e3ca1f3ca72a37ce26be9d429686868dc69c6364d61a2f7787925ab",
+      "caption": "Kidney regions and collecting route. Existing master-library image, used only to anchor the anatomy taught in S6 pp. 2–3.",
+      "source_visual_review": "passed",
+      "destination_visual_review": "passed"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Renal Physiology/Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png",
+      "vault_path": "Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png",
+      "sha256": "1cdc77c4a03224f46a53d01f76769417eaf2ec6fca80d7928e1f17e67bcccac5",
+      "caption": "Cortical versus juxtamedullary nephron positions and loop lengths. Existing UWorld-labeled library illustration, aligned to S1 p. 4. Both glomeruli remain in cortex.",
+      "source_visual_review": "passed",
+      "destination_visual_review": "passed"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Renal Physiology/Glomerular Filtration - Diagram.jpg",
+      "vault_path": "Renal/Other/Media/R1 - Glomerular Filtration - Diagram.jpg",
+      "sha256": "3a9ea131e81f3fdb473d3308e34b2771672d9ff00dc5c25ab70d658d0a6c697a",
+      "caption": "Blood-to-urinary-space orientation through endothelium, basement membrane, and podocyte layer. Existing UWorld-labeled library image, aligned to S6 p. 7.",
+      "source_visual_review": "passed",
+      "destination_visual_review": "passed"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Renal Physiology/Juxtaglomerular Apparatus - Diagram (2).jpg",
+      "vault_path": "Renal/Other/Media/R1 - Juxtaglomerular Apparatus - Diagram (2).jpg",
+      "sha256": "b3056a805d8ec69f4b3774c4df973b78af23c1dbfef16f24d66a8ccea588fb14",
+      "caption": "Vascular-pole relationships of macula densa, juxtaglomerular cells, and extraglomerular mesangium. Existing UWorld-labeled library image, aligned to S8 pp. 1 and 6–8.",
+      "source_visual_review": "passed",
+      "destination_visual_review": "passed"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Fluids & Electrolytes/Tonicity.jpg",
+      "vault_path": "Renal/Other/Media/R1 - Tonicity.jpg",
+      "sha256": "428f2bf4b67526eb10452473dc8f442c251d53751868c826578167407d8833d4",
+      "caption": "Isotonic, hypertonic, and hypotonic effects on cell volume. Existing master-library image, aligned to S9 pp. 12–13. The comparison assumes the relevant solutes remain effective across the illustrated membrane.",
+      "source_visual_review": "passed",
+      "destination_visual_review": "passed"
+    }
+  ],
+  "scope_notes": [
+    "New note build. No prior extraction cache reused.",
+    "User-supplied manual captures are separate quiz inputs, not automatic extracts or a photo-integration request.",
+    "No web research or Picture Quiz questions were generated.",
+    "No organisms were named in the scoped educational sources.",
+    "No drug note warranted. Insulin appears as a physiological qualifier, not a supplied therapeutic review.",
+    "Cross-lecture integration deferred until at least two supporting lectures and domains are available."
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P36",
+  "title": "Pulmonary Developmental Anomalies",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies RLS.pdf",
+      "size": 11206935,
+      "mtime_ns": 1788968155575152128,
+      "sha256": "e04e7f9cd750103fa563ac09642427beaa40e932e692845f948ee7ecf90eed6c",
+      "page_count": 78
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Lecture Slides.pdf",
+      "size": 29146865,
+      "mtime_ns": 1789172340887622064,
+      "sha256": "fba09b9ebb1c0692e6cf022228152f4f379a67fb6d5ebc7a93efc2c6df410bff",
+      "page_count": 78
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "size": 90424,
+      "mtime_ns": 1789168776270529986,
+      "sha256": "01c251f53edf6ceeb1266e3660dc1d9159702a124c221cfa9362ce70bd1ff6fa",
+      "page_count": 15
+    }
+  ],
+  "source_slide_count": 78,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "detailed_notes": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How developmental timing shapes congenital lung disease.md",
+      "Pulmonary/Study Material/Concepts/How CPAM sequestration and congenital lobar emphysema differ.md",
+      "Pulmonary/Study Material/Concepts/How congenital diaphragmatic hernia causes pulmonary hypertension and changes initial management.md",
+      "Pulmonary/Study Material/Concepts/How pulmonary AVMs cause hypoxemia and neurologic complications.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How anatomy and imaging localize congenital causes of neonatal respiratory distress.md"
+    ],
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P36 - Pulmonary Developmental Anomalies/lecturer-emphasis-ledger.json",
+    "lecture_extraction": "Pulmonary/Other/Production/P36 - Pulmonary Developmental Anomalies/lecture-extraction.json",
+    "lecture_synthesis": "Pulmonary/Other/Production/P36 - Pulmonary Developmental Anomalies/lecture-synthesis.json"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "Built from the complete authentic RLS, independently annotated Lecture Slides, and transcript; no prior P36 structured cache was reused."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P36",
+      "result": "PASS",
+      "checked_at": "2026-09-11T23:40:45-04:00"
+    }
+  },
+  "integration_candidates": [],
+  "omissions": [
+    "No qualifying named bacterium, virus, fungus, or parasite appeared in the scoped sources; no organism review change was made.",
+    "No individually important drug warranted a new cumulative drug note; medication mentions were supporting management details rather than the lecture focus."
+  ],
+  "downstream_changes": {
+    "study_guide": [
+      "added P36 marker-bounded exam-core section"
+    ],
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "added four reusable congenital-lung concepts"
+    ],
+    "drugs": [],
+    "integration": [
+      "added neonatal respiratory-distress anatomy/imaging localization synthesis linking P33 and P36"
+    ],
+    "organisms": [],
+    "diagrams": [
+      "added and rendered the P36 congenital diaphragmatic hernia physiology flowchart"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

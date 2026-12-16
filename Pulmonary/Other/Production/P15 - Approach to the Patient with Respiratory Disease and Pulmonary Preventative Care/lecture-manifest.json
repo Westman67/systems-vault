@@ -1,0 +1,91 @@
+{
+  "schema_version": 4,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P15",
+  "title": "Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care",
+  "build_scope": "notes",
+  "sources": [
+    {
+      "kind": "lecture-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Lecture Slides.pdf",
+      "size": 31544546,
+      "mtime_ns": 1788193210477259147,
+      "sha256": "e15906f4dc71aa0740853a60b3384184eda7bf517faa9aa295b878525beb3ed0",
+      "page_count": 131,
+      "classification_note": "Independent user-curated lecture source with presenter explanations beneath the slides."
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) RLS.pdf",
+      "size": 100952570,
+      "mtime_ns": 1788193928897496642,
+      "sha256": "e3d018a18eb47809ac0bb90332870527dfb7941b1f79c7521608f25abc3dec77",
+      "page_count": 125
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "size": 113248,
+      "mtime_ns": 1788121315228975970,
+      "sha256": "52b21c1523d43a9fcbe36ee2140a92758308f70a1ee89a150d4133cb3e5fe4fd",
+      "page_count": 19
+    }
+  ],
+  "source_slide_count": 125,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Clinical.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How Light criteria distinguish exudative from transudative pleural effusions.md",
+      "Pulmonary/Study Material/Concepts/How TST and IGRA test for tuberculosis infection.md"
+    ],
+    "drugs": [
+      "Pulmonary/Study Material/Drugs/Varenicline.md",
+      "Pulmonary/Study Material/Drugs/Bupropion.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea.md"
+    ],
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/lecturer-emphasis-ledger.json",
+    "detailed_notes": "Pulmonary/Lecture/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/P15 - Detailed Notes.md",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "reason": "First notes-only vault-complete build for this lecture."
+  },
+  "validation": {
+    "status": "notes_only",
+    "picture_quiz_extraction_produced": false,
+    "downstream_notes_updated": true,
+    "source_hashes_verified": true,
+    "unresolved_educational_units": 0,
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P15",
+      "result": "PASS_WITH_EXPECTED_NOTES_ONLY_WARNING"
+    },
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "topic_exam_guidance_complete": true,
+    "source_review_complete": true
+  },
+  "integration_candidates": [],
+  "omissions": [
+    "Time-sensitive prevention schedules and the investigational cytisinicline discussion were preserved as lecture teaching rather than independently updated."
+  ],
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  }
+}

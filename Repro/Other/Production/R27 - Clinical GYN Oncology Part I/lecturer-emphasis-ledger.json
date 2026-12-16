@@ -1,0 +1,218 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R27",
+  "generated_at": "2026-11-11T21:18:43.753477-05:00",
+  "items": [
+    {
+      "emphasis_id": "R27-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the pathognomonic tumor marker for each ovarian germ cell tumor",
+      "source_wording": "take a look at before your upcoming exams, because these are often, like, pathognomonic",
+      "exact_scope": "Marker to tumor pairings for the ovarian germ cell tumors on the DEEP CT slide, not a claim that every marker is elevated in every case",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript pp. 6–7",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "A young patient with a pelvic mass and elevated LDH is dysgerminoma",
+      "source_wording": "if you get a question about this, patient has a young patient, has a pelvic mass and an elevated LDH, you should be pretty confident picking dysgerminoma",
+      "exact_scope": "LDH with a young patient and pelvic mass",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "An ovarian mass with new postmenopausal bleeding suggests granulosa cell tumor",
+      "source_wording": "this is a question that could definitely come up on exams, is you want to be thinking about a granulosa cell tumor",
+      "exact_scope": "Ovarian mass plus new vaginal bleeding in a postmenopausal patient, because the tumor is estrogenic",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Inhibin A and B, with inhibin B more sensitive, is the pathognomonic marker for granulosa cell tumor",
+      "source_wording": "The tumor marker you want to remember for this one, it's pathognomonic, is inhibins, inhibin A and B",
+      "exact_scope": "Granulosa cell tumor marker",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "BRCA1 is on chromosome 17 and BRCA2 is on chromosome 13",
+      "source_wording": "BRCA1 is found on chromosome 17, and BRCA2 is found on chromosome 13. This does come up sometimes, so I do make note of it",
+      "exact_scope": "Chromosome locations of BRCA1 and BRCA2",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "SCTAT with Peutz-Jeghers syndrome and STK11 tends to come up on exams",
+      "source_wording": "it tends to come up on exams because it's associated with a STK11 mutation and Peutz-Jeghers syndrome",
+      "exact_scope": "Association of SCTAT with Peutz-Jeghers syndrome, while the tumor itself is very rare",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "BEP (bleomycin, etoposide, cisplatin) is the regimen used for germ cell tumors and may come up on exams",
+      "source_wording": "the chemo that we use, it may come up on exams, is BEP, which is bleomycin, etoposide, and cisplatin",
+      "exact_scope": "BEP for malignant ovarian germ cell tumors, not other chemotherapy regimens",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For embryonal carcinoma and choriocarcinoma, remember the pathognomonic markers and the trophoblast cell types",
+      "source_wording": "The important thing for you guys to remember is the pathognomonic tumor markers that could be associated with each, and then choriocarcinoma having cytotrophoblasts or syncytiotrophoblasts",
+      "exact_scope": "Markers and cell types for these very rare tumors, not their other details",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-09",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The details of ovarian cancer chemotherapy do not need to be known beyond the general role of chemotherapy",
+      "source_wording": "You don't need to know, like, the details, but traditionally we use carboplatin and paclitaxel",
+      "exact_scope": "Advanced epithelial ovarian cancer chemotherapy and maintenance details",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-10",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The stage-specific details of dysgerminoma treatment are higher-level and probably not needed",
+      "source_wording": "this is a little bit more high-level detail, you probably don't need to know",
+      "exact_scope": "Stage IA–IB observation versus chemotherapy for dysgerminoma, while BEP itself may be tested",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-11",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The details of postoperative pathologic risk stratification and adjuvant therapy selection for endometrial cancer are not needed",
+      "source_wording": "this is a little bit higher level, so you guys don't really need to know all the details",
+      "exact_scope": "Pathologic factors that guide radiation or chemotherapy after hysterectomy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "source_location": "Transcript p. 13",
+      "local_visible_destination": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

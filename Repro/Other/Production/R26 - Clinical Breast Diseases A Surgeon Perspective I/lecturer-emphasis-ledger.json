@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R26",
+  "generated_at": "2026-11-09T23:24:41-05:00",
+  "items": [
+    {
+      "emphasis_id": "R26-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The breast is an ectodermal gland, a modified apocrine sweat gland, and this is a test question",
+      "source_wording": "That is a test question, which is, it is a modified apocrine gland",
+      "exact_scope": "Breast embryology",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Spontaneous unilateral bloody nipple discharge is most commonly an intraductal papilloma, and this is a common test question",
+      "source_wording": "Common test question again. Unilateral bloody nipple discharge, most common reason is probably a papilloma",
+      "exact_scope": "Unilateral bloody nipple discharge",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
+      "source_location": "Transcript p. 7; RLS p. 18",
+      "local_visible_destination": "Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pregnancy is protective because it breaks the cycle of estrogen stimulation and regrowth, so remember nulliparous nuns as the unopposed estrogen group",
+      "source_wording": "unopposed estrogen action, no pregnancy, so now you'll remember it",
+      "exact_scope": "Pregnancy protection",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
+      "source_location": "Transcript pp. 3–4",
+      "local_visible_destination": "Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A clinical breast exam must be part of every physical examination whatever the field",
+      "source_wording": "always, irrespective of your field ... make sure that you examine the breasts as part of the physical exam",
+      "exact_scope": "Clinical breast exam",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
+      "source_location": "Transcript p. 13; Lecture Slides p. 39",
+      "local_visible_destination": "Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Core needle biopsy is now the standard of care because it shows architecture and hormone receptor status",
+      "source_wording": "this is why a core biopsy is now a standard of care",
+      "exact_scope": "Core needle biopsy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
+      "source_location": "Transcript p. 13; RLS p. 43",
+      "local_visible_destination": "Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R26-EMPH-06",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The BRCA genetic testing referral criteria do not need to be memorized",
+      "source_wording": "you don't have to memorize this",
+      "exact_scope": "BRCA referral criteria",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R26 Clinical Breast Diseases - A Surgeon Perspective I Tran.pdf",
+      "source_location": "Transcript p. 4; Lecture Slides p. 9",
+      "local_visible_destination": "Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

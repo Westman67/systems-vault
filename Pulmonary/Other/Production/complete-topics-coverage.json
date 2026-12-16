@@ -1,0 +1,2033 @@
+{
+  "buckets": [
+    {
+      "bucket": "Physiology",
+      "input_path": "Pulmonary/Study Material/Topics/Physiology.md",
+      "input_sha256": "87836a3c8266f675ce9a7ff134a6dcab89f469cfa4fdec6cba83cec91351f06c",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Physiology - Completed.md",
+      "output_sha256": "86a6109b123d5d227eb1d5cbbab40dfe40cfbb78e3333efaf21b7afec6d9273d",
+      "items": [
+        {
+          "id": "Physiology-P1-01",
+          "source_marker": "P1",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P1-02",
+          "source_marker": "P1",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P2-01",
+          "source_marker": "P2",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P2-02",
+          "source_marker": "P2",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P3-01",
+          "source_marker": "P3",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P3-02",
+          "source_marker": "P3",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P3-03",
+          "source_marker": "P3",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P4-01",
+          "source_marker": "P4",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P4-02",
+          "source_marker": "P4",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P4-03",
+          "source_marker": "P4",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P4-04",
+          "source_marker": "P4",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P4-05",
+          "source_marker": "P4",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P5-01",
+          "source_marker": "P5",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P5-02",
+          "source_marker": "P5",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P5-03",
+          "source_marker": "P5",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P6-01",
+          "source_marker": "P6",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P6-02",
+          "source_marker": "P6",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P6-03",
+          "source_marker": "P6",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P7-01",
+          "source_marker": "P7",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P7-02",
+          "source_marker": "P7",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P8-01",
+          "source_marker": "P8",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P8-02",
+          "source_marker": "P8",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P10-01",
+          "source_marker": "P10",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P10-02",
+          "source_marker": "P10",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P11-01",
+          "source_marker": "P11",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P11-02",
+          "source_marker": "P11",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P17-01",
+          "source_marker": "P17",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P17-02",
+          "source_marker": "P17",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P19-01",
+          "source_marker": "P19",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P19-02",
+          "source_marker": "P19",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P19-03",
+          "source_marker": "P19",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P20-01",
+          "source_marker": "P20",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P20-02",
+          "source_marker": "P20",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P20-03",
+          "source_marker": "P20",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P21-01",
+          "source_marker": "P21",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P21-02",
+          "source_marker": "P21",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P21-03",
+          "source_marker": "P21",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P22-23-01",
+          "source_marker": "P22-23",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P22-23-02",
+          "source_marker": "P22-23",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P22-23-03",
+          "source_marker": "P22-23",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P22-23-04",
+          "source_marker": "P22-23",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P24-01",
+          "source_marker": "P24",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P25-01",
+          "source_marker": "P25",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P26-01",
+          "source_marker": "P26",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P26-02",
+          "source_marker": "P26",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P26-03",
+          "source_marker": "P26",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P27-01",
+          "source_marker": "P27",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P27-02",
+          "source_marker": "P27",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P32-01",
+          "source_marker": "P32",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P32-02",
+          "source_marker": "P32",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P33-01",
+          "source_marker": "P33",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P33-02",
+          "source_marker": "P33",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P33-03",
+          "source_marker": "P33",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P34-01",
+          "source_marker": "P34",
+          "destination_heading": "Advanced PFT interpretation",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P34-02",
+          "source_marker": "P34",
+          "destination_heading": "Advanced PFT interpretation",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P34-03",
+          "source_marker": "P34",
+          "destination_heading": "Advanced PFT interpretation",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P35-01",
+          "source_marker": "P35",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P35-02",
+          "source_marker": "P35",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P35-03",
+          "source_marker": "P35",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P36-01",
+          "source_marker": "P36",
+          "destination_heading": "Developmental and cystic-fibrosis physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P37-01",
+          "source_marker": "P37",
+          "destination_heading": "Advanced PFT interpretation",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P38-01",
+          "source_marker": "P38",
+          "destination_heading": "Developmental and cystic-fibrosis physiology",
+          "status": "mapped"
+        },
+        {
+          "id": "Physiology-P39-01",
+          "source_marker": "P39",
+          "destination_heading": "Restriction, vascular load, and respiratory failure",
+          "status": "mapped"
+        }
+      ],
+      "visuals": [
+        {
+          "source": "Existing Pulmonary diagram library",
+          "destination": "Concept-adjacent embeds in completed bucket",
+          "status": "reused"
+        }
+      ]
+    },
+    {
+      "bucket": "Pathology",
+      "input_path": "Pulmonary/Study Material/Topics/Pathology.md",
+      "input_sha256": "17a6c2168f5b0e926e40bc69382110a7ffc0a54c8a2e7e532e683e0b5fd501d3",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Pathology - Completed.md",
+      "output_sha256": "8b489325b7af8793560943e4746c3e42ea0a12abd4854b987717e0bf2c0dcae3",
+      "items": [
+        {
+          "id": "Pathology-P3-01",
+          "source_marker": "P3",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P3-02",
+          "source_marker": "P3",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P3-03",
+          "source_marker": "P3",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P4-01",
+          "source_marker": "P4",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P4-02",
+          "source_marker": "P4",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P5-01",
+          "source_marker": "P5",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P5-02",
+          "source_marker": "P5",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P5-03",
+          "source_marker": "P5",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P7-01",
+          "source_marker": "P7",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P7-02",
+          "source_marker": "P7",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P7-03",
+          "source_marker": "P7",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P14-01",
+          "source_marker": "P14",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P14-02",
+          "source_marker": "P14",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P15-01",
+          "source_marker": "P15",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P15-02",
+          "source_marker": "P15",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P15-03",
+          "source_marker": "P15",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P15-04",
+          "source_marker": "P15",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P17-01",
+          "source_marker": "P17",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P17-02",
+          "source_marker": "P17",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P17-03",
+          "source_marker": "P17",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P18-01",
+          "source_marker": "P18",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P18-02",
+          "source_marker": "P18",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P18-03",
+          "source_marker": "P18",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P19-01",
+          "source_marker": "P19",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P19-02",
+          "source_marker": "P19",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P19-03",
+          "source_marker": "P19",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P20-01",
+          "source_marker": "P20",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P20-02",
+          "source_marker": "P20",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P20-03",
+          "source_marker": "P20",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P21-01",
+          "source_marker": "P21",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P21-02",
+          "source_marker": "P21",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P21-03",
+          "source_marker": "P21",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P22-23-01",
+          "source_marker": "P22-23",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P22-23-02",
+          "source_marker": "P22-23",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P22-23-03",
+          "source_marker": "P22-23",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P22-23-04",
+          "source_marker": "P22-23",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P24-01",
+          "source_marker": "P24",
+          "destination_heading": "Interstitial and restrictive pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P25-01",
+          "source_marker": "P25",
+          "destination_heading": "Interstitial and restrictive pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P26-01",
+          "source_marker": "P26",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P26-02",
+          "source_marker": "P26",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P26-03",
+          "source_marker": "P26",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P26-04",
+          "source_marker": "P26",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P26-05",
+          "source_marker": "P26",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P27-01",
+          "source_marker": "P27",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P27-02",
+          "source_marker": "P27",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P28-01",
+          "source_marker": "P28",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P28-02",
+          "source_marker": "P28",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P29-01",
+          "source_marker": "P29",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P29-02",
+          "source_marker": "P29",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P30-01",
+          "source_marker": "P30",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P30-02",
+          "source_marker": "P30",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P31-01",
+          "source_marker": "P31",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P31-02",
+          "source_marker": "P31",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P32-01",
+          "source_marker": "P32",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P32-02",
+          "source_marker": "P32",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P33-01",
+          "source_marker": "P33",
+          "destination_heading": "Developmental, upper-airway, and CF pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P33-02",
+          "source_marker": "P33",
+          "destination_heading": "Developmental, upper-airway, and CF pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P33-03",
+          "source_marker": "P33",
+          "destination_heading": "Developmental, upper-airway, and CF pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P34-01",
+          "source_marker": "P34",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P34-02",
+          "source_marker": "P34",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P34-03",
+          "source_marker": "P34",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P35-01",
+          "source_marker": "P35",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P35-02",
+          "source_marker": "P35",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P35-03",
+          "source_marker": "P35",
+          "destination_heading": "Vascular injury, diffuse alveolar damage, and pulmonary-renal disease",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P36-01",
+          "source_marker": "P36",
+          "destination_heading": "Developmental, upper-airway, and CF pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P38-01",
+          "source_marker": "P38",
+          "destination_heading": "Developmental, upper-airway, and CF pathology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pathology-P39-01",
+          "source_marker": "P39",
+          "destination_heading": "Infection and malignancy morphology",
+          "status": "mapped"
+        }
+      ],
+      "visuals": [
+        {
+          "source": "Existing Pulmonary diagram library",
+          "destination": "Concept-adjacent embeds in completed bucket",
+          "status": "reused"
+        }
+      ]
+    },
+    {
+      "bucket": "Pharmacology",
+      "input_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "input_sha256": "fa3326c91a87bf9866cfca0ede9a19dfe701fc25474e0b2d56465e497b114831",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Pharmacology - Completed.md",
+      "output_sha256": "6ae6aedf7f6cf5e693d35b15f44c064e5d64fcd1583e508a0183c4a29e2dc09d",
+      "items": [
+        {
+          "id": "Pharmacology-P2-01",
+          "source_marker": "P2",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P2-02",
+          "source_marker": "P2",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P15-01",
+          "source_marker": "P15",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P15-02",
+          "source_marker": "P15",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P15-03",
+          "source_marker": "P15",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P21-01",
+          "source_marker": "P21",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P21-02",
+          "source_marker": "P21",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P22-23-01",
+          "source_marker": "P22-23",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P22-23-02",
+          "source_marker": "P22-23",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P22-23-03",
+          "source_marker": "P22-23",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P22-23-04",
+          "source_marker": "P22-23",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P22-23-05",
+          "source_marker": "P22-23",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P24-01",
+          "source_marker": "P24",
+          "destination_heading": "Restrictive and upper-airway retrieval",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P25-01",
+          "source_marker": "P25",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P28-01",
+          "source_marker": "P28",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P28-02",
+          "source_marker": "P28",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P29-01",
+          "source_marker": "P29",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P29-02",
+          "source_marker": "P29",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P30-01",
+          "source_marker": "P30",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P30-02",
+          "source_marker": "P30",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P31-01",
+          "source_marker": "P31",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P31-02",
+          "source_marker": "P31",
+          "destination_heading": "Pneumonia and fungal therapy principles",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P32-01",
+          "source_marker": "P32",
+          "destination_heading": "Pulmonary-hypertension pharmacology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P32-02",
+          "source_marker": "P32",
+          "destination_heading": "Pulmonary-hypertension pharmacology",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P33-01",
+          "source_marker": "P33",
+          "destination_heading": "Restrictive and upper-airway retrieval",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P33-02",
+          "source_marker": "P33",
+          "destination_heading": "Restrictive and upper-airway retrieval",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P33-03",
+          "source_marker": "P33",
+          "destination_heading": "Restrictive and upper-airway retrieval",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P34-01",
+          "source_marker": "P34",
+          "destination_heading": "New obstructive and biologic therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P34-02",
+          "source_marker": "P34",
+          "destination_heading": "New obstructive and biologic therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P34-03",
+          "source_marker": "P34",
+          "destination_heading": "New obstructive and biologic therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P34-04",
+          "source_marker": "P34",
+          "destination_heading": "New obstructive and biologic therapy",
+          "status": "mapped"
+        },
+        {
+          "id": "Pharmacology-P38-01",
+          "source_marker": "P38",
+          "destination_heading": "CF airway clearance and precision therapy",
+          "status": "mapped"
+        }
+      ],
+      "visuals": [
+        {
+          "source": "Existing Pulmonary diagram library",
+          "destination": "Concept-adjacent embeds in completed bucket",
+          "status": "reused"
+        }
+      ]
+    },
+    {
+      "bucket": "Diagnostics",
+      "input_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "input_sha256": "a9149a8b3eed148880b26b2f41ce255b6413f49cde058e2189fa95f68b884771",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Diagnostics - Completed.md",
+      "output_sha256": "bb21c14806f5d13344a8251dc9a8162bd61e502e528772cc18a5e47252a7f011",
+      "items": [
+        {
+          "id": "Diagnostics-P1-01",
+          "source_marker": "P1",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P1-02",
+          "source_marker": "P1",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P1-03",
+          "source_marker": "P1",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P1-04",
+          "source_marker": "P1",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P1-05",
+          "source_marker": "P1",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P2-01",
+          "source_marker": "P2",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P2-02",
+          "source_marker": "P2",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P3-01",
+          "source_marker": "P3",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P3-02",
+          "source_marker": "P3",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P4-01",
+          "source_marker": "P4",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P4-02",
+          "source_marker": "P4",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P5-01",
+          "source_marker": "P5",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P5-02",
+          "source_marker": "P5",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P5-03",
+          "source_marker": "P5",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P7-01",
+          "source_marker": "P7",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P7-02",
+          "source_marker": "P7",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P10-01",
+          "source_marker": "P10",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P10-02",
+          "source_marker": "P10",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P11-01",
+          "source_marker": "P11",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P11-02",
+          "source_marker": "P11",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P12-01",
+          "source_marker": "P12",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P12-02",
+          "source_marker": "P12",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P12-03",
+          "source_marker": "P12",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P12-04",
+          "source_marker": "P12",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P13-01",
+          "source_marker": "P13",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P13-02",
+          "source_marker": "P13",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P14-01",
+          "source_marker": "P14",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P14-02",
+          "source_marker": "P14",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P15-01",
+          "source_marker": "P15",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P15-02",
+          "source_marker": "P15",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P15-03",
+          "source_marker": "P15",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P15-04",
+          "source_marker": "P15",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P16-01",
+          "source_marker": "P16",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P16-02",
+          "source_marker": "P16",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P16-03",
+          "source_marker": "P16",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P17-01",
+          "source_marker": "P17",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P17-02",
+          "source_marker": "P17",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P17-03",
+          "source_marker": "P17",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P18-01",
+          "source_marker": "P18",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P18-02",
+          "source_marker": "P18",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P18-03",
+          "source_marker": "P18",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P19-01",
+          "source_marker": "P19",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P19-02",
+          "source_marker": "P19",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P19-03",
+          "source_marker": "P19",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P20-01",
+          "source_marker": "P20",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P20-02",
+          "source_marker": "P20",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P20-03",
+          "source_marker": "P20",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P21-01",
+          "source_marker": "P21",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P21-02",
+          "source_marker": "P21",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P21-03",
+          "source_marker": "P21",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P22-23-01",
+          "source_marker": "P22-23",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P22-23-02",
+          "source_marker": "P22-23",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P22-23-03",
+          "source_marker": "P22-23",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P24-01",
+          "source_marker": "P24",
+          "destination_heading": "Restrictive and interstitial evaluation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P25-01",
+          "source_marker": "P25",
+          "destination_heading": "Restrictive and interstitial evaluation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P26-01",
+          "source_marker": "P26",
+          "destination_heading": "Vascular and pulmonary-hypertension evaluation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P26-02",
+          "source_marker": "P26",
+          "destination_heading": "Vascular and pulmonary-hypertension evaluation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P26-03",
+          "source_marker": "P26",
+          "destination_heading": "Vascular and pulmonary-hypertension evaluation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P26-04",
+          "source_marker": "P26",
+          "destination_heading": "Vascular and pulmonary-hypertension evaluation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P27-01",
+          "source_marker": "P27",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P27-02",
+          "source_marker": "P27",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P28-01",
+          "source_marker": "P28",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P28-02",
+          "source_marker": "P28",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P29-01",
+          "source_marker": "P29",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P29-02",
+          "source_marker": "P29",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P30-01",
+          "source_marker": "P30",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P30-02",
+          "source_marker": "P30",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P31-01",
+          "source_marker": "P31",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P31-02",
+          "source_marker": "P31",
+          "destination_heading": "Pneumonia, pleural complications, and organism confirmation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P32-01",
+          "source_marker": "P32",
+          "destination_heading": "Vascular and pulmonary-hypertension evaluation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P32-02",
+          "source_marker": "P32",
+          "destination_heading": "Vascular and pulmonary-hypertension evaluation",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P33-01",
+          "source_marker": "P33",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P33-02",
+          "source_marker": "P33",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P33-03",
+          "source_marker": "P33",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P34-01",
+          "source_marker": "P34",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P34-02",
+          "source_marker": "P34",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P34-03",
+          "source_marker": "P34",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P35-01",
+          "source_marker": "P35",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P35-02",
+          "source_marker": "P35",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P36-01",
+          "source_marker": "P36",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P37-01",
+          "source_marker": "P37",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P38-01",
+          "source_marker": "P38",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Diagnostics-P39-01",
+          "source_marker": "P39",
+          "destination_heading": "Airway, developmental, spirometry, and clinicopathologic diagnosis",
+          "status": "mapped"
+        }
+      ],
+      "visuals": [
+        {
+          "source": "Existing Pulmonary diagram library",
+          "destination": "Concept-adjacent embeds in completed bucket",
+          "status": "reused"
+        }
+      ]
+    },
+    {
+      "bucket": "Clinical",
+      "input_path": "Pulmonary/Study Material/Topics/Clinical.md",
+      "input_sha256": "3bd9fa26a4ca96c9c6ad99bd99d4bf3bcebb866cc4aa5300ba9da6dd6a6118f0",
+      "output_path": "Pulmonary/Study Material/Topics/Completed/Clinical - Completed.md",
+      "output_sha256": "2961f2f386c91aaca28c45c28e60732b3e9699a8f6bc997732518d04f9b3ed99",
+      "items": [
+        {
+          "id": "Clinical-P1-01",
+          "source_marker": "P1",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P1-02",
+          "source_marker": "P1",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P1-03",
+          "source_marker": "P1",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P3-01",
+          "source_marker": "P3",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P3-02",
+          "source_marker": "P3",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P4-01",
+          "source_marker": "P4",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P4-02",
+          "source_marker": "P4",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P5-01",
+          "source_marker": "P5",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P5-02",
+          "source_marker": "P5",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P5-03",
+          "source_marker": "P5",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P6-01",
+          "source_marker": "P6",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P6-02",
+          "source_marker": "P6",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P6-03",
+          "source_marker": "P6",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P7-01",
+          "source_marker": "P7",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P7-02",
+          "source_marker": "P7",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P7-03",
+          "source_marker": "P7",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P7-04",
+          "source_marker": "P7",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P8-01",
+          "source_marker": "P8",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P8-02",
+          "source_marker": "P8",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P8-03",
+          "source_marker": "P8",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P10-01",
+          "source_marker": "P10",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P10-02",
+          "source_marker": "P10",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P12-01",
+          "source_marker": "P12",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P12-02",
+          "source_marker": "P12",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P12-03",
+          "source_marker": "P12",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P13-01",
+          "source_marker": "P13",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P13-02",
+          "source_marker": "P13",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P13-03",
+          "source_marker": "P13",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P14-01",
+          "source_marker": "P14",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P14-02",
+          "source_marker": "P14",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P15-01",
+          "source_marker": "P15",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P15-02",
+          "source_marker": "P15",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P15-03",
+          "source_marker": "P15",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P16-01",
+          "source_marker": "P16",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P16-02",
+          "source_marker": "P16",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P16-03",
+          "source_marker": "P16",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P18-01",
+          "source_marker": "P18",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P18-02",
+          "source_marker": "P18",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P19-01",
+          "source_marker": "P19",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P19-02",
+          "source_marker": "P19",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P20-01",
+          "source_marker": "P20",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P20-02",
+          "source_marker": "P20",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P21-01",
+          "source_marker": "P21",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P21-02",
+          "source_marker": "P21",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P21-03",
+          "source_marker": "P21",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P22-23-01",
+          "source_marker": "P22-23",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P22-23-02",
+          "source_marker": "P22-23",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P22-23-03",
+          "source_marker": "P22-23",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P22-23-04",
+          "source_marker": "P22-23",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P24-01",
+          "source_marker": "P24",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P25-01",
+          "source_marker": "P25",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P26-01",
+          "source_marker": "P26",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P26-02",
+          "source_marker": "P26",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P26-03",
+          "source_marker": "P26",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P27-01",
+          "source_marker": "P27",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P27-02",
+          "source_marker": "P27",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P28-01",
+          "source_marker": "P28",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P28-02",
+          "source_marker": "P28",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P29-01",
+          "source_marker": "P29",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P29-02",
+          "source_marker": "P29",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P30-01",
+          "source_marker": "P30",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P30-02",
+          "source_marker": "P30",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P31-01",
+          "source_marker": "P31",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P31-02",
+          "source_marker": "P31",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P32-01",
+          "source_marker": "P32",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P32-02",
+          "source_marker": "P32",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P33-01",
+          "source_marker": "P33",
+          "destination_heading": "Upper-airway and developmental emergencies",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P33-02",
+          "source_marker": "P33",
+          "destination_heading": "Upper-airway and developmental emergencies",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P33-03",
+          "source_marker": "P33",
+          "destination_heading": "Upper-airway and developmental emergencies",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P34-01",
+          "source_marker": "P34",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P34-02",
+          "source_marker": "P34",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P34-03",
+          "source_marker": "P34",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P35-01",
+          "source_marker": "P35",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P35-02",
+          "source_marker": "P35",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P35-03",
+          "source_marker": "P35",
+          "destination_heading": "Restrictive, vascular, and acute-failure presentations",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P36-01",
+          "source_marker": "P36",
+          "destination_heading": "Upper-airway and developmental emergencies",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P37-01",
+          "source_marker": "P37",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P38-01",
+          "source_marker": "P38",
+          "destination_heading": "Obstructive cases and cystic fibrosis",
+          "status": "mapped"
+        },
+        {
+          "id": "Clinical-P39-01",
+          "source_marker": "P39",
+          "destination_heading": "Pneumonia, complications, and malignancy",
+          "status": "mapped"
+        }
+      ],
+      "visuals": [
+        {
+          "source": "Existing Pulmonary diagram library",
+          "destination": "Concept-adjacent embeds in completed bucket",
+          "status": "reused"
+        }
+      ]
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": true,
+  "validated_at": "2026-09-12T12:02:02-04:00"
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P35",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) RLS.pdf": "a9fe788fe952a6ffa3b5fe19cf89f8237cf96b11758db20f43dc5e123915656e",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Lecture Slides.pdf": "60a40aca2402b00cf54f3e905583a1b5057ceb042bfc7846a15d6dff67ac9710",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Tran.pdf": "09a64b128578c1490abef7ee25e5696ae38170bf1dc31a1e0c71b022e6afa566"
+  },
+  "exam_core": [
+    "controller-pump-gas exchanger localization",
+    "type 1 mechanism and P/F severity",
+    "alveolar ventilation determines PaCO2",
+    "cannot versus will not breathe",
+    "equation of motion and ventilator control variables"
+  ],
+  "routes": {
+    "study_guide": true,
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "How alveolar ventilation determines PaCO2",
+      "How the respiratory equation of motion separates resistive and elastic loads",
+      "How positive pressure ventilation changes lung pressures",
+      "How diffuse alveolar damage produces the phases and outcome of ARDS"
+    ],
+    "integration": [
+      "How controller pump and gas exchanger failure localize acute respiratory failure",
+      "How physiology pathology and imaging localize restrictive lung disease"
+    ],
+    "drugs": []
+  },
+  "unresolved_educational_units": []
+}

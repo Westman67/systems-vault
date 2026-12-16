@@ -1,0 +1,133 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P24",
+  "title": "Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) RLS.pdf",
+      "size": 6895698,
+      "mtime_ns": 1788294175498188766,
+      "sha256": "0bad02504ba8bb9d16475c802df334bc600289690b61efb6dcb61cc903b9dd65",
+      "page_count": 66
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Lecture Slides.pdf",
+      "size": 27575551,
+      "mtime_ns": 1788361105302428348,
+      "sha256": "d1263519fb77540ef030488b0e4a3b1f7fdf2d5398fbb27cf34b88955e4b5591",
+      "page_count": 66
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Tran.pdf",
+      "size": 127196,
+      "mtime_ns": 1788360712823562906,
+      "sha256": "a6c8bdab4c7cbdfe5abf3563ad5b87d275a8c70b925c0db8ddff42e3b3a83b36",
+      "page_count": 22
+    }
+  ],
+  "source_slide_count": 66,
+  "outputs": {
+    "detailed_notes": "Pulmonary/Lecture/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/P24 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How intrinsic and extrinsic restrictive lung disease differ.md",
+      "Pulmonary/Study Material/Concepts/How organizing pneumonia differs from UIP.md",
+      "Pulmonary/Study Material/Concepts/How exposure and pathology separate major interstitial lung diseases.md"
+    ],
+    "drugs": [
+      "Pulmonary/Study Material/Drugs/Nintedanib.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How physiology pathology and imaging localize restrictive lung disease.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/lecturer-emphasis-ledger.json",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "cache_reuse": {
+    "reused": false
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P24",
+      "result": "PASS",
+      "checked_at": "2026-09-02T15:30:01.943797-04:00"
+    }
+  },
+  "integration_candidates": [
+    {
+      "id": "P24-P25-restriction-localization",
+      "title": "How physiology, pathology, and imaging localize restrictive lung disease",
+      "source_lectures": [
+        "P5",
+        "P24",
+        "P25"
+      ],
+      "domains": [
+        "Physiology",
+        "Pathology",
+        "Diagnostics",
+        "Clinical"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How physiology pathology and imaging localize restrictive lung disease.md"
+    }
+  ],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "created/replaced marker-bounded P24 section"
+    ],
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Pharmacology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "How intrinsic and extrinsic restrictive lung disease differ",
+      "How organizing pneumonia differs from UIP",
+      "How exposure and pathology separate major interstitial lung diseases"
+    ],
+    "drugs": [
+      "Nintedanib"
+    ],
+    "integration": [
+      "How physiology pathology and imaging localize restrictive lung disease"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

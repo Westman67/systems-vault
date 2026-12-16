@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R1",
+  "generated_at": "2026-09-29T13:45:55-04:00",
+  "items": [
+    {
+      "emphasis_id": "R1-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Interpret the joint effects of molecular size and charge on glomerular filterability.",
+      "source_wording": "And this is a very important concept to know.",
+      "exact_scope": "The graph comparison of size and positive, neutral, and negative charge. Not a declaration that every barrier dimension or constituent is explicitly tested.",
+      "qualifiers": [
+        "At a matched size, positive > neutral > negative filterability.",
+        "Increasing size reduces filtration for all illustrated charges.",
+        "Small negative molecules can still be filtered."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Kidney Structure Tran.pdf",
+      "source_location": "Transcript PDF page 3, graph explanation aligned to S6 PDF page 8",
+      "local_visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R36",
+  "generated_at": "2026-10-20T00:45:00-04:00",
+  "items": [
+    {
+      "emphasis_id": "R36-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Case 5 is high-yield for the complete set of loop-diuretic adverse effects, while overdiuresis is more common than AIN or ototoxicity.",
+      "source_wording": "this is gonna be one of our high-yield ones",
+      "exact_scope": "Case 5's possible adverse-effect profile, not an assertion that all effects commonly coexist.",
+      "qualifiers": ["The lecturer explicitly corrected the ambiguous question wording and distinguished all possible effects from the most common effect."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) Tran.pdf",
+      "source_location": "Transcript pp. 10–12",
+      "local_visible_destination": "Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Pharmacology.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R36-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "For the test, associate nephrogenic diabetes insipidus primarily with lithium use in Case 9; the clinical setting explains unmasking of an established concentrating defect.",
+      "source_wording": "for your test. The main association with nephrogenic DI is lithium use",
+      "exact_scope": "The lithium association in Case 9, not a claim that stopping lithium newly causes nephrogenic DI.",
+      "qualifiers": ["The lecturer clarified the compensatory-drinking context after the break."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) Tran.pdf",
+      "source_location": "Transcript p. 29; Lecture Slides p. 28",
+      "local_visible_destination": "Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Clinical.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

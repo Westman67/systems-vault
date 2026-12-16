@@ -1,0 +1,200 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P15",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Center the symptom history on dyspnea, cough, chest pain, and hemoptysis and connect each symptom to pathophysiology.",
+      "source_wording": "The main ones we'll focus on today are dyspnea, cough, chest pain, and hemoptysis.",
+      "exact_scope": "The cue prioritizes these four presenting symptoms within the lecture.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For pulmonary patients, prioritize social, occupational, and travel history while carefully characterizing the HPI.",
+      "source_wording": "Most importantly for pulmonary patients are their social history, occupational history, and travel history.",
+      "exact_scope": "The emphasis applies to these exposure domains as part of the complete HPI.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pages 1–2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Remember ACE-inhibitor use as a common medication cause of cough in test questions.",
+      "source_wording": "Very commonly on test questions, there could be a medication you missed; a very common one is an ACE inhibitor.",
+      "exact_scope": "The cue applies to recognizing medication-associated cough, particularly ACE inhibitors.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Life-threatening hemoptysis is approximately 150 mL in 24 hours or more than 100 mL in one hour.",
+      "source_wording": "What you need to know is that severe life-threatening hemoptysis is about 150 milliliters in 24 hours, or more than 100 milliliters in an hour.",
+      "exact_scope": "The cue applies to the lecture's stated volume thresholds and urgency.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pages 4–5",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know pulmonary examination techniques and interpret the pathology that causes abnormal inspection, palpation, percussion, and auscultation.",
+      "source_wording": "It is very important to know how to do these techniques and decipher the pathology that results in the changes.",
+      "exact_scope": "The emphasis applies to both performing the examination and mechanism-based interpretation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript page 5",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-05",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Vaping is not harmless: products can contain carcinogens and substances that cause chronic lung disease.",
+      "source_wording": "What you need to know is that it is not just nicotine; there is stuff that causes cancer and chronic lung disease.",
+      "exact_scope": "The cue applies to counseling that vaping may reduce some harm relative to smoking but does not eliminate harm.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript page 9",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-06",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The core pulmonary-prevention immunizations are influenza, COVID, RSV, pertussis, and pneumococcal vaccination.",
+      "source_wording": "These are extremely important for pulmonary prevention: flu, COVID, RSV, pertussis, and pneumococcus.",
+      "exact_scope": "The emphasis is the named vaccine set; detailed schedules still depend on the taught risk groups and current guidance.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pages 13–14",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-07",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For human influenza, types A and B are the principal types to focus on, including HA/NA and antigenic drift versus shift.",
+      "source_wording": "A and B are the most important for us in humans, with HA and NA surface antigens and drifts and shifts.",
+      "exact_scope": "The cue prioritizes influenza A and B and the named antigenic concepts.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript page 14",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-08",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish latent tuberculosis infection from active tuberculosis; diagnosing and treating LTBI prevents later reactivation.",
+      "source_wording": "You need to know that latent TB is different from tuberculosis; diagnosing and treating it prevents active TB.",
+      "exact_scope": "The emphasis applies to the latent-versus-active distinction and preventive rationale.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P15 Approach to a Patient with Respiratory Disease & Preventative Care (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pages 16–17",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P15-EMPH-09",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R8",
+  "generated_at": "2026-10-04T22:15:37-04:00",
+  "items": [
+    {
+      "emphasis_id": "R8-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understand the Uosm/Posm ratio and why the free-water clearance sign follows from subtracting it from 1.",
+      "source_wording": "The ratio in understanding what it means is the important main point of this slide; please make sure you understand ... zero negative or positive free water clearance.",
+      "exact_scope": "The cited R8 mechanism or interpretation, not every related pathology or possible clinical application.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Part 3 p. 2",
+      "local_visible_destination": "Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R8-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understand the mineralocorticoid receptor–SGK1–NEDD4–ENaC sequence and its Na⁺/K⁺ consequences.",
+      "source_wording": "It is key that you can understand the mechanisms of how aldosterone works ... to upregulate ENAC.",
+      "exact_scope": "The cited R8 mechanism or interpretation, not every related pathology or possible clinical application.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 2 Tran.pdf",
+      "source_location": "Part 2 p. 1",
+      "local_visible_destination": "Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R8-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the three taught drivers of renal K⁺ excretion and their electrochemical, ENaC/pump, and ROMK/BK mechanisms.",
+      "source_wording": "There’s three that you should be familiar with.",
+      "exact_scope": "The cited R8 mechanism or interpretation, not every related pathology or possible clinical application.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Part 4 pp. 2–3",
+      "local_visible_destination": "Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R8-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish ADH as the direct regulator of renal water reabsorption from aldosterone as the Na⁺ regulator, despite both rising in volume contraction.",
+      "source_wording": "It is ADH that regulates water reabsorption ... not aldosterone ... It’s key that you understand that and know that.",
+      "exact_scope": "The cited R8 mechanism or interpretation, not every related pathology or possible clinical application.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 6 Tran.pdf",
+      "source_location": "Part 6 p. 1",
+      "local_visible_destination": "Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

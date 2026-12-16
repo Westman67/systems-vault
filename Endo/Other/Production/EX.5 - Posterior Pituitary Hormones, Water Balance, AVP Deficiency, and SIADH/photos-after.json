@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+  "system": "Endo",
+  "lecture_id": "EX.5",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.5 Posterior Pituitary hormones, Water Balance, AVP deficiency, SIADH",
+  "asset_count": 2,
+  "exact_duplicate_groups": [],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 2,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 0
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": "Transport and Receptor Binding.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.5 Posterior Pituitary hormones, Water Balance, AVP deficiency, SIADH/Transport and Receptor Binding.png",
+      "sha256": "76179c2450cb0e42b0f9d4bbe99fecc5fc49cb8a65b912c0df6beb58e0715fcf",
+      "bytes": 176436,
+      "mtime_ns": 1795308848610756988,
+      "status": "integrated"
+    },
+    {
+      "source": "Water Regulation.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.5 Posterior Pituitary hormones, Water Balance, AVP deficiency, SIADH/Water Regulation.png",
+      "sha256": "da18b404a3f2a51705c35e54e3ecfd9a9ca6d8f854a09312542b35a9a7fbbfb5",
+      "bytes": 183727,
+      "mtime_ns": 1795308863991353799,
+      "status": "integrated"
+    }
+  ]
+}

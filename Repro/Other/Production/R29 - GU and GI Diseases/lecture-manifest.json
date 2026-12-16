@@ -1,0 +1,112 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "Case packet, follow-up answer guide, and compiled Cases deck reconciled into the canonical note and routed study layers. The supplied title is GU and GI Diseases although the packet covers GU and GYN systems. No lecturer transcript or lecturer emphasis statements were supplied. The Cases deck is a derived review that reuses earlier Repro visuals and was audited as a user-compiled source. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R29",
+  "title": "GU and GI Diseases",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R29 GU and GI Diseases RLS.pdf",
+      "size": 1991856,
+      "mtime_ns": 1794491615036167060,
+      "sha256": "e5c20596d3738730e237adca852c59a804030c10062ff5c4649513fcf1a01609",
+      "page_count": 12
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R29 GU and GI Diseases 2.pdf",
+      "size": 10915834,
+      "mtime_ns": 1794491615043813976,
+      "sha256": "0691e6ddb1cb9782d700add81d52c4619df91a0dc3809606a9362ca6209a57b4",
+      "page_count": 13
+    },
+    {
+      "kind": "study_deck",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R29 Cases.pdf",
+      "size": 61228648,
+      "mtime_ns": 1794491615069828966,
+      "sha256": "4fd6416b0abe00d5645ed0b3fae3f8c96709a8597c49ab9ea730f17dad44f6e0",
+      "page_count": 67
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R29 GU and GI Diseases - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions.md",
+      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md",
+      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R29 - GU and GI Diseases/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-12T09:28:07.840182-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R29",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R29/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "e5c20596d3738730e237adca852c59a804030c10062ff5c4649513fcf1a01609"
+    },
+    "image_count": 15,
+    "reviewed_count": 15,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Case 1 Pleural Fluid Cytology A - Histology.png",
+      "Case 1 Pleural Fluid Cytology B - Histology.png",
+      "Case 2 Cervix - Gross.png",
+      "Case 2 Pap Smear 1 - Histology.png",
+      "Case 2 Pap Smear 2 - Histology.png",
+      "Case 2 Pap Smear 3 - Histology.png",
+      "Case 3 Vaginal Biopsy High Power - Histology.png",
+      "Case 3 Vaginal Biopsy Low Power - Histology.png",
+      "Case 3 Vaginal Biopsy Medium Power - Histology.png",
+      "Case 4 Prostate High Power - Histology.png",
+      "Case 4 Prostate Low Power - Histology.png",
+      "Case 5 Bladder Biopsy 1 - Histology.png",
+      "Case 5 Bladder Biopsy 2 - Histology.png",
+      "Case 5 Urine Cytology - Urine Microscopy.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R29",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R29",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R29"
+  }
+}

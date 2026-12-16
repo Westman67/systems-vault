@@ -1,0 +1,192 @@
+{
+  "schema_version": 4,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P7",
+  "title": "Gas Exchange, Part 2 - Causes of Hypoxemia",
+  "build_scope": "notes",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) RLS.pdf",
+      "size": 4490570,
+      "mtime_ns": 1787148696387607358,
+      "sha256": "cd8e85b0c270994b9f62580d5b86c5365e80bcb03044713714ad7ae2d1dc0f3d",
+      "page_count": 90
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) Notes.pdf",
+      "size": 1288722,
+      "mtime_ns": 1787148696877878037,
+      "sha256": "43a2db8822bef78f9956821aa510e65ad9d6d7109c6ea9b8f417b4534b2e9204",
+      "page_count": 15
+    },
+    {
+      "kind": "lecture-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Causes Of Hypoxemia Lecture Slides.pdf",
+      "size": 24212785,
+      "mtime_ns": 1787457352035561984,
+      "sha256": "8ea1c3704f511fa107ceeee8c8d8c6c523c3924a46c75482b00b6a75ec2b3eb2",
+      "page_count": 60,
+      "classification_note": "Not independently re-read for this notes-only build; same underlying deck as the RLS without the lecturer's live annotations, per the same convention used for P6."
+    },
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) Aa Gradient.pdf",
+      "size": 202915,
+      "mtime_ns": 1787148699920284128,
+      "sha256": "0c4065a5d3fd60220f1b7ec19e495c25a68fbb70fb84b2ba7c5cd710d928fdc6",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 1 Tran.pdf",
+      "size": 14357,
+      "mtime_ns": 1787149051111014908,
+      "sha256": "9b9dc23ccae84af7660d62500e488da89ac3c5e11a803450da437712b35229d0",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 2 Tran.pdf",
+      "size": 19742,
+      "mtime_ns": 1787149089589040958,
+      "sha256": "7d413cc9f7bc70be99e9d3475c171b50e1aba210ca3876cf52e8cc18794ae8e4",
+      "page_count": 4
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 3 Tran.pdf",
+      "size": 27473,
+      "mtime_ns": 1787149253135457687,
+      "sha256": "6141a62d3a4ca389df42df6f430d34fc5acfefa09cd6daaec01e7cdfc03fa1be",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 4 Tran.pdf",
+      "size": 38130,
+      "mtime_ns": 1787149300821386425,
+      "sha256": "c524be91bafde9373ec36d24538ddec2cf68d8989860ac179dde78553ba522ca",
+      "page_count": 5
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 5 Tran.pdf",
+      "size": 14662,
+      "mtime_ns": 1787149344999764072,
+      "sha256": "a05b3768c95247071e1699f4d033bdc9a446e09f6a39c609d31cc6df3f0be8e7",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 6 Tran.pdf",
+      "size": 15680,
+      "mtime_ns": 1787149439072625059,
+      "sha256": "3988402116cc8f1f1ded84ac632fea6c6cbe24c376efb375eb24c01860392412",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 7 Tran.pdf",
+      "size": 25921,
+      "mtime_ns": 1787149483154943184,
+      "sha256": "c645dab2f381888327af4ea2ae327d8a06c3ea9bbf43543abf38d641db73856a",
+      "page_count": 3
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 8 Tran.pdf",
+      "size": 13982,
+      "mtime_ns": 1787149522424616333,
+      "sha256": "d304ae52685dfb1b3e77c99ba17ee78ce62f9f00039b221cbcb348606386405a",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 9 Tran.pdf",
+      "size": 28845,
+      "mtime_ns": 1787149623936449032,
+      "sha256": "9f3051d285ad26612c454a18615c958dd98b711b7489efbd93426542b787dd1b",
+      "page_count": 3
+    }
+  ],
+  "source_slide_count": 90,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia.md",
+      "Pulmonary/Study Material/Concepts/Why shunt causes hypoxemia that supplemental oxygen cannot fully correct.md",
+      "Pulmonary/Study Material/Concepts/How gravity creates three ventilation-perfusion zones in the lung.md",
+      "Pulmonary/Study Material/Concepts/Why a high V-Q region cannot compensate for a low V-Q region.md",
+      "Pulmonary/Study Material/Concepts/How each cause of hypoxemia responds to oxygen and hyperventilation.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "integration": [
+      "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
+    ],
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/lecturer-emphasis-ledger.json",
+    "detailed_notes": "Pulmonary/Lecture/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/P7 - Detailed Notes.md"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "reason": "First vault-complete build for this lecture."
+  },
+  "validation": {
+    "status": "notes_only",
+    "picture_quiz_extraction_produced": true,
+    "downstream_notes_updated": true,
+    "checker": {
+      "command": "python3 .claude/skills/vault-complete/scripts/check_vault.py . --mode study-guide --system Pulmonary && python3 .claude/skills/vault-complete/scripts/check_vault.py . --mode topics --system Pulmonary && python3 .claude/skills/vault-complete/scripts/check_vault.py . --mode general"
+    },
+    "checked_at": "2026-08-23",
+    "topic_exam_guidance_complete": true,
+    "source_review_complete": true,
+    "unresolved_educational_units": 0
+  },
+  "integration_candidates": [
+    {
+      "id": "P7-alveoli-ventilated-integration",
+      "title": "How structure, surfactant, resistance, and mechanics keep alveoli ventilated",
+      "lectures": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "domains": [
+        "Histology",
+        "Physiology",
+        "Pathology",
+        "Diagnostics"
+      ]
+    }
+  ],
+  "omissions": [
+    "P7 Lecture Slides.pdf not independently re-read; treated as a duplicate of the annotated RLS deck.",
+    "A combined P5/P6/P7-adjacent practice quiz exists in Lectures/PQs with ambiguous naming ('P5:6 Gas Exchange - Part 2 - Causes Of Hypoxemia... Practice quiz.pdf') and was not scoped into this build."
+  ],
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  },
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  }
+}

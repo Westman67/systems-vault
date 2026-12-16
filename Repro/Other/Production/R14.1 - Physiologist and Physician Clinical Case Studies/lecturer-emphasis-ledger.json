@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R14.1",
+  "generated_at": "2026-11-06T22:26:01-05:00",
+  "items": [
+    {
+      "emphasis_id": "R14.1-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Labor needs both regular contractions and cervical change, and the definition is a third-year question on the first day",
+      "source_wording": "what's the definition of labor? There are two parts to it",
+      "exact_scope": "Definition of labor",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.1-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the three signs of placental separation because they are always asked",
+      "source_wording": "this is the thing that they'll always ask you. What are the three signs of placental separation",
+      "exact_scope": "Lengthening cord, gush of blood, and change in uterine shape",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 13",
+      "local_visible_destination": "Repro/Lecture/R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R14.1-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "APGAR scores appear on Step 1",
+      "source_wording": "in my review of what's on Step 1, there seems to be APGAR scores on there",
+      "exact_scope": "APGAR score",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R14.2 Puberty Case Study Tran.pdf",
+      "source_location": "Transcript p. 13",
+      "local_visible_destination": "Repro/Lecture/R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

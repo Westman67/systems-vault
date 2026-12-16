@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P4",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Breathing mechanics depend on changes in intra-alveolar and intrapleural pressure; their difference is transmural pressure.",
+      "source_wording": "The key to understanding how we breathe is how pressures change; the critical pressures are intra-alveolar and intrapleural pressure.",
+      "exact_scope": "The cue covers the named pressures, their changes during inspiration and expiration, and their transmural difference.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) RLS.pdf",
+      "source_location": "RLS page 7",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P4-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Remember lung compliance as change in volume divided by change in pressure, ΔV/ΔP.",
+      "source_wording": "Remember the equation for compliance. Compliance is equal to the change in volume versus the change in pressure.",
+      "exact_scope": "The cue applies to the compliance relationship and interpreting its volume and pressure axes.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3, page 2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P4-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

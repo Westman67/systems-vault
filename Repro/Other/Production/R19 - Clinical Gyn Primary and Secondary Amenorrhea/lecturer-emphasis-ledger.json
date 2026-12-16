@@ -1,0 +1,302 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R19",
+  "generated_at": "2026-11-09T09:52:06-05:00",
+  "items": [
+    {
+      "emphasis_id": "R19-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Secondary amenorrhea is much more clinically important than primary amenorrhea",
+      "source_wording": "It's much more clinically important",
+      "exact_scope": "Why the lecture starts with secondary amenorrhea, and oligomenorrhea shares its differential",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript pp. 2–3",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The LH surge causes ovulation",
+      "source_wording": "That's a very easy and common question",
+      "exact_scope": "LH surge and ovulation in the cycle",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 5",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The three hypothalamic etiologies of anorexia, excessive exercise, and stress are a very common test thing",
+      "source_wording": "this is a very common test thing, these three etiologies",
+      "exact_scope": "Functional hypothalamic amenorrhea causes",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The five prolactinoma symptoms must be known",
+      "source_wording": "everybody has to know these things",
+      "exact_scope": "Galactorrhea, amenorrhea, infertility, headache, and visual change",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 7; RLS p. 43",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The systematic order is TSH and prolactin first and then a progestin challenge before FSH and LH",
+      "source_wording": "This is the book way to do it. This is the test question way to do it",
+      "exact_scope": "Order of tests in the secondary amenorrhea algorithm",
+      "qualifiers": [
+        "Symptoms such as hot flashes may justify earlier FSH testing in practice"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 14; Lecture Slides p. 19",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "PCOS and PMOS are very important for their long-term concerns",
+      "source_wording": "it's very important, it has long-term concerns",
+      "exact_scope": "Long-term morbidities of PMOS",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 11; RLS p. 74",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Multiple HSG filling defects after pregnancy termination are classic for Asherman syndrome and a single defect points to a polyp or submucous fibroid",
+      "source_wording": "that, in a test question",
+      "exact_scope": "HSG interpretation with the amenorrhea history",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 13; Lecture Slides p. 44",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Sheehan syndrome is common in test questions and ability to breastfeed separates it from Asherman syndrome",
+      "source_wording": "a lot of test questions. Those are that common",
+      "exact_scope": "Postpartum hemorrhage with amenorrhea",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript pp. 15–16; Lecture Slides p. 57",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The terms hypergonadotropic and hypogonadotropic hypogonadism may be thrown at students in test questions",
+      "source_wording": "they might throw these words into test",
+      "exact_scope": "FSH-based localization of amenorrhea",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript pp. 14–15",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Turner stigmata are test question buzzwords",
+      "source_wording": "these are all test question buzzwords",
+      "exact_scope": "Short stature, widely spaced nipples, and elbow carrying angle change",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 21; RLS p. 163",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "An imperforate hymen presenting with urinary retention could be a test question",
+      "source_wording": "it could be a test question",
+      "exact_scope": "Hypothetical presentation from a large hematocolpos",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 18; RLS p. 130",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-12",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Kallmann syndrome is excluded from examination coverage",
+      "source_wording": "This specific condition is explicitly excluded from examination coverage",
+      "exact_scope": "Kallmann syndrome slides",
+      "qualifiers": [
+        "The transcript wording is garbled and appears to name Kallmann syndrome as not on the test"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 81; Transcript p. 23",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-13",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The practice cases the lecturer had no time to do will not be on the test",
+      "source_wording": "it will not be on your test",
+      "exact_scope": "The unanswered practice questions at the end of the lecture",
+      "qualifiers": [
+        "Exact scope of the questions is inferred from context"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Transcript p. 23",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-14",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The details of the May 2026 PMOS naming change are not expected",
+      "source_wording": "students are not expected to know the details of the May 2026 naming change",
+      "exact_scope": "The renaming of PCOS to PMOS",
+      "qualifiers": [
+        "The diagnostic criteria are not excluded"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 33; Transcript p. 10",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-15",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The exact duration of the progestin challenge need not be memorized",
+      "source_wording": "10 days, 5 days, 12, doesn't matter",
+      "exact_scope": "Duration of progestin administration",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R19 Clinical Gyn Primary and Secondary Amenorrhea Tran.pdf",
+      "source_location": "Lecture Slides p. 26; Transcript p. 9",
+      "local_visible_destination": "Repro/Lecture/R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

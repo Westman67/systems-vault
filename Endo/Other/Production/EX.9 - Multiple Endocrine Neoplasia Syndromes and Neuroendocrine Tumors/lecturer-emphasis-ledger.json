@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "lecture_id": "EX.9",
+  "generated_at": "2026-11-21T22:12:12-05:00",
+  "items": [
+    {
+      "emphasis_id": "EX.9-EMPH-01",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The explanations of Wilms tumor, rhabdomyosarcoma, and retinoblastoma in the neuroblastoma question are of clinical relevance but are not for the endocrine module exam",
+      "source_wording": "Not for endocrine module exam but of clinical relevance",
+      "exact_scope": "Covers only the other-option explanations of review question 5, meaning Wilms tumor, rhabdomyosarcoma, and retinoblastoma. It does not cover neuroblastoma itself.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors.pdf",
+      "source_location": "EX.9 Brick, review question 5 explanation",
+      "local_visible_destination": "Endo/Lecture/EX RXBricks/EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

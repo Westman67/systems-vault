@@ -1,0 +1,118 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers. The RLS outline repeats the first-hour objectives. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R23",
+  "title": "Clinical GU II",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II RLS.pdf",
+      "size": 4229187,
+      "mtime_ns": 1794259397204634124,
+      "sha256": "606f0b0bf448aa12191946fc32e325f578e99de4abf5e23c24af482fa582f979",
+      "page_count": 50
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II.pdf",
+      "size": 9729561,
+      "mtime_ns": 1794426081380765282,
+      "sha256": "c879099b8b7f9d9fbd7080a42e704da653ef3da5b005b0fd122cb0d97ecc3ba5",
+      "page_count": 52
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II Tran.pdf",
+      "size": 84670,
+      "mtime_ns": 1794268896433155282,
+      "sha256": "aa216850bce2557cf043fac516b5ba71573756bbadad285fa171c9dc29fd119a",
+      "page_count": 13
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R23 Clinical GU II - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Urinary Tract Infection Types and Management.md",
+      "Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Phenazopyridine.md",
+      "Repro/Study Material/Drugs/Phenylephrine.md"
+    ],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Urinary Tract Infection and Incontinence.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R23 - Clinical GU II/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T23:24:06.633161-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R23",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R23/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "606f0b0bf448aa12191946fc32e325f578e99de4abf5e23c24af482fa582f979"
+    },
+    "image_count": 44,
+    "reviewed_count": 44,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Anticholinergic Side Effects - Diagram.png",
+      "Artificial Urinary Sphincter - Diagram.png",
+      "Bacteriology Pie Charts - Diagram.png",
+      "Bladder Blood Clot With Catheter Balloon - CT.png",
+      "Bladder Wall Cross-Section - Diagram.png",
+      "Gross Hematuria Color Grades - Diagram.png",
+      "Male Sling Pelvis - Diagram.png",
+      "Male Urethra Segments and Epithelium - Diagram.png",
+      "Mesh Slings Retropubic and Transobturator - Diagram.png",
+      "Nerve Pathways and OAB Treatment Mode of Action - Diagram.png",
+      "Neural Control of Voiding - Diagram.png",
+      "Neurologic Control of Lower Urinary Tract - Diagram.png",
+      "OAB Treatment Continuum - Diagram.png",
+      "Obstructive Pyelonephritis Stent - Diagram.png",
+      "Overfull Bladder Sagittal CT - CT.png",
+      "Penile Anatomy - Diagram.png",
+      "Percutaneous Nephrostomy - Diagram.png",
+      "SUI Treatment Continuum Women - Diagram.png",
+      "Stress Incontinence Mechanism - Diagram.png",
+      "Urinary Tract Overview - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R23",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R23",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R23"
+  }
+}

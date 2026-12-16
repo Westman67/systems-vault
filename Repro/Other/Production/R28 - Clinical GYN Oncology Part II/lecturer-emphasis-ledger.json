@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R28",
+  "generated_at": "2026-11-12T09:19:35.869440-05:00",
+  "items": [
+    {
+      "emphasis_id": "R28-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A visible cervical lesion needs a biopsy and not just a Pap test",
+      "source_wording": "Important to note that any visible lesion you see on the cervix, you should biopsy, not just do a pap smear",
+      "exact_scope": "Any gross cervical lesion, with a Pap smear alone for patients without a lesion",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R28-EMPH-02",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The details of cervical cancer staging do not need to be memorized, only the general relationship between tumor extent and stage",
+      "source_wording": "staging, you probably don't need to know too much of the details, but kind of the big takeaway is that stage 1 is confined to the cervix",
+      "exact_scope": "FIGO stage subdivisions, while stages I to IV by extent are the takeaway",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R28-EMPH-03",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The detailed GTN staging and scoring system is above the expected level for the lecture",
+      "source_wording": "I'm not going to get into all the staging, because it's above your level",
+      "exact_scope": "GTN staging and FIGO scoring",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

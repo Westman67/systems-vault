@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P37",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) RLS.pdf": "615c15a1707020b9ed387516d2492e894c86233eb116b1eaad293ed4dd38fe65",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Lecture Slides.pdf": "2ff136a3e3c730dbd3e64678e473ce8ea44d5bdee51a42b120864603412f5f38",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf": "21f6e0625d60fa1de32525df22f1ee6616524085642efbe3d94cb28f62c066ad"
+  },
+  "exam_core": [
+    "verify demographic entry and curve quality before numbers",
+    "use FEV1/FVC first for obstruction",
+    "confirm restriction with low TLC",
+    "know that spirometry cannot measure RV, FRC, or TLC",
+    "use inspiratory and expiratory morphology to localize large-airway obstruction"
+  ],
+  "topic_routes": [
+    "Physiology",
+    "Diagnostics",
+    "Clinical"
+  ],
+  "concepts": [
+    "How spirometry quality artifacts distort interpretation",
+    "How inspiratory and expiratory flow-volume limbs localize airway obstruction",
+    "How spirometry separates obstructive from restrictive disease",
+    "Which lung volumes cannot spirometry measure",
+    "How intrinsic and extrinsic tracheomalacia differ"
+  ],
+  "integration": [
+    "How symptoms and flow-volume loops distinguish asthma from upper-airway obstruction"
+  ],
+  "drugs": [
+    "Albuterol"
+  ],
+  "organisms": [],
+  "visual_targets": [
+    "spirometry equipment and peak-flow zones",
+    "lung-volume measurement limits",
+    "normal flow-volume and volume-time curves",
+    "quality artifacts",
+    "obstructive versus restrictive patterns",
+    "bronchodilator reversibility",
+    "variable extrathoracic, fixed, and variable intrathoracic obstruction",
+    "hyperinflation and air trapping",
+    "BPD developmental obstruction"
+  ],
+  "unresolved": []
+}

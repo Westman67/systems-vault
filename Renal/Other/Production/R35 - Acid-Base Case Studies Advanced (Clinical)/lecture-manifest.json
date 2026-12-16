@@ -1,0 +1,121 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R35",
+  "title": "Acid-Base Case Studies Advanced (Clinical)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R35 Acid-Base Case Studies Advanced (Clinical) RLS.pdf",
+      "size": 749644,
+      "mtime_ns": 1792181795534565567,
+      "sha256": "e85f689469d0ff9a9759e0b8e7172179034c149e642d0ca100b67d0c4b9236b0",
+      "page_count": 18
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R35 Acid-Base Case Studies Advanced (Clinical) Lecture Slides.pdf",
+      "size": 8852149,
+      "mtime_ns": 1792262184301569801,
+      "sha256": "cfa3b1dc103e9e958b4a2fb5f72171e98d21fe4a1c64a9870790752a5504fb93",
+      "page_count": 26
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R35 cont. Acid-Base Case Studies Advanced (Clinical) Lecture Slides.pdf",
+      "size": 6814771,
+      "mtime_ns": 1792262295389677938,
+      "sha256": "864bfc504b567f72710a108fd6d8c0311e1d4ada1110104316af39625182ce1e",
+      "page_count": 27
+    },
+    {
+      "kind": "pre_lecture",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R35 Acid-Base Case Studies Advanced (Clinical) Pre Lecture.pdf",
+      "size": 1767093,
+      "mtime_ns": 1792253669079114209,
+      "sha256": "b4c7ba9f784909b327ce49fe0aba32add97a0654f81d26206ad924ea8e182b04",
+      "page_count": 11
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R35 Acid-Base Case Studies Advanced (Clinical) Tran.pdf",
+      "size": 88272,
+      "mtime_ns": 1792181805886792233,
+      "sha256": "13c0ed64077ff8a152f3ad0141c5bd3cea69b70f407f359143ddde5031a32833",
+      "page_count": 15
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R35 Acid-Base Case Studies Advanced (Clinical) - Pre-Lecture Prep Video (Acid-Base) Tran.pdf",
+      "size": 23655,
+      "mtime_ns": 1792255078764040190,
+      "sha256": "2a8a780a7f368127daae067002367c0eb47e2309981c79e6706df70b02b3d32a",
+      "page_count": 3
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "topics": [
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Renal Acid-Base Handling.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Acetazolamide.md",
+      "Renal/Study Material/Drugs/Furosemide.md",
+      "Renal/Study Material/Drugs/Sodium Bicarbonate.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R35 - Acid-Base Case Studies Advanced (Clinical)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-17T14:55:58-04:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R35 - Acid-Base Case Studies Advanced (Clinical)",
+    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R35 - Acid-Base Case Studies Advanced (Clinical)/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "e85f689469d0ff9a9759e0b8e7172179034c149e642d0ca100b67d0c4b9236b0",
+      "LectureSlides": "cfa3b1dc103e9e958b4a2fb5f72171e98d21fe4a1c64a9870790752a5504fb93",
+      "ContinuedSlides": "864bfc504b567f72710a108fd6d8c0311e1d4ada1110104316af39625182ce1e",
+      "PreLecture": "b4c7ba9f784909b327ce49fe0aba32add97a0654f81d26206ad924ea8e182b04"
+    },
+    "image_count": 82,
+    "reviewed_count": 82,
+    "verified": true
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R35 - Acid-Base Case Studies Advanced (Clinical)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R35 - Acid-Base Case Studies Advanced (Clinical)/_pictures-by-lecture.json",
+    "candidates_inspected": 21,
+    "selected": 10,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No local visual independently depicts the R35 case-specific numerical tables; complete R35 lecture slide exports provide those."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R35"
+  }
+}

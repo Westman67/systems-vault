@@ -1,0 +1,81 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E30",
+  "title": "Adrenal Disorders Blank Case Studies",
+  "lecturer": "Not established in supplied RLS",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+      "size": 554981,
+      "mtime_ns": 1796835464230049323,
+      "sha256": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd",
+      "page_count": 37
+    },
+    {
+      "kind": "practice_questions",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E30 Adrenal Disorders Blank Case Studies.pdf",
+      "size": 114413,
+      "mtime_ns": 1796761897243475072,
+      "sha256": "18e501a2aa36f171b5b0860e5a5dc57d61d476487b31830922999d97ca8e6258",
+      "page_count": 3
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes.md",
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E30 - Adrenal Disorders Blank Case Studies/lecturer-emphasis-ledger.json",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "topics": [
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Clinical.md"
+    ],
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Adrenal Disorders.md"
+    ],
+    "organisms": "Endo/Study Material/Organisms/Organisms Mentioned.md",
+    "organism_evidence": "Endo/Other/Production/organism-evidence.json",
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-09T15:06:14.244448-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E30",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E30/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd"
+    },
+    "image_count": 33,
+    "reviewed_count": 33,
+    "verified": true
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E30 - Adrenal Disorders Blank Case Studies",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E30 - Adrenal Disorders Blank Case Studies/_pictures-by-lecture.json",
+    "candidates_inspected": 81,
+    "selected": 10,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images"
+  }
+}

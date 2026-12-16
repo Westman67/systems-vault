@@ -1,0 +1,145 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E25",
+  "title": "Adrenal Pathology",
+  "lecturer": "Dr. Tetyana Cheairs",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E25 Adrenal Pathology RLS.pdf",
+      "size": 23779470,
+      "mtime_ns": 1796761167282582790,
+      "sha256": "9eab81a286f0aed24d394b8d472f9ba612aecec0de3831b7f0a995539c59c18c",
+      "page_count": 66
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E25 Adrenal Pathology Lecture Slides.pdf",
+      "size": 42347626,
+      "mtime_ns": 1796834868260193470,
+      "sha256": "4308b3bfe270a19558be7f8a99105ec99684b07109d78578baa81185461b41fe",
+      "page_count": 50
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E25 Adrenal Pathology - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Adrenal Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "organism_evidence": "Endo/Other/Production/organism-evidence.json",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
+      "Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
+      "Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
+      "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E25 - Adrenal Pathology/lecturer-emphasis-ledger.json",
+    "organisms": "Endo/Study Material/Organisms/Organisms Mentioned.md"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-09T16:47:37-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E25 Merged RLS",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E25 Merged RLS/_extraction_index.csv",
+    "source_sha256": {
+      "E25 RLS": "9eab81a286f0aed24d394b8d472f9ba612aecec0de3831b7f0a995539c59c18c"
+    },
+    "image_count": 164,
+    "reviewed_count": 164,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Addison Disease Hand Hyperpigmentation - Clinical Photo.png",
+      "Adrenal Adenoma - CT.png",
+      "Adrenal Gland Anatomy - Diagram.png",
+      "Adrenal Glands Cut Section in Addison Disease - Gross.png",
+      "Adrenal Hormone Regulation Axes - Diagram.png",
+      "Adrenal Hyperplasia Gross Patterns Labeled - Diagram.png",
+      "Adrenal Hyperplasia Histology Patterns Labeled - Diagram.png",
+      "Adrenal Insufficiency Diagnostic Workup - Algorithm.png",
+      "Adrenal Insufficiency HPA Axis - Diagram.png",
+      "Adrenal Metastases Primary Sites - Diagram.png",
+      "Adrenal Steroidogenesis Pathway - Diagram.png",
+      "Adrenocortical Adenoma - Gross.png",
+      "Adrenocortical Adenoma - Histology.png",
+      "Adrenocortical Carcinoma - CT.png",
+      "Adrenocortical Carcinoma Cut Surface - Gross.png",
+      "Adrenocortical Carcinoma Diagnosis and Risk - Algorithm.png",
+      "Adrenocortical Carcinoma High Power - Histology.png",
+      "CAH Newborn Screening - Algorithm.png",
+      "CAH Steroid Synthesis Pathway - Diagram.png",
+      "Caseating Granuloma of Adrenal - Gross.png",
+      "Congenital Adrenal Hyperplasia - CT.png",
+      "Cushing Syndrome Clinical Features - Diagram.png",
+      "Cushing Syndrome Diagnostic Workup - Algorithm.png",
+      "Cushing Syndrome Etiologies - Diagram.png",
+      "Cushing Syndrome Morphology Comparison - Diagram.png",
+      "Hirsutism - Clinical Photo.png",
+      "Hyperaldosteronism Morphology Comparison - Diagram.png",
+      "INSS Neuroblastoma Staging - Diagram.png",
+      "Meningococcemia Petechial Rash - Clinical Photo.png",
+      "Neuroblastic Tumor Classification - Diagram.png",
+      "Neuroblastoma Abdomen - CT.png",
+      "Neuroblastoma Cut Surface - Gross.png",
+      "Neuroblastoma Homer-Wright Pseudorosettes - Histology.png",
+      "OG Pheochromocytoma Evaluation - Algorithm.png",
+      "Pheochromocytoma Cell Nests Labeled - Histology.png",
+      "Pheochromocytoma Cut Surface - Gross.png",
+      "Pheochromocytoma Neurosecretory Granules - EM.png",
+      "Pheochromocytoma T1 MRI - Radiograph.png",
+      "Primary Aldosteronism Diagnostic Criteria - Algorithm.png",
+      "Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.png",
+      "Waterhouse-Friderichsen Syndrome Adrenal - Histology.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E25 - Adrenal Pathology",
+    "note": "The supplied RLS is a merged edition, the updated deck plus 7 original-deck slides inserted at PDF pp. 7, 22, 37, 39, 49, 56, and 60. The earlier E25 and E25 New RLS exports did not match the merged hash, so a new export was built by remapping the curated crops of the new-RLS export to merged page numbers and taking the original-deck crops from the older export. Uncaptioned crops were pixel-checked against the merged PDF pages and the captioned composites and original-deck items were reviewed on contact sheets, and the 41 embedded figures were examined more closely. The Pheochromocytoma Cell Nests Labeled image has a webcam notch in the source slide that clips one label. The Lecture Slides PDF re-renders the RLS slides with typed commentary, which is carried into the note. The earlier E25 and E25 New RLS folders were left untouched. A four-edge QA pass found the Cushing Syndrome Diagnostic Workup algorithm truncated in the original export; it was re-cropped from the immutable merged RLS PDF p. 18 and rechecked at full size on all four edges. The export index and vault media copy now match the repaired image"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E25 - Adrenal Pathology",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E25 - Adrenal Pathology/_pictures-by-lecture.json",
+    "candidates_inspected": 53,
+    "selected": 28,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library figure for hyperaldosteronism morphology, spironolactone bodies, adrenocortical carcinoma, adrenal metastases, Zellballen histology, pigmented nodular disease, Waterhouse-Friderichsen syndrome, or INSS staging, and the E25 slide export covers these",
+      "The library tables give ARR cut-offs of above 20 and below 10 that differ from the lecturer's spoken value above 30"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E25",
+    "note": "61 PNG captures are currently present directly in the manual E25 folder, alongside separate sibling E25 - Adrenal Pathology and E25 New RLS folders. Recorded as supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

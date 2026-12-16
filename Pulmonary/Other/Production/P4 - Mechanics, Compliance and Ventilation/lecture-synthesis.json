@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P4",
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "title": "Mechanics, Compliance and Ventilation",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) RLS.pdf": "9265cb43281ec8114037591d6d5a5235526209c5f893bbf9a4201b9e943aeadd",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf": "bf5fc3782ed77484335fe8161714051667a44e71d65d7475fd26799f0cac713d",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Mechanics, Compliance And Ventilation Lecture Slides.pdf": "add935f3610c2a3c65e5844e82c9c11554472777381706acca74bb4a52fc2ffd",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 1 Tran.pdf": "6888b146b8297464b251f6e32277ab2085dccb551bc70cd52c39e2cf38ddfe3b",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf": "43d771fb4fac29d4c20c0f268e5c1fb635cebf41dc7f24dbce7b911d440f191d",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf": "3ef12818c32830bbb871fba3bbe19061e835dc5aed774f6bebd2fb53b36a83b8",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf": "27f776d036189450d4c0e4f95bf72745f07a10ea5da18ac826c2657811623e3b",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Breathing Animation.pdf": "ac4e56e211b625731ae46e0baa639a6f6307cd9d0c8f0d66d79f5b9d00a99251",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/alveolar-and-pleural-pressures-tidal-breathing.png": "ca1795d4d92e979eaf1555127d83bf6851f9caabe41582d130747907aad4a553",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/chest-wall-lung-combined-compliance-curves.png": "a5bfa65b25724d706fd25d0a058f0a6c0521919eb106e63db335e92e22ea5a9a",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/low-tidal-volume-dead-space-ventilation.png": "f73214a3d70fcbf3efa1d3b2ba7e6791624b9a0799c33dd34ff622339e8a20a7"
+  },
+  "objectives": [
+    "Describe the role of pressure gradients (including intra-alveolar pressure and intrapleural pressure) that allow for inhalation and exhalation to occur. Explain how these gradients are created.",
+    "Describe lung transmural pressure (also called transpulmonary pressure) and how to calculate it.",
+    "Define and summarize lung compliance (including hysteresis), and how it is affected by lung volumes.",
+    "Summarize the pressure-volume (compliance) curves for the lungs, chest wall, and respiratory system.",
+    "Compare and contrast the different types of dead space, and total vs. alveolar ventilation.",
+    "Explain what occurs during different types of pneumothoraxes and how they affect intrapleural pressure."
+  ],
+  "exam_core": [
+    "Air flows when alveolar pressure differs from atmospheric pressure.",
+    "FRC is the balance of inward lung and outward chest-wall recoil.",
+    "Alveolar ventilation subtracts dead space from each tidal breath before multiplying by rate."
+  ],
+  "topic_routing": {
+    "Physiology": [],
+    "Diagnostics": [],
+    "Clinical": [],
+    "Pathology": []
+  },
+  "concept_candidates": [
+    "How pressure changes drive a normal breath",
+    "How FRC balances lung and chest wall recoil",
+    "Why rapid shallow breathing wastes ventilation"
+  ],
+  "integration_candidates": [
+    {
+      "title": "How structure, surfactant, resistance, and mechanics keep alveoli ventilated",
+      "lectures": [
+        "P1",
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "domains": [
+        "Histology",
+        "Physiology",
+        "Pathology"
+      ]
+    }
+  ],
+  "yellow_box_policy": "Preserve useful figure organization, reflow text-rich content when needed, and reserve no blank annotation margin.",
+  "omissions": [],
+  "validated": true,
+  "validated_at": "2026-08-21T14:07:44-04:00",
+  "atomic_unit_count": 244,
+  "updated_at": "2026-08-21T14:07:44-04:00",
+  "generated_at": "2026-09-12T11:55:33-04:00"
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P7",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The shunt summary slide contains the required distinctions among anatomic and physiologic shunts and their oxygen response.",
+      "source_wording": "Everything you need to know about shunts is pretty much on this slide.",
+      "exact_scope": "The emphasis applies to the shunt teaching on that summary slide, not unrelated material elsewhere.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3, page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P7-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the alveolar gas equation and A–a gradient to organize causes of hypoxemia.",
+      "source_wording": "Remember that critical equation.",
+      "exact_scope": "The cue applies to conceptual use of the alveolar gas equation and A–a gradient in hypoxemia.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2, page 2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P7-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The mixed arterial PO2 calculation shown in the shunt example is for understanding and is not tested.",
+      "source_wording": "The information on this calculation will not be on the exam; it is shown so you understand the mixing.",
+      "exact_scope": "Only the exact mixed-blood PO2 calculation is excluded; shunt physiology and oxygen response remain required.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3, page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P7-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+    },
+    {
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The age-predicted normal A–a gradient equation is not tested.",
+      "source_wording": "The age-predicted A–a gradient equation is not on the exam.",
+      "exact_scope": "The exclusion is the age-adjustment formula, not interpretation of a normal versus increased A–a gradient.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P7 Gas Exchange - Part 2 - Causes Of Hypoxemia (Physiology) Notes.pdf",
+      "source_location": "Notes page 4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P7-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Not%20Required"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

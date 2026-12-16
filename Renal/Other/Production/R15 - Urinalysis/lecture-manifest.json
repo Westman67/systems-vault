@@ -1,0 +1,96 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R15",
+  "title": "Urinalysis",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis RLS.pdf",
+      "size": 3062913,
+      "mtime_ns": 1791836245321328851,
+      "sha256": "687fcc5d238c9d2800f27a1fda3eb9e3b42e4e89c7b077906f97e274c70d2c9f",
+      "page_count": 46
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Lecture Slides.pdf",
+      "size": 10116881,
+      "mtime_ns": 1791842447608584658,
+      "sha256": "0c205874941674e6e9eac1f6f7c1a5659ab8c7a21ab12cdb8f33086317dccb65",
+      "page_count": 49
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Tran.pdf",
+      "size": 42093,
+      "mtime_ns": 1791842306955401127,
+      "sha256": "a07a0af7cd72d0f565d2e25a6814b9d595afa3442e89fb4c6a0c82ee71c4b32e",
+      "page_count": 11
+    },
+    {
+      "kind": "pre_lecture",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Pre Lecture.pdf",
+      "size": 1962262,
+      "mtime_ns": 1791836238942518035,
+      "sha256": "eb189c6ce3f050a1f38faac9f12c7762d5db1d3927a724932e4f3c601ced6bbc",
+      "page_count": 7
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Urinalysis Pattern Localization.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R15 - Urinalysis/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-13T11:36:12-04:00",
+    "source_cautions": [
+      "RLS p. 23 and transcript p. 7 differ on whether RBC casts exclusively prove glomerular bleeding.",
+      "RLS p. 35 incorrectly places Staphylococcus in a Gram-negative nitrite-converter list."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R15 - Urinalysis",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R15 - Urinalysis/_pictures-by-lecture.json",
+    "candidates_inspected": 16,
+    "selected": 10,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No verified local image of the R15 dipstick pad thresholds and SG interpretation.",
+      "No verified local image of indinavir, acyclovir, and sulfadiazine crystal comparison.",
+      "No verified local image of urine red-cell pigment separation by centrifugation."
+    ],
+    "verified": true,
+    "near_duplicates_skipped": 2
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R15",
+    "handoff_note": "27 user-supplied R15 captures are present. Quiz review and question generation remain separate and require prompt approval."
+  }
+}

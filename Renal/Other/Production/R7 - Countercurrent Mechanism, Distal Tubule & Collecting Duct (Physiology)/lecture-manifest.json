@@ -1,0 +1,210 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R7",
+  "title": "Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) RLS.pdf",
+      "size": 1552470,
+      "mtime_ns": 1790988443173684298,
+      "sha256": "ca50759a8866ae8e12f54eddb5bacbed1ecdf0e3439754ce383224629aa42c5a",
+      "page_count": 24
+    },
+    {
+      "kind": "professor-notes",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Notes.pdf",
+      "size": 1377223,
+      "mtime_ns": 1790988444621481090,
+      "sha256": "5b08f813d35d56224456e2ddc2241d23c1084760304a3cb3fb5399553b4fe07c",
+      "page_count": 17
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Lecture Slides.pdf",
+      "size": 7123951,
+      "mtime_ns": 1791137576664238868,
+      "sha256": "a82cf2ff14b66bbba236190b389400fe3404ec2ef7155beaf0ce9d217e3cef2b",
+      "page_count": 18
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 1 Tran.pdf",
+      "size": 15180,
+      "mtime_ns": 1791123830112013514,
+      "sha256": "ded13fec8827749943ee7d67874958c83603f59ea2f6339ef59f4809c461ff28",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 2 Tran.pdf",
+      "size": 26264,
+      "mtime_ns": 1791133339957316969,
+      "sha256": "603655b51734c0382a36c32253a5edbea4138834b3a5bc1beca7722cd6e40e50",
+      "page_count": 3
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 3 Tran.pdf",
+      "size": 53763,
+      "mtime_ns": 1791137301127925764,
+      "sha256": "3cc29d89c8138c941e3c9b30432dd1290de261a1e2b6c6b02cbddb39070b0061",
+      "page_count": 8
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 4 Tran.pdf",
+      "size": 16324,
+      "mtime_ns": 1791137473727717678,
+      "sha256": "faa8b89294740ddfeb6ac68488b6dd9680a96931b3a8ffa97dec8af20a484d29",
+      "page_count": 1
+    },
+    {
+      "kind": "quiz",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Quiz.pdf",
+      "size": 250363,
+      "mtime_ns": 1790988509690165553,
+      "sha256": "74baa5e848eac1e89ceafc04c8420496c13e87a3b9f41d5e7346820c66b2cc57",
+      "page_count": 4
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Pharmacology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration.md",
+      "Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Furosemide.md",
+      "Renal/Study Material/Drugs/Hydrochlorothiazide.md",
+      "Renal/Study Material/Drugs/Amiloride.md",
+      "Renal/Study Material/Drugs/Spironolactone.md",
+      "Renal/Study Material/Drugs/Mannitol.md"
+    ],
+    "integration": [
+      "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-04T15:47:38-04:00",
+    "source_cautions": [
+      "Professor Notes p. 13–14 contain an internally inconsistent α-intercalated-cell bicarbonate secretion verb; RLS p. 16, adjacent Notes text, transcript Part 3, and Lecture Slides p. 12 support reabsorption.",
+      "RLS/Notes group amiloride and spironolactone as targeting ENaC; Lecture Slides p. 14 distinguishes direct amiloride block from upstream spironolactone aldosterone antagonism.",
+      "RLS/transcript 20–30% hyperosmotic-gradient contribution and Notes p. 3 20–30% filtered-NaCl reabsorption have distinct denominators.",
+      "R7 quiz includes ADH/volume-regulatory contexts extending into R8; R7 introduction defers complete Mr. Krank hormone response to next lecture."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 32,
+    "selected": 5,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No master-library visual reproduces the exact R7 inner-medullary UT-A1/UT-A3 recycling sequence.",
+      "No master-library micrograph matches the R7 TAL, distal-cell, or collecting-duct fields; five manual quiz captures are a separate handoff."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7",
+    "capture_inventory": [
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Collecting Duct Lumen EM.png",
+        "sha256": "243f1426c26f754714ef567a67b61ed83b4e4694b7e4f542fd54f4edae0cd4ea",
+        "size": 335190
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Collecting Duct Lumen Histo.png",
+        "sha256": "1c42ee1003c4a08fa94ee1f390b1b38070de8d09d9e1bb479721121050c3b8bb",
+        "size": 251358
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Collecting Duct Principal and Intercalated Cells EM.png",
+        "sha256": "64d5befd070a746d3ecea560d050e0034e1be95c5b185b79fc472d6e415b01c2",
+        "size": 328044
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Distal Tubule Lumen EM.png",
+        "sha256": "b016e31ace5e3b438399f70f981750f056ad50c327a714323e19e500d46e7c00",
+        "size": 303367
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Distal Tubule Lumen Histo.png",
+        "sha256": "5e38009e690b7313a120823179e8fab41ec9de84ad763b647b971e98081ae6a3",
+        "size": 229083
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Collecting Duct Intercalated Cells Chart.png",
+        "sha256": "daeddc76b3ea15d4bfdbf7256780cf04ec0276f3f9a115e0b5d2ce8ac35e97b4",
+        "size": 317424
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Collecting Duct Intercalated Cells Diagram.png",
+        "sha256": "09fc88cad9019cc992326ccaa318ebcc6f1967c9d36f73d358ad855b8c183a02",
+        "size": 326569
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Collecting Duct Principal Cells Chart.png",
+        "sha256": "725e95f92f5d679e50cbecd0c505ee0a785f54c33e53e0430a00131298a51558",
+        "size": 284134
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Collecting Duct Principal Cells Diagram.png",
+        "sha256": "dbfe180cb9b613242782568fbd380643e5008593030937010344fba3b7019f8c",
+        "size": 285775
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Convoluted Distal Tubule Type 1 Cell Chart.png",
+        "sha256": "39afab1bc7b9c64d0c039fe683ec420d304c13fc9ca0ba89dd954c6ed1e8decf",
+        "size": 291457
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Convoluted Distal Tubule Type 1 Cell Diagram.png",
+        "sha256": "e4b9e706c01060ecda0052f1beb9b432cadd36be58eab3cede825c1704a6ae84",
+        "size": 229891
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Convoluted Distal Tubule Type 2 Cell Chart.png",
+        "sha256": "42e97555a89dd5eec1f75cd46fc6c63bb6c698e64c861c1dc6d41ae680b98bf0",
+        "size": 340833
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Convoluted Distal Tubule Type 2 Cell Diagram.png",
+        "sha256": "42bf5dd478325bd052a814097165ed682d4c84a81e3ec901c68dad76da4fa6c6",
+        "size": 241020
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R7/Straight Distal Transporter Na:Cl:K Co-Transporter Diagram.png",
+        "sha256": "0f17f0bd9d25ea151209a54824ba19041052fdd591e35c21930f2d9b9e93fc0c",
+        "size": 547284
+      }
+    ],
+    "quiz_status": "generated_and_validated",
+    "quiz_app_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal Quiz App",
+    "scored_source_count": 8,
+    "scored_question_count": 11,
+    "coverage": "partial; see quiz app data/coverage.json"
+  }
+}

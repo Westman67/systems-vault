@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R22",
+  "generated_at": "2026-10-14T21:47:21-04:00",
+  "items": [
+    {
+      "emphasis_id": "R22-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know that CAKUT accounts for the lecture’s 30–50% of childhood renal replacement therapy.",
+      "source_wording": "This is important to know.",
+      "exact_scope": "Know that CAKUT accounts for the lecture’s 30–50% of childhood renal replacement therapy.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) - Congenital Anomalies Tran.pdf",
+      "source_location": "Congenital transcript p. 1",
+      "local_visible_destination": "Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R22-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Monitoring for and treating UTI is very important in the lecture’s VUR-care framework.",
+      "source_wording": "Very important to monitor and treat UTIs.",
+      "exact_scope": "Monitoring for and treating UTI is very important in the lecture’s VUR-care framework.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) - Congenital Anomalies Tran.pdf",
+      "source_location": "Congenital transcript p. 6",
+      "local_visible_destination": "Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

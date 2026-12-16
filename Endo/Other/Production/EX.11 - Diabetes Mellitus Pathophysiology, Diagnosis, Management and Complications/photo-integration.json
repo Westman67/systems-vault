@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.11",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Characteristics of type 1 and type 2 diabetes mellitus.png",
+      "sha256": "79557e92920d3220d8cc48ab4630a67e7b3be495943de0d792919bee381f7f4b",
+      "status": "excluded",
+      "teaching_role": "type 1 versus type 2 comparison table",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Characteristics of type 1 and type 2 diabetes mellitus.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Flowchart for investigation of suspected type 1 diabetes.png",
+      "sha256": "0af1eb650626858280f1c80d23528268bbf9585d0389a40f02e8537c78edfd53",
+      "status": "excluded",
+      "teaching_role": "adult type 1 investigation flowchart, flagged not for exams",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Flowchart for investigation of suspected type 1 diabetes.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Insulin resistance.png",
+      "sha256": "bba7ab18e26050d72ef2712de46be8afa511f04d36f06d36001e14447e0bc79e",
+      "status": "excluded",
+      "teaching_role": "insulin resistance to beta cell failure figure",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Insulin resistance.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png",
+      "sha256": "fcb42ced09d1ec41522faef3b5e9fcbef49db75cd33ec7877d717d9e49f8a89a",
+      "status": "integrated",
+      "teaching_role": "DKA versus HHS table",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 2 Tests for diabetes mellitus.png",
+      "sha256": "7f9cbb70d002d982e1ac566abdb9f6374c195e3f195c489119751c66fe2d9d70",
+      "status": "excluded",
+      "teaching_role": "diagnostic tests table",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 2 Tests for diabetes mellitus.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

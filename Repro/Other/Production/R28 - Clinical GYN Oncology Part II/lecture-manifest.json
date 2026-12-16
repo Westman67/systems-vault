@@ -1,0 +1,119 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers. The transcript covers Part 2 only. The transcript file was supplied named as an R27 Part II transcript and was copied under the R28 name. A duplicate copy of the Lecture Slides file was supplied and identified by hash. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R28",
+  "title": "Clinical GYN Oncology Part II",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II RLS.pdf",
+      "size": 1851876,
+      "mtime_ns": 1794418922825645982,
+      "sha256": "e5e6b546996411b62e815a7dd09a7f5b8da24b5a59417c30481c87f724d42087",
+      "page_count": 29
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II Lecture Slides.pdf",
+      "size": 6865779,
+      "mtime_ns": 1794491615028702640,
+      "sha256": "4e229e8aa6cdcd816ae0e42059f16b2b509fb754a5385d27eee06ff06faf361d",
+      "page_count": 20
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R28 Clinical GYN Oncology Part II Tran.pdf",
+      "size": 54266,
+      "mtime_ns": 1794491615032178667,
+      "sha256": "93197e15f03419a7b95926225f4b5039e026330a0ba14f5afa70b13bccdf94ed",
+      "page_count": 7
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent.md",
+      "Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions.md",
+      "Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy.md",
+      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R28 - Clinical GYN Oncology Part II/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-12T09:19:35.869440-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R28",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R28/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "e5e6b546996411b62e815a7dd09a7f5b8da24b5a59417c30481c87f724d42087"
+    },
+    "image_count": 69,
+    "reviewed_count": 69,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Cervical Cancer Brachytherapy Applicator - Diagram.png",
+      "Cervical Cancer FIGO Staging - Diagram.png",
+      "Cervical Cancer Histology - Histology.png",
+      "Cervical Cancer PET CT - CT.png",
+      "Cervical Cancer Speculum View - Clinical Photo.png",
+      "Cervical Dysplasia Progression - Diagram.png",
+      "Chest Radiograph Pulmonary Findings - Radiograph.png",
+      "Chorionic Villi Cross-Section - Diagram.png",
+      "Colposcopy Lugol and Acetic Acid - Clinical Photo.png",
+      "GTD Classification - Diagram.png",
+      "HPV E6 E7 Oncogene Mechanism - Diagram.png",
+      "HPV Vaccine Dosage Schedule Table - Diagram.png",
+      "Uterine Ultrasound Case - Echo.png",
+      "Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.png",
+      "Vulvar Lymphatic Drainage - Diagram.png",
+      "Vulvar Paget Disease - Clinical Photo.png",
+      "Vulvar Paget Disease - Histology.png",
+      "Vulvar Squamous Cell Carcinoma Lesion - Clinical Photo.png",
+      "Vulvar Squamous Cell Carcinoma Ulcerated Lesion - Clinical Photo.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R28",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R28",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R28"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E7",
+  "generated_at": "2026-11-25T18:22:44-05:00",
+  "items": [
+    {
+      "emphasis_id": "E7-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pain, severe nausea, vomiting, and other stimuli can release substantial AVP without dehydration, which is important to know when evaluating sick children",
+      "source_wording": "It's important to know this because many children present for various reasons with pain, severe nausea, vomiting and other conditions which may also cause dehydration or not and they can be potent stimuli for release of vasopressin",
+      "exact_scope": "Nonosmotic stimuli of AVP release",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E7 Posterior Pituitary Hormones Tran.pdf",
+      "source_location": "Transcript 12:51–13:55, Lecture Slides p. 9",
+      "local_visible_destination": "Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E7-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Once desmopressin is given the urine is maximally concentrated, so fluid must be restricted to avoid hyponatremia",
+      "source_wording": "The one thing to know about vasopressin or DDAVP treatment is that once you give it they are maximally concentrating their urine ... So you have to fluid restrict that. That is one very important thing to know",
+      "exact_scope": "Fluid restriction during desmopressin treatment",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E7 Posterior Pituitary Hormones Tran.pdf",
+      "source_location": "Transcript 50:24–50:52, Lecture Slides p. 33",
+      "local_visible_destination": "Endo/Lecture/E7 Posterior Pituitary Hormones - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

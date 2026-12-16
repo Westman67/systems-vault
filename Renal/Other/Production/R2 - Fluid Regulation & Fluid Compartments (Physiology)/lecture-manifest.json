@@ -1,0 +1,158 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R2",
+  "title": "Fluid Regulation & Fluid Compartments (Physiology)",
+  "sources": [
+    {
+      "code": "S3",
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) - Part 1 Tran.pdf",
+      "size": 20874,
+      "mtime_ns": 1790794620736319981,
+      "sha256": "700d827c7e4465dcf3f163629716b92d2630d14a4eb8b965a3aed63908336202",
+      "page_count": 2
+    },
+    {
+      "code": "S4",
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) - Part 2 Tran.pdf",
+      "size": 28112,
+      "mtime_ns": 1790795227324476916,
+      "sha256": "e75da4e068ee87558378a28c59603ee6dc4ec2330095143c33e5213ddec35c71",
+      "page_count": 3
+    },
+    {
+      "code": "S5",
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) - Part 3 Tran.pdf",
+      "size": 31808,
+      "mtime_ns": 1790795959548426978,
+      "sha256": "54592e4a35938f8d4d96c5e004453097a7337e1d02e48acee779b31d4e36fd84",
+      "page_count": 4
+    },
+    {
+      "code": "S6",
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) - Part 4 Tran.pdf",
+      "size": 17660,
+      "mtime_ns": 1790796738585190515,
+      "sha256": "277b7829515e21c67278ee6e397288048987fa6ef57a9edd80a685c4c4330874",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) - Part 5 Tran.pdf",
+      "size": 23763,
+      "mtime_ns": 1790797401719924238,
+      "sha256": "2b05598af063a8350ebaebf5166f24c37c9187cccfa52a024228675647c3a651",
+      "page_count": 3
+    },
+    {
+      "code": "S7",
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) - Part 6 Tran.pdf",
+      "size": 46107,
+      "mtime_ns": 1790798769157783292,
+      "sha256": "8626d70a101ef7855077ffd9aa84be4020d00e900fc6c30f9dca02506133bb02",
+      "page_count": 7
+    },
+    {
+      "code": "S9",
+      "kind": "equation-reference",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) Equations.pdf",
+      "size": 239476,
+      "mtime_ns": 1790792786195420914,
+      "sha256": "860d77952c2dea28629f0b30e500263253ff740a4b562342db76234ee8de9f94",
+      "page_count": 1
+    },
+    {
+      "kind": "lecture_notes",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) Lecture Notes.pdf",
+      "size": 1074693,
+      "mtime_ns": 1790792813666927410,
+      "sha256": "a421725d09eaedaeba2ac75a486d3ebf23513cc9c16018791976ce1e41da1681",
+      "page_count": 16
+    },
+    {
+      "code": "S8",
+      "kind": "practice-material",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) Quiz.pdf",
+      "size": 264121,
+      "mtime_ns": 1790792814312716324,
+      "sha256": "40a7f15efd99f88f690fdbf4a4d08d48290e191234a315923beba1037aea1088",
+      "page_count": 4
+    },
+    {
+      "code": "S1",
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation & Fluid Compartments (Physiology) RLS.pdf",
+      "size": 1816756,
+      "mtime_ns": 1790792813265994490,
+      "sha256": "a7c45a12040151454d63eb6a53d31762de766dbb0c2dda27fe5056125e821cdd",
+      "page_count": 50
+    },
+    {
+      "code": "S2",
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R2 Fluid Regulation _ Fluid Compartments (Physiology) Lecture Slides.pdf",
+      "size": 13464500,
+      "mtime_ns": 1790798906078940332,
+      "sha256": "1cccca31b61aec069548b7bd3ecc692c67e675b4e84422dd2cfc2da09c4abff7",
+      "page_count": 34
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R2 - Fluid Regulation & Fluid Compartments (Physiology)/R2 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/From Osmoles to Volume Contraction.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R2 - Fluid Regulation & Fluid Compartments (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-16T10:47:15-04:00",
+    "source_notes": [
+      "RLS and annotated slides reviewed visually and textually.",
+      "The equation sheet is a broad renal reference; only R2-associated compartment and blood-volume formulas were routed.",
+      "RLS elevator table and EABV denominator conflicts are preserved explicitly in detailed note.",
+      "Recovered supplemental Lecture Notes and transcript Part 5 were reconciled; the handout numerators have a documented 11,750/11,760 mOsm arithmetic discrepancy."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R2 - Fluid Regulation & Fluid Compartments (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R2 - Fluid Regulation & Fluid Compartments (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 24,
+    "selected": 6,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No selected local diagram depicts the exact lecturer sodium-intake/excretion time lag with both three-day transitions. Use RLS p. 8.",
+      "No selected local graphic reproduces the precise 70 kg elevator intake/output values. Use RLS pp. 5–7 and note table."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R2"
+  }
+}

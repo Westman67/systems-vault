@@ -1,0 +1,198 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E28",
+  "generated_at": "2026-12-09T22:03:22-05:00",
+  "verified": true,
+  "items": [
+    {
+      "emphasis_id": "E28-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Glucose is the primary regulator of insulin secretion, and the other factors matter mainly when glucose is present.",
+      "source_wording": "I'm thinking test question, what's the primary regulator of insulin? It is glucose. All of these other factors really only play a major role when glucose is present.",
+      "exact_scope": "Primary control of insulin secretion",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 6, RLS p. 15",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Human α and β cells are interspersed in the islet, which allows paracrine interaction.",
+      "source_wording": "And what you should take away from this is they're all interspersed. And why is that important? Because it allows for interaction between these cell types.",
+      "exact_scope": "Human islet organization and paracrine crosstalk",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 1, RLS p. 4",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Somatostatin is to be thought of as an inhibitor, and in the pancreas it inhibits both insulin and glucagon cells.",
+      "source_wording": "The best I can tell you about somatostatin: Pretty much whenever you see it, think inhibitor.",
+      "exact_scope": "Direction of somatostatin action",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 1, RLS p. 42",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "C-peptide is clinically important as the index of the body's own insulin production and secretion.",
+      "source_wording": "So we can use that as a surrogate for endogenous production and secretion of insulin. And from a clinical standpoint, that can be very important.",
+      "exact_scope": "C-peptide as a surrogate marker",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 2, RLS p. 6",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The factors that stimulate insulin secretion are all associated with a meal.",
+      "source_wording": "The key is that all of these things are associated with a meal.",
+      "exact_scope": "Common feature of insulin stimulators",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 4, RLS p. 10",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Insulin release inhibits catabolic pathways and stimulates anabolic pathways.",
+      "source_wording": "When insulin is released, the big thing is that the catabolic pathways are inhibited, the breakdown, and the anabolic pathways are stimulated.",
+      "exact_scope": "Net direction of insulin action",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 5, RLS p. 11",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Insulin restrains ketogenesis, and losing insulin action allows ketoacidosis.",
+      "source_wording": "I would have you focus on this ketone bodies. They become important because they result in ketoacidosis.",
+      "exact_scope": "Hepatic ketogenesis and insulin",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 8, RLS p. 21",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Glucagon raises blood glucose, acts mainly on the liver, and is counter-regulatory to insulin.",
+      "source_wording": "And the major target here is the liver. The bottom line is that glucagon increases blood glucose. The key is that glucagon is really counter-regulatory to insulin.",
+      "exact_scope": "Principal action and target of glucagon",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran pp. 10–11, RLS pp. 30–32",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In the liver the insulin-to-glucagon ratio is what matters, and it favors glucagon during a marathon.",
+      "source_wording": "What's important in the liver is this insulin to glucagon ratio. And during it, it now favors glucagon.",
+      "exact_scope": "Hormone ratio in the liver",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 12, RLS p. 44",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E28-EMPH-10",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Pancreatic polypeptide was set aside as a hormone whose function is unclear and that would not be discussed further.",
+      "source_wording": "There is this pancreatic polypeptide that's found. Honestly, I don't really know what it does. Every now and then, it kind of pops up in the literature and has some proposed uses, so… That's the last you'll hear about that from me",
+      "exact_scope": "Pancreatic polypeptide only, not the identity of the four islet cell types",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "source_location": "Tran p. 2, RLS p. 4",
+      "local_visible_destination": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ]
+}

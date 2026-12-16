@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "lecture_id": "E30",
+  "scope": "supplied source pages; visual crops separately audited in study-visual index",
+  "entries": [
+    {
+      "source_kind": "rls",
+      "pdf_page": 1,
+      "status": "noneducational",
+      "note_destination": "lecture title and provenance"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 2,
+      "status": "true_duplicate",
+      "note_destination": "objectives folded into narrative and inventory"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 3,
+      "status": "candidate",
+      "note_destination": "Adrenal anatomy and HPA orientation"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 4,
+      "status": "candidate",
+      "note_destination": "Adrenal anatomy and HPA orientation"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 5,
+      "status": "true_duplicate",
+      "note_destination": "case identity and handout stem in canonical note"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 6,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 7,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 8,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 9,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 10,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 11,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 12,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 13,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 14,
+      "status": "candidate",
+      "note_destination": "Case 1 \u2014 suspected Cushing syndrome"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 15,
+      "status": "true_duplicate",
+      "note_destination": "case identity and handout stem in canonical note"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 16,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 17,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 18,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 19,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 20,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 21,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 22,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 23,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 24,
+      "status": "candidate",
+      "note_destination": "Case 2 \u2014 adrenal crisis and chronic insufficiency"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 25,
+      "status": "true_duplicate",
+      "note_destination": "case identity and handout stem in canonical note"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 26,
+      "status": "candidate",
+      "note_destination": "Case 3 \u2014 21-hydroxylase deficiency and infertility"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 27,
+      "status": "candidate",
+      "note_destination": "Case 3 \u2014 21-hydroxylase deficiency and infertility"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 28,
+      "status": "candidate",
+      "note_destination": "Case 3 \u2014 21-hydroxylase deficiency and infertility"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 29,
+      "status": "candidate",
+      "note_destination": "Case 3 \u2014 21-hydroxylase deficiency and infertility"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 30,
+      "status": "candidate",
+      "note_destination": "Case 3 \u2014 21-hydroxylase deficiency and infertility"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 31,
+      "status": "true_duplicate",
+      "note_destination": "case identity and handout stem in canonical note"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 32,
+      "status": "candidate",
+      "note_destination": "Case 4 \u2014 adrenal incidentaloma"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 33,
+      "status": "candidate",
+      "note_destination": "Case 4 \u2014 adrenal incidentaloma"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 34,
+      "status": "candidate",
+      "note_destination": "Case 4 \u2014 adrenal incidentaloma"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 35,
+      "status": "candidate",
+      "note_destination": "Case 4 \u2014 adrenal incidentaloma"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 36,
+      "status": "candidate",
+      "note_destination": "Case 4 \u2014 adrenal incidentaloma"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 37,
+      "status": "candidate",
+      "note_destination": "Case 4 \u2014 adrenal incidentaloma"
+    },
+    {
+      "source_kind": "practice_questions",
+      "pdf_page": 1,
+      "status": "candidate",
+      "note_destination": "Case 1\u20134 stems and disclosures; unkeyed prompts explicitly labeled"
+    },
+    {
+      "source_kind": "practice_questions",
+      "pdf_page": 2,
+      "status": "candidate",
+      "note_destination": "Case 1\u20134 stems and disclosures; unkeyed prompts explicitly labeled"
+    },
+    {
+      "source_kind": "practice_questions",
+      "pdf_page": 3,
+      "status": "candidate",
+      "note_destination": "Case 1\u20134 stems and disclosures; unkeyed prompts explicitly labeled"
+    }
+  ],
+  "unreadable_pages": [],
+  "explicitly_unkeyed_handout": true
+}

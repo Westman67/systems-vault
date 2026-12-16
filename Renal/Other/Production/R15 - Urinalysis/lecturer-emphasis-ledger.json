@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R15",
+  "generated_at": "2026-10-13T11:21:53-04:00",
+  "items": [
+    {
+      "emphasis_id": "R15-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The protein dipstick chiefly detects albumin; interpret negative results with this limitation.",
+      "source_wording": "very important to know",
+      "exact_scope": "The protein dipstick chiefly detects albumin; interpret negative results with this limitation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know orthostatic proteinuria as the lecture\u2019s physiologic persistent proteinuria.",
+      "source_wording": "only physiologic persistent proteinuria ... need to know",
+      "exact_scope": "Know orthostatic proteinuria as the lecture\u2019s physiologic persistent proteinuria.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Study PIGN particularly well in the nephritic/RBC-cast context.",
+      "source_wording": "PIGN ... we all need to know very very well",
+      "exact_scope": "Study PIGN particularly well in the nephritic/RBC-cast context.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-04",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the detailed urine-color table; know that foods and medicines can change color.",
+      "source_wording": "don\u2019t memorize the table",
+      "exact_scope": "Do not memorize the detailed urine-color table; know that foods and medicines can change color.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R15 Urinalysis Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

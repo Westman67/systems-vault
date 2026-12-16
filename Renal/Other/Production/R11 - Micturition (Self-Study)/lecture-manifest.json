@@ -1,0 +1,94 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R11",
+  "title": "Micturition (Self-Study)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
+      "size": 586732,
+      "mtime_ns": 1791293590905102757,
+      "sha256": "5beb57ec5afb24cab685629ed9c64831af7e7606319295a98828627dd3984f95",
+      "page_count": 8
+    },
+    {
+      "kind": "prior-module-lecture",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R11 BB Micturition.pdf",
+      "size": 3568944,
+      "mtime_ns": 1791298682675784891,
+      "sha256": "6f58113c3b7cdfff52092621a3c34be74fa11d67390a7c023ce98087c1aae3b1",
+      "page_count": 39
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition.pdf",
+      "size": 1931441,
+      "mtime_ns": 1791294709086889802,
+      "sha256": "fd169634e461b2b00740c9ebe631741d42785ee4554545cbfde8de71ebbc2379",
+      "page_count": 20
+    },
+    {
+      "kind": "background-reading",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Review Paper.pdf",
+      "size": 1096844,
+      "mtime_ns": 1791293590290369226,
+      "sha256": "3017944e413565e7b772a524df310964681df0205df8721434577168ba63d48a",
+      "page_count": 14
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Micturition and Bladder Control.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R11 - Micturition (Self-Study)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-06T18:10:00-04:00",
+    "source_cautions": [
+      "The guide is the professor-defined exam backbone. BB pp. 27–39 cover sexual function and are out of scope for this renal self-study.",
+      "The review paper is optional and need not be read in full. Its pseudorabies virus reference is experimental tracing only, not a renal pathogen objective.",
+      "The user-authored volume graphic provides approximate first-sensation and strong-urge landmarks; the professor guide states approximately 200 mL for reflex activation and over 800–1000 mL for extreme-fullness override.",
+      "The guide gives hypogastric outflow T10–L2; supplemental BB slides give T11–L2."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R11 - Micturition (Self-Study)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R11 - Micturition (Self-Study)/_pictures-by-lecture.json",
+    "candidates_inspected": 19,
+    "selected": 11,
+    "exact_duplicates_skipped": 0,
+    "near_duplicates_skipped": 2,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No existing library image combines the R11 volume landmarks on one clear chart.",
+      "No selected library image displays all stress/urge/overflow/mixed incontinence distinctions."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null,
+    "handoff_note": "No R11-specific manual captures were found in the Renal Picture Quiz Manual folder. No quiz questions were generated."
+  }
+}

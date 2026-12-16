@@ -1,0 +1,138 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E22",
+  "title": "Body Weight Control",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E22 Body Weight Control RLS.pdf",
+      "size": 2233040,
+      "mtime_ns": 1796326540173603647,
+      "sha256": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa",
+      "page_count": 47,
+      "note": "47-slide deck on control of body weight taught by Carl Thompson, PhD, with figure slides for BMI mortality, the clinical versus preclinical obesity algorithm, the set point, substrate oxidation, exercise dose response, leptin, and GLP-1 signaling."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E22 Body Weight Control Lecture Slides.pdf",
+      "size": 7147173,
+      "mtime_ns": 1796335879234119873,
+      "sha256": "dab2a1dd91b671613829a50ef54bc9668ac8567baddaeda2f35a1c139c4baccb",
+      "page_count": 30,
+      "note": "30-page user-annotated slide set with typed commentary under each slide, including lecturer emphasis, read in full by OCR of the rasterized notes and checked against the page images. Its slide images are the RLS slides, so the study-visual export of the RLS covers them."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E22 Body Weight Control Tran.pdf",
+      "size": 93095,
+      "mtime_ns": 1796332589955298820,
+      "sha256": "df164888d32b173b0232fbe9c34d5935190f550e51d2555e89ea38e1b9e6f3ca",
+      "page_count": 14,
+      "note": "Machine-generated transcript of the recorded lecture with speech-recognition errors preserved such as Devon for Devine, episometry for absorptiometry, Colizum for cholecystokinin, and 1.3 tons for 133 percent."
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E22 Body Weight Control Notes.pdf",
+      "size": 652647,
+      "mtime_ns": 1796326540951103343,
+      "sha256": "d3dc6957c4fafd9a06e41b4a8ffbd06f3d9366782d3445da6147767ccffab87d",
+      "page_count": 14,
+      "note": "Introduction to Endocrinology handout by Dr. Thompson that is a byte-identical duplicate of the E2 Introduction to Endocrine Physiology Notes file already processed under E2 and has no body weight content, so it was audited and accounted for with nothing routed to E22."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E22 Body Weight Control - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Obesity and Metabolic Comorbidities.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/BMI Limits and Body Composition.md",
+      "Endo/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
+      "Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
+      "Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
+      "Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E22 - Body Weight Control/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-03T23:56:15-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E22",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E22/_extraction_index.csv",
+    "source_sha256": {
+      "E22 RLS": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa"
+    },
+    "image_count": 38,
+    "reviewed_count": 38,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Abdominal Fat MRI Obese Woman vs Man - Radiograph.png",
+      "BMI and All-Cause Mortality Curves by Sex and Age - Diagram.png",
+      "BMI as Screen for Body Fat Table - Diagram.png",
+      "Clinical vs Preclinical Obesity Flowchart - Diagram.png",
+      "Energy Balance Scale - Diagram.png",
+      "Exercise Dose Response Weight Fat Mass Visceral Fat - Diagram.png",
+      "Experimental Set-Point Energy Expenditure vs Body Weight - Diagram.png",
+      "GLP-1 Receptor Signaling Brain and Periphery - Diagram.png",
+      "Leptin Actions Network - Diagram.png",
+      "Long-Term Leptin Regulation full slide - Diagram.png",
+      "Peripheral Control of Appetite - Diagram.png",
+      "Same BMI Different Fat Distribution Higher Abdominal Fat - Clinical Photo.png",
+      "Same BMI Different Fat Distribution Leaner Abdomen - Clinical Photo.png",
+      "Substrate Oxidation vs Fat and Non-Fat Intake - Diagram.png",
+      "US Adult Obesity Prevalence Map - Diagram.png",
+      "US Adult Obesity Trend Maps 1990 2000 2010 - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E22 - Body Weight Control",
+    "note": "Reused the existing RLS export whose index PDF hash matches the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed commentary, so its pictures are the RLS slide images and its annotation text is carried into the note. All 38 PNG hashes match the index and every published image was reviewed on a contact sheet, with the 16 embedded images compared against their full slides, and the leptin flowchart crop that cut its left label was replaced by the full-slide view."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E22 - Body Weight Control",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E22 - Body Weight Control/_pictures-by-lecture.json",
+    "candidates_inspected": 47,
+    "selected": 5,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of BMI classification, the sensitivity and specificity of BMI, or sarcopenic obesity",
+      "No library image of visceral versus subcutaneous fat on MRI or DEXA body composition",
+      "No library image of the leptin loop, the peripheral control of appetite, or the experimental set point",
+      "No library image of energy expenditure components, diet composition and oxidation, or the exercise dose response"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E22",
+    "note": "14 captures in the folder plus a _Not for quiz set-aside folder. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.8",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex, Medullary Disorders",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex, Medullary Disorders/Pathophysiology of Congenital Adrenal Hyperplasia.png",
+      "sha256": "135dfc4071e2ce2e23749395e85adb56f93b4deff183cdb9628603e63e4f5830",
+      "status": "integrated",
+      "teaching_role": "steroid pathway and CAH table",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

@@ -1,0 +1,378 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E24",
+  "generated_at": "2026-12-08T14:49:35-05:00",
+  "items": [
+    {
+      "emphasis_id": "E24-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The three cortical zones, glomerulosa, fasciculata, and reticularis, are ones to be familiar with.",
+      "source_wording": "those are the three zones you need to be familiar with",
+      "exact_scope": "The three zone names and order",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 2, RLS p. 11",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understanding steroidogenesis is critical for the adrenal diseases.",
+      "source_wording": "that's critical that you understand that when we start talking about renal, or the adrenal gland diseases",
+      "exact_scope": "The cortical steroidogenesis pathway as a basis for disease",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 1",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Cortisol carried from the cortex to the medulla is critically important because it drives PNMT and epinephrine formation.",
+      "source_wording": "And I said that's critically important, because",
+      "exact_scope": "Cortex to medulla delivery of cortisol",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 pp. 3-4, RLS p. 15",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Remember StAR, the cholesterol transporter, because diseases are associated with it.",
+      "source_wording": "Remember that. There's certain diseases associated with this STAR",
+      "exact_scope": "StAR identity, function, and disease link",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 5, RLS p. 18",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the enzymes involved in congenital adrenal hyperplasia and the intermediates that accumulate.",
+      "source_wording": "you need to be familiar with the enzymes that are associated with those diseases",
+      "exact_scope": "CAH-linked enzymes and accumulating intermediates",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 7, RLS p. 21",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be familiar with the cellular location of the steroidogenic enzymes.",
+      "source_wording": "cellular location. Cooke Aud. Yeah, definitely be familiar with that",
+      "exact_scope": "Mitochondrial versus smooth ER location",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 7, RLS p. 22",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "ENaC, Na+/K+ ATPase, ROMK, and NCC are the main aldosterone transporters to know.",
+      "source_wording": "This includes (main ones to know)",
+      "exact_scope": "The four renal transporters on the slide",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_location": "RLS p. 29",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The circadian and pulsatile rhythm of cortisol and ACTH is important to remember.",
+      "source_wording": "important to remember",
+      "exact_scope": "The rhythm figure and its explanation",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands RLS.pdf",
+      "source_location": "RLS p. 33",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Cortisol negative feedback on ACTH is critically important for understanding the diseases.",
+      "source_wording": "Remember this, this is critically important.",
+      "exact_scope": "Cortisol feedback and persistently high ACTH when it is lost",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 11",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the cortisol actions printed in red, including gluconeogenesis, GLUT4 insulin resistance, muscle breakdown, NF-kB inhibition, lymphopenia and eosinopenia, alpha-1 upregulation, indirect RAAS activation, bone effects, and circadian regulation.",
+      "source_wording": "The ones really to be familiar with are the ones in red",
+      "exact_scope": "Only the red items on the cortisol actions slide",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 12, RLS p. 37",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be familiar with the synthetic corticosteroids and their relative activities.",
+      "source_wording": "are the ones to be familiar with, especially as future physicians",
+      "exact_scope": "Hydrocortisone, prednisone, methylprednisolone, dexamethasone, fludrocortisone",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 13, RLS p. 38",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-12",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Estrogen comes mainly from the ovaries before menopause and mainly from adipose aromatization of adrenal precursors after it.",
+      "source_wording": "But a big point to know.",
+      "exact_scope": "Female estrogen source before and after menopause",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 15, RLS p. 44",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-13",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Alpha-1, beta-1, and beta-2 are the adrenergic receptor actions to know.",
+      "source_wording": "those are the big ones to know here",
+      "exact_scope": "Alpha-1, beta-1, and beta-2 actions",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 16, RLS p. 50",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-14",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Cortisol is reduced in every congenital adrenal hyperplasia shown, which is a big hallmark.",
+      "source_wording": "Cortisol is reduced in all of these, okay? So that's a big hallmark.",
+      "exact_scope": "The CAH forms on the overview slide",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 2 Tran.pdf",
+      "source_location": "Tran 2 p. 3, RLS p. 61",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-15",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "21-hydroxylase, 11-beta-hydroxylase, and 17-alpha-hydroxylase deficiencies and where those enzymes sit can be asked on the exam and boards.",
+      "source_wording": "these are definitely the enzymes that you need to know. Cooke Aud.: Okay? They can ask you this on the board. We can ask you this on the exam.",
+      "exact_scope": "The three main CAH enzymes",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 2 Tran.pdf",
+      "source_location": "Tran 2 pp. 5-6, RLS pp. 63-66",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-16",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Explaining Addison disease versus Cushing syndrome findings is probably on the exam and is board material.",
+      "source_wording": "comparing Addison's and Cushing's, probably going to see that on the exam",
+      "exact_scope": "Mechanistic comparison of the two diseases",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 2 Tran.pdf",
+      "source_location": "Tran 2 p. 12, RLS pp. 76-81",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-17",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Steroid chemical structures do not need to be remembered.",
+      "source_wording": "you don't need to remember the structure",
+      "exact_scope": "Molecular structures on the pathway slide only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 7, RLS p. 21",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E24-EMPH-18",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Cortisol actions outside the red items should be read for familiarity without memorizing every detail.",
+      "source_wording": "You don't have to remember every single detail here",
+      "exact_scope": "Non-red cortisol actions only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "source_location": "Tran 1 p. 12, RLS p. 37",
+      "local_visible_destination": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "verified": true
+}

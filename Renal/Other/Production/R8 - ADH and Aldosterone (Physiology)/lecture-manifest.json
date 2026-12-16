@@ -1,0 +1,157 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R8",
+  "title": "ADH and Aldosterone (Physiology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH and Aldosterone (Physiology) RLS.pdf",
+      "size": 1647733,
+      "mtime_ns": 1790988507854408506,
+      "sha256": "b5131952ff1c2da0762fda86b13974a8a655217c6396679c7c34a42234bdbe01",
+      "page_count": 39
+    },
+    {
+      "kind": "professor-notes",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH and Aldosterone (Physiology) Notes.pdf",
+      "size": 637201,
+      "mtime_ns": 1790988509041565305,
+      "sha256": "20ab3bfe658fb70e44ed964bfb45557152e466162e09328593244f97c32d2620",
+      "page_count": 11
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH and Aldosterone (Physiology) Lecture Slides.pdf",
+      "size": 8733644,
+      "mtime_ns": 1791164605544060836,
+      "sha256": "7e57c9329b9d806985ec21664ff448e506f5514b94179d4654061c19b2d8d616",
+      "page_count": 28
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 1 Tran.pdf",
+      "size": 14857,
+      "mtime_ns": 1791142549719694965,
+      "sha256": "13cff05ac490c2a6121a075a821fd7c9bf42716275ddd81c02cb25df32a3b3c3",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 2 Tran.pdf",
+      "size": 35813,
+      "mtime_ns": 1791143999156714231,
+      "sha256": "3c844141d5032c493d37e6fdf84c540a28367e8a86a6d2fa983a7a1fa572ae41",
+      "page_count": 5
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 3 Tran.pdf",
+      "size": 18312,
+      "mtime_ns": 1791144377005200724,
+      "sha256": "83c189cb41fd2a4158850a15a57391d7be3b885812ec7e7457be1f3717de524f",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 4 Tran.pdf",
+      "size": 25532,
+      "mtime_ns": 1791163113712618578,
+      "sha256": "60d696b0ffd8a31388042e860e7ede63221b79cd3080df213801a75f8d3966fc",
+      "page_count": 3
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 5 Tran.pdf",
+      "size": 21621,
+      "mtime_ns": 1791163352632482062,
+      "sha256": "7400b5934f181caded45d24285ddca157ebea78568495420a478cfb62429b20a",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R8 ADH & Aldosterone (Physiology) - Part 6 Tran.pdf",
+      "size": 25373,
+      "mtime_ns": 1791164332019689695,
+      "sha256": "54720f141f58c7b5c820b4b8be8bc3d7b9eddd8002dcd60dccc08dc829089b4c",
+      "page_count": 3
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R8 - ADH and Aldosterone (Physiology)/R8 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
+      "Renal/Study Material/Concepts/Free Water Clearance.md",
+      "Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md"
+    ],
+    "integration": [
+      "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R8 - ADH and Aldosterone (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-04T22:15:37-04:00",
+    "source_cautions": [
+      "RLS/Notes simplify late-nephron Na⁺/H₂O permeability as depending on aldosterone/ADH; this is a hormone-regulation contrast, not absolute baseline impermeability.",
+      "RLS and transcript use free-water clearance sign as a hydration clue; the sign alone does not diagnose individual volume status.",
+      "Transcript ties lithium-induced nephrogenic DI to adenylyl-cyclase blockade; recorded as course wording, not a universal mechanism.",
+      "RLS p. 20 integrated response depicts compensatory GFR increase, but severe sympathetic vasoconstriction can lower RPF/GFR, so net patient GFR is not inferred."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R8 - ADH and Aldosterone (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R8 - ADH and Aldosterone (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 35,
+    "selected": 4,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No existing master-library visual specifically renders the R8 free-water clearance equation and Uosm/Posm sign table.",
+      "No existing master-library visual reproduces every branch of the professor’s integrated RLS p. 20 low-pressure chart; the user-made manual quiz capture is a separate source.",
+      "No selected master-library visual gives a source-matched, appropriately qualified K⁺-excitability comparison."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R8",
+    "capture_inventory": [
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R8/Blood Pressure Decrease.png",
+        "sha256": "e94a711c0c35f049edb696b597274c1fe32e063c2cf132e8a9774da3da061e7f",
+        "size": 1273101
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R8/ADH MoA.png",
+        "sha256": "61ad2118679e85b0e13da789b073a78ffa2b63d5354e0d151e819c268ac1d8b3",
+        "size": 383663
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R8/Aldosterone MoA.png",
+        "sha256": "70c16d3993fc7464c4674b8907f85e320356789edbe946cfb2a5bdff7a2afdac",
+        "size": 470336
+      }
+    ],
+    "quiz_status": "generated_and_validated",
+    "quiz_app_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal Quiz App",
+    "scored_source_count": 3,
+    "scored_question_count": 13,
+    "coverage": "partial; see quiz app data/coverage.json"
+  }
+}

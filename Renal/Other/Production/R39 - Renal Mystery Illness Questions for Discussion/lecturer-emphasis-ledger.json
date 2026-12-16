@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R39",
+  "generated_at": "2026-10-20T22:24:00-04:00",
+  "items": [
+    {
+      "emphasis_id": "R39-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use mechanism to reason from ENaC and aldosterone to blood pressure, potassium loss, and alkalosis rather than memorizing a diagnosis label alone.",
+      "source_wording": "make sure you're investing time in understanding mechanisms ... you don't have to remember every detail ... just the main things ... how it acts through ENAC",
+      "exact_scope": "The source's principle-driven approach to the R39 collecting-duct case, not a claim that memorization is never needed.",
+      "qualifiers": ["The transcript also explicitly retains the principal ENaC action and location."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R39 Mystery Illness Review Session Tran.pdf",
+      "source_location": "Transcript pp. 1, 8–12, 14; RLS pp. 16–28",
+      "local_visible_destination": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Physiology.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R39-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize high aldosterone with low renin as aldosterone-driven rather than renin-driven hypertension in this case.",
+      "source_wording": "aldosterone is high ... renin is low ... that's very important info",
+      "exact_scope": "R39 patient's measured endocrine pattern and primary-versus-renovascular differential.",
+      "qualifiers": ["The exact adrenal source is not identified."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R39 Mystery Illness Review Session Tran.pdf",
+      "source_location": "Transcript pp. 6–8; RLS pp. 6–7",
+      "local_visible_destination": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Clinical.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R39-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Explain clearance as an equivalent plasma volume cleared per time and check conversion units.",
+      "source_wording": "I want to just emphasize a concept. What does it mean? ... I'm not concerned about ... the formula, but the concept ... always look carefully at the units",
+      "exact_scope": "Clearance meaning and unit discipline in the R39 creatinine-clearance calculation.",
+      "qualifiers": ["The RLS reports 103 mL/min; direct arithmetic from the displayed inputs is about 102.27 mL/min."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R39 Mystery Illness Review Session Tran.pdf",
+      "source_location": "Transcript pp. 12–13; RLS pp. 20–21",
+      "local_visible_destination": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Diagnostics.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R39-EMPH-04",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Use the supplied normal laboratory reference ranges; students are not expected to recall them from memory for this exercise.",
+      "source_wording": "You're not expected to remember normal ranges ... for now, use ... normal ranges",
+      "exact_scope": "The laboratory reference ranges supplied in the R39 case, not a general exclusion of interpreting abnormal values.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R39 Mystery Illness Review Session Tran.pdf",
+      "source_location": "Transcript p. 4; RLS p. 6",
+      "local_visible_destination": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md#Not Required",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Diagnostics.md", "section": "Not Required"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R39-EMPH-05",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Remember aldosterone's main ENaC mechanism and location rather than every molecular detail.",
+      "source_wording": "You don't have to remember every detail of what it does, just the main things ... how it acts through ENAC, and ... where it's located",
+      "exact_scope": "Every detail of aldosterone action is de-prioritized, but the main ENaC mechanism and the taught K and acid–base effects are retained.",
+      "qualifiers": ["This is not a blanket 'aldosterone not tested' instruction."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R39 Mystery Illness Review Session Tran.pdf",
+      "source_location": "Transcript pp. 8, 11",
+      "local_visible_destination": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md#Not Required",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Physiology.md", "section": "Not Required"}],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

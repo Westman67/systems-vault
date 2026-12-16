@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P12",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Do not stop at a positive symptom; quantify severity, onset, progression, triggers, and functional limitation.",
+      "source_wording": "This is very, very important stuff. Don't just accept a positive answer. Dig deeper.",
+      "exact_scope": "The emphasis applies to fully characterizing pulmonary symptoms in the HPI.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "source_location": "Transcript page 2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P12-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Always obtain household or sick contacts, allergies, smoking, occupational exposure, and travel history in a pulmonary complaint.",
+      "source_wording": "These things are critical when you're getting a pulmonary cardiorespiratory history. Don't omit them.",
+      "exact_scope": "The cue applies to the named ancillary-history domains.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "source_location": "Transcript page 5",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P12-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Keep the complete cardiorespiratory story in the HPI rather than repeating it in review of systems.",
+      "source_wording": "Everything in a pulmonary HPI belongs in the HPI, not in the review of systems. That's important for your write-ups.",
+      "exact_scope": "The emphasis is documentation placement for the pulmonary HPI and write-up.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "source_location": "Transcript page 6",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P12-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize all three findings of clubbing: loss of the nail-fold angle, increased nail curvature, and a spongy nail bed.",
+      "source_wording": "All three of these things are part of clubbing. That's really important.",
+      "exact_scope": "The cue applies to the three-component bedside recognition of clubbing.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "source_location": "Transcript page 7",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P12-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The trachea should be midline; deviation indicates asymmetric volume or pressure and must be interpreted mechanistically.",
+      "source_wording": "The trachea should be absolutely midline. That's an important thing for you to remember.",
+      "exact_scope": "The emphasis covers checking tracheal position and interpreting deviation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "source_location": "Transcript pages 7–8",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P12-EMPH-05",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the physics of sound transmission to interpret tactile fremitus and percussion findings.",
+      "source_wording": "Think about the physics of what's going on inside the body when you can't see it. That's really important.",
+      "exact_scope": "The cue applies to mechanism-based interpretation rather than memorizing isolated findings.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "source_location": "Transcript pages 9–10",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P12-EMPH-06",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish chest-wall excursion by palpation from diaphragmatic excursion by percussion.",
+      "source_wording": "One is a palpation test, the other a percussion test. This is a very useful parameter to remember.",
+      "exact_scope": "The cue applies to the technique and distinction between the two excursion assessments.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "source_location": "Transcript page 11",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P12-EMPH-07",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pulmonary embolism can have no specific lung-exam finding, so history and thromboembolic risk factors are central to suspicion.",
+      "source_wording": "There is no way to detect pulmonary blood flow directly on physical exam; risk is very important.",
+      "exact_scope": "The emphasis is the limitation of the physical exam and the importance of risk-focused history in suspected PE.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P12 Approach to Pulmonary Abnormalities Lecture (Patient Care) Tran.pdf",
+      "source_location": "Transcript pages 14–15",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P12-EMPH-08",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,170 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes and routed layers completed from the RLS, annotated Lecture Slides, and transcript, which cover the Sex Hormones 1 and 2 sessions through androgens. The antiandrogen, estrogen antagonist, and abortifacient sessions are announced for the next class and are not in these sources. The study-visual export in Repro Pictures was built from a longer RLS whose pages 56 to 67 are not in the current 55-page file, so a derived index _extraction_index_current_RLS.csv covers pages 1 to 55 and the original index is untouched.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R20",
+  "title": "Sex Hormones Pharm",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm RLS.pdf",
+      "size": 2926783,
+      "mtime_ns": 1794022060626000114,
+      "sha256": "8c520c623c6033247f58743c26f5914367c0ce5b9fa8a8f634e3f8df257a25c8",
+      "page_count": 55
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm Lecture Slides.pdf",
+      "size": 8003467,
+      "mtime_ns": 1794426080431135500,
+      "sha256": "33f566cf06272d77a96ac7d9eed96211eefbe000f2f6efbb2edb6c302531bc6e",
+      "page_count": 58
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm Tran.pdf",
+      "size": 128980,
+      "mtime_ns": 1794022060694873276,
+      "sha256": "dff359e0bb3a1693caa8c4a725777194326eb7e7603e3395d5b518aa2028ac64",
+      "page_count": 21
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs.md",
+      "Repro/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden.md",
+      "Repro/Study Material/Concepts/Hormonal Contraceptive Methods Compared.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Estradiol.md",
+      "Repro/Study Material/Drugs/Conjugated Estrogens.md",
+      "Repro/Study Material/Drugs/Ethinyl Estradiol.md",
+      "Repro/Study Material/Drugs/Diethylstilbestrol.md",
+      "Repro/Study Material/Drugs/Medroxyprogesterone Acetate.md",
+      "Repro/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
+      "Repro/Study Material/Drugs/Norethindrone.md",
+      "Repro/Study Material/Drugs/Drospirenone.md",
+      "Repro/Study Material/Drugs/Ulipristal Acetate.md",
+      "Repro/Study Material/Drugs/Danazol.md",
+      "Repro/Study Material/Drugs/Clomiphene.md",
+      "Repro/Study Material/Drugs/Testosterone.md",
+      "Repro/Study Material/Drugs/Levonorgestrel.md",
+      "Repro/Study Material/Drugs/Norgestrel.md",
+      "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md"
+    ],
+    "integration": [],
+    "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
+    "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R20 - Sex Hormones Pharm/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T09:55:13.578828-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R20",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R20/_extraction_index_current_RLS.csv",
+    "source_sha256": {
+      "R20 Sex Hormones Pharm RLS.pdf": "8c520c623c6033247f58743c26f5914367c0ce5b9fa8a8f634e3f8df257a25c8"
+    },
+    "image_count": 55,
+    "reviewed_count": 55,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "19 Nortestosterone Progestin Structures - Diagram.png",
+      "21 Carbon Progestin Structures - Diagram.png",
+      "Activated Protein C Pathway and Factor V Leiden - Diagram.png",
+      "Chromatin Remodeling and Transcription - Diagram.png",
+      "Contraceptive Failure Rates Table - Diagram.png",
+      "Contraceptive Methods with Initial Failure Rates - Diagram.png",
+      "DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.png",
+      "Danazol and Fluoxymesterone Structures - Diagram.png",
+      "Diethylstilbestrol Structure - Diagram.png",
+      "Drospirenone Structure - Diagram.png",
+      "ER Alpha Nuclear Immunostaining - Histology.png",
+      "Esterified and Synthetic Estrogen Structures full slide - Diagram.png",
+      "Estradiol Structure with A Ring - Diagram.png",
+      "Estrone Estrone Sulfate and Equilin Sulfate Structures - Diagram.png",
+      "Intrauterine Devices - Diagram.png",
+      "LH FSH Estradiol and GnRH Pulses - Diagram.png",
+      "Menstrual Cycle Hormones and HPO Feedback - Diagram.png",
+      "Methyltestosterone and Oxandrolone Structures - Diagram.png",
+      "Nuclear Receptor Coactivator and Mediator Complexes - Diagram.png",
+      "Nuclear Receptor Domain Structure full slide - Diagram.png",
+      "Oral Contraceptives and MI Risk Table - Diagram.png",
+      "Ovarian and Endometrial Cycle Phases - Diagram.png",
+      "Progestin Content in Monophasic Biphasic Triphasic Pills - Diagram.png",
+      "Stanozolol Structure - Diagram.png",
+      "Testosterone Enanthate and Cypionate Structures - Diagram.png",
+      "Testosterone Structure - Diagram.png",
+      "Ulipristal Acetate Structure - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R20",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R20",
+    "secondary_crops_used": [],
+    "note": "Rows for RLS pages 56 to 67 in the original _extraction_index.csv belong to a longer earlier RLS, and their 10 PNGs were set aside unchanged in Repro Pictures/Lecture Slides/R20 _Later pages"
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R20"
+  },
+  "third_party_photos": {
+    "lecture_folder": null,
+    "media_copy_root": "Repro/Other/Media/3rd Party/R20",
+    "embedded": [
+      "Androgens table - Diagram.png",
+      "Combined contraception table - Diagram.png",
+      "Copper intrauterine device table - Diagram.png",
+      "Danazol table - Diagram.png",
+      "Estrogen table - Diagram.png",
+      "Hormone replacement therapy table - Diagram.png",
+      "Progestins table - Diagram.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Estrogen table - Diagram.png",
+          "Progestins table - Diagram.png",
+          "Combined contraception table - Diagram.png",
+          "Copper intrauterine device table - Diagram.png",
+          "Danazol table - Diagram.png",
+          "Androgens table - Diagram.png",
+          "Hormone replacement therapy table - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P30",
+  "title": "Microbiology of Pneumonia - Fungal Infections",
+  "sources": [
+    {
+      "kind": "practice-answers",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Answers.pdf",
+      "size": 117879,
+      "mtime_ns": 1788366458489267016,
+      "sha256": "cb6839e28dc8062172678c7c392631a946b09acc78254df8f674f7099f640df7",
+      "page_count": 3
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Infections RLS.pdf",
+      "size": 2111763,
+      "mtime_ns": 1788366454421157156,
+      "sha256": "7ac3dd8b0cc54357c8fd8b4ef7c10115ab026e3b13cb399744f593b215d103b2",
+      "page_count": 35
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Infections Tran.pdf",
+      "size": 57120,
+      "mtime_ns": 1788387517498732327,
+      "sha256": "3e1419eb3c60b861bc2d84d18e199587537f1d1f91dfdaba50d0a36abe42e62f",
+      "page_count": 8
+    },
+    {
+      "kind": "practice-questions",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Questions.pdf",
+      "size": 87220,
+      "mtime_ns": 1788366457676102220,
+      "sha256": "52a86700560d6d3e8d13ce74eb49ca6e0172dbd9fa07bc0bfdc9bd290e2141dd",
+      "page_count": 3
+    }
+  ],
+  "source_slide_count": 35,
+  "outputs": {
+    "detailed_notes": "Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How morphology geography and host status distinguish pulmonary mycoses.md"
+    ],
+    "drugs": [
+      "Pulmonary/Study Material/Drugs/Amphotericin B.md",
+      "Pulmonary/Study Material/Drugs/Fluconazole.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P30 - Microbiology of Pneumonia - Fungal Infections/lecturer-emphasis-ledger.json",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "No prior source-reconciled cache existed."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P30",
+      "result": "PASS",
+      "checked_at": "2026-09-08T12:58:15-04:00"
+    }
+  },
+  "integration_candidates": [
+    {
+      "id": "P30-pulmonary-infection",
+      "title": "How radiology and microbiology converge on pulmonary infection",
+      "source_lectures": [
+        "P27",
+        "P28",
+        "P29",
+        "P30"
+      ],
+      "domains": [
+        "Diagnostics",
+        "Pathology",
+        "Microbiology",
+        "Clinical",
+        "Pharmacology"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    }
+  ],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "created/replaced marker-bounded P30 section"
+    ],
+    "topics": [
+      "Pathology",
+      "Pharmacology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "How morphology geography and host status distinguish pulmonary mycoses"
+    ],
+    "drugs": [
+      "Amphotericin B",
+      "Fluconazole"
+    ],
+    "integration": [
+      "How radiology and microbiology converge on pulmonary infection"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

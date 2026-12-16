@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "system": "Pulmonary",
+  "manifest_hashes": {
+    "Pulmonary/Other/Production/P1 - Histology of the Respiratory System Review/lecture-manifest.json": "4a2fe9d6f72b22e7ab11d1127762b714fc1697b5dcc09dd157681b5d05d4ad62",
+    "Pulmonary/Other/Production/P10 - Physiology Six-Case Workshop/lecture-manifest.json": "0a6f3c2aa7e7807223bf1901a68e23bd9314342aa0af09fc62dc56e00e89288c",
+    "Pulmonary/Other/Production/P11 - Physiology Practice Question Review/lecture-manifest.json": "6eb35b243c3c221fc9125879d08a6b9a28c94465765c33f1eadb5c7d19721196",
+    "Pulmonary/Other/Production/P12 - Approach to Pulmonary Abnormalities/lecture-manifest.json": "f7e0c5b73cfcf63140ba6272a4367bb15cd4e45183adfa4bf4af11de97283835",
+    "Pulmonary/Other/Production/P13 - Pulmonary Problem Solving Exercise Part 1/lecture-manifest.json": "9fe32a6ef744c7048459d6e931c2cdd0488048d04599c51adaba1017e65ed022",
+    "Pulmonary/Other/Production/P14 - Introduction to Pulmonary Pathophysiology/lecture-manifest.json": "c8c12e1ecba4b02cb0f5cd11de87cee06657af1b89503101ddcf08dbb5741308",
+    "Pulmonary/Other/Production/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/lecture-manifest.json": "4ed0b86b926f172b0a348971b5aa1647de4e755d07e48a18741eae1bc66f4f81",
+    "Pulmonary/Other/Production/P16 - Mystery Illness Review Video/lecture-manifest.json": "5972f63d2e9ad759a890ba7a531f8630918a16e30dfc20d0ae4c43743c7bd659",
+    "Pulmonary/Other/Production/P17 - Introduction to Respiratory Pathophysiology/lecture-manifest.json": "b5b964ef9067f7e607f8f3f9b2d52ff4dfb31c20fece3b4681d5ca2948e74d45",
+    "Pulmonary/Other/Production/P18 - Basic Interpretation of Chest X-Ray/lecture-manifest.json": "4e8ffe54992d852e7e6ccf5ad6032b46d5c9b97a8f093a3643d29d7eeaee9cfb",
+    "Pulmonary/Other/Production/P19 - Obstructive Diseases and Airway Diseases/lecture-manifest.json": "3d208d578be0c112ec7909381d47f2802950d5d0b8787e5055f6fef22fa026db",
+    "Pulmonary/Other/Production/P2 - Structure and Volumes/lecture-manifest.json": "88948a618e550665e4e0da454d7e9164380ead7b2255002c688da0e0cf6d8f57",
+    "Pulmonary/Other/Production/P20 - Radiology of Obstructive Lung Disease/lecture-manifest.json": "8bcf79682ac247efcc96e400988c2657a1cd83216b5ee84bdc3c9cd4f7f74e04",
+    "Pulmonary/Other/Production/P21 - Overview of Sleep Disorders/lecture-manifest.json": "4e4f7840e59330950aedba9df11b5b114e8aad1ddd14dedc1a9681e29265399f",
+    "Pulmonary/Other/Production/P22-23 - Drugs Used for Treatment of Asthma and COPD/lecture-manifest.json": "c08641086ba5c3a80e5156dd8dbae68d0c141510e760fc15583e3e8f1d11db5b",
+    "Pulmonary/Other/Production/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/lecture-manifest.json": "a5aa90a24cc2a6f1f250a309b25a284358952830895386b7176845a3dabd2256",
+    "Pulmonary/Other/Production/P25 - Radiology of Restrictive Lung Disease and Extras/lecture-manifest.json": "1a4af2b2ca58067f8d2fbb28d46c0952c311c2df158850d7ca2dcb1a1f121baf",
+    "Pulmonary/Other/Production/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/lecture-manifest.json": "b1d7945f6602f971ec90527ae33a7f2aa518f618428dc66ac06bbd176017d367",
+    "Pulmonary/Other/Production/P27 - Radiology of Pulmonary Infections and Lung Cancer/lecture-manifest.json": "64668ffb159d241ee30147c05a91c66f43c82f8abc57b0ccc8e946dd3583f1e4",
+    "Pulmonary/Other/Production/P28 - Microbiology of Pneumonia - Bacterial Infections/lecture-manifest.json": "79c4f70aed2b51af78b6d81fbd8aa87f97e3f21473d94fe0c5e8a6e2815228cf",
+    "Pulmonary/Other/Production/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/lecture-manifest.json": "26010c9d78d0df5194ae6625c302ba10ac4e41d5e811c873a6026296122d137f",
+    "Pulmonary/Other/Production/P3 - Airway and Vascular Flow/lecture-manifest.json": "5f6e1aaf3ebf4a4c5fd46c2adaff8ad324a7eb05717b138d7260fe043a56971b",
+    "Pulmonary/Other/Production/P30 - Microbiology of Pneumonia - Fungal Infections/lecture-manifest.json": "c67f443ef87f202f5d492683640312266b4f4d987198386d16290e1ce22e2dfd",
+    "Pulmonary/Other/Production/P31 - Review of Pneumonia - Pathology and Pharmacology/lecture-manifest.json": "910730cfac3400c7a5da29b93c4df695d36af61f2e43c276f24e809743afbcbf",
+    "Pulmonary/Other/Production/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/lecture-manifest.json": "e7f1464ce38e87ccf06e61e8ee63db12ec62150bebe0a01510571014cafce790",
+    "Pulmonary/Other/Production/P33 - Otolaryngology - Upper Airway Pathology/lecture-manifest.json": "9f085c9d50800bf1f884cc3c4f5c6480f1fe289d894010b714979ac6782311c3",
+    "Pulmonary/Other/Production/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/lecture-manifest.json": "c99a9ff1f95f3b5f66935a8d7569f61234702fc3c6bcbe0732c221585b1d81d6",
+    "Pulmonary/Other/Production/P35 - Acute Respiratory Failure/lecture-manifest.json": "b1edaed0c0261059cbf3fe4c2f90e588739ba990838b5ffe9a1f54b5dbe0bc65",
+    "Pulmonary/Other/Production/P36 - Pulmonary Developmental Anomalies/lecture-manifest.json": "68c6372cf39333dc7e6eb479c5a69dc69d89421105d1ab2b6ab6707783c1bb62",
+    "Pulmonary/Other/Production/P37 - Advanced Spirometry Review - Interactive Workshop/lecture-manifest.json": "d2965acf78956c1852f638522849f5ce9be0454b3b59938b97e362e11ee91b41",
+    "Pulmonary/Other/Production/P38 - Mystery Illness Review Session - Interactive Workshop/lecture-manifest.json": "caddd88e07a7c0f6bbaf4ea38f4182d15e6c2793a07a7b91b86c5dc5c3a21f7b",
+    "Pulmonary/Other/Production/P39 - Clinical Pathology & Imaging - Interactive Workshop/lecture-manifest.json": "48a880b88cab35e810b5bd18efbc2bd5d8bf6182e839411b2dd7e55d50b895ca",
+    "Pulmonary/Other/Production/P4 - Mechanics, Compliance and Ventilation/lecture-manifest.json": "4361c9c4619eb844bfb216edb5f1f5d6affa6722529b0309339d50f6dac8fccc",
+    "Pulmonary/Other/Production/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/lecture-manifest.json": "ba9148db647416551e0b9368d8ef08bc6b7af4e3165317073c5f9d9bbd275b8d",
+    "Pulmonary/Other/Production/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/lecture-manifest.json": "6271345985f42be552136ee2dfa1bcae82ab7185c1eab3ccc2d5f9f4df54a5d0",
+    "Pulmonary/Other/Production/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/lecture-manifest.json": "f4330c564881dd20c6ebcd7546dda4c9139b5538f595981d6e303421f246e618",
+    "Pulmonary/Other/Production/P8 - Control of Ventilation/lecture-manifest.json": "38e12b2eda39132c14809bca8a7a19341961e390c3acb44142b69a0473774a35",
+    "Pulmonary/Other/Production/P9 - Pulmonary Physiology Review/lecture-manifest.json": "cc6a08eb99afb13c82f4274f4a60c950d3b7f8f59e271baf3dac0e6c7b74f11a"
+  },
+  "candidates": [
+    {
+      "id": "P1-airway-histology-gradient",
+      "source_lecture": "P1",
+      "decision": "rejected",
+      "destination": "Pulmonary/Study Material/Concepts/How airway histology changes from trachea to alveolus.md",
+      "reason": "Single-lecture histology gradient is better maintained as a focused Concept and does not need another Integration note."
+    },
+    {
+      "id": "P16-chronic-cough-localization",
+      "source_lecture": "P16",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P18-dyspnea-imaging-localization",
+      "source_lecture": "P18",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P19-obstructive-pathology-pft",
+      "source_lecture": "P19",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P2-alveoli-ventilated-integration",
+      "source_lecture": "P2",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P20-obstructive-imaging-pft",
+      "source_lecture": "P20",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P21-sleep-airway-control",
+      "source_lecture": "P21",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How sleep-disordered breathing connects airway anatomy to ventilatory control.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P22-23-obstructive-pathology-drugs",
+      "source_lecture": "P22-23",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How obstructive pathology determines asthma and COPD drug choice.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P24-P25-restriction-localization",
+      "source_lecture": "P24",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How physiology pathology and imaging localize restrictive lung disease.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P25-restriction-localization",
+      "source_lecture": "P25",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How physiology pathology and imaging localize restrictive lung disease.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P27-P30-pulmonary-infection",
+      "source_lecture": "P27",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P28-pulmonary-infection",
+      "source_lecture": "P28",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P29-pulmonary-infection",
+      "source_lecture": "P29",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P3-alveoli-ventilated-integration",
+      "source_lecture": "P3",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P30-pulmonary-infection",
+      "source_lecture": "P30",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P4-alveoli-ventilated-integration",
+      "source_lecture": "P4",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P5-alveoli-ventilated-integration",
+      "source_lecture": "P5",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P6-alveoli-ventilated-integration",
+      "source_lecture": "P6",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P7-alveoli-ventilated-integration",
+      "source_lecture": "P7",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    },
+    {
+      "id": "P8-alveoli-ventilated-integration",
+      "source_lecture": "P8",
+      "decision": "covered",
+      "destination": "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md",
+      "reason": "The existing Integration note already meets the multi-lecture, multi-domain threshold and answers this candidate without duplication."
+    }
+  ],
+  "unresolved": [],
+  "validated": true,
+  "validated_at": "2026-09-12T12:02:02-04:00",
+  "dependency_revalidation": {
+    "checked_at": "2026-09-28T11:40:10-04:00",
+    "scope": "Integration candidate inventory and destination existence only; not external-source or medical-content revalidation.",
+    "historical_manifest_hashes": {
+      "Pulmonary/Other/Production/P1 - Histology of the Respiratory System Review/lecture-manifest.json": "3dccec42f23959af794af190ddb0271db2f91d49ad873cbcab6820465e7865b5",
+      "Pulmonary/Other/Production/P10 - Physiology Six-Case Workshop/lecture-manifest.json": "b294f328e45e145561c03895464fcefda7a69c9fcace62cd9dc17c2cffd0b49b",
+      "Pulmonary/Other/Production/P11 - Physiology Practice Question Review/lecture-manifest.json": "095a27f8e9297add5828ab6a1114282c6c192c249a7bb6e4034da53577a5f34f",
+      "Pulmonary/Other/Production/P12 - Approach to Pulmonary Abnormalities/lecture-manifest.json": "09a5b4b39dbcb08e484d29444a88e2068cf41832f46cfab52d8c1d6747261c8b",
+      "Pulmonary/Other/Production/P13 - Pulmonary Problem Solving Exercise Part 1/lecture-manifest.json": "1e817bd0f6b0c91b91b985929af032c18d6e6e627d7c4ec3610de9b96fb8200c",
+      "Pulmonary/Other/Production/P14 - Introduction to Pulmonary Pathophysiology/lecture-manifest.json": "7f362b726577ac9b9ce8de65e9b62c77ac95d982b10aade396415cff616f2e8f",
+      "Pulmonary/Other/Production/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/lecture-manifest.json": "960b99a4b592679ed7f97ab6a9e7a30f244d89253802b2e60172ead083616ace",
+      "Pulmonary/Other/Production/P16 - Mystery Illness Review Video/lecture-manifest.json": "9de1db391dbf791ec554eb41eeb8815e6e34a1fc5c1e8c67277b1e8fd89b3896",
+      "Pulmonary/Other/Production/P17 - Introduction to Respiratory Pathophysiology/lecture-manifest.json": "a6b729bd9d07f94ce5237aabc23d5142636ee55a655e2f890ea15df78e18b6db",
+      "Pulmonary/Other/Production/P18 - Basic Interpretation of Chest X-Ray/lecture-manifest.json": "172cdff099b266454072e029f7993a95e30e03327dd666557675b5a37d941c54",
+      "Pulmonary/Other/Production/P19 - Obstructive Diseases and Airway Diseases/lecture-manifest.json": "082f10ed1d1abe33720b12ca913d44fa9cbc795fc98f4f83065f5675fa502f2d",
+      "Pulmonary/Other/Production/P2 - Structure and Volumes/lecture-manifest.json": "471d1d46dc8cfc782cdbf116e68dcde0bedb7fdbbb1f7538de9b715cddf68440",
+      "Pulmonary/Other/Production/P20 - Radiology of Obstructive Lung Disease/lecture-manifest.json": "ba8f0ba1b2e5806c24e146fe5c72c5f7ec30cf90ddae4b7ac38e6868dec17793",
+      "Pulmonary/Other/Production/P21 - Overview of Sleep Disorders/lecture-manifest.json": "5a092273b7631b3f8c06f97a3f4338a8f5eb51edadeafb93a16f1beb2252d1c3",
+      "Pulmonary/Other/Production/P22-23 - Drugs Used for Treatment of Asthma and COPD/lecture-manifest.json": "5ae4f2105f326c7a52e1e2d90cabf075ccfed078fcb1f1401c0aa676af35b32b",
+      "Pulmonary/Other/Production/P24 - Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)/lecture-manifest.json": "d15a391f358fe5a783504dcfa026fbc396e4536d228275a552dbad55eb432e1c",
+      "Pulmonary/Other/Production/P25 - Radiology of Restrictive Lung Disease and Extras/lecture-manifest.json": "e5ba71d4b649210c1a9c34ac4aadadd85db559d9d063f602d694c4937e771ebd",
+      "Pulmonary/Other/Production/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/lecture-manifest.json": "a0a4a6077fb861c752c6fa64729a7691668ccdeeb4f293482ffde870fce3374b",
+      "Pulmonary/Other/Production/P27 - Radiology of Pulmonary Infections and Lung Cancer/lecture-manifest.json": "eaca50b9dac0580c1f4624a63762aca514944807e9b92bce7f999e7cc2645d45",
+      "Pulmonary/Other/Production/P28 - Microbiology of Pneumonia - Bacterial Infections/lecture-manifest.json": "b38035f563f381bbe2f8b70a228ee6a231efe0b5c0ea3dc7aa784df4390c404d",
+      "Pulmonary/Other/Production/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/lecture-manifest.json": "1c511288dda122fc7a249b97261782eae2bd267122fd5b228f00f96a7253d569",
+      "Pulmonary/Other/Production/P3 - Airway and Vascular Flow/lecture-manifest.json": "bc35ef9c224edad8815baf326f06c33499e34e17798caf378b989824e03cab6c",
+      "Pulmonary/Other/Production/P30 - Microbiology of Pneumonia - Fungal Infections/lecture-manifest.json": "221a99866dce8fdad930e7c470c2746711cc982c66e1498bc7e38bfb08c1543f",
+      "Pulmonary/Other/Production/P31 - Review of Pneumonia - Pathology and Pharmacology/lecture-manifest.json": "c3b496c678662823eee4a729f5d0feacc18835e668fbb2fd506740c31b4191d0",
+      "Pulmonary/Other/Production/P32 - Pulmonary Hypertension - A Clinical Reasoning Approach/lecture-manifest.json": "c3d7b6de7e875e073408863f8c31c34f363232b506968cff905350b036fccead",
+      "Pulmonary/Other/Production/P33 - Otolaryngology - Upper Airway Pathology/lecture-manifest.json": "a7deeca8a526ed31d3f43b8806b20a6e4d7451f8e21b6b3821c212c17e591d4c",
+      "Pulmonary/Other/Production/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/lecture-manifest.json": "92bb37b6d7d27005bcc306d616ae0ec02e3ab441db845bac12afdea80808dac0",
+      "Pulmonary/Other/Production/P35 - Acute Respiratory Failure/lecture-manifest.json": "23831549f38284319121fa2dc4c4c8fe4ae6b21da6720e2af4abe3cb9654bdee",
+      "Pulmonary/Other/Production/P36 - Pulmonary Developmental Anomalies/lecture-manifest.json": "b888fc989bf01fb7e0a28c932ade6c992976417a5cbfeb13bb54796640fd3d94",
+      "Pulmonary/Other/Production/P37 - Advanced Spirometry Review - Interactive Workshop/lecture-manifest.json": "08f20e5df230fa2c6bfc0cc82de87008b7fc21a32d3f6e48fb0ce252cd23dd6a",
+      "Pulmonary/Other/Production/P38 - Mystery Illness Review Session - Interactive Workshop/lecture-manifest.json": "f0400ff32850bd2a7a3c5d0dbcb514f50a9d5d673f69f46297c89ac9f1f1e28a",
+      "Pulmonary/Other/Production/P39 - Clinical Pathology & Imaging - Interactive Workshop/lecture-manifest.json": "7fa5613a755dde228cf22c4539682c5c1d26966a0ace1ab520d6a1827a6dc52b",
+      "Pulmonary/Other/Production/P4 - Mechanics, Compliance and Ventilation/lecture-manifest.json": "429b7fea96aa95787fbfb9471ff2085d0f15ed86995be8b075192cfaf13dac22",
+      "Pulmonary/Other/Production/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/lecture-manifest.json": "a54e70e7c0fec27718a51c851988beb236bb111cb826cd272c50e1de93520f44",
+      "Pulmonary/Other/Production/P6 - Gas Exchange, Part 1 - Pressures, Diffusion and Transport/lecture-manifest.json": "8f9b0f2f9f7d2dcae232e2906f991866fe6c42eaa2004c8592c437235c9588f2",
+      "Pulmonary/Other/Production/P7 - Gas Exchange, Part 2 - Causes of Hypoxemia/lecture-manifest.json": "cda88eb67aeb4497d69f59ed46736571f10dca3f71895a5f798828c66f088d35",
+      "Pulmonary/Other/Production/P8 - Control of Ventilation/lecture-manifest.json": "eb15a93705e72c1f3883cafe165af9b37bd3f9c050ea06d6591bbd944229014b",
+      "Pulmonary/Other/Production/P9 - Pulmonary Physiology Review/lecture-manifest.json": "daaae3116e23ab19c78f02ef445136346cd088afd95484f521a965c45ad4a7d1"
+    },
+    "changed_manifests_reviewed": 37,
+    "candidate_count": 20,
+    "result": "PASS",
+    "basis": "Integration candidates are unchanged from hash-matched Git versions. Other changes concern external visual artifacts and source-path relocation; non-photo source identities and recorded hashes are unchanged. Every candidate has one existing resolution and destination."
+  },
+  "source_relocation_revalidation": {
+    "checked_at": "2026-09-28T12:27:07-04:00",
+    "old_source_root": "/Users/chriselwell/Desktop/Pulm",
+    "new_source_root": "/Users/chriselwell/Desktop/Everything Else/Pulm",
+    "verified_source_records": 150,
+    "sha256_size_and_mtime_unchanged": true,
+    "integration_candidates_unchanged": true,
+    "scope": "Source-file identity and path relocation; no medical content rewritten."
+  }
+}

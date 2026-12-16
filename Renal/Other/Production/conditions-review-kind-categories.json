@@ -1,0 +1,1020 @@
+{
+ "categories": [
+  "Clinical Syndromes and Kidney Failure",
+  "Electrolyte, Water, and Acid–Base Disorders",
+  "Endocrine and Metabolic Disorders",
+  "Tubular and Transport Disorders",
+  "Glomerular Disease",
+  "Tubulointerstitial and Drug-Related Injury",
+  "Infections",
+  "Stones and Calcification",
+  "Vascular, Hematologic, and Vasculitic Disease",
+  "Cystic, Congenital, and Genetic Disease",
+  "Lower Urinary Tract, Obstruction, and Trauma",
+  "Tumors and Neoplasms",
+  "CKD Complications, Dialysis, and Transplant",
+  "Systemic and Nonrenal Conditions"
+ ],
+ "entries": [
+  {
+   "entry": "Acute kidney injury (AKI)",
+   "original_kind": "Clinical Syndrome",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Azotemia, uremia, and prerenal azotemia",
+   "original_kind": "Clinical States",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Chronic kidney disease (CKD)",
+   "original_kind": "Clinical Syndrome",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "End-stage kidney disease (ESKD/ESRD)",
+   "original_kind": "Clinical State",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Renal failure and medical renal disease",
+   "original_kind": "Clinical Syndromes",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Nephritic syndrome",
+   "original_kind": "Clinical Syndrome",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Nephrotic syndrome",
+   "original_kind": "Clinical Syndrome",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Rapidly progressive glomerulonephritis (RPGN)",
+   "original_kind": "Clinical Course",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Hematuria, hemoglobinuria, and myoglobinuria",
+   "original_kind": "Urinary Presentations",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Orthostatic, transient, and tubular proteinuria",
+   "original_kind": "Proteinuria Patterns",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Renal cortical scarring",
+   "original_kind": "Named Lesion",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Urinary tract obstruction and hydronephrosis",
+   "original_kind": "Anatomic and Clinical Condition",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Diabetes mellitus, obesity, hypertension, and metabolic syndrome",
+   "original_kind": "Systemic Risk Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Sepsis and critical illness",
+   "original_kind": "Acute Systemic Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Rhabdomyolysis",
+   "original_kind": "Muscle Injury",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Hypovolemic shock",
+   "original_kind": "Clinical Syndrome",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Isosmotic volume depletion and hyperosmotic dehydration",
+   "original_kind": "Clinical States",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Orthostatic hypotension",
+   "original_kind": "Hemodynamic Condition",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Pitting edema and lymphedema",
+   "original_kind": "Edema Conditions",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Heart failure, cirrhosis, and cardiorenal syndrome",
+   "original_kind": "Systemic Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Diabetes insipidus and primary polydipsia",
+   "original_kind": "Water-Balance Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+   "original_kind": "Water-Balance Syndrome",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Reset osmostat",
+   "original_kind": "Water-Balance Condition",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Hypernatremia and hyponatremia",
+   "original_kind": "Electrolyte Conditions",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Hypertonic hyponatremia",
+   "original_kind": "Electrolyte Condition",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Pseudohyponatremia",
+   "original_kind": "Laboratory and Clinical Condition",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Cerebral edema, seizure, and osmotic demyelination",
+   "original_kind": "Neurologic Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Cerebral salt wasting",
+   "original_kind": "Renal and Neurologic Syndrome",
+   "category": "Clinical Syndromes and Kidney Failure"
+  },
+  {
+   "entry": "Beer potomania and tea-and-toast low-solute intake",
+   "original_kind": "Dietary Water-Balance Conditions",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Cholera",
+   "original_kind": "Infectious Disease",
+   "category": "Infections"
+  },
+  {
+   "entry": "Primary hyperaldosteronism (Conn syndrome)",
+   "original_kind": "Endocrine Syndrome",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Hypoaldosteronism and mineralocorticoid deficiency",
+   "original_kind": "Endocrine Conditions",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Glucocorticoid deficiency, adrenal insufficiency, and Addison disease",
+   "original_kind": "Endocrine Conditions",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Cushing syndrome and congenital adrenal hyperplasia",
+   "original_kind": "Endocrine Disorders",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Pheochromocytoma",
+   "original_kind": "Catecholamine-Producing Tumor",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Hyperthyroidism and hypothyroidism",
+   "original_kind": "Endocrine Disorders",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Hypokalemia",
+   "original_kind": "Electrolyte Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Hyperkalemia",
+   "original_kind": "Electrolyte Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Pseudohyperkalemia",
+   "original_kind": "Laboratory Artifact",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Hypokalemic and hyperkalemic periodic paralysis",
+   "original_kind": "Neuromuscular Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Digoxin cardiotoxicity, cardiac arrhythmia, and torsades de pointes",
+   "original_kind": "Drug Toxicity and Cardiac Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Tumor lysis syndrome",
+   "original_kind": "Systemic Disorders",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Hypercalcemia",
+   "original_kind": "Electrolyte Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Primary hyperparathyroidism and parathyroid adenoma",
+   "original_kind": "Endocrine Disease",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Familial hypocalciuric hypercalcemia (FHH)",
+   "original_kind": "Inherited Condition",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Vitamin D deficiency and vitamin D toxicity",
+   "original_kind": "Nutrient Disorders",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Milk-alkali syndrome",
+   "original_kind": "Syndrome",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Hypocalcemia, hypochloremia, and hyperphosphatemia",
+   "original_kind": "Electrolyte Conditions",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Autosomal dominant hypocalcemia and familial hypercalciuric hypocalcemia",
+   "original_kind": "Inherited Conditions",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Hypoparathyroidism and hungry-bone syndrome",
+   "original_kind": "Endocrine and Post-Treatment Conditions",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Pseudohypercalcemia and pseudohypocalcemia",
+   "original_kind": "Laboratory Interpretation",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Hypermagnesemia",
+   "original_kind": "Electrolyte Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Hypomagnesemia",
+   "original_kind": "Electrolyte Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Inherited hypomagnesemias",
+   "original_kind": "Inherited Tubulopathies",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "Rickets and osteomalacia",
+   "original_kind": "Bone-Mineral Conditions",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Osteoporosis and gout",
+   "original_kind": "Systemic Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Metabolic acidosis",
+   "original_kind": "Acid–Base Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "High-anion-gap metabolic acidosis",
+   "original_kind": "Acid–Base Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Normal-anion-gap (hyperchloremic) metabolic acidosis",
+   "original_kind": "Acid–Base Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Lactic acidosis",
+   "original_kind": "Acid–Base Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Diabetic ketoacidosis (DKA)",
+   "original_kind": "Metabolic Syndrome",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Alcoholic ketoacidosis",
+   "original_kind": "Acid–Base Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Toxic alcohol poisoning from methanol and ethylene glycol",
+   "original_kind": "Toxic Conditions",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Metabolic alkalosis",
+   "original_kind": "Acid–Base Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Loop-diuretic–associated metabolic alkalosis",
+   "original_kind": "Drug-Related Acid–Base Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Post-hypercapnic metabolic alkalosis",
+   "original_kind": "Acid–Base Disorder",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Respiratory acidosis and respiratory alkalosis",
+   "original_kind": "Acid–Base Disorders",
+   "category": "Electrolyte, Water, and Acid–Base Disorders"
+  },
+  {
+   "entry": "Chronic obstructive pulmonary disease and emphysema",
+   "original_kind": "Pulmonary Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Pulmonary embolism",
+   "original_kind": "Thromboembolic Condition",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Diarrhea",
+   "original_kind": "Gastrointestinal Condition",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Hyperemesis gravidarum",
+   "original_kind": "Pregnancy-Related Condition",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Pyloric obstruction",
+   "original_kind": "Gastrointestinal Obstruction",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Type 1 distal renal tubular acidosis",
+   "original_kind": "Tubular Disorder",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "Type 2 proximal renal tubular acidosis",
+   "original_kind": "Tubular Disorder",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "Type 4 renal tubular acidosis",
+   "original_kind": "Tubular Disorder",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "Fanconi syndrome",
+   "original_kind": "Proximal-Tubule Syndrome",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "Bartter syndrome, including type V",
+   "original_kind": "Inherited Tubulopathy",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "Gitelman syndrome",
+   "original_kind": "Inherited Tubulopathy",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "Liddle and Gordon syndromes",
+   "original_kind": "Inherited Tubulopathies",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "Cystinosis and Lowe syndrome",
+   "original_kind": "Inherited Systemic Disorders",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Dent disease and familial renal glycosuria",
+   "original_kind": "Inherited Tubular Disorders",
+   "category": "Tubular and Transport Disorders"
+  },
+  {
+   "entry": "IgA nephropathy (Berger disease)",
+   "original_kind": "Glomerular Disease",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "IgA vasculitis (Henoch–Schönlein purpura)",
+   "original_kind": "Systemic Vasculitis",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Postinfectious glomerulonephritis (PIGN)",
+   "original_kind": "Glomerular Disease Family",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Anti-GBM disease and Goodpasture syndrome",
+   "original_kind": "Antibody-Mediated Disease",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "ANCA-associated necrotizing glomerulonephritis",
+   "original_kind": "Vasculitic Glomerular Disease",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Lupus nephritis",
+   "original_kind": "Immune-Complex Glomerulonephritis",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "C3 glomerulopathy, C3GN, and dense deposit disease",
+   "original_kind": "Complement-Mediated Glomerulopathy",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Membranoproliferative glomerulonephritis (MPGN) pattern",
+   "original_kind": "Morphologic Pattern",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Alport syndrome and thin basement membrane lesion",
+   "original_kind": "Inherited GBM Disorders",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Minimal change disease (MCD)",
+   "original_kind": "Podocyte Disease",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Focal segmental glomerulosclerosis (FSGS)",
+   "original_kind": "Glomerular Scarring Pattern",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Membranous nephropathy",
+   "original_kind": "Immune-Deposit Glomerulopathy",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Collapsing glomerulopathy",
+   "original_kind": "Glomerular Lesion Pattern",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "HIV-associated nephropathy and COVID-19-associated collapsing lesion",
+   "original_kind": "Infection-Related Glomerulopathy",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Diabetic nephropathy (diabetic kidney disease)",
+   "original_kind": "Metabolic Glomerular Disease",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Renal amyloidosis (AL, AA, and ATTR)",
+   "original_kind": "Protein-Deposition Disease",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Fibrillary glomerulonephritis",
+   "original_kind": "Organized-Deposit Glomerulopathy",
+   "category": "Glomerular Disease"
+  },
+  {
+   "entry": "Fabry disease",
+   "original_kind": "Inherited Systemic Disease",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Acute tubular injury and acute tubular necrosis (ATI/ATN)",
+   "original_kind": "Tubular Injury Spectrum",
+   "category": "Tubulointerstitial and Drug-Related Injury"
+  },
+  {
+   "entry": "Acute and chronic interstitial nephritis (AIN/TIN)",
+   "original_kind": "Inflammatory Renal Disease",
+   "category": "Tubulointerstitial and Drug-Related Injury"
+  },
+  {
+   "entry": "NSAID-associated kidney injury and analgesic nephropathy",
+   "original_kind": "Drug-Associated Renal Injury",
+   "category": "Tubulointerstitial and Drug-Related Injury"
+  },
+  {
+   "entry": "Light-chain proximal tubulopathy and light-chain cast nephropathy",
+   "original_kind": "Monoclonal-Protein Tubular Injury",
+   "category": "Tubulointerstitial and Drug-Related Injury"
+  },
+  {
+   "entry": "Granulomatous interstitial nephritis, sarcoidosis, and TINU syndrome",
+   "original_kind": "Interstitial and Systemic Inflammatory Conditions",
+   "category": "Tubulointerstitial and Drug-Related Injury"
+  },
+  {
+   "entry": "Sjögren syndrome",
+   "original_kind": "Systemic Autoimmune Disease",
+   "category": "Tubulointerstitial and Drug-Related Injury"
+  },
+  {
+   "entry": "Stevens–Johnson syndrome and epidermal necrolysis",
+   "original_kind": "Severe Cutaneous Drug Reaction",
+   "category": "Tubulointerstitial and Drug-Related Injury"
+  },
+  {
+   "entry": "Acute and chronic pyelonephritis",
+   "original_kind": "Kidney Infections",
+   "category": "Infections"
+  },
+  {
+   "entry": "Xanthogranulomatous and emphysematous pyelonephritis",
+   "original_kind": "Pyelonephritis Variants",
+   "category": "Infections"
+  },
+  {
+   "entry": "Papillary necrosis, pyonephrosis, and renal abscess",
+   "original_kind": "Infectious and Ischemic Conditions",
+   "category": "Infections"
+  },
+  {
+   "entry": "Urinary tract infection, urethritis, and cystitis",
+   "original_kind": "Urinary Infections",
+   "category": "Infections"
+  },
+  {
+   "entry": "BK-virus nephropathy and renal tuberculosis",
+   "original_kind": "Infectious Renal Diseases",
+   "category": "Infections"
+  },
+  {
+   "entry": "Infected obstructed collecting system, urosepsis, and bacteremia",
+   "original_kind": "Infection Presentation",
+   "category": "Infections"
+  },
+  {
+   "entry": "Schistosomiasis",
+   "original_kind": "Parasitic Disease",
+   "category": "Infections"
+  },
+  {
+   "entry": "Nephrolithiasis and ureterolithiasis",
+   "original_kind": "Stone Disease",
+   "category": "Stones and Calcification"
+  },
+  {
+   "entry": "Calcium oxalate stones and calcium-stone risk states",
+   "original_kind": "Stone Conditions",
+   "category": "Stones and Calcification"
+  },
+  {
+   "entry": "Cystinuria and cystine stones",
+   "original_kind": "Inherited Transport Disorder",
+   "category": "Stones and Calcification"
+  },
+  {
+   "entry": "Struvite or infection stones and staghorn calculus",
+   "original_kind": "Infection-Associated Stones",
+   "category": "Stones and Calcification"
+  },
+  {
+   "entry": "Uric acid stones and metabolic syndrome",
+   "original_kind": "Stone Disease",
+   "category": "Stones and Calcification"
+  },
+  {
+   "entry": "Primary hyperoxaluria and oxalosis",
+   "original_kind": "Inherited Metabolic Conditions",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Medullary and cortical nephrocalcinosis",
+   "original_kind": "Renal Calcification Pattern",
+   "category": "Stones and Calcification"
+  },
+  {
+   "entry": "Crohn disease, inflammatory bowel disease, and ulcerative colitis",
+   "original_kind": "Intestinal Diseases Linked to Stones",
+   "category": "Stones and Calcification"
+  },
+  {
+   "entry": "Atheroembolic renal disease and renal infarction",
+   "original_kind": "Ischemic Vascular Lesions",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Diffuse cortical necrosis",
+   "original_kind": "Ischemic Lesion",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Granulomatosis with polyangiitis and eosinophilic granulomatosis with polyangiitis",
+   "original_kind": "Systemic Vasculitides",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Polyarteritis nodosa and microscopic polyangiitis",
+   "original_kind": "Necrotizing Vasculitides",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Hypertensive nephrosclerosis and malignant hypertension",
+   "original_kind": "Renal Vascular Disease",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Renal artery stenosis, atherosclerosis, and fibromuscular dysplasia",
+   "original_kind": "Arterial Diseases",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Renal vein thrombosis",
+   "original_kind": "Venous Disease",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Sickle cell nephropathy and sickle-cell trait",
+   "original_kind": "Hemoglobinopathy Renal Complications",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Thrombotic microangiopathy (TMA), TTP, and hemolytic uremic syndrome (HUS)",
+   "original_kind": "Microangiopathic Syndromes",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Myocardial infarction",
+   "original_kind": "Cardiac Disease",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Antiphospholipid disease and scleroderma",
+   "original_kind": "Systemic Vascular and Autoimmune Conditions",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Preeclampsia and eclampsia",
+   "original_kind": "Obstetric Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Kawasaki disease",
+   "original_kind": "Pediatric Vasculitis",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Purpura, blood dyscrasias, and hemolytic conditions",
+   "original_kind": "Hematologic Conditions",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Autosomal dominant polycystic kidney disease (ADPKD)",
+   "original_kind": "Inherited Cystic Disease",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Autosomal recessive polycystic kidney disease (ARPKD)",
+   "original_kind": "Inherited Cystic Disease",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Autosomal dominant tubulointerstitial kidney disease (ADTKD)",
+   "original_kind": "Inherited Tubulointerstitial Disease",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Acquired cystic kidney disease",
+   "original_kind": "Acquired Cystic Condition",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Simple and complex renal cysts",
+   "original_kind": "Cystic Lesions",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Medullary sponge kidney",
+   "original_kind": "Collecting-Duct Malformation",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Multicystic dysplastic kidney (MCDK)",
+   "original_kind": "Congenital Anomaly",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Congenital anomalies of the kidney and urinary tract (CAKUT)",
+   "original_kind": "Developmental Disease Group",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Renal agenesis, hypoplasia, and dysplasia",
+   "original_kind": "Developmental Renal Malformations",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Horseshoe kidney, crossed-fused ectopia, and pelvic kidney",
+   "original_kind": "Fusion and Ectopia Anomalies",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Duplicated collecting system, ectopic ureter, and ureterocele",
+   "original_kind": "Ureteral Anomalies",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Posterior urethral valves (PUV)",
+   "original_kind": "Congenital Outlet Obstruction",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Ureteropelvic junction (UPJ) obstruction",
+   "original_kind": "Congenital or Anatomic Obstruction",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Vesicoureteral reflux (VUR)",
+   "original_kind": "Urinary-Flow Malformation",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Potter sequence, oligohydramnios, and pulmonary hypoplasia",
+   "original_kind": "Fetal Syndromes",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Renal lymphangiectasia",
+   "original_kind": "Named Lesion",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Tuberous sclerosis complex",
+   "original_kind": "Hereditary Multisystem Syndrome",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Von Hippel–Lindau disease (VHL)",
+   "original_kind": "Hereditary Tumor Syndrome",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Turner syndrome",
+   "original_kind": "Chromosomal Syndrome",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Beckwith–Wiedemann syndrome, WAGR syndrome, and trisomies",
+   "original_kind": "Congenital and Genetic Syndromes",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Müllerian-duct anomalies and bicornuate uterus",
+   "original_kind": "Congenital Anomalies",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Patent urachus, urachal cyst, and vesicourachal diverticulum",
+   "original_kind": "Urachal Anomalies",
+   "category": "Cystic, Congenital, and Genetic Disease"
+  },
+  {
+   "entry": "Cryptorchidism, hypospadias, and varicocele",
+   "original_kind": "Congenital and Venous Conditions",
+   "category": "Vascular, Hematologic, and Vasculitic Disease"
+  },
+  {
+   "entry": "Neurogenic bladder and detrusor–sphincter dyssynergia",
+   "original_kind": "Neurologic Urinary Conditions",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Stress, urge, overflow, and mixed urinary incontinence",
+   "original_kind": "Urinary Syndromes",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Primary and secondary enuresis",
+   "original_kind": "Pediatric Urinary Presentations",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Spinal shock and autonomic dysreflexia",
+   "original_kind": "Neurologic Syndromes",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Urethral or ureteral stricture, urinary retention, and blood-clot obstruction",
+   "original_kind": "Obstructive Conditions",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Benign prostatic hyperplasia, prostate carcinoma, and cervical carcinoma",
+   "original_kind": "Outlet and Pelvic Obstruction Causes",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Renal trauma, laceration, avulsion, and perinephric hematoma",
+   "original_kind": "Injuries",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Wunderlich syndrome",
+   "original_kind": "Hemorrhagic Renal Presentation",
+   "category": "Lower Urinary Tract, Obstruction, and Trauma"
+  },
+  {
+   "entry": "Clear cell renal cell carcinoma (RCC)",
+   "original_kind": "Malignant Renal Neoplasm",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Papillary RCC type 1",
+   "original_kind": "Malignant Renal Neoplasm",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)",
+   "original_kind": "Malignant Renal Neoplasm",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Chromophobe RCC and Birt–Hogg–Dubé syndrome",
+   "original_kind": "Renal Neoplasm and Inherited Tumor Syndrome",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Renal oncocytoma",
+   "original_kind": "Benign Renal Tumor",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Angiomyolipoma",
+   "original_kind": "Benign Renal Tumor",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Reninoma (juxtaglomerular-cell tumor)",
+   "original_kind": "Benign Renal Neoplasm",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Urothelial carcinoma of the bladder and upper tract",
+   "original_kind": "Malignancies",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Wilms tumor and neuroblastoma",
+   "original_kind": "Pediatric Tumors",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Renal lymphoma, metastases, and sarcoma",
+   "original_kind": "Secondary and Nonepithelial Renal Malignancies",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Multiple myeloma",
+   "original_kind": "Plasma-Cell Neoplasm",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Stauffer syndrome",
+   "original_kind": "Paraneoplastic Syndrome",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Urachal adenocarcinoma",
+   "original_kind": "Malignancy",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "CKD anemia",
+   "original_kind": "Hematologic Complication",
+   "category": "CKD Complications, Dialysis, and Transplant"
+  },
+  {
+   "entry": "CKD metabolic acidosis",
+   "original_kind": "CKD Complication",
+   "category": "CKD Complications, Dialysis, and Transplant"
+  },
+  {
+   "entry": "CKD mineral-bone disorder, secondary hyperparathyroidism, and renal osteodystrophy",
+   "original_kind": "CKD Complications",
+   "category": "CKD Complications, Dialysis, and Transplant"
+  },
+  {
+   "entry": "Uremic syndrome and uremic complications",
+   "original_kind": "Kidney-Failure Syndrome",
+   "category": "CKD Complications, Dialysis, and Transplant"
+  },
+  {
+   "entry": "Dialysis-associated hypotension and peritonitis",
+   "original_kind": "Treatment Complications",
+   "category": "CKD Complications, Dialysis, and Transplant"
+  },
+  {
+   "entry": "Protein–energy wasting",
+   "original_kind": "Nutritional Condition",
+   "category": "CKD Complications, Dialysis, and Transplant"
+  },
+  {
+   "entry": "Renal transplant rejection",
+   "original_kind": "Graft Condition",
+   "category": "CKD Complications, Dialysis, and Transplant"
+  },
+  {
+   "entry": "Hepatitis C and HIV infection in dialysis and transplant",
+   "original_kind": "Viral Infections",
+   "category": "Infections"
+  },
+  {
+   "entry": "Breast, lung, colon, and other cancers cited in cases",
+   "original_kind": "Cancers and Neoplasms",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Brain and pituitary tumors",
+   "original_kind": "Neoplasms",
+   "category": "Tumors and Neoplasms"
+  },
+  {
+   "entry": "Stroke, subdural hemorrhage, subarachnoid hemorrhage, and traumatic brain injury",
+   "original_kind": "Neurologic Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+   "original_kind": "Neurologic and Infectious Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Pneumonia, empyema, and pneumococcal pneumonia",
+   "original_kind": "Pulmonary Infections",
+   "category": "Infections"
+  },
+  {
+   "entry": "AIDS",
+   "original_kind": "Infectious Disease Syndrome",
+   "category": "Infections"
+  },
+  {
+   "entry": "Asthma and acute pancreatitis",
+   "original_kind": "Acute and Chronic Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Burns",
+   "original_kind": "Tissue-Injury Condition",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Glaucoma, altitude sickness, and epilepsy",
+   "original_kind": "Nonrenal Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Erdheim–Chester disease",
+   "original_kind": "Systemic Histiocytic Disease",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Uterine fibroids and preterm labor",
+   "original_kind": "Obstetric and Gynecologic Conditions",
+   "category": "Systemic and Nonrenal Conditions"
+  },
+  {
+   "entry": "Blue-diaper syndrome, Hartnup disease, alkaptonuria, and porphyria",
+   "original_kind": "Inherited Metabolic Diseases",
+   "category": "Endocrine and Metabolic Disorders"
+  },
+  {
+   "entry": "Shellfish anaphylaxis",
+   "original_kind": "Allergic Condition",
+   "category": "Systemic and Nonrenal Conditions"
+  }
+ ]
+}

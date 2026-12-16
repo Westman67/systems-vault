@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.6",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Autonomous hyperfunctioning nodule .png",
+      "sha256": "573d484da893b476e8339ea719fce8e75b12a18f8535be1b49024354078099c6",
+      "status": "integrated",
+      "teaching_role": "hot nodule on uptake scan",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.6 All About the Thyroid - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.6 - All About the Thyroid/Autonomous hyperfunctioning nodule scan.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Key Steps in Thyroid Hormone Synthesis.png",
+      "sha256": "30fcf41c8c26fe9e7c38b40f34a37bb643f8845c5c2c8328c70bdf889143a2e1",
+      "status": "excluded",
+      "teaching_role": "synthesis steps with follicle diagram",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.6 All About the Thyroid - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.6 - All About the Thyroid/Thyroid hormone synthesis steps.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Papillary thyroid carcinoma.png",
+      "sha256": "5ccc87dec8c409f4240cd6c32b72a909c3734ff59352c9f69359eebbeb8af394",
+      "status": "excluded",
+      "teaching_role": "gross and histology of three thyroid cancers",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.6 All About the Thyroid - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.6 - All About the Thyroid/Thyroid carcinoma histology.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Screenshot 2026-11-21 at 7.58.39 PM.png",
+      "sha256": "312018c99f44923c13ecb1a2aee172fff417eb4719ac70e0d19c839bde3f0666",
+      "status": "integrated",
+      "teaching_role": "normal, diffuse, nodular, hot nodule, and decreased uptake",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.6 All About the Thyroid - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.6 - All About the Thyroid/RAIU scan patterns.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Thyroid Diseases.png",
+      "sha256": "1140cfd93d3250e4bbcc9ecb29a0279dd1e8b6d7aaab82b6045cce736b092e79",
+      "status": "excluded",
+      "teaching_role": "source table for the thyroid comparison",
+      "destinations": [
+        "Endo/Study Material/Conditions/Condition Comparator - Thyroid Disorders.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.6 - All About the Thyroid/Thyroid disease table.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Thyroid nodules and Thyroid Cancer.png",
+      "sha256": "019b92f3eb361d6e27f54b5d1fb9b76952f90d5e98ea755b5c4f46fb1b076a17",
+      "status": "excluded",
+      "teaching_role": "source table for the thyroid comparison",
+      "destinations": [
+        "Endo/Study Material/Conditions/Condition Comparator - Thyroid Disorders.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.6 - All About the Thyroid/Thyroid cancer comparison table.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

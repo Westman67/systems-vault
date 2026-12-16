@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "system": "Renal",
+  "layer": "Integration",
+  "input_notes": [
+    {
+      "path": "Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md",
+      "sha256": "c49122589afa88d3091871e7b5def999d9d1381d38556c00abdf538eb130f720"
+    },
+    {
+      "path": "Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging.md",
+      "sha256": "086ce83b2b9564510a89f8afb476547a3769e7a72f6d55613462383c1ee7e4a0"
+    },
+    {
+      "path": "Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs.md",
+      "sha256": "ed0d1cb631c420cb723657ab630b665abf95129151dc9420fa0d9cb23fb9c2a7"
+    },
+    {
+      "path": "Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns.md",
+      "sha256": "3fa64f4bd9e1682893b4f988005a41b1e06ea469a91481b875c2c6478e4f321a"
+    },
+    {
+      "path": "Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy.md",
+      "sha256": "6e39fe54325f46b508b9365c4da4eaaa53646eb85723ca32342a0f64c0c2c28d"
+    },
+    {
+      "path": "Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis.md",
+      "sha256": "54c7d6cfb3da683921b96c817de696a6ab9502666ce5a5bfc6a00da7d6207d04"
+    },
+    {
+      "path": "Renal/Study Material/Integration/From Osmoles to Volume Contraction.md",
+      "sha256": "ccba77c2debda89ad3e0c9d6d8e7e41333853f6e2e4881e5994247e817c13023"
+    },
+    {
+      "path": "Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization.md",
+      "sha256": "2d30e4b3ce29aa2b789dd15d9046c7e96160c522a6daa1200c1221b9016c1d91"
+    },
+    {
+      "path": "Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring.md",
+      "sha256": "cba276a4f81e68dd734bcce48deadd4ee49621f5a4ab0706904ccf29f08d73c8"
+    },
+    {
+      "path": "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md",
+      "sha256": "f22bf17379f799cbc800c29d37fa1794e23b4fd0572eb76873634bbd821ce85b"
+    },
+    {
+      "path": "Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria.md",
+      "sha256": "6a7661e8f526b933fb88053afe033c6c6e4605c46b49269f86335bca43b779d3"
+    }
+  ],
+  "output_path": "Renal/Study Material/Integration/Completed/Renal Integration - Completed.md",
+  "output_sha256": "9abdf8fa6ac44fe35086489694d348a38206cab7dd5fd6c1959927c9326c6271",
+  "source_visuals": [],
+  "items": [
+    {
+      "id": "Integration-acid-base-and-potassium-reasoning-01",
+      "source_note": "Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Electrolytes, diuretics, and acid–base",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-acid-base-and-potassium-reasoning-02",
+      "source_note": "Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md",
+      "source_excerpt": "R38 mixed-shock application",
+      "destination_heading": "2. Electrolytes, diuretics, and acid–base",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-acid-base-and-potassium-reasoning-03",
+      "source_note": "Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md",
+      "source_excerpt": "R39 opposite-polarity application",
+      "destination_heading": "2. Electrolytes, diuretics, and acid–base",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-cystic-kidney-contour-and-functional-ima-01",
+      "source_note": "Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Congenital anatomy, reflux, and scarring",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-diuretic-resistance-and-electrolyte-trad-01",
+      "source_note": "Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Electrolytes, diuretics, and acid–base",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-diuretics-and-divalent-cation-patterns-01",
+      "source_note": "Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Electrolytes, diuretics, and acid–base",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-from-nephritic-urine-to-glomerular-biops-01",
+      "source_note": "Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Glomerular localization and complications",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-from-nephrotic-protein-loss-to-renal-vei-01",
+      "source_note": "Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Glomerular localization and complications",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-from-osmoles-to-volume-contraction-01",
+      "source_note": "Renal/Study Material/Integration/From Osmoles to Volume Contraction.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. Volume, osmoles, and filtration",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-from-osmoles-to-volume-contraction-02",
+      "source_note": "Renal/Study Material/Integration/From Osmoles to Volume Contraction.md",
+      "source_excerpt": "Related",
+      "destination_heading": "1. Volume, osmoles, and filtration",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-from-urinalysis-to-renal-lesion-localiza-01",
+      "source_note": "Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Glomerular localization and complications",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-from-vesicoureteral-reflux-to-renal-scar-01",
+      "source_note": "Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Congenital anatomy, reflux, and scarring",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-volume-contraction-and-glomerular-filtra-01",
+      "source_note": "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. Volume, osmoles, and filtration",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-volume-contraction-and-glomerular-filtra-02",
+      "source_note": "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md",
+      "source_excerpt": "Related",
+      "destination_heading": "1. Volume, osmoles, and filtration",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-why-low-gfr-can-coexist-with-proteinuria-01",
+      "source_note": "Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. Volume, osmoles, and filtration",
+      "status": "mapped"
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": true,
+  "validation_timestamp_utc": "2026-10-23T12:42:34Z"
+}

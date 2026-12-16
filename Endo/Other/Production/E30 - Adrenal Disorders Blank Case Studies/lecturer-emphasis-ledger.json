@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E30",
+  "generated_at": "2026-12-09T14:59:28.467086-05:00",
+  "verified": true,
+  "items": [
+    {
+      "emphasis_id": "E30-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Exogenous glucocorticoid use is the commonest Cushing syndrome cause, and ACTH classifies the etiology after confirming hypercortisolism.",
+      "source_wording": "Some Take-Home Messages: The most common cause of hypercortisolism is exogenous glucocorticoid use; the next step to establish the etiology is to measure ACTH.",
+      "exact_scope": "Cushing etiologic work-up",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+      "source_location": "RLS p. 37",
+      "local_visible_destination": "Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E30-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Hyperpigmentation and hyperkalemia distinguish primary from central adrenal insufficiency, and only primary disease needs mineralocorticoid replacement.",
+      "source_wording": "Some Take-Home Messages: primary not central has hyperpigmentation and hyperkalemia; all patients need glucocorticoids but only primary also needs mineralocorticoids.",
+      "exact_scope": "Primary versus central insufficiency",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+      "source_location": "RLS p. 37",
+      "local_visible_destination": "Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E30-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For an incidental adrenal nodule, assess imaging for cancer before screening a benign-appearing adenoma for hormonal hyperfunction.",
+      "source_wording": "Some Take-Home Messages: first assess imaging characteristics to exclude cancer, then screen a benign adenoma for hormonal hyperfunctioning.",
+      "exact_scope": "Incidentaloma evaluation order",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E30 Adrenal Disorders Blank Case Studies RLS.pdf",
+      "source_location": "RLS p. 37",
+      "local_visible_destination": "Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ]
+}

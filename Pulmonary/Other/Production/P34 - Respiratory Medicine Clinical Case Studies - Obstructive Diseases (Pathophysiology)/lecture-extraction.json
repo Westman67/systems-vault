@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P34",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) RLS.pdf": "5159340c37c408205ceda21774a5d4c0106bf4a7e41f8a2d8d32576578272007"
+  },
+  "source_units": {
+    "rls_slides": 57
+  },
+  "source_conflicts": [
+    {
+      "topic": "Case ABG",
+      "details": "Initial case table shows 7.38/48/51; later oxygen/NIV slides use 7.39/55/55 with bicarbonate 30. Both retained."
+    },
+    {
+      "topic": "GOLD Group E threshold",
+      "details": "Displayed ABE assessment and 2026 initial-treatment figures use different exacerbation thresholds. Both retained with source-specific qualifiers."
+    }
+  ],
+  "organism_row_count": 5,
+  "review_complete": true
+}

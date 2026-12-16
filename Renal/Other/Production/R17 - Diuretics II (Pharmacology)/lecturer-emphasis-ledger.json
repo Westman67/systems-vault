@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R17",
+  "generated_at": "2026-10-14T10:29:01-04:00",
+  "items": [
+    {
+      "emphasis_id": "R17-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize chlorthalidone and indapamide as important thiazide-like agents.",
+      "source_wording": "Chlorthalidone is a biggie, also indapamide.",
+      "exact_scope": "Recognize chlorthalidone and indapamide as important thiazide-like agents.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R17 Diuretics II (Pharmacology) Tran.pdf",
+      "source_location": "Transcript p. 5",
+      "local_visible_destination": "Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

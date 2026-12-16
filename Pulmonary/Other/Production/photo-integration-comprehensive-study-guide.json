@@ -1,0 +1,572 @@
+{
+  "schema_version": 1,
+  "system": "Pulmonary",
+  "lecture_id": null,
+  "scope": "Pulmonary - Comprehensive Study Guide",
+  "photo_root": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Conducting-and-Respiratory-Zone-Histology-Overview.png",
+      "sha256": "e6cadd7a8efc3e8211fcdc9d6182f8966af16832e4c0d49a47adff8624fee199",
+      "status": "integrated",
+      "teaching_role": "Correlates airway level with epithelial transition from trachea through alveoli.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Conducting-and-Respiratory-Zone-Histology-Overview.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Lung Volumes and Capacities.png",
+      "sha256": "d8248b92d3aa070dcf807912360e45f47b841e929d8ee4933e288a110206cef3",
+      "status": "integrated",
+      "teaching_role": "Integrates the spirogram with lung-volume and capacity definitions, including RV-containing capacities.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Lung Volumes and Capacities.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Alveolus-Size-Surfactant-Collapsing-Pressure.png",
+      "sha256": "a4eb814f025c01a9be06ddda7f106775d11fd5f4cc6f001e1564b79c983bf863",
+      "status": "integrated",
+      "teaching_role": "Shows how surfactant offsets the greater collapsing pressure of small alveoli.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Alveolus-Size-Surfactant-Collapsing-Pressure.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Lung-Volumes-and-Pulmonary-Vascular-Resistance.png",
+      "sha256": "4fb5f3bcf4abef35717fea08f35c4727fcd382241554c550b1db91205c8dce7a",
+      "status": "integrated",
+      "teaching_role": "Shows the U-shaped pulmonary vascular resistance relationship across lung volume.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Lung-Volumes-and-Pulmonary-Vascular-Resistance.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Alveolar-and-Pleural-Pressures-Tidal-Breathing.png",
+      "sha256": "ca1795d4d92e979eaf1555127d83bf6851f9caabe41582d130747907aad4a553",
+      "status": "integrated",
+      "teaching_role": "Aligns lung volume with alveolar and intrapleural pressures during a tidal breath.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Alveolar-and-Pleural-Pressures-Tidal-Breathing.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Anatomical Vs. Alveolar Dead Space (Minute Ventilation).jpg",
+      "sha256": "fc595158452f796559b1392b39771c0b26e14124463e7175a3dd1ae57615c566",
+      "status": "integrated",
+      "teaching_role": "Contrasts anatomic and alveolar dead space and their effect on effective alveolar ventilation.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Anatomical Vs. Alveolar Dead Space (Minute Ventilation).jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Flow-Volume-Loops-Normal-Obstructive-Restrictive-Table.png",
+      "sha256": "9fd9e34f4aa794c8376988062092db4751b523964459ccd3ee68fc4f3b060833",
+      "status": "integrated",
+      "teaching_role": "Pairs PFT values with characteristic normal, obstructive, and restrictive flow-volume loops.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Flow-Volume-Loops-Normal-Obstructive-Restrictive-Table.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Gas-Exchange-Pressures-Diagram.png",
+      "sha256": "018cfad3e8801af3a8983ba10c0c7c8671c61e81a2e594f339589bd4bafe69f0",
+      "status": "integrated",
+      "teaching_role": "Provides the core inspired, alveolar, venous, and arterial gas pressures used throughout physiology.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Gas-Exchange-Pressures-Diagram.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Oxygen-Hemoglobin-Dissociation-Curve.png",
+      "sha256": "e8343acf0c54ff3190e82aeef0b5dc56e1c09c0e4ac9d7f2f3b1237a2ecc4842",
+      "status": "integrated",
+      "teaching_role": "Displays the oxyhemoglobin curve and the major left- and right-shift determinants.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Oxygen-Hemoglobin-Dissociation-Curve.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Vq-Mismatch-Spectrum.png",
+      "sha256": "65ce330cf215d7b0013b8847a5637e9e600039c5f0c25225ed3b1f555a42e1e6",
+      "status": "integrated",
+      "teaching_role": "Places shunt, normal matching, dead space, and high/low V/Q states on one visual spectrum.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Vq-Mismatch-Spectrum.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Central-Respiratory-Control.png",
+      "sha256": "dcdbac33bce158062ca36ed910faf8ef337c4bb661dcff95d4d678151fb97e97",
+      "status": "integrated",
+      "teaching_role": "Localizes cortical, pontine, medullary, and peripheral chemoreceptor inputs controlling ventilation.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Central-Respiratory-Control.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Large-Volume-Atelectasis-with-Ipsilateral-Mediastinal-Shift-Frontal.png",
+      "sha256": "7ca5e94d5f5b83747e8efc977855c3baba5293672274f4d081afa2e3f7f9aa3d",
+      "status": "integrated",
+      "teaching_role": "Demonstrates whiteout with volume loss and ipsilateral mediastinal shift.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Large-Volume-Atelectasis-with-Ipsilateral-Mediastinal-Shift-Frontal.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Chronic-Obstructive-Pulmonary-Disease-Chest-Xray.jpg",
+      "sha256": "7b43e205ffba2426539dfcccfe528847b979c5b5310cc540d75a28dce3a1f2a0",
+      "status": "integrated",
+      "teaching_role": "Shows hyperinflation and diaphragmatic flattening on COPD chest radiography.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Chronic-Obstructive-Pulmonary-Disease-Chest-Xray.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/P346 Asthma Pathology.png",
+      "sha256": "e6bc8b53e1304ce8cf099156ca5b2e5efcec0730b8cf4231bc0d971f825fd754",
+      "status": "integrated",
+      "teaching_role": "Shows the progression from a healthy airway to inflamed, mucus-filled bronchoconstricted asthma.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/P346 Asthma Pathology.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Emphysema-vs-Normal-Chest-Ct.png",
+      "sha256": "7ba6300b6eb7b99615ca4d79d56a69ac3e9b0cdfb6adec58bae445b33bdfa53c",
+      "status": "integrated",
+      "teaching_role": "Directly compares normal CT lung with emphysematous low-attenuation enlarged airspaces.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Emphysema-vs-Normal-Chest-Ct.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Bronchiectasis-Signet-Ring-Sign.png",
+      "sha256": "3d7486f1a9410941b243d5b5ac782423626467a23ad380ff9f3c422ea05270a5",
+      "status": "integrated",
+      "teaching_role": "Demonstrates bronchiectatic tram-track and signet-ring relationships on imaging.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Bronchiectasis-Signet-Ring-Sign.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Obstructive-Sleep-Apnea.jpg",
+      "sha256": "ca17da40fe74b420736706c027ad406377126abdfad074949303fff669797093",
+      "status": "integrated",
+      "teaching_role": "Tracing shows absent airflow despite continuing thoracoabdominal effort in obstructive sleep apnea.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Obstructive-Sleep-Apnea.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Usual-Interstitial-Pneumonia.jpg",
+      "sha256": "b4f40c679febb89c370d564624c1f67fd9246fe44eb5ac776d899365787756b1",
+      "status": "integrated",
+      "teaching_role": "Shows basal volume loss, traction bronchiectasis, and honeycombing of UIP.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Usual-Interstitial-Pneumonia.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/A Asbestos Related Pleural Plaques CT.png",
+      "sha256": "919c9a36b9c44a88eb6a6b447789f63118efeb924f8f93a6dc04147243424779",
+      "status": "integrated",
+      "teaching_role": "Shows bilateral pleural plaques as an asbestos exposure marker.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/A Asbestos Related Pleural Plaques CT.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Pulmonary Embolism CT Chest.jpg",
+      "sha256": "f30ca261b7eeae0f99db7af8595f36a645f14bb6a75af32308ba58a97a18f4c9",
+      "status": "integrated",
+      "teaching_role": "Shows a pulmonary arterial contrast-filling defect on CT angiography.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Pulmonary Embolism CT Chest.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/P010 Primary Pulmonary Hypertension Plexiform Lesion.png",
+      "sha256": "60a557bb94fd88ebe20fcb962d93f64f3b631e54e2a6bce9bc84184dd8a8f32a",
+      "status": "integrated",
+      "teaching_role": "Histology shows a plexiform lesion of advanced pulmonary arteriopathy.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/P010 Primary Pulmonary Hypertension Plexiform Lesion.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/P002 Lobar Pneumonia CXR.png",
+      "sha256": "fb5252b1250e75889f520dec222118a9c0ad5c6d5849321d91d2f44d72d746ee",
+      "status": "integrated",
+      "teaching_role": "Chest radiograph shows focal lobar air-space consolidation.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/P002 Lobar Pneumonia CXR.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/P002 Lobar Pneumonia Acute Alveolar Inflammation Histology.png",
+      "sha256": "de6f91aa910bb85536e0f176319af8733f8aef38d74fc45cc602e79f89258934",
+      "status": "integrated",
+      "teaching_role": "Histology shows acute neutrophilic exudate filling alveoli in bacterial pneumonia.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/P002 Lobar Pneumonia Acute Alveolar Inflammation Histology.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Streptococcus Pneumoniae with Capsule.jpg",
+      "sha256": "293198cbf5a3b9b7ee4e0b36b14257ac369b105a10157876f39afd9c96b3d766",
+      "status": "integrated",
+      "teaching_role": "Demonstrates encapsulated lancet-shaped pneumococcal diplococci.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Streptococcus Pneumoniae with Capsule.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Invasive Aspergillosis.png",
+      "sha256": "0cdaca6ac22c63be4fd80456bd565d9f4bb9347e7297dd49e6f85678fc4c109c",
+      "status": "integrated",
+      "teaching_role": "Shows acute-angle branching Aspergillus hyphae in an angioinvasive context.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Invasive Aspergillosis.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Histoplasmosis Histology.png",
+      "sha256": "97707de0109a16e51cd5f55fc4aaee2084bab948cef923c4ac243351f20f64ec",
+      "status": "integrated",
+      "teaching_role": "Shows small intracellular Histoplasma yeast within a macrophage.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Histoplasmosis Histology.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/B Lung Adenocarcinoma Glandular Histology.png",
+      "sha256": "96d60ea62605375217ad6435536b7cd8d459b6254b13c868da2a8048a143d065",
+      "status": "integrated",
+      "teaching_role": "Histology demonstrates malignant gland formation in lung adenocarcinoma.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/B Lung Adenocarcinoma Glandular Histology.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/D Squamous Cell Lung Carcinoma Keratin Pearls Histology.png",
+      "sha256": "64d99ec51daf38b0134844a6b9d8420ecefea64aa1ff6f4792f6c455044887eb",
+      "status": "integrated",
+      "teaching_role": "Histology demonstrates keratin pearls characteristic of squamous carcinoma.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/D Squamous Cell Lung Carcinoma Keratin Pearls Histology.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/P013 Small Cell Carcinoma Histology.png",
+      "sha256": "7a26c069de6f042b8a44ed20dc01747a64e99a7f24119c5fff2cb2b4e41807a1",
+      "status": "integrated",
+      "teaching_role": "Histology demonstrates small hyperchromatic cells with scant cytoplasm in small-cell carcinoma.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/P013 Small Cell Carcinoma Histology.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Epiglottitis-Normal-vs-Enlarged-Epiglottis.png",
+      "sha256": "0acee42d7192b836f4e6bfdd62cd119ef71a50003c2870ae988d4740ec8caaf2",
+      "status": "integrated",
+      "teaching_role": "Side-by-side lateral neck radiographs show the epiglottitis thumbprint sign.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Epiglottitis-Normal-vs-Enlarged-Epiglottis.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Congenital-Diaphragmatic-Hernia-Chest-Xray.jpg",
+      "sha256": "6a28d0410577ff9d7351939ad17790028827acfb68510740a24bd15f733706d7",
+      "status": "integrated",
+      "teaching_role": "Annotated neonatal radiographs show intrathoracic bowel and displaced cardiac silhouette in CDH.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Congenital-Diaphragmatic-Hernia-Chest-Xray.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/B ARDS Bilateral Diffuse Lung Opacities CXR.png",
+      "sha256": "f84d2bdc4ae40bfea7b7bbf8830dd600d314a702f3a32426a9bde4f21ac5839b",
+      "status": "integrated",
+      "teaching_role": "Portable radiograph shows diffuse bilateral ARDS opacities.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/B ARDS Bilateral Diffuse Lung Opacities CXR.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/P010 ARDS Hyaline Membranes Histology.png",
+      "sha256": "3eab48127f697daaaf8ba978ddfd2a055d084cdd6ce77ae51737339c9affca2f",
+      "status": "integrated",
+      "teaching_role": "Histology shows hyaline membranes of diffuse alveolar damage.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/P010 ARDS Hyaline Membranes Histology.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Cystic Fibrosis Pathophysiology.jpg",
+      "sha256": "bbe4dd313ba93bcb41ee3b9421a12eba9d2888750721b867f4111fe931db88c0",
+      "status": "integrated",
+      "teaching_role": "Contrasts normal airway hydration with CFTR-related dehydrated mucus in cystic fibrosis.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Cystic Fibrosis Pathophysiology.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Finger Clubbing and Hippocratic Nails in Cystic Fibrosis.jpg",
+      "sha256": "40f1bfacecf747f5ae21e9b2b677a998fec24f0361a5e594377cdc6a4109eb62",
+      "status": "integrated",
+      "teaching_role": "Clinical photograph demonstrates digital clubbing in advanced cystic fibrosis.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Finger Clubbing and Hippocratic Nails in Cystic Fibrosis.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Reversible-Obstruction-on-Spirometry-in-Patients-with-Asthma.png",
+      "sha256": "a00e8e3cee8eb462ec74a6b56d2d75905c232f7383fb4617ca2f3cd9128b7229",
+      "status": "integrated",
+      "teaching_role": "Pre/post-bronchodilator flow-volume loops demonstrate reversible asthma obstruction.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Reversible-Obstruction-on-Spirometry-in-Patients-with-Asthma.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Flow-Volume-Loop-for-Fixed-Immobile-Upper-Airway-Obstruction.jpg",
+      "sha256": "e588e4ed049d7e9fabe9740283bac60767d1fabf697c1d625dc025e8cc927ecc",
+      "status": "integrated",
+      "teaching_role": "Shows flattening of both inspiratory and expiratory limbs in fixed upper-airway obstruction.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Flow-Volume-Loop-for-Fixed-Immobile-Upper-Airway-Obstruction.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Asthma-TH2-Pathways-and-Biologic-Targets.jpg",
+      "sha256": "3109b48b653896a1c781817ea4a562af09ab24ba83c7dcf5943ec87090789111",
+      "status": "integrated",
+      "teaching_role": "Maps type-2 asthma cytokine pathways to current biologic targets.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Asthma-TH2-Pathways-and-Biologic-Targets.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Pulmonary-sequestration-systemic-feeding-artery-annotated-CT-Hellerhoff.jpg",
+      "sha256": "d257a041977aadc59cf19cc8e667e3a2396016b1e6ac32de91715ba3ece9db07",
+      "status": "integrated",
+      "teaching_role": "CT and 3D angiographic views demonstrate systemic arterial supply to pulmonary sequestration.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Pulmonary-sequestration-systemic-feeding-artery-annotated-CT-Hellerhoff.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary - Comprehensive Study Guide/Peak-Flow-Meter-PersonalBest-with-Zone-Markers.jpg",
+      "sha256": "93a3ca749d14089a0d2902c4c83b5839e0c50c184b86c7049c334aacd28d07a0",
+      "status": "integrated",
+      "teaching_role": "Clinical photograph identifies a home peak-flow meter and its action-zone markers.",
+      "destinations": [
+        "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Other/Media/Pulmonary/Comprehensive Study Guide/Peak-Flow-Meter-PersonalBest-with-Zone-Markers.jpg"
+      ],
+      "duplicate_of": null,
+      "reason": "Selected as a high-yield visual anchor and embedded adjacent to the corresponding comprehensive-guide concept."
+    }
+  ],
+  "unresolved": [],
+  "validated": true,
+  "validated_at": "2026-09-12T13:36:07-04:00"
+}

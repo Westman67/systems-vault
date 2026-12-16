@@ -1,0 +1,208 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R6",
+  "title": "Proximal Tubule (Physiology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) RLS.pdf",
+      "size": 1385181,
+      "mtime_ns": 1790987697490997860,
+      "sha256": "3068b178bb02244d4b32410e5a1cca374e75b541f40fc3bd808d9a37c747afea",
+      "page_count": 35
+    },
+    {
+      "kind": "professor-notes",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) Notes.pdf",
+      "size": 1163191,
+      "mtime_ns": 1790987698072119064,
+      "sha256": "7ee69c4c4468e967ba360378dce3d28a5d52f938e39b32b6be88a8cf48d108e0",
+      "page_count": 15
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) Lecture Slides.pdf",
+      "size": 7918356,
+      "mtime_ns": 1791063077538270414,
+      "sha256": "0cb58974a6c29751821c4d48a48ee77f037b212ab60c8d55ce7fed8a4f59df35",
+      "page_count": 23
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 1 Tran.pdf",
+      "size": 26717,
+      "mtime_ns": 1791046357204253970,
+      "sha256": "3fc9ebc68e20d88c6dac23afeff73e7ea7bba4c692c23bf2d3fd0b23aab19adc",
+      "page_count": 3
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 2 Tran.pdf",
+      "size": 21523,
+      "mtime_ns": 1791049079723715116,
+      "sha256": "bcf9feb63c0f1ba9ab8f8afa0ab7051e3ec145c793dc6bb4b63601cc4bda57b9",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 3 Tran.pdf",
+      "size": 27942,
+      "mtime_ns": 1791049898819708818,
+      "sha256": "7529673f9a34031440665f5dbd980983b38d95d202ab255c526ac6c7b6da4188",
+      "page_count": 4
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 4 Tran.pdf",
+      "size": 39811,
+      "mtime_ns": 1791062979350512097,
+      "sha256": "f6a61d82795241fc3f837e321095fd174d08563b23e3b27ad32e0f23b538b775",
+      "page_count": 6
+    },
+    {
+      "kind": "quiz",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R6 and R7 Quiz.pdf",
+      "size": 266418,
+      "mtime_ns": 1790988445263265328,
+      "sha256": "62260b1788260903e6274b7c1007515b207efbdfd3ca406c413d528ffd0873b5",
+      "page_count": 6
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R6 - Proximal Tubule (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-03T17:52:51-04:00",
+    "source_cautions": [
+      "The combined R6/R7 quiz includes later-nephron material; only R6-relevant items are synthesized as R6 teaching.",
+      "The R6 glucose threshold is a course value, not a patient-specific diagnostic cutoff or treatment instruction.",
+      "The annotated slides clarify that the basolateral Na+/3HCO3− route is electrically driven; Notes p. 11 uses less precise wording."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R6 - Proximal Tubule (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R6 - Proximal Tubule (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 8,
+    "selected": 4,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No existing master-library image matches the course's full proximal-only TF/P-inulin graph without potentially misleading shorthand.",
+      "No existing master-library microscopy matches the lecturer's specific proximal brush-border, mitochondria, and adjacent capillary fields.",
+      "No existing master-library graph combines the course glucose threshold, splay, and 375 mg/min Tm in one aligned figure."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6",
+    "capture_inventory": [
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule Brush Border EM.png",
+        "sha256": "68bb1d470d93080a90107a648af4c91cf81bab34b4234ec10f4af72685fb5d9b",
+        "size": 2869909
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule Histo.png",
+        "sha256": "1ddce3e5801170c7b7c31a352a91bf798e8341053843cc50fcfbb31f5ed16e18",
+        "size": 337762
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule Mitochondria EM.png",
+        "sha256": "890a01ca831b531365faf8ac3d390931175686a5889cac9f5fec868187f6c76c",
+        "size": 3018540
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule PT Cells and Cap Lumen 1.png",
+        "sha256": "3ad1086a801f3e61bdac8844752869ab2d5a1e69302d206c27316f28674a2e9e",
+        "size": 1360796
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule PT Cells and Cap Lumen 2.png",
+        "sha256": "753ea28f201ab565a1e570e9f70ac52ea8f87d3f9f457f9578bf438c39a765b2",
+        "size": 1496165
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Peritubular Capillary Lumen in the Proximal Tubule Histo.png",
+        "sha256": "60923050080275e713b3027ebf3e5c2de23cde69eb3532aef511d2fe0b58dc13",
+        "size": 934724
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Glucose Threshold.png",
+        "sha256": "7b2ac503e70de7ccdf4cf241f5627e968b9952e9fee2c2b37e1a36b1ede0b38d",
+        "size": 668675
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule Amino Acid and Drug Transport.png",
+        "sha256": "9ba9a9fd14e5c64872ea9c8cd04ac70ceb5b4264865dfd75cb245cb63fee1b30",
+        "size": 361278
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule Cl Transport.png",
+        "sha256": "4001ccba0069b59743eaa253605946bb6a2b9cdf61be6a3f07e978c5a236c1ec",
+        "size": 463407
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule Glucose Transport.png",
+        "sha256": "1941b1495ed88cd91220c10e6f1c7afc188dd6de51b6bebccece2f8664a9070b",
+        "size": 493850
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule H2O Transport.png",
+        "sha256": "ed6c39d57b34429099d32fd15931fa3d2aa4ef0b8621964fc596f616b769a752",
+        "size": 410536
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule HCO3 Transport.png",
+        "sha256": "308e454563cbf7305a3bb8657cc08d4d80a0222e9b12a70506a29bf230a8839c",
+        "size": 460503
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Proximal Tubule Na Transport.png",
+        "sha256": "faca334f97ca3a2eb965658a43f3a6a82cdf30433a6c8da6374124713d91c0fc",
+        "size": 401011
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Reabsorption of various substances in the proximal tubule.png",
+        "sha256": "ca2c57810de6a9aee4b863c5860e0f403b22ba6e0fd2c367f3df42a58d1077b5",
+        "size": 645420
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R6/Trans vs Paracellular Transport.png",
+        "sha256": "7e200b10089a7608a85a71f50fd75ecd48313879efa00c13662d1c037b778465",
+        "size": 658355
+      }
+    ],
+    "quiz_status": "generated_and_validated",
+    "quiz_app_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal Quiz App",
+    "scored_source_count": 12,
+    "scored_question_count": 15,
+    "coverage": "partial; see quiz app data/coverage.json"
+  }
+}

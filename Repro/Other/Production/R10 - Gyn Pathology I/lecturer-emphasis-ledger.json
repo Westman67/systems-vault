@@ -1,0 +1,344 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R10",
+  "generated_at": "2026-11-03T14:32:51-05:00",
+  "items": [
+    {
+      "emphasis_id": "R10-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Bolded and red text on the slides marks the highest-priority facts to remember",
+      "source_wording": "I took away the fluff and the essence of the essence I put in bold or red",
+      "exact_scope": "All slides are important, with bold or red marking the key words",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 2; Lecture Slides p. 10",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The curdlike vaginal discharge is a key recognition feature of candidiasis",
+      "source_wording": "the characteristic curdlike vaginal discharge is specifically emphasized as a key recognition feature",
+      "exact_scope": "Vulvovaginal candidiasis presentation",
+      "qualifiers": [
+        "annotation attributing the emphasis to the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 10",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Shish kebab is the keyword for Candida on a Pap smear",
+      "source_wording": "Shish kebab, keyword",
+      "exact_scope": "Tangles of squamous cells around pseudohyphae on Pap smear",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A yellow-green vaginal discharge is the keyword that points to Trichomonas",
+      "source_wording": "this is the key word, yellow-green vaginal discharge",
+      "exact_scope": "Trichomonas vaginalis infection in a question stem",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize the morphologic features of Trichomonas vaginalis, the broad anterior end with a large nucleus, four anterior and one posterior flagella, and the short pointed axostyle",
+      "source_wording": "The lecturer explicitly highlights recognition of these morphologic features",
+      "exact_scope": "Trichomonas vaginalis morphology",
+      "qualifiers": [
+        "annotation attributing the emphasis to the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 25",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "HSV-1 and HSV-2 differ only as an anatomic tendency, because about one third of genital infections are HSV-1",
+      "source_wording": "The lecturer emphasizes the clinically important distinction between HSV-1 and HSV-2 only as a typical anatomic tendency",
+      "exact_scope": "Genital against oral herpes site preference",
+      "qualifiers": [
+        "annotation attributing the emphasis to the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 30",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize genital herpes in a pregnant woman, especially near term, because neonatal infection can be life-threatening",
+      "source_wording": "That's why you want to make a diagnosis of genital herpes in a pregnant woman, especially near term",
+      "exact_scope": "Genital herpes in pregnancy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 6; Lecture Slides p. 31",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Remember the Tzanck test as the rapid direct immunofluorescence test for herpes",
+      "source_wording": "Tang test, remember the word, tang test? It's reliable, it's rapid identification",
+      "exact_scope": "Direct immunofluorescence on smears of vesicles",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Do not confuse condyloma acuminatum from HPV with condyloma latum from syphilis",
+      "source_wording": "Don't confuse them, okay?",
+      "exact_scope": "The two sexually transmitted exophytic vulvar lesions",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 9; Lecture Slides p. 44",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Low oncogenic risk HPV types 6 and 11 cause condyloma acuminatum, remembered as low risk with low numbers",
+      "source_wording": "Low risk, low numbers. This is how you're gonna remember",
+      "exact_scope": "HPV 6 and 11 low risk against high-risk higher numbers",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 9",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Koilocytes and viral cytopathic effects are words to know thoroughly",
+      "source_wording": "You will know this word until you retire",
+      "exact_scope": "Koilocytes as the cells showing viral cytopathic effects of productive HPV infection",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 9",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-12",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the definition of papillary as a finger-like exophytic growth with a fibrovascular core",
+      "source_wording": "it's important for you to know this definition now",
+      "exact_scope": "Papillary growth patterns in multiple entities",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 9; Lecture Slides p. 47",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-13",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In situ means above the basement membrane and not invasive",
+      "source_wording": "This is a very important idea. In situ",
+      "exact_scope": "Intraepithelial neoplasm such as vulvar Paget disease",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-14",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "About 30% of vulvar carcinomas are tied to high-risk HPV, usually 16, through classic VIN, and about 70% are HPV negative through differentiated VIN",
+      "source_wording": "Now, this is very important. About a third of these cases of vulva carcinoma, 30%, they are associated with high-risk HPV",
+      "exact_scope": "Vulvar carcinoma and its two VIN precursors",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 11",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-15",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Correlate vaginal cytology with the clinician and the patient's age and do not diagnose malignancy from appearance alone",
+      "source_wording": "you need to collaborate with a clinician, and you need to know as much information as at least the age of the patient",
+      "exact_scope": "Atrophy against neoplasia on Pap smear",
+      "qualifiers": [
+        "annotation attributing the emphasis to the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 12; Lecture Slides p. 58",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-16",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Clear cell carcinoma of the vagina is associated with in utero DES exposure",
+      "source_wording": "This is an association that you have to remember",
+      "exact_scope": "Clear cell carcinoma and diethylstilbestrol",
+      "qualifiers": [
+        "The lecturer says it has a nasty habit of appearing in questions"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 13; Lecture Slides p. 60",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-17",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "When vaginal squamous cell carcinoma is diagnosed, look for a primary tumor elsewhere, especially the cervix",
+      "source_wording": "you have to know that the secondary carcinoma is more common than primary vaginal squamous cell carcinoma",
+      "exact_scope": "Secondary against primary vaginal squamous carcinoma",
+      "qualifiers": [
+        "annotation attributing the emphasis to the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "source_location": "Transcript p. 13; Lecture Slides p. 61",
+      "local_visible_destination": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

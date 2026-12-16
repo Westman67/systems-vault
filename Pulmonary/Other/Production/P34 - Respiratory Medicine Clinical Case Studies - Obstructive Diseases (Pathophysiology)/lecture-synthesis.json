@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P34",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) RLS.pdf": "5159340c37c408205ceda21774a5d4c0106bf4a7e41f8a2d8d32576578272007"
+  },
+  "canonical_note": "Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes.md",
+  "routed_topics": [
+    "Physiology",
+    "Pathology",
+    "Diagnostics",
+    "Clinical",
+    "Pharmacology"
+  ],
+  "concepts": [
+    "How asthma and COPD cases differ by reversibility DLCO volumes and phenotype",
+    "How GOLD airflow grade ABE group and eosinophils guide COPD treatment"
+  ],
+  "drugs": [
+    "Albuterol",
+    "Formoterol",
+    "Salmeterol",
+    "Ipratropium",
+    "Tiotropium",
+    "Theophylline",
+    "Roflumilast",
+    "Omalizumab",
+    "Mepolizumab",
+    "Benralizumab",
+    "Dupilumab",
+    "Reslizumab",
+    "Tezepelumab",
+    "Depemokimab",
+    "Ensifentrine",
+    "Azithromycin"
+  ],
+  "integration": [
+    "Pulmonary/Study Material/Integration/How obstructive pathology determines asthma and COPD drug choice.md"
+  ],
+  "unresolved_educational_units": []
+}

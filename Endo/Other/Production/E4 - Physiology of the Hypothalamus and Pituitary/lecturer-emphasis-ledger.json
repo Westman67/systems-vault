@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E4",
+  "generated_at": "2026-11-25T13:17:40-05:00",
+  "items": [
+    {
+      "emphasis_id": "E4-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "ADH and oxytocin are synthesized in hypothalamic cell bodies and not in the posterior pituitary",
+      "source_wording": "The key is, question number 26, I think, on the final exam. Where is oxytocin synthesized for secretion from the posterior pituitary? And the answer is cell bodies in the hypothalamus",
+      "exact_scope": "Site of ADH and oxytocin synthesis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E4 Physiology of the Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 3, Lecture Slides p. 4",
+      "local_visible_destination": "Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E4-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the diagram that gives each pituitary hormone its specific hypothalamic releasing hormone",
+      "source_wording": "So, this is the diagram that you really should know. For each of these pituitary hormones, there's a fairly specific hypothalamic-releasing hormone",
+      "exact_scope": "Pairing of each pituitary hormone with its hypothalamic releasing hormone",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E4 Physiology of the Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

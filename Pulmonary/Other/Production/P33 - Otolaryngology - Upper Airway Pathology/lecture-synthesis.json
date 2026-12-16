@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P33",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases RLS.pdf": "662956bd4b5a1dbae8557b5d7b5b296f46f7b9fcb97c1624bc8a72a41d4a605a",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases Tran.pdf": "debff0b6404c09a7f9fb44af1bdc00529ea0d16edcdd3edcda24a0ce1f2db89b",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT_Airway Diseases Lecture Slides.pdf": "539066ed03163612059d104b94120d6d73b3a60e542f13cffed8b7ee5620a65b"
+  },
+  "canonical_note": "Pulmonary/Lecture/P33 - Otolaryngology - Upper Airway Pathology/P33 - Detailed Notes.md",
+  "routed_topics": [
+    "Physiology",
+    "Pathology",
+    "Diagnostics",
+    "Clinical",
+    "Pharmacology"
+  ],
+  "concepts": [
+    "How inspiratory expiratory and biphasic stridor localize upper-airway obstruction",
+    "How epiglottitis and croup differ",
+    "How intrinsic and extrinsic tracheomalacia differ"
+  ],
+  "drugs": [
+    "Budesonide",
+    "Dupilumab",
+    "Epinephrine",
+    "Oxymetazoline"
+  ],
+  "integration": [
+    "Pulmonary/Study Material/Integration/How host status and vascular invasion distinguish invasive fungal sinusitis from pulmonary fungal disease.md"
+  ],
+  "unresolved_educational_units": []
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P30",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Answers.pdf": "cb6839e28dc8062172678c7c392631a946b09acc78254df8f674f7099f640df7",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Infections RLS.pdf": "7ac3dd8b0cc54357c8fd8b4ef7c10115ab026e3b13cb399744f593b215d103b2",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Infections Tran.pdf": "3e1419eb3c60b861bc2d84d18e199587537f1d1f91dfdaba50d0a36abe42e62f",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P30 Microbiology of Pneumonia - Fungal Questions.pdf": "52a86700560d6d3e8d13ce74eb49ca6e0172dbd9fa07bc0bfdc9bd290e2141dd"
+  },
+  "unresolved": [],
+  "destinations": {
+    "detailed_notes": "Pulmonary/Lecture/P30 - Microbiology of Pneumonia - Fungal Infections/P30 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How morphology geography and host status distinguish pulmonary mycoses.md"
+    ],
+    "drugs": [
+      "Pulmonary/Study Material/Drugs/Amphotericin B.md",
+      "Pulmonary/Study Material/Drugs/Fluconazole.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P30 - Microbiology of Pneumonia - Fungal Infections/lecturer-emphasis-ledger.json"
+  },
+  "generated_at": "2026-09-12T11:55:33-04:00"
+}

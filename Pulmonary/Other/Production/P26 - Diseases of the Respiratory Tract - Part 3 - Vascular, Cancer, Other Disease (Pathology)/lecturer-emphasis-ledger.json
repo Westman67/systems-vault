@@ -1,0 +1,163 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P26",
+  "generated_at": "2026-09-06T00:00:00-04:00",
+  "items": [
+    {
+      "emphasis_id": "P26-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "A boxed Step I High-yield table summarizes the five major thoracic tumors by smoking status, location, IHC marker, and clinical pearl.",
+      "source_wording": "Step I High-yield: table of Adenocarcinoma, Squamous, Small Cell, Carcinoid, Mesothelioma by smoking/location/marker/pearl.",
+      "exact_scope": "Covers the five-tumor comparison table exactly as boxed; does not extend to every tumor variant discussed elsewhere in the slide set.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "source_location": "Lecture Slides/RLS, boxed 'Step I High-yield' tumor-summary slide (Neoplastic Disease section)",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P26-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "A boxed Step I High-yield table contrasts small cell carcinoma (high-grade, aggressive, non-surgical, poor prognosis) with carcinoid (low-grade, local growth, surgical, very good prognosis).",
+      "source_wording": "Step I High-yield: SMALL CELL CARCINOMA vs. CARCINOID table (grade, aggressiveness, surgical status, prognosis).",
+      "exact_scope": "Covers the boxed small-cell-versus-carcinoid comparison only.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "source_location": "Lecture Slides/RLS, boxed 'Step I High-yield' slide following the carcinoid section",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P26-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Adenocarcinoma pearls: non-small cell lung cancer, most common histologic subtype overall and in non-smokers, variable oncogene drivers (EGFR, KRAS, other), typically peripheral, usually TTF-1 IHC positive.",
+      "source_wording": "Adenocarcinoma — High-yield Step I Pearls (boxed yellow slide).",
+      "exact_scope": "Covers exactly the five bulleted pearls on the boxed slide.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "source_location": "Lecture Slides/RLS, boxed yellow 'Adenocarcinoma — High-yield Step I Pearls' slide",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P26-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The pathologic progression of pulmonary hypertension is medial hypertrophy, then intimal proliferation, then intimal fibrosis, then plexiform and other vascular dilation lesions, which are irreversible.",
+      "source_wording": "Step I High-yield: Pathologic progression of vascular changes in PHTN — medial hypertrophy, intimal proliferation, intimal fibrosis, plexiform and other vascular dilation lesions (irreversible).",
+      "exact_scope": "Covers the four-step boxed progression sequence for PHTN vascular remodeling.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "source_location": "Lecture Slides/RLS, boxed 'Step I High-yield' slide in the Pulmonary Hypertension section",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P26-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Goodpasture syndrome (anti-GBM, linear immunofluorescence, diffuse alveolar hemorrhage) is contrasted with granulomatosis with polyangiitis (c-ANCA, negative immunofluorescence, necrotizing granulomas); both cause glomerulonephritis.",
+      "source_wording": "Step I High-yield: FEATURE / GP / GPA table (antibody, IF pattern, lung findings, kidney findings, pathology).",
+      "exact_scope": "Covers exactly the five rows of the boxed GP-versus-GPA comparison table.",
+      "qualifiers": [
+        "The lecturer states this GP/GPA content will be revisited in more depth during the renal block and did not present these two slides verbally in this session, but calls the material important to review now."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "source_location": "Lecture Slides/RLS, boxed 'Step I High-yield' GP vs. GPA slide (marked 'Skipped' in the delivered deck); corroborated by transcript",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P26-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "\"N2 nodes\" (ipsilateral mediastinal and subcarinal lymph nodes) are important to lung-cancer staging: N2 disease is locally advanced with significantly decreased 5-year survival compared to early-stage disease.",
+      "source_wording": "Importance in Staging for Lung Cancer — 'N2 Nodes': Ipsilateral Mediastinal and Subcarinal Lymph Nodes. Patients with N2 disease have 'locally advanced' disease with significantly decreased 5-year survival as compared to early stage disease.",
+      "exact_scope": "Covers the boxed N2-nodes staging callout; general N1/N3 definitions are ordinary teaching, not separately boxed.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "source_location": "Lecture Slides/RLS, N1/N2/N3 lymph-node staging diagram slide",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P26-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Small cell (~15%) versus non-small cell (~85%) lung carcinoma is the key clinical distinction because treatment approach and curability differ.",
+      "source_wording": "Clinical importance — 'Small cell' (~20%) vs. 'Non-small cell' Carcinoma (~80%); pie-chart slide boxed 'Clinical importance \"Small cell\" vs. \"Non-small cell\" Carcinoma'.",
+      "exact_scope": "Covers the boxed clinical-importance framing of the small-cell/non-small-cell split and its treatment implications.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "source_location": "Lecture Slides/RLS, boxed 'Clinical importance' small cell vs. non-small cell slides",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P26-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Hypercalcemia is the classic paraneoplastic syndrome of squamous cell carcinoma of the lung.",
+      "source_wording": "Classic paraneoplastic syndrome: hypercalcemia (bolded/red text on the Squamous Cell Carcinoma summary slide).",
+      "exact_scope": "Covers the specific pairing of hypercalcemia with squamous cell carcinoma as the classic paraneoplastic association.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "source_location": "Lecture Slides/RLS, Squamous Cell Carcinoma summary slide",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

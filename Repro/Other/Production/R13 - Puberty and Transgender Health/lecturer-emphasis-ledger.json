@@ -1,0 +1,186 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R13",
+  "generated_at": "2026-11-06T22:23:08-05:00",
+  "items": [
+    {
+      "emphasis_id": "R13-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Adrenarche and gonadarche are different axes, and pubic hair does not come from gonadarche",
+      "source_wording": "residents forgot that this was a different axis than gonadarche",
+      "exact_scope": "Source of pubic and axillary hair versus breasts, menses, and sperm",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R13-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Store the HPG axis in your head and ask where in the cascade a pubertal problem lies",
+      "source_wording": "This is important, to just store in your brain",
+      "exact_scope": "The HPG axis from hypothalamus to gonads",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 2",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R13-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pulsatile GnRH released during sleep starts puberty and constant GnRH does not",
+      "source_wording": "the pulsatile part is important ... It only initiates puberty because it's pulsatile",
+      "exact_scope": "GnRH secretion pattern",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 2; Lecture Slides p. 8",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R13-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "FSH goes with Sertoli cells and LH with Leydig cells",
+      "source_wording": "FSH has an S in it, and it stimulates Sertoli cells ... LH stimulates Leydig cells",
+      "exact_scope": "Mnemonic for testicular targets",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R13-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Tanner staging is recorded twice, once for pubic hair and once for breasts or genitals",
+      "source_wording": "when somebody asks what is this tanner stage, you need two",
+      "exact_scope": "Assessment of pubic hair separately from breast or genital stage",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 5; Lecture Slides p. 21",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R13-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Whenever periods are abnormal in any way, screen the thyroid",
+      "source_wording": "whenever I hear abnormal periods in any way ... you should screen for thyroid",
+      "exact_scope": "Abnormal menstrual patterns of any kind",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R13-EMPH-07",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Gender-affirming care will not be on the exam and nothing below that point in the slides is tested",
+      "source_wording": "it's not going to be part of your exam",
+      "exact_scope": "Gender-affirming care section, slides from p. 53 onward",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 11; Lecture Slides p. 53",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R13-EMPH-08",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The specific testicular volume for each Tanner stage does not need to be memorized",
+      "source_wording": "you don't need to know all these numbers",
+      "exact_scope": "Orchidometer volumes by stage",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 4; Lecture Slides p. 17",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R13-EMPH-09",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The effects tables for estrogen and testosterone in gender-affirming care do not need to be known",
+      "source_wording": "you don't have to know all these",
+      "exact_scope": "Estrogen and testosterone effect tables",
+      "qualifiers": [
+        "Falls within the gender-affirming care section that is already not tested"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "source_location": "Transcript p. 14",
+      "local_visible_destination": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

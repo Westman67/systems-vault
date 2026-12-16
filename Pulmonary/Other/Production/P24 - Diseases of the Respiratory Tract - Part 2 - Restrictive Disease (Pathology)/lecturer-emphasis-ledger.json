@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P24",
+  "generated_at": "2026-09-02T15:28:00.399094-04:00",
+  "items": [
+    {
+      "emphasis_id": "P24-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Prioritize the general ILD framework and the prototypes hypersensitivity pneumonitis, asbestos-related disease, sarcoidosis, and IPF/UIP.",
+      "source_wording": "We want you to understand the general concepts and some prototypical examples; focus on HP and asbestos, sarcoid, and IPF.",
+      "exact_scope": "The priority cue narrows the broad ILD catalog to the named prototypes; it does not require exhaustive classification. ",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Tran.pdf",
+      "source_location": "Transcript pages 9–10",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P24-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Farmer's lung and bird breeder's lung are the two hypersensitivity-pneumonitis exposure examples to prioritize.",
+      "source_wording": "Farmer's lung and bird breeder's lung are the two that I would kind of focus on for now.",
+      "exact_scope": "The cue prioritizes these two examples rather than the full antigen table.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Tran.pdf",
+      "source_location": "Transcript page 12",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P24-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Calcified pleural plaques are the classic vignette clue for asbestos exposure.",
+      "source_wording": "Fibrous pleural plaques were highlighted because that is what usually stands out in a vignette to suggest asbestos exposure.",
+      "exact_scope": "The clue indicates prior exposure; it does not by itself establish asbestosis or malignancy.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Tran.pdf",
+      "source_location": "Transcript page 14",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P24-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Dry/Velcro-like crackles in a chronic dyspnea vignette should trigger interstitial lung disease.",
+      "source_wording": "If you see dry or Velcro-like crackles on an exam question, think about interstitial lung disease.",
+      "exact_scope": "The cue is a recognition prompt and not specific for a single ILD subtype.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Tran.pdf",
+      "source_location": "Transcript page 20",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P24-EMPH-05",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Detailed identification of NSIP, DIP, RB-ILD, and LIP is not required for this module.",
+      "source_wording": "For our purposes in this particular module, you do not need to know NSIP, DIP, RB-ILD, or LIP.",
+      "exact_scope": "The exclusion is limited to these other idiopathic interstitial pneumonias; IPF/UIP remains required.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) Tran.pdf",
+      "source_location": "Transcript page 20",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

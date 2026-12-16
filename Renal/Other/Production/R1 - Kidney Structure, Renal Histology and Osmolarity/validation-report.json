@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "lecture_id": "R1",
+  "checked_at": "2026-09-29T18:07:59-04:00",
+  "result": "PASS",
+  "command": [
+    "python3",
+    "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/.agents/skills/vault-complete/scripts/check_vault.py",
+    "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+    "--mode",
+    "lecture",
+    "--system",
+    "Renal",
+    "--module",
+    "Renal",
+    "--lecture-id",
+    "R1",
+    "--no-index-cache"
+  ],
+  "stdout": "Vault: /Users/chriselwell/Desktop/Systems Vault/Systems Vault\nINFO: /Users/chriselwell/Desktop/Systems Vault/Systems Vault/Renal/Other/Production/R1 - Kidney Structure, Renal Histology and Osmolarity/lecture-manifest.json: manual captures supplied; quiz review and generation are separate\nINFO: mode=lecture; checked 9 scoped files\n\nRESULT: PASS\n",
+  "external_originals_unchanged": true,
+  "source_pdf_count": 9,
+  "source_pdf_pages": 71,
+  "manual_captures": 16,
+  "curated_library_images": 8,
+  "rendering_scope": "Representative opening, study navigation, existing practice table, emphasis, and related sections visually inspected in Obsidian reading mode. All copied image destinations separately opened. Corrected milliequivalent equation visually verified in Obsidian after continuation."
+}

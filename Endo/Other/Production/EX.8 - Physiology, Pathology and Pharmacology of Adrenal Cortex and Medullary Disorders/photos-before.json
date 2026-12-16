@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+  "system": "Endo",
+  "lecture_id": "EX.8",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex, Medullary Disorders",
+  "asset_count": 1,
+  "exact_duplicate_groups": [],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 0,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 1
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": "Pathophysiology of Congenital Adrenal Hyperplasia.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex, Medullary Disorders/Pathophysiology of Congenital Adrenal Hyperplasia.png",
+      "sha256": "135dfc4071e2ce2e23749395e85adb56f93b4deff183cdb9628603e63e4f5830",
+      "bytes": 522266,
+      "mtime_ns": 1795315633125728817,
+      "status": "unreviewed"
+    }
+  ]
+}

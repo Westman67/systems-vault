@@ -1,0 +1,1137 @@
+{
+  "schema_version": 1,
+  "system": "Repro",
+  "layer": "Concepts",
+  "input_notes": [
+    {
+      "path": "Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis.md",
+      "sha256": "256b266257ceb1b0c2b7e2c162e62ef13c13371a459e6503e42b66147b6e6b58"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH.md",
+      "sha256": "2fd37fd93f24346489ec9c002876c1ee3e86abdd2f23b56fd594e5ae710511bc"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH.md",
+      "sha256": "5cf40313a55d6611b91cdeca2a9b5268d5fc6a456af061f94da112d206458a9e"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/BPH Treatment by Severity and Mechanism.md",
+      "sha256": "dd489ee68b8abae32b3987503e6032a032a9fe6517425ced9e88264626ed9ebc"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant.md",
+      "sha256": "77678acfd1178110d5b587f6a3e34555110ef811a09ac12de440e27337becb6b"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy.md",
+      "sha256": "2dd3461eedc82795c94824c37907afd0f165477794075442a2aa417803797f1e"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS.md",
+      "sha256": "03d7ab70bd0e7a5762e39a42ea2a5d539bd675f8f688f11f8b7c4a3879a8eaeb"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Breast Cancer Surgery and Adjuvant Therapy Sequence.md",
+      "sha256": "b522351bb591b2edcdc2c4109297bee4af12de2ad236b1048884c479e779b994"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics.md",
+      "sha256": "cb61aa0285a2c537d554276dd4dd9a5b77b514112d02f5824402f9c8e50efd7d"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Breast and Pelvic Exam Sequence.md",
+      "sha256": "43992fe0eccc59dd78efe0cb211a6cea653c9be99ec545fe42ebc3548e8b1250"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers.md",
+      "sha256": "9393d66bc564dfd17882a623f770be58f3fdf5e2e1ebfc7aef1a2397c07beb95"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent.md",
+      "sha256": "ddf7731553fb7033a030cd1d97e2544fbaded791df8449dccc4c81288bdd92cf"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination.md",
+      "sha256": "a58f189fda1adc02effba653aadccffec6ca2b86c9e16f816383970342b6aa61"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility.md",
+      "sha256": "31a27009a1c8a511d9bf933515430a0d189eeafa0f673211d697f772c6b6e4d7"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole.md",
+      "sha256": "2d3b20704944843afc49799655eb1c3fd80d58806abb2fa9914b72a6db4e9fc6"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Delayed Versus Precocious Puberty.md",
+      "sha256": "bffa95f2f644794d40307d80df75c814f7abb3f824aba399df2b5afd0b513dd2"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden.md",
+      "sha256": "4cf0cbbcda36b786905f5db2703ed6d4cb7f7551c2796d00bd99c888f9461430"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause.md",
+      "sha256": "c3c86b65fde2cdf99526d503528c764419befc02aa0c0d1876250bc5a12ff86f"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition.md",
+      "sha256": "491e1164eb1975c08a47d501e04492a16310f2a2a860e720a42df076782c8fdf"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Fetoplacental Estriol Synthesis.md",
+      "sha256": "ab86f73442b0a3c896f23276b0830e9060e75e668f4e6686e743a02353dc9065"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Flushing Differential by Systemic Cause.md",
+      "sha256": "db5d1a6ddfb01dc62759561586bdb8cbe635bcaef1308778f4505da5aee13372"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy.md",
+      "sha256": "5f3b041fd8806e4779e216955ae0c8e4214caabc3d8a0bbfcee538edcf0dee93"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management.md",
+      "sha256": "496ae44ffbdd37d0c124bd163d2f33f05721344d4ea4c3184047444af48eb203"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/GnRH Agonist Mechanism and Monitoring.md",
+      "sha256": "d98a9927adaa73e0a326f85c1d01d27405ed934866e041f75e7892198047d82e"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/GnRH Suppression Pathways.md",
+      "sha256": "4191cfbc7bd7ef2175b647e29d756d4a5e993c835fcfe84621d5af32ce184274"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Gonadal Steroid Cell Roles.md",
+      "sha256": "a2af9135f794115c6839ff59a3bd03b5dabff44b26282575968b4b085a58d0b4"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "sha256": "20b93d826689b794805f28e0ad9e5fb4d887c9055c687c3dfc6c8567f22e31a5"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia.md",
+      "sha256": "7e22e241ae998b6e389a17adcf2aff3e316a1b44a78f81fb0eec9dd5a4b32c63"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch.md",
+      "sha256": "69aaabd6a668fca1aaaa792c81b7e6db50c12d5135e5084835f43f208427aa7a"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Hormonal Contraceptive Methods Compared.md",
+      "sha256": "d7dd97565685d5427af6e73f819a7f5af38cd00f205825b3993b7679ee433650"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications.md",
+      "sha256": "fdd8de80a57b6e6894c4ad4c2ff79eac92f4e6d6214ef48e98416ab42a2a603d"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management.md",
+      "sha256": "4258129c8eb44fa127ad7699ee849b2671bf519ce826c9a38d2791e54d2ef629"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity.md",
+      "sha256": "e943bff90b6366bf1ebd55ba60e587c4244c6efe526226f94f06c55aefd9c07f"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Labor Definition Cervical Change and Station.md",
+      "sha256": "187e14f00f90c67ed5b5a40a205474be6958a4d47ec5307bb2b77f6804c42bf5"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences.md",
+      "sha256": "777fc009637a6a296214ba4c6a52d24ef3975e56c2a6235f447fe0687cf31aca"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism.md",
+      "sha256": "5a2aeda965c19844a85ec8dcf3dfd4f101905d13eb3969742e07aa0cd3015880"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Non-Shivering Thermogenesis.md",
+      "sha256": "fa8f247b988269c08115f3cdd593009387b45e3fb40fb91134fa533fc9becb06"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
+      "sha256": "8488a6781d4a5e71ee61a0d150f4aeb1c34160965e315c5f3f94d1135e414f90"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology.md",
+      "sha256": "9a1360ca3c5ad1bd86f78e888ac3b97ba14b45c7b8f809728a92ad547c46eccf"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin.md",
+      "sha256": "dad2d37e815bad8c1b749258183d397c0c79b645b99e9c90e3f6c38ca4903a39"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback.md",
+      "sha256": "0dde4fafad8b39078e57130a507579da759e6b9c4d95007352627861d2a47598"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Phases of Parturition and Stages of Labor.md",
+      "sha256": "a42c5fb116d5af32ff5e32ec5699c7cc358d7bad22855e59e06b0a130d1acdeb"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Phenotypic Sex Determination.md",
+      "sha256": "af46525c1582c821d9adffe700d70172266058a4067b182ff226493519f67194"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia.md",
+      "sha256": "6787c663764a9c376755aeade2d0a4240a71b6de9f4676efb2f088f8f40ca0dc"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester.md",
+      "sha256": "c8cbfc1c3721361483fc08bb0c833abc42bbc4ffca4ef41743e61829ae3b2a40"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Prostate Cancer Antiandrogen Therapy and Resistance.md",
+      "sha256": "19395cd185b2857f521c597a07bad0b224c9bd2125fa8a29e882a161b5dcc801"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade.md",
+      "sha256": "0a5f9eaff9875752c2792a98c3a57c56837b238a9fdea2b0617bcdfae99a05b1"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche.md",
+      "sha256": "d0ec444c22b0d3aea21b15e0e68227559298a1ddc58ad49f448184887f95d7dc"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators.md",
+      "sha256": "d992f698bf7101aa9447eb9c01b24ef467ddd4ff80c479c010df892422f4b6ce"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence.md",
+      "sha256": "7c68c10790961c23c982827145699fc454d138bd7c8314f2063dd24074befc7b"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs.md",
+      "sha256": "26c73c7babc481eb8d7d9c2efdaea7f45edecb00fb5e98b708458940340fb0c5"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence.md",
+      "sha256": "e00630f97ebe938485e12ae475e0457f507326266cff9c50b2121a0a02b5dc9a"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Testicular Descent and Torsion.md",
+      "sha256": "9647efe8c3a85e9c9d468fcbda987f3d0b1a06fd983850f6436106a7c36516de"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage.md",
+      "sha256": "272272829e729ee1fa35e305b16f33206300948a769f5a6851f3db69f96be89b"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma.md",
+      "sha256": "9363d3e657a48f74f70eb3df8c87b9e63c09bdbc58e54b77a760054f7f2279a7"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia.md",
+      "sha256": "333e64661644f8a52e05f1d333c755e8f1f20f70b7125e84612d696ddf9371cd"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction.md",
+      "sha256": "0610be36fef52473f007427f940dd06a673e85fe4ab516f7a6e024075dd86922"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment.md",
+      "sha256": "10f9b2bc2a5dbe3f5c6d3e6626e735ba839ecb9d720611edc3699a77844d7c6b"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Urinary Tract Infection Types and Management.md",
+      "sha256": "af112c3c7c32c179c4bb405a0d5cf38c03fbae13e8d736278e2135645f46e682"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion.md",
+      "sha256": "375fb9bde6326bf4854378109561c8949394c3699b1960934161f990a007b528"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/Vaginitis and Genital Infection Discriminators.md",
+      "sha256": "3c46aa88b238a1caa6c82e5f6788c196d9ef74f42afb15ff497b042034e03ac0"
+    },
+    {
+      "path": "Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift.md",
+      "sha256": "83dbd7045afb4662d648222b02537bae644efdbcab6065326769971e2c597ead"
+    }
+  ],
+  "output_path": "Repro/Study Material/Concepts/Completed/Repro Concepts - Completed.md",
+  "output_sha256": "8a49c121839da4fbe05cbb42b267a76e96f14634bc3288020e6e441b3e1cf40a",
+  "source_visuals": [
+    "Repro/Other/Media/3rd Party/R1/Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.jpg",
+    "Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.png",
+    "Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.png",
+    "Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.png",
+    "Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.png",
+    "Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png",
+    "Repro/Other/Media/3rd Party/R5/Differences of sex development - Table.png",
+    "Repro/Other/Media/3rd Party/R5/Androgen insensitivity syndrome - Diagram.jpg",
+    "Repro/Other/Media/3rd Party/R5/Development of external genitalia - Table.png",
+    "Repro/Other/Media/3rd Party/R5/Genital development - Diagram.jpg",
+    "Repro/Other/Media/3rd Party/R4/Menopausal changes due to decreased estrogen - Diagram.jpg",
+    "Repro/Other/Media/3rd Party/R4/Underlying physiology of menopause symptoms - Table.png",
+    "Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.png",
+    "Repro/Other/Media/3rd Party/R5/Cervical effacement & dilation - Diagram.jpg",
+    "Repro/Other/Media/3rd Party/R5/Milk production - Diagram.png",
+    "Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.png",
+    "Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.png",
+    "Repro/Other/Media/3rd Party/R7/Postnatal adaptation of fetal circulation - Table.png",
+    "Repro/Other/Media/3rd Party/R7/Fetal circulatory shunts - Diagram.png",
+    "Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.png",
+    "Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.png",
+    "Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png",
+    "Repro/Other/Media/3rd Party/R7/Types of neonatal jaundice.png",
+    "Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.png"
+  ],
+  "items": [
+    {
+      "id": "Concepts-adnexal-pain-hemorrhagic-follicle-versus-01",
+      "source_note": "Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-adnexal-pain-hemorrhagic-follicle-versus-02",
+      "source_note": "Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-alternative-androgen-pathway-and-cah-01",
+      "source_note": "Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. The HPG axis and sex steroid signaling",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-alternative-androgen-pathway-and-cah-02",
+      "source_note": "Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "1. The HPG axis and sex steroid signaling",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-amenorrhea-algorithm-progestin-challenge-01",
+      "source_note": "Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Puberty and amenorrhea",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-amenorrhea-algorithm-progestin-challenge-02",
+      "source_note": "Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "3. Puberty and amenorrhea",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-bph-treatment-by-severity-and-mechanism-01",
+      "source_note": "Repro/Study Material/Concepts/BPH Treatment by Severity and Mechanism.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-bph-treatment-by-severity-and-mechanism-02",
+      "source_note": "Repro/Study Material/Concepts/BPH Treatment by Severity and Mechanism.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-cancer-endocrine-therapy-serms-ar-01",
+      "source_note": "Repro/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-cancer-endocrine-therapy-serms-ar-02",
+      "source_note": "Repro/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-cancer-receptor-subtypes-and-targ-01",
+      "source_note": "Repro/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-cancer-receptor-subtypes-and-targ-02",
+      "source_note": "Repro/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-cancer-screening-imaging-and-bi-r-01",
+      "source_note": "Repro/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-cancer-screening-imaging-and-bi-r-02",
+      "source_note": "Repro/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-cancer-surgery-and-adjuvant-thera-01",
+      "source_note": "Repro/Study Material/Concepts/Breast Cancer Surgery and Adjuvant Therapy Sequence.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-cancer-surgery-and-adjuvant-thera-02",
+      "source_note": "Repro/Study Material/Concepts/Breast Cancer Surgery and Adjuvant Therapy Sequence.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-lesion-risk-ladder-and-cancer-mim-01",
+      "source_note": "Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-lesion-risk-ladder-and-cancer-mim-02",
+      "source_note": "Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-breast-and-pelvic-exam-sequence-01",
+      "source_note": "Repro/Study Material/Concepts/Breast and Pelvic Exam Sequence.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "11. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-case-review-immunostains-and-basal-cell--01",
+      "source_note": "Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-case-review-immunostains-and-basal-cell--02",
+      "source_note": "Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-cervical-cancer-staging-and-treatment-by-01",
+      "source_note": "Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-cervical-cancer-staging-and-treatment-by-02",
+      "source_note": "Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-cervical-squamous-lesions-screening-and--01",
+      "source_note": "Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-cervical-squamous-lesions-screening-and--02",
+      "source_note": "Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-cervical-transformation-zone-and-hpv-sus-01",
+      "source_note": "Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-cervical-transformation-zone-and-hpv-sus-02",
+      "source_note": "Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-complete-versus-partial-hydatidiform-mol-01",
+      "source_note": "Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-complete-versus-partial-hydatidiform-mol-02",
+      "source_note": "Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-delayed-versus-precocious-puberty-01",
+      "source_note": "Repro/Study Material/Concepts/Delayed Versus Precocious Puberty.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Puberty and amenorrhea",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-delayed-versus-precocious-puberty-02",
+      "source_note": "Repro/Study Material/Concepts/Delayed Versus Precocious Puberty.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "3. Puberty and amenorrhea",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-estrogen-contraceptive-risk-and-factor-v-01",
+      "source_note": "Repro/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "5. Contraception and GnRH agonists",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-estrogen-contraceptive-risk-and-factor-v-02",
+      "source_note": "Repro/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "5. Contraception and GnRH agonists",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-estrogen-loss-consequences-after-menopau-01",
+      "source_note": "Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Menopause and hormone therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-fetal-to-neonatal-circulatory-transition-01",
+      "source_note": "Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-fetal-to-neonatal-circulatory-transition-02",
+      "source_note": "Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-fetoplacental-estriol-synthesis-01",
+      "source_note": "Repro/Study Material/Concepts/Fetoplacental Estriol Synthesis.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-fetoplacental-estriol-synthesis-02",
+      "source_note": "Repro/Study Material/Concepts/Fetoplacental Estriol Synthesis.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-flushing-differential-by-systemic-cause-01",
+      "source_note": "Repro/Study Material/Concepts/Flushing Differential by Systemic Cause.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Menopause and hormone therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-flushing-differential-by-systemic-cause-02",
+      "source_note": "Repro/Study Material/Concepts/Flushing Differential by Systemic Cause.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "4. Menopause and hormone therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-foods-and-exposures-to-avoid-in-pregnanc-01",
+      "source_note": "Repro/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-foods-and-exposures-to-avoid-in-pregnanc-02",
+      "source_note": "Repro/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-gestational-trophoblastic-neoplasia-clue-01",
+      "source_note": "Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-gestational-trophoblastic-neoplasia-clue-02",
+      "source_note": "Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-gnrh-agonist-mechanism-and-monitoring-01",
+      "source_note": "Repro/Study Material/Concepts/GnRH Agonist Mechanism and Monitoring.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "5. Contraception and GnRH agonists",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-gnrh-agonist-mechanism-and-monitoring-02",
+      "source_note": "Repro/Study Material/Concepts/GnRH Agonist Mechanism and Monitoring.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "5. Contraception and GnRH agonists",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-gnrh-suppression-pathways-01",
+      "source_note": "Repro/Study Material/Concepts/GnRH Suppression Pathways.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. The HPG axis and sex steroid signaling",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-gonadal-steroid-cell-roles-01",
+      "source_note": "Repro/Study Material/Concepts/Gonadal Steroid Cell Roles.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. The HPG axis and sex steroid signaling",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hpg-axis-feedback-and-pulsatility-01",
+      "source_note": "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. The HPG axis and sex steroid signaling",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hpg-axis-feedback-and-pulsatility-02",
+      "source_note": "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "source_excerpt": "Additions from R3 and R4",
+      "destination_heading": "1. The HPG axis and sex steroid signaling",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hpv-positive-and-hpv-negative-vulvar-neo-01",
+      "source_note": "Repro/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hpv-positive-and-hpv-negative-vulvar-neo-02",
+      "source_note": "Repro/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hereditary-gynecologic-cancer-brca-and-l-01",
+      "source_note": "Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hereditary-gynecologic-cancer-brca-and-l-02",
+      "source_note": "Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hormonal-contraceptive-methods-compared-01",
+      "source_note": "Repro/Study Material/Concepts/Hormonal Contraceptive Methods Compared.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "5. Contraception and GnRH agonists",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hormonal-contraceptive-methods-compared-02",
+      "source_note": "Repro/Study Material/Concepts/Hormonal Contraceptive Methods Compared.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "5. Contraception and GnRH agonists",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hormone-therapy-timing-hypothesis-and-co-01",
+      "source_note": "Repro/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Menopause and hormone therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hormone-therapy-timing-hypothesis-and-co-02",
+      "source_note": "Repro/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "4. Menopause and hormone therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hyperemesis-gravidarum-stepwise-nutritio-01",
+      "source_note": "Repro/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hyperemesis-gravidarum-stepwise-nutritio-02",
+      "source_note": "Repro/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hypertension-in-pregnancy-classification-01",
+      "source_note": "Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "7. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hypertension-in-pregnancy-classification-02",
+      "source_note": "Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "7. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-labor-definition-cervical-change-and-sta-01",
+      "source_note": "Repro/Study Material/Concepts/Labor Definition Cervical Change and Station.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-labor-definition-cervical-change-and-sta-02",
+      "source_note": "Repro/Study Material/Concepts/Labor Definition Cervical Change and Station.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-mullerian-duct-anomalies-and-their-clini-01",
+      "source_note": "Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Sex determination and anatomic development",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-mullerian-duct-anomalies-and-their-clini-02",
+      "source_note": "Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "2. Sex determination and anatomic development",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-neonatal-bilirubin-metabolism-01",
+      "source_note": "Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-neonatal-bilirubin-metabolism-02",
+      "source_note": "Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-non-shivering-thermogenesis-01",
+      "source_note": "Repro/Study Material/Concepts/Non-Shivering Thermogenesis.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-non-shivering-thermogenesis-02",
+      "source_note": "Repro/Study Material/Concepts/Non-Shivering Thermogenesis.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-ovarian-mass-imaging-cystic-versus-solid-01",
+      "source_note": "Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-ovarian-mass-imaging-cystic-versus-solid-02",
+      "source_note": "Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-ovarian-tumor-markers-and-eponymous-hist-01",
+      "source_note": "Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-ovarian-tumor-markers-and-eponymous-hist-02",
+      "source_note": "Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-ovarian-tumors-by-cell-of-origin-01",
+      "source_note": "Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-ovarian-tumors-by-cell-of-origin-02",
+      "source_note": "Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-parturition-and-lactation-positive-feedb-01",
+      "source_note": "Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-parturition-and-lactation-positive-feedb-02",
+      "source_note": "Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-parturition-and-lactation-positive-feedb-03",
+      "source_note": "Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback.md",
+      "source_excerpt": "Additions from the slide annotations",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-phases-of-parturition-and-stages-of-labo-01",
+      "source_note": "Repro/Study Material/Concepts/Phases of Parturition and Stages of Labor.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-phases-of-parturition-and-stages-of-labo-02",
+      "source_note": "Repro/Study Material/Concepts/Phases of Parturition and Stages of Labor.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "8. Labor, lactation, and the newborn",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-phenotypic-sex-determination-01",
+      "source_note": "Repro/Study Material/Concepts/Phenotypic Sex Determination.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Sex determination and anatomic development",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-phenotypic-sex-determination-02",
+      "source_note": "Repro/Study Material/Concepts/Phenotypic Sex Determination.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "2. Sex determination and anatomic development",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-postmenopausal-bleeding-imaging-polyp-ve-01",
+      "source_note": "Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-postmenopausal-bleeding-imaging-polyp-ve-02",
+      "source_note": "Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "10. Ovarian and adnexal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-pregnancy-nutrient-requirements-by-trime-01",
+      "source_note": "Repro/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-pregnancy-nutrient-requirements-by-trime-02",
+      "source_note": "Repro/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-prostate-cancer-antiandrogen-therapy-and-01",
+      "source_note": "Repro/Study Material/Concepts/Prostate Cancer Antiandrogen Therapy and Resistance.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-prostate-cancer-antiandrogen-therapy-and-02",
+      "source_note": "Repro/Study Material/Concepts/Prostate Cancer Antiandrogen Therapy and Resistance.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-prostate-cancer-risk-stratification-and--01",
+      "source_note": "Repro/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-prostate-cancer-risk-stratification-and--02",
+      "source_note": "Repro/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-pubertal-axes-adrenarche-and-gonadarche-01",
+      "source_note": "Repro/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Puberty and amenorrhea",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-pubertal-axes-adrenarche-and-gonadarche-02",
+      "source_note": "Repro/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "3. Puberty and amenorrhea",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-scrotal-and-groin-swelling-imaging-discr-01",
+      "source_note": "Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-scrotal-and-groin-swelling-imaging-discr-02",
+      "source_note": "Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-severe-hypertension-and-eclampsia-manage-01",
+      "source_note": "Repro/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "7. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-severe-hypertension-and-eclampsia-manage-02",
+      "source_note": "Repro/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "7. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-sex-steroid-receptors-and-serms-01",
+      "source_note": "Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. The HPG axis and sex steroid signaling",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-sex-steroid-receptors-and-serms-02",
+      "source_note": "Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "1. The HPG axis and sex steroid signaling",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-tanner-staging-and-pubertal-sequence-01",
+      "source_note": "Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Puberty and amenorrhea",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-tanner-staging-and-pubertal-sequence-02",
+      "source_note": "Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "3. Puberty and amenorrhea",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-testicular-descent-and-torsion-01",
+      "source_note": "Repro/Study Material/Concepts/Testicular Descent and Torsion.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Sex determination and anatomic development",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-testicular-descent-and-torsion-02",
+      "source_note": "Repro/Study Material/Concepts/Testicular Descent and Torsion.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "2. Sex determination and anatomic development",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-testicular-germ-cell-tumors-by-age-and-l-01",
+      "source_note": "Repro/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-testicular-germ-cell-tumors-by-age-and-l-02",
+      "source_note": "Repro/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-type-1-and-type-2-endometrial-carcinoma-01",
+      "source_note": "Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-type-1-and-type-2-endometrial-carcinoma-02",
+      "source_note": "Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-unopposed-estrogen-and-endometrial-neopl-01",
+      "source_note": "Repro/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-unopposed-estrogen-and-endometrial-neopl-02",
+      "source_note": "Repro/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-ureteric-bud-and-metanephric-mesenchyme--01",
+      "source_note": "Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Sex determination and anatomic development",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-ureteric-bud-and-metanephric-mesenchyme--02",
+      "source_note": "Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "2. Sex determination and anatomic development",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-urinary-incontinence-types-mechanism-and-01",
+      "source_note": "Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-urinary-incontinence-types-mechanism-and-02",
+      "source_note": "Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-urinary-tract-infection-types-and-manage-01",
+      "source_note": "Repro/Study Material/Concepts/Urinary Tract Infection Types and Management.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-urinary-tract-infection-types-and-manage-02",
+      "source_note": "Repro/Study Material/Concepts/Urinary Tract Infection Types and Management.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-urothelial-carcinoma-grade-pathway-and-i-01",
+      "source_note": "Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-urothelial-carcinoma-grade-pathway-and-i-02",
+      "source_note": "Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "12. Male genitourinary and urologic disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-vaginitis-and-genital-infection-discrimi-01",
+      "source_note": "Repro/Study Material/Concepts/Vaginitis and Genital Infection Discriminators.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-vaginitis-and-genital-infection-discrimi-02",
+      "source_note": "Repro/Study Material/Concepts/Vaginitis and Genital Infection Discriminators.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "9. Genital infection, cervical, and uterine disease",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hcg-rescue-and-the-luteal-placental-shif-01",
+      "source_note": "Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    },
+    {
+      "id": "Concepts-hcg-rescue-and-the-luteal-placental-shif-02",
+      "source_note": "Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "6. Pregnancy hormones, placenta, and nutrition",
+      "status": "mapped"
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": true,
+  "validation_timestamp_utc": "2026-11-17T23:40:50Z"
+}

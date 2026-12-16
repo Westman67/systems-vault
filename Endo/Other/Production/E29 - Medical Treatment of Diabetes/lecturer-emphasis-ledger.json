@@ -1,0 +1,259 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E29",
+  "generated_at": "2026-12-09T18:27:00-05:00",
+  "items": [
+    {
+      "emphasis_id": "E29-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be aware of teplizumab (Tzield), the anti-CD3 monoclonal antibody that slows T-cell-mediated pancreatic beta-cell destruction and delays progression to Stage 3 type 1 diabetes mellitus",
+      "source_wording": "But you should be aware of that drug",
+      "exact_scope": "Teplizumab mechanism and role in delaying Stage 3 T1DM onset",
+      "qualifiers": [
+        "Delays rather than permanently prevents type 1 diabetes progression"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 2, RLS p. 5, Lecture Slides p. 5",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Identify for testing purposes which insulins belong to each duration-of-action category, particularly rapid-acting analogs (lispro, aspart, glulisine), short-acting regular insulin, and long-acting basal insulins (especially glargine and degludec)",
+      "source_wording": "you should be able to, on this page, be able to identify for testing purposes, okay, which one of these insulins is a rapid-acting? Which one is a short-acting, regular insulin? ... and then lastly, the very important basal insulins, particularly insulin glargine, insulin degludec",
+      "exact_scope": "Classification of insulin preparations by onset and duration of action",
+      "qualifiers": [
+        "Intermediate-acting insulins (NPH, NPL, NPA) are less important clinically today"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 5, RLS p. 11, Lecture Slides p. 11",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Educate family members and caregivers to recognize and treat potentially fatal insulin overdose using intramuscular or intranasal glucagon when a patient is unconscious and IV access is unavailable, and recognize that simpler insulin regimens may yield better outcomes when intensive carbohydrate counting is overwhelming",
+      "source_wording": "family members may be trained, or educated ... this can be a fatal intoxication from insulin overdose ... they may just want something that's going to be much simpler for them to manage on their own. They may get a better outcome from that as well",
+      "exact_scope": "Caregiver emergency glucagon rescue and regimen selection for patient adherence",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 pp. 7–9, RLS pp. 13, 17, Lecture Slides pp. 13, 17",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize metformin as the standard first-line oral drug for type 2 DM because it is euglycemic, is weight neutral or promotes weight loss, and reduces cardiovascular and diabetic vascular risk including a nearly 40% reduction in myocardial infarction in UKPDS",
+      "source_wording": "metformin is, generally speaking, a very important drug to be aware of ... Metformin is your standard first-line, go-to drug ... major advantage compared to agents such as sulfonylureas ... myocardial infarction, and this was, major cardiovascular risk, decreased by almost 40%",
+      "exact_scope": "First-line status, euglycemic profile, weight neutrality/loss, and cardiovascular/vascular mortality benefit of metformin",
+      "qualifiers": [
+        "Does not cause hypoglycemia alone, though it may enhance hypoglycemia from insulin or sulfonylureas"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 pp. 11–13, RLS pp. 23–25, Lecture Slides pp. 23–25",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize drug class naming stems and key representative agents, specifically -tide for incretin peptide analogs (especially exenatide, semaglutide, and tirzepatide), -gliptin for oral DPP-4 inhibitors, gl- for second-generation sulfonylureas (glyburide, glipizide, glimepiride), -glinide for non-sulfonylurea secretagogues (repaglinide, nateglinide), and -gliflozin for SGLT2 inhibitors",
+      "source_wording": "one thing you'll note with all these, I end with a tide ... The main thing I want you to be aware of are exenatide, semaglutide, and the latest one is tirzepatide ... nice suffix, gliptin ... nice beginning prefix to all these drugs ... you have that suffix as an indicator that they're non-sulfonylureas ... nice suffix, gliflozin",
+      "exact_scope": "Drug-class stem recognition and emphasized representative agents",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 pp. 14–16, Transcript Part 2 pp. 1, 3, RLS pp. 28–32, 37, Lecture Slides pp. 28–32, 37",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish incretin peptide agonists (which produce weight loss and cardiovascular benefit) from oral DPP-4 inhibitors (which are weight neutral with less efficacy)",
+      "source_wording": "So your peptidase IV inhibitors do not have an effect to cause weight loss. You only see that with the incretin peptides",
+      "exact_scope": "Weight-loss contrast between incretin receptor agonists and DPP-4 inhibitors",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 16, RLS p. 30, Lecture Slides p. 30",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Identify antidiabetic agents that reduce cardiovascular morbidity and mortality in type 2 DM (metformin, GLP-1 analogs, SGLT2 inhibitors, and bromocriptine with clinical skepticism), and recognize that SGLT2 inhibitors carry serious risks of ketoacidosis and Fournier's gangrene despite heart failure and cardiovascular benefits",
+      "source_wording": "Identify drugs that have been shown to reduce CV morbidity and mortality associated with Type 2 DM ... All GLP-1 analogs decrease risk of CV morbidity and mortality ... Dapagliflozin now approved for HF Rx even in pts. without DM ... patients on the SGLT2 inhibitors, a few patients, have been reported to develop ketoacidosis as an adult",
+      "exact_scope": "Cardiovascular-outcome-reducing antidiabetic drugs and major SGLT2 inhibitor safety warnings",
+      "qualifiers": [
+        "Bromocriptine CYCLOSET showed a 55% MACE decrease but its mechanism is controversial and endocrinologists are skeptical"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 15, Transcript Part 2 pp. 4–6, RLS pp. 2, 25, 29, 38–40, 42, 44, 47, Lecture Slides pp. 29, 38, 42, 44, 47",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-08",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Specific insulin formulation variables including crystal size, zinc content, protamine content, and buffer composition will not be tested",
+      "source_wording": "none of which I'm going to test you on",
+      "exact_scope": "Physical and chemical insulin formulation factors (crystal size, zinc, protamine, buffer)",
+      "qualifiers": [
+        "Students should still understand that different formulations vary release patterns from subcutaneous sites"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 4, RLS p. 10, Lecture Slides p. 10",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-09",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The exact frequency with which patients with type 2 DM eventually require insulin therapy will not be tested",
+      "source_wording": "I would trust the clinical team to give you full details on that. I'm not going to test you on that",
+      "exact_scope": "Exact proportion of type 2 DM patients who progress to insulin",
+      "qualifiers": [
+        "Conceptually, progression from oral agents to insulin is common rather than rare (poll answer False)"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 11, RLS p. 21, Lecture Slides p. 21",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-10",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The detailed molecular mechanism of metformin (indirect AMPK activation, mitochondrial complex I inhibition, guanidine interference with NAD+/FAD+ cofactors, and GI tract actions) will not be tested",
+      "source_wording": "But I won't test you on that on an exam, and to this day, it's... metformin's mechanism of action is... still remains under debate",
+      "exact_scope": "Proposed cellular/molecular mechanisms of metformin",
+      "qualifiers": [
+        "Systemic metabolic effects (decreased hepatic gluconeogenesis and glycogenolysis, increased peripheral glucose uptake, decreased insulin resistance) remain required"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 11, RLS p. 22, Lecture Slides p. 22",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-11",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "First-generation sulfonylureas such as tolbutamide are obsolete and not emphasized, and intermediate-acting insulins (NPH, NPL, NPA) receive less clinical emphasis than rapid-acting, short-acting regular, and long-acting basal insulins",
+      "source_wording": "First generation... there was a first generation we're not going to talk about, they're obsolete ... intermediate insulins? Not so much... not as important these days",
+      "exact_scope": "First-generation sulfonylureas and declining emphasis on intermediate-acting insulins",
+      "qualifiers": [
+        "All named agents are still listed in the note and Practice Question Topic Inventory under the Dr. Powers drug-enumeration rule"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 pp. 5, 16, RLS pp. 11, 31, Lecture Slides pp. 11, 31",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E29-EMPH-12",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The detailed 2015 American Diabetes Association combination therapy algorithm (specific dual, triple, and combination injectable grids) will not be memorized or tested",
+      "source_wording": "I'm not showing you this to try to, get you to memorize it ... I'm not going to test you on that because of that",
+      "exact_scope": "2015 ADA multi-drug combination escalation algorithm",
+      "qualifiers": [
+        "Consensus that metformin is first-line and broad knowledge of subsequent add-on options remain required"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2 pp. 5–6, RLS p. 43, Lecture Slides p. 43",
+      "local_visible_destination": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

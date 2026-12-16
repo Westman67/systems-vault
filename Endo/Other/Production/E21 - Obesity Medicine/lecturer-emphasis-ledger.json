@@ -1,0 +1,123 @@
+{
+ "schema_version": 2,
+ "lecture_id": "E21",
+ "generated_at": "2026-12-03T17:25:01-05:00",
+ "items": [
+  {
+   "emphasis_id": "E21-EMPH-01",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Obesity is a chronic, multifactorial disease in which biology, genetics, environment, psychology, social factors, and medications interact.",
+   "source_wording": "Take-home messages: Obesity is a chronic, multifactorial disease",
+   "exact_scope": "Take-home statement on the nature of obesity only, with the listed interacting factors",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E21 Obesity Medicine RLS.pdf",
+   "source_location": "RLS p. 57",
+   "local_visible_destination": "Endo/Lecture/E21 Obesity Medicine - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E21-EMPH-02",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "BMI screens and does not diagnose, so confirm adiposity, assess complications, function, and patient goals.",
+   "source_wording": "Take-home messages: BMI screens, it does not diagnose",
+   "exact_scope": "Take-home statement on the role of BMI, with the confirmation steps listed on the slide",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E21 Obesity Medicine RLS.pdf",
+   "source_location": "RLS p. 57",
+   "local_visible_destination": "Endo/Lecture/E21 Obesity Medicine - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Diagnostics.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E21-EMPH-03",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Treat the person and not the number by asking permission to discuss weight, using person-first language, and using shared decision making.",
+   "source_wording": "Take-home messages: Treat the person, not the number",
+   "exact_scope": "Take-home statement on the clinician approach, with the three listed practices",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E21 Obesity Medicine RLS.pdf",
+   "source_location": "RLS p. 57",
+   "local_visible_destination": "Endo/Lecture/E21 Obesity Medicine - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Clinical.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E21-EMPH-04",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Lifestyle includes behavior and not just diet and exercise, and self-monitoring, problem-solving, goal-setting, and relapse prevention are essential.",
+   "source_wording": "Take-home messages: Lifestyle includes behavior, not just diet and exercise",
+   "exact_scope": "Take-home statement on behavioral components, with the four listed skills",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E21 Obesity Medicine RLS.pdf",
+   "source_location": "RLS p. 58",
+   "local_visible_destination": "Endo/Lecture/E21 Obesity Medicine - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Clinical.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E21-EMPH-05",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Treatment is individualized and longitudinal and combines nutrition, activity, behavioral therapy, medication, and metabolic or bariatric surgery based on severity, complications, preferences, and access.",
+   "source_wording": "Take-home messages: Treatment is individualized and longitudinal",
+   "exact_scope": "Take-home statement on treatment planning, with the listed modalities and selection factors",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E21 Obesity Medicine RLS.pdf",
+   "source_location": "RLS p. 58",
+   "local_visible_destination": "Endo/Lecture/E21 Obesity Medicine - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Clinical.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "E21-EMPH-06",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Weight regain is common and physiologic, so reassess barriers and intensify treatment, do not frame it as personal failure, and recognize that it requires chronic treatment.",
+   "source_wording": "Take-home messages: Weight regain is common and physiologic",
+   "exact_scope": "Take-home statement on weight regain, with the listed response",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Desktop Download/E21 Obesity Medicine RLS.pdf",
+   "source_location": "RLS p. 58",
+   "local_visible_destination": "Endo/Lecture/E21 Obesity Medicine - Detailed Notes.md#Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Endo/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  }
+ ],
+ "unresolved": [],
+ "verified": true
+}

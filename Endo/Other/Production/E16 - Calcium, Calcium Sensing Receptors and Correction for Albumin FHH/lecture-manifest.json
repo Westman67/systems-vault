@@ -1,0 +1,142 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E16",
+  "title": "Calcium, Calcium Sensing Receptors and Correction for Albumin FHH",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH RLS.pdf",
+      "size": 1033115,
+      "mtime_ns": 1795898198927300690,
+      "sha256": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921",
+      "page_count": 27,
+      "note": "27-slide deck titled Beyond Hormones, Key Determinants of Calcium Metabolism, with learning objectives on slide 2."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Lecture Slides.pdf",
+      "size": 5165476,
+      "mtime_ns": 1795913530350130080,
+      "sha256": "91c9bce3e41d12c2f6315601467bc97ccd4a00455c7a843c5f83ce373ed5db33",
+      "page_count": 24,
+      "note": "24 pages of slides with typed user-authored notes beneath each slide. The notes are image text on every page after page 3 and were read visually, and the first line of page 1 names the RLS it came from."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "size": 36909,
+      "mtime_ns": 1795913813629388643,
+      "sha256": "e2fc8df8fd2671661cf80b47448fc00233a9f4a93f9b67271c4af0d9d94b96be",
+      "page_count": 9,
+      "note": "Machine-style written transcript of the recorded lecture with speech-recognition errors such as cutie for QT and shavasic for Chvostek. The filename carries a doubled E16 prefix."
+    },
+    {
+      "kind": "supplemental_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E16 ELS New.pdf",
+      "size": 1382521,
+      "mtime_ns": 1796435396092453489,
+      "sha256": "dddf3f964bf7930e511d079c91e3ffc94ac02e6506b10ca75affd6a5eff151c2",
+      "page_count": 32,
+      "note": "32-page revised ELS deck audited against the original RLS and canonical note. Newly distinct text points were merged into the note and retrieval concepts; no new visual was embedded."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
+      "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
+      "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md",
+      "Endo/Study Material/Concepts/Hypocalcemia Causes and Management.md",
+      "Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/lecturer-emphasis-ledger.json",
+    "organisms": "Endo/Study Material/Organisms/Organisms Mentioned.md"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-04T21:31:01.616475-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E16",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E16/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921"
+    },
+    "image_count": 28,
+    "reviewed_count": 28,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram.png",
+      "Calcium Homeostasis Feedback Cycle - Diagram.png",
+      "Calcium Regulation by PTH Feedback - Diagram.png",
+      "FGF23 Effects on Kidney and Intestine - Diagram.png",
+      "Hypercalcemia ECG Changes - EKG.png",
+      "Hypercalcemia of Malignancy Mechanisms - Diagram.png",
+      "Hypocalcemia Arm with Blood Pressure Cuff - Diagram.png",
+      "Hypocalcemia ECG - EKG.png",
+      "Hypocalcemia Facial Tap Illustration - Diagram.png",
+      "PTH versus Serum Calcium Quadrants - Diagram.png",
+      "Rickets Bowed Legs - Clinical Photo.png",
+      "Rickets Hand Photo - Clinical Photo.png",
+      "Rickets Knee Radiograph - Radiograph.png",
+      "Rickets Wrist Radiograph - Radiograph.png",
+      "Serum PTH versus Total Calcium Scatter Plot - Diagram.png",
+      "Total Serum Calcium Fractions - Diagram.png",
+      "Vit D Deficiency Shoulder Radiograph - Radiograph.png",
+      "Vitamin D Homeostasis - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash and whose 18 non-full-slide crops were copied unchanged into the media folder and embedded. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note. The revised ELS deck was audited for incremental text teaching; its visual artwork was not added to the existing RLS study-visual export."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/_pictures-by-lecture.json",
+    "candidates_inspected": 120,
+    "selected": 26,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image for the Trousseau and Chvostek signs, the hypocalcemia QT ECG, or the hypercalcemia short QT ECG",
+      "No library image for the albumin correction formula calculation",
+      "No library image of a Looser zone radiograph or the rachitic rosary",
+      "No library image of the FGF23 and alpha-Klotho receptor complex or the vitamin D receptor nuclear action",
+      "No library image for hypomagnesemia and hypermagnesemia effects on PTH, tumor lysis syndrome, hungry bone syndrome, milk-alkali syndrome, or APS-1",
+      "No library image of the FHH urine calcium to creatinine clearance ratio workup or the hypercalcemia of malignancy mechanism table"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E16",
+    "note": "24 captures in the folder and 1 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

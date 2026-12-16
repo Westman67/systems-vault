@@ -1,0 +1,144 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E29",
+  "title": "Medical Treatment of Diabetes",
+  "lecturer": "Dr. C. Andrew Powers, Ph.D.",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes RLS.pdf",
+      "size": 2877205,
+      "mtime_ns": 1796762129539219303,
+      "sha256": "d119d7669cb8c5856f91fe7815130517c6e97279a744e1e9db439e26d7ec7001",
+      "page_count": 48
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes Lecture Slides.pdf",
+      "size": 9379537,
+      "mtime_ns": 1796855700228758866,
+      "sha256": "49abe3eb5884aaf0ce5a99b88d099d66ffbc2ac662439fed303367e6b67e2f2a",
+      "page_count": 48
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 1 Tran.pdf",
+      "size": 107126,
+      "mtime_ns": 1796845899666266452,
+      "sha256": "06a31a405a080425e65a7d674b210195913742bfd8f6caf00b16defa9dedebbb",
+      "page_count": 17
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E29 Medical Treatment of Diabetes - Part 2 Tran.pdf",
+      "size": 50870,
+      "mtime_ns": 1796845927753566781,
+      "sha256": "c49fd9217a616741ce0cadcd252c58c07311fbe081226b64eb492fbe527c3d8f",
+      "page_count": 7
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Pharmacology.md",
+      "Endo/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
+      "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md"
+    ],
+    "drugs": [
+      "Endo/Study Material/Drugs/Teplizumab.md",
+      "Endo/Study Material/Drugs/Insulin.md",
+      "Endo/Study Material/Drugs/Pramlintide.md",
+      "Endo/Study Material/Drugs/Metformin.md",
+      "Endo/Study Material/Drugs/Exenatide.md",
+      "Endo/Study Material/Drugs/Semaglutide.md",
+      "Endo/Study Material/Drugs/Tirzepatide.md",
+      "Endo/Study Material/Drugs/Sitagliptin.md",
+      "Endo/Study Material/Drugs/Glyburide.md",
+      "Endo/Study Material/Drugs/Pioglitazone.md",
+      "Endo/Study Material/Drugs/Empagliflozin.md",
+      "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "Endo/Study Material/Drugs/Canagliflozin.md",
+      "Endo/Study Material/Drugs/Acarbose.md",
+      "Endo/Study Material/Drugs/Bromocriptine.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E29 - Medical Treatment of Diabetes/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-09T18:46:00-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E29",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E29/_extraction_index.csv",
+    "source_sha256": {
+      "E29": "d119d7669cb8c5856f91fe7815130517c6e97279a744e1e9db439e26d7ec7001"
+    },
+    "image_count": 128,
+    "reviewed_count": 128,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Teplizumab Delay of Stage 3 T1D - Diagram.png",
+      "Insulin Secretion in Beta Cells - Diagram.png",
+      "Insulin Receptor and Insulin Actions - Diagram.png",
+      "Insulin Preparations full slide - Diagram.png",
+      "Idealized Glucose and Insulin Patterns - Diagram.png",
+      "Insulin Regimens Basal Bolus and Pump - Diagram.png",
+      "Metformin UKPDS Cardiovascular Risk Reduction - Diagram.png",
+      "Metformin Dosing by eGFR full slide - Diagram.png",
+      "Incretin Actions and DPP-4 Inhibition - Diagram.png",
+      "Pioglitazone PPAR Mechanism - Diagram.png",
+      "Effect of Thiazolidinediones on Fat Topography - CT.png",
+      "SGLT2 Inhibitors Mechanism in the Nephron - Diagram.png",
+      "Empagliflozin Cardiovascular Outcomes Kaplan-Meier - Diagram.png",
+      "Canagliflozin CANVAS Hazard Ratios - Diagram.png",
+      "Acarbose and Miglitol Structures - Diagram.png",
+      "Bromocriptine full slide - Diagram.png",
+      "Combination Therapy for Type 2 DM full slide - Algorithm.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E29 - Medical Treatment of Diabetes",
+    "note": "Reused existing verified study-visual export (42 published PNGs, 63 set-aside rows, 0 hash mismatches against immutable E29 RLS SHA-256). Four-edge full-size QA rejected the cropped Insulin Preparations figure (bottom caption clipped), split Bromocriptine MACE figure (left box border sliver), and split 2015 ADA Combination Therapy figure (omitted right-hand A1C box), using their clean full-slide variants instead."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E29 - Medical Treatment of Diabetes",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E29 - Medical Treatment of Diabetes/_pictures-by-lecture.json",
+    "candidates_inspected": 97,
+    "selected": 17,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No master-library figure for teplizumab Stage 2 to Stage 3 T1D delay, UKPDS metformin CV reduction, metformin eGFR/CKD dosing table, pioglitazone visceral-to-subcutaneous fat topography CT, EMPA-REG OUTCOME or CANVAS trials, Fournier's gangrene, or bromocriptine CYCLOSET MACE trial (all covered by E29 lecture slide visuals)"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E29",
+    "note": "29 PNG captures are currently present directly in the manual E29 folder, alongside a sibling E29 - Medical Treatment of Diabetes/originals folder. Recorded as supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P2",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For this course, focus on ciliated cells and goblet cells as the principal airway epithelial cells.",
+      "source_wording": "The main cells I want you to focus on for this course are ciliated cells and goblet cells.",
+      "exact_scope": "The cue prioritizes these two airway epithelial cell types without making the other taught epithelial cells optional.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2, page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P2-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Gas exchange occurs in alveoli, not in the trachea, bronchi, or conducting bronchioles.",
+      "source_wording": "Gas exchange does not occur in the trachea, bronchi, or bronchioles. It occurs in the alveoli. That is very important to know.",
+      "exact_scope": "The emphasis is the conducting-zone versus alveolar gas-exchange distinction.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2, page 4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P2-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the standard lung-volume and lung-capacity terms and abbreviations well enough to use them fluently.",
+      "source_wording": "These terms and abbreviations need to be known and committed to memory.",
+      "exact_scope": "The cue applies to the lecture's named lung volumes, capacities, and abbreviations.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics - Part 1 - Structure And Volumes (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3, page 2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P2-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know the physiological concepts represented by the standard equations in the handout.",
+      "source_wording": "You should definitely know the concept of these standard physiological equations.",
+      "exact_scope": "Conceptual relationships remain required even where exact calculation is deprioritized.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics Equations.pdf",
+      "source_location": "Equations handout, page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P2-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Exact calculation with the first three equations in the equations handout is probably not tested.",
+      "source_wording": "You will probably not be asked to calculate these on an exam, but you should definitely know the concept.",
+      "exact_scope": "Only exact calculation with the first three handout equations is deprioritized; their concepts remain required.",
+      "qualifiers": [
+        "The lecturer used 'probably'; treat this as narrow negative guidance, not a guarantee."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P2 Respiration Basics Equations.pdf",
+      "source_location": "Equations handout, page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P2-EMPH-05",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

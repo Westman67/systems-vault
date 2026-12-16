@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P28",
+  "generated_at": "2026-09-08T12:24:03-04:00",
+  "items": [
+    {
+      "emphasis_id": "P28-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Distinguish Chlamydia, which has an envelope without peptidoglycan, from Mycoplasma, which lacks a cell wall altogether.",
+      "source_wording": "The lack of peptidoglycan in Chlamydia was called a “tricky exam question.”",
+      "exact_scope": "Applies to the cell-envelope distinction only; it does not equate Chlamydia with a wall-less organism.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P28 Microbiology of Pneumonia - Bacterial Infection Lecture Slides.pdf",
+      "source_location": "annotated slide 9 and transcript discussion",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P28-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Lactose fermentation narrows the enteric differential but does not by itself identify E. coli; use additional biochemical testing such as TSI.",
+      "source_wording": "Lactose fermentation does not uniquely identify E. coli; additional biochemical testing such as TSI is needed.",
+      "exact_scope": "Applies to organism identification from the depicted neonatal E. coli laboratory sequence.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P28 Microbiology of Pneumonia - Bacterial Infection Lecture Slides.pdf",
+      "source_location": "annotated slide 7",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

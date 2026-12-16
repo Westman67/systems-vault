@@ -1,0 +1,106 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R6",
+  "generated_at": "2026-10-03T17:52:51-04:00",
+  "items": [
+    {
+      "emphasis_id": "R6-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the selected key proximal-tubule transporters and their dependence on the basolateral sodium gradient.",
+      "source_wording": "The lecturer will cover the important nephron transporters and not all transporter types.",
+      "exact_scope": "Selected proximal routes, not a requirement to memorize every nephron transporter.",
+      "qualifiers": [
+        "Lecture Slides p. 13; RLS pp. 20\u201327"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 1 Tran.pdf",
+      "source_location": "Part 1 p. 1",
+      "local_visible_destination": "Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R6-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the glucose urinary threshold of 180\u2013200 mg/dL and the approximately 375 mg/min glucose transport maximum.",
+      "source_wording": "The threshold is highlighted in red and the lecturer says to know it; these are the numbers to be familiar with.",
+      "exact_scope": "Threshold is plasma concentration and Tm is maximal reabsorption rate; not interchangeable.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Part 4 p. 5",
+      "local_visible_destination": "Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R6-EMPH-03",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the numerous individual potassium and chloride leakage-channel types.",
+      "source_wording": "You do not need to know all of them; know in general that potassium/chloride can leak through channels.",
+      "exact_scope": "Preserve functional K+ recycling and Cl\u2212 exit.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Part 4 pp. 1\u20132",
+      "local_visible_destination": "Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R6-EMPH-04",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the individual amino-acid transporters.",
+      "source_wording": "I am not going to give you the transporters; just know generally that amino acids are reabsorbed early.",
+      "exact_scope": "Preserve early PT amino-acid reabsorption and transporter diversity.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R6 Proximal Tubule (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Part 4 p. 3",
+      "local_visible_destination": "Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R6-EMPH-05",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Renal oxygen-consumption physiology in Q25 is explanatory quiz context, not material discussed in these section lectures.",
+      "source_wording": "We did not talk about renal O2 consumption in the section lectures.",
+      "exact_scope": "Scope is combined-quiz Q25; this does not exclude the proximal Na+/ATP mechanism itself.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R6 and R7 Quiz.pdf",
+      "source_location": "Quiz p. 6",
+      "local_visible_destination": "Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

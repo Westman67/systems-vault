@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E0",
+  "generated_at": "2026-11-22T13:19:56-05:00",
+  "items": [
+    {
+      "emphasis_id": "E0-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Quiz 1 covers the first two weeks only, the signaling, hormone and endocrine physiology, development, histology, and the pituitary",
+      "source_wording": "All you need to study is what is covered today. The signaling, the hormone physiology, endocrine physiology, development, histology, and pituitary.",
+      "exact_scope": "Covers the Nov 20 to 25 lectures and asynchronous materials. It does not extend to the thyroid, parathyroid, calcium, adrenal, or diabetes lectures.",
+      "qualifiers": [
+        "Review both the lectures and the Brick practice questions"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Introduction to the Endocrinology Module Tran.pdf",
+      "source_location": "Introduction transcript p. 1, Roadmap transcript p. 4",
+      "local_visible_destination": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E0-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Quiz 2 does not test the first weeks and covers the material from Nov 30 to Dec 4",
+      "source_wording": "Quiz 2, you will not be quizzed on the first weeks. The materials that will be tested will be from November 30th until the quiz day.",
+      "exact_scope": "Covers Nov 30 to Dec 4 lectures, clinical sessions, and asynchronous materials as the syllabus writes the window.",
+      "qualifiers": [
+        "The transcript says until the quiz day while the written window ends Dec 4"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Introduction to the Endocrinology Module Tran.pdf",
+      "source_location": "Introduction transcript p. 1, Syllabus p. 7",
+      "local_visible_destination": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [],
+      "topic_exclusion_reason": "Assessment-window cue that spans the thyroid, parathyroid, calcium, and energy balance lectures rather than one Topic, so it stays in the E0 note and the Endo Hub assessments table.",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E0-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A good percentage of the final exam focuses on the adrenal, the pancreas, and the topics covered after December 4",
+      "source_wording": "Final exam will include all the materials covered in the module but a good percentage of questions will be focused on adrenal pancreas and the topics that are covered after December 4th.",
+      "exact_scope": "The final is cumulative. The cue raises the weight of adrenal, pancreas, and week 4 topics and does not remove earlier material.",
+      "qualifiers": [
+        "The RLS words the focus as the topics from the last week"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Roadmap to Endocrine Module Tran.pdf",
+      "source_location": "Roadmap transcript p. 5, Roadmap RLS p. 12",
+      "local_visible_destination": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E0-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The content in the Brick practice questions is quizzed, and doing every practice question is the fallback if time is short",
+      "source_wording": "You will be quizzed in the content that is covered in the practice questions which most of them are also covered in lectures.",
+      "exact_scope": "Applies to the Scholar Rx Brick practice questions across all the Brick lectures. Supplementary box material is excluded by a separate cue.",
+      "qualifiers": [
+        "The RLS FAQ limits quizzing to content covered in the recorded lectures"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Roadmap to Endocrine Module Tran.pdf",
+      "source_location": "Roadmap transcript p. 5, Roadmap RLS p. 5, Introduction transcript p. 1",
+      "local_visible_destination": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [],
+      "topic_exclusion_reason": "Study-strategy cue that applies to every Scholar Rx Brick lecture rather than one Topic, so it is recorded in the E0 note and each Brick note.",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E0-EMPH-05",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The details of the cell signaling lecture are not quizzed, but the basics are tested",
+      "source_wording": "Cell signaling lecture and thyroid cancer will not be quizzed about the details. But basics will be tested upon",
+      "exact_scope": "Covers the detail level of the cell signaling lecture. Basic hormone classes, receptors, and signaling pathways remain testable.",
+      "qualifiers": [
+        "Basics are tested"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Roadmap to Endocrine Module RLS.pdf",
+      "source_location": "Roadmap RLS p. 5, Roadmap transcript p. 3",
+      "local_visible_destination": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E0-EMPH-06",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The details of thyroid cancer are not quizzed, but the basics are tested",
+      "source_wording": "Cell signaling lecture and thyroid cancer will not be quizzed about the details. But basics will be tested upon",
+      "exact_scope": "Covers the detail level of the thyroid cancer teaching. The basics of thyroid neoplasms remain testable.",
+      "qualifiers": [
+        "Basics are tested"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Roadmap to Endocrine Module RLS.pdf",
+      "source_location": "Roadmap RLS p. 5, Roadmap transcript p. 3",
+      "local_visible_destination": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E0-EMPH-07",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The supplementary material in the Brick boxes is not quizzed",
+      "source_wording": "You will not be quizzed on the materials the supplementary materials that is given in the boxes.",
+      "exact_scope": "Covers supplementary boxed material in the Scholar Rx Bricks. It does not cover the practice questions or the Brick body text taught in lectures.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Roadmap to Endocrine Module Tran.pdf",
+      "source_location": "Roadmap transcript p. 3, Introduction transcript p. 1",
+      "local_visible_destination": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md#Not Required",
+      "topic_routes": [],
+      "topic_exclusion_reason": "Applies to the boxed supplementary material in every Scholar Rx Brick rather than one Topic, so each Brick note and its ledger carry the specific box cues.",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E0-EMPH-08",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Material presented only in the Renal and Reproductive modules, such as water regulation, electrolytes, acid-base, and pubertal changes, is not examined in the Endocrine module",
+      "source_wording": "Your endocrine module exam will only cover or quiz you on the materials that is covered within the endocrine module.",
+      "exact_scope": "Covers content that was not presented in the Endocrine module. It does not remove water balance, calcium, or sex steroid content that Endocrine lectures teach.",
+      "qualifiers": [
+        "Refer back to Renal and Repro as needed"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E0 Roadmap to Endocrine Module RLS.pdf",
+      "source_location": "Roadmap RLS p. 3, Roadmap transcript p. 1",
+      "local_visible_destination": "Endo/Lecture/E0 Introduction to the Endocrinology Module - Detailed Notes.md#Not Required",
+      "topic_routes": [],
+      "topic_exclusion_reason": "Module-wide scope cue about content outside the Endocrine module, so it belongs to the E0 note and the cross-system links in the Endo Hub rather than one Topic.",
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

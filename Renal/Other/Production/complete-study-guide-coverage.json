@@ -1,0 +1,3141 @@
+{
+  "input_path": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+  "input_sha256": "2167fd53df783663795efdf214fc2777d06379b38ac8104dd62965e0b44f8e5f",
+  "output_path": "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md",
+  "output_sha256": "6e07439d226d510bf7eecc481070bfe652cc1ad4b2b2f7a4c1460ae52b63487a",
+  "items": [
+    {
+      "id": "R12-01",
+      "source_marker": "R12",
+      "source_line": 40,
+      "source_excerpt": "> Know pH 7.35–7.45, pCO₂ 40 mm Hg, and HCO₃⁻ 24 mEq/L. First classify the pH, then identify the primary variable and expected compensatory direction. In metabolic acidosis, calcul",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-02",
+      "source_marker": "R12",
+      "source_line": 42,
+      "source_excerpt": "| Case | ABG discriminator | Cause |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-03",
+      "source_marker": "R12",
+      "source_line": 44,
+      "source_excerpt": "| 1 shock | pH 7.0; HCO₃⁻ 5.0; pCO₂ 20 | Lactate, high-gap metabolic acidosis |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-04",
+      "source_marker": "R12",
+      "source_line": 45,
+      "source_excerpt": "| 2 vomiting | pH 7.5; HCO₃⁻ 36.2; pCO₂ 48 | Gastric HCl loss, metabolic alkalosis |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-05",
+      "source_marker": "R12",
+      "source_line": 46,
+      "source_excerpt": "| 3 COPD/hypoventilation | pH 7.32; pCO₂ 63; HCO₃⁻ 31.9 | Respiratory acidosis |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-06",
+      "source_marker": "R12",
+      "source_line": 47,
+      "source_excerpt": "| 4 excessive ventilation | pH 7.50; pCO₂ 30; pO₂ 260 | Respiratory alkalosis on supplemental O₂ |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-07",
+      "source_marker": "R12",
+      "source_line": 48,
+      "source_excerpt": "| 5 chronic renal disease | pH 7.30; HCO₃⁻ 11.9; pCO₂ 30 | Fixed-acid retention and impaired HCO₃⁻ handling |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-08",
+      "source_marker": "R12",
+      "source_line": 49,
+      "source_excerpt": "| 6 proximal tubular defect | pH 7.30; HCO₃⁻ 13.8; Cl⁻ 116 | Normal-gap RTA; urine pH 7.0, glycosuria/aminoaciduria |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-09",
+      "source_marker": "R12",
+      "source_line": 50,
+      "source_excerpt": "| 7 aspirin overdose | pH 7.47; pCO₂ 14; HCO₃⁻ 9; gap 27 | Mixed respiratory alkalosis plus metabolic acidosis |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-10",
+      "source_marker": "R12",
+      "source_line": 53,
+      "source_excerpt": "> A falling CO₂ in metabolic acidosis is compensation, not the primary disorder. Volume contraction can produce alkalosis via RAAS, but severe hypoperfusion or diarrhea can outweig",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-11",
+      "source_marker": "R12",
+      "source_line": 55,
+      "source_excerpt": "Review [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], and",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-01",
+      "source_marker": "R13",
+      "source_line": 62,
+      "source_excerpt": "> The lecturer flags the Beth dehydration reasoning exercise as quiz-like and says micturition will be on the Thursday physiology quiz. Use each case to predict a direction before ",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-02",
+      "source_marker": "R13",
+      "source_line": 64,
+      "source_excerpt": "| Case | Core discriminator |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-03",
+      "source_marker": "R13",
+      "source_line": 66,
+      "source_excerpt": "| Harry | Serum creatinine rises nonlinearly as GFR falls; mild tubular secretion makes creatinine clearance slightly overestimate GFR. CKD can lower EPO/RBC production and proxima",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-04",
+      "source_marker": "R13",
+      "source_line": 67,
+      "source_excerpt": "| Jim | Heart failure reduces effective arterial filling despite edema. Low macula-densa delivery favors NO/prostaglandin afferent dilation and Ang II efferent constriction; RAAS/A",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-05",
+      "source_marker": "R13",
+      "source_line": 68,
+      "source_excerpt": "| Kathy | Fixed renal artery stenosis can maintain low RPF while compensatory signaling raises systemic BP. GFR and renal O₂ consumption rise together because filtered Na⁺ drives A",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-06",
+      "source_marker": "R13",
+      "source_line": 69,
+      "source_excerpt": "| Beth | Hypotonic sweat loss raises plasma osmolality, ADH–V₂–cAMP–PKA–AQP2, aldosterone/SGK1, and urea retention; NEDD4 and adenosine-mediated afferent constriction are wrong-dir",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-07",
+      "source_marker": "R13",
+      "source_line": 70,
+      "source_excerpt": "| Susan | High ADH + hyperosmolar plasma + dilute urine/positive free-water clearance means renal ADH resistance. Output 2,000 urine + 1,000 other = 3,000 mL/day; subtract 300 mL m",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-08",
+      "source_marker": "R13",
+      "source_line": 71,
+      "source_excerpt": "| Mr. Krank vs Rick | Both show hemoconcentrated RBCs. Isosmotic diarrhea leaves RBC size stable and raises hematocrit; hyperosmotic sweat shrinks RBCs and, **if proportional** to ",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-09",
+      "source_marker": "R13",
+      "source_line": 74,
+      "source_excerpt": "> Do not equate edema with adequate arterial filling, confuse RBC count with hematocrit, call high-ADH dilute urine “central” DI, or read the crossed-out 1,500/2,500 mL numbers in ",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-10",
+      "source_marker": "R13",
+      "source_line": 76,
+      "source_excerpt": "Review [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]], [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Blad",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-01",
+      "source_marker": "R11",
+      "source_line": 83,
+      "source_excerpt": "> The self-study guide identifies six points to know: lower-tract anatomy/definitions, three motor nerves plus pelvic stretch afferents, the guarding/storage program, coordinated v",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-02",
+      "source_marker": "R11",
+      "source_line": 85,
+      "source_excerpt": "| State | Detrusor | Outlet | Dominant neural pattern |",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-03",
+      "source_marker": "R11",
+      "source_line": 87,
+      "source_excerpt": "| Filling/guarding | Relaxed | Internal and external closed | Hypogastric sympathetic T10–L2 and pudendal somatic S2–S4 active; pelvic parasympathetic motor drive restrained. |",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-04",
+      "source_marker": "R11",
+      "source_line": 88,
+      "source_excerpt": "| Voiding | Contracts | Both outlets relax | Pelvic parasympathetic S2–S4 and sacral reflex active; pudendal contraction inhibited; pontine micturition-center bias. |",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-05",
+      "source_marker": "R11",
+      "source_line": 90,
+      "source_excerpt": "Pelvic **afferents** carry bladder stretch information to the sacral cord and brain. At approximately **200 mL**, a brief detrusor reflex contraction may appear as a cystometrogram",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-06",
+      "source_marker": "R11",
+      "source_line": 92,
+      "source_excerpt": "Stress incontinence is exertional leakage from outlet-support failure. Urge is involuntary detrusor activity with sudden urgency. Overflow is retention/high residual with repeated ",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-07",
+      "source_marker": "R11",
+      "source_line": 95,
+      "source_excerpt": "> Do not classify every cord injury as urge. Identify whether the sacral reflex persists and whether the sphincter opens with detrusor contraction. Also distinguish initial filling",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-08",
+      "source_marker": "R11",
+      "source_line": 97,
+      "source_excerpt": "Review [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]] and [[Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes|R11",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-01",
+      "source_marker": "R8",
+      "source_line": 104,
+      "source_excerpt": "> ADH directly increases water permeability through apical AQP2; aldosterone primarily increases ENaC-mediated Na⁺ reabsorption and K⁺ secretion. Both rise in Mr. Krank's isosmotic",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-02",
+      "source_marker": "R8",
+      "source_line": 106,
+      "source_excerpt": "| Readout | High-yield interpretation |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-03",
+      "source_marker": "R8",
+      "source_line": 108,
+      "source_excerpt": "| Aldosterone | Ang II or high ECF K⁺ → adrenal cortex → mineralocorticoid receptor → SGK1 inhibits NEDD4-mediated ENaC breakdown; Na⁺/K⁺-ATPase and ROMK rise. Primary excess has l",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-04",
+      "source_marker": "R8",
+      "source_line": 109,
+      "source_excerpt": "| ADH | Hyperosmolality or low effective volume → posterior pituitary ADH → V2 → adenylyl cyclase → cAMP → PKA → apical AQP2. Basolateral AQP3/4 are constitutive. ADH also supports",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-05",
+      "source_marker": "R8",
+      "source_line": 110,
+      "source_excerpt": "| Free-water clearance | \\(C_{H₂O}=V(1-U_{osm}/P_{osm})\\). Ratio >1 gives negative clearance and concentrated urine; =1 gives zero; <1 gives positive clearance and dilute urine. |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-06",
+      "source_marker": "R8",
+      "source_line": 111,
+      "source_excerpt": "| K⁺ excretion | Raised ECF K⁺, aldosterone, and increased distal flow enhance secretion via electrochemical drive, ENaC/pump, and ROMK/BK. Proximal and TAL uptake are about 65% an",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-07",
+      "source_marker": "R8",
+      "source_line": 113,
+      "source_excerpt": "The low-pressure figure adds myogenic and TGF afferent dilation, renin–Ang II efferent constriction, systemic sympathetic constriction, reduced ANP, ADH, and thirst. These compensa",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-08",
+      "source_marker": "R8",
+      "source_line": 116,
+      "source_excerpt": "> Dilute urine does not distinguish central DI, nephrogenic DI, and excessive drinking without testing the source of ADH or response to ADH/water deprivation. The Uosm/Posm ratio i",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-09",
+      "source_marker": "R8",
+      "source_line": 118,
+      "source_excerpt": "Review [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]], [[Renal/Study Material/Concepts/Free Water Clearance|Free Water Clearance]], [[Renal/",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-01",
+      "source_marker": "R1",
+      "source_line": 125,
+      "source_excerpt": "> Separate blood flow from filtrate flow, recognize the filtration barrier and renal histology, and distinguish particle concentration from membrane-dependent tonicity and ionic ch",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-02",
+      "source_marker": "R1",
+      "source_line": 129,
+      "source_excerpt": "About 1 million nephrons per kidney have cortical glomeruli. Afferent arteriole → glomerular capillaries → efferent arteriole → peritubular capillaries or medullary vasa recta. The",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-03",
+      "source_marker": "R1",
+      "source_line": 131,
+      "source_excerpt": "Filtration crosses fenestrated endothelium → fused basement membrane → podocyte slit diaphragm. At matched size, filterability follows positive > neutral > negative charge. Larger ",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-04",
+      "source_marker": "R1",
+      "source_line": 135,
+      "source_excerpt": "| Finding | Best source-supported identification |",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-05",
+      "source_marker": "R1",
+      "source_line": 137,
+      "source_excerpt": "| Renal corpuscle | Cortex |",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-06",
+      "source_marker": "R1",
+      "source_line": 138,
+      "source_excerpt": "| Brush border and less clear lumen | Proximal convoluted tubule |",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-07",
+      "source_marker": "R1",
+      "source_line": 139,
+      "source_excerpt": "| Clearer lumen without brush border | Distal convoluted tubule |",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-08",
+      "source_marker": "R1",
+      "source_line": 140,
+      "source_excerpt": "| Crowded nuclei at vascular pole | Macula densa |",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-09",
+      "source_marker": "R1",
+      "source_line": 141,
+      "source_excerpt": "| Thin squamous tubule in medulla | Thin limb |",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-10",
+      "source_marker": "R1",
+      "source_line": 142,
+      "source_excerpt": "| Clear epithelial cell boundaries in medulla | Collecting duct |",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-11",
+      "source_marker": "R1",
+      "source_line": 144,
+      "source_excerpt": "Trace a vessel to its parent artery before calling it afferent. Distinguish the urinary pole leading to proximal tubule from the vascular pole. Review [[Renal/Study Material/Concep",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-12",
+      "source_marker": "R1",
+      "source_line": 148,
+      "source_excerpt": "Glucose yields 1 osmole per mole, NaCl 2, and MgCl₂ 3 in the supplied examples. Osmolality is per kg solvent, whereas osmolarity is per L solution. Tonicity depends on effective so",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-13",
+      "source_marker": "R1",
+      "source_line": 150,
+      "source_excerpt": "Charge concentration follows mEq/L = mmol/L × absolute valence. Thus 2.5 mmol/L Ca²⁺ gives 5 mEq/L, not twice as many osmotic particles. Review [[Renal/Study Material/Concepts/Osmo",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-14",
+      "source_marker": "R1",
+      "source_line": 153,
+      "source_excerpt": "> Total osmoles alone do not establish tonicity. Likewise, counting two capillary beds does not establish two filtering beds.",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-15",
+      "source_marker": "R1",
+      "source_line": 155,
+      "source_excerpt": "Sources and all course-specific qualifiers are in [[Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes|R1 detailed notes]], S1 pp. 1–4, S2 pp. ",
+      "destination_heading": "1. Kidney map, histology, and solution language",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-01",
+      "source_marker": "R2",
+      "source_line": 162,
+      "source_excerpt": "> For a 70 kg reference adult, TBW ≈ 42 L, ICF ≈ 28 L, and ECF ≈ 14 L. Distinguish total water from arterial filling. A proportional sodium-and-water loss shrinks ECF without cell-",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-02",
+      "source_marker": "R2",
+      "source_line": 164,
+      "source_excerpt": "| Pattern | ECF Na⁺/osmolality | Water shift | EABV consequence |",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-03",
+      "source_marker": "R2",
+      "source_line": 166,
+      "source_excerpt": "| Hyperosmotic contraction after hypotonic fluid loss | Rises | ICF → ECF | Partly buffered |",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-04",
+      "source_marker": "R2",
+      "source_line": 167,
+      "source_excerpt": "| Isosmotic contraction after isotonic fluid loss | Stable | None | Falls substantially |",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-05",
+      "source_marker": "R2",
+      "source_line": 168,
+      "source_excerpt": "| Hypoosmotic contraction after relatively Na⁺-predominant loss | Falls | ECF → ICF | Can fall substantially |",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-06",
+      "source_marker": "R2",
+      "source_line": 170,
+      "source_excerpt": "The average 70 kg adult takes in and loses about 2.5 L/day. In the elevator example, no food or drink plus urine reduced to the 500 mL/day obligatory volume gives 300 mL/day metabo",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-07",
+      "source_marker": "R2",
+      "source_line": 172,
+      "source_excerpt": "ECF has Na⁺ ≈ 140, Cl⁻ ≈ 100, and K⁺ ≈ 4 mEq/L; ICF has Na⁺ ≈ 15, Cl⁻ ≈ 10, and K⁺ ≈ 140 mEq/L. Both main spaces equilibrate near 290 mOsm/kg water. Hypertonic infusion shrinks cel",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-08",
+      "source_marker": "R2",
+      "source_line": 174,
+      "source_excerpt": "Mr. Krank’s isotonic diarrhea causes severe volume depletion (12% weight loss, Na⁺ 140, standing BP 87/59); Rick’s hypotonic sweat loss causes moderate hyperosmotic dehydration (6.",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-09",
+      "source_marker": "R2",
+      "source_line": 177,
+      "source_excerpt": "> Hypotonic *fluid lost* can cause a *hyperosmotic* remaining body fluid. Do not generalize Mr. Krank’s isotonic diarrhea to every diarrhea mechanism or treat the case’s fluid exam",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-10",
+      "source_marker": "R2",
+      "source_line": 179,
+      "source_excerpt": "Review [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]], [[Renal/Study Material/Integration/From Osmoles to Volume Contra",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-01",
+      "source_marker": "R3",
+      "source_line": 186,
+      "source_excerpt": "> Pressure and Kf govern single-nephron *fluid* filtration; water flow, solute concentration, and σ govern solute drag. Excretion rate is mass/time, whereas clearance and GFR are v",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-02",
+      "source_marker": "R3",
+      "source_line": 188,
+      "source_excerpt": "| Question | Equation or discriminator |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-03",
+      "source_marker": "R3",
+      "source_line": 190,
+      "source_excerpt": "| Net outward filtration | Pgc − PT − πgc; RLS example 60 − 18 − 32 = 10 mmHg. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-04",
+      "source_marker": "R3",
+      "source_line": 191,
+      "source_excerpt": "| Single-nephron filtration | SNGFR = Kf × net force. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-05",
+      "source_marker": "R3",
+      "source_line": 192,
+      "source_excerpt": "| Solute drag | Js = SNGFR × C × (1 − σ); σ≈0 passes, σ≈1 is restricted. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-06",
+      "source_marker": "R3",
+      "source_line": 193,
+      "source_excerpt": "| Urinary mass output | Excretion rate = UxV. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-07",
+      "source_marker": "R3",
+      "source_line": 194,
+      "source_excerpt": "| Hypothetical plasma cleared | Cx = UxV/Px. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-08",
+      "source_marker": "R3",
+      "source_line": 195,
+      "source_excerpt": "| Filtered load of a small freely filtered solute | GFR × Px, using GFR estimated from inulin/creatinine clearance. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-09",
+      "source_marker": "R3",
+      "source_line": 197,
+      "source_excerpt": "The size- and charge-selective barrier is endothelium → basement membrane → podocyte slit. Larger and negatively charged molecules filter less; small negative solutes may still pas",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-10",
+      "source_marker": "R3",
+      "source_line": 199,
+      "source_excerpt": "Clinical teaching uses about 120–125 mL/min as a healthy young-adult GFR illustration. The source treats ≥90 mL/min as potentially normal without other kidney abnormalities; the su",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-11",
+      "source_marker": "R3",
+      "source_line": 202,
+      "source_excerpt": "> A clearance calculated for any solute is not automatically GFR. Protein leakage may rise while total GFR falls. The supplemental Notes’ 20 and 7 mmHg net pressures average to 13.",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-12",
+      "source_marker": "R3",
+      "source_line": 204,
+      "source_excerpt": "Use [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]], [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Ren",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-01",
+      "source_marker": "R6",
+      "source_line": 213,
+      "source_excerpt": "> About 65% of filtered Na⁺ and water is reclaimed in the proximal tubule, around 117 L/day of water from a 180 L/day filtrate. Basolateral Na⁺/K⁺-ATPase (3 Na⁺ out, 2 K⁺ in) drive",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-02",
+      "source_marker": "R6",
+      "source_line": 215,
+      "source_excerpt": "| Testable interpretation | Read it this way |",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-03",
+      "source_marker": "R6",
+      "source_line": 217,
+      "source_excerpt": "| TF/P inulin 1 → 3 | One-third of water remains; about two-thirds reabsorbed. |",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-04",
+      "source_marker": "R6",
+      "source_line": 218,
+      "source_excerpt": "| TF/P X 1 → 2 while inulin 1 → 3 | X is net reabsorbed despite ending above 1. |",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-05",
+      "source_marker": "R6",
+      "source_line": 219,
+      "source_excerpt": "| TF/P X 1 → 5 while inulin 1 → 3 | X is net secreted. |",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-06",
+      "source_marker": "R6",
+      "source_line": 220,
+      "source_excerpt": "| Peritubular reabsorptive pressure | (Pint + πcap) − (Pcap + πint) = (6 + 32) − (13 + 15) = +10 mmHg. |",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-07",
+      "source_marker": "R6",
+      "source_line": 221,
+      "source_excerpt": "| Higher peritubular Pcap | Less fluid/Na⁺ reabsorption and more Na⁺ excretion in the pressure-natriuresis model. |",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-08",
+      "source_marker": "R6",
+      "source_line": 223,
+      "source_excerpt": "Water follows Na⁺ via constitutive AQP1 and a roughly 25% paracellular contribution; proximal fluid stays approximately isoosmotic. About 80% of proximal Cl⁻ uptake is paracellular",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-09",
+      "source_marker": "R6",
+      "source_line": 226,
+      "source_excerpt": "> TF/P above 1 does not alone prove secretion; compare its change to inulin. Glucose threshold is a plasma concentration, while Tm is a rate. Impaired PT secretion can lower drug c",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-10",
+      "source_marker": "R6",
+      "source_line": 228,
+      "source_excerpt": "The complete case, source-specific pathway details, and numerical qualifications are in [[Renal/Lecture/R6 - Proximal Tubule (Physiology)/R6 - Detailed Notes|R6 detailed notes]]. S",
+      "destination_heading": "4. Proximal tubule and transporter limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-01",
+      "source_marker": "R4",
+      "source_line": 235,
+      "source_excerpt": "> Low-dose PAH clearance estimates RPF because proximal secretion removes PAH that was not filtered. FF = GFR/RPF. Afferent resistance changes inflow and Pgc together; efferent res",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-02",
+      "source_marker": "R4",
+      "source_line": 237,
+      "source_excerpt": "| Measurement | Course equation or condition |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-03",
+      "source_marker": "R4",
+      "source_line": 239,
+      "source_excerpt": "| Renal Fick balance | RPF ≈ UxV/([RPx] − [RVx]) when renal venous x is measured. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-04",
+      "source_marker": "R4",
+      "source_line": 240,
+      "source_excerpt": "| PAH approximation | RPF ≈ CPAH = UPAHV/PPAH only while renal-venous PAH is nearly zero and secretion is not saturated. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-05",
+      "source_marker": "R4",
+      "source_line": 241,
+      "source_excerpt": "| Renal blood flow | RBF = RPF/(1 − hematocrit). |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-06",
+      "source_marker": "R4",
+      "source_line": 242,
+      "source_excerpt": "| Filtration fraction | FF = GFR/RPF; normal illustration 120/600 = 0.20. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-07",
+      "source_marker": "R4",
+      "source_line": 244,
+      "source_excerpt": "| Isolated arteriole change | RPF | Pgc | Initial GFR | FF |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-08",
+      "source_marker": "R4",
+      "source_line": 246,
+      "source_excerpt": "| Afferent constriction | ↓ | ↓ | ↓ | Same or slight ↑. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-09",
+      "source_marker": "R4",
+      "source_line": 247,
+      "source_excerpt": "| Afferent dilation | ↑ | ↑ | ↑ | Same or slight ↓. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-10",
+      "source_marker": "R4",
+      "source_line": 248,
+      "source_excerpt": "| Efferent constriction | ↓ | ↑ | ↑ | ↑, unless severe oncotic limitation modifies GFR. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-11",
+      "source_marker": "R4",
+      "source_line": 249,
+      "source_excerpt": "| Efferent dilation | ↑ | ↓ | ↓ | ↓. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-12",
+      "source_marker": "R4",
+      "source_line": 251,
+      "source_excerpt": "The afferent changes can leave FF unchanged if GFR and RPF change proportionally. The professor says RPF typically changes more, giving small FF shifts. In RLS p. 23's *isolated* o",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-13",
+      "source_marker": "R4",
+      "source_line": 254,
+      "source_excerpt": "> PAH secretion saturates at the course's 80 mg/min maximum, so clearance cannot stand in for total RPF if appreciable PAH remains in renal-vein plasma. Lecture Notes p. 6 incorrec",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-14",
+      "source_marker": "R4",
+      "source_line": 256,
+      "source_excerpt": "Use [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]], [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration ",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-01",
+      "source_marker": "R5",
+      "source_line": 263,
+      "source_excerpt": "> Between roughly 80 and 180 mmHg MAP, RPF and GFR form an approximate plateau. Afferent myogenic tone buffers pressure; macula-densa TGF senses NaCl delivery and coordinates both ",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-02",
+      "source_marker": "R5",
+      "source_line": 265,
+      "source_excerpt": "| Trigger | Afferent response | Efferent response | Intended GFR effect |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-03",
+      "source_marker": "R5",
+      "source_line": 267,
+      "source_excerpt": "| Low pressure/low MD NaCl | nNOS→NO and COX-2→PGE₂/PGI₂ dilate; myogenic relaxation reinforces. | JG renin→AngII mildly constricts. | Restore Pgc/GFR. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-04",
+      "source_marker": "R5",
+      "source_line": 268,
+      "source_excerpt": "| High pressure/high MD NaCl | ATP→adenosine→A1 constricts; myogenic contraction reinforces. | Less renin/AngII permits dilation. | Reduce Pgc/GFR. |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-05",
+      "source_marker": "R5",
+      "source_line": 270,
+      "source_excerpt": "The JGA comprises macula-densa tubular cells, renin-releasing JG arteriolar cells, and extraglomerular mesangial cells. Macula densa does not secrete renin. TGF stabilizes NaCl del",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-06",
+      "source_marker": "R5",
+      "source_line": 272,
+      "source_excerpt": "**Vasoactive contrast.** Mild efferent-predominant AngII can preserve GFR during low volume while increasing Na⁺ reabsorption; severe SNS/catecholamine/endothelin activation can co",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-07",
+      "source_marker": "R5",
+      "source_line": 275,
+      "source_excerpt": "> The 180→225 L/day, 46.5-L/day urine example is deliberately counterfactual. The plotted plateau is not perfectly flat. Mr. Krank's severe diarrhea lowers perfusion before compens",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-08",
+      "source_marker": "R5",
+      "source_line": 277,
+      "source_excerpt": "Full source figures, quiz options, and case qualifiers are in [[Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes|R5 detailed notes]].",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-01",
+      "source_marker": "R7",
+      "source_line": 284,
+      "source_excerpt": "> A hyperosmotic medulla and segment-specific permeability make concentrated or dilute urine possible. TAL Na⁺/K⁺/2Cl⁻ transport, distal NCC/ENaC, principal-cell K⁺ secretion, and ",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-02",
+      "source_marker": "R7",
+      "source_line": 286,
+      "source_excerpt": "| Site | What to retrieve |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-03",
+      "source_marker": "R7",
+      "source_line": 288,
+      "source_excerpt": "| Thin descending limb | Constitutive AQP1 allows water to exit into the increasingly osmotic medulla; filtrate concentrates. |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-04",
+      "source_marker": "R7",
+      "source_line": 289,
+      "source_excerpt": "| TAL/straight distal tubule | Water-impermeable NKCC-type Na⁺/K⁺/2Cl⁻ uptake dilutes filtrate and adds salt to interstitium. K⁺ recycling makes the lumen positive and supports par",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-05",
+      "source_marker": "R7",
+      "source_line": 290,
+      "source_excerpt": "| Early/late distal tubule | Early type 1 cells have NCC; later type 2 cells have NCC plus ENaC. |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-06",
+      "source_marker": "R7",
+      "source_line": 291,
+      "source_excerpt": "| Collecting duct | Principal cells have ENaC, BK/ROMK, and ADH-responsive AQP2; α-intercalated cells secrete H⁺ and reclaim K⁺/HCO₃⁻; β cells reverse acid–base polarity. |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-07",
+      "source_marker": "R7",
+      "source_line": 293,
+      "source_excerpt": "Urea supplies about half of the inner-medullary gradient; ADH increases inner-medullary urea transport as well as collecting-duct water permeability. U-shaped, slow-flow vasa recta",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-08",
+      "source_marker": "R7",
+      "source_line": 296,
+      "source_excerpt": "> Loop/Bartter and thiazide/Gitelman begin with upstream salt-transport loss; Liddle begins with ENaC gain. The first two raise downstream NaCl/H₂O delivery and flow; all can incre",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-09",
+      "source_marker": "R7",
+      "source_line": 298,
+      "source_excerpt": "The RLS teaches urine near 40–1200 mOsm/L; the latter requires both ADH and a strong gradient. Mr. Krank's full hormone response is deferred to R8. For detailed source cautions and",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-01",
+      "source_marker": "R9",
+      "source_line": 305,
+      "source_excerpt": "> Know pH 7.4 (7.35–7.45), pCO₂ 40 mm Hg (36–44), and HCO₃⁻ 24 mEq/L (22–26). In \\(pH=6.1+\\log([HCO_3^-]/(0.03pCO_2))\\), lower HCO₃⁻ or higher pCO₂ lowers pH. Buffers act immediate",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-02",
+      "source_marker": "R9",
+      "source_line": 307,
+      "source_excerpt": "| Acid/base task | Distinction to retrieve |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-03",
+      "source_marker": "R9",
+      "source_line": 309,
+      "source_excerpt": "| Recycle filtered HCO₃⁻ | Proximal H⁺ secretion reacts with luminal filtered HCO₃⁻. Apical CA 4/14 and intracellular CA 2 support CO₂/H₂O transfer and basolateral HCO₃⁻ return. Ab",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-04",
+      "source_marker": "R9",
+      "source_line": 310,
+      "source_excerpt": "| Add new HCO₃⁻ | H⁺ excreted after binding NH₃ or titratable phosphate leaves newly formed HCO₃⁻ for blood. Proximal glutamine yields 2 NH₄⁺ and α-ketoglutarate, then 2 new HCO₃⁻ ",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-05",
+      "source_marker": "R9",
+      "source_line": 311,
+      "source_excerpt": "| Read the anion gap | \\(AG=Na^+-(Cl^-+HCO_3^-)\\), normally 12 mEq/L in the example (taught range 8–16). Fixed-acid accumulation widens the gap; HCO₃⁻ loss plus Cl⁻ retention can c",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-06",
+      "source_marker": "R9",
+      "source_line": 313,
+      "source_excerpt": "Mary’s type 1 diabetes, fruity breath, glucose 400 mg/dL, and pH 7.25 point to keto-acid metabolic acidosis in this teaching case. Expect buffering to lower HCO₃⁻ and ventilation t",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-07",
+      "source_marker": "R9",
+      "source_line": 316,
+      "source_excerpt": "> “New” and recycled bicarbonate differ by the fate of secreted H⁺. A normal gap does not exclude metabolic acidosis. Acidosis does not guarantee high serum K⁺: diarrhea can lose K",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-08",
+      "source_marker": "R9",
+      "source_line": 318,
+      "source_excerpt": "Study [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], and ",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-01",
+      "source_marker": "R10",
+      "source_line": 325,
+      "source_excerpt": "> Use this review to connect renal mechanisms rather than re-memorize R1–R9 as isolated lists. Predict the direction of compartment water shifts, glomerular pressure, GFR/RPF, dist",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-02",
+      "source_marker": "R10",
+      "source_line": 327,
+      "source_excerpt": "| If the question changes… | Follow this chain |",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-03",
+      "source_marker": "R10",
+      "source_line": 329,
+      "source_excerpt": "| Fluid lost | Hypotonic loss → hyperosmotic ECF draws cell water out and buffers EABV; isotonic loss → no ICF rescue and larger BP drop. Excess free-water replacement can instead ",
+      "destination_heading": "2. Compartments, losses, and effective arterial filling",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-04",
+      "source_marker": "R10",
+      "source_line": 330,
+      "source_excerpt": "| Perfusion/GFR | Glomerular hydrostatic pressure drives filtration; retained protein raises oncotic opposition along the capillary. Low macula-densa NaCl → NO/prostaglandin affere",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-05",
+      "source_marker": "R10",
+      "source_line": 331,
+      "source_excerpt": "| Distal Na⁺ delivery | TAL NKCC or DCT NCC loss → more downstream NaCl/water and flow → ENaC/ROMK/BK-mediated K⁺ secretion and α-intercalated H⁺ secretion → possible hypokalemic m",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-06",
+      "source_marker": "R10",
+      "source_line": 332,
+      "source_excerpt": "| Urine concentration | ADH opens AQP2 permeability, but the medullary gradient must still pull water. Uosm/Posm >1 → negative free-water clearance; <1 → positive. The lecturer doe",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-07",
+      "source_marker": "R10",
+      "source_line": 333,
+      "source_excerpt": "| Bladder phase | Storage activates hypogastric β₃/α₁ and pudendal N₁ pathways; voiding shifts toward pelvic M₃-mediated detrusor contraction plus sphincter relaxation. Stress is p",
+      "destination_heading": "8. Bladder storage, voiding, and lesion localization",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-08",
+      "source_marker": "R10",
+      "source_line": 335,
+      "source_excerpt": "The lecturer specifically prioritizes TGF mediators, glucose threshold **180–200 mg/dL** versus Tm **375 mg/min**, NKCC/furosemide, aldosterone/ADH pathways, normal pH **7.35–7.45*",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-09",
+      "source_marker": "R10",
+      "source_line": 337,
+      "source_excerpt": "Related retrieval: [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid/EABV]] · [[Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|TGF]] ·",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-01",
+      "source_marker": "R16",
+      "source_line": 75,
+      "source_excerpt": "> Know the site and immediate transported solute before predicting urine and plasma effects. Acetazolamide blocks proximal carbonic anhydrase; mannitol holds water in the filtered ",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-02",
+      "source_marker": "R16",
+      "source_line": 77,
+      "source_excerpt": "| Target | Follow the mechanism | Distinguishing result |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-03",
+      "source_marker": "R16",
+      "source_line": 79,
+      "source_excerpt": "| Proximal CA | Less H⁺ recycling through NHE3 means less HCO₃⁻ reclamation. | Alkaline urine, bicarbonaturia, hyperchloremic metabolic acidosis, K⁺ wasting; only ~5% filtered-Na⁺ ",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-04",
+      "source_marker": "R16",
+      "source_line": 80,
+      "source_excerpt": "| Luminal osmotic solute | IV mannitol is filtered but not reabsorbed and retains tubular water. | Osmotic diuresis, strongest where water permeability is high; volume depletion is",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-05",
+      "source_marker": "R16",
+      "source_line": 81,
+      "source_excerpt": "| TAL NKCC2 | Less K⁺ recycling removes lumen-positive voltage and paracellular Ca²⁺/Mg²⁺ uptake. | Strong NaCl, Ca²⁺, Mg²⁺ loss; extra distal Na⁺ drives K⁺ secretion. Cortical and",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-06",
+      "source_marker": "R16",
+      "source_line": 84,
+      "source_excerpt": "> The arrows in class tables describe urine excretion, not plasma levels. Do not attribute loop K⁺ loss simply to potassium slipping past NKCC2; distal ENaC-linked secretion is cen",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-07",
+      "source_marker": "R16",
+      "source_line": 86,
+      "source_excerpt": "Review [[Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md|R16 detailed notes]], [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diureti",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-01",
+      "source_marker": "R17",
+      "source_line": 93,
+      "source_excerpt": "> Loop agents provide rapid venous unloading in pulmonary edema and later diuresis, but can cause low K⁺/Mg²⁺, alkalosis, ototoxicity, gout, and volume depletion. Thiazides block d",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-02",
+      "source_marker": "R17",
+      "source_line": 95,
+      "source_excerpt": "| Contrast | Retrieve |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-03",
+      "source_marker": "R17",
+      "source_line": 97,
+      "source_excerpt": "| Loop versus thiazide Ca²⁺ | TAL NKCC2 block reduces lumen-positive *paracellular* Ca²⁺ reabsorption; DCT NCC block favors basolateral Na⁺/Ca²⁺ exchange and Ca²⁺ reabsorption. |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-04",
+      "source_marker": "R17",
+      "source_line": 98,
+      "source_excerpt": "| Dilution versus concentration | Loop blockade impairs both; thiazides reduce free-water formation but leave medullary concentrating ability intact. |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-05",
+      "source_marker": "R17",
+      "source_line": 99,
+      "source_excerpt": "| ENaC versus MR | Amiloride/triamterene directly block the apical Na⁺ channel. Spironolactone/eplerenone/finerenone oppose intracellular aldosterone signaling and ENaC expression/",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-06",
+      "source_marker": "R17",
+      "source_line": 100,
+      "source_excerpt": "| Liddle versus lithium DI | Activated ENaC with low renin/aldosterone favors amiloride over spironolactone in the taught Liddle scenario. Lithium enters via ENaC and disrupts ADH–",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-07",
+      "source_marker": "R17",
+      "source_line": 103,
+      "source_excerpt": "> Loop-plus-thiazide may rescue diuretic resistance but increases K⁺ loss, not K⁺ retention. The lecturer's AI-derived suggestion about amiloride/HCTZ in lithium DI is not a regime",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-08",
+      "source_marker": "R17",
+      "source_line": 105,
+      "source_excerpt": "Review [[Renal/Lecture/R17 - Diuretics II (Pharmacology)/R17 - Detailed Notes.md|R17 detailed notes]], [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuret",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-01",
+      "source_marker": "R14",
+      "source_line": 112,
+      "source_excerpt": "> This first pathology lecture teaches biopsy evaluation and renal presentation terms, not the later disease-by-disease glomerular, tubular, interstitial, or vascular pathologies. ",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-02",
+      "source_marker": "R14",
+      "source_line": 114,
+      "source_excerpt": "| Contrast | Retrieve |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-03",
+      "source_marker": "R14",
+      "source_line": 116,
+      "source_excerpt": "| LM / IF / EM | LM examines the four compartments and structural injury; IF detects immune, complement, and paraprotein targets; EM detects dense deposits and podocyte/endothelial",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-04",
+      "source_marker": "R14",
+      "source_line": 117,
+      "source_excerpt": "| Normal PAS / Jones silver | PAS makes tubule, glomerular, and vessel boundaries conspicuous; tubules are back-to-back, glomerular loops patent, mesangium not expanded, and no Bow",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-05",
+      "source_marker": "R14",
+      "source_line": 118,
+      "source_excerpt": "| Nephritic / RPGN | Hematuria, lower GFR, mild-to-moderate proteinuria, hypertension. Active endocapillary hypercellularity, tuft fibrinoid necrosis, or crescents can cause glomer",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-06",
+      "source_marker": "R14",
+      "source_line": 119,
+      "source_excerpt": "| Nephrotic | Proteinuria >3.5 g/day plus hypoalbuminemia, edema, and hyperlipidemia/lipiduria. Nephrotic-range proteinuria alone is not necessarily the complete syndrome. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-07",
+      "source_marker": "R14",
+      "source_line": 120,
+      "source_excerpt": "| AKI / CKD | AKI develops over hours to days in any renal compartment. This slide defines CKD as GFR <60 mL/min/1.73 m² for at least three months and ESRD as <5% of age-expected n",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-08",
+      "source_marker": "R14",
+      "source_line": 122,
+      "source_excerpt": "Azotemia is raised BUN/creatinine, often from reduced GFR but potentially affected by extrarenal factors; uremia adds symptoms and biochemical abnormalities. Asymptomatic hematuria",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-09",
+      "source_marker": "R14",
+      "source_line": 125,
+      "source_excerpt": "> RBC casts support a glomerular source, but the lecturer cautions that dysmorphic urine RBCs alone are not highly sensitive or specific. An isolated creatinine value does not dist",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R14-10",
+      "source_marker": "R14",
+      "source_line": 127,
+      "source_excerpt": "Review [[Renal/Study Material/Concepts/Renal Biopsy Modalities|biopsy modalities]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|nephritic versus nephro",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-01",
+      "source_marker": "R15",
+      "source_line": 437,
+      "source_excerpt": "> Interpret dipstick and sediment together. Urine specific gravity changes the apparent protein concentration; albumin-sensitive dipsticks miss some tubular proteins. First-morning",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-02",
+      "source_marker": "R15",
+      "source_line": 439,
+      "source_excerpt": "| Urinary clue | Most useful lecture interpretation |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-03",
+      "source_marker": "R15",
+      "source_line": 441,
+      "source_excerpt": "| UPC <0.2 first morning, ≥0.2 but <1 upright | Orthostatic proteinuria in an adolescent/young adult; the lecturer calls this physiologic persistent proteinuria. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-04",
+      "source_marker": "R15",
+      "source_line": 442,
+      "source_excerpt": "| UPC ≥2 with edema | Nephrotic-range glomerular proteinuria; check the albumin/cholesterol context rather than infer their measured values. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-05",
+      "source_marker": "R15",
+      "source_line": 443,
+      "source_excerpt": "| Dysmorphic RBCs plus RBC casts | Glomerular/nephritic process, with PIGN highlighted in the low-C3, normal-C4 case. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-06",
+      "source_marker": "R15",
+      "source_line": 444,
+      "source_excerpt": "| Muddy-brown granular cast | Tubular injury/ATN in the trauma case. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-07",
+      "source_marker": "R15",
+      "source_line": 445,
+      "source_excerpt": "| WBC cast | Tubulointerstitial inflammation; pyelonephritis/AIN are examples, not the only possibilities. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-08",
+      "source_marker": "R15",
+      "source_line": 446,
+      "source_excerpt": "| Fatty cast/Maltese cross | Lipiduria in nephrotic syndrome. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-09",
+      "source_marker": "R15",
+      "source_line": 447,
+      "source_excerpt": "| Envelope, coffin-lid, hexagon crystals | Calcium oxalate, struvite, cystine, respectively; pH and context matter. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-10",
+      "source_marker": "R15",
+      "source_line": 450,
+      "source_excerpt": "> Red/brown color does not localize bleeding. A nitrite-negative dipstick does not exclude UTI; the lecturer requires culture rather than dipstick diagnosis. A crystal does not pro",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-11",
+      "source_marker": "R15",
+      "source_line": 452,
+      "source_excerpt": "For mechanisms and cross-lecture localization, use [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] and [[Renal/Study Material/Inte",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-01",
+      "source_marker": "R18",
+      "source_line": 458,
+      "source_excerpt": "| Question | Core discriminator |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-02",
+      "source_marker": "R18",
+      "source_line": 460,
+      "source_excerpt": "| Postinfectious GN? | Prior infection, low C3/normal C4, neutrophilic endocapillary GN, granular IgG/C3, EM humps |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-03",
+      "source_marker": "R18",
+      "source_line": 461,
+      "source_excerpt": "| IgA nephropathy? | Hematuria around respiratory/GI illness; mesangial IgA-dominant deposits |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-04",
+      "source_marker": "R18",
+      "source_line": 462,
+      "source_excerpt": "| C3GN vs dense deposit disease? | C3-dominant IF; subepithelial/mesangial deposits vs intramembranous dense ribbons on EM |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-05",
+      "source_marker": "R18",
+      "source_line": 463,
+      "source_excerpt": "| Anti-GBM vs ANCA GN? | Both may have necrotizing crescents; linear IgG/C3 vs pauci-immune IF |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-06",
+      "source_marker": "R18",
+      "source_line": 464,
+      "source_excerpt": "| Alport vs thin GBM? | Basket-weave splitting with hearing/eye findings vs uniform thinning without those findings |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-07",
+      "source_marker": "R18",
+      "source_line": 465,
+      "source_excerpt": "| Lupus? | Class-dependent lesions; classic, not universal, full-house IF |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-08",
+      "source_marker": "R18",
+      "source_line": 467,
+      "source_excerpt": "Do not confuse RPGN (rapid clinical course) or MPGN (morphologic pattern) with unique diseases. Focal/diffuse refers to how many glomeruli; segmental/global to how much of each tuf",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-01",
+      "source_marker": "R19",
+      "source_line": 474,
+      "source_excerpt": "> A full nephrotic syndrome is proteinuria ≥3.5 g/day plus low serum albumin, edema, hyperlipidemia, and lipiduria. Nephrotic-range proteinuria alone is not the entire syndrome. Th",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-02",
+      "source_marker": "R19",
+      "source_line": 476,
+      "source_excerpt": "| Pattern | LM | IF | EM / discriminator |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-03",
+      "source_marker": "R19",
+      "source_line": 478,
+      "source_excerpt": "| Minimal change disease | Nearly normal glomeruli | Usually no immune deposits | Diffuse podocyte effacement; responds to steroids in typical pediatric presentation |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-04",
+      "source_marker": "R19",
+      "source_line": 479,
+      "source_excerpt": "| Primary FSGS | Focal, segmental sclerosis | Nonspecific trapping | Diffuse podocyte effacement; a lesion pattern, not a single cause |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-05",
+      "source_marker": "R19",
+      "source_line": 480,
+      "source_excerpt": "| Membranous nephropathy | Thick capillary walls; spikes | Granular capillary-wall IgG/C3 | Subepithelial deposits; primary PLA2R-related versus secondary setting |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-06",
+      "source_marker": "R19",
+      "source_line": 481,
+      "source_excerpt": "| Diabetic nephropathy | Diffuse or nodular sclerosis | Linear IgG can occur by protein trapping | GBM thickening; Kimmelstiel–Wilson nodules are a named clue |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-07",
+      "source_marker": "R19",
+      "source_line": 482,
+      "source_excerpt": "| Amyloid | Amorphous deposits | Depends on precursor | Congo-red positivity and fibrils; distinguish AL, AA, ATTR protein |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-08",
+      "source_marker": "R19",
+      "source_line": 484,
+      "source_excerpt": "Do not mistake the linear staining of diabetes for anti-GBM disease without the clinical/deposit context, or call all FSGS primary. Amyloid typing matters. R19's anti-nephrin conti",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-01",
+      "source_marker": "R20",
+      "source_line": 491,
+      "source_excerpt": "> Acute tubular injury (ATI) is an epithelial injury spectrum; acute tubular necrosis is its severe end. Acute interstitial nephritis (AIN) is interstitial inflammation, commonly d",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-02",
+      "source_marker": "R20",
+      "source_line": 493,
+      "source_excerpt": "| Lesion | Key context | Morphologic/urine clue |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-03",
+      "source_marker": "R20",
+      "source_line": 495,
+      "source_excerpt": "| ATI / ATN | Ischemia or nephrotoxin; may be secondary to other renal disease | Flattened or sloughed tubular epithelium, granular casts, oliguria |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-04",
+      "source_marker": "R20",
+      "source_line": 496,
+      "source_excerpt": "| AIN | Drug hypersensitivity or infection | Interstitial edema/inflammatory cells, sometimes eosinophils; rash/fever are not mandatory |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-05",
+      "source_marker": "R20",
+      "source_line": 497,
+      "source_excerpt": "| Acute pyelonephritis | Ascending infection, reflux/obstruction, or hematogenous route | Neutrophilic tubules, microabscess, WBC casts |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-06",
+      "source_marker": "R20",
+      "source_line": 498,
+      "source_excerpt": "| Chronic pyelonephritis | Repeated infection with reflux/obstruction | Asymmetric corticomedullary scars, blunted calyces, tubular thyroidization |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-07",
+      "source_marker": "R20",
+      "source_line": 499,
+      "source_excerpt": "| Cast nephropathy | Filtered monoclonal light chains | Fractured casts with tubular reaction |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-08",
+      "source_marker": "R20",
+      "source_line": 501,
+      "source_excerpt": "The ATI phase mnemonic is initiation, maintenance with low output/hyperkalemia/acidosis, then often polyuric recovery and possible hypokalemia. The transcript cautions against memo",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-01",
+      "source_marker": "R21",
+      "source_line": 508,
+      "source_excerpt": "> Start with vessel caliber and acuity. Acute endothelial injury can yield swelling, fibrin thrombi, or fibrinoid necrosis. Chronic/recurrent injury yields organized thrombi, doubl",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-02",
+      "source_marker": "R21",
+      "source_line": 510,
+      "source_excerpt": "| Setting | Main discriminator |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-03",
+      "source_marker": "R21",
+      "source_line": 512,
+      "source_excerpt": "| TTP | ADAMTS13 deficiency context within TMA |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-04",
+      "source_marker": "R21",
+      "source_line": 513,
+      "source_excerpt": "| Typical HUS | Shiga-toxin association; Atlas names toxin-producing E. coli |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-05",
+      "source_marker": "R21",
+      "source_line": 514,
+      "source_excerpt": "| Atypical HUS | Alternative-complement dysregulation |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-06",
+      "source_marker": "R21",
+      "source_line": 515,
+      "source_excerpt": "| Fibromuscular dysplasia | Nonatherosclerotic stenosis with beadlike arterial imaging |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-07",
+      "source_marker": "R21",
+      "source_line": 516,
+      "source_excerpt": "| Atherosclerotic stenosis | Proximal renal artery plaque and renovascular hypertension |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-08",
+      "source_marker": "R21",
+      "source_line": 517,
+      "source_excerpt": "| Renal vein thrombosis | Venous obstruction; nephrotic hypercoagulability from R19 is a key setting |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-09",
+      "source_marker": "R21",
+      "source_line": 518,
+      "source_excerpt": "| Cortical necrosis / infarction | Diffuse cortical ischemia versus wedge-shaped arterial-territory injury |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-10",
+      "source_marker": "R21",
+      "source_line": 520,
+      "source_excerpt": "Keep renal artery stenosis separate from renal vein thrombosis and embolic occlusion. Sickle-related medullary ischemia may cause papillary necrosis. For vasculitis, distinguish PA",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-01",
+      "source_marker": "R22",
+      "source_line": 527,
+      "source_excerpt": "> Separate cyst-generating inherited disease from malformed renal/urinary anatomy. ADPKD causes progressive bilateral cysts and extrarenal complications; ARPKD commonly presents ea",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-02",
+      "source_marker": "R22",
+      "source_line": 529,
+      "source_excerpt": "| Pattern | Retrieval clue |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-03",
+      "source_marker": "R22",
+      "source_line": 531,
+      "source_excerpt": "| ADPKD | PKD1/PKD2, polycystins, cAMP/CFTR-driven cyst fluid; enlarged kidneys, liver cysts, aneurysm concern |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-04",
+      "source_marker": "R22",
+      "source_line": 532,
+      "source_excerpt": "| ARPKD | PKHD1/fibrocystin; enlarged echogenic fetal/child kidneys and congenital hepatic fibrosis |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-05",
+      "source_marker": "R22",
+      "source_line": 533,
+      "source_excerpt": "| Acquired cystic disease | Long-standing CKD/dialysis and increased tumor concern, not inherited PKD |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-06",
+      "source_marker": "R22",
+      "source_line": 534,
+      "source_excerpt": "| ADTKD | Autosomal dominant tubulointerstitial disease with bland urine and relatively small/normal kidneys |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-07",
+      "source_marker": "R22",
+      "source_line": 535,
+      "source_excerpt": "| Dysplasia versus hypoplasia | Malformed tissue versus too few otherwise normal nephrons |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-08",
+      "source_marker": "R22",
+      "source_line": 536,
+      "source_excerpt": "| Horseshoe kidney | Lower-pole fusion, inferior mesenteric artery ascent trap |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-09",
+      "source_marker": "R22",
+      "source_line": 537,
+      "source_excerpt": "| Duplex drainage | Two collecting systems; ectopic ureter/ureterocele and reflux/obstruction patterns |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-10",
+      "source_marker": "R22",
+      "source_line": 539,
+      "source_excerpt": "Hydronephrosis names dilation, not its cause. VUR is backward flow from an incompetent ureterovesical junction; posterior urethral valves obstruct the male posterior urethra; UPJ o",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-01",
+      "source_marker": "R23",
+      "source_line": 547,
+      "source_excerpt": "> Serum sodium is a water-to-sodium ratio, not a measurement of EABV or total-body sodium. Tonicity = 2[Na⁺] + glucose/18; osmolality adds BUN/2.8 because urea counts as a particle",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-02",
+      "source_marker": "R23",
+      "source_line": 549,
+      "source_excerpt": "| Equal-volume loss | Main compartment effect | Expected clue |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-03",
+      "source_marker": "R23",
+      "source_line": 551,
+      "source_excerpt": "| 1 L free water | About ⅔ ICF, ⅓ ECF; ~83 mL plasma | Higher tonicity and cell shrinkage; relatively small EABV fall |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-04",
+      "source_marker": "R23",
+      "source_line": 552,
+      "source_excerpt": "| 1 L isotonic saline | ECF only; ~250 mL plasma | Larger EABV fall without initial serum-Na⁺ change |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-05",
+      "source_marker": "R23",
+      "source_line": 554,
+      "source_excerpt": "A low-EABV kidney raises filtration fraction as renal flow falls more than GFR; higher peritubular oncotic force favors proximal Na⁺/water reclamation, while RAAS and ADH conserve ",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-06",
+      "source_marker": "R23",
+      "source_line": 557,
+      "source_excerpt": "> Do not infer volume from serum [Na⁺]. D5W becomes free water after dextrose metabolism. Severe hypotonicity can coexist with high ADH when EABV is low. Ratliff's MDMA, beer-potom",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-07",
+      "source_marker": "R23",
+      "source_line": 559,
+      "source_excerpt": "Review [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md|R23 detailed notes]] and [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clini",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-01",
+      "source_marker": "R24",
+      "source_line": 566,
+      "source_excerpt": "> A sodium concentration does not measure total-body sodium or EABV. Separate hypertonic glucose/mannitol-related dilution and laboratory pseudohyponatremia from true hypotonic hyp",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-02",
+      "source_marker": "R24",
+      "source_line": 568,
+      "source_excerpt": "| Same low sodium, different state | Total-body sodium / EABV | ADH and urine clue |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-03",
+      "source_marker": "R24",
+      "source_line": 570,
+      "source_excerpt": "| Diarrhea plus water drinking | Sodium depleted, low EABV | Nonosmotic ADH; sodium-avid concentrated urine unless renal/diuretic confounding |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-04",
+      "source_marker": "R24",
+      "source_line": 571,
+      "source_excerpt": "| Tea-and-toast or beer-dominant low-solute intake | Little visible volume loss | Low daily osmoles limit water clearance even with suppressed ADH and dilute urine |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-05",
+      "source_marker": "R24",
+      "source_line": 572,
+      "source_excerpt": "| CHF with edema | Total-body sodium high, EABV low | RAAS and ADH; urine can resemble true depletion despite opposite body-fluid state |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-06",
+      "source_marker": "R24",
+      "source_line": 574,
+      "source_excerpt": "Low EABV raises filtration fraction and proximal reclamation even when absolute GFR falls; Ratliff illustrates 120/600 = 0.20 becoming 110/370 ≈0.30. One liter isotonic loss comes ",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-07",
+      "source_marker": "R24",
+      "source_line": 577,
+      "source_excerpt": "> Do not prescribe saline or diuretics from sodium and a CHF label alone. Hyperglycemic hyponatremia is truly hypertonic, unlike laboratory pseudohyponatremia with normal measured ",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-08",
+      "source_marker": "R24",
+      "source_line": 579,
+      "source_excerpt": "Review [[Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md|R24 detailed notes]].",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-01",
+      "source_marker": "R27",
+      "source_line": 587,
+      "source_excerpt": "> For each dysnatremia, first assess EABV/edema and neurologic severity, then serum osmolality and tonicity, followed by urine osmolality, urine Na⁺, intake, drugs, and renal capac",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-02",
+      "source_marker": "R27",
+      "source_line": 589,
+      "source_excerpt": "| Workshop case | Sodium/volume pattern | Mechanism to retrieve |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-03",
+      "source_marker": "R27",
+      "source_line": 591,
+      "source_excerpt": "| 1, diarrhea | Na⁺ 139; low EABV | Isotonic salt/water loss, urine Na⁺ 10, urine osm 800. |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-04",
+      "source_marker": "R27",
+      "source_line": 592,
+      "source_excerpt": "| 2, heart failure | Na⁺ 127; edema, low effective perfusion | Total-body salt and water both high; ADH-driven water retention. |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-05",
+      "source_marker": "R27",
+      "source_line": 593,
+      "source_excerpt": "| 3, diarrhea plus water | Na⁺ 130; low EABV | Lost salt, drank water, retained water via nonosmotic ADH. |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-06",
+      "source_marker": "R27",
+      "source_line": 594,
+      "source_excerpt": "| 4, glucose 1600 | Na⁺ 135; severe hypertonicity and low EABV | Glucose moves water out of cells and causes osmotic diuresis; expected Na⁺ depression is masked by water loss. |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-07",
+      "source_marker": "R27",
+      "source_line": 595,
+      "source_excerpt": "| 5, possible pulmonary SIADH | Na⁺ 122; near-euvolemic exam | Urine osm 750 and urine Na⁺ >50 despite hypotonic plasma. |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-08",
+      "source_marker": "R27",
+      "source_line": 596,
+      "source_excerpt": "| 6, equal 1-L losses | Isotonic diarrhea versus hypotonic sweat | The former depletes plasma more; the latter shrinks cells more. |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-09",
+      "source_marker": "R27",
+      "source_line": 599,
+      "source_excerpt": "> Case 5's concentrated urine argues against simple polydipsia, and normal saline alone may worsen its SIADH physiology. But case 3 needs ECF perfusion restored. Hyperglycemia-asso",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-10",
+      "source_marker": "R27",
+      "source_line": 601,
+      "source_excerpt": "Review [[Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md|R27 detailed notes]] and [[Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiol",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-01",
+      "source_marker": "R25",
+      "source_line": 608,
+      "source_excerpt": "> Start with ultrasound for renal/bladder anatomy, hydronephrosis and flow; use CT/MRI for detailed vascular and urographic anatomy, and a radionuclide study when separate renal fu",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-02",
+      "source_marker": "R25",
+      "source_line": 610,
+      "source_excerpt": "| Visual question | Best lecture-supported discriminator |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-03",
+      "source_marker": "R25",
+      "source_line": 612,
+      "source_excerpt": "| Central fluid in a dilated collecting system | Hydronephrosis; locate the level and decide whether disease is unilateral or bilateral |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-04",
+      "source_marker": "R25",
+      "source_line": 613,
+      "source_excerpt": "| Upper versus lower moiety in duplex system | Upper ectopic/ureterocele insertion obstructs; lower insertion refluxes |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-05",
+      "source_marker": "R25",
+      "source_line": 614,
+      "source_excerpt": "| Fused kidneys | Horseshoe is held at IMA and associated with Turner syndrome; crossed-fused ectopia lies on one side |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-06",
+      "source_marker": "R25",
+      "source_line": 615,
+      "source_excerpt": "| Multiple dark renal spaces | MCDK has peripheral separate cysts and poor function; UPJ obstruction has central connected dilation |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-07",
+      "source_marker": "R25",
+      "source_line": 618,
+      "source_excerpt": "> DMSA cortical scar despite a normal ultrasound, or an unperfused kidney after avulsed renal artery, cannot be reduced to a generic “abnormal imaging” label. Match modality to phy",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-08",
+      "source_marker": "R25",
+      "source_line": 620,
+      "source_excerpt": "[[Renal/Lecture/R25 - Renal Imaging - Part 1 (Radiology)/R25 - Detailed Notes.md|Canonical R25 note]]",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-09",
+      "source_marker": "R25",
+      "source_line": 622,
+      "source_excerpt": "Further retrieval: [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contou",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-01",
+      "source_marker": "R26",
+      "source_line": 629,
+      "source_excerpt": "> Ionized rather than total calcium drives excitability; alkalosis increases albumin binding and lowers ionized calcium. Proximal tubule reclaims most filtered calcium, whereas TAL",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-02",
+      "source_marker": "R26",
+      "source_line": 631,
+      "source_excerpt": "| Mechanism | Calcium in urine | Magnesium in urine |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-03",
+      "source_marker": "R26",
+      "source_line": 633,
+      "source_excerpt": "| Loop diuretic blocks NKCC2 | Increases | Increases |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-04",
+      "source_marker": "R26",
+      "source_line": 634,
+      "source_excerpt": "| Chronic thiazide/Gitelman physiology | Decreases | Increases |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-05",
+      "source_marker": "R26",
+      "source_line": 635,
+      "source_excerpt": "| Severe Mg depletion | Can lower blood Ca via poor PTH function | Mg depleted; also causes refractory K loss |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-06",
+      "source_marker": "R26",
+      "source_line": 638,
+      "source_excerpt": "> FHH has high serum but low urine calcium and can mimic primary hyperparathyroidism. Calcium oxalate stones in Crohn disease follow enteric oxalate absorption when fat binds gut c",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-07",
+      "source_marker": "R26",
+      "source_line": 640,
+      "source_excerpt": "[[Renal/Lecture/R26 - Serum Calcium & Magnesium Regulation (Pathophysiology)/R26 - Detailed Notes.md|Canonical R26 note]]",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-08",
+      "source_marker": "R26",
+      "source_line": 642,
+      "source_excerpt": "Further retrieval: [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and ",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-01",
+      "source_marker": "R28",
+      "source_line": 649,
+      "source_excerpt": "> Most solid renal cortical masses in this lecture are found incidentally. Confirm two kidneys and characterize location, depth, collecting-system/hilar proximity, necrosis, venous",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-02",
+      "source_marker": "R28",
+      "source_line": 651,
+      "source_excerpt": "| Tissue pattern | Gene/syndrome clue | Decision implication |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-03",
+      "source_marker": "R28",
+      "source_line": 653,
+      "source_excerpt": "| Clear cell RCC, glycogen-rich/clear | 3p25/VHL; retinal angioma, bilateral multifocal masses | Most common adult malignant type; look for renal-vein/IVC extension. |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-04",
+      "source_marker": "R28",
+      "source_line": 654,
+      "source_excerpt": "| Papillary type 1, basophilic | MET, chromosome 7/17 gain | Contrast with more aggressive type 2. |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-05",
+      "source_marker": "R28",
+      "source_line": 655,
+      "source_excerpt": "| Papillary type 2, eosinophilic | FH/HLRCC; skin and uterine leiomyomas | A small mass may still be aggressive. |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-06",
+      "source_marker": "R28",
+      "source_line": 656,
+      "source_excerpt": "| Chromophobe, eosinophilic | Birt–Hogg–Dubé association | Differentiate from benign oncocytoma. |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-07",
+      "source_marker": "R28",
+      "source_line": 657,
+      "source_excerpt": "| Oncocytoma, mitochondria-rich | Sestamibi uptake and possible central scar | Can be large yet benign; biopsy may avert nephrectomy. |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-08",
+      "source_marker": "R28",
+      "source_line": 659,
+      "source_excerpt": "For a localized mass, the slides teach T1a as <4 cm and T1b as >4 to ≤7 cm, and T2 >7 cm in the lecturer's size framework. A 5-cm case is T1b; surveillance, partial nephrectomy, or",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-09",
+      "source_marker": "R28",
+      "source_line": 661,
+      "source_excerpt": "Common trap: **size does not prove malignancy or surgical ease**. Another trap: renal cortical RCC is not renal-pelvis urothelial carcinoma. Review [[Renal/Lecture/R28 - Renal & Ur",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-01",
+      "source_marker": "R29",
+      "source_line": 669,
+      "source_excerpt": "> US is a useful initial kidney/bladder survey in hematuria, but a suspicious solid mass needs pre/postcontrast characterization. Macroscopic fat favors AML, no enhancement favors ",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-02",
+      "source_marker": "R29",
+      "source_line": 671,
+      "source_excerpt": "| Pattern | Next distinction |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-03",
+      "source_marker": "R29",
+      "source_line": 673,
+      "source_excerpt": "| Fat-rich mass | AML, but fat-poor forms exist (RLS pp. 3–4) |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-04",
+      "source_marker": "R29",
+      "source_line": 674,
+      "source_excerpt": "| Vascular solid mass | Multiphase renal CT; MRI for contrast issue or venous extent (RLS pp. 12–15) |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-05",
+      "source_marker": "R29",
+      "source_line": 675,
+      "source_excerpt": "| Simple cyst | Anechoic, thin wall, no enhancement; Bosniak complexity changes follow-up (RLS pp. 16–18) |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-06",
+      "source_marker": "R29",
+      "source_line": 676,
+      "source_excerpt": "| Painless hematuria with collecting-system concern | Excretory CT/MR urography and inspect entire urothelium (RLS p. 33) |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-07",
+      "source_marker": "R29",
+      "source_line": 677,
+      "source_excerpt": "| Branching pelvic stone | Struvite/*Proteus*, infection and XGP risk (RLS p. 42) |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-08",
+      "source_marker": "R29",
+      "source_line": 679,
+      "source_excerpt": "Common traps: oncocytoma can enhance and mimic RCC; a left varicocele arising suddenly in an older man may reflect renal-vein obstruction; upper-tract cancer can be missed by kidne",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-09",
+      "source_marker": "R29",
+      "source_line": 681,
+      "source_excerpt": "[[Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md|R29 detailed notes]]",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-01",
+      "source_marker": "R30",
+      "source_line": 690,
+      "source_excerpt": "> Reclaim filtered bicarbonate first; then replace consumed base by excreting fixed acid. Proximal glutaminase produces adjustable NH₄⁺ and new HCO₃⁻. HyperK reduces NH₄⁺ productio",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-02",
+      "source_marker": "R30",
+      "source_line": 692,
+      "source_excerpt": "| Non-gap acidosis pattern | Main clue |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-03",
+      "source_marker": "R30",
+      "source_line": 694,
+      "source_excerpt": "| Diarrhea | GI HCO₃⁻ loss, renal NH₄Cl excretion and often negative UAG |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-04",
+      "source_marker": "R30",
+      "source_line": 695,
+      "source_excerpt": "| Proximal/type-2 RTA | HCO₃⁻ wasting, variable urine pH after serum HCO₃⁻ falls |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-05",
+      "source_marker": "R30",
+      "source_line": 696,
+      "source_excerpt": "| Distal/type-1 RTA | Poor distal H⁺ secretion, inappropriately high urine pH and positive UAG |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-06",
+      "source_marker": "R30",
+      "source_line": 697,
+      "source_excerpt": "| Type-4 RTA | HyperK/hypoaldosterone, low NH₄⁺; pH can be <5.5 despite acidosis |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-07",
+      "source_marker": "R30",
+      "source_line": 699,
+      "source_excerpt": "UAG = urine Na⁺ + K⁺ − Cl⁻. For metabolic acidosis, check anion gap and Winter's expected pCO₂ = 1.5×HCO₃⁻ + 8 ± 2; unexpected compensation implies a second disorder. For alkalosis",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-08",
+      "source_marker": "R30",
+      "source_line": 701,
+      "source_excerpt": "[[Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md|R30 detailed notes]]",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-01",
+      "source_marker": "R31",
+      "source_line": 710,
+      "source_excerpt": "> CKD prognosis uses GFR **and** albuminuria. Slow progression by addressing pressure, glycemia and proteinuria while treating mineral-bone, acid–base and anemia complications. (RL",
+      "destination_heading": "12. CKD complications and renal replacement",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-02",
+      "source_marker": "R31",
+      "source_line": 712,
+      "source_excerpt": "| Decision | Lecture distinction |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-03",
+      "source_marker": "R31",
+      "source_line": 714,
+      "source_excerpt": "| Need for replacement | Refractory volume/acidosis, malnutrition or symptomatic uremia matter along with low GFR; no isolated number is an automatic order. (RLS p. 24) |",
+      "destination_heading": "12. CKD complications and renal replacement",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-04",
+      "source_marker": "R31",
+      "source_line": 715,
+      "source_excerpt": "| HD | Extracorporeal diffusion; pressure-based ultrafiltration; fistula, graft or catheter access. (RLS pp. 25–28) |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-05",
+      "source_marker": "R31",
+      "source_line": 716,
+      "source_excerpt": "| PD | Peritoneum as membrane; dextrose osmotic gradient removes water; home flexibility and peritonitis risk. (RLS pp. 29–30) |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-06",
+      "source_marker": "R31",
+      "source_line": 717,
+      "source_excerpt": "| Transplant or conservative care | Compare long-term benefit and immunosuppression/donor burden with the patient's goals, including a valid no-dialysis pathway. (RLS pp. 32–36) |",
+      "destination_heading": "12. CKD complications and renal replacement",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-07",
+      "source_marker": "R31",
+      "source_line": 719,
+      "source_excerpt": "The lecture illustrates losartan, SGLT2 inhibition, finerenone and sparsentan as proteinuria approaches, and targets bicarbonate above 22 if possible with sodium/potassium tradeoff",
+      "destination_heading": "12. CKD complications and renal replacement",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-08",
+      "source_marker": "R31",
+      "source_line": 721,
+      "source_excerpt": "[[Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md|R31 detailed notes]]",
+      "destination_heading": "12. CKD complications and renal replacement",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-09",
+      "source_marker": "R31",
+      "source_line": 724,
+      "source_excerpt": "Drug anchors: [[Renal/Study Material/Drugs/Losartan|losartan]], [[Renal/Study Material/Drugs/Sparsentan|sparsentan]], [[Renal/Study Material/Drugs/Daprodustat|daprodustat]], [[Rena",
+      "destination_heading": "12. CKD complications and renal replacement",
+      "status": "mapped"
+    },
+    {
+      "id": "R35-01",
+      "source_marker": "R35",
+      "source_line": 731,
+      "source_excerpt": "> Read the pH, identify the primary HCO₃⁻ or pCO₂ change, calculate AG, then test expected compensation before naming an etiology. The lecturer repeatedly practiced this sequence a",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R35-02",
+      "source_marker": "R35",
+      "source_line": 733,
+      "source_excerpt": "| Case clue | Mechanism to retrieve |",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R35-03",
+      "source_marker": "R35",
+      "source_line": 735,
+      "source_excerpt": "| Glucose 700, ketonuria, AG 23 | DKA; suspected lactate from volume contraction is not measured. Stabilize circulation with isotonic fluid before insulin and later free-water corr",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R35-04",
+      "source_marker": "R35",
+      "source_line": 736,
+      "source_excerpt": "| Volume-depleted wrestler, K⁺ 2.3, HCO₃⁻ 36, nearly iso-osmotic urine | Loop-related NKCC2 block plus distal Na⁺ delivery/aldosterone explains hypokalemic, chloride-responsive alk",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R35-05",
+      "source_marker": "R35",
+      "source_line": 737,
+      "source_excerpt": "| Chronic pCO₂ 80 → 54 after intubation, HCO₃⁻ remains 43 | Previously retained bicarbonate and furosemide-related chloride depletion cause post-hypercapnic alkalosis. Replace volu",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R35-06",
+      "source_marker": "R35",
+      "source_line": 738,
+      "source_excerpt": "| AG 29, osmolal gap 45, only 1-mEq/L HCO₃⁻ rise after 400 mEq | Unmeasured osmol plus ongoing acid generation raises toxic-alcohol concern; the gap alone does not identify methano",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R35-07",
+      "source_marker": "R35",
+      "source_line": 741,
+      "source_excerpt": "> The extra sepsis case's printed 136 − (98 + 10) equals **28**, not its answer key's 18. The extra diarrhea case's 138 − (119 + 14) equals **5**, not 9. Both remain in the answer ",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R35-08",
+      "source_marker": "R35",
+      "source_line": 743,
+      "source_excerpt": "For RTA, the course flowchart starts with non-diarrheal normal-gap acidosis, then serum K⁺ and urine pH. Low K⁺ with persistently high pH supports distal/type 1 pump failure; low K",
+      "destination_heading": "7. Acid–base reasoning and disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-01",
+      "source_marker": "R36",
+      "source_line": 750,
+      "source_excerpt": "> Identify the culprit by joining the medication and exposure timeline to the *combined* renal phenotype. The lecturer specifically called the loop-diuretic adverse-effect question",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-02",
+      "source_marker": "R36",
+      "source_line": 752,
+      "source_excerpt": "| Clue cluster | Intended medication or exposure | Distinction |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-03",
+      "source_marker": "R36",
+      "source_line": 754,
+      "source_excerpt": "| Cough, lip swelling, K⁺ rise, mild creatinine rise | ACE inhibitor | Bradykinin explains cough/angioedema; efferent dilation and reduced aldosterone action explain renal/K⁺ effec",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-04",
+      "source_marker": "R36",
+      "source_line": 755,
+      "source_excerpt": "| High aminoglycoside trough, AKI | Gentamicin | Megalin/cubilin proximal uptake → ATN; shock may add an insult. |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-05",
+      "source_marker": "R36",
+      "source_line": 756,
+      "source_excerpt": "| Low K⁺ and Mg²⁺ with inappropriate urinary loss | Amphotericin B | Renal wasting, unlike low GI absorption with a PPI. |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-06",
+      "source_marker": "R36",
+      "source_line": 757,
+      "source_excerpt": "| Granular casts, AKI, low Mg²⁺, normal-gap acidosis with positive UAG | Cisplatin | Multiple tubular lesions; K⁺ 2.8 argues against type 4 RTA. |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-07",
+      "source_marker": "R36",
+      "source_line": 758,
+      "source_excerpt": "| Hypotension/oliguria and low K⁺ after diuresis; possible WBC casts or hearing loss | Furosemide | Overdiuresis is commoner; AIN and ototoxicity are additional possible effects. |",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-08",
+      "source_marker": "R36",
+      "source_line": 759,
+      "source_excerpt": "| Postoperative 6 L/day urine, Na⁺ 154, urine osm 120 with no desmopressin response | Lithium-associated AVP resistance | First obtain urine osmolality; an intubated patient can no",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R36-09",
+      "source_marker": "R36",
+      "source_line": 761,
+      "source_excerpt": "Additional traps: iodinated IV CT contrast and gadolinium MRI carry different taught complication patterns; drug-timed AIN has WBC casts, whereas glomerulonephritis suggests RBC ca",
+      "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-01",
+      "source_marker": "R32",
+      "source_line": 768,
+      "source_excerpt": "> Fast internal K⁺ shifting by insulin and β₂ agonists is not the same as removal. The kidney reabsorbs ~65% proximally and ~25% in the TAL, then adjusts distal secretion through a",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-02",
+      "source_marker": "R32",
+      "source_line": 770,
+      "source_excerpt": "| Segment/lever | K⁺ consequence |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-03",
+      "source_marker": "R32",
+      "source_line": 772,
+      "source_excerpt": "| Proximal tubule | Passive paracellular/solvent-drag reabsorption |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-04",
+      "source_marker": "R32",
+      "source_line": 773,
+      "source_excerpt": "| TAL NKCC2 + ROMK recycling | Transcellular K⁺ uptake and lumen-positive paracellular reabsorption |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-05",
+      "source_marker": "R32",
+      "source_line": 774,
+      "source_excerpt": "| Principal cell ATPase + ENaC + ROMK | Lumen-negative K⁺ secretion; aldosterone increases each component |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-06",
+      "source_marker": "R32",
+      "source_line": 775,
+      "source_excerpt": "| More distal Na⁺/flow | Sustains secretion and opens BK; diuretics can cause K⁺ loss |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-07",
+      "source_marker": "R32",
+      "source_line": 776,
+      "source_excerpt": "| α-intercalated H⁺/K⁺-ATPase | Reabsorbs K⁺ during depletion |",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-08",
+      "source_marker": "R32",
+      "source_line": 779,
+      "source_excerpt": "> Do not confuse plasma K⁺ with whole-body K⁺ or assume high aldosterone must cause K⁺ loss when angiotensin II limits distal Na⁺ delivery. RLS DKA Cl⁻ 19 is suspect and case 3 K⁺ ",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-09",
+      "source_marker": "R32",
+      "source_line": 781,
+      "source_excerpt": "Review [[Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md|R32 detailed notes]] and [[Renal/Study Material/Concepts/Aldosterone and Potassium",
+      "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-01",
+      "source_marker": "R33",
+      "source_line": 788,
+      "source_excerpt": "> Obstruction rather than size drives stone pain and pressure injury. Use the lecturer's noncontrast CT approach; decompress an **infected obstructed system** with stent or nephros",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-02",
+      "source_marker": "R33",
+      "source_line": 790,
+      "source_excerpt": "| Stone | Best course discriminator | Treatment principle |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-03",
+      "source_marker": "R33",
+      "source_line": 792,
+      "source_excerpt": "| Calcium | Calcium/oxalate substrate, low citrate inhibitor, or hypercalciuria | Normal dietary calcium, lower salt/protein, citrate; thiazide selectively |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-04",
+      "source_marker": "R33",
+      "source_line": 793,
+      "source_excerpt": "| Uric acid | Low urine pH, often ~5–5.5 | Alkalinization with potassium citrate; may dissolve |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-05",
+      "source_marker": "R33",
+      "source_line": 794,
+      "source_excerpt": "| Cystine | COLA transport defect, hexagons | Hydration, alkalinization, thiol drugs |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-06",
+      "source_marker": "R33",
+      "source_line": 795,
+      "source_excerpt": "| Struvite | Urease infection, coffin lids, possible staghorn | Drain/treat infection and remove stone debris |",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-07",
+      "source_marker": "R33",
+      "source_line": 798,
+      "source_excerpt": "> A small obstructing stone can hurt or threaten a kidney more than a large nonobstructing stone. ESWL is not simply “small stone = shock wave”; distance, density and lower-pole lo",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-08",
+      "source_marker": "R33",
+      "source_line": 800,
+      "source_excerpt": "Review [[Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md|R33 detailed notes]] and [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone",
+      "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-01",
+      "source_marker": "R34",
+      "source_line": 806,
+      "source_excerpt": "First classify the presentation, then inspect LM and ask IF/EM or special-stain questions. A crescent establishes active injury, not cause. Pauci-immune necrotizing crescents sugge",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-02",
+      "source_marker": "R34",
+      "source_line": 808,
+      "source_excerpt": "| Predominantly proteinuric or non-glomerular case | Discriminator |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-03",
+      "source_marker": "R34",
+      "source_line": 810,
+      "source_excerpt": "| Membranous | Granular capillary IgG/PLA2R, subepithelial dense deposits, podocyte effacement. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-04",
+      "source_marker": "R34",
+      "source_line": 811,
+      "source_excerpt": "| Diabetic nodules | Mesangial matrix nodules, arteriolar hyaline and IFTA; no immune deposits. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-05",
+      "source_marker": "R34",
+      "source_line": 812,
+      "source_excerpt": "| Primary FSGS | Segmental scar on LM plus diffuse foot-process effacement on EM. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-06",
+      "source_marker": "R34",
+      "source_line": 813,
+      "source_excerpt": "| VEGF-inhibitor TMA | Glomerular and arteriolar fibrin thrombi after bevacizumab. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-07",
+      "source_marker": "R34",
+      "source_line": 814,
+      "source_excerpt": "| Antibiotic AIN | Eosinophil-rich interstitium, rash/eosinophilia and little urinary blood/protein. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-08",
+      "source_marker": "R34",
+      "source_line": 815,
+      "source_excerpt": "| Lambda AL amyloid | Congo red birefringence, lambda-restricted IF and randomly arranged fibrils. |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R34-09",
+      "source_marker": "R34",
+      "source_line": 817,
+      "source_excerpt": "Case 4's age is **7 years in RLS** but spoken as 70; use the RLS case data. The IgA prognostic biopsy score, detailed myeloma criteria and SPEP/IFE methods are explicitly low prior",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-01",
+      "source_marker": "R37",
+      "source_line": 824,
+      "source_excerpt": "> Classify the **pattern before naming a cause**. Five cases juxtapose exertional pigment ATN, pulmonary–renal RPGN, drug-induced AIN, childhood minimal change nephrosis and advanc",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-02",
+      "source_marker": "R37",
+      "source_line": 826,
+      "source_excerpt": "| Case and tempo | Decisive course clues | Interpretation and limit |",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-03",
+      "source_marker": "R37",
+      "source_line": 828,
+      "source_excerpt": "| 1, acute after prolonged run | Creatinine 15.9, FENa >2%, urine Na⁺ 42, heme 4⁺ but only 2–5 RBC/HPF; K⁺ 6.4 and altered calculations | Rhabdomyolysis/myoglobinuric tubular injur",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-04",
+      "source_marker": "R37",
+      "source_line": 829,
+      "source_excerpt": "| 2, rapidly worsening over a week | Creatinine 1.5→3.5, dysmorphic RBCs/RBC casts, 1.5 g/day protein, blood-streaked sputum and infiltrates | Pulmonary–renal RPGN; anti-GBM, ANCA ",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-05",
+      "source_marker": "R37",
+      "source_line": 830,
+      "source_excerpt": "| 3, one month after new drugs | Creatinine 1.1→4.8, WBC casts, eosinophils 14.7% | Drug-induced AIN; answer selects pantoprazole withdrawal. Slide says “no proteinuria” although U",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-06",
+      "source_marker": "R37",
+      "source_line": 831,
+      "source_excerpt": "| 4, abrupt childhood edema | 7.6 g/day protein, albumin 1.8, cholesterol 450, fatty casts and oval fat bodies | Full nephrotic syndrome; answer favors minimal change, with normal ",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-07",
+      "source_marker": "R37",
+      "source_line": 832,
+      "source_excerpt": "| 5, proteinuria for 16 years | 4.2 g/day protein, Cr 5, anemia, low Ca²⁺/high phosphate, small kidneys | Advanced chronic proteinuric disease; membranous versus FSGS is a historic",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-08",
+      "source_marker": "R37",
+      "source_line": 835,
+      "source_excerpt": "> Nonoliguric output does not make Case 1's AKI mild. Normal complement and negative ANA do not finalize Case 2. Case 4's extensive edema can coexist with low effective intravascul",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R37-09",
+      "source_marker": "R37",
+      "source_line": 837,
+      "source_excerpt": "Review [[Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md|R37 detailed notes]], [[Renal/Study Material/Concepts/Urinalysis Pattern Localiz",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R38-01",
+      "source_marker": "R38",
+      "source_line": 892,
+      "source_excerpt": "> A CHF patient develops IV-site infection and shock after furosemide/ramipril, naproxen, ampicillin, gentamicin, and IV contrast exposure. His BUN/creatinine r",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R38-02",
+      "source_marker": "R38",
+      "source_line": 896,
+      "source_excerpt": "| Acid–base | pH 7.28, PaCO₂ 28, HCO₃⁻ 14. Winter's formula expects 27–31 mmHg, so compensation is appropriate. Anion gap 141 − (102 + 14) = 25; lactate 5.4 mmo",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R38-03",
+      "source_marker": "R38",
+      "source_line": 897,
+      "source_excerpt": "| Kidney localization | Urine Na 50 mEq/L, osmolality 300 mOsm/L, urine/plasma creatinine 11, FENa 3%, and muddy-brown casts fit tubular injury despite CHF/hypo",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R38-04",
+      "source_marker": "R38",
+      "source_line": 898,
+      "source_excerpt": "| Fluid/dialysis | After initial resuscitation, the 4500 mL intake versus 300 mL urine and rising filling pressure threaten overload. Dialysis indications are r",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R38-05",
+      "source_marker": "R38",
+      "source_line": 899,
+      "source_excerpt": "| Recovery | Output rises after furosemide stops, reaching 400 mL/hour. GFR may recover before tubular reabsorption, so match salt/water losses to avoid renewed",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R38-06",
+      "source_marker": "R38",
+      "source_line": 902,
+      "source_excerpt": "> Foley drainage of 350 mL documents retention but does not explain the subsequently low production with a draining catheter. The ECG's potassium thresholds are",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R38-07",
+      "source_marker": "R38",
+      "source_line": 904,
+      "source_excerpt": "Review [[Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md|R38 detailed notes]], [[Renal/Study Material/Concepts/From Hypoperfusio",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R39-01",
+      "source_marker": "R39",
+      "source_line": 83,
+      "source_excerpt": "> A 32-year-old with BP 178/102, K⁺ 2.9, HCO₃⁻ 36, urine K⁺ 46 mEq/day, aldosterone 35 ng/dL, and suppressed renin 0.28 ng/mL/h has the course's primary-aldoste",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R39-02",
+      "source_marker": "R39",
+      "source_line": 87,
+      "source_excerpt": "| Primary aldosterone excess | Low–high | Fits measured hormones, K loss, and BP; adenoma versus hyperplasia not determined. |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R39-03",
+      "source_marker": "R39",
+      "source_line": 88,
+      "source_excerpt": "| Renovascular disease, including fibromuscular dysplasia | High–high | Expected renin rise is absent here. |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R39-04",
+      "source_marker": "R39",
+      "source_line": 89,
+      "source_excerpt": "| Liddle syndrome | Low–low | Activating ENaC mimics mineralocorticoid action without high aldosterone. |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R39-05",
+      "source_marker": "R39",
+      "source_line": 90,
+      "source_excerpt": "| Gitelman syndrome | Salt-wasting pattern | Hypokalemia can fit, but hypertension argues against it. |",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R39-06",
+      "source_marker": "R39",
+      "source_line": 92,
+      "source_excerpt": "The renal K⁺ loss is not explained by diet or GI symptoms, and daily ibuprofen could raise BP but does not explain the K⁺ finding. Creatinine clearance from 1,6",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R39-07",
+      "source_marker": "R39",
+      "source_line": 95,
+      "source_excerpt": "> Normal-range creatinine does not mean normal renal *transport* or endocrine regulation. Mineralocorticoid escape restores Na⁺ balance through lower proximal r",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R39-08",
+      "source_marker": "R39",
+      "source_line": 97,
+      "source_excerpt": "Review [[Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md|R39 detailed notes]], [[Renal/Study Material/Concepts/Aldost",
+      "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
+      "status": "mapped"
+    },
+    {
+      "id": "R40-01",
+      "source_marker": "R40",
+      "source_line": 104,
+      "source_excerpt": "> The supplied Dr. Lento handout organizes kidney disease by tempo, pre/intrinsic/postrenal location, urine findings, and nephrotic versus nephritic expression.",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R40-02",
+      "source_marker": "R40",
+      "source_line": 108,
+      "source_excerpt": "| Is the process tubular? | Ischemic or toxic acute tubular injury may show sloughed epithelium and granular muddy-brown casts; persistent hypoperfusion can pro",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R40-03",
+      "source_marker": "R40",
+      "source_line": 109,
+      "source_excerpt": "| Is it nephrotic or nephritic? | Nephrotic means >3.5 g/day proteinuria with edema/hypoalbuminemia and lipid changes; nephritic means inflammatory hematuria, a",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R40-04",
+      "source_marker": "R40",
+      "source_line": 110,
+      "source_excerpt": "| If crescents are present, what causes them? | Pauci-immune ANCA-associated GN, linear anti-GBM staining, and granular immune-complex disease are different mec",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R40-05",
+      "source_marker": "R40",
+      "source_line": 111,
+      "source_excerpt": "| Where are deposits? | Postinfectious humps are irregular subepithelial; membranous deposits are more uniform subepithelial with spikes; IgA is mesangial; MPGN",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R40-06",
+      "source_marker": "R40",
+      "source_line": 114,
+      "source_excerpt": "> BUN:creatinine ratios are clues, not diagnoses. Heme-positive urine without RBCs suggests free hemoglobin or myoglobin rather than ordinary hematuria. Dipstic",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R40-07",
+      "source_marker": "R40",
+      "source_line": 116,
+      "source_excerpt": "Review [[Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md|R40 detailed notes]], [[Renal/Study Material/Concepts/Nephritic versus Nephroti",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R41-01",
+      "source_marker": "R41",
+      "source_line": 912,
+      "source_excerpt": "> Describe the visible tissue before naming the disease. The five cases move from glomerular inflammatory patterns to ischemic tubular injury and a stone-associ",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R41-02",
+      "source_marker": "R41",
+      "source_line": 916,
+      "source_excerpt": "| 1, postinfectious GN | Recent sore throat → 10-day delay, nephritic urine and low C3 → intracapillary neutrophils → granular IgG/C3 and subepithelial deposits",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R41-03",
+      "source_marker": "R41",
+      "source_line": 917,
+      "source_excerpt": "| 2, anti-GBM GN | Hemoptysis plus dysmorphic RBCs/casts and renal failure → cellular crescents → *linear* GBM IgG, with fibrin at necrosis. | Crescents name a ",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R41-04",
+      "source_marker": "R41",
+      "source_line": 918,
+      "source_excerpt": "| 3, lupus nephritis | Malar rash and serositis with glomerular urine → diffuse proliferative lesions, wire loops and crescents → renal immune deposits and EM t",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R41-05",
+      "source_marker": "R41",
+      "source_line": 919,
+      "source_excerpt": "| 4, ischemic ATI | Severe hypotension and oliguria → injured tubules with sloughed debris and mitoses → regeneration with possible high-volume diuresis. | Rena",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R41-06",
+      "source_marker": "R41",
+      "source_line": 920,
+      "source_excerpt": "| 5, stone with pyelonephritis | Branching staghorn calculus and acute renal inflammation → struvite/urease-linked infection, classically *Proteus* in this sour",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    },
+    {
+      "id": "R41-07",
+      "source_marker": "R41",
+      "source_line": 922,
+      "source_excerpt": "The guide describes cellular versus sclerotic crescents as a prognosis clue, reports childhood PIGN recovery near 95%, and warns that post-ATI diuresis may lose",
+      "destination_heading": "9. Localize renal injury before assigning etiology",
+      "status": "mapped"
+    }
+  ],
+  "source_visuals": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R1 - Kidney Structure, Renal Histology and Osmolarity/Bowman’s Efferent Capsule Arteriole Efferent Arteriole Afferent Arteriole Glomerular - Diagram.png",
+      "sha256": "75400c42e019db6439bf5b711b81069ac914d63214ed1a153cd4b60ae50084a4",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R1 - Kidney Structure, Renal Histology and Osmolarity/What is Tonicity - Diagram.png",
+      "sha256": "c57ee6f9e00dd3a3e8aa0e8e22bbefb54ea99955883e9af429b50e22f728d1b4",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R2 - Fluid Regulation & Fluid Compartments (Physiology)/IMPORTANT Body Fluid Shifts What happens to intracellular and extracellular compartments when a hypertonic, isotonic or - Diagram.png",
+      "sha256": "ea2c17e78a4cf17bf194f11ddcbf69aa6c61824f82c0b67d2aff42343e8d1a59",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R2 - Fluid Regulation & Fluid Compartments (Physiology)/Electrolyte Concentrations in Each Compartment Key concentrations to remember 140 - Diagram.png",
+      "sha256": "e858d96c3332f1bcbf7a0feef913fdc915cc0092a27ad5cf8820f825b68e48e1",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 05.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R3 - Filtration & GFR (Physiology)/GLOMERULAR FILTRATION - FLUID Net Filtration Force What are the forces that determine fluid filtration - Histology.png",
+      "sha256": "ab059ac1e21912157942bb60abd801e69e57325cecbdc5c5ea14a3a3240addbb",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R3 - Guide photo 06.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R4 - Renal Plasma Flow (Physiology)/Changes in arteriole resistance alters RPF and GFR Filtration RPF P gc GFR Fraction glom aff eff Normal - Diagram.png",
+      "sha256": "521bb6e67efeba6e3d4d4c0ecb70f25e8b632d16a9985c662369773cac7f5510",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R4 - Renal Plasma Flow (Physiology)/RPF also alters glomerular filtration through changes in the oncotic pressure (π gc ) profile Normal Fraction RPF - Diagram.png",
+      "sha256": "a05886fbba200d43cc9036b0f0a0022a57afd628718b69ce815e47a08b93daa2",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 09.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R5 - Autoregulation & Renal Hemodynamics (Physiology)/Juxtaglomerular Apparatus → Includes 3 cell types full slide - Diagram.png",
+      "sha256": "cdf5453fa8f1f7a1783eb9e1d7e900103c829583db176ba5c446f647c57d0de0",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R6 - Proximal Tubule (Physiology)/Glucose Transport Proximal Tubule Lumen Blood Na + K + -ATPase K + - Diagram.png",
+      "sha256": "bb12e331d68ae94c5650ef2d849dce2df3257ee947450b49db5f8b5d0da3f408",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R6 - Guide photo 12.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/Countercurrent Mechanism GLOMERULUS TAL Cortex - Diagram.png",
+      "sha256": "d99d500aa2e860629a775fa5afc101ddf20bb551eefa10295ef7db0d333bece5",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 15.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/Quick Review of Nephron Transporters ENaC & K + Secretion H + Secretion - Diagram.png",
+      "sha256": "47af4a35091f6ad9477f96993961cc0aa387d9b5ce75cbb21f3b58aa6da2a77e",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 16.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R12 - Acid-Base Case Studies Beginners (Physiology)/Flow Chart How to Evaluate an Acid-Base Disorder full slide - Diagram.png",
+      "sha256": "7165b1ce21a9a75278b6e6691e2abcff78709511bf9d5d3d588b541a9ff018e9",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R12 - Guide photo 21.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/RLS p07 Proximal Bicarbonate Reclamation - Diagram.png",
+      "sha256": "549beaa3365b4ec14a43dbc58555901849549a22c4d4f31bfaf91d8672558f33",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/RLS p39 Distal RTA Pump and Voltage Defects - Diagram.png",
+      "sha256": "c068afbc4ff1b820945ed2d10c8045ca4aa637e08aaae0663deeaf10f575b6ac",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 23.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R11 - Micturition (Self-Study)/Bladder Innervation Pontine Storage Center Pontine Micturition Center Guarding Reflex Micturition Reflex Activate - Diagram.png",
+      "sha256": "a9caae412a069e53c318b964984305b18702e58f50bf51991060a019de68ad35",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R11 - Micturition (Self-Study)/Bladder Innervation Micturition - EM.png",
+      "sha256": "47a78ab5bae30fcf86fd17603060368cb09b67c4e39475bd5dfbdcc648637837",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Glomerular Diseases RPGN & MPGN are patterns of kidney injury with caption - Histology.png",
+      "sha256": "ffcdb8a3899391e187737cbc39dd16f3ef21191242bc1eae7ea2087217523513",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 30.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/Acute pyelonephritis Pus casts formed by neutrophils - Histology.png",
+      "sha256": "9a5ba9608c33d9e2792d825a4dcc3daa389d0f8f5602aca506b6646cc0e6a04f",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 32.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R21 - Vascular Diseases (Pathology)/Double contours in this case indicative of a chronic thrombotic angiopathy - Histology.png",
+      "sha256": "12f15e314e23ac4d60d207c2ddb1e8c3022d0826efb94f26017b7d7ec7609322",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 33.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/PATHOGENESIS FROM MUTATION TO CYST… - EM.png",
+      "sha256": "922c7f6caaead20013d50df01c23ce1631682014d508b87783c13b7271dc2740",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 35.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/HORSESHOE KIDNEY - EM.png",
+      "sha256": "9fadfd46e7683bfd5f5b9177aeb53f911ac555df7be2bbd2a35ff29b54afc00f",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 36.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R25 - Renal Imaging - Part 1 (Radiology)/RLS Slide 34 Hydronephrosis - EM.png",
+      "sha256": "dc99a4cc35f4d27d481157cf77746987d09ac26047e9045d0b103d402fb53507",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 37.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 RLS p17 Notorious feature IVC involvement - Study Figure.png",
+      "sha256": "96bb738322a3f1a48e46e290d92d04c824118bd2627baaa751bb32635886e4b7",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R28 - Guide photo 38.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R29 - Renal Imaging - Part 2 (Radiology)/RLS p42 A large, branching kidney stone that fills the renal pelvis and major calyces  - Full slide.png",
+      "sha256": "849bfc521b63eea6bb35bb13a7193690c3790080f47aa2a3f3bb920fab66a48b",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R29 - Guide photo 40.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R24 - Electrolyte Disorders (Pathophysiology)/PSEUDOHYPONATREMIA Lab reports a Sodium of 129mEq L patient’s cholesterol is very high full slide - Diagram.png",
+      "sha256": "2f234391e9a0bdcac445f74e2c2f926833c3eb8bf9910e6e28bc7b25a8e7ab42",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R24 - Guide photo 43.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R17 - Diuretics II (Pharmacology)/Aldosterone Binding to the MR Receptor Initiates Gene Transcription full slide - Diagram.png",
+      "sha256": "4975c2c74d3a793ab86635270154b178a60787b747c9ba350366a24b35fd8a62",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/RLS p18 NH4 + Generation and Recycling ◼Formed in Proximal Tubule ◼Generated from Glutam - Full slide.png",
+      "sha256": "a074dd8963e321a4751c8b4220f6603a91372aeaa73781f0e59c738214597989",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 50.png"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/RLS p37 NAG Acidosis from the Kidney (Renal Tubular Acidosis) ◼Proximal RTA (type 2) ◼Di - Full slide.png",
+      "sha256": "6408c45e1d4c7f68eaf8a005be70f009d18a8aa92b591a56347c1c3dc7d94543",
+      "destination": "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 51.png"
+    }
+  ],
+  "reused_visuals_from_linked_lecture_notes": [
+    {
+      "path": "Renal/Other/Media/R1 - Normal Anatomy (Nephrons and Vasa Recta) - Diagram.png",
+      "sha256": "1cdc77c4a03224f46a53d01f76769417eaf2ec6fca80d7928e1f17e67bcccac5",
+      "destination_heading": "1. Kidney map, histology, and solution language"
+    },
+    {
+      "path": "Renal/Other/Media/R1 - Tonicity.jpg",
+      "sha256": "428f2bf4b67526eb10452473dc8f442c251d53751868c826578167407d8833d4",
+      "destination_heading": "1. Kidney map, histology, and solution language"
+    },
+    {
+      "path": "Renal/Other/Media/R1 - Glomerular Filtration - Diagram.jpg",
+      "sha256": "3a9ea131e81f3fdb473d3308e34b2771672d9ff00dc5c25ab70d658d0a6c697a",
+      "destination_heading": "3. Filtration, clearance, flow, and resistance"
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": true,
+  "validation_timestamp_utc": "2026-10-24T00:01:29+00:00",
+  "validation_result": "PASS, R1–R37 prior source excerpts verified unchanged; R38–R41 delta audited; visual-formatting and topic-flow pass: sections reordered by topic, cases folded into their mechanisms, lecture links consolidated per section; all wikilinks and lecture images preserved; lecture-photo gallery added and vault-wide gap audit applied (Conditions, Drugs, Concepts, Topics emphasis); photo layout pass (low-information slides smaller and grouped, pathology paired, near-duplicates checked)"
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "updated_at": "2026-12-09T15:02:44.423208-05:00",
+  "purpose": "Machine-readable provenance for the organism-centered review.",
+  "lectures": {
+    "E16": {
+      "detailed_note": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "HIV infection is listed as a cause of low parathyroid hormone secretion",
+          "source_locations": "RLS p. 16, Tran p. 4"
+        }
+      ]
+    },
+    "E25": {
+      "detailed_note": "Endo/Lecture/E25 Adrenal Pathology - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Neisseria meningitidis*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "meningococcemia that causes bilateral adrenal hemorrhage in Waterhouse-Friderichsen syndrome",
+          "source_locations": "RLS p. 26, Lecture Slides p. 19"
+        }
+      ]
+    },
+    "E30": {
+      "detailed_note": "Endo/Lecture/E30 Adrenal Disorders Blank Case Studies - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "HIV infection is listed as a primary adrenal insufficiency cause",
+          "source_locations": "RLS p. 17"
+        }
+      ]
+    }
+  }
+}

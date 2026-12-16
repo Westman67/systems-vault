@@ -1,0 +1,104 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R32",
+  "title": "Serum Potassium Regulation (Pathophysiology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) RLS.pdf",
+      "size": 1569626,
+      "mtime_ns": 1792275401983586480,
+      "sha256": "cda5f7203881fb91836afeb0f8ba728f5b4d1d58a64b3c4496e2f085c1d1a803",
+      "page_count": 30
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Lecture Slides.pdf",
+      "size": 7134441,
+      "mtime_ns": 1792280269651698032,
+      "sha256": "e149e30c90ae5ad12c3e3d5d1a9a233ca7e13e0d24aed8bd2ceb1a4f42bdaf04",
+      "page_count": 31
+    },
+    {
+      "kind": "prelecture",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Pre Lecture.pdf",
+      "size": 727594,
+      "mtime_ns": 1792275400772389743,
+      "sha256": "2c9bf2a1799812155dc8575f10693507aed26c8563980eca9238034acffc09d1",
+      "page_count": 3
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R32 Serum Potassium Regulation (Pathophysiology) Tran.pdf",
+      "size": 81929,
+      "mtime_ns": 1792279102301671388,
+      "sha256": "78ac6948937b761c1b47c37c11f8128495bd67afe4445c292c30be51b270e159",
+      "page_count": 14
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R32 - Serum Potassium Regulation (Pathophysiology)/R32 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Furosemide.md",
+      "Renal/Study Material/Drugs/Calcium Gluconate.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R32 - Serum Potassium Regulation (Pathophysiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-18T00:15:13-04:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R32 - Serum Potassium Regulation (Pathophysiology)",
+    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R32 - Serum Potassium Regulation (Pathophysiology)/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "cda5f7203881fb91836afeb0f8ba728f5b4d1d58a64b3c4496e2f085c1d1a803",
+      "LectureSlides": "e149e30c90ae5ad12c3e3d5d1a9a233ca7e13e0d24aed8bd2ceb1a4f42bdaf04",
+      "PreLecture": "2c9bf2a1799812155dc8575f10693507aed26c8563980eca9238034acffc09d1"
+    },
+    "image_count": 64,
+    "reviewed_count": 64,
+    "verified": true
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R32 - Serum Potassium Regulation (Pathophysiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R32 - Serum Potassium Regulation (Pathophysiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 16,
+    "selected": 9,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "Case-specific source numbers and diagrams are in the complete lecture-slide study export, not the pre-existing master picture library."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

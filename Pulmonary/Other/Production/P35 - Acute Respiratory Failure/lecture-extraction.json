@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P35",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) RLS.pdf": "a9fe788fe952a6ffa3b5fe19cf89f8237cf96b11758db20f43dc5e123915656e",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Lecture Slides.pdf": "60a40aca2402b00cf54f3e905583a1b5057ceb042bfc7846a15d6dff67ac9710",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Tran.pdf": "09a64b128578c1490abef7ee25e5696ae38170bf1dc31a1e0c71b022e6afa566"
+  },
+  "chronology": [
+    "definition and three-component model",
+    "RM hypoxemic failure and ARDS",
+    "LZ hypercapnic pump failure and alveolar ventilation",
+    "mechanical loads and equation of motion",
+    "TL controller failure and support",
+    "take-home localization"
+  ],
+  "quantities_audited": [
+    "RM age 65; 103 F; HR 120; BP 95/60; RR 32; SpO2 79%; pH 7.37; PaCO2 40; PaO2 46",
+    "FiO2 0.21; P/F <=300 and <100 severe; HFNC up to 60 L/min; 6/2/4 L/min low-flow example",
+    "LZ age 65; HR 125; BP 154/90; RR 36; SpO2 90%; pH 7.26; PaCO2 89; PaO2 62",
+    "CO2 ~20x more soluble; gradients 45/40 vs 100/60; minute ventilation 5-8 L/min rest and ~10 L/min exercise",
+    "TL age 37; BMI 45; HR 80; BP 130/75; RR 20; SpO2 91%; pH 7.20; PaCO2 110; PaO2 65; backup breath every 10 or 12 seconds"
+  ],
+  "organisms": [],
+  "unresolved": []
+}

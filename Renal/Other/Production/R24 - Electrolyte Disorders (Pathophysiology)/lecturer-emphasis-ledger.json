@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R24",
+  "generated_at": "2026-10-15T18:23:45-04:00",
+  "items": [
+    {
+      "emphasis_id": "R24-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish free-water dehydration from salt-and-water volume depletion.",
+      "source_wording": "If you learn 3 things today, learn dehydration and volume depletion",
+      "exact_scope": "The fluid-loss distinction, not a treatment rule for every case.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pp. 1, 11",
+      "local_visible_destination": "Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R24-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Low EABV can maintain ADH despite hypotonicity.",
+      "source_wording": "learn there are non-osmotic stimuli for Adh",
+      "exact_scope": "Nonosmotic volume input to ADH during low EABV.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pp. 1, 10–11",
+      "local_visible_destination": "Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R24-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Serum sodium does not identify total-body sodium, EABV, or treatment; examine the patient.",
+      "source_wording": "learn that you cannot tell me ever again in your life how to treat a patient based on the serum sodium concentration",
+      "exact_scope": "The lecturer’s third take-home point and opening-case decision requirement.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pp. 11, 14–17",
+      "local_visible_destination": "Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R24-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pitting edema in the taught salt-and-water context indicates increased total-body sodium.",
+      "source_wording": "Write it down, memorize it forever.",
+      "exact_scope": "Pitting interstitial edema, not every type of swelling; EABV may still be low.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R24-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Higher filtration fraction and proximal reclamation in heart failure resemble true low-volume physiology.",
+      "source_wording": "That is a very important thing to remember.",
+      "exact_scope": "The renal response to low perceived EABV in heart failure, not equal total-body sodium.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R24 Electrolyte Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Renal/Lecture/R24 - Electrolyte Disorders (Pathophysiology)/R24 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

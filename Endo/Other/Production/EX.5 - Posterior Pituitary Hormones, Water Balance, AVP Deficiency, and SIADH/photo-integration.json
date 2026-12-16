@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.5",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.5 Posterior Pituitary hormones, Water Balance, AVP deficiency, SIADH",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.5 Posterior Pituitary hormones, Water Balance, AVP deficiency, SIADH/Transport and Receptor Binding.png",
+      "sha256": "76179c2450cb0e42b0f9d4bbe99fecc5fc49cb8a65b912c0df6beb58e0715fcf",
+      "status": "integrated",
+      "teaching_role": "V2 receptor to aquaporin insertion",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/ADH action on the principal cell.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.5 Posterior Pituitary hormones, Water Balance, AVP deficiency, SIADH/Water Regulation.png",
+      "sha256": "da18b404a3f2a51705c35e54e3ecfd9a9ca6d8f854a09312542b35a9a7fbbfb5",
+      "status": "excluded",
+      "teaching_role": "segments and osmolality values",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/Water regulation in the nephron.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

@@ -1,0 +1,776 @@
+{
+  "schema_version": 2,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P5",
+  "title": "Spirometry, Obstructive and Restrictive Pulmonary Diseases",
+  "source_slide_count": 61,
+  "objectives": [
+    "Identify the lung volumes and capacities measured by spirometry and shown on a spirogram.",
+    "Differentiate restrictive and obstructive lung disease using spirometric abnormalities and compliance.",
+    "Explain changes in TLC, FRC, and RV in obstructive and restrictive disease.",
+    "Explain forced expiration and why it can collapse airways in an obstructed lung.",
+    "Distinguish effort dependent and effort independent expiration.",
+    "Summarize common ventilator modes and their effects on alveolar and pleural pressures."
+  ],
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) RLS.pdf",
+      "size": 3605603,
+      "mtime_ns": 1787081123204554986,
+      "sha256": "1f5b60438e77e81f9040da21e8e90db20628828de1f6a24ebba4bd0aa6c18672",
+      "page_count": 61
+    },
+    {
+      "kind": "lecture-slides",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Lecture Slides.pdf",
+      "size": 20200490,
+      "mtime_ns": 1787335436632557471,
+      "sha256": "3102b855b31ad2460aea9317536e63899f47fa35f2e6040713300aa72897ca0f",
+      "page_count": 40
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Notes.pdf",
+      "size": 1432120,
+      "mtime_ns": 1787081125397610826,
+      "sha256": "b6f1e55ae9a59461143a0087c5fe1cc5a5c40b5e74b63f0caacff0c8aef567b4",
+      "page_count": 14
+    },
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Forced Expiration.pdf",
+      "size": 447879,
+      "mtime_ns": 1787081334698757130,
+      "sha256": "7de563292be126e0be6168b926d83e4b2af812f8000c1e269c21450ced3d043a",
+      "page_count": 4
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 1 Tran.pdf",
+      "size": 17423,
+      "mtime_ns": 1787081194131290652,
+      "sha256": "8d1042a818aa2dd03b14a59a13af768e8858f538866cfad48cf3351a0cd5bc98",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 2 Tran.pdf",
+      "size": 83892,
+      "mtime_ns": 1787149007067158641,
+      "sha256": "edbe9dbd80123c2aab02224bedad8e033eea7ca406edc5c0288718eb97d14985",
+      "page_count": 5
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 3 Tran.pdf",
+      "size": 43712,
+      "mtime_ns": 1787081264487248111,
+      "sha256": "464b4093ea19c8e729f0e6489e7dd199d6bb9daf41d1b94b4999e1dd55ac0446",
+      "page_count": 6
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 4 Tran.pdf",
+      "size": 28243,
+      "mtime_ns": 1787081353839981287,
+      "sha256": "ed2bacb37d54f6eafaa414b89c13803e76c8c44017127bed629bbe1424e653f5",
+      "page_count": 4
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 5 Tran.pdf",
+      "size": 24155,
+      "mtime_ns": 1787081424505668576,
+      "sha256": "445b1b9f5a88e8dfc6f611a8ef86b06ab75d7b239e27243aa1e19e696b169857",
+      "page_count": 3
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 6 Tran.pdf",
+      "size": 27620,
+      "mtime_ns": 1787081534924373558,
+      "sha256": "68c30fc14564199ebfa67981c5773167e80be590430f94a20aa24ad54aace57f",
+      "page_count": 3
+    },
+    {
+      "kind": "practice",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test without answers.pdf",
+      "size": 513821,
+      "mtime_ns": 1787081125872702997,
+      "sha256": "820398b9549ee3887d9cdec7ff979e15ed5e1ce856002b05be7f757a40dd8d5b",
+      "page_count": 8
+    },
+    {
+      "kind": "practice-answers",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test Answers.pdf",
+      "size": 164137,
+      "mtime_ns": 1787081126574603408,
+      "sha256": "4ce8e4e0feacd62efc55d752dee9792957acc082966f65df8194f8062bb91922",
+      "page_count": 5
+    },
+    {
+      "kind": "duplicate-export",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/PP/PP5 Obstructive and Restrictive Pulmonary Diseases.pdf",
+      "size": 34537666,
+      "mtime_ns": 1787335548955945340,
+      "sha256": "a1c7dd80e956a5034d2ad5c793c3030c3a636c7295f65ccfefaebf77831772ac",
+      "page_count": 141,
+      "classification_note": "Composite reference export that duplicates the complete P5 source sequence and is retained only for provenance."
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/Flow-volume loop in obstructive and restrictive lung diseases.jpg",
+      "size": 109156,
+      "mtime_ns": 1787175912117351224,
+      "sha256": "dcf8885276e0079b487a159dcbaabb86be663adc7595f4ffd0899d528469c069",
+      "original_source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Flow-volume loop in obstructive and restrictive lung diseases.jpg"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/lung-compliance-emphysema-vs-fibrosis.png",
+      "size": 159659,
+      "mtime_ns": 1787172611706962944,
+      "sha256": "fedc426d4c175f2de4cee72846a7050bf2338f57ad5cc655b2cb9ac10be7635b",
+      "original_source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-compliance-emphysema-vs-fibrosis.png"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/Pulmonary fibrosis.jpg",
+      "size": 203813,
+      "mtime_ns": 1787176061027684186,
+      "sha256": "caecbb60e111676bb050e17e47300631df924a9c6e2277bb305553dc8454b3b4",
+      "original_source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary fibrosis.jpg"
+    }
+  ],
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) RLS.pdf": "1f5b60438e77e81f9040da21e8e90db20628828de1f6a24ebba4bd0aa6c18672",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Lecture Slides.pdf": "3102b855b31ad2460aea9317536e63899f47fa35f2e6040713300aa72897ca0f",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Notes.pdf": "b6f1e55ae9a59461143a0087c5fe1cc5a5c40b5e74b63f0caacff0c8aef567b4",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Forced Expiration.pdf": "7de563292be126e0be6168b926d83e4b2af812f8000c1e269c21450ced3d043a",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 1 Tran.pdf": "8d1042a818aa2dd03b14a59a13af768e8858f538866cfad48cf3351a0cd5bc98",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 2 Tran.pdf": "edbe9dbd80123c2aab02224bedad8e033eea7ca406edc5c0288718eb97d14985",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 3 Tran.pdf": "464b4093ea19c8e729f0e6489e7dd199d6bb9daf41d1b94b4999e1dd55ac0446",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 4 Tran.pdf": "ed2bacb37d54f6eafaa414b89c13803e76c8c44017127bed629bbe1424e653f5",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 5 Tran.pdf": "445b1b9f5a88e8dfc6f611a8ef86b06ab75d7b239e27243aa1e19e696b169857",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 6 Tran.pdf": "68c30fc14564199ebfa67981c5773167e80be590430f94a20aa24ad54aace57f",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test without answers.pdf": "820398b9549ee3887d9cdec7ff979e15ed5e1ce856002b05be7f757a40dd8d5b",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test Answers.pdf": "4ce8e4e0feacd62efc55d752dee9792957acc082966f65df8194f8062bb91922",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/PP/PP5 Obstructive and Restrictive Pulmonary Diseases.pdf": "a1c7dd80e956a5034d2ad5c793c3030c3a636c7295f65ccfefaebf77831772ac",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/Flow-volume loop in obstructive and restrictive lung diseases.jpg": "dcf8885276e0079b487a159dcbaabb86be663adc7595f4ffd0899d528469c069",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/lung-compliance-emphysema-vs-fibrosis.png": "fedc426d4c175f2de4cee72846a7050bf2338f57ad5cc655b2cb9ac10be7635b",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/Pulmonary fibrosis.jpg": "caecbb60e111676bb050e17e47300631df924a9c6e2277bb305553dc8454b3b4"
+  },
+  "slides": [
+    {
+      "source_slide": 1,
+      "slide_title": "Spirometry, Obstructive and Restrictive Pulmonary Diseases",
+      "source_text": "Respiration: Spirometry, Obstructive & Restrictive Pulmonary Diseases Dr. Brian Ratliff Brian_Ratliff@nymc.edu Office: BSB C-23 Costanzo: Ch. 5 All materials found in this PowerPoint may be subject to copyright Berne & Levy: Ch. 21-22 protection, and are restricted from further dissemination, retention or copying.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 2,
+      "slide_title": "Spirometry",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 3,
+      "slide_title": "Spirometry",
+      "source_text": "2 Cases: Lung Diseases Remember these 2 patients from your 5 week volunteer stint in the hospital back in the previous \u201cRespiratory Basics\u201d Lectures? Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). Bob, a 59-year-old male, was a shipbuilder for 30 years, during which he was extensively exposed to asbestos. The constant breathing in of asbestos has had devasting effects on his lungs leading to severe interstitial fibrosis. His mean pulmonary arterial pressure is 58 mmHg, and he is diagnosed as having pulmonary hypertension. He is diagnosed as having asbestosis (an inflammatory and scarring lung disease). What are the classifications & characteristics of the lung diseases that these two patients have? What lung functions would be affected but their lung diseases? What would a spirometric pulmonary function test tell us about lung function in these two patients?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 4,
+      "slide_title": "Spirometry",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 5,
+      "slide_title": "Spirometry",
+      "source_text": "Let\u2019s start at the very beginning\u2026",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 6,
+      "slide_title": "Spirometry",
+      "source_text": "Which lung volumes? Spirometry A spirometer measures lung volumes, air flow rates and lung function Standard Spirometer Hospital Spirometer (on a cart) In 1846, the English surgeon John Hutchinson developed the water spirometer. \u2022 It measured lung vital capacity (VC) \u2022 Used on tuberculosis (lung bacterial disease) patients; Nowadays, the spirometer is much smaller, predicted life expectancy does not use water to measure lung \u2022 Structure \u2192 Inverted bell in water. The patient blew volumes, and can measure a variety of into the bell via a hose. The bell rose in the water when lung volumes and air flow rates the patient blew air into the hose (exhalation); the bell sank when the patient inhaled (inspiration)",
+      "anchor": [
+        "Modern spirometers measure expired volume and flow. The historical water spirometer measured vital capacity through bell displacement."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 7,
+      "slide_title": "Spirometry",
+      "source_text": "Spirometry can measure VT, IRV, IC, ERV and VC. Spirometry cannot measure RV, FRC and TLC.",
+      "anchor": [
+        "Residual volume is the limiting measurement. Because spirometry cannot measure residual volume, it also cannot directly measure functional residual capacity or total lung capacity."
+      ],
+      "exam_cue": "Name every lung volume and capacity that spirometry cannot measure directly.",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 8,
+      "slide_title": "Spirometry",
+      "source_text": "How is residual volume measured? \u2022 4 different techniques measure RV (i.e. helium dilution technique) \u2022 8 min video on these techniques has been uploaded along with this lecture \u2022 you do NOT need to know the content of the video for the exam",
+      "anchor": [
+        "Residual volume requires a separate technique such as helium dilution. The optional technique video was explicitly excluded from examination."
+      ],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 9,
+      "slide_title": "Spirometry",
+      "source_text": "Spirometry \u2022 Spirometry is a noninvasive Pulmonary Function Tests (PFTs) that shows how well the lungs are working. \u2022 Spirometry measures \u201cforced\u201d expiration volumes and air flow rates. \u201cForced\u201d expiration is used instead of normal passive expiration because it allows measurement of maximum possible air flow during expiration. Measurement of lung volumes and flow rates obtained during \u201cforced\u201d expiration allows: - Identification if a patient has restrictive or obstructive disease - Measurement of the effect a disease has on lung function - Monitoring of disease progression - Assistance in assessment of prognosis and evaluation of symptoms What is the difference between passive and forced expiration? During normal (quiet) expiration, we relax our thoracic muscles and diaphragm and the elastic recoil of the lungs causes passive expiration. During \u201cforced\u201d expiration, we use our thoracic and abdominal muscles to forcibly exhale and actively push the air out of our lungs (i.e. blowing out a candle; coughing)",
+      "anchor": [
+        "Forced expiration recruits thoracic and abdominal muscles and reveals the maximum expiratory flow available from the lung."
+      ],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 10,
+      "slide_title": "Spirometry",
+      "source_text": "Spirometry What are the important \u201cforced\u201d expiratory volumes and flow rates measured by spirometry? 1) Forced Vital Capacity (FVC) \u2192 the total volume of air that is forcibly expired after a maximal inspiration; this is basically the same as vital capacity (VC), but using forced expiration 2) Forced Expiratory Volume in 1 second (FEV1sec) \u2192 the total volume of air that is forcibly expired in the 1st second of a FVC maneuver 3) FEV1sec / FVC \u2192 FEV1sec divided by FVC; the normal ratio is around 0.80 4) Forced Expiratory Flow 25-75 (FEF25-75%) \u2192 flow rate of air exhaled in the mid-portion of an FVC maneuver (when between 25-75% of the VC is exhaled)",
+      "anchor": [
+        "FEV1 measures the first second of forced expiration. FEF25 to 75 reflects midexpiratory flow and is particularly sensitive to small airway obstruction."
+      ],
+      "exam_cue": "Distinguish FVC, FEV1, FEV1 over FVC, and FEF25 to 75.",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 11,
+      "slide_title": "Spirometry",
+      "source_text": "Spirometry After a patient breathes in and \u201cforcibly\u201d exhales into a spirometer, the machine will give a readout that looks like the following Flow - Volume Graph Volume - Time Graph Air Flow Lung Volume vs. vs. Lung Volume Time graph graph Ref Observed % Ref Trial 1 Trial 2 Trial 3 FVC 5.0 6.1 122% 5.9 6.1 6.3 FEV1sec 4.0 4.9 123% 4.7 4.9 5.1 FEV1sec / FVC - 80.3 79.7 80.3 81.0 FEF25-75% 2.5 3.1 124% 3.0 3.1 3.2 What does all of this mean???",
+      "anchor": [
+        "A spirometry report can display the same maneuver as flow versus volume and volume versus time. Interpretation depends on knowing which variable each axis represents."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 12,
+      "slide_title": "Spirometry",
+      "source_text": "Spirometry Flow - Volume Graph Volume - Time Graph inspiration & expiration only expiration FEF25% 6 blow out hard blow out hard 8 (expire) (expire) FVC FVC 5 5L Expiration FEF75% (Forced Vital Capacity) 4 4 \u25cf FEV1sec (FEV1sec) 4L Air Flow (L / sec) Volume (L) (Forced Expiratory Vol in 1 sec) 0 \u25cf FEV1sec / FVC (4L / 5L ) 0.8 3 FEF25-75% FVC FEF25-75% 3.0 2 Inspiration Forced Expiratory Flow 25-75 L/sec -4 breathe in (inspire) 1 -8 0 0 1 2 3 4 5 6 7 0 1 2 3 4 5 Lung Volume (L) Time (sec) Where would Total Lung Capacity (TLC) & Residual Volume (RV) be on these graphs?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 13,
+      "slide_title": "Spirometry",
+      "source_text": "Spirometry Flow - Volume Graph Volume - Time Graph inspiration & expiration only expiration FEF25% 6 blow out hard blow out hard RV 8 (expire) (expire) FVC FVC 5 5L Expiration FEF75% (Forced Vital Capacity) 4 4 \u25cf FEV1sec (FEV1sec) 4L Air Flow (L / sec) Volume (L) (Forced Expiratory Vol in 1 sec) TLC RV 0 \u25cf FEV1sec / FVC (4L / 5L ) 0.8 3 FEF25-75% FVC FEF25-75% 3.0 2 Inspiration Forced Expiratory Flow 25-75 L/sec -4 breathe in (inspire) 1 TLC -8 0 0 1 2 3 4 5 6 7 0 1 2 3 4 5 Lung Volume (L) Time (sec) Where would Total Lung Capacity (TLC) & Residual Volume (RV) be on these graphs?",
+      "anchor": [
+        "The flow volume loop shows flow direction and magnitude. The volume time graph makes FEV1 and FVC directly visible."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 14,
+      "slide_title": "Spirometry",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 15,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 16,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "Spirometry evaluates restrictive & obstructive lung disease RESTRICTIVE LUNG DISEASE OBSTRUCTIVE LUNG DISEASE Category of lung diseases that restrict lung Category of lung diseases characterized by: expansion & reduce lung volume 1) alveoli destruction (reduced elasticity) and/or 2) airway obstruction \u2022 Pulmonary Fibrosis \u2022 Pneumonia \u2022 Emphysema \u2022 Pulmonary Edema \u2022 Bronchitis \u2022 Respiratory Distress Syndrome \u2022 COPD (chronic obstructive pulmonary disease) \u2022 Neuromuscular Disease \u2022 Asthma \u201cTight\u201d lungs, reduced lung \u201cLoose\u201d lungs, reduced recoil, elasticity expansion, lung recoil retained\u2026 destroyed, airway obstruction\u2026 lung volumes smaller. air stuck in lungs (expands volumes). Limited Inhalation. Limited Exhalation. Let\u2019s take a look a quick look at the lung histology of restrictive & obstructive disease",
+      "anchor": [
+        "Restrictive disease produces tight lungs with limited expansion. Obstructive disease produces air trapping through lost recoil, airway narrowing, or both."
+      ],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 17,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "RESTRICTIVE HEALTHY OBSTRUCTIVE Fibrosis, alveoli Alveoli destruction inflammation and and airway alveoli edema cause inflammation cause restrictive lung obstructive lung disease disease (reduced inspiration & (reduced expiration & gas exchange) gas exchange) H&E Staining of Lung H&E Staining of Lung Interstitial Fibrosis H&E Staining of Lung Emphysema Fibrotic scar tissue fills the interstitial space Alveolar walls are affects the alveolar- destroyed capillary barrier Pneumonia Infection inflames the COPD + Bronchitis alveolar air sacs causing fibrosis, edema, & air sacs that cannot open Alveolar walls are destroyed Pulmonary Edema Alveolar wall Alveoli Inflammation of airways *COPD : umbrella term for Alveoli fill with fluid that seeps out of blood vessels; emphysema & bronchitis causes mechanical stress that restricts alveoli filling with air What about Asthma??",
+      "anchor": [
+        "Fibrosis adds interstitial scar tissue. Emphysema destroys alveolar walls and capillaries. Bronchitis narrows the airway lumen through inflammation."
+      ],
+      "exam_cue": "Identify the histologic feature that explains impaired expansion or lost recoil.",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 18,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "Asthma During asthma, the alveoli are usually fine and lung elasticity remains normal, but the smooth muscle of the airways contract and mucous secretion is enhanced thereby narrowing the airways\u2026. \u2026with labored breathing, there is collapse of the airways. This airway collapse makes it an obstructive lung disease. Muscle Normal Lung Asthmatic Lung relaxed Why is exhalation affected Why do the airways collapse? muscle relaxed v muscle tightens more than inspiration? we will talk about this later During inspiration, outward in this lecture\u2026. motion of the chest wall expands lungs and airways. During exhalation, the opposite occurs as airways get narrower v and thus more easily collapsible. normal lining swollen lining normal mucus excess mucus",
+      "anchor": [
+        "Asthma can cause severe expiratory obstruction while lung elasticity remains intact because smooth muscle narrowing limits airflow."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 19,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "How are lung volumes affected by Restrictive & Obstructive lung disease? RESTRICTIVE LUNG DISEASE OBSTRUCTIVE LUNG DISEASE Lung Volumes Lung Volumes \u2022 Reduced RV \u2022 Increased RV \u2022 Reduced FRC \u2022 Increased FRC \u2022 Reduced VC \u2022 Normal or decreased VC \u2022 Reduced TLC \u2022 Increased TLC \u201cTight\u201d lungs, reduced lung \u201cLoose\u201d lungs, reduced recoil, elasticity expansion, lung recoil retained\u2026 destroyed, airway obstruction\u2026 lung volumes smaller. air stuck in lungs (expands volumes). Limited Inhalation. Limited Exhalation.",
+      "anchor": [
+        "Restriction lowers lung volumes. Obstruction raises residual volume and often functional residual capacity because trapped air remains after expiration."
+      ],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 20,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "Lung Volumes: Restrictive vs. Obstructive VT : Tidal Volume RV: Residual Volume IRV: Inspiratory Reserve Volume FRC: Functional Residual Capacity OBSTRUCTIVE ERV: Expiratory Reserve Volume VC: Vital Capacity NORMAL TLC TLC IRV IRV VC RESTRICTIVE VT TLC VC IRV ERV RV VT RV FRC FRC VC VC VT ERV FRC VC TLC RV TLC FRC ERV Air Trapping: FRC the inability to RV blow off air from RV the lungs increases residual volume",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 21,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "How are spirometric patterns affected by Restrictive & Obstructive lung disease? RESTRICTIVE LUNG DISEASE OBSTRUCTIVE LUNG DISEASE Lung Volumes Lung Volumes \u2022 Reduced RV \u2022 Increased RV \u2022 Reduced FRC \u2022 Increased FRC \u2022 Reduced VC \u2022 Normal or decreased VC \u2022 Reduced TLC \u2022 Increased TLC Normal or increased because FVC is Spirometric Patterns reduced a lot more Spirometric Patterns than FEV1sec \u2022 Reduced FEV1sec \u2022 Reduced FEV1sec \u2022 Reduced FVC \u2022 Reduced or normal FVC \u2022 Normal or increased FEV1sec / FVC \u2022 Reduced FEV1sec / FVC \u2022 Normal FEF25-75 \u2022 Reduced FEF25-75 \u201cTight\u201d lungs, reduced lung \u201cLoose\u201d lungs, reduced recoil, elasticity expansion, lung recoil retained\u2026 destroyed, airway obstruction\u2026 lung volumes smaller. air stuck in lungs (expands volumes). Limited Inhalation. Limited Exhalation.",
+      "anchor": [
+        "FEV1 and FVC can fall in both categories. A reduced FEV1 over FVC ratio identifies obstruction, whereas restriction usually preserves or increases the ratio."
+      ],
+      "exam_cue": "Use the FEV1 over FVC ratio to separate obstruction from restriction.",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 22,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 23,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "",
+      "anchor": [
+        "Obstructive emptying is prolonged because expiratory flow is slow. Restrictive emptying occurs from a smaller starting volume."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 24,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 25,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "",
+      "anchor": [
+        "Pulmonary fibrosis decreases compliance. Emphysema often increases compliance because loss of elastic recoil makes inflation easier but expiration less effective."
+      ],
+      "exam_cue": "Predict the direction of compliance in fibrosis and emphysema.",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 26,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 27,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 28,
+      "slide_title": "Obstructive and restrictive lung disease",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 29,
+      "slide_title": "Forced expiration",
+      "source_text": "Forced Expiration During forced expiration, intrapleural pressure (IPP) and intra-alveolar pressure (IAP) change much differently than during a passive expiration\u2026. \u2026this can cause airway collapse, especially in obstructive lung disease.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 30,
+      "slide_title": "Forced expiration",
+      "source_text": "INSPIRATION: Inspiration & PASSIVE EXPIRATION: OO22 Passive Expiration cm of H2O relative to atmospheric pressure (Patm) CO2 CO2 00 -2 0 -20 +2 0 +2 00 -8-5 -5-8 -8 -5 -5-8 \u2022 Chest wall expands \u2022 Chest wall relaxes \u2022 Intrapleural pressure (IPP) drops \u2022 Intrapleural pressure (IPP) rises \u2022 Lungs pull open & intra-alveolar pressure (IAP) drops \u2022 Lungs recoil & intra-alveolar pressure (IAP) rises \u2022 Air is sucked into the lungs \u2022 Air is pushed out of the lungs",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 31,
+      "slide_title": "Forced expiration",
+      "source_text": "HEALTHY LUNG Forced Expiration: FORCED EXPIRATION: Healthy vs. Obstructed Lung IPP affects airways Dynamic Compression leads to something called +25 Effort Dependent vs. Effort Independent expiration during a forced expiration +20 +20 The high + IPP Effort Dependent Expiration: +30 Increasing work by expiratory CO2 CO2 compresses the airway\u2026 accessory muscles to compress...this is called lungs causes IPP to increase, 0 +35 dynamic compression. this increases expiratory flow +35 0 (green arrows) -8+20 +20-8 Effort Independent Expiration: Increasing work by expiratory accessory muscles to compress lungs will NOT increase expiratory flow (maroon arrows) because the increase in dynamic compression (caused by the \u2022 Accessory muscles push down on the lungs strongly increase in IPP) will prevent an \u2022 Intrapleural pressure (IPP) rises drastically increase in expiration. This occurs at lower lung volumes for \u2022 Intra-alveolar pressure (IAP) rises drastically 2 reasons: 1) IAP (which counters \u2022 Air is pushed out of the lungs rapidly IPP) is reduced, 2) radial traction (which helps hold the airways AIRWAYS remain open because: IAP > IPP open) is reduced (Transmural pressure remains positive (IAP-IPP))",
+      "anchor": [
+        "Early forced expiration is effort dependent. At lower lung volumes, additional muscle effort mainly increases dynamic compression and flow becomes effort independent."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 32,
+      "slide_title": "Forced expiration",
+      "source_text": "HEALTHY LUNG Forced Expiration: OBSTRUCTED LUNG FORCED EXPIRATION: Healthy vs. Obstructed FORCED EXPIRATION: CO2 CO2 Lung AIRWAY COLLPASE The pressure that holds the airways IPP affects open (IAP) is overcome by the pressure airways that pushes the lungs closed (IPP) +25 +20 +20 Why is IAP reduced +20 +15 +20 in obstructed lung? +30 \u2026because elasticity of the +20 CO2 CO2 lung is destroyed, thus lung recoil is reduced; +35 +35 and/or 0 +25 0 +25 +20 airways are already partially +20-8 +20 -8+20 closed Expiration Problem \u2022 Can\u2019t get CO2 out \u2022 Reduced gas exchange \u2022 Reduced O2 \u2022 Accessory muscles push down on the lungs strongly \u2022 Accessory muscles push down on the lungs strongly \u2022 Intrapleural pressure (IPP) rises drastically \u2022 Intrapleural pressure (IPP) rises drastically \u2022 Intra-alveolar pressure (IAP) rises drastically \u2022 Intra-alveolar pressure (IAP) rises, but not as much as in a healthy lung \u2022 Air is pushed out of the lungs rapidly \u2022 As IAP < IPP, the airways collapse and air is trapped in the lungs AIRWAYS remain open because: IAP > IPP AIRWAYS collapse because: IAP < IPP (Transmural pressure remains positive (IAP-IPP)) (Transmural pressure becomes negative (IAP-IPP))",
+      "anchor": [
+        "In obstruction, reduced recoil and narrowed bronchioles allow intrapleural pressure to exceed airway pressure, making transmural pressure negative and collapsing small airways."
+      ],
+      "exam_cue": "Explain why small airways collapse during forced expiration in obstruction.",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 33,
+      "slide_title": "Forced expiration",
+      "source_text": "Airway collapse is what causes sleep apnea (breathing repeatedly stops during sleep) During sleep, you're not undergoing force expiration, so why does the airway collapse? Muscle tone is lost in the throat during sleep, thus allowing collapse even at normal IAP and IPP A person with sleep apnea can wear a ventilator to fix their sleep apnea Non-Obstructed Airway Obstructed Airway",
+      "anchor": [
+        "Sleep apnea also involves airway collapse, but the vulnerable segment is the upper airway during sleep rather than intrathoracic bronchioles during forced expiration."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 34,
+      "slide_title": "Forced expiration",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 35,
+      "slide_title": "Forced expiration",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 36,
+      "slide_title": "Mechanical ventilation",
+      "source_text": "So what\u2019s up with ventilators? 2 main types of mechanical ventilation (positive pressure) CPAP ACMV Continuous Positive Airway Pressure Assisted Control Mechanical Ventilation \u2022 Requires person to breathe on their own \u2022 Breathes for the person \u2022 Blows air in continuously despite if the \u2022 In sync with a person\u2019s respiration, O O2222 O O person is inhaling or exhaling O2 blows during inhalation, stops O2 O2 blowing during expiration \u2022 IAP is elevated at the end of inspiration & expiration O2 \u2022 IAP remains elevated at the end of inhalation. IAP returns to 0 at the end \u2022 Treatment for sleep apnea of expiration \u2022 Both blow air into the lung \u2022 Support mode of ventilation (artificial respiration) \u2022 Blowing of air into lungs raises the intra-alveolar pressure (IAP) \u2022 The increase in IAP prevents PEEP airway collapse Positive End Expiratory Pressure \u2022 Variation to ACMV. The same as ACMV, except IAP remains elevated at the end of exhalation",
+      "anchor": [
+        "CPAP requires spontaneous breathing and maintains positive pressure throughout the cycle. ACMV provides machine assisted inspiration. PEEP keeps pressure positive at end expiration."
+      ],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 37,
+      "slide_title": "Mechanical ventilation",
+      "source_text": "Inspiration Expiration Inspiration Expiration Effects of CPAP, +2 Normal ACMV & PEEP on IAP Intra-Alveolar Pressure 0 Unassisted (IAP) Breathing How would increased IAP at the end (cm of H20) of expiration affect FRC? -2 Inspiration Expiration Inspiration Expiration +8 \u2022 Requires person to breathe on their own +6 CPAP Intra-Alveolar \u2022 Blows air in continuously despite if the Pressure +4 person is inhaling or exhaling (IAP) (cm of H20) +2 O2 \u2022 IAP is elevated at the end of inspiration O2 O2 & expiration 0 O2 \u2022 Treatment for sleep apnea -2 +12 Inspiration Expiration Inspiration Expiration \u2022 Breathes for the person \u2022 In sync with a person\u2019s respiration, +10 ACMV + PEEP blows during inhalation, stops +8 blowing during expiration Intra-Alveolar \u2022 IAP remains elevated at the end of Pressure +6 (IAP) inhalation. IAP returns to 0 at the of (cm of H20) +4 O2 expiration +2 O2 O2 \u2022 Artificial respiration O2 \u2022 PEEP \u2192 The same as ACMV, except IAP 0 ACMV remains elevated at the end of exhalation -2",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 38,
+      "slide_title": "Mechanical ventilation",
+      "source_text": "Inspiration Expiration Inspiration Expiration Effects of CPAP, +2 Normal ACMV & PEEP on IAP Intra-Alveolar Pressure 0 Unassisted (IAP) Breathing How would increased IAP at the end (cm of H20) of expiration affect FRC? -2 FRC would be increased Inspiration Expiration Inspiration Expiration +8 \u2022 Requires person to breathe on their own +6 CPAP Intra-Alveolar \u2022 Blows air in continuously despite if the Pressure +4 person is inhaling or exhaling (IAP) (cm of H20) +2 O2 \u2022 IAP is elevated at the end of inspiration O2 O2 & expiration 0 O2 \u2022 Treatment for sleep apnea -2 +12 Inspiration Expiration Inspiration Expiration \u2022 Breathes for the person \u2022 In sync with a person\u2019s respiration, +10 ACMV + PEEP blows during inhalation, stops +8 blowing during expiration Intra-Alveolar \u2022 IAP remains elevated at the end of Pressure +6 (IAP) inhalation. IAP returns to 0 at the of (cm of H20) +4 O2 expiration +2 O2 O2 \u2022 Artificial respiration O2 \u2022 PEEP \u2192 The same as ACMV, except IAP 0 ACMV remains elevated at the end of exhalation -2",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 39,
+      "slide_title": "Mechanical ventilation",
+      "source_text": "Inspiration Expiration Inspiration Expiration Effects of CPAP, +2 Normal ACMV & PEEP on IAP Intra-Alveolar Pressure 0 Unassisted (IAP) Breathing At the end of inspiration, intrapleural (cm of H 0) 2 pressure (IPP) would be most negative in: -2 CPAP ACMV Inspiration Expiration Inspiration Expiration ACMV + PEEP +8 \u2022 Requires person to breathe on their own +6 CPAP Intra-Alveolar \u2022 Blows air in continuously despite if the Pressure +4 person is inhaling or exhaling (IAP) (cm of H20) +2 O2 \u2022 IAP is elevated at the end of inspiration O2 O2 & expiration 0 O2 \u2022 Treatment for sleep apnea -2 +12 Inspiration Expiration Inspiration Expiration \u2022 Breathes for the person \u2022 In sync with a person\u2019s respiration, +10 ACMV + PEEP blows during inhalation, stops +8 blowing during expiration Intra-Alveolar \u2022 IAP remains elevated at the end of Pressure +6 (IAP) inhalation. IAP returns to 0 at the of (cm of H20) +4 O2 expiration +2 O2 O2 \u2022 Artificial respiration O2 \u2022 PEEP \u2192 The same as ACMV, except IAP 0 ACMV remains elevated at the end of exhalation -2",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 40,
+      "slide_title": "Mechanical ventilation",
+      "source_text": "Inspiration Expiration Inspiration Expiration Effects of CPAP, +2 Normal ACMV & PEEP on IAP Intra-Alveolar Pressure 0 Unassisted (IAP) Breathing At the end of inspiration, intrapleural (cm of H 0) 2 pressure (IPP) would be most negative in: -2 CPAP Bc person is still breathing on their own, thus IPP is reduced to Expiration ACMV Inspiration Expiration Inspiration open the lungs and bring air in ACMV + PEEP during inspiration +8 \u2022 Requires person to breathe on their own +6 CPAP Intra-Alveolar \u2022 Blows air in continuously despite if the Pressure +4 person is inhaling or exhaling (IAP) (cm of H20) +2 O2 \u2022 IAP is elevated at the end of inspiration O2 O2 & expiration 0 O2 \u2022 Treatment for sleep apnea -2 +12 Inspiration Expiration Inspiration Expiration \u2022 Breathes for the person \u2022 In sync with a person\u2019s respiration, +10 ACMV + PEEP blows during inhalation, stops +8 blowing during expiration Intra-Alveolar \u2022 IAP remains elevated at the end of Pressure +6 (IAP) inhalation. IAP returns to 0 at the of (cm of H20) +4 O2 expiration +2 O2 O2 \u2022 Artificial respiration O2 \u2022 PEEP \u2192 The same as ACMV, except IAP 0 ACMV remains elevated at the end of exhalation -2",
+      "anchor": [
+        "Read each ventilator graph by asking whether pressure remains positive at end inspiration, end expiration, or both."
+      ],
+      "exam_cue": "Identify which ventilator modes preserve positive pressure at end expiration.",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 41,
+      "slide_title": "Mechanical ventilation",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 42,
+      "slide_title": "Mechanical ventilation",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 43,
+      "slide_title": "Case interpretation",
+      "source_text": "2 Cases: Lung Diseases Remember these 2 patients from your 5 week volunteer stint in the hospital back in the previous \u201cRespiratory Basics\u201d Lectures? Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). Bob, a 59-year-old male, was a shipbuilder for 30 years, during which he was extensively exposed to asbestos. The constant breathing in of asbestos has had devasting effects on his lungs leading to severe interstitial fibrosis. His mean pulmonary arterial pressure is 58 mmHg, and he is diagnosed as having pulmonary hypertension. He is diagnosed as having asbestosis (an inflammatory and scarring lung disease). What are the classifications & characteristics of the lung diseases that these two patients have? What lung functions would be affected but their lung diseases? What would a spirometric pulmonary function test tell us about lung function in these two patients?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 44,
+      "slide_title": "Case interpretation",
+      "source_text": "2 Cases: Lung Diseases Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). Bob, a 59-year-old male, was a shipbuilder for 30 years, during which he was extensively exposed to asbestos. The constant breathing in of asbestos has had devasting effects on his lungs leading to severe interstitial fibrosis. His mean pulmonary arterial pressure is 58 mmHg, and he is diagnosed as having pulmonary hypertension. He is diagnosed as having asbestosis (an inflammatory and scarring lung disease). What would a spirometric pulmonary function test tell us about lung function in these two patients?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 45,
+      "slide_title": "Case interpretation",
+      "source_text": "2 Cases: Lung Diseases Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). Bob, a 59-year-old male, was a shipbuilder for 30 years, during which he was extensively exposed to asbestos. The constant breathing in of asbestos has had devasting effects on his lungs leading to severe interstitial fibrosis. His mean pulmonary arterial pressure is 58 mmHg, and he is diagnosed as having pulmonary hypertension. He is diagnosed as having asbestosis (an inflammatory and scarring lung disease). What would a spirometric pulmonary function test tell us about lung function in these two patients? - Identify if patient has restrictive or obstructive disease - Measure the effect the disease has on lung function - Monitor disease progression - Assistance in assessment of prognosis and evaluation of symptoms",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 46,
+      "slide_title": "Case interpretation",
+      "source_text": "2 Cases: Lung Diseases Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). Bob, a 59-year-old male, was a shipbuilder for 30 years, during which he was extensively exposed to asbestos. The constant breathing in of asbestos has had devasting effects on his lungs leading to severe interstitial fibrosis. His mean pulmonary arterial pressure is 58 mmHg, and he is diagnosed as having pulmonary hypertension. He is diagnosed as having asbestosis (an inflammatory and scarring lung disease). What are the classifications & characteristics of the lung diseases that these two patients have?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 47,
+      "slide_title": "Case interpretation",
+      "source_text": "2 Cases: Lung Diseases Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). Bob, a 59-year-old male, was a shipbuilder for 30 years, during which he was extensively exposed to asbestos. The constant breathing in of asbestos has had devasting effects on his lungs leading to severe interstitial fibrosis. His mean pulmonary arterial pressure is 58 mmHg, and he is diagnosed as having pulmonary hypertension. He is diagnosed as having asbestosis (an inflammatory and scarring lung disease). What are the classifications & characteristics of the lung diseases that these two patients have? \u2026let\u2019s take a close look at each case separately",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 48,
+      "slide_title": "Case interpretation",
+      "source_text": "Case Study 1: Emphysema Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). SPIROMETRY VALUES Predicted Observed % Predicted FEV1 3.2 1.8 57% FVC 4.0 3.0 75% FEV1 / FVC 80% 60% X FEF25-75 2.4 0.6 25% Why are the predicted values lower than what I showed you earlier?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 49,
+      "slide_title": "Case interpretation",
+      "source_text": "Case Study 1: Emphysema Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). SPIROMETRY VALUES Predicted Observed % Predicted FEV1 3.2 1.8 57% FVC 4.0 3.0 75% FEV1 / FVC 80% 60% X FEF25-75 2.4 0.6 25% Why are the predicted values lower than what I showed you earlier? \u2026because with age, normal lung function naturally declines. Lung volumes are affected by age, gender and size (height).",
+      "anchor": [
+        "Predicted spirometry values depend on age, sex, and height. Compare the observed value with the patient specific predicted value rather than a single textbook normal."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 50,
+      "slide_title": "Case interpretation",
+      "source_text": "Case Study 1: Emphysema Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). SPIROMETRY VALUES Predicted Observed % Predicted FEV1 3.2 1.8 57% FVC 4.0 3.0 75% FEV1 / FVC 80% 60% X FEF25-75 2.4 0.6 25% Is this restrictive or obstructive lung disease?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 51,
+      "slide_title": "Case interpretation",
+      "source_text": "Case Study 1: Emphysema Mr. Smoke, a 62-year-old male has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. Mr. Smoke is diagnosed with emphysema (a lung disease characterized with damaged / destroyed alveoli and pulmonary capillaries). SPIROMETRY VALUES RESTRICTIVE Predicted Observed % Predicted OBSTRUCTIVE Spirometric Patterns FEV1 3.2 1.8 57% Spirometric Patterns \u2022 Reduced FEV1sec \u2022 Reduced FEV1sec FVC 4.0 3.0 75% \u2022 Reduced FVC \u2022 Reduced or normal FVC \u2022 Normal or increased FEV1sec / FVC FEV1 / FVC 80% 60% X \u2022 Reduced FEV1sec / FVC \u2022 Normal FEF25-75 \u2022 Reduced FEF25-75 FEF25-75 2.4 0.6 25% Healthy Smoker Is this restrictive or obstructive lung disease? OBSTRUCTIVE LUNG DISEASE",
+      "anchor": [
+        "The emphysema case is obstructive because the FEV1 over FVC ratio and midexpiratory flow are markedly reduced."
+      ],
+      "exam_cue": "Diagnose the spirometry pattern in Mr. Smoke.",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 52,
+      "slide_title": "Case interpretation",
+      "source_text": "Check out the optional 2 minute video posted with this lecture that illustrates how loss of elasticity in the smoker\u2019s lung impacts inhalation / exhalation Smoking tobacco causes emphysema and lung cancer\u2026 \u2026but how about smoking marijuana? Also check out the optional 5 minute video posted with this lecture (content of this 5 minute video will not be on the exam)",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    },
+    {
+      "source_slide": 53,
+      "slide_title": "Case interpretation",
+      "source_text": "Case 2: Asbestosis Bob, a 59-year-old male, was a shipbuilder for 30 years, during which he was extensively exposed to asbestos. The constant breathing in of asbestos has had devasting effects on his lungs leading to severe interstitial fibrosis. His mean pulmonary arterial pressure is 58 mmHg, and he is diagnosed as having pulmonary hypertension. He is diagnosed as having asbestosis (an inflammatory and scarring lung disease). SPIROMETRY VALUES Predicted Observed % Predicted FEV1 3.3 1.8 55% FVC 4.5 2.1 47% FEV1 / FVC 80% 86% x FEF25-75 2.2 2.1 95% Is this restrictive or obstructive lung disease?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 54,
+      "slide_title": "Case interpretation",
+      "source_text": "Case 2: Asbestosis Bob, a 59-year-old male, was a shipbuilder for 30 years, during which he was extensively exposed to asbestos. The constant breathing in of asbestos has had devasting effects on his lungs leading to severe interstitial fibrosis. His mean pulmonary arterial pressure is 58 mmHg, and he is diagnosed as having pulmonary hypertension. He is diagnosed as having asbestosis (an inflammatory and scarring lung disease). SPIROMETRY VALUES RESTRICTIVE Predicted Observed % Predicted OBSTRUCTIVE Spirometric Patterns FEV1 3.3 1.8 55% Spirometric Patterns \u2022 Reduced FEV1sec \u2022 Reduced FEV1sec FVC 4.5 2.1 47% \u2022 Reduced FVC \u2022 Reduced or normal FVC \u2022 Normal or increased FEV1sec / FVC FEV1 / FVC 80% 86% x \u2022 Reduced FEV1sec / FVC \u2022 Normal FEF25-75 \u2022 Reduced FEF25-75 FEF25-75 2.2 2.1 95% Is this restrictive or obstructive lung disease? RESTRICTIVE LUNG DISEASE",
+      "anchor": [
+        "The asbestosis case is restrictive because FEV1 and FVC fall together while the FEV1 over FVC ratio is normal or increased."
+      ],
+      "exam_cue": "Diagnose the spirometry pattern in Shipbuilder Bob.",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 55,
+      "slide_title": "Case interpretation",
+      "source_text": "Shipbuilder Bob Match the change in IPP that occurs in the Mr. Smoke Restrictive Pulmonary Disease healthy, obstructive & restrictive lung Obstructive Pulmonary Disease (Asbestosis) (Emphysema) during inspiration of a normal Tidal Volume (VT) of 500 ml. Inspiration Expiration -5 Intrapleural Pressure (IPP) (cm of H20) -8 -15",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 56,
+      "slide_title": "Case interpretation",
+      "source_text": "Shipbuilder Bob Match the change in IPP that occurs in the Mr. Smoke Restrictive Pulmonary Disease healthy, obstructive & restrictive lung Obstructive Pulmonary Disease (Asbestosis) (Emphysema) during inspiration of a normal Due to enhanced lung \u201ctightness\u201d, Tidal Volume (VT) of 500 ml. Due to lost elasticity, more energy is needed to pull open the the energy needed to pull open the lungs is reduced lungs is reduced Inspiration Expiration obstructive -5 healthy restrictive Intrapleural Pressure (IPP) (cm of H20) -8 -15",
+      "anchor": [
+        "A restrictive lung requires a larger drop in intrapleural pressure to inspire the same tidal volume. An emphysematous lung requires a smaller drop because compliance is increased."
+      ],
+      "exam_cue": "Match the intrapleural pressure curve to healthy, obstructive, and restrictive lungs.",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 57,
+      "slide_title": "Case interpretation",
+      "source_text": "Shipbuilder Bob Mr. Smoke Restrictive Pulmonary Disease What is the difference in FRC between the Obstructive Pulmonary Disease (Asbestosis) (Emphysema) healthy, obstructive & restrictive lung?",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 58,
+      "slide_title": "Case interpretation",
+      "source_text": "Shipbuilder Bob Mr. Smoke Restrictive Pulmonary Disease What is the difference in FRC between the Obstructive Pulmonary Disease (Asbestosis) (Emphysema) healthy, obstructive & restrictive lung? FRC FRC",
+      "anchor": [
+        "Restriction lowers functional residual capacity. Obstruction raises it through increased residual volume and air trapping."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 59,
+      "slide_title": "Case interpretation",
+      "source_text": "Clinical Correlation \u2192 Skeletal Muscle Section Annie is an All-American collegiate swimmer. However, in the past few months her swimming performance in swim meets has rapidly declined due to abnormal increasing muscle fatigue and loss of strength. In her college classes, she is now often experiencing extreme fatigue in her hands and fingers when she writes. She has also begun to experience frequent eye strain and double vision. Concerned, Annie visits a neurologist. After conducting multiple test, the doctor diagnosis Annie has having myasthenia gravis. Which of the following would cause muscle fatigue and loss of strength? A) Rapid repeated acetylcholine release from the motor neuron into the NMJ B) Reduced activity of acetylcholinesterase in the NMJ C) Reduced quantity of nicotinic acetylcholine receptors on the motor end plate (sarcolemma) D) Increased binding of Ca2+ to troponin E) Activation of the ryanodine receptor in muscle fibers",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 60,
+      "slide_title": "Case interpretation",
+      "source_text": "Clinical Correlation \u2192 Skeletal Muscle Section Annie is an All-American collegiate swimmer. However, in the past few months her swimming performance in swim meets has rapidly declined due to abnormal increasing muscle fatigue and loss of strength. In her college classes, she is now often experiencing extreme fatigue in her hands and fingers when she writes. She has also begun to experience frequent eye strain and double vision. Concerned, Annie visits a neurologist. After conducting multiple test, the doctor diagnosis Annie has having myasthenia gravis. Which of the following would cause muscle fatigue and loss of strength? Restrictive lung disease can be caused by not only an abnormal lung, A) Rapid repeated acetylcholine release from the motor neuron into the NMJ but also by an abnormal chest cavity B) Reduced activity of acetylcholinesterase in the NMJ or neuronal disease that affects the C) Reduced quantity of nicotinic acetylcholine receptors on the motor end plate (sarcolemma) breathing muscles and prevents the D) Increased binding of Ca2+ to troponin lungs from fully opening. E) Activation of the ryanodine receptor in muscle fibers Myasthenia gravis causes (extrinsic) restrictive lung disease due to the inability of accessory muscles to expand appropriately during breathing",
+      "anchor": [
+        "Respiratory muscle weakness can create an extrapulmonary restrictive pattern because the patient cannot generate sufficient inspiratory force."
+      ],
+      "exam_cue": "",
+      "visual_heavy": true,
+      "refs": []
+    },
+    {
+      "source_slide": 61,
+      "slide_title": "Case interpretation",
+      "source_text": "Lecture Outline \u2022 Spirometry Introduction \u2022 Obstructive & Restrictive Lung Disease \u2022 Forced Expiration \u2022 Ventilators \u2022 Case Studies Detailed lecture objectives can be found in the supplemental notes that accompany this lecture.",
+      "anchor": [],
+      "exam_cue": "",
+      "visual_heavy": false,
+      "refs": []
+    }
+  ],
+  "handout_count": 35,
+  "annotation_crop_count": 42,
+  "selected_photos": [
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/Flow-volume loop in obstructive and restrictive lung diseases.jpg",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/lung-compliance-emphysema-vs-fibrosis.png",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/Pulmonary fibrosis.jpg"
+  ],
+  "validated": true,
+  "validated_at": "2026-08-21T15:51:44-04:00",
+  "generated_at": "2026-09-12T11:55:33-04:00"
+}

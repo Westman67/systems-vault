@@ -1,0 +1,370 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R10",
+  "generated_at": "2026-10-06T17:32:08-04:00",
+  "items": [
+    {
+      "emphasis_id": "R10-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understand glomerular size and charge selectivity and its effect on filtration.",
+      "source_wording": "The board exams love asking something about this glomerular filtration barrier ... make sure you understand it back and forth.",
+      "exact_scope": "Size/charge and consequences of barrier injury, not every disease example.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 2",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the review water-intake/output example and major water-loss routes.",
+      "source_wording": "Know these values. I’m probably going to ask you something that might pertain to this.",
+      "exact_scope": "The 70-kg course example and insensible loss, not a universal patient prescription.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know total-body-water compartments and approximate osmotic equilibrium near 290 mOsm/kg.",
+      "source_wording": "Total body water distribution, definitely know this ... you absolutely have to know that.",
+      "exact_scope": "42/28/11/3-L 70-kg example, EABV concept, and plasma osmolality.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Predict ECF–ICF shifts and EABV effects in dehydration versus isotonic volume depletion.",
+      "source_wording": "Critically important that you understand that ... absolutely understand that.",
+      "exact_scope": "Hypotonic sweat loss versus isotonic diarrhea and hypotonic replacement caveat.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 5",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know and use the core renal equations, including excretion, clearance, filtered load, and filtration fraction.",
+      "source_wording": "These are the equations you absolutely should know. You are going to see some of these on the quiz.",
+      "exact_scope": "Earlier-lecture equation overview; the single-nephron pressure equation is mainly a mechanistic framework.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Predict both TGF directions and the macula-densa mediators and arteriolar responses.",
+      "source_wording": "Absolutely know this. I guarantee you’re gonna see this on the quiz, on the exam ... Know these molecules.",
+      "exact_scope": "Low and high NaCl delivery, NO/prostaglandins versus ATP/adenosine, renin/Ang II; SNS is not intrinsic autoregulation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 11",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the main proximal-tubule transport categories and the Na⁺ gradient driving uptake.",
+      "source_wording": "Know these, and know how they’re ... dependent on the sodium gradient.",
+      "exact_scope": "Na⁺, water, bicarbonate, amino acids, drugs, glucose; not dozens of unnamed transporters.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 14",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Distinguish glucose appearance threshold from transport maximum and explain osmotic diuresis.",
+      "source_wording": "Know these numbers ... you’re going to see this, I guarantee you’re gonna see this.",
+      "exact_scope": "Threshold about 180–200 mg/dL; Tm 375 mg/min; graph splay, not an invented CKD-adjusted formula.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 15",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know TAL Na⁺/2Cl⁻/K⁺ transport and furosemide’s effect on salt gradient and water loss.",
+      "source_wording": "This is a big one to know ... Know that one, absolutely.",
+      "exact_scope": "NKCC and why a water-impermeable segment can affect downstream water excretion.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 16",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Explain distal NaCl delivery/ENaC flow effects that produce hypokalemia and metabolic alkalosis.",
+      "source_wording": "This is another kind of cornerstone to understand physiology.",
+      "exact_scope": "Bartter/Gitelman/loop/thiazide versus Liddle start points and downstream K⁺/H⁺ effects.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 17",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know the aldosterone pathway, ADH/AQP2 pathway, and central versus nephrogenic DI distinction.",
+      "source_wording": "Know these pathways. I’m gonna ask you something about this pathway ... Know the differences.",
+      "exact_scope": "Source-taught hormone and dilute-polyuria mechanisms, not full DI workup.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 19",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-12",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Interpret concentrated versus dilute urine from Uosm/Posm and the free-water-clearance sign.",
+      "source_wording": "What you need to know here is basically this ratio.",
+      "exact_scope": "Sign and ADH/water-balance meaning; not arithmetic calculation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 20",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-13",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know normal pH, pCO₂, and HCO₃⁻ ranges in the acid–base review.",
+      "source_wording": "Know those values. That’s critically important.",
+      "exact_scope": "RLS p. 35 normal targets and ranges.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 21",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-14",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the anion-gap cause table to classify metabolic acidosis.",
+      "source_wording": "Memorize this table of potential causes.",
+      "exact_scope": "High versus normal anion-gap direction, not invented detailed case histories.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 22",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-15",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Classify an ABG disorder and predict ABG directions from a named disorder.",
+      "source_wording": "If I give you some ABGs, tell me what the disorder is ... predict what the ABGs are going to be.",
+      "exact_scope": "Metabolic/respiratory acidosis or alkalosis and compensation direction.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 22",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-16",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know bladder storage/voiding nerves, receptors, and stress/urge/overflow distinctions.",
+      "source_wording": "Know that, know the different receptors, know the different innervation ... the whole cascade.",
+      "exact_scope": "RLS pp. 40–42 self-study; first-urge/fullness volumes are asked but absent from supplied material.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 22",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-17",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the membranous-nephropathy preview as a disease detail from this review.",
+      "source_wording": "You don’t have to make note of this, I’m just kind of foreshadowing.",
+      "exact_scope": "Only the membranous-nephropathy preview; retain barrier-injury concept.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 2",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-18",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The extra RPF-versus-GFR plateau explanation is not a quiz item.",
+      "source_wording": "I’m not going to ask you about this on the quiz.",
+      "exact_scope": "The added p. 17 graph explanation only, not arteriolar resistance or filtration fraction generally.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 9",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R10-EMPH-19",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Do not calculate the full free-water-clearance equation for this review; interpret the ratio.",
+      "source_wording": "I’m not going to ask you to make this calculation. Just understand this ratio.",
+      "exact_scope": "C_H2O arithmetic only; concentrated/dilute urine interpretation remains required.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 20",
+      "local_visible_destination": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

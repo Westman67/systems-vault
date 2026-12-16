@@ -1,0 +1,239 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E1",
+  "generated_at": "2026-11-23T18:07:08-05:00",
+  "items": [
+    {
+      "emphasis_id": "E1-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Thyroid C cells are endodermal, and the updated view is the one to use for examinations",
+      "source_wording": "you want to know that it's no longer the neural crest. Current review books will say for exams",
+      "exact_scope": "Thyroid parafollicular cell origin only",
+      "qualifiers": [
+        "Older textbooks may say neural crest"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 8; Lecture Slides p. 14",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the anterior pituitary cell names and the hormone each makes",
+      "source_wording": "they want you to know the names ... that's the nomenclature that you want to feel comfortable with",
+      "exact_scope": "Cell names and hormones, not the historical staining terms",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know which anterior pituitary cells are under negative regulation versus positive releasing factors",
+      "source_wording": "ultimately, you should know which is under a negative regulation, such as the lactotrophs with dopamine, versus the positive releasing factors affecting FSH, LH, ACTH, TSH, and growth hormone",
+      "exact_scope": "Sign of hypothalamic control for each anterior cell type",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "If vasopressin is made then copeptin is made, released equimolar, and it is a surrogate marker of vasopressin secretion",
+      "source_wording": "that's a really important point, because if you make vasopressin, you are making copeptin",
+      "exact_scope": "Copeptin and vasopressin only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 5; RLS p. 14",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Keep the names and locations of the thyroid transporters, thyroid peroxidase, and thyroglobulin for quick recall",
+      "source_wording": "certain names, transporters, thyroperoxidase, and these are terms that we used last year that should be, again, quick recall",
+      "exact_scope": "NIS, pendrin, TPO, thyroglobulin",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Follicular cell polarity matters, with the apical surface on the colloid and the basal surface on the vasculature and TSH receptor",
+      "source_wording": "So sideness is very important",
+      "exact_scope": "Thyroid follicular cell polarity",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 9",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understand the thyroid cancer terminology, with papillary and follicular from follicular cells and medullary from parafollicular cells",
+      "source_wording": "understanding the terminology is something of importance",
+      "exact_scope": "Cell of origin for the three named cancers",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The zona glomerulosa secretes the mineralocorticoid aldosterone in response to angiotensin II",
+      "source_wording": "your job is to know that it secretes a mineralocorticoid, and the major mineralocorticoid is the aldosterone",
+      "exact_scope": "Zona glomerulosa product and its regulation only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 13",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-09",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "The precise spatial distribution of anterior pituitary cell types need not be memorized, only that a clustering pattern exists",
+      "source_wording": "This is something that you probably should not know, as far as memorize. But recognize that there is a pattern",
+      "exact_scope": "Spatial map of anterior cell types",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 7; Lecture Slides p. 13",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-10",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Detailed POMC cleavage products are not covered, and general awareness of precursor processing is the takeaway",
+      "source_wording": "We're not going to get into it, I just want to heighten your awareness",
+      "exact_scope": "POMC cleavage products and pathways only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 7; Lecture Slides p. 12",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-11",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The pars tuberalis is limited to its description as a vascular sheath around the infundibulum",
+      "source_wording": "all I will say ... it's a vascular sheath around the infundibular. Not going to talk any more about that",
+      "exact_scope": "Pars tuberalis only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 6; Lecture Slides p. 11",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E1-EMPH-12",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Historical staining-based terms for anterior pituitary cells are not the focus",
+      "source_wording": "the neuroendocrinologists don't want, really, you to focus on that. They want you to know the names",
+      "exact_scope": "Acidophil and basophil terminology as a classification, not the broad staining pattern",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "source_location": "Transcript p. 6; Lecture Slides p. 11",
+      "local_visible_destination": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

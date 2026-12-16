@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R5",
+  "generated_at": "2026-10-02T20:49:07-04:00",
+  "items": [
+    {
+      "emphasis_id": "R5-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the low-pressure autoregulatory arteriole response, including NO/PGE₂/PGI₂ afferent dilation, myogenic reinforcement, and renin–AngII efferent constriction.",
+      "source_wording": "What’s the mechanism associated with afferent arteriolar dilation and efferent arteriolar constriction during TGF? You need to know this.",
+      "exact_scope": "Mechanistic TGF/myogenic answer to the low-pressure Mr. Krank prompt, not a promise that the patient has measured normal GFR.",
+      "qualifiers": [
+        "The lecturer describes efferent constriction as mild enough not to cancel afferent-flow gain."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Transcript Part 4 p. 2; RLS pp. 12, 39",
+      "local_visible_destination": "Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R5-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be familiar with the five constrictor and three dilator groups and how their competing effects alter renal flow and filtration.",
+      "source_wording": "I will be discussing the vasoactive factors, including their effects on RPF and GFR, that are important for you to be familiar with.",
+      "exact_scope": "The source-named vasoactive-factor groups and their context-dependent RPF/GFR effects; not a requirement to memorize unmentioned drugs or doses.",
+      "qualifiers": [
+        "The five constrictor groups count norepinephrine/epinephrine together; the three dilator groups count prostaglandins together."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R5 Autoregulation & Renal Hemodynamics (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3 p. 1; RLS pp. 17–29",
+      "local_visible_destination": "Renal/Lecture/R5 - Autoregulation & Renal Hemodynamics (Physiology)/R5 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Renal/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

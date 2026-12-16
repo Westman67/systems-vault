@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "lecture_id": "R1",
+  "generated_at": "2026-09-29T13:45:55-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1 Kidney Structure Quiz.pdf": "49ab6b2b379bffec064205cd00dedb27ae9d9dbcd002a7f61a72fe0b18bf3d09",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Kidney Structure Tran.pdf": "005bf8c3fc57a43b7479263baab42cf20e3071b1d07809cc2892bb4506575b45",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Osmolarity and Osmolarity Biochemistry Tran.pdf": "a0beb67a429e3d95b06b237234f63fddd04e1299534d387c17e76669c20a16c1",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Renal Histology Tran.pdf": "25b87e3e96d267e52239909519ad6c3244282f8f64860f460236df00ab04eff8",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure Lecture Slides.pdf": "409b118492bca8e1a60299f815eaa72b40b27c01bd45a7dc8c6c2c1bc7969db9",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure.pdf": "8513256d8e58a00687b8090829e4e03f114f564dabff91e30e3edef203b92091",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology Lecture Slides.pdf": "72aa1b397db0edf64b6f3838179b511e0baef4d9ca4b98845ae98f5536d5a4fe",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology.pdf": "3636356c86bc8b86e4ac579e0fde04f36fa0f62ae91afc2b050913860843e522",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.3 Review - Osmolarity and Osmolarity Biochemistry.pdf": "9f40e036b0ecd639e8da0045767a7533ce12473d054dada2ae83dd97dcc1fd0c"
+  },
+  "canonical_note": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md",
+  "routes": {
+    "detailed_notes": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Glomerular Filtration Selectivity.md",
+      "Renal/Study Material/Concepts/Renal Histology Recognition.md",
+      "Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R1 - Kidney Structure, Renal Histology and Osmolarity/lecturer-emphasis-ledger.json"
+  },
+  "cache_reuse": "none, first build",
+  "consolidation": "Repeated progressive histology labels combined into one recognition narrative. All distinct source quiz option teachings retained without regenerating stems.",
+  "source_reconciliations": [
+    "Transcript spelling normalization",
+    "S1 p4 final cortical label is a context-resolved juxtamedullary typo",
+    "S9 p6 Mg+ text corrected using same-page Mg2+ diagram and p15 valence",
+    "S5 p4 loop squamous language scoped to thin segments using histology images",
+    "S4 p5 mucosa corrected to muscularis using labeled image",
+    "S9 p9 1 L water versus final solution-volume distinction made explicit",
+    "S9 p14 glucose qualifier retained rather than flattening into universal ineffective-solute rule",
+    "Collecting-duct count and GBM pore dimensions retained as taught, not externally certified",
+    "Ureter three-muscle-layer description limited to illustrated segment"
+  ],
+  "not_created": {
+    "organisms": "No named qualifying organism across all sources.",
+    "drugs": "No individually important generic drug teaching.",
+    "integration": "Only one processed Renal lecture. Future structural-function synthesis may qualify with a second lecture.",
+    "quiz": "Requires separate full-prompt approval."
+  },
+  "unresolved": []
+}

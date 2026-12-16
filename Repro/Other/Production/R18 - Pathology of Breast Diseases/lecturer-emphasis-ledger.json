@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R18",
+  "generated_at": "2026-11-09T15:39:24-05:00",
+  "items": [
+    {
+      "emphasis_id": "R18-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The TDLU is hormonally responsive, milk producing, and most importantly the place where cancer arises",
+      "source_wording": "it's hormonally responsive, it's milk-producing, and most importantly, it's the place where cancer arises",
+      "exact_scope": "TDLU as the origin of breast cancer",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "source_location": "Transcript p. 1; RLS p. 4",
+      "local_visible_destination": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Inflammatory carcinoma can mimic benign inflammatory conditions, so keep that in mind because a benign inflammation goes away with treatment",
+      "source_wording": "Be aware of the fact that there is a type of carcinoma called inflammatory carcinoma that can mimic such conditions ... But keep that in mind",
+      "exact_scope": "Inflammatory carcinoma versus mastitis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "source_location": "Transcript pp. 3–4; RLS p. 15",
+      "local_visible_destination": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Compare usual duct hyperplasia (irregular spaces, streaming cells) with atypical duct hyperplasia (monomorphic cells, punched-out spaces), and keep the usual features in mind",
+      "source_wording": "Keep that in mind, because we're going to compare it with another type of hyperplasia",
+      "exact_scope": "Usual versus atypical duct hyperplasia",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "source_location": "Transcript p. 7; RLS pp. 28 and 31",
+      "local_visible_destination": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Popcorn calcifications are benign and reflect degeneration of a fibroadenoma",
+      "source_wording": "So, keep that in mind. When you hear about popcorn calcification, benign, it's a degeneration of a fibroadenoma",
+      "exact_scope": "Popcorn calcifications",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "source_location": "Transcript p. 8; RLS p. 35",
+      "local_visible_destination": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Spend time on the classification of breast cancer by ER, PR, and HER2 because it looks difficult at first",
+      "source_wording": "spend some time with this one, because it might look difficult in the beginning",
+      "exact_scope": "ER, PR, HER2 classification",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "source_location": "Transcript p. 9; RLS p. 46",
+      "local_visible_destination": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Axillary node status is the single most important prognostic factor",
+      "source_wording": "This is the single most important factor",
+      "exact_scope": "Prognostic factors",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "source_location": "Transcript p. 13; RLS p. 70",
+      "local_visible_destination": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A tumor with only 1% or 5% ER positivity should not be discarded because it is still positive and may respond to hormonal therapy",
+      "source_wording": "if you hear about a tumor that has only a 5% or 1% ER positive, don't discard it. It's still positive",
+      "exact_scope": "Low ER positivity",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R18 Pathology of Breast Diseases Tran.pdf",
+      "source_location": "Transcript p. 14; Lecture Slides p. 72",
+      "local_visible_destination": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

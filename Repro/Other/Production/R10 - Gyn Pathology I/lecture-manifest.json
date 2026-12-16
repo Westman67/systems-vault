@@ -1,0 +1,169 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. No objectives file, Lecture Notes file, or practice questions were supplied. RLS p. 7 is a book-cover screenshot with no educational text. The Lecture Slides run one page behind the RLS from about the vulvar section onward. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R10",
+  "title": "Gyn Pathology I",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I RLS.pdf",
+      "size": 8797800,
+      "mtime_ns": 1793673985505338517,
+      "sha256": "4551b5d9a4e6e8afe091dacad957c53bc8f11b8a57d4281310445bd7282a419e",
+      "page_count": 64
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Lecture Slides.pdf",
+      "size": 22598509,
+      "mtime_ns": 1794426076144398964,
+      "sha256": "2b814ec40df8539749bd700b33e60ce89196a19eaa997637ac006356e695afa7",
+      "page_count": 69
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R10 Gyn Pathology I Tran.pdf",
+      "size": 89825,
+      "mtime_ns": 1793678095711995608,
+      "sha256": "9e63e90c35a5506c8d3e43640dba0900d0c2725b6feae5455dd06c0c71daf6b5",
+      "page_count": 14
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Vaginitis and Genital Infection Discriminators.md",
+      "Repro/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R10 - Gyn Pathology I/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions.md",
+      "Repro/Study Material/Conditions/Cancer.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-03T14:32:51-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R10",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R10/_extraction_index.csv",
+    "source_sha256": {
+      "R10 Gyn Pathology I RLS.pdf": "4551b5d9a4e6e8afe091dacad957c53bc8f11b8a57d4281310445bd7282a419e"
+    },
+    "image_count": 102,
+    "reviewed_count": 102,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Bacterial Vaginosis Clue Cells Pap Smear - Histology.png",
+      "Bartholin Cyst Wall Lining - Histology.png",
+      "Bartholin Duct and Vulvar Anatomy - Diagram.png",
+      "Candida Shish Kebab Pap Smear - Histology.png",
+      "Candida Superficial Microabscess - Histology.png",
+      "Candida albicans Culture - Diagram.png",
+      "Candida in Tissue Biopsy - Histology.png",
+      "Classic VIN and Basaloid Vulvar Carcinoma - Diagram.png",
+      "Classic vs Differentiated VIN full slide - Diagram.png",
+      "Clue Cell Gram Stain - Histology.png",
+      "Clue Cells Wet Prep - Histology.png",
+      "Condyloma Acuminatum Anogenital HPV - Clinical Photo.png",
+      "Condyloma Exophytic Papillary Architecture - Histology.png",
+      "Condyloma Koilocytes - Histology.png",
+      "Female Genital Tract Frontal Section - Diagram.png",
+      "Gynecologic Pathology Overview Map - Diagram.png",
+      "HSV Genital Lesions - Clinical Photo.png",
+      "HSV Lip Lesion - Clinical Photo.png",
+      "HSV Multinucleated Cell Molding - Histology.png",
+      "HSV Pap Smear Multinucleation - Histology.png",
+      "Herpes Blister Epidermal Destruction - Histology.png",
+      "Herpes Multinucleated Cells with Viral Inclusions - Histology.png",
+      "Lactobacilli Pap Smear - Histology.png",
+      "Normal Squamous Epithelium Maturation - Histology.png",
+      "Normal Vaginal Epithelial Cells Gram Stain - Histology.png",
+      "Normal Vaginal Flora Pap Smear - Histology.png",
+      "Papillary Fibrovascular Core Definition - Diagram.png",
+      "Papillary Hidradenoma - Histology.png",
+      "Parabasal Cell Size Reference - Diagram.png",
+      "Penile Lichen Sclerosus - Clinical Photo.png",
+      "Penile Lichen Sclerosus Histology - Histology.png",
+      "Premenopausal vs Postmenopausal Vaginal Mucosa - Histology.png",
+      "Squamous Hyperplasia - Histology.png",
+      "Squamous Hyperplasia Hyperkeratosis - Histology.png",
+      "Trichomonas Pap Smear - Histology.png",
+      "Trichomonas Pap Smear with Arrows - Histology.png",
+      "Trichomonas Wet Mount - Histology.png",
+      "Trichomonas vaginalis Morphology - Histology.png",
+      "Vaginal Intraepithelial Neoplasia - Histology.png",
+      "Vaginal Intraepithelial Neoplasia p16 Immunostain - Histology.png",
+      "Vaginal Leiomyoma - Gross.png",
+      "Vaginal Squamous Carcinoma - Histology.png",
+      "Vulvar Lichen Sclerosus - Clinical Photo.png",
+      "Vulvar Lichen Sclerosus Histology - Histology.png",
+      "Vulvar Paget Cells - Histology.png",
+      "Vulvar Paget Disease - Clinical Photo.png",
+      "Vulvar Squamous Carcinoma - Histology.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R10",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R10",
+    "secondary_crops_used": [],
+    "retained_media_only": [
+      "HSV Genital Lesions - Clinical Photo.png"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R10"
+  },
+  "third_party_photos": {
+    "lecture_folder": null,
+    "media_copy_root": "Repro/Other/Media/3rd Party/R10",
+    "embedded": [
+      "Bartholin cyst - Clinical Photo.png",
+      "Vaginal tumors table - Diagram.png",
+      "Vulvar pathology table - Diagram.png",
+      "Vulvar squamous cell carcinoma - Clinical Photo.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Bartholin cyst - Clinical Photo.png",
+          "Vaginal tumors table - Diagram.png",
+          "Vulvar pathology table - Diagram.png",
+          "Vulvar squamous cell carcinoma - Clinical Photo.png"
+        ]
+      }
+    ]
+  }
+}

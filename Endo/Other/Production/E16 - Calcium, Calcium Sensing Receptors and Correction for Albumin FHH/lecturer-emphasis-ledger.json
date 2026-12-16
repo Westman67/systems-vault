@@ -1,0 +1,218 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E16",
+  "generated_at": "2026-11-28T22:40:41-05:00",
+  "items": [
+    {
+      "emphasis_id": "E16-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Always report corrected calcium and order albumin with calcium, either separately or in a comprehensive metabolic panel, in hypocalcemic and hypercalcemic patients",
+      "source_wording": "So always make sure that you order albumin or CMP when you are following calcium level in your patient",
+      "exact_scope": "Order albumin with calcium and report corrected calcium using the correction formula",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript pp. 2–3, Lecture Slides p. 6",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Treat acute symptomatic hypocalcemia, QT prolongation, or an acute fall in corrected calcium to 7.5 mg/dL or less with IV calcium",
+      "source_wording": "Because we tend to treat with IV calcium",
+      "exact_scope": "IV calcium for carpopedal spasm, laryngospasm, bronchospasm, seizures, prolonged QT, or corrected calcium of 7.5 mg/dL or less",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "RLS p. 15, Transcript p. 5, Lecture Slides p. 13",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Measure PTH early in hypocalcemia, because it is the first laboratory test and separates PTH-mediated from non-PTH-mediated disease",
+      "source_wording": "always make sure that you order PTH. This is the first lab that you need to order",
+      "exact_scope": "PTH is the first test in hypocalcemia",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript pp. 5–6, Lecture Slides p. 13",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Always check magnesium in hypocalcemia and correct hypomagnesemia, because severe deficiency makes calcium hard to correct",
+      "source_wording": "So make sure that you always take a look at the magnesium when you are dealing with a patient with hypocalcemia",
+      "exact_scope": "Check magnesium in every hypocalcemic patient and correct hypomagnesemia at the same time",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript pp. 3, 5, Lecture Slides p. 13",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Obtain an ECG in hypocalcemia, with about 440 ms as the general upper reference for the QT interval, and remember that hypocalcemia prolongs the QT interval while hypercalcemia shortens it",
+      "source_wording": "It is important to check EKG and order EKG to just make sure that your patient will not develop prolonged QT interval",
+      "exact_scope": "ECG in hypocalcemia, QT upper reference about 440 ms, and opposite QT effects of low and high calcium",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript p. 5, Lecture Slides p. 10",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Remember the HAM mnemonic for autoimmune polyendocrine syndrome type 1, which is hypoparathyroidism, adrenal insufficiency, and mucocutaneous candidiasis",
+      "source_wording": "you can remember as a classic triad like H-A-M",
+      "exact_scope": "HAM triad of APS-1 caused by AIRE gene mutation",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript p. 4, Lecture Slides p. 14",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "PTH is the first test to order in hypercalcemia, and PTH must be interpreted relative to the concurrent calcium, so a normal PTH with high calcium is inappropriately normal",
+      "source_wording": "the first thing that you have to order after diagnosis of hypercalcemia is parathyroid hormone",
+      "exact_scope": "PTH first in hypercalcemia and the meaning of an inappropriately normal PTH",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript pp. 6, 9, Lecture Slides p. 16",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Hypercalcemia can mimic myocardial infarction on ECG through ST-T abnormalities, so assess the QT interval, the distribution of changes, and cardiac biomarkers",
+      "source_wording": "hypercalcemia can mimic MI on EKG",
+      "exact_scope": "Hypercalcemia mimicking myocardial infarction on ECG",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript p. 8, Lecture Slides p. 19",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish familial hypocalciuric hypercalcemia from primary hyperparathyroidism, with a 24-hour urine calcium and the calcium-to-creatinine clearance ratio, and rule it out before sending a patient to surgery",
+      "source_wording": "it is really important to differentiate FHH from primary hyperparathyroidism because of the treatment",
+      "exact_scope": "FHH versus primary hyperparathyroidism before parathyroidectomy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript pp. 7, 9, Lecture Slides pp. 20–21, 24",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Measure PTH before ordering PTHrP, because PTHrP testing makes sense only when endogenous PTH is suppressed and malignancy is suspected",
+      "source_wording": "first step is always distinguish between parathyroid mediated and non-parathyroid mediated",
+      "exact_scope": "Order PTHrP only after PTH shows non-parathyroid-mediated hypercalcemia",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript p. 8, Lecture Slides p. 22",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E16-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Avoid excess dietary calcium without eliminating it completely, because too much restriction can raise PTH",
+      "source_wording": "make sure that you do not tell your patient to stop taking any calcium through diet",
+      "exact_scope": "Do not remove dietary calcium entirely in mild or moderate hypercalcemia",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E16 E16 Calcium, Calcium Sensing receptors and Correction for Albumin FHH Tran.pdf",
+      "source_location": "Transcript p. 9, Lecture Slides p. 23",
+      "local_visible_destination": "Endo/Lecture/E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

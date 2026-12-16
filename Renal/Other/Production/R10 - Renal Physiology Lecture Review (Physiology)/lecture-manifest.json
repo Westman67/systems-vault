@@ -1,0 +1,86 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R10",
+  "title": "Renal Physiology Lecture Review (Physiology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Rls.pdf",
+      "size": 8211056,
+      "mtime_ns": 1791321779758856284,
+      "sha256": "f64570a71dc6eddeab5135d0a31b1e6a4f3e9ffd59ac0ed2af8a12516d4f8e1c",
+      "page_count": 43
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Tran.pdf",
+      "size": 126850,
+      "mtime_ns": 1791300281754649930,
+      "sha256": "c9940edae33f58b430c1cb89d7cafb453029e5f6cf3a113181f16a21eca88a5f",
+      "page_count": 23
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R10 Renal Physiology Lecture Review (Physiology) Lecture Slides.pdf",
+      "size": 12770317,
+      "mtime_ns": 1791321622199782092,
+      "sha256": "0d2b0831d505aa588f68f4b901edf60611ecdb6777d6f0a239efa4abeb452842",
+      "page_count": 30
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R10 - Renal Physiology Lecture Review (Physiology)/R10 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Micturition and Bladder Control.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R10 - Renal Physiology Lecture Review (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-06T18:06:15-04:00",
+    "source_cautions": [
+      "Transcript p. 1 and Lecture Slides p. 2 disagree on a collecting-duct count; the associated per-duct nephron estimate is internally inconsistent, so it is not treated as a settled value.",
+      "RLS p. 40 requests first-urge and full-bladder volumes, but the three R10 sources do not provide them.",
+      "RLS p. 15 epidemiologic figures are recorded as course statements rather than current-verified statistics."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R10 - Renal Physiology Lecture Review (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R10 - Renal Physiology Lecture Review (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 28,
+    "selected": 14,
+    "exact_duplicates_skipped": 0,
+    "near_duplicates_skipped": 2,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No existing library image fully reproduces the R10 high/low NaCl TGF mediator arrows or the distal-flow-to-hypokalemic-alkalosis chain; use the original RLS and detailed note for those mechanisms."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null,
+    "user_reported_no_lecture_specific_photos": true,
+    "user_reported_at": "2026-10-06T18:06:15-04:00",
+    "handoff_note": "User reports no R10-specific photos; no R10 Picture Quiz import or question generation is planned from this handoff."
+  }
+}

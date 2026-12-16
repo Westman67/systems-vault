@@ -1,0 +1,134 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R4",
+  "title": "Renal Plasma Flow (Physiology)",
+  "sources": [
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) - Part 2 Tran.pdf",
+      "size": 25131,
+      "mtime_ns": 1790894442602360530,
+      "sha256": "58a0a51c4dc0104eb45c1fc6c3618035b0480d05c9ece7254e2644b95a97d1c6",
+      "page_count": 3
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) - Part 3 Tran.pdf",
+      "size": 31740,
+      "mtime_ns": 1790895329973512820,
+      "sha256": "0f32aa32d2041259035b331b0d0c069e050d719ca869a63335a7e6b4a5b9fc0a",
+      "page_count": 4
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) - Part 4 Tran.pdf",
+      "size": 26623,
+      "mtime_ns": 1790896170612955538,
+      "sha256": "bec2fe0574a6259de91ee8d35c587ee788c25bdfa0ee8692788ac5beb4cb96f8",
+      "page_count": 3
+    },
+    {
+      "kind": "extra-slide",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) Extra Slide.pdf",
+      "size": 321640,
+      "mtime_ns": 1790884791470183221,
+      "sha256": "f81088a13cd718366d529fe035432b80f98cf88c50da4a2b2cbbab7dfa42130c",
+      "page_count": 1
+    },
+    {
+      "kind": "professor-notes",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) Lecture Notes.pdf",
+      "size": 702259,
+      "mtime_ns": 1790884644148217410,
+      "sha256": "baec0776dc884be0bf7b73749bd97c661b101a8933bc0e3be136eede26145bc6",
+      "page_count": 10
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) Lecture Slides.pdf",
+      "size": 4473316,
+      "mtime_ns": 1790896411283689614,
+      "sha256": "720da23e905dc81beae80990bec9209eeec2ec4a4d05ed2946fd20a6f5d610f9",
+      "page_count": 15
+    },
+    {
+      "kind": "quiz",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) Quiz.pdf",
+      "size": 310322,
+      "mtime_ns": 1790884644878651882,
+      "sha256": "f83ff6c441f7da3266dfa24114a3a5d8880636851527a87d7edb9594b61005d1",
+      "page_count": 3
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) RLS.pdf",
+      "size": 857431,
+      "mtime_ns": 1790884641442355668,
+      "sha256": "573c8a7ec7eaadd5388975da4f76c83eae078c3da18ba0884e1ce94fb9f476f2",
+      "page_count": 26
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance.md",
+      "Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R4 - Renal Plasma Flow (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-01T19:20:55-04:00",
+    "source_conflicts": [
+      "Lecture Notes p. 6 prose says afferent dilation increases FF, conflicting with its table, RLS, transcript, and Lecture Slides; flagged in notes."
+    ],
+    "quiz_printed_unit_caution": "The source Quiz uses unusually large printed mEq/mL and mg/mL concentrations; arithmetic is preserved without treating them as clinical reference values."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R4 - Renal Plasma Flow (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R4 - Renal Plasma Flow (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 14,
+    "selected": 1,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No master-library image exactly reproduces the course-specific afferent/efferent RPF–Pgc–GFR–FF table; one user RLS capture exists separately in Picture Quiz/Renal/Manual/R4.",
+      "No master-library image reproduces the capillary-length πgc curves and fixed-GFR comparison at RPF 240, 600, and 1,200 mL/min.",
+      "No master-library Fick-balance or RBF/FF worked-equation visual matched the R4 source."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R4",
+    "capture_inventory": [
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R4/Changes in arteriole resistance alters RPF and GFR.png",
+        "sha256": "8c67d29e2bc019de57d735004beac55ea379c2be0c2a13e8e61a728e15d3d8c4",
+        "size": 1075335
+      }
+    ],
+    "quiz_status": "not_generated; separate review and prompt approval required"
+  }
+}

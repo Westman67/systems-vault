@@ -1,0 +1,142 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. R6 covers Parts 3 and 4 of the pregnancy physiology series as its own lecture with its own RLS of 11 pages numbered as slides 24 to 34. R5 had previously folded these slides in, and R5 keeps that coverage. No lecture video, objectives file, or Lecture Notes file was supplied for R6, and the R5 Lecture Notes and objectives remain with R5. The practice question set is shared across R5 to R7, so R6 records questions 7 to 9, 14, 16, and 18 to 23 and leaves the rest to their own lectures. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R6",
+  "title": "Physiology of Pregnancy (Part 3 and 4)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 & 4) RLS.pdf",
+      "size": 1470438,
+      "mtime_ns": 1793668265022522882,
+      "sha256": "eacf14c281ea3d5727f433c2f17c3f6c47edd19f622cf0ec9eec3184d50f46ae",
+      "page_count": 11
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 and 4) Lecture Slides.pdf",
+      "size": 2313072,
+      "mtime_ns": 1794426083680343167,
+      "sha256": "03ea8832315fbf3793b7b25c43581168097a1a38210c2e022e17f115c1d8fbcd",
+      "page_count": 21
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 & 4) Tran.pdf",
+      "size": 40810,
+      "mtime_ns": 1793668117927744927,
+      "sha256": "be77599595a02da58397b02a24b53044f0007934f4ba486516b146308e2cd96c",
+      "page_count": 6
+    },
+    {
+      "kind": "practice_questions_unanswered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 & 4) PQ no answers.pdf",
+      "size": 172380,
+      "mtime_ns": 1793203031595842667,
+      "sha256": "3d639afc89ef68154c2e1f4777371c6f8cbc9dbd616bfcf73a5b07cb63faa375",
+      "page_count": 6
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 & 4) PQ with answers.pdf",
+      "size": 245681,
+      "mtime_ns": 1793202952195897861,
+      "sha256": "ec975f454ccc5998b466b8a30639c5c872560e4a3575d7e8959ea657d5493290",
+      "page_count": 9
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback.md",
+      "Repro/Study Material/Concepts/Phases of Parturition and Stages of Labor.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R6 - Physiology of Pregnancy (Part 3 and 4)/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-02T20:19:22-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R6",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R6/_extraction_index.csv",
+    "source_sha256": {
+      "R6 Physiology of Pregnancy (Part 3 & 4) RLS.pdf": "eacf14c281ea3d5727f433c2f17c3f6c47edd19f622cf0ec9eec3184d50f46ae"
+    },
+    "image_count": 15,
+    "reviewed_count": 15,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Hormone Levels Across Pregnancy to Parturition - Diagram.png",
+      "Fetal Hypothalamic Pituitary Adrenal Axis - Diagram.png",
+      "Cervical Stretch Oxytocin Positive Feedback - Diagram.png",
+      "Phases of Parturition and Stages of Labor full slide - Diagram.png",
+      "Hormones of Pregnancy Graph - Diagram.png",
+      "Mammary Gland Structure and Milk Ejection full slide - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R6",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R6",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  },
+  "third_party_photos": {
+    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R6",
+    "media_copy_root": "Repro/Other/Media/3rd Party/R6",
+    "embedded": [
+      "Cervical effacement & dilation - Diagram.jpg",
+      "Hormonal changes in pregnancy - Diagram.jpg",
+      "Hormones of the posterior pituitary gland - Table.png",
+      "Hypothalamic-pituitary axis- oxytocin - Diagram.jpg",
+      "Lactation table - Diagram.png",
+      "Milk production - Diagram.png",
+      "Normal breast - Diagram and Histology.jpg",
+      "Prolactin & amenorrhea - Diagram.jpg",
+      "Prolactin function - Diagram.png",
+      "Stimulation of milk production and ejection - Diagram.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Lactation table - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R14",
+  "generated_at": "2026-10-13T10:55:00-04:00",
+  "items": [
+    {
+      "emphasis_id": "R14-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be familiar with the renal clinical-presentation terms and understand that they can coexist, including CKD with superimposed AKI.",
+      "source_wording": "just be familiar with these terms, but also understand that these terms can sometimes be found together",
+      "exact_scope": "The introductory clinical and laboratory presentation terms listed in R14, not a claim that each is a distinct disease or that later disease-specific histology is already taught.",
+      "qualifiers": [
+        "The lecturer's example is CKD with superimposed AKI."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R14 Intro to Renal Pathology Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R14 - Intro to Renal Pathology/R14 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R30",
+  "title": "Acid-Base Balance",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R30 Acid-Base Balance RLS.pdf",
+      "size": 7471718,
+      "mtime_ns": 1792169777417921414,
+      "sha256": "7040d968c0ad40a40a6c52f7141f47763c328dba4eb26a8acdd4c57d3323eec6",
+      "page_count": 50
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R30 Acid-Base Balance Lecture Slides.pdf",
+      "size": 12320728,
+      "mtime_ns": 1792175621921133397,
+      "sha256": "2eaf5b8f910617a4f38115c3832fa95d0f3ed6c8103fca9689877687b9df5c57",
+      "page_count": 56
+    },
+    {
+      "kind": "prelecture",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R30 Acid-Base Balance Pre Lecture.pdf",
+      "size": 1774326,
+      "mtime_ns": 1792169774761522835,
+      "sha256": "6ead41d5af06a22d1761dd3b7e3af14bd58fb0692cc49a842a1038e57f7d59ac",
+      "page_count": 11
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R30 Acid-Base Balance Tran.pdf",
+      "size": 99624,
+      "mtime_ns": 1792175640986328583,
+      "sha256": "6cd42b4f7c6bd066afafc1c4423d5afb161b56ee40026480d58e1b39ded5c1c0",
+      "page_count": 18
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R30 - Acid-Base Balance/R30 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "topics": [
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R30 - Acid-Base Balance/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-17T12:36:43-04:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance",
+    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "7040d968c0ad40a40a6c52f7141f47763c328dba4eb26a8acdd4c57d3323eec6",
+      "LectureSlides": "2eaf5b8f910617a4f38115c3832fa95d0f3ed6c8103fca9689877687b9df5c57",
+      "PreLecture": "6ead41d5af06a22d1761dd3b7e3af14bd58fb0692cc49a842a1038e57f7d59ac"
+    },
+    "image_count": 120,
+    "reviewed_count": 120,
+    "verified": true
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R30 - Acid-Base Balance",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R30 - Acid-Base Balance/_pictures-by-lecture.json",
+    "candidates_inspected": 10,
+    "selected": 7,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No separate local master image specifically showing the R30 urine-anion-gap/NH4 recycling teaching; RLS study visuals cover it."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

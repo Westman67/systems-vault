@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R11",
+  "generated_at": "2026-10-06T18:10:00-04:00",
+  "items": [
+    {
+      "emphasis_id": "R11-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know lower-tract anatomy and definitions, pelvic/hypogastric/pudendal sequencing, pelvic stretch afferents, guarding, voiding, voluntary control, and course volume landmarks.",
+      "source_wording": "Specific Points to Learn (what you need to know); You should understand the following points of the control of micturition",
+      "exact_scope": "Self-Study Guide objectives 1–5, not every detail in the supplemental BB lecture or optional review paper.",
+      "qualifiers": ["The guide provides approximately 200 mL for reflex activation and over 800–1000 mL for extreme-fullness override; the user visual review provides other approximate landmarks."],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
+      "source_location": "Self-Study Guide p. 1",
+      "local_visible_destination": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Physiology.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R11-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish stress, urge, and overflow incontinence and explain how brain or cord injury can produce urge or overflow.",
+      "source_wording": "Describe the differences between stress, urge and overflow incontinence. Describe how spinal cord injury (or a brain injury) may cause urge or overflow incontinence.",
+      "exact_scope": "Self-Study Guide objective 6, including the dual possible suprasacral patterns.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
+      "source_location": "Self-Study Guide p. 1",
+      "local_visible_destination": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Clinical.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R11-EMPH-03",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Reading the entire Fowler review paper is not required; use relevant sections to clarify unclear micturition mechanisms.",
+      "source_wording": "You are not required to read the entire paper, but instead use it gain understanding on specific areas of micturition that were not clear to you.",
+      "exact_scope": "Entire optional Fowler paper only; does not remove any R11 self-study objective.",
+      "qualifiers": ["The paper is an optional explanatory reference, not an exam-content replacement."],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R11 Micturition Self Study Guide.pdf",
+      "source_location": "Self-Study Guide p. 2",
+      "local_visible_destination": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md#Not Required",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Physiology.md", "section": "Not Required"}],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

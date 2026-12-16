@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R4",
+  "generated_at": "2026-10-01T19:19:59-04:00",
+  "items": [
+    {
+      "emphasis_id": "R4-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Learn the full afferent/efferent resistance relationships among RPF, Pgc, GFR, and filtration fraction, including the excessive-efferent-constriction caveat.",
+      "source_wording": "It is important that you understand all of this information in the slide. This is key. This is a cornerstone ... Make sure that you learn this very well.",
+      "exact_scope": "The four-parameter arteriolar-resistance table and the subsequent oncotic qualification, not every vascular pressure percentage.",
+      "qualifiers": [
+        "Simple efferent-constriction GFR increase is limited when RPF falls enough to raise capillary oncotic pressure substantially."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R4 Renal Plasma Flow (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3 p. 4; RLS pp. 16, 23–24",
+      "local_visible_destination": "Renal/Lecture/R4 - Renal Plasma Flow (Physiology)/R4 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E12",
+  "generated_at": "2026-12-01T14:46:04-05:00",
+  "items": [
+    {
+      "emphasis_id": "E12-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Iodine deficiency in a woman with a colloid goiter can cause congenital hypothyroidism in her baby, and cretinism is the most preventable cause of intellectual disability worldwide, which the lecturer calls the most important thing to remember",
+      "source_wording": "the most important thing to remember",
+      "exact_scope": "Iodine deficiency colloid goiter in pregnancy and cretinism",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "source_location": "Tran p. 10, RLS pp. 49–50",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Focus on the common causes of hyperthyroidism, Graves disease as the most common, toxic multinodular goiter, and toxic adenoma",
+      "source_wording": "I would just focus on the common ones on the top",
+      "exact_scope": "The three common causes of hyperthyroidism",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "source_location": "Tran p. 4, RLS p. 17",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Riedel thyroiditis is very rare but very important to understand, because the dense fibrosis goes outside the capsule while the fibrosis of Hashimoto thyroiditis does not",
+      "source_wording": "it's very important that we understand it",
+      "exact_scope": "Riedel thyroiditis against Hashimoto thyroiditis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "source_location": "Tran p. 9, RLS pp. 45–47, Lecture Slides pp. 30, 38–40",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The thyroid autoantibodies are non-monoclonal mixtures that wax and wane, so Hashimoto thyroiditis and Graves disease can coexist or convert and patients need frequent follow-up with hormone doses titrated",
+      "source_wording": "to emphasize, these are non-monoclonal antibodies",
+      "exact_scope": "Non-monoclonal autoantibodies in autoimmune thyroid disease",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "source_location": "Tran pp. 6–7, RLS pp. 24–25, 27",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The fractured dense colloid of a resting follicle is an artifact but a very important one, because it shows the gland is not working at a normal rate",
+      "source_wording": "it's a very important artifact",
+      "exact_scope": "Fractured colloid in resting follicles",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "source_location": "Tran p. 2, RLS p. 5",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-06",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Thyroglobulin antibodies are not tested in autoimmune disease, and their main role is post-cancer surveillance",
+      "source_wording": "we don't test for those in autoimmune diseases",
+      "exact_scope": "Thyroglobulin antibodies",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "source_location": "Tran p. 7, Lecture Slides pp. 22, 25, RLS pp. 28–29",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-07",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The detailed normal anatomy of the thyroid was covered in other lectures, so only the key clinical points are needed",
+      "source_wording": "you've done that probably in other lectures",
+      "exact_scope": "Normal thyroid anatomy details",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "source_location": "Tran p. 1, RLS p. 3",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-08",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Of the uncommon causes of hyperthyroidism the lecturer mentions only iatrogenic or exogenous thyroid hormone intake",
+      "source_wording": "the only one I would like to mention here is",
+      "exact_scope": "Uncommon causes of hyperthyroidism",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "source_location": "Tran p. 4, RLS p. 17",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer emphasizes TPO antibodies and TSH-receptor antibodies as the more useful biomarkers for separating autoimmune thyroid diseases",
+      "source_wording": "The lecturer emphasizes thyroid peroxidase antibodies (TPOAb) and TSH receptor antibodies (TRAb) as the more useful biomarkers",
+      "exact_scope": "TPOAb and TRAb as the more useful antibody tests",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Autoimmune Thyroid Disorders, Multinodular Goiter Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 22, RLS pp. 26–27",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Of the uncommon causes of hyperthyroidism the lecturer specifically emphasizes exogenous thyroid hormone intake, and a patient on replacement needs periodic dose titration to avoid iatrogenic thyrotoxicosis",
+      "source_wording": "the lecturer specifically emphasizes exogenous thyroid hormone intake",
+      "exact_scope": "Exogenous thyroid hormone as the emphasized uncommon cause",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Autoimmune Thyroid Disorders, Multinodular Goiter Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 14, Tran p. 4, RLS p. 17",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer particularly emphasizes that Hashimoto thyroiditis can coexist with or follow Graves disease, so consider it when thyroid function changes during long-term follow-up",
+      "source_wording": "particularly emphasizes the potential coexistence or subsequent development of Hashimoto thyroiditis",
+      "exact_scope": "Hashimoto thyroiditis coexisting with or following Graves disease",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Autoimmune Thyroid Disorders, Multinodular Goiter Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 27, RLS p. 31",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-12",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer emphasizes that nuclear enlargement, spindle-shaped morphology, and atypia in Hashimoto thyroiditis may be reactive and should not automatically be read as malignancy on fine needle aspiration",
+      "source_wording": "The lecturer emphasizes that nuclear enlargement, spindle-shaped morphology, and cellular atypia may represent reactive changes",
+      "exact_scope": "Reactive atypia in Hashimoto thyroiditis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Autoimmune Thyroid Disorders, Multinodular Goiter Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 32, RLS p. 38",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E12-EMPH-13",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer emphasizes that exclusive use of non-iodized salt such as Himalayan salt can cause iodine deficiency even in otherwise iodine-sufficient regions",
+      "source_wording": "The lecturer emphasizes that exclusive use of non-iodized salts, such as Himalayan salt",
+      "exact_scope": "Non-iodized salt as a cause of iodine deficiency",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Autoimmune Thyroid Disorders, Multinodular Goiter Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 41, Tran p. 10, RLS p. 49",
+      "local_visible_destination": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

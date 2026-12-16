@@ -1,0 +1,119 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P35",
+  "title": "Acute Respiratory Failure",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) RLS.pdf",
+      "size": 1384423,
+      "mtime_ns": 1788968149006180334,
+      "sha256": "a9fe788fe952a6ffa3b5fe19cf89f8237cf96b11758db20f43dc5e123915656e",
+      "page_count": 26
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Lecture Slides.pdf",
+      "size": 6306520,
+      "mtime_ns": 1789087547499301274,
+      "sha256": "60a40aca2402b00cf54f3e905583a1b5057ceb042bfc7846a15d6dff67ac9710",
+      "page_count": 18
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P35 Acute Respiratory Failure (Pathology) Tran.pdf",
+      "size": 79097,
+      "mtime_ns": 1789087560490354490,
+      "sha256": "09a64b128578c1490abef7ee25e5696ae38170bf1dc31a1e0c71b022e6afa566",
+      "page_count": 13
+    }
+  ],
+  "source_slide_count": 26,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "detailed_notes": "Pulmonary/Lecture/P35 - Acute Respiratory Failure/P35 - Detailed Notes.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How alveolar ventilation determines PaCO2.md",
+      "Pulmonary/Study Material/Concepts/How the respiratory equation of motion separates resistive and elastic loads.md",
+      "Pulmonary/Study Material/Concepts/How positive pressure ventilation changes lung pressures.md",
+      "Pulmonary/Study Material/Concepts/How diffuse alveolar damage produces the phases and outcome of ARDS.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How controller pump and gas exchanger failure localize acute respiratory failure.md",
+      "Pulmonary/Study Material/Integration/How physiology pathology and imaging localize restrictive lung disease.md"
+    ],
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P35 - Acute Respiratory Failure/lecturer-emphasis-ledger.json",
+    "lecture_extraction": "Pulmonary/Other/Production/P35 - Acute Respiratory Failure/lecture-extraction.json",
+    "lecture_synthesis": "Pulmonary/Other/Production/P35 - Acute Respiratory Failure/lecture-synthesis.json"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "Built from the complete authentic RLS, independently annotated Lecture Slides, and transcript; no prior P35 structured cache was reused."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P35",
+      "result": "PASS",
+      "checked_at": "2026-09-10T21:10:45-04:00"
+    }
+  },
+  "integration_candidates": [],
+  "omissions": [
+    "No qualifying named bacterium, virus, fungus, or parasite appeared in the scoped sources; no organism review change was made."
+  ],
+  "downstream_changes": {
+    "study_guide": [
+      "added P35 marker-bounded exam-core section"
+    ],
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "added two P35 concepts and updated two existing concepts"
+    ],
+    "drugs": [],
+    "integration": [
+      "added acute respiratory failure localization synthesis",
+      "updated restrictive-disease localization with an acute-decompensation bridge"
+    ],
+    "organisms": [],
+    "diagrams": [
+      "added controller–pump–gas exchanger localization flowchart in the canonical detailed note"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P27",
+  "title": "Radiology of Pulmonary Infections and Lung Cancer",
+  "sources": [
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung Lecture Slides.pdf",
+      "size": 22109599,
+      "mtime_ns": 1788406926033986401,
+      "sha256": "8b80c0e750c6813be3ffa957d67f4001fcfd3b2f02dceef891ad5bffead5c157",
+      "page_count": 48
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung RLS.pdf",
+      "size": 6244888,
+      "mtime_ns": 1788366437084951662,
+      "sha256": "39874b2c717438ab8cfc21a93bd904478bd32d4944ff37ee8726460ea7021ba6",
+      "page_count": 48
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung Tran.pdf",
+      "size": 73767,
+      "mtime_ns": 1788406670276642437,
+      "sha256": "6c8d82ff3ac32322fb3f7bd6483f9756183fb2be70a7daab639413026361b24e",
+      "page_count": 12
+    },
+    {
+      "kind": "supplementary-review",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.2 CXR Final Review.pdf",
+      "size": 1878929,
+      "mtime_ns": 1788368204000705425,
+      "sha256": "38852f76683e8c441b3c0e72653d7487e073a15a34e1d2cf4bac31029143b4e0",
+      "page_count": 28
+    }
+  ],
+  "source_slide_count": 48,
+  "outputs": {
+    "detailed_notes": "Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How chest radiographic patterns separate pulmonary infection from malignancy.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P27 - Radiology of Pulmonary Infections and Lung Cancer/lecturer-emphasis-ledger.json",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "No prior source-reconciled cache existed."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P27",
+      "result": "PASS",
+      "checked_at": "2026-09-08T12:58:15-04:00"
+    }
+  },
+  "integration_candidates": [
+    {
+      "id": "P27-P30-pulmonary-infection",
+      "title": "How radiology and microbiology converge on pulmonary infection",
+      "source_lectures": [
+        "P27",
+        "P28",
+        "P29",
+        "P30"
+      ],
+      "domains": [
+        "Diagnostics",
+        "Pathology",
+        "Microbiology",
+        "Clinical",
+        "Pharmacology"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    }
+  ],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "created/replaced marker-bounded P27 section"
+    ],
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "How chest radiographic patterns separate pulmonary infection from malignancy"
+    ],
+    "drugs": [],
+    "integration": [
+      "How radiology and microbiology converge on pulmonary infection"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  },
+  "supplementary_pictures_by_lecture_schema_version": 1,
+  "supplementary_pictures_by_lecture": {
+    "P27.2": {
+      "root": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P27.2 - Chest X-Ray Final Review",
+      "manifest": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P27.2 - Chest X-Ray Final Review/_pictures-by-lecture.json",
+      "selected": 17,
+      "candidates_inspected": 20,
+      "needs_review": 0,
+      "coverage_gaps": [],
+      "verified": true
+    }
+  },
+  "supplementary_web_image_gathering_schema_version": 1,
+  "supplementary_web_image_gathering": {
+    "P27.2": {
+      "root": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P27.2 - Chest X-Ray Final Review/Web Sources",
+      "manifest": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P27.2 - Chest X-Ray Final Review/_web-image-gathering.json",
+      "gaps_started": 3,
+      "gaps_filled": 3,
+      "gaps_remaining": 0,
+      "candidates_reviewed": 6,
+      "selected": 3,
+      "duplicates_existing": 0,
+      "rejected": 3,
+      "remaining_gaps": [],
+      "verified": true
+    }
+  }
+}

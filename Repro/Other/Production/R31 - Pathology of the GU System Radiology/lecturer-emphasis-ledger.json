@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R31",
+  "generated_at": "2026-11-13T15:52:50.446595-05:00",
+  "items": [
+    {
+      "emphasis_id": "R31-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The TDLU is critical to breast pathology because it is the major source of intraductal breast cancer and its involution controls density and risk",
+      "source_wording": "this is absolutely, absolutely critical when we start talking about pathology",
+      "exact_scope": "Applies to the TDLU and its age-related involution as the link to breast cancer origin, density, and risk",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
+      "source_location": "Transcript pp. 1–2",
+      "local_visible_destination": "R31 detailed note, Breast anatomy, development, and the TDLU",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R31-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Sex cord–stromal tumors and Krukenberg tumors are uncommon clinically but appear often on Step 1",
+      "source_wording": "relatively uncommon clinically but appear disproportionately often in Step 1 question banks",
+      "exact_scope": "Applies to sex cord–stromal tumors and Krukenberg tumors as Step 1 favorites despite their rarity",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
+      "source_location": "Transcript pp. 6–7; Lecture Slides p. 18",
+      "local_visible_destination": "R31 detailed note, Sex cord–stromal tumors and Meigs syndrome",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R31-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Meigs syndrome, an ovarian fibroma with ascites and pleural effusion, is a Step 1 and UWorld favorite",
+      "source_wording": "they love this, on Step 1, so you will see UWorld's questions",
+      "exact_scope": "Applies to the ovarian fibroma, ascites, and pleural effusion association",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
+      "source_location": "Transcript p. 7; RLS p. 21",
+      "local_visible_destination": "R31 detailed note, Sex cord–stromal tumors and Meigs syndrome",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R31-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Germ cell tumors and their lineage are favored on Step 1",
+      "source_wording": "germ cell tumors, which are very, very complicated. Step one likes this as well",
+      "exact_scope": "Applies to the germ cell tumor classification covering seminoma and dysgerminoma, embryonal carcinoma, yolk sac tumor, choriocarcinoma, and teratoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
+      "source_location": "Transcript pp. 7–8; RLS p. 23",
+      "local_visible_destination": "R31 detailed note, Germ cell tumors",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R31-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The tumor markers AFP and hCG of testicular germ cell tumors are favored on Step 1",
+      "source_wording": "they like this on step one as well, but each of them might have a specific tumor marker",
+      "exact_scope": "Applies to the AFP and hCG tumor markers of nonseminomatous germ cell tumor components",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
+      "source_location": "Transcript p. 9; RLS p. 30",
+      "local_visible_destination": "R31 detailed note, Nonseminomatous germ cell tumors",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R31-EMPH-06",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The minority-women percentages before age 50 (127%, 72%, and 58%) do not need to be memorized",
+      "source_wording": "you don't need to know these numbers, I'm just showing them to you",
+      "exact_scope": "Applies only to the 127% mortality, 72% diagnosis, and 58% advanced-stage percentages, which illustrate disparities, and not to the disparities themselves",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
+      "source_location": "Transcript p. 4; Lecture Slides p. 12",
+      "local_visible_destination": "R31 detailed note, Racial disparities and social determinants of breast cancer",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

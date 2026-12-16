@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R19",
+  "generated_at": "2026-10-14T21:47:21-04:00",
+  "items": [
+    {
+      "emphasis_id": "R19-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know MCD and primary FSGS as the lecturer’s classic full-nephrotic-syndrome causes; distinguish the syndrome from nephrotic-range proteinuria alone.",
+      "source_wording": "MCD and idiopathic FSGS are the two classic full-nephrotic causes discussed here.",
+      "exact_scope": "Know MCD and primary FSGS as the lecturer’s classic full-nephrotic-syndrome causes; distinguish the syndrome from nephrotic-range proteinuria alone.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf",
+      "source_location": "RLS p. 5; transcript p. 1",
+      "local_visible_destination": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For amyloid, know AL, AA, and ATTR and identify the constituent protein.",
+      "source_wording": "Know AL, AA, and ATTR; identify the amyloid protein.",
+      "exact_scope": "For amyloid, know AL, AA, and ATTR and identify the constituent protein.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) RLS.pdf",
+      "source_location": "RLS pp. 27–28; transcript pp. 6–7",
+      "local_visible_destination": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Expect primary-versus-secondary membranous framing on exams while recognizing antigen-based practice classification.",
+      "source_wording": "On exams, primary versus secondary; in practice, classify by antigens.",
+      "exact_scope": "Expect primary-versus-secondary membranous framing on exams while recognizing antigen-based practice classification.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-04",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The anti-nephrin continuum is emerging context and may not appear on current exams.",
+      "source_wording": "May not be on exams yet.",
+      "exact_scope": "The anti-nephrin continuum is emerging context and may not appear on current exams.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript pp. 1–2",
+      "local_visible_destination": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-05",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the example exostosin antigen subtype.",
+      "source_wording": "You do not need to memorize exostosin.",
+      "exact_scope": "Do not memorize the example exostosin antigen subtype.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R19-EMPH-06",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The final glomerular summary tables are reference material, not a new list to memorize.",
+      "source_wording": "Do not memorize all the final tables.",
+      "exact_scope": "The final glomerular summary tables are reference material, not a new list to memorize.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R19 Renal Pathology - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P32",
+  "generated_at": "2026-09-09T15:42:52-04:00",
+  "items": [
+    {
+      "emphasis_id": "P32-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The updated PH threshold around 20 mmHg is quiz-relevant; preserve the source wording difference.",
+      "source_wording": "The definition was updated; new testing may quiz the new threshold.",
+      "exact_scope": "The threshold statement only; source alternates between \u226520 and >20.",
+      "qualifiers": [
+        "Source wording differs between files."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "source_location": "Transcript page 1",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P32-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish PH from PAH and pre-capillary from post-capillary physiology; the wrong vasodilator phenotype can cause pulmonary edema.",
+      "source_wording": "This is a critical fundamental distinction and a key distinction.",
+      "exact_scope": "Hemodynamic phenotype and its treatment-safety consequence.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "source_location": "Transcript pages 1\u20132",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P32-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the five pulmonary-hypertension groups to categorize the mechanism before treatment.",
+      "source_wording": "Be familiar with those five groups so you can categorize how to approach the patient.",
+      "exact_scope": "Five-group diagnostic framework.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "source_location": "Transcript pages 2\u20133 and 10; RLS slide 62",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P32-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "V/Q scanning is the most sensitive screening test for chronic thromboembolic disease.",
+      "source_wording": "A V/Q scan is absolutely the most sensitive test.",
+      "exact_scope": "Screening for chronic thromboembolic pulmonary hypertension.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "source_location": "Transcript page 6",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P32-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Echo estimates probability, but right-heart catheterization confirms the phenotype and wedge before PAH treatment.",
+      "source_wording": "Right-heart catheterization is really the confirmatory test.",
+      "exact_scope": "Confirmation and treatment eligibility.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "source_location": "Transcript pages 6\u20137 and 10; RLS slide 62",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P32-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Risk assessment is multidimensional and PAH treatment aims for sustained low risk.",
+      "source_wording": "Use risk assessment to treat to a low-risk state.",
+      "exact_scope": "Integrated risk profile and treatment goal.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "source_location": "Transcript pages 7\u20138 and 10",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P32-EMPH-07",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize every numeric cell in the detailed low-risk table; understand how the variables combine.",
+      "source_wording": "You do not need to memorize all of this.",
+      "exact_scope": "Detailed low-risk numeric table only; the risk domains and target remain required.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "source_location": "Transcript page 8",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P32-EMPH-08",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the full medication-grid/treatment-landscape slide; retain pathway logic and representative distinctions.",
+      "source_wording": "Do not look; do not memorize it; do not be worried about this.",
+      "exact_scope": "Full medication grid/treatment landscape only; the four pathway framework remains required.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P32 Pulmonary Hypertension Tran.pdf",
+      "source_location": "Transcript page 9",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers, with no objectives, Lecture Notes, or practice answer key supplied (the RLS post test is answered from the lecture teaching). Study visuals were exported from the RLS, curated, and reviewed, and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R33",
+  "title": "Nutrition And Pregnancy",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R33 Nutrition And Pregnancy RLS.pdf",
+      "size": 2301202,
+      "mtime_ns": 1794601633577774840,
+      "sha256": "35f76ca251b5b34c8bde56b57d74fc8b46dddbc5e9f415842493d15eed2a0c59",
+      "page_count": 34
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R33 Nutrition And Pregnancy Lecture Slides.pdf",
+      "size": 4591008,
+      "mtime_ns": 1794604715234160227,
+      "sha256": "80b28987db23d5fdff9f77c3c1c2c9422971bd84f096cf4a1390746affbb6d84",
+      "page_count": 44
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R33 Nutrition And Pregnancy Tran.pdf",
+      "size": 66860,
+      "mtime_ns": 1794604276588054726,
+      "sha256": "e160cd14b7fb48ad46982eda54ec1b972e2bd803a39ffad27efe15a86430c746",
+      "page_count": 9
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R33 Nutrition And Pregnancy - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Clinical.md",
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester.md",
+      "Repro/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management.md",
+      "Repro/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Doxylamine and Pyridoxine.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R33 - Nutrition And Pregnancy/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-16T22:12:57.011570-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R33",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R33/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "35f76ca251b5b34c8bde56b57d74fc8b46dddbc5e9f415842493d15eed2a0c59"
+    },
+    "image_count": 76,
+    "reviewed_count": 76,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Classification of Newborn by Gestational Age and Birth Weight - Diagram.png",
+      "Diagnosis of GDM Glucose Concentrations - Diagram.png",
+      "Fish Mercury Choices Best Good and Avoid - Diagram.png",
+      "Foods High in Vitamin D - Diagram.png",
+      "Foods to Avoid During Pregnancy with illustration - Diagram.png",
+      "Goal Weight Gain for Twin Gestation - Diagram.png",
+      "Heartburn Cause and Tips to Control - Diagram.png",
+      "Iron Rich Foods - Diagram.png",
+      "Low and High Glycemic Index Foods Curve - Diagram.png",
+      "Maternal Distribution of Fluid - Diagram.png",
+      "Maternal Weight Gain Guidelines by BMI - Diagram.png",
+      "Maternal Weight Gain Pie Chart - Diagram.png",
+      "Micronutrient RDI Comparison Non-Pregnant Pregnant Lactation - Diagram.png",
+      "MyPlate 9-Inch Plate for Gestational Diabetes - Diagram.png",
+      "Neural Tube Defects Before and After Folic Acid Fortification - Diagram.png",
+      "Omega-3 Supplementation and Gestational Age Studies Table - Diagram.png",
+      "Prenatal Vitamin Minimum Calcium Iron Folate - Diagram.png",
+      "Safe Internal Temperatures for Food Safety - Diagram.png",
+      "Tips to Combat Morning Sickness Do and Dont - Diagram.png",
+      "Top 10 Calcium Foods - Diagram.png",
+      "Top Folate Foods with caption - Diagram.png",
+      "Typical Composition of Micronutrients in a Prenatal Vitamin - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R33",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R33",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

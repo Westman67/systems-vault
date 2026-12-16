@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.7",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Calcium regulation.png",
+      "sha256": "e649e10bb79e9c528b42e4f8e247a4097137829a7ea1140efb685a88e146f83c",
+      "status": "integrated",
+      "teaching_role": "regulatory loop of the three hormones",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium regulation loop.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Effects of acidemia and alkalemia on free ionized calcium levels.png",
+      "sha256": "e264425d6e3196022e84a60ce05d5b553135be4d30d4d984827474ff7dbeea2b",
+      "status": "integrated",
+      "teaching_role": "pH effect on ionized calcium",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Acidemia and alkalemia on ionized calcium.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/PTH.png",
+      "sha256": "36ac59ab257a238925efebd115233dd0b68d8c9c108ee8734b3034aff75a52f2",
+      "status": "integrated",
+      "teaching_role": "PTH release and target actions",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Protein bound Ca.png",
+      "sha256": "7bae35d5cc54b4998be500253eea55305a15ce80d5f10aabeb8828efc82134c9",
+      "status": "integrated",
+      "teaching_role": "calcium fractions",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Summary table showing the effects of Parathyroid Hormone (PTH) and Calcitonin .png",
+      "sha256": "4b35afac10c8255873b87a99c23eb43300f9e1939211fd7ba36935707ec618eb",
+      "status": "excluded",
+      "teaching_role": "source table beside the note's transcription",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH and calcitonin summary table.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Types of Rickets.png",
+      "sha256": "df3de5aae662a0a57603ed2a1177c7452e3a057dd684ac14a0b6788e0a0608b3",
+      "status": "excluded",
+      "teaching_role": "source table beside the note's transcription",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Types of rickets table.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Vitamin D.png",
+      "sha256": "d76d01341511997908f983b61b87fd6f7dfde82386e44d58c535824534af5cf9",
+      "status": "integrated",
+      "teaching_role": "vitamin D activation route",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P38",
+  "generated_at": "2026-09-12T08:54:46-04:00",
+  "items": [
+    {
+      "emphasis_id": "P38-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use sweat chloride with the clinical phenotype as the diagnostic gold standard for cystic fibrosis.",
+      "source_wording": "This is diagnostic. This is the gold standard test for cystic fibrosis.",
+      "exact_scope": "Late-presenting CF diagnosis with sweat chloride 96/99 and confirmatory genotype.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript p. 10; RLS pp. 9\u201310",
+      "local_visible_destination": "Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P38-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know 25% affected risk per pregnancy and 2/3 carrier risk for a known-unaffected sibling.",
+      "source_wording": "If you get asked the question that way... your risk of being a carrier is two-thirds if you know they are unaffected.",
+      "exact_scope": "Autosomal-recessive recurrence and conditional-risk calculation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript pp. 11\u201312; RLS p. 10",
+      "local_visible_destination": "Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P38-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the five mechanisms of hypoxemia and the A\u2013a gradient to localize hypoxemia.",
+      "source_wording": "We are remembering our five causes... VQ mismatching should absolutely see an increase.",
+      "exact_scope": "CF low-V/Q disease, increased A\u2013a gradient, and oxygen response.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript pp. 18\u201322; RLS pp. 18\u201325",
+      "local_visible_destination": "Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P38-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Connect mutation-dependent CFTR protein behavior to corrector and potentiator therapy as precision medicine.",
+      "source_wording": "If anybody asks if you had any conversations about precision medicine, this is the one.",
+      "exact_scope": "CFTR mutation classes, protein substrate, and modulator selection.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf",
+      "source_location": "Transcript pp. 43\u201350; RLS pp. 34\u201342",
+      "local_visible_destination": "Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

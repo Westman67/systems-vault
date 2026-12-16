@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R22",
+  "generated_at": "2026-11-09T23:12:20-05:00",
+  "items": [
+    {
+      "emphasis_id": "R22-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "PSA must be read against the patient's age, because 3.9 ng/mL is abnormal at age 40",
+      "source_wording": "whenever somebody says, what is your PSA level, I think we should always also find out what is the age of the patient",
+      "exact_scope": "Age-specific PSA",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Tran.pdf",
+      "source_location": "Transcript p. 4; RLS p. 18",
+      "local_visible_destination": "Repro/Lecture/R22 Clinical GU I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R22-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "An elevated PSA does not confirm prostate cancer and a biopsy is needed to make the diagnosis",
+      "source_wording": "That's important, that just an elevated PSA does not mean somebody has prostate cancer",
+      "exact_scope": "PSA and biopsy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Tran.pdf",
+      "source_location": "Transcript pp. 8–9; RLS pp. 34–37",
+      "local_visible_destination": "Repro/Lecture/R22 Clinical GU I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R22-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The Gleason score slide is important because it states how aggressive the prostate cancer is",
+      "source_wording": "this is an important part, important slide",
+      "exact_scope": "Gleason score",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Tran.pdf",
+      "source_location": "Transcript pp. 9–10; RLS p. 41",
+      "local_visible_destination": "Repro/Lecture/R22 Clinical GU I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R22-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Every time prostate cancer is diagnosed, decide whether it is low, intermediate, or high risk, because that determines treatment",
+      "source_wording": "every time we see a new patient with prostate cancer, we are always trying to determine, is it low risk, intermediate risk, or high risk",
+      "exact_scope": "Risk category",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Tran.pdf",
+      "source_location": "Transcript pp. 10–11; RLS pp. 42–49",
+      "local_visible_destination": "Repro/Lecture/R22 Clinical GU I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R22-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Testicular torsion is an emergency that must be diagnosed and treated as soon as possible",
+      "source_wording": "testicular torsion is an emergency which needs to be diagnosed as soon as possible, and be treated as soon as possible",
+      "exact_scope": "Testicular torsion",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R22 Clinical GU I Tran.pdf",
+      "source_location": "Transcript pp. 12–13; RLS p. 58",
+      "local_visible_destination": "Repro/Lecture/R22 Clinical GU I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

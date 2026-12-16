@@ -1,0 +1,159 @@
+{
+ "schema_version": 4,
+ "build_scope": "notes",
+ "completion_status": "notes-complete",
+ "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. A speech-to-text transcript (Tran) was reconciled after the first pass. It corroborates every Lecture Slides annotation cue and adds one teaching point (about 480 to 500 oocytes ovulated in a reproductive lifespan). No objectives file or Lecture Notes file was supplied. Pictures by Lecture is not applicable because Repro has no master library.",
+ "topic_exam_guidance_schema_version": 1,
+ "pictures_by_lecture_schema_version": 1,
+ "picture_quiz_extraction_schema_version": 1,
+ "study_visuals_schema_version": 1,
+ "system": "Repro",
+ "module": "Reproductive Module",
+ "lecture_id": "R9",
+ "title": "Reproductive Histology",
+ "sources": [
+  {
+   "kind": "rls",
+   "path": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology RLS.pdf",
+   "size": 8874847,
+   "mtime_ns": 1793657224326021435,
+   "sha256": "6fb3a8dd7e0462d0cb2fbd15ba9e6c7f464b531f895e82c30dd23e62737688d1",
+   "page_count": 44
+  },
+  {
+   "kind": "annotated_slides",
+   "path": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Lecture Slides.pdf",
+   "size": 22803886,
+   "mtime_ns": 1794426084331763464,
+   "sha256": "8ec4a4c9e9a74da5e7035d2635496c2aa63884480c9e255417048dc2d50e3f4c",
+   "page_count": 32
+  },
+  {
+   "kind": "transcript",
+   "path": "/Users/chriselwell/Desktop/Repro/Lectures/R9 Reproductive Histology Tran.pdf",
+   "size": 87652,
+   "mtime_ns": 1793999125743394073,
+   "sha256": "27220c18105881534bde1c015d7971737ed26b3c496936837be59d1ffe82c48d",
+   "page_count": 14
+  }
+ ],
+ "outputs": {
+  "detailed_notes": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md",
+  "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+  "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+  "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+  "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+  "topics": [
+   "Repro/Study Material/Topics/Physiology.md",
+   "Repro/Study Material/Topics/Pathology.md"
+  ],
+  "concepts": [
+   "Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility.md",
+   "Repro/Study Material/Concepts/Gonadal Steroid Cell Roles.md"
+  ],
+  "drugs": [],
+  "integration": [],
+  "lecturer_emphasis_ledger": "Repro/Other/Production/R9 - Reproductive Histology/lecturer-emphasis-ledger.json",
+  "condition_comparators": [
+   "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md"
+  ]
+ },
+ "validation": {
+  "source_review_complete": true,
+  "topic_exam_guidance_complete": true,
+  "unresolved_educational_units": 0,
+  "checked_at": "2026-11-08T12:00:00-05:00",
+  "rls_reconciliation_complete": true,
+  "transcript_reconciliation_complete": true
+ },
+ "study_visuals": {
+  "status": "complete",
+  "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R9",
+  "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R9/_extraction_index.csv",
+  "source_sha256": {
+   "R9 Reproductive Histology RLS.pdf": "6fb3a8dd7e0462d0cb2fbd15ba9e6c7f464b531f895e82c30dd23e62737688d1"
+  },
+  "image_count": 109,
+  "reviewed_count": 109,
+  "verified": true,
+  "embedded_in_detailed_note": [
+   "Ampulla of the Fallopian Tube Secretory Peg Cells - Histology.png",
+   "Atretic Follicles - Histology.png",
+   "Bladder Histology and Features - Diagram.png",
+   "Breast Lobe Lobule and Duct Anatomy - Diagram.png",
+   "Cervical Squamocolumnar Junction Metaplasia - Histology.png",
+   "Cervical Transformation Zone Over Life - Diagram.png",
+   "Cervix Endocervix to Ectocervix - Diagram.png",
+   "Corpus Luteum - Histology.png",
+   "Corpus Luteum Granulosa Lutein Cells - Histology.png",
+   "Early Secretory Endometrium Subnuclear Vacuoles - Histology.png",
+   "Ectocervical Epithelium Cell Layers and Pap Smear - Histology.png",
+   "Endometrial Lining Phase Changes - Diagram.png",
+   "Female Reproductive Tract Regions - Diagram.png",
+   "Follicular Phase Ovary Endometrium Connection - Diagram.png",
+   "Graafian Follicle Labeled - Histology.png",
+   "Graafian Follicle Lettered for Testing - Histology.png",
+   "Graafian Follicle Mural Granulosa and Cumulus Oocyte Complex - Diagram.png",
+   "Histological Features of the Prostate Gland full slide - Diagram.png",
+   "Inhibin Staining of Granulosa Cells - Histology.png",
+   "Luteal Phase Ovary Endometrium Connection - Diagram.png",
+   "Mammary Gland Stroma and Stains full slide - Diagram.png",
+   "Mammary Gland full slide - Diagram.png",
+   "Mature Corpus Luteum - Diagram.png",
+   "Mature Graafian Follicle - Histology.png",
+   "Normal Prostate Glands - Histology.png",
+   "Normal Prostate p63 Immunostain - Histology.png",
+   "Normal vs Abnormal Histological Patterns - Histology.png",
+   "Normal vs Atrophic Seminiferous Tubules - Histology.png",
+   "Ovary Medulla Contents - Diagram.png",
+   "Ovary Structures Labeled - Diagram.png",
+   "Ovulation and Cumulus Oocyte Complex - Diagram.png",
+   "Primordial Primary and Secondary Follicles - Diagram.png",
+   "Proliferative vs Secretory vs Premenstrual Endometrium - Histology.png",
+   "Prostate Glands Second Case - Histology.png",
+   "Prostate Glands Second Case p63 Immunostain - Histology.png",
+   "Seminiferous Tubule Spermatogenesis - Diagram.png",
+   "Testis and Epididymis Numbered Structures - Diagram.png",
+   "Two Cell Two Gonadotropin Hypothesis - Diagram.png",
+   "Uterine Tube Morphology full slide - Diagram.png",
+   "Vagina - Histology.png",
+   "Zones of the Ovary Cortex and Medulla - Diagram.png",
+   "Zones of the Prostate Gland - Diagram.png"
+  ],
+  "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R9",
+  "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R9",
+  "secondary_crops_used": []
+ },
+ "pictures_by_lecture": {
+  "excluded": true,
+  "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+ },
+ "picture_quiz_extraction": {
+  "excluded": true,
+  "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+  "acquisition": "manual",
+  "status": "supplied",
+  "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R9"
+ },
+ "third_party_photos": {
+  "lecture_folder": null,
+  "media_copy_root": "Repro/Other/Media/3rd Party/R9",
+  "embedded": [
+   "Female reproductive epithelial histology table - Diagram.png",
+   "Oogenesis and meiotic arrest - Diagram.png",
+   "Seminiferous tubule adluminal and basal compartments - Histology.png"
+  ],
+  "returned_to_pool": [],
+  "returned_at": null,
+  "additional_sources": [
+   {
+    "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+    "files": [
+     "Female reproductive epithelial histology table - Diagram.png",
+     "Oogenesis and meiotic arrest - Diagram.png",
+     "Seminiferous tubule adluminal and basal compartments - Histology.png"
+    ]
+   }
+  ]
+ }
+}

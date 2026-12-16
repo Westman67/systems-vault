@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E27",
+  "generated_at": "2026-12-09T14:59:28.463463-05:00",
+  "verified": true,
+  "items": [
+    {
+      "emphasis_id": "E27-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Cortisol and prednisone can have mineralocorticoid activity, so steroid choice must consider both receptor effects.",
+      "source_wording": "It is important to remember that some glucocorticoids such as prednisone and cortisol have mineralocorticoid activity.",
+      "exact_scope": "Corticosteroid receptor activity",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E27 Corticosteroids Medical Treatment of Hypercortisolism Tran.pdf",
+      "source_location": "transcript pp. 1\u20132",
+      "local_visible_destination": "Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E27-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In 21-hydroxylase deficiency, glucocorticoid treatment must suppress ACTH to limit androgen shunting as well as replace cortisol.",
+      "source_wording": "Very importantly, I want you to remember that what we really need to do here is suppress the ACTH levels.",
+      "exact_scope": "CAH treatment principle",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E27 Corticosteroids Medical Treatment of Hypercortisolism Tran.pdf",
+      "source_location": "transcript p. 7",
+      "local_visible_destination": "Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E27-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Cortisol-lowering surgery and drugs can precipitate adrenal insufficiency, motivating corticosteroid add-back or block-and-replace therapy.",
+      "source_wording": "Important to remember that surgery can precipitate an acute adrenal insufficiency, so there is important add-back of a corticosteroid.",
+      "exact_scope": "Cushing treatment safety",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E27 Corticosteroids Medical Treatment of Hypercortisolism Tran.pdf",
+      "source_location": "transcript p. 9, RLS pp. 21, 27",
+      "local_visible_destination": "Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ]
+}

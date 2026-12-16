@@ -1,0 +1,38 @@
+{
+  "lecture_id": "E28",
+  "title": "Physiology of the Endocrine Pancreas",
+  "system": "Endo",
+  "status": "superseded_by_lecture_manifest",
+  "recorded_at": "2026-12-09T21:45:57-05:00",
+  "sources": [
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Notes.pdf",
+      "size": 2085155,
+      "mtime_ns": 1796663599063503192,
+      "sha256": "76737db605b8f56089814b07f7cb8ed4aee70e045d7806044e04f9f84073528e",
+      "page_count": 20,
+      "zero_text_pages": []
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas RLS.pdf",
+      "size": 2403191,
+      "mtime_ns": 1796663598616405293,
+      "sha256": "bcda472db154947d5564c1361c352900b6d72eac40c9a84693b779cba9195794",
+      "page_count": 45,
+      "zero_text_pages": []
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E28 Physiology of the Endocrine Pancreas Tran.pdf",
+      "size": 81760,
+      "mtime_ns": 1796867615083406826,
+      "sha256": "b502e29658219c9db176745d45219984c7305e2da4ebd1098e16a04d4d9c8da3",
+      "page_count": 12,
+      "zero_text_pages": []
+    }
+  ],
+  "note": "Superseded by lecture-manifest.json, which records the completed run.",
+  "draft_note": "Endo/Lecture/E28 Physiology of the Endocrine Pancreas - Detailed Notes.md"
+}

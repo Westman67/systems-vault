@@ -1,0 +1,152 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E1",
+  "title": "Endocrine Histology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Endocrine Histology RLS.pdf",
+      "size": 3078246,
+      "mtime_ns": 1795118270314648614,
+      "sha256": "cabd375b49d493d986836b8a2b89183371e620e2668d777d1610ac3e64338f1c",
+      "page_count": 51
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Endocrine Histology Lecture Slides.pdf",
+      "size": 18745909,
+      "mtime_ns": 1795474442143812459,
+      "sha256": "bd77439d31778a8551e26827a6232dd257af74a7cc6636ada4c9635c5697f4bc",
+      "page_count": 31
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Tran.pdf",
+      "size": 99861,
+      "mtime_ns": 1795474112920368646,
+      "sha256": "9b0d006e3c55caf03ff6d8575240e46bd7b035d426c2289ed1fb13321948f849",
+      "page_count": 16
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E1 Review of Anatomy, Embryology Part II Tran.pdf",
+      "size": 21143,
+      "mtime_ns": 1795474175719683863,
+      "sha256": "5ac928eb0d999e99cb57bf7ed318f13f4881916eda257d3f7d3fca359d17683f",
+      "page_count": 1
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E1 Endocrine Histology - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/Thyroid Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
+      "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
+      "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E1 - Endocrine Histology/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-24T00:06:46-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E1",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E1/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "cabd375b49d493d986836b8a2b89183371e620e2668d777d1610ac3e64338f1c"
+    },
+    "image_count": 82,
+    "reviewed_count": 82,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Adrenal cortex zones H&E - Histology.png",
+      "Adrenal medulla H&E and EM - Histology.png",
+      "Adrenal medulla blood supply and catecholamine synthesis - Diagram.png",
+      "Anterior pituitary cell types H&E - Histology.png",
+      "Anterior pituitary zonation - Diagram.png",
+      "Bitemporal hemianopsia visual field loss - Histology.png",
+      "C-peptide and proinsulin processing - Diagram.png",
+      "Chief cell calcium sensing - Diagram.png",
+      "Endocrine organs and tissues review table - Diagram.png",
+      "Hypophyseal portal system - Diagram.png",
+      "Hypothalamic pituitary vascular and neural links - Diagram.png",
+      "Hypothalamus and pituitary parts - Diagram.png",
+      "Islet H&E IHC and IF - Histology.png",
+      "POMC processing - Diagram.png",
+      "PTH action on osteoclasts - Diagram.png",
+      "Parafollicular cells - Diagram.png",
+      "Parafollicular cells calcitonin IHC and H&E - Histology.png",
+      "Parathyroid chief cells and oxyphils - Histology.png",
+      "Parathyroid embryology - Diagram.png",
+      "Pituicytes and Herring bodies - Diagram.png",
+      "Pituitary anatomy and adenoma effects - Diagram.png",
+      "Pituitary embryology - Diagram.png",
+      "Posterior pituitary H&E - Histology.png",
+      "Posterior pituitary H&E with features table - Histology.png",
+      "Posterior pituitary components - Diagram.png",
+      "Posterior pituitary nuclei and tract - Diagram.png",
+      "Preprovasopressin precursor - Diagram.png",
+      "Prohormone processing of vasopressin - Diagram.png",
+      "Steroid secreting cell - EM.png",
+      "T4 to T3 conversion and gene regulation - Diagram.png",
+      "Thyroglobulin synthesis and iodide transport - Diagram.png",
+      "Thyroid follicle H&E and 3D model - Histology.png",
+      "Thyroid follicle size and vasculature - Histology.png",
+      "Thyroid follicular cell actions - Diagram.png",
+      "Thyroid follicular cells H&E - Histology.png",
+      "Thyroid gross anatomy - Diagram.png",
+      "Thyroid hormone release T4 and T3 - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E1 - Endocrine Histology",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note. Bitemporal hemianopsia was reused from _Clip art after review, and the posterior pituitary features table is clipped by the source slide itself."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E1 - Endocrine Histology",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E1 - Endocrine Histology/_pictures-by-lecture.json",
+    "candidates_inspected": 260,
+    "selected": 44,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the thyroid dual-edged hormone release (80% T4 and 20% T3) beyond the lecture slides",
+      "No library photo of pars distalis versus pars nervosa at low power with the neurofilament immunohistochemistry inset",
+      "No library image of chromaffin versus steroid-secreting cell electron micrographs",
+      "No library image of the adrenal cortical sinusoid to medulla cortisol and PNMT relationship"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E1",
+    "note": "61 captures in the folder and 8 set aside in _Not for quiz by the user. Supplied only, not visually reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

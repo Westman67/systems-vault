@@ -1,0 +1,163 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E17",
+  "title": "Parathyroid Pathology and MEN 1 Syndrome",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Parathyroid Pathology and MEN 1 Syndrome RLS.pdf",
+      "size": 3954035,
+      "mtime_ns": 1795898298345840417,
+      "sha256": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954",
+      "page_count": 41,
+      "note": "41-slide deck titled Pathology of the Parathyroid Gland with learning objectives on slide 2 and summary charts on slides 38 to 41."
+    },
+    {
+      "kind": "learning_objectives",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Parathyroid Pathology and MEN 1 Syndrome LO.pdf",
+      "size": 132535,
+      "mtime_ns": 1795898299407869234,
+      "sha256": "722572698d74826a10862723a6f78c4c042b2661bedb02c522bbdd89de14dcf1",
+      "page_count": 1,
+      "note": "One-page study sheet with the four learning objectives, an optional reading, and the key words."
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Parathyroid Pathology and MEN 1 Syndrome PQs with answers.pdf",
+      "size": 67527,
+      "mtime_ns": 1795898298777943947,
+      "sha256": "1681836cf2629173ed6bde9e7029c85bddd90e5f998921bfe7af6c27abbd777e",
+      "page_count": 3,
+      "note": "Nine practice questions with answers and short explanations, reviewed as source material."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Pathology of the Parathyroid Gland Tran.pdf",
+      "size": 50230,
+      "mtime_ns": 1796059631032726085,
+      "sha256": "97c9f97186ed0ff125822c800bf01048aeffab1f3ec2c5c8c08b1ec1d1efbd6d",
+      "page_count": 16,
+      "note": "Written transcript of the recorded lecture with speech-recognition errors such as MEND for MEN and cycling D1 for cyclin D1. The filename names the lecture Pathology of the Parathyroid Gland."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md",
+      "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
+      "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
+      "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E17 - Parathyroid Pathology and MEN 1 Syndrome/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-30T12:35:47-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E17",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E17/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954"
+    },
+    "image_count": 71,
+    "reviewed_count": 71,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Asymmetric Multiglandular Involvement - Diagram.png",
+      "Autosomal Dominant Inheritance - Diagram.png",
+      "CDC73 Parafibromin Signaling Pathway - Diagram.png",
+      "CDKN1B p27 Cell Cycle Regulation - Diagram.png",
+      "Diffuse Hyperplasia - Histology.png",
+      "Gene Testing Approach in Primary Hyperparathyroidism - Algorithm.png",
+      "Genetic Alterations in Parathyroid Tumors Table - Diagram.png",
+      "HPT-JT Parathyroid Histology 1 - Histology.png",
+      "HPT-JT Skull Reconstruction - CT.png",
+      "MEN Syndromes Overlap - Diagram.png",
+      "MEN Types 1 2A and 2B Summary - Diagram.png",
+      "MEN1 Gene Deletion and Point Mutation - Diagram.png",
+      "MEN1 Parathyroid Lesions - Histology.png",
+      "MEN1 Syndrome Illustration - Diagram.png",
+      "MEN2 Syndrome Illustration - Diagram.png",
+      "MEN2A Parathyroid Lesion - Histology.png",
+      "MEN4 Parathyroid Lesion - Gross.png",
+      "MEN4 Parathyroid Lesion - Histology.png",
+      "MEN4 Syndrome Illustration - Diagram.png",
+      "Nodular Focal Hyperplasia - Histology.png",
+      "Parathyroid Adenoma Development Stages - Diagram.png",
+      "Parathyroid Adenoma Pathology 1 - Histology.png",
+      "Parathyroid Adenomas on Thyroid Illustration - Diagram.png",
+      "Parathyroid Carcinoma Histopathology - Histology.png",
+      "Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.png",
+      "Parathyroid Carcinoma Lung Metastasis - Histology.png",
+      "Parathyroid Carcinoma Nerve Invasion - Histology.png",
+      "Parathyroid Carcinoma Skeletal Muscle Invasion - Histology.png",
+      "Parathyroid Carcinoma Specimen - Gross.png",
+      "Parathyroid Carcinoma Vessel Invasion - Histology.png",
+      "Parathyroid Chief Cell Type - Histology.png",
+      "Parathyroid Chief Cells - Histology.png",
+      "Parathyroid Chief and Oxyphil Cells Circled - Histology.png",
+      "Parathyroid Diseases PTH and Calcium Graph - Diagram.png",
+      "Parathyroid Enlarged Pleomorphic Nuclei - Histology.png",
+      "Parathyroid Gland Low Power - Histology.png",
+      "Parathyroid Glands Anatomy - Diagram.png",
+      "Parathyroid Hyperplasia - Histology.png",
+      "Parathyroid Hyperplasia High Power - Histology.png",
+      "Parathyroid Neoplasm Reporting Data Elements Table - Diagram.png",
+      "Parathyroid Oxyphil Cell Type - Histology.png",
+      "Parathyroid Oxyphil Cells - Histology.png",
+      "Primary Hyperparathyroidism Causes Overview - Diagram.png",
+      "RET Mutation Signaling - Diagram.png",
+      "Suspicion of Parathyroid Carcinoma Criteria - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash and whose non-full-slide figures were copied unchanged into the media folder and embedded. There is no Lecture Slides file for E17."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E17 - Parathyroid Pathology and MEN 1 Syndrome",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E17 - Parathyroid Pathology and MEN 1 Syndrome/_pictures-by-lecture.json",
+    "candidates_inspected": 110,
+    "selected": 17,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of parathyroid hyperplasia or adenoma histology, or carcinoma with vascular, nerve, thyroid, or muscle invasion",
+      "No library image of MEN1, MEN2A, MEN4, or HPT-JT parathyroid lesions or of the HPT-JT jaw lesions",
+      "No library image of the cyclin D1 cell cycle, CDKN1B p27, or CDC73 parafibromin pathways",
+      "No library image of the clinical approach to gene testing or autosomal dominant inheritance"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E17",
+    "note": "58 captures in the folder and 3 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

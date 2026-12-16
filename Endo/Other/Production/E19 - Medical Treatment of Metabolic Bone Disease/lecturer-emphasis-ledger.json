@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E19",
+  "generated_at": "2026-12-03T12:02:12-05:00",
+  "items": [
+    {
+      "emphasis_id": "E19-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize the -dronate suffix as marking a bisphosphonate, and remember that bisphosphonates and not estrogens are the first-line drugs for osteoporosis",
+      "source_wording": "You see a suffix with dronate on there? You're thinking, yes, a bisphosphonate ... Not estrogens, the bisphosphonates.",
+      "exact_scope": "Bisphosphonate recognition and first-line status",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "source_location": "Tran p. 5, Lecture Slides p. 11, RLS p. 11",
+      "local_visible_destination": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E19-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Tell Paget disease apart from osteoporosis and recognize bisphosphonates as an effective treatment for it",
+      "source_wording": "The main thing I want you to be aware of here is that Paget's disease is another disease associated with excessive bone remodeling, distinct from osteoporosis, and this also can be treated with bisphosphonate therapy",
+      "exact_scope": "Paget disease versus osteoporosis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "source_location": "Tran p. 12, Lecture Slides p. 23, RLS p. 23",
+      "local_visible_destination": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E19-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Allow adequate healing after dental extraction or surgery before starting antiresorptive therapy, with extractions done 3 to 6 months before starting a bisphosphonate",
+      "source_wording": "The patient should have tooth extractions performed 3 to 6 months before the start of bisphosphonate therapy",
+      "exact_scope": "Dental procedures and osteonecrosis of the jaw",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "source_location": "Tran pp. 7, 12, Lecture Slides p. 22, RLS p. 22",
+      "local_visible_destination": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E19-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The emphasis is on pharmacologic mechanisms, and most of the drugs discussed target osteoclast activity",
+      "source_wording": "I'm going to be focusing more on some of the major drugs and major physiological processes",
+      "exact_scope": "Pharmacologic mechanisms over hormonal detail",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "source_location": "Tran pp. 2–3, Lecture Slides pp. 6, 9, RLS pp. 6, 9",
+      "local_visible_destination": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E19-EMPH-05",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The individual stages of the bone remodeling cycle do not need to be memorized, and no question will use the diagram",
+      "source_wording": "You don't need to memorize this for the test. I'm not going to have a discussion question",
+      "exact_scope": "Stages of the bone remodeling cycle",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "source_location": "Tran p. 3, Lecture Slides p. 8, RLS p. 8",
+      "local_visible_destination": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E19-EMPH-06",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Every hormonal effect on calcium and phosphate does not need to be memorized, and FGF23 is not expected",
+      "source_wording": "a wide variety of effects that I'm not going to expect you to memorize",
+      "exact_scope": "Hormonal effects on calcium and phosphate including FGF23",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "source_location": "Tran pp. 3–4, Lecture Slides p. 9, RLS p. 9",
+      "local_visible_destination": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E19-EMPH-07",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "DEXA scoring thresholds such as T-scores do not need to be memorized for this examination",
+      "source_wording": "No, you don't need to memorize that for testing purposes here",
+      "exact_scope": "DEXA T-score thresholds",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "source_location": "Tran p. 12, Lecture Slides p. 24, RLS p. 24",
+      "local_visible_destination": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E19-EMPH-08",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The detailed interpretation of plasma alkaline phosphatase in Paget disease is not emphasized",
+      "source_wording": "There's also marked increases in plasma alkaline phosphatase, you don't need to worry about that so far",
+      "exact_scope": "Alkaline phosphatase in Paget disease",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E19 Medical Treatment of Metabolic Bone Disease Tran.pdf",
+      "source_location": "Tran p. 12, Lecture Slides p. 23, RLS p. 23",
+      "local_visible_destination": "Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R20",
+  "title": "Interstitial Diseases (Pathology)",
+  "sources": [
+    {
+      "kind": "atlas",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R20 Renal Pathology - Interstitial Diseases (Pathology) Atlas.pdf",
+      "size": 3648587,
+      "mtime_ns": 1792006096656292292,
+      "sha256": "d0763fecf8a3f233b08b7b89c0c3cf0b694c1cdae696538abc82f04c2b0a9ba5",
+      "page_count": 16
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R20 Renal Pathology - Interstitial Diseases (Pathology) Lecture Slides.pdf",
+      "size": 18053445,
+      "mtime_ns": 1792012835410155621,
+      "sha256": "47cc7d939aaf8b7590f615cff50d21e138f28e635fa4ba9cb59aaa1c3902b11c",
+      "page_count": 31
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R20 Renal Pathology - Interstitial Diseases (Pathology) RLS.pdf",
+      "size": 3798445,
+      "mtime_ns": 1792006094944729361,
+      "sha256": "e86389f155153488bc0dcfc6c753fd20b80c8ea647f96570cfa8b12359fdc205",
+      "page_count": 55
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R20 Renal Pathology - Interstitial Diseases (Pathology) Tran.pdf",
+      "size": 56349,
+      "mtime_ns": 1792012614409622195,
+      "sha256": "1bebfea01d925bbe2e9020331aa3c4cbf3ce4411e7283140e9790612128b65d7",
+      "page_count": 9
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R20 - Interstitial Diseases (Pathology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-15T11:22:29-04:00",
+    "source_cautions": [
+      "Atlas E. coli-specific 85% statement was not promoted over the professor RLS 85% gram-negative-bacilli teaching.",
+      "A single transcript tuberculosis phrase conflicts with its own necrotizing image/explanation."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R20 - Interstitial Diseases (Pathology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R20 - Interstitial Diseases (Pathology)/_pictures-by-lecture.json",
+    "candidates_inspected": 155,
+    "selected": 8,
+    "exact_duplicates_skipped": 0,
+    "near_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R20",
+    "handoff_note": "41 user-supplied image captures present; quiz audit/import is a separate requested workflow."
+  }
+}

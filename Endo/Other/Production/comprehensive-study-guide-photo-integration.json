@@ -1,0 +1,2854 @@
+{
+ "system": "Endo",
+ "guide": "Endo/Study Material/Study Guide/Comprehensive Study Guide.md",
+ "review": "Lecture-photo gap review of per-lecture media folders under Endo/Other/Media. All embeds are original vault media reused unchanged, with no copies or derivatives.",
+ "selected_asset_count": 294,
+ "assets": [
+  {
+   "source_path": "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone chemical classes.png",
+   "sha256": "a3eec08be0a22cb29568cf24d70634108f56368491083c57a177a0cc5a4be47e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "2. Hormone classes, transport, and target cells",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone transport and receptor binding.png",
+   "sha256": "ddae93c90771cbdf13bdba4af34b59a3f7ca1594807a10e7663885576394694a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "2. Hormone classes, transport, and target cells",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Endocrine paracrine and autocrine signaling - Diagram.png",
+   "sha256": "ee03768365c4f8d161be8dab09f982fff5d9492de48350975adef01612c784d1",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "2. Hormone classes, transport, and target cells",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Classification of receptors - Diagram.png",
+   "sha256": "ffac3e24df40312c2b39f1d0481664e35d9bb380161d14e07d455be21899c474",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/cAMP PKA signaling pathway - Diagram.png",
+   "sha256": "c9cd9bab173054ec5773d4eb614958ec8accd33f05f7f3697d8055674538bb93",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/GPCR activation cycle - Diagram.png",
+   "sha256": "0e87249b690f9b3e454b70062c14f14d87e76a0985992f17d728ae450eb0634b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/IP3 DAG signaling pathway - Diagram.png",
+   "sha256": "43070ebd58eae5505b455704bbcf3cd4643844d2cb3eb5daadb277dff50e1017",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Insulin and IGF signaling pathway - Diagram.png",
+   "sha256": "4224d4bd58becda0e2d311fbfb6795d21560fb8f8e559936e907fef4a5f4e3b6",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/JAK STAT pathway - Diagram.png",
+   "sha256": "79edd12b47407b8fb05013782ce612907547b11ebde39df26f3a69a9bac00686",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Receptor signaling integration amplification and feedback - Diagram.png",
+   "sha256": "5076fe98ddbeba2ee3fc5c6200020de4e4a2ddbf0fca338ef4420add87311fd8",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with no spare receptors - Diagram.png",
+   "sha256": "8101c87c96acb2779f538c978ba2570b4ecccfc02d505ef61effa197a479debd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Dose response with spare receptors and down regulation - Diagram.png",
+   "sha256": "a412495808ead0dc75897db72ee5e2c801a67720991ebe12445f7ce92e881907",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Loss of function receptor mutations - Diagram.png",
+   "sha256": "a802e52d2bc58d4e5726b68424ebe4b1a7a1071a21f2f3e1694c2b92522264a0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Gain of function endocrine therapy resistance - Diagram.png",
+   "sha256": "df6857be6c3ac47cb06488e4b35297a8de1165a701788c0471b44b5d53b74388",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling/Drugs targeting receptor signaling table - Diagram.png",
+   "sha256": "83965d02e2d57a48bcdf78d8659c3aaab73ae51fdcae6818b3f11bdeba51fb6c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "3. Receptors and signal transduction",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Negative feedback control - Diagram.png",
+   "sha256": "5190fc92739c579db6719624c42910e8e4bacc462bc401d1baba979871bfec93",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "4. Feedback loops, rhythms, markers, and assays",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Long loop feedback control - Diagram.png",
+   "sha256": "5ffdabd2ca64b3ae995a04d751d5b37abe9a035a6396f4cbf73d97bf1cbc4975",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "4. Feedback loops, rhythms, markers, and assays",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E2 - Introduction to Endocrine Physiology/Plasma GH ACTH and melatonin profiles - Diagram.png",
+   "sha256": "007a0edfdfd2f7690239168cdce2e738a6cc816de216f9d50356c586c3e71cde",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "4. Feedback loops, rhythms, markers, and assays",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/C-peptide and proinsulin processing - Diagram.png",
+   "sha256": "d421399367652ce8a9c5e983329f2c2654f5e9172d9b40312e422f6f4aa89436",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "4. Feedback loops, rhythms, markers, and assays",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Prohormone processing of vasopressin - Diagram.png",
+   "sha256": "b5c3b0aca0b51ef4ac0fc92eb07ece35747b088b684a91a3808361a8d625d33e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "4. Feedback loops, rhythms, markers, and assays",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Pituitary development.png",
+   "sha256": "241101d8620a6f23a1ba913adf12a138ad2e4b71a43fea192755ceedb3301186",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "5. Development of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Mature pituitary gland.png",
+   "sha256": "d0e145b3999d897a2b43d8052cba82bf7b8e0da07b493234cba376b998a20649",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Craniopharyngioma MRI.png",
+   "sha256": "2388e819c861d1d5c0c6e8634d2a700fe3f4a3ab6a31a55dfaf3c183e06b45b6",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Rathke cleft cyst MRI.png",
+   "sha256": "fbdce527e68cecc6554d117b32e5415e5075082ca8fe97281d66c0c282e1ec10",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroid descent.png",
+   "sha256": "d79ee06afb4fbe15463f3bb7150bcd578ca188b7dcbb2111f50cf84ba94c47a2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "5. Development of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroglossal duct cyst.png",
+   "sha256": "5e206379e5419d009fd714ab9848ecf4281a4549797cfb068dfe2c73d819b256",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Ectopic thyroid tissue.png",
+   "sha256": "a58825e274b883d2100e27ae699bc71f2ffd82ead9254a461c4490d6a5d3766a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "5. Development of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Parathyroid embryology - Diagram.png",
+   "sha256": "b234c939bd519bfee5e1c5280a585ccd4726836b1246485798302c4b8624bc87",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "5. Development of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Pancreatic bud development.png",
+   "sha256": "34251067eb6e3c96753b1eaf3a19e0b4f4e1f1fba15b5f7fdeaf8a701b735c1d",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.1 - Development of the Endocrine System/Adrenal gland development.png",
+   "sha256": "df496f21cf97b3f858b9a3d2cab19ef471d019e79ebef64b92302e708327f1b0",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.2 - Histology of the Endocrine System/Anterior pituitary histology.png",
+   "sha256": "c3133468008c9fbeb32902a43ed797187a2f70044543cca7664e814a5db5e1b3",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.2 - Histology of the Endocrine System/Posterior pituitary histology.png",
+   "sha256": "5dae414ccd30095c6339016e4aaf05f2958ca79dba23b5af11a3b3e8b21fed04",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.2 - Histology of the Endocrine System/Thyroid histology low power.png",
+   "sha256": "35dfa1e630b4608c260116a12e663ea1481cb0de5821b50af4529a6fa12b592a",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.2 - Histology of the Endocrine System/Thyroid follicle close-up.png",
+   "sha256": "35f149821cd68757e616b56b39d76588f937dfac1375905bd22d00b89cfa8d91",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.2 - Histology of the Endocrine System/Parathyroid histology.png",
+   "sha256": "ab64ff7da43bc369d7cc0e625481d0b8ee3cc721c17394453f882a8e9c7bba7c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.2 - Histology of the Endocrine System/Adrenal medulla histology.png",
+   "sha256": "c18bb79a4f03792cba36576ae44a0bb4c0953d33c73436c77cc135774b41de5c",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Adrenal cortex zones H&E - Histology.png",
+   "sha256": "1a451e15487120df99ee3fb1f4515c3b96f93a67ab2ab34ca1ae93d95aee038a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.2 - Histology of the Endocrine System/Adrenal cortex layers.png",
+   "sha256": "9927c2f060b542a6c70d30443e9ea6f1c750fe324ebeca758fbd95aa42f915c9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.2 - Histology of the Endocrine System/Pancreatic islets.png",
+   "sha256": "b0aefe78224bdf9550891f080eb51c1f4159eab4db294492d87ed1e238636fd9",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary cell types H&E - Histology.png",
+   "sha256": "29856758cf8d9ef85d36e624158a69d1862f20798bac4a1e06d765b07a87f89a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Islet H&E IHC and IF - Histology.png",
+   "sha256": "fc092a0383fdc5936ca2441e8714c38e810e9c37b63899a0e9220eabaf03fc2b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla blood supply and catecholamine synthesis - Diagram.png",
+   "sha256": "74a7f04fcf22cdfc75e15cf34fa6b2dd155ccdbd62d9b10ffd886c5235c936bd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Parathyroid chief cells and oxyphils - Histology.png",
+   "sha256": "ac47754a991b2136737284e6a1f29201e5b91cbb9c8333d203ddc319c6e9a9fb",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/PTH action on osteoclasts - Diagram.png",
+   "sha256": "8d0040b71c4e26dea35282530fd442d4a2974cd827cd66744940ce49dff3b82c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "6. Histology of the endocrine glands",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Hypothalamus and pituitary parts - Diagram.png",
+   "sha256": "f5e054c71469aa9bf96f6e82e6f9e22f72c35abc5be14b652e4f129513d90c74",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Hypophyseal portal system - Diagram.png",
+   "sha256": "d86ecbdf7ed29f4c4ca9d99518753c19dbf21b422c173d8e0dd160bd6c681381",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Anterior Pituitary Portal Circulation - Diagram.png",
+   "sha256": "3706e5f9926fe0a8e08a12d176b6117998ac8f6fff0e62548aa5fc681a663200",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamic Factors Controlling Pituitary - Diagram.png",
+   "sha256": "620a8792997304b84f2e45eb752d9c87a09806f4058689c0e5b66f3646bf8c54",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Hypothalamus and Pituitary Hormone Overview - Diagram.png",
+   "sha256": "5c72c8d70036b4fc6cb512ff90a5f324b9820b68155a34e8fa4ac74cd22fbe06",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Negative feedback in the axis.png",
+   "sha256": "d1da9bb5cd69ad726229e9bad8ff3a600387c258295805766df8637cc07a033b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Primary Secondary Tertiary Endocrine Disease - Diagram.png",
+   "sha256": "4012c8919a328a27e494d1b9f89487dc73b43d38aab69f0362c38b9a8e1375bd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Glycoprotein Hormone Subunits and Receptors - Diagram.png",
+   "sha256": "7d494d313658b4f73e664c74bc357cde0cd0c8c681672341587fd7000bef9df4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/POMC processing - Diagram.png",
+   "sha256": "194eb1c97ae71352731ae594167060e05e9b8a367f8d8a2939f4bcaa25fd9f6f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "7. The hypothalamic–pituitary axis",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.4 - Hypothalamic-Pituitary Axis/Pituitary anatomy and MRI.png",
+   "sha256": "b34cb4de00f71e520a80bc25283c79d762031a03faa5fd1ca6a0141e6520f2ca",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Peripheral and Central Regulation - Diagram.png",
+   "sha256": "8aefa89e7d20142f0c0800922b587c64fdc21cb187c6fbffbc1e39a455af7fba",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH Secretion Pulsatility in Males and Females - Diagram.png",
+   "sha256": "2d425db39e95c02d363717996597b37f1250cb4d7ea32298890eabc9a3e7c486",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Major Actions of GH Direct and Indirect - Diagram.png",
+   "sha256": "3b9a38a6cda23c0654e17bc890af2a7cb9d8f82de86b9b649288e41cff2e7db0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Effects on Bone Growth - Diagram.png",
+   "sha256": "3f8fe24351c1d215f4757c126c772e4804fab1465feeed4bb6f47cf2e6916b4d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/GH and IGF-1 Actions in Fed vs Fasting States - Diagram.png",
+   "sha256": "a856337381032d861e8b5a34e033871c0020793badb68a046c42e84e3c647bf2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Laron syndrome and short stature.png",
+   "sha256": "21111414c2611e65854678e29b412c5d56fefac7bac0997a2db73c4c3bfab7d0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Clinical Features Body Diagram - Diagram.png",
+   "sha256": "959fc8c41234b975b9a35cfecdafde698730734d13025eef4a093b912cf6026b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/GH Excess Photo Two Facial Portraits - Clinical Photo.png",
+   "sha256": "3825d355ed880027c0ad59bf2aa2d3b40a951fd193539ac1abbb8ed0bf5b8df4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Prolactin Regulation by TRH and Dopamine - Diagram.png",
+   "sha256": "f820a93fa79dd70adbaa6e63c914d9421e0b09ce8e8223384e329baf1efe9c76",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Actions and Hypothalamic Regulation - Diagram.png",
+   "sha256": "78163eb8cc54e1ce3a66e4932669f10215da35a21af16f6ff04b044c1be6e916",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Hormonal Control of Breast Development - Diagram.png",
+   "sha256": "4e49d941f1afa9593d27e3fd12535196260a9272b6dd984294c1530ebc3d8930",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin in Pregnancy and Lactation - Diagram.png",
+   "sha256": "16aa12a8d417295b6c03cb2c9df619dac52c137cc70eac1123bbebeb3faad4b9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Prolactin Release in Response to Nursing - Diagram.png",
+   "sha256": "b13b039c533add99236e2d144150de9e48d40c5abfaf6ba90365ac7f056f42d8",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E8 - Physiology of Growth Hormone and Prolactin/Control of Prolactin Secretion and Milk Letdown - Diagram.png",
+   "sha256": "1edd3cc1a471ca7af5f531c1d156f02270aec24336c8c1741d9b99de5ee09367",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "8. Growth hormone and prolactin physiology",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Posterior pituitary nuclei and tract - Diagram.png",
+   "sha256": "97135e4f49b8eeea36692766a12a6803ea841176cd5cfd8f50ba2c127c392e87",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary/Posterior Pituitary Hormone Release - Diagram.png",
+   "sha256": "ccfa4653dd55698c0a1e0eab76d3e5017473c12c196df2dffcd47208844dbacd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin Receptors Table - Diagram.png",
+   "sha256": "7d04a5db6e8d02eca7bb6c5a0c959bf1a9cee0ac3562081a7a36304f3f63ee18",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Molecular Actions of AVP - Diagram.png",
+   "sha256": "b8afb022d85ad30d24e056d9acb84833e9c3d554eca3f467e7da7c1f3ae91772",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/ADH action on the principal cell.png",
+   "sha256": "76179c2450cb0e42b0f9d4bbe99fecc5fc49cb8a65b912c0df6beb58e0715fcf",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.5 - Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH/Water regulation in the nephron.png",
+   "sha256": "da18b404a3f2a51705c35e54e3ecfd9a9ca6d8f854a09312542b35a9a7fbbfb5",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Nephron Water Handling with Vasopressin Off - Diagram.png",
+   "sha256": "03d580b0a2b52226286e7d118ff0ba75f95ebfd0e0954a29e739900afd4718da",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Inputs to Vasopressin Secretion - Diagram.png",
+   "sha256": "be6f29683c93d73e6a693aed274adfbfe8d8b23aa558d262012aa0a607917d02",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion and Thirst Thresholds - Diagram.png",
+   "sha256": "297fb45976984f332c02ff0c9c9ada8e7d674de60f6358417ee6f45fd3af57df",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/AVP Secretion Osmolar vs Hemodynamic Stimuli - Diagram.png",
+   "sha256": "788285b4ded5a2c36b045f31747635f4dcf6b08ac716df906ec1d44f530ba52e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Thirst and AVP Feedback Loop - Diagram.png",
+   "sha256": "526e70012d9567d83b042e5eac2688aabb1eed2aac698546a5a119d88eb1769e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Diabetes Insipidus Comparison Table - Diagram.png",
+   "sha256": "62a92f906aff419a1920ac3b6ea06d197550e10af86bb99236eebf8e56ef63e9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Central vs Nephrogenic Diabetes Insipidus Pathogenesis - Diagram.png",
+   "sha256": "7d031b3a15eb8e0f83cd7c5dd24ab3b56c44e92f799b12a67198eea14a30d4ce",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Familial AVP Deficiency Gene Mutations - Diagram.png",
+   "sha256": "d310cd65ffa0bf294791e02e82c76b99dd5038e9a7c74faa8caf332f0ee652d4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/SIAD Treatment Algorithm - Algorithm.png",
+   "sha256": "884d778236b1e007815d73a37b430f1ff5ccddc70fd83225a9b937e409d9f5ab",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Vaptan Mechanism of Action Collecting Duct - Diagram.png",
+   "sha256": "a21b1f38e7ae3ea64c02eba2dcc36dc745fed4a571cf7b68197a8a1ea4c9e2cd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Water Deprivation Test Protocol - Diagram.png",
+   "sha256": "a4b84a3e0258012c984c89975412d11472dcf6690759ea7ed9e194e40784a6e4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Urine Osmolality vs Serum Osmolality in AVP Deficiency full slide - Diagram.png",
+   "sha256": "6e3cb2319edf866a3026e6f7685f127997bc3adec53595931b811e93380d7a56",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Hypernatremia Diagnostic Algorithm - Algorithm.png",
+   "sha256": "3be8ce28c8e4c92dd47f088d7b2f47f92dcce37c3e039ddd2b5ae2b6d2f7fd28",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Acute vs Chronic Hypernatremia Therapy - Diagram.png",
+   "sha256": "ee9986607e4e63947fcc597c60a36210205e70661ed15a2f42d7bdfb141f2d53",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Triple Phase Response After Neurosurgery - Diagram.png",
+   "sha256": "98824854816e77c84a3984dd5c464172fd2e3553e87337da174720c4ab36d55c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Perioperative Management of AVP Deficiency - Diagram.png",
+   "sha256": "ae29ca311cd41b61af33298be24d69087fb8fb3ac5276b31f02345415e416c82",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "9. Posterior pituitary hormones and water balance",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Secretory Disorders Clinical Manifestations Table - Diagram.png",
+   "sha256": "5b5c5e05678cbfb2245c026ff7c095b4bbb814b600a42c728e7e3f2bb40c4f03",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Pituitary anatomy and adenoma effects - Diagram.png",
+   "sha256": "4bdfebac5eaa5e0ccaff168e5efa9b60913ccab7b065bd083d706ea23eefaa49",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Mass Bitemporal Hemianopia Visual Pathway - Diagram.png",
+   "sha256": "50981f2713d553e2ad818e8cc36e36aa6014a071db83e3574d7d04248e8e517e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Bitemporal hemianopsia visual field loss - Histology.png",
+   "sha256": "42971c9b99987b3ed06a220a044cf8810a9d22e163fb04c1ba21e762605496df",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET MRI Microadenoma Macroadenoma Giant Adenoma - Radiograph.png",
+   "sha256": "7b5045d768e5da4095ae5fc4b69a3d2220fbe1b257c5312c6243a84afff919ff",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Adenoma Gross Brain - Gross.png",
+   "sha256": "d0caa47cae3ba40c1ae779afcd07a2af52065e2217dd0c38158f11e3b660a487",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Neuroendocrine Tumor Histology - Histology.png",
+   "sha256": "d1ff6692aa08e7f7f0cf62f7657cd18ca993802aae2a9fe4834c2ba099bb41a9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Reticulin Stain Hyperplasia vs Neoplasia - Histology.png",
+   "sha256": "f8e3248118d8eb41141b692bc360e8776bd84b00906dbd6b0d327bb1c0b42db5",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Histology and IHC Panels by Subtype - Histology.png",
+   "sha256": "654455ee9fe934864b785ba472febc03531ea2f210f03cb28821c2d6898b6f3e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/PitNET Frequency Adults vs Children Table - Diagram.png",
+   "sha256": "7b69c7f72a6a38947e784dce1650e3cfe3c6b3cf7232b563c86eb18ef711815a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hyperprolactinemia Workup Algorithm - Algorithm.png",
+   "sha256": "a0b7408547ce3d39c2faeae5c1d2478e1c0f77836d7522c7139240605b768af2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Clinical Manifestations Boxes - Diagram.png",
+   "sha256": "7326269f0919454856d9f7fe175c461ee776a1011dae54f759c68d7b0aaac5c9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Sheehan Syndrome Pathogenesis - Diagram.png",
+   "sha256": "7c148f3da63f753fbb04b96e6f9dc0a431aa66dcce10375db48414d197b19a71",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis MRI - Radiograph.png",
+   "sha256": "add7cb1f4623e04a0bc80799953e7940f8aa81cff4b54381bb75b9295b7efd76",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lymphocytic Hypophysitis Histology - Histology.png",
+   "sha256": "ffaa2ee45603610510606abffbd45593c4999a079298213dfff22faf9bf1448c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Normal vs Empty Sella - Diagram.png",
+   "sha256": "77be8b2e563fd7b64b2832f45b4f3db84635eaa64111e4ec7aa6fbca730ed6cb",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Empty Sella MRI - Radiograph.png",
+   "sha256": "d573dcd422081a32151c3fa1d8fef6692fe0fd94ca8166a29144565512770bb7",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Kallmann Syndrome GnRH Neuron Migration Defect - Diagram.png",
+   "sha256": "5f73613999baeb86d03babb59f3e6831c0cbde3f6e5cb92a4a146367de955a4e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Adamantinomatous Craniopharyngioma Histology - Histology.png",
+   "sha256": "7baeec997cc29c105c7e13ade25e6ea7b2a5079f3a17bf581d5a7c65822f5a71",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Papillary Craniopharyngioma Histology - Histology.png",
+   "sha256": "fedf634399fb52d0b4d125eb864fcb7253ebb7b6572dcb4d24fe787d52338b81",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Apoplexy Mass Effects - Diagram.png",
+   "sha256": "0bd34d48b8119635f9ab4123368397489a1dff3eb7ab4f3fad2d629a3602344c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Pituitary Incidentaloma Evaluation and Management Algorithm - Algorithm.png",
+   "sha256": "035155d112aced35ac6d3a0c2cae019d85e3512b619610dce0618e5665a06a66",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Anatomy - Diagram.png",
+   "sha256": "19ea7d8149bd1d870b6a24dc3808382f14b3164a68ef3a82aabc5704d74840a9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Hypothalamic Nuclei Functions and Lesion Manifestations Table - Diagram.png",
+   "sha256": "34f9532a691815a109c30eda4b7072dfa940fab5bbeb42155a1f3cc9be343dde",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E11 - Pituitary Diseases/Lactotroph Macroadenoma Shrinkage with Cabergoline - MRI.png",
+   "sha256": "972ff097acfb2c0a94d34e486aa06917e53ac12a6d57f4b6dff906c3d8ddfc2a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E11 - Pituitary Diseases/Presenting Clinical Features of Acromegaly - Diagram.png",
+   "sha256": "9a65f56feb3ccc8816ef91eaddc5f550e60f265826af32961f9c770e576364a5",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "10. Pathology of the hypothalamus and pituitary",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Vasopressin and Oxytocin Peptide Sequence Table - Diagram.png",
+   "sha256": "a2643a038e1d6aec4e21580d9aad5e9d309fd12195e56e2d1b9b2de31ee5c256",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E7 - Posterior Pituitary Hormones/Vasopressin and Desmopressin Structure - Diagram.png",
+   "sha256": "a1b226554510ece0be11ff44c0b0eaedaeea8b07ac8ee05edda8b6bf478c4623",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Human Growth Hormone Structure and Actions - Diagram.png",
+   "sha256": "0c9c04d0abd1cf1d85957b71ee198e865254e085a9898101a08ce456ddb0806a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Somatostatin Peptides and Octreotide full slide - Diagram.png",
+   "sha256": "b4b7d0bf7df682b06b5bfd9f344538444f55c5b825229a05db34f9a1d071d1d0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/GnRH and Leuprolide Peptide Sequence - Diagram.png",
+   "sha256": "b9753062ad1244ccd77a492dfb02344064f0938c68c1847999bc1e7e544a9dec",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Leuprolide Depot Serum Testosterone Over Time - Diagram.png",
+   "sha256": "828943dfb2e9bd7926584d4396cf9a6e37ca91280e85c78408daca56debe2143",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Degarelix vs Leuprolide Testosterone Response - Diagram.png",
+   "sha256": "628a67e76aa62afe5c2f33624c5b0a7cc208b533d582c31b4ef2460620ef62fc",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders/Cabergoline Trial Prolactin and Ovulation Response - Diagram.png",
+   "sha256": "229c88b37c04f9ffa6077d4f7e28b2c32b2c831b9b0df987894c6c40b7133b2b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Acromegaly Management Algorithm - Algorithm.png",
+   "sha256": "0595c7f0b6df4133b503bb76ca28757bfeb182f2537cd76580487754be73c8c8",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/Lactotroph Tumor Treatment Algorithm - Algorithm.png",
+   "sha256": "a280480625fac9bf899e15facc6a0fd4af99c7135607209c4699be9399db49d2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "11. Medical treatment of pituitary disorders",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Thyroid follicular cell actions - Diagram.png",
+   "sha256": "4dcdf547626b958d9eadb32a0061bbc30647ad1dfbf47c28886094630400005d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Thyroglobulin synthesis and iodide transport - Diagram.png",
+   "sha256": "6c20049ca9576f66ba783db9f59eafeb02ba5fecc69857a5a7d20c19b261e1c3",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.6 - All About the Thyroid/Thyroid hormone synthesis steps.png",
+   "sha256": "30fcf41c8c26fe9e7c38b40f34a37bb643f8845c5c2c8328c70bdf889143a2e1",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/T4 to T3 conversion and gene regulation - Diagram.png",
+   "sha256": "269580b18844f19172caf82d4f9296eeca7b494654c260d811ea0d2c9ab30bd4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Action Within the Cell - Diagram.png",
+   "sha256": "a022e1b75d15f41b3ab86fa5d284c5a963c7e1e9aff45c89fafa11d7cbb866bd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Thyroid Hormone Direct and Indirect Effects on Cardiac Output - Diagram.png",
+   "sha256": "ae4ad3739dedea35d586eb96c0bab8732d6f41176199958a80884df342c78455",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Hypothalamic Pituitary Thyroid Axis Feedback - Diagram.png",
+   "sha256": "75ef4d684e4a939d991c786c7e0dba478fd8d41e71abfe970b9590f63cc1c5f8",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E10 - Physiology of the Thyroid Gland/Cretinism Children - Clinical Photo.png",
+   "sha256": "4fea31703c4e4fc2a034d5e42ef4688a3d9d48c5126fc70a0e88441b7e6251c6",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.6 - All About the Thyroid/Thyroid disease table.png",
+   "sha256": "1140cfd93d3250e4bbcc9ecb29a0279dd1e8b6d7aaab82b6045cce736b092e79",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.6 - All About the Thyroid/RAIU scan patterns.png",
+   "sha256": "312018c99f44923c13ecb1a2aee172fff417eb4719ac70e0d19c839bde3f0666",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.6 - All About the Thyroid/Autonomous hyperfunctioning nodule scan.png",
+   "sha256": "573d484da893b476e8339ea719fce8e75b12a18f8535be1b49024354078099c6",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Thyroid Autoantibody Summary - Diagram.png",
+   "sha256": "85c910e86a894453ea8ab1df2b6511f89c32bf54e4e5ee25129ab8d6819e4c45",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.png",
+   "sha256": "544cd5f76c2225d293603a6f04a72d4e48d3941c9812c584af2641bc7266961e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Gross - Gross.png",
+   "sha256": "b00063350f6164e5433b167d694edc5f4ca16d2f8d81f782a6d52841cb3a6b73",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease Microscopic Panel 1 - Histology.png",
+   "sha256": "ed6354b8f9c76eb8dce2629ff8f8ba70b0d520c1a3fb8e0410c0b3790dad7bfd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Graves Disease RAIU - Radiograph.png",
+   "sha256": "22bb9c5d9b624d2f75a302e0270762aaf1dceebadbf0dc2709eea887dd49729c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Gross - Gross.png",
+   "sha256": "d5a8ac5b6d2705e76559b352745f3db00735d2d4831d8446ac230970f0a18236",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 2 - Histology.png",
+   "sha256": "333d171981504e33bc98f84c9642deca4f090096b6966d2b8da27dafbe689940",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Hashimoto Thyroiditis Microscopic 3 - Histology.png",
+   "sha256": "234e236493a236b31cafd507343269bafd7c7d006440cce95efcc0ae79b4f817",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/De Quervain Thyroiditis Microscopic - Histology.png",
+   "sha256": "f616bd49f8023994bfed0dc155f10780a601036035f4ac3f21982dcae12f080b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Riedel Thyroiditis Microscopic High Power - Histology.png",
+   "sha256": "e98a2765be197c22028c9d5e763938530783b0569887881284d04a884e94d806",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Colloid Goiter Iodine Deficiency - Clinical Photo.png",
+   "sha256": "bbaae9a0de2cdf42fbc51a1270174186670ae625b1f752169f1883d44ee017c0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter Gross Specimen - Gross.png",
+   "sha256": "0117771b34617369f92feb2e36415d1e1af9b7a7d4871648be8ee3772fc07cf8",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Multinodular Goiter RAIU Patchy Uptake - Radiograph.png",
+   "sha256": "f61bdee50ce895bd4453169e6301e7d6732d2dac440b001d7051697363f5c790",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.png",
+   "sha256": "1df60aeff4de31b7aa4dd9152e6e32c9607e96a806c0cc7cfa050a94b24e9222",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/Pathogenesis of Multinodular Goiter - Diagram.png",
+   "sha256": "1efcd875b9c3eb424037aa1576ce1836782d1eeefafbb1dd59b10457ca646b8b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "12. Thyroid function, disease, and interference",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Pharmacologic Properties of Levothyroxine and Liothyronine Table - Diagram.png",
+   "sha256": "3c90ba719477221954c9fd6c98d9d87ba21e1a24dfedcb5d09a9a6e2a5179313",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Factors Influencing Oral Levothyroxine Therapy Table - Diagram.png",
+   "sha256": "f8149393ea11c2b7e75111a849160f0896448f675b5c27bdfb22023e14526f75",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Methimazole and PTU Percent Euthyroid Over Time - Diagram.png",
+   "sha256": "56b533b7f4a5c171473fb73f5682a745eed132eb248f3f0110c3e87345a8b460",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Thyroid Storm Drugs and Doses Table - Diagram.png",
+   "sha256": "e895a037e95e141ff518aaf7805ad40d7f76c48b0a7190b1125a51d98eb8d4d0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E15 - Treatment of Thyroid Disorders/Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.png",
+   "sha256": "fb266527cb10dd2a1f6cf235d5e15fd2145b6d2cd42dd746ca1e63bcdc10b84f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.6 - All About the Thyroid/Thyroid cancer comparison table.png",
+   "sha256": "019b92f3eb361d6e27f54b5d1fb9b76952f90d5e98ea755b5c4f46fb1b076a17",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.6 - All About the Thyroid/Thyroid carcinoma histology.png",
+   "sha256": "5ccc87dec8c409f4240cd6c32b72a909c3734ff59352c9f69359eebbeb8af394",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Classification of Thyroid Tumors by Cellular Origin - Diagram.png",
+   "sha256": "e8341e11cc7d119c5a65b2860e5a206745a50d6a2147a726ef5eaec70493ab8d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Papillary Thyroid Carcinoma Histology Panels - Histology.png",
+   "sha256": "711079b358d392906f19af4c5464322fba2bbb33f9f456883249efd68ff7c86b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Follicular Thyroid Carcinoma Vascular Invasion - Histology.png",
+   "sha256": "cfa2d7e9a56c137cec54eef53ae384b6bf253c1fc90a57b6932564dc03a91d9e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Oncocytic Thyroid Carcinoma - Histology.png",
+   "sha256": "47cd4cb6e8eb33e70eacb669dcb0b7e0acd29d1d950d03382d55fb9ffe85f434",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Anaplastic Thyroid Carcinoma Neck Swelling - Clinical Photo.png",
+   "sha256": "1885df61a175d1869edc239c87be05cee507a47e8c17345d0a686a679d68fe9a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary Thyroid Carcinoma - Histology.png",
+   "sha256": "74162b7d69746be5e87c3de2565e69db23b5fa3bf46c31bb5dbab2672c3cbcc2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/MEN2 RET-associated Key Outline - Diagram.png",
+   "sha256": "575f9f4c2b790e70bf7bdcc63c2afe8d37e5d48ecf52a908ac237347c782efcf",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Tracheal Compression - CT.png",
+   "sha256": "3997d5308ffbafc264a111972dec659231652cc6eb01cea8ea2da4f84efe3ff0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology.png",
+   "sha256": "98bc39ab5d9ffaefbd7db7ffd8a68029fcd818a0b4fa0557ee3cb1d4ec788973",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Diagnostic Approach to a Thyroid Nodule - Algorithm.png",
+   "sha256": "13e317b4c0e2933bddd858c724ea70bab44e3076409af659dea488e10286d74c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Radionuclide Scanning in Thyroid Nodules - Diagram.png",
+   "sha256": "098ada2e9ed73a75d4adc33b75f43168bce8a703a385718c95b1ba964666832a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/AJCC TNM Staging and ATA Recurrence Risk - Diagram.png",
+   "sha256": "b3c1b4f77df9ecad2ad27000c434108668396ddcdcc76e953114bcc0d570568f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Risk-Adapted Management of Differentiated Thyroid Cancer - Diagram.png",
+   "sha256": "f936a098a92b64bb6d82f281efc048c289e3ef81b17c532c6cdfd502565193d7",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/Medullary and Anaplastic Cancer Treatment - Diagram.png",
+   "sha256": "d3f2d392674c7d57b422ba210c073012cfd1249235a58f5a3354295aacf610d4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "12. Thyroid function, disease, and interference"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium fractions in blood.png",
+   "sha256": "7bae35d5cc54b4998be500253eea55305a15ce80d5f10aabeb8828efc82134c9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Acidemia and alkalemia on ionized calcium.png",
+   "sha256": "e264425d6e3196022e84a60ce05d5b553135be4d30d4d984827474ff7dbeea2b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium regulation loop.png",
+   "sha256": "e649e10bb79e9c528b42e4f8e247a4097137829a7ea1140efb685a88e146f83c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.png",
+   "sha256": "36ac59ab257a238925efebd115233dd0b68d8c9c108ee8734b3034aff75a52f2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E1 - Endocrine Histology/Chief cell calcium sensing - Diagram.png",
+   "sha256": "96699843a00738c7612a8928bd177f4054d4d4a049837556df5a6c516579b4f0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH and calcitonin summary table.png",
+   "sha256": "4b35afac10c8255873b87a99c23eb43300f9e1939211fd7ba36935707ec618eb",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.png",
+   "sha256": "d76d01341511997908f983b61b87fd6f7dfde82386e44d58c535824534af5cf9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vitamin D Homeostasis - Diagram.png",
+   "sha256": "f929f9708f12d68f8e2830db555c2916beee0aff388351ebf0c065af5e437149",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/FGF23 Effects on Kidney and Intestine - Diagram.png",
+   "sha256": "9a8d370885a3791195356c93bb34c4b162d070966def1020e4913ec20e209628",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Proximal Tubule Phosphate Excretion - Diagram.png",
+   "sha256": "15e50cbfc48b8f5e5e642e6a9cc871dcf71f3d8718880431e20e4c2c0fd0a50a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Distal Tubule Calcium Reabsorption - Diagram.png",
+   "sha256": "2ad95a23aec9383690113937acc3722d322f9f5908b6e855fc50528011922947",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Remodeling Cycle - Diagram.png",
+   "sha256": "20c80fea9afcd1fc78089dbb42e0ce9e3ef74c1e97a02dfeee33b608dd37c7c4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Bone Resorption RANK RANKL OPG Pathway - Diagram.png",
+   "sha256": "7e3c01d07eefe8ad1ec6c00428a13a69d4f3dbc04b76bbaad1e72d33887ee3c0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTH Once Daily Versus Continuous Exposure - Diagram.png",
+   "sha256": "32703a3d9fa70183c23fc200570a02084e1c6542c699a186f868eef25db6c99c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/Calcium Balance Resorption and Synthesis - Diagram.png",
+   "sha256": "3772d43019807a22deb6867f3bf3fc997cca66efd71309adbe34b17d1fbd70d3",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/WHI Hormone Replacement Outcomes Table - Diagram.png",
+   "sha256": "2456725dc0bc2700195892be81b8fbd1c58422e4b28e8e192dc6e9fd1f96cfb6",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/FGF-23 Mediated Secondary Hyperparathyroidism - Diagram.png",
+   "sha256": "79d1f5a26cd3f9ef8c808fc5653faf94c3269d3c4aea3b65512b0f1675939844",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/PTHrP Released by Cancer Cells - Diagram.png",
+   "sha256": "062783a8041987aee63c0614593c6f339fa8963a63b8b81a3fca4b42205f2235",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoblast RANKL Osteoclast Differentiation - Diagram.png",
+   "sha256": "6ff453c07ceaf9840a0eafaf5bea15a84b66511619b3cd5dfcdc20b2d6024f40",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Osteoporosis Normal Bone vs Osteoporotic Bone - Diagram.png",
+   "sha256": "7de63ba7d7567dcbbcbfc0e16139c87ae72c85aeb3a5ff2bac16e51ffdbf391f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bisphosphonate Inhibition of Farnesyl Pyrophosphate Synthase - Diagram.png",
+   "sha256": "09eda76f04ff74aacc36a9329a111f1de539d661255f1fdc9a1e9f640515aa89",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Antiresorptive Preparations in the United States Table - Diagram.png",
+   "sha256": "fb495e1f27b308c4049dda98d829ed2d271061744f05d345eba3a2c685cd6a33",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/E19 - Medical Treatment of Metabolic Bone Disease/Bone Mineral Density Change With Osteoporosis Therapies - Diagram.png",
+   "sha256": "941542462e5f9b6851b551fa5e40e0617916434ad318c705ccb038ad9859888f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "13. Calcium, phosphate, and bone"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Types of rickets table.png",
+   "sha256": "df3de5aae662a0a57603ed2a1177c7452e3a057dd684ac14a0b6788e0a0608b3",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Arm with Blood Pressure Cuff - Diagram.png",
+   "sha256": "398d9fd710c2a51756ad15e1fb54e7f9c7cfe8e445de3376a3db2920f9ee680f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia Facial Tap Illustration - Diagram.png",
+   "sha256": "815ce806ec3b2bc3bd1c484216fcb6e2d237e4df31665ec903e55d0b27dcf29f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypocalcemia ECG - EKG.png",
+   "sha256": "ce7544a4f03a44004883d42012507bc8748fb2820170b2140ce451da937b847b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Vit D Deficiency Shoulder Radiograph - Radiograph.png",
+   "sha256": "3fbb5b1c08720e13673eeb3d744b379fb1d3fdc0d0b32ebaa398052cd6eb0d08",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Knee Radiograph - Radiograph.png",
+   "sha256": "6562e80b1a4ebd44b0ae9555a85af8d466b25ca11f4ff695b076defdf58248e2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Rickets Bowed Legs - Clinical Photo.png",
+   "sha256": "b293decd116d32143096647fce45aeb889ee153b730c2e101ff7b4ad1a00cf4b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/PTH versus Serum Calcium Quadrants - Diagram.png",
+   "sha256": "1184cf21a6061c0ef62470c19b477e523090f65828046f76abe519994079d7ff",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Serum PTH versus Total Calcium Scatter Plot - Diagram.png",
+   "sha256": "b5faf62e03f7b93c012389f1d2a731aa8d8f1a9a7c69de96f6edbf2fde6d0d61",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia of Malignancy Mechanisms - Diagram.png",
+   "sha256": "a0419aebb12fbac8e056a0002c3dacbf6b1bd8ca7a49ad785b1f4cf62f1a3b2d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/Hypercalcemia ECG Changes - EKG.png",
+   "sha256": "a42ab0baf099822746383aefee27319880e9a5c61c2605fa1be40ce4115b7acf",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Primary Hyperparathyroidism Causes Overview - Diagram.png",
+   "sha256": "43189c982903cc73da5b067a1317fca39cafab11058847c0ce75c366dfa42afb",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Nodular Focal Hyperplasia - Histology.png",
+   "sha256": "65c33a7b77b883719fbee3d9135bafb14420a453bc1c2efca9835a26ea9adc9d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Adenoma Pathology 1 - Histology.png",
+   "sha256": "34536ac6570d159d07e50ee5a3ed4e5b46da3e715398936264dcbd4bbbcd210e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E17 - Parathyroid Pathology and MEN 1 Syndrome/Parathyroid Carcinoma Invasion into Thyroid Gland - Histology.png",
+   "sha256": "506eaaeceb94c858a81dd6f8112d37940e1bf9d51a12bb413775106896e3b863",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E5 - Pathology of Hypothalamus and Pituitary/ACTH Axis Hypothalamic Pituitary Regulation - Diagram.png",
+   "sha256": "bcc15fd51f760731fea49112e5fa8a9862daf8a083879e6c56d929c1ad5c0d6f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/ACTH and Cortisol Negative Feedback Loop - Diagram.png",
+   "sha256": "1d84cffbedd146d31862b7d00289013edf843cae5d47db89c661c5e6011ec7fd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Cortisol Actions on Muscle Liver and Adipose Tissue - Diagram.png",
+   "sha256": "6b59b1df1a498bcd3d7f8a0293862d90ab1a30b7537f6eca8b7508edeeff1467",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.png",
+   "sha256": "135dfc4071e2ce2e23749395e85adb56f93b4deff183cdb9628603e63e4f5830",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Primary vs Secondary Hypoadrenocorticism - Diagram.png",
+   "sha256": "1943da9561e2d03c04d860436de5913754eaf072c6467282536bc0b3ae684be8",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E9 - Physiologist and Clinician Mini-Case Study Review/Addison Disease Diagnostic Flowchart - Algorithm.png",
+   "sha256": "f81aa24f198f68439803389e687a5d38271bd2214a51b50c47e15097157c503f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.12 - Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite/Hypothalamic lesion syndromes.png",
+   "sha256": "edf38c1b9df9c7b14c867bb8086a0f4091205f2141e5b519ea38cf3063b1278f",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "17. Energy homeostasis, appetite, and fuel use",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Glucose Utilization in the Digestive Phase - Diagram.png",
+   "sha256": "ca3bd1d8a8f25091790e4a3b26152376df3ad17ceaea7da8fa80ea3655b29ef3",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "17. Energy homeostasis, appetite, and fuel use"
+  },
+  {
+   "source_path": "Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Energy Utilization in the Fasting Phase - Diagram.png",
+   "sha256": "480066800ba169d96a0e09a9e85ce7bef547a1cdf66222e9f2b07af266118199",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "17. Energy homeostasis, appetite, and fuel use"
+  },
+  {
+   "source_path": "Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Hormone Interactions on Blood Glucose - Diagram.png",
+   "sha256": "4d0c3fe38a003e9ca39baf19a8331fcd8c4d6f289c99d4f8b059c146ca066201",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "17. Energy homeostasis, appetite, and fuel use"
+  },
+  {
+   "source_path": "Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Glucose During Exercise at 50 Percent VO2 max - Diagram.png",
+   "sha256": "010cc67c03bc53002b0c0f565c5ee06752ace128b3626bbb8f7fbc2f22d87619",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "17. Energy homeostasis, appetite, and fuel use"
+  },
+  {
+   "source_path": "Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Plasma Insulin During Exercise at 50 Percent VO2 max - Diagram.png",
+   "sha256": "ead85ffc1cc4e7f4a3d13f807a35a6aa0f2098ee77a8f6995541aae97096ef81",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "17. Energy homeostasis, appetite, and fuel use"
+  },
+  {
+   "source_path": "Endo/Other/Media/E20 - Physiology of Energy Homeostasis - Integration of Metabolism/Respiratory Quotient and Fuel Use in Prolonged Exercise - Diagram.png",
+   "sha256": "eedd122b4f15dda2113f747ab43ce735a3e3efe14489e54142aa0ee970becb83",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point",
+   "destination": "17. Energy homeostasis, appetite, and fuel use"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Characteristics of type 1 and type 2 diabetes mellitus.png",
+   "sha256": "79557e92920d3220d8cc48ab4630a67e7b3be495943de0d792919bee381f7f4b",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Insulin resistance.png",
+   "sha256": "bba7ab18e26050d72ef2712de46be8afa511f04d36f06d36001e14447e0bc79e",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png",
+   "sha256": "fcb42ced09d1ec41522faef3b5e9fcbef49db75cd33ec7877d717d9e49f8a89a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "21. Diabetic emergencies and complications",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 2 Tests for diabetes mellitus.png",
+   "sha256": "7f9cbb70d002d982e1ac566abdb9f6374c195e3f195c489119751c66fe2d9d70",
+   "status": "not-embedded",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": null,
+   "derivative": null,
+   "reason": "Absent from the guide before this update"
+  },
+  {
+   "source_path": "Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Asymptomatic PHPT Surgical Indications - Table.png",
+   "sha256": "055326355fa4bc881229feee98e46aeb1c10d329e15e59b1a5314aab1d27ab09",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/DXA BMD Example - Diagram.png",
+   "sha256": "7668d693aa3621a4ab77617145ac39e0180773f1c15b3afd6dd5baaa34757298",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study/Albright Hereditary Osteodystrophy - Clinical Image.png",
+   "sha256": "738967328813c29c8519d998dcdef6c698ad34ffea5ba5f487b6d1dcbf2a0307",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "13. Calcium, phosphate, and bone",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Zones and Hormones Released - Diagram.png",
+   "sha256": "5df88d88a7ab08e23a54f7876cc6042d51268e94e1ed63064f2d2758f77487b1",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Blood Flow Within the Adrenal Gland - Diagram.png",
+   "sha256": "ff706c873a78a800fbb6277ad26f9b5564dccc59b02c762415b0b1aab1a5de60",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/ACTH Signaling in Adrenocortical Cell full slide - Diagram.png",
+   "sha256": "b927d2875094578b77f82a46000730d3d9645136457c8b046a6808dfd328cb9c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Cortex Steroidogenesis Pathway - Diagram.png",
+   "sha256": "94dc7407eb76f256dd73d2261e53617e7634a0bb15d3eae6dd09bebf04efa5bf",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Steroidogenesis Enzyme Table full slide - Diagram.png",
+   "sha256": "4d4c988b2060a0f09a24e244a45df54d6f42f56b22d639f6d53e902899553dde",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Hyperkalemia Mechanism of Aldosterone Release - Diagram.png",
+   "sha256": "18907258a2897973da0f3e15fadeb8ca61879eea464b073de52c3c8a2a34ff73",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.png",
+   "sha256": "dee142f15757cce127581a47c1cc851f00ebe78563230d46441ac900de7ab9d1",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Circadian Rhythm of Cortisol and ACTH - Diagram.png",
+   "sha256": "c6f3c37d743b3022c1136101dd29a053aa2bac67a758936574f4fb89c5088b37",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cortisol Actions by Organ System - Diagram.png",
+   "sha256": "8306ea64eedad648265227507e685fdec6185737ca0e3852b48002df8f31bee2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Catecholamine Synthesis Pathway - Diagram.png",
+   "sha256": "fc3db2acf7b42c2f1d1fa7c48af9e1d2af9a398677438bab12e6bc49bd308011",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenergic Receptor Actions - Diagram.png",
+   "sha256": "b24589a8c8fc9074edfee7ae46b429e93e9f4144bf7cd3cef9da8665d05f31a2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Adrenal Disease Hormone Summary Table - Diagram.png",
+   "sha256": "2d43900313d668db19705ced6eff4e05cc118491e94471db38441c00c24f2b2b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Hyperaldosteronism Morphology Comparison - Diagram.png",
+   "sha256": "874a55d1cec3d6cce8ef7be00d5dc201f552bac007babb5b79e9a589a48d0d39",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Primary Aldosteronism Diagnostic Criteria - Algorithm.png",
+   "sha256": "d554777a87ae8f5e51edfadc072e535e5491d92d75c9ae99f389260cb29cae12",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Etiologies - Diagram.png",
+   "sha256": "17cc231346135cd73f49840e9729892f27e3e4fba59d39b17fac29017d14435a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Diagnostic Workup - Algorithm.png",
+   "sha256": "41c20a4d7771bbfd006f5c16f2201ee39db1507df9e1452f63fb8de6082ce54b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Cushing Syndrome Morphology Comparison - Diagram.png",
+   "sha256": "a50e4634d6240ba3d4c0f6b9d89a7dcbdfc298bcb6b3df356e5a4b8d5d413ef5",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/21-Hydroxylase Deficiency Pathway - Diagram.png",
+   "sha256": "c1012c75aea4e3769af8a974171b84d501adbb50cb4f72a6307ee0ac8b06f0dd",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/11 Beta-Hydroxylase Deficiency Pathway - Diagram.png",
+   "sha256": "1ee7ddba025137bd9cc956a24fb57330a80fe9968a6081e05cdeadb0729a7f64",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/17 Alpha-Hydroxylase Deficiency Pathway - Diagram.png",
+   "sha256": "dc9d2d4e8f392270dc2b2ef823e4ede7fc8aed498a6731d98c9f2ad4455a5668",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/CAH Newborn Screening - Algorithm.png",
+   "sha256": "ba6b9616db0028587347c07c1f90a0b738cdfc0416778a6e4b3910ad560464ad",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency HPA Axis - Diagram.png",
+   "sha256": "9c0a837a20afec32b46c2e7406ebb382f5fe3494461bbe8f088bf86d564cfbb0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Insufficiency Diagnostic Workup - Algorithm.png",
+   "sha256": "85a93cd00f0e50893f3358e46e485d0091c5b6172fc32e5b4a1017343f7619ff",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Hyperplasia Gross Patterns Labeled - Diagram.png",
+   "sha256": "0c3aeba2f2a35f0d801d401acdfdc56a8d868651c38d34a47089b57740a519d4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Diagnosis and Risk - Algorithm.png",
+   "sha256": "a15106ab7a0e58e533892a6978944f268ca2a2013d89d39ab097bc62d7879d09",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cell Nests Labeled - Histology.png",
+   "sha256": "b22195e5a2553a9e3d27d5ffbd845122799566b57687d15967f44ebe2164cb7d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/OG Pheochromocytoma Evaluation - Algorithm.png",
+   "sha256": "ad1992b7589299cde1bd66a683403a2bc7da70e679f823ae8e81549f29a5864d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastic Tumor Classification - Diagram.png",
+   "sha256": "e422378b6a2f71cad35592dde7c7fe27cad4f197b21f55a94e18a4e912b43ce1",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Synthetic Corticosteroid Relative Potency Table full slide - Diagram.png",
+   "sha256": "58cf3417cd6b0f7093c34fc9c6f4cf6413bdd86ace76fe27a2319e7b8f28d3e1",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Purple Striae - Clinical Photo.png",
+   "sha256": "2a651b18fb94cf3411baede4c052753b501b3138b7fa54fbf6a2f603d0695172",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Cushing Syndrome Body Features - Diagram.png",
+   "sha256": "aa50375c1d608d53ec65192b88453ad0c1d42d27370b054ba4c16b6074b43e84",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands/Addison Disease Skin Crease Pigmentation - Clinical Photo.png",
+   "sha256": "e303e1f4a8e53f9e526ba6373c4000eaada408e4fd7a5642ee5351206f8fef1e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Glands Cut Section in Addison Disease - Gross.png",
+   "sha256": "3b0f5a0887e2fda79fdafca9b5958f1594dd3c124c6b3dfccd405fe49deedb82",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Waterhouse-Friderichsen Adrenal Hemorrhage - Gross.png",
+   "sha256": "a808593377a7e71b32e285d5e55a0d1b8d50b798484816b8b4724602f995a00c",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Meningococcemia Petechial Rash - Clinical Photo.png",
+   "sha256": "f62ddbaec7c02e7a6f8967875035650526d3685495390c77ff2e832da4ce6af5",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenal Adenoma - CT.png",
+   "sha256": "33551de3684897108d09a32151d4b02544863fa2bde5e913680559415541671d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Gross.png",
+   "sha256": "24be6e300f2af88ee45fb66a5a6633dbad374843b8884e4e3838157ff7ad7961",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Adenoma - Histology.png",
+   "sha256": "486cf727baf18b75f209b478e94d4389c66ca06f9ebf53d1fb843bc245ec51ed",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma - CT.png",
+   "sha256": "b1cc9436cfb2c61b9ea950421e5a29a475096032c2c2aef3640c1eb9812282b6",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma Cut Surface - Gross.png",
+   "sha256": "a9eb40648157cccf581d3990ba2fd99c162f8b063b1dc3c50476312b832d9dc4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Adrenocortical Carcinoma High Power - Histology.png",
+   "sha256": "bed179d827f17e38cd08aa488d263c6957ad0df188e59ab058f9bee71a3fb558",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma T1 MRI - Radiograph.png",
+   "sha256": "b6f684f06f1e0612beb0e9cf383a4417ca5728525fc8f1afc7e93cf8b3486f3d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Cut Surface - Gross.png",
+   "sha256": "baf8275c16c08341fcc8852132eeb1e7d64cb9f4ca02a0ccb750f1fddb5f2dcc",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Pheochromocytoma Neurosecretory Granules - EM.png",
+   "sha256": "555db6c60e2c592feffeeb8b201be2c70d63eacc1d51bbe2052407e67e5dfe3d",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Abdomen - CT.png",
+   "sha256": "e89ac6ae5397a3dae903f3a6a39df9f2b9a23257e4a86b44896b124f6891f851",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Cut Surface - Gross.png",
+   "sha256": "45d06cf4f1b3ebeaee0eee7bda9a1be3daabb6585fd501ae03b94290c5924f06",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E25 - Adrenal Pathology/Neuroblastoma Homer-Wright Pseudorosettes - Histology.png",
+   "sha256": "23bff6a3af1d7cef229c50ece515851fdeca034ab51d35b5335613e8daccf1f0",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "14. Adrenal cortex and medulla",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E22 - Body Weight Control/Experimental Set-Point Energy Expenditure vs Body Weight - Diagram.png",
+   "sha256": "fb6e8dba6f2b5d2378d97e520aef0b2aa51d2415ed6f4afdf48cd21a426c01a7",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E22 - Body Weight Control/Peripheral Control of Appetite - Diagram.png",
+   "sha256": "832546836c7fb03c702be34b6ab3b95f066295473cad65ee9fe6d9b992dd7bbb",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E21 - Obesity Medicine/Preclinical vs Clinical Obesity Table - Diagram.png",
+   "sha256": "a4337ef75b94925fb2a7eb507295daa640ae83d5e908cd0ea8555d4d5e14be13",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E22 - Body Weight Control/BMI as Screen for Body Fat Table - Diagram.png",
+   "sha256": "e9efaad73806837d531c11e390cd26a124afeb72ad11d903201937d1d2d45f44",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E22 - Body Weight Control/Abdominal Fat MRI Obese Woman vs Man - Radiograph.png",
+   "sha256": "8269a352272cec97896416b4560dd720bad7a29fa92b33919c0256e9a16ef53e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E21 - Obesity Medicine/Abdominal Striae in Hypercortisolemia - Clinical Photo.png",
+   "sha256": "35126a63a2759c877575237454e2b57cbc6e9c3429a9a2488e911ad800ffbd12",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E21 - Obesity Medicine/Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.png",
+   "sha256": "aafc83a343ccfc07d52451c3e7c9d3e9d18c054c224f0550a0ecbd072cfe5e09",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E21 - Obesity Medicine/Naltrexone Bupropion Action on POMC Neurons - Diagram.png",
+   "sha256": "c99ea65bcbc714d3fd21a363adc1cbb04eee6dd7923c9287d79f7055655cc32e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E21 - Obesity Medicine/Expected Weight Loss by Obesity Treatment Chart - Diagram.png",
+   "sha256": "a0c1824a9973e64ce1291dedd24ce8fb80fbf335f3aaa050bc11b5453e566298",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "18. Body weight, obesity, and weight-loss therapy",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Proinsulin Processing to Insulin and C-peptide full slide - Diagram.png",
+   "sha256": "43b934321a523b68f7160030b8988c6a3e6ebcca3e71545477d5c53fdf756a58",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Glucose and Incretin Stimulation of Beta Cell - Diagram.png",
+   "sha256": "dd9ca5a79a8f285bbfdeac3dbf6747c1d2a9771366ca3b6b697d3cc3c0f64186",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Oral vs IV Glucose Insulin and C-peptide Response full slide - Diagram.png",
+   "sha256": "84ab69969d1d40d86bed2375260425d64baf74d97c35bf743e6c8eb8196ace98",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Biphasic Insulin Secretion full slide - Diagram.png",
+   "sha256": "9334761f3891f47fb222fbe3ddbcda69a75a852131b3413d912d01e802e08d93",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Insulin Secretion - Diagram.png",
+   "sha256": "6d31b394cc9bdf20a67697f1d5abee376b55c7ad0f6a4dbc762606297a38cc2a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Actions of Insulin Stop and Go full slide - Diagram.png",
+   "sha256": "85771d0b71f442585935d0cf8b45d4896e95bc0758892457a4b77d830a5441fc",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Adipose Lipid Storage and Insulin - Diagram.png",
+   "sha256": "d4ba1c410ac6f253b130334865521de92899e9c0c57fa8dec3f908b63404002a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Integrated Control of Glucagon Secretion - Diagram.png",
+   "sha256": "f0f2af418f3ddfe23e1c7a50c77e71e57cc8fecbe85b233c801f92fa095c905b",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Hepatic Glucagon Metabolic Pathways - Diagram.png",
+   "sha256": "3de695108d2f038d999845780b41884c5b7ba87ac4b8a76dcf72f7f16e8639a4",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Insulin Deficiency Metabolic Flowchart - Diagram.png",
+   "sha256": "55c57db10150a8abb08f30f34a4933bdc3967f3234e37971b2b7a826660dbae2",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Pancreatic Islet Panels - Histology.png",
+   "sha256": "3f35ce49b96a6da9f1c19aa47b226034b3079c0e20536c089352770e8e112b41",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E28 - Physiology of the Endocrine Pancreas/Human Pancreatic Islet - Immunofluorescence.png",
+   "sha256": "b2d687e082ef4418fd1cb3281c80b5cc915c5e4a6e4281743a069907d8ad8e63",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "19. Endocrine pancreas",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 1 Diabetes Progression Stages - Diagram.png",
+   "sha256": "23f65bd89a841587715900f5124de8bf4930a5cd2c59972cb1233efb36b50e46",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "20. Diabetes mellitus",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E32 - Interactive Case-Based Diabetes Review/Glucose Tolerance Curve Normal vs Type 2 Diabetes - Diagram.png",
+   "sha256": "ecd0c4ce6d37881557bd65489c93da62aee0b04e101a8d10c6a79b34e23c83ba",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "20. Diabetes mellitus",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetes Diagnostic Test Thresholds Table - Diagram.png",
+   "sha256": "7997ed244039b806ba96d901854c569587a987d5fecbbb4be9ed26931c0bd237",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "20. Diabetes mellitus",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Albuminuria Classification Table - Diagram.png",
+   "sha256": "e2416fcd787ea6b746d464b86756972f2797649e9b0b74d6babe266a5d2cff00",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "21. Diabetic emergencies and complications",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Insulin Preparation Time-Action Curves - Diagram.png",
+   "sha256": "528f72ba630eb75dcd51c58b68e0e00c8e424ffd1173ba25196267511e90e9ad",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E29 - Medical Treatment of Diabetes/Insulin Regimens Basal Bolus and Pump - Diagram.png",
+   "sha256": "380385244657affcdb09d0e719a6784fef8900fddaa6e43049ca30644eb1145e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E29 - Medical Treatment of Diabetes/Incretin Actions and DPP-4 Inhibition - Diagram.png",
+   "sha256": "2576651514d66cf5619edc85de89ee233a17d261f6db7d2f2cabdee3763326c9",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E29 - Medical Treatment of Diabetes/SGLT2 Inhibitors Mechanism in the Nephron - Diagram.png",
+   "sha256": "5905e57e170576fbe34edadbd8bb34bbc598db579c7653bd122478f858a16b8a",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E29 - Medical Treatment of Diabetes/Pioglitazone PPAR Mechanism - Diagram.png",
+   "sha256": "13e113de5e91044499456468cc60f3be8f96659b36d2fc5cf03cc276a569de8e",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis/Metformin Dosing by eGFR and Lactic Acidosis - Diagram.png",
+   "sha256": "af0a56324eaa2f53a206ee34ac2d23cc5b7b15c92d6fa3427ece4ad882e60401",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Type 2 Diabetes Glucose-Lowering Medications - Algorithm.png",
+   "sha256": "aee422bf0c80a511ed43256750c9c0c070036a9dce32bf987cc89205207ffbd6",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Individualized A1C Goals by Health Status - Diagram.png",
+   "sha256": "25f79ee1d6094ab227e8891c820990303ca209e9fd48f75e82184f4951a7abde",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/CGM Time in Range Targets - Diagram.png",
+   "sha256": "cdc1bfb2bbea51d6395c957db4acd7333cca7b1f22d39bb930d955ed8cb85d88",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Hypoglycemia Symptoms and Treatment - Diagram.png",
+   "sha256": "f7f08641ab3f400a37f96e1474e7e27c08b548dc7ef966df4a67f0111a186a08",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "22. Treating diabetes",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Nonproliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.png",
+   "sha256": "5dfbc24ed8fff05ded51898283888b84d19af5f0d7c9163597be428247792cfb",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "21. Diabetic emergencies and complications",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Proliferative Diabetic Retinopathy NVD Fundus with caption - Clinical Photo.png",
+   "sha256": "53badee4dd554cadb126fa28af6d58058989586ad723ae81c3ecc1d092e57245",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "21. Diabetic emergencies and complications",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  },
+  {
+   "source_path": "Endo/Other/Media/E31 - Diabetes from a Clinician's Perspective/Diabetic Traction Retinal Detachment Fundus with caption - Clinical Photo.png",
+   "sha256": "ab801e62a1f82ce5ccefaf3a2b55e414260c889da0d61c3f509d92783a161b68",
+   "status": "reused",
+   "teaching_role": "Lecture visual placed beside the concept it teaches",
+   "destination": "21. Diabetic emergencies and complications",
+   "derivative": null,
+   "reason": "Existing vault media from the lecture, legible and on point"
+  }
+ ],
+ "not_selected_note": "Remaining library images were left out because they duplicate an embedded visual, carry content marked not required, or are not stated in the running guide",
+ "validated_at": "2026-12-11T10:22:58-05:00"
+}

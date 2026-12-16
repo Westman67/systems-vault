@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P18",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Assess chest-radiograph technical quality before interpreting disease because image quality controls diagnostic reliability.",
+      "source_wording": "The quality of the film speaks to your ability to interpret underlying disease; that is really important to understand.",
+      "exact_scope": "The emphasis applies to the pre-interpretation technical-quality check.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P18 Radiology - Basic Interpretation of Chest X-Ray Tran.pdf",
+      "source_location": "Transcript page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P18-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Check inspiration on every chest radiograph: low volume can falsely enlarge the heart and accentuate interstitial markings, while more than 11 ribs suggests hyperinflation.",
+      "source_wording": "Checking inspiration is one of the most important things; hyperinflation is more than 11 ribs.",
+      "exact_scope": "The cue applies to inspiratory adequacy and its interpretive artifacts, including the hyperinflation threshold.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P18 Radiology - Basic Interpretation of Chest X-Ray Tran.pdf",
+      "source_location": "Transcript pages 1–2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P18-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A well-penetrated chest radiograph shows thoracic vertebral bodies into the upper abdomen; underpenetration obscures lung-base disease.",
+      "source_wording": "You should be able to see the thoracic vertebral bodies into the upper abdomen; that is really important for evaluating the lung bases.",
+      "exact_scope": "The emphasis applies to the penetration criterion and lung-base consequence.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P18 Radiology - Basic Interpretation of Chest X-Ray Tran.pdf",
+      "source_location": "Transcript page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P18-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Confirm tracheal position because its shift helps distinguish volume loss from increased pressure or mass effect.",
+      "source_wording": "Proper position of the trachea becomes really, really important.",
+      "exact_scope": "The cue applies to tracheal position and mechanistic interpretation of mediastinal shift.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P18 Radiology - Basic Interpretation of Chest X-Ray Tran.pdf",
+      "source_location": "Transcript pages 3–4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P18-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

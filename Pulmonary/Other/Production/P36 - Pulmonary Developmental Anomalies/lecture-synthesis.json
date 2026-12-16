@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P36",
+  "generated_at": "2026-09-12T11:55:33-04:00",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies RLS.pdf": "e04e7f9cd750103fa563ac09642427beaa40e932e692845f948ee7ecf90eed6c",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Lecture Slides.pdf": "fba09b9ebb1c0692e6cf022228152f4f379a67fb6d5ebc7a93efc2c6df410bff",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P36 Pulmonary Developmental Anomalies Tran.pdf": "01c251f53edf6ceeb1266e3660dc1d9159702a124c221cfa9362ce70bd1ff6fa"
+  },
+  "exam_core": [
+    "developmental timing and three laws",
+    "structural differentiation of congenital lesions",
+    "CPAM versus sequestration versus congenital lobar emphysema",
+    "pulmonary AVM/HHT shunt",
+    "CDH pulmonary hypoplasia and delivery-room management"
+  ],
+  "topic_routes": [
+    "Physiology",
+    "Pathology",
+    "Diagnostics",
+    "Clinical"
+  ],
+  "concepts": [
+    "How developmental timing shapes congenital lung disease",
+    "How CPAM sequestration and congenital lobar emphysema differ",
+    "How congenital diaphragmatic hernia causes pulmonary hypertension and changes initial management",
+    "How pulmonary AVMs cause hypoxemia and neurologic complications"
+  ],
+  "integration": [
+    "How anatomy and imaging localize congenital causes of neonatal respiratory distress"
+  ],
+  "drugs": [],
+  "organisms": [],
+  "visual_targets": [
+    "lung-development stages",
+    "agenesis/aplasia/hypoplasia",
+    "bronchogenic cyst",
+    "CPAM types and imaging",
+    "sequestration systemic feeding vessel",
+    "congenital lobar emphysema versus pneumothorax",
+    "pulmonary AVM/HHT",
+    "CDH and eventration",
+    "pectus deformities"
+  ],
+  "unresolved": []
+}

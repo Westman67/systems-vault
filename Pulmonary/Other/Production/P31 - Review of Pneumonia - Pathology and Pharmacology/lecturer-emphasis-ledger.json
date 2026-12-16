@@ -1,0 +1,196 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P31",
+  "generated_at": "2026-09-09T13:50:00-04:00",
+  "items": [
+    {
+      "emphasis_id": "P31-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Diagnose pneumonia from a compatible clinical syndrome plus imaging; cultures and fever are not required.",
+      "source_wording": "A negative culture or lack of fever does not exclude pneumonia when the clinical picture and imaging fit.",
+      "exact_scope": "Applies to establishing the pneumonia syndrome; microbiology still guides etiology/de-escalation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "transcript pages 5\u20136",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P31-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Base antibiotic strategy on severity/site, pneumonia type, and patient-specific resistant-pathogen or immune risk.",
+      "source_wording": "The crux of treatment is severity, type, and patient-specific risk.",
+      "exact_scope": "Applies to empiric selection and disposition.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "transcript page 7",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P31-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know representative antibiotic classes and accept another valid generic within the class.",
+      "source_wording": "Know representatives; boards may ask any drug in a class.",
+      "exact_scope": "Applies to the professor treatment chart.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "professor chart page 1",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P31-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Complicated parapneumonic effusion/empyema requires drainage and source control, not antibiotics alone.",
+      "source_wording": "Drain infected/loculated fluid; escalate to surgery if it does not evacuate.",
+      "exact_scope": "Applies to complicated parapneumonic effusion and empyema.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "transcript page 13; RLS pleural-complication section",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P31-NREQ-01",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Derive pneumonia symptoms from anatomy and pathophysiology rather than memorizing a list.",
+      "source_wording": "Do not memorize this list; understand why findings occur.",
+      "exact_scope": "Limited to the symptom list.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "transcript page 4",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P31-NREQ-02",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Detailed PSI/CURB-65 prediction-rule memorization is deferred to later clinical training.",
+      "source_wording": "This is for third year, not now.",
+      "exact_scope": "The scores may still be recognized by name.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "transcript pages 7\u20138",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P31-NREQ-03",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The Staphylococcus alpha-toxin\u2013ADAM10 molecular detail is not required.",
+      "source_wording": "You do not need to know the alpha toxin and ADAM10 detail.",
+      "exact_scope": "Limited to the molecular mechanism.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "transcript page 1",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P31-NREQ-04",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Use the lobar-pneumonia phases for mechanism-clinical correlation rather than memorizing every phase detail.",
+      "source_wording": "You do not need the phase names/details; understand the clinical correlation.",
+      "exact_scope": "The broad progression remains useful.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "transcript pages 1\u20132",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P31-NREQ-05",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the entire lung-abscess organism list.",
+      "source_wording": "Do not memorize these organisms.",
+      "exact_scope": "Organism categories remain contextual.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "source_location": "transcript page 10",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

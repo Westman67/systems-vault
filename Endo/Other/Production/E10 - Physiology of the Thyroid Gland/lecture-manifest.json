@@ -1,0 +1,136 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E10",
+  "title": "Physiology of the Thyroid Gland",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland RLS.pdf",
+      "size": 2770400,
+      "mtime_ns": 1795898100371007235,
+      "sha256": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea",
+      "page_count": 41
+    },
+    {
+      "kind": "learning_objectives",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland LO.pdf",
+      "size": 32900,
+      "mtime_ns": 1795898101010666879,
+      "sha256": "c493d754cbf3eacd3eeef92fc9d43b5f44cfe59960884a11eb470091a46b63de",
+      "page_count": 1,
+      "note": "One-page list of six learning objectives, reviewed as source material."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland Lecture Slides.pdf",
+      "size": 42774546,
+      "mtime_ns": 1795905640052914460,
+      "sha256": "5a5984149524d19d7cb80794ca4997030ee01902a4c33433b3858879abd30831",
+      "page_count": 41,
+      "note": "Slides with typed notes beneath each slide, 41 pages. The notes are image text on most pages and were read visually, and bullet and objective slides carry no notes."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland Tran.pdf",
+      "size": 59703,
+      "mtime_ns": 1795905104582186236,
+      "sha256": "7bd9f0cd7c44ff8303f8a238f94a88acab3571c5e24762c0ff29a713bbd56284",
+      "page_count": 8,
+      "note": "Clean written script of the recorded podcast with a few speech-recognition misspellings such as TSAH for TSH."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Thyroid Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
+      "Endo/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
+      "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E10 - Physiology of the Thyroid Gland/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-28T17:50:08-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E10",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E10/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea"
+    },
+    "image_count": 38,
+    "reviewed_count": 38,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Clinical Manifestations of Thyroid Hormone Deficiency and Excess - Diagram.png",
+      "Cretinism Children - Clinical Photo.png",
+      "Graves Disease Exophthalmos Patient 1 - Clinical Photo.png\\",
+      "Graves Disease Exophthalmos Patient 2 - Clinical Photo.png\\",
+      "Hand Radiographs A and B - Radiograph.png",
+      "Hyperthyroidism Patient 1 - Clinical Photo.png\\",
+      "Hyperthyroidism Patient 2 Neck - Clinical Photo.png\\",
+      "Hypothalamic Pituitary Thyroid Axis Feedback - Diagram.png",
+      "Hypothyroidism Patient 1 - Clinical Photo.png\\",
+      "Hypothyroidism Patient 2 - Clinical Photo.png\\",
+      "Structures of T4 T3 and Reverse T3 - Diagram.png",
+      "Thyroid Deficient Child Developmental Age Graph - Diagram.png",
+      "Thyroid Follicle and Colloid - Histology.png",
+      "Thyroid Gland Anatomy - Diagram.png",
+      "Thyroid Hormone Action Within the Cell - Diagram.png",
+      "Thyroid Hormone Deiodination in the Elderly - Diagram.png",
+      "Thyroid Hormone Direct and Indirect Effects on Cardiac Output - Diagram.png",
+      "Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E10 - Physiology of the Thyroid Gland",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The export holds slide figures cropped from the RLS and the set-aside label fragments and picture frames in a _Clip art folder. The Lecture Slides PDF re-renders the RLS slides with typed notes and adds no pictures of its own."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E10 - Physiology of the Thyroid Gland",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E10 - Physiology of the Thyroid Gland/_pictures-by-lecture.json",
+    "candidates_inspected": 210,
+    "selected": 37,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the euthyroid sick syndrome hormone pattern",
+      "No library image of the tissue distribution of the type 1, 2, and 3 deiodinases",
+      "No library image of thyroid hormone effects on lipid and cholesterol levels"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E10",
+    "note": "24 captures in the folder and 11 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

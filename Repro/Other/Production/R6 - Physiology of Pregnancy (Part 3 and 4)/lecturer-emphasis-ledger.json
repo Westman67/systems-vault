@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R6",
+  "generated_at": "2026-11-02T20:18:35-05:00",
+  "items": [
+    {
+      "emphasis_id": "R6-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Each of the four progressive hormonal changes potentiates the function of the others",
+      "source_wording": "remember, each single hormone potential aids one another's function",
+      "exact_scope": "The four hormones listed for the progressive hormonal changes, prostaglandins, the estrogen to progesterone ratio, oxytocin, and CRH, and their mutual potentiation",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 & 4) Tran.pdf",
+      "source_location": "Transcript p. 1; RLS p. 1",
+      "local_visible_destination": "Repro/Lecture/R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R6-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Cervical dilation and effacement by PGE2 and PGI2 are the most important prostaglandin action in active labor, although prostaglandin activity begins in earlier phases",
+      "source_wording": "most important in phase 3 is the dilating and effacing cervix that is caused by the PGE2 and PGI2",
+      "exact_scope": "Phase 3 prostaglandin action on the cervix, with PGF2α uterine contraction also occurring in phases 1, 2, and 3",
+      "qualifiers": [
+        "Lecture Slides annotation attributes the same emphasis to the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 & 4) Tran.pdf",
+      "source_location": "Transcript p. 4; Lecture Slides p. 7",
+      "local_visible_destination": "Repro/Lecture/R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R6-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Postpartum depression and sympathetic nervous system stimulation are the most important psychological factors that inhibit prolactin or oxytocin release",
+      "source_wording": "Most importantly is we call the postpartum depression, postpartum depression or some synthetic nerve system stimulation",
+      "exact_scope": "Psychological or sympathetic factors that reduce milk production and ejection, with prolactin inhibition mainly lowering production and oxytocin inhibition mainly impairing ejection",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R6 Physiology of Pregnancy (Part 3 & 4) Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P26",
+  "title": "Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)",
+  "sources": [
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Lecture Slides.pdf",
+      "size": 22805747,
+      "mtime_ns": 1788403019466840997,
+      "sha256": "2e9dbd8a473b70110ed782faeaf4b9772fec3dd02738fa4e8ad5f1d8e1d4051f",
+      "page_count": 84
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) RLS.pdf",
+      "size": 9258305,
+      "mtime_ns": 1788366419936277569,
+      "sha256": "b53f835584496dc954c50d966d0e2c305e32e2dd360235e55afd719c1d6b4a7a",
+      "page_count": 84
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P26.1 Diseases of the Respiratory Tract-Part 3 - Vascular, Cancer, Other Disease (Pathology) Tran.pdf",
+      "size": 139521,
+      "mtime_ns": 1788402677333594496,
+      "sha256": "447a9e5b41221e93e38e59a78a50bbd8f3fe71b0367c7a8bc920f88b80d624ca",
+      "page_count": 24
+    },
+    {
+      "kind": "supplementary-rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P26.2 Diseases of the Respiratory Tract Supplementary Review RLS.pdf",
+      "size": 3631982,
+      "mtime_ns": 1788366420421069006,
+      "sha256": "02ed4fb686e242e093bdccefba6e4ca4a754def06bd2c1d40e033aa03052d743",
+      "page_count": 24
+    }
+  ],
+  "source_slide_count": 84,
+  "outputs": {
+    "detailed_notes": "Pulmonary/Lecture/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/P26 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How smoking status location and IHC markers distinguish the major lung cancer histologies.md",
+      "Pulmonary/Study Material/Concepts/How Goodpasture syndrome differs from granulomatosis with polyangiitis.md",
+      "Pulmonary/Study Material/Concepts/How diffuse alveolar damage produces the phases and outcome of ARDS.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/lecturer-emphasis-ledger.json",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "cache_reuse": {
+    "reused": true,
+    "basis": "P26 source hashes matched the existing complete extraction cache."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P26",
+      "result": "PASS",
+      "checked_at": "2026-09-08T12:58:15-04:00"
+    }
+  },
+  "integration_candidates": [],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "created/replaced marker-bounded P26 section"
+    ],
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "How smoking status location and IHC markers distinguish the major lung cancer histologies",
+      "How Goodpasture syndrome differs from granulomatosis with polyangiitis",
+      "How diffuse alveolar damage produces the phases and outcome of ARDS"
+    ],
+    "drugs": [],
+    "integration": [
+      "How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  },
+  "supplementary_pictures_by_lecture_schema_version": 1,
+  "supplementary_pictures_by_lecture": {
+    "P26.2": {
+      "root": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P26.2 - Lung Infections - Pathology Review and Study Supplement",
+      "manifest": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P26.2 - Lung Infections - Pathology Review and Study Supplement/_pictures-by-lecture.json",
+      "selected": 16,
+      "candidates_inspected": 19,
+      "needs_review": 0,
+      "coverage_gaps": [],
+      "verified": true
+    }
+  },
+  "supplementary_web_image_gathering_schema_version": 1,
+  "supplementary_web_image_gathering": {
+    "P26.2": {
+      "root": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P26.2 - Lung Infections - Pathology Review and Study Supplement/Web Sources",
+      "manifest": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/P26.2 - Lung Infections - Pathology Review and Study Supplement/_web-image-gathering.json",
+      "gaps_started": 1,
+      "gaps_filled": 1,
+      "gaps_remaining": 0,
+      "candidates_reviewed": 4,
+      "selected": 3,
+      "duplicates_existing": 0,
+      "rejected": 1,
+      "remaining_gaps": [],
+      "verified": true
+    }
+  }
+}

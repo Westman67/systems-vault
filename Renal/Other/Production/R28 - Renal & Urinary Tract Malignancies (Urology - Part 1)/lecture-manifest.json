@@ -1,0 +1,107 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R28",
+  "title": "Renal & Urinary Tract Malignancies (Urology - Part 1)",
+  "sources": [
+    {
+      "kind": "prelecture_transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Pre-Lecture Prep Video (Cancer) Tran.pdf",
+      "size": 11372,
+      "mtime_ns": 1792159486176783345,
+      "sha256": "0157d65b7073c5dc272648adf6a855782121d1c636fc8bfa2aa79c483394890d",
+      "page_count": 1
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) Lecture Slides.pdf",
+      "size": 12159435,
+      "mtime_ns": 1792164462974249964,
+      "sha256": "c917bcde692a88afe0bea0ab9a8f0f2d76ec891de9b092aa96d47e30b388813a",
+      "page_count": 43
+    },
+    {
+      "kind": "prelecture",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) Pre Lecture.pdf",
+      "size": 642254,
+      "mtime_ns": 1792158654638961640,
+      "sha256": "6d6fcfcf589c9a171946aacfe1909295f8b057974a669984c0fd22dff4c48bc7",
+      "page_count": 2
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) RLS.pdf",
+      "size": 2792818,
+      "mtime_ns": 1792158657187087006,
+      "sha256": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "page_count": 58
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R28 Renal & Urinary Tract Malignancies (Urology - Part 1) Tran.pdf",
+      "size": 88931,
+      "mtime_ns": 1792163827194057526,
+      "sha256": "617f2ee08ee24c99fd949d8c4747d29440547cf7d0fa4dc33eb54a9cef4f74d1",
+      "page_count": 15
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "topics": [
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-16T16:18:01-04:00"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/_pictures-by-lecture.json",
+    "candidates_inspected": 37,
+    "selected": 11,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No separate labeled type-1 papillary histology or Birt–Hogg–Dubé syndrome panel in the local master library"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  },
+  "study_visuals_schema_version": 1,
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)",
+    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "870c026e93d4db49f91662a5922e23e88288ae0a6f3b76a18d8758b180c0ed07",
+      "LectureSlides": "c917bcde692a88afe0bea0ab9a8f0f2d76ec891de9b092aa96d47e30b388813a",
+      "PreLecture": "6d6fcfcf589c9a171946aacfe1909295f8b057974a669984c0fd22dff4c48bc7"
+    },
+    "image_count": 185,
+    "reviewed_count": 185,
+    "verified": true
+  }
+}

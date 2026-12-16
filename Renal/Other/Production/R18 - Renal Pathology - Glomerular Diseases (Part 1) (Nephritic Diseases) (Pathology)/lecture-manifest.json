@@ -1,0 +1,112 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R18",
+  "title": "Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)",
+  "sources": [
+    {
+      "kind": "pre_lecture_transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Pre-Lecture Prep Video Tran.pdf",
+      "size": 32631,
+      "mtime_ns": 1791944772121619384,
+      "sha256": "8a28d6e807eceeb5ff7ec0fe4a366dfcb7283bf6647b52916c067e81d2f8d652",
+      "page_count": 4
+    },
+    {
+      "kind": "atlas",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Atlas.pdf",
+      "size": 6174182,
+      "mtime_ns": 1791940682462026260,
+      "sha256": "ddb930d673f3cb461d27eba577765a5e64c2192a37c634b960f50c539eb497c0",
+      "page_count": 22
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Lecture Slides.pdf",
+      "size": 42946082,
+      "mtime_ns": 1791996906020677885,
+      "sha256": "cde4437ab17bf68ec070a15f8992a0590bc4fadf6b296c7e28d37f902def2e9a",
+      "page_count": 54
+    },
+    {
+      "kind": "pre_lecture",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Pre Lecture.pdf",
+      "size": 2379246,
+      "mtime_ns": 1791940677314824840,
+      "sha256": "e1006c1a8cc9848efcd240a989d9eb0fd7d3eb7646492d2e28326b82a89f314e",
+      "page_count": 8
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) RLS.pdf",
+      "size": 11330662,
+      "mtime_ns": 1791940683316347523,
+      "sha256": "40af33662363ec26e2a1fe70a7b06e6f8cf46b8ed74943bf5486ca59c212a28d",
+      "page_count": 132
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "size": 97767,
+      "mtime_ns": 1791996530236655031,
+      "sha256": "9c83bc20a36290c8bf686dcc10bee66d3d0d674f13daec4f349b408a772161fd",
+      "page_count": 18
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-14T13:26:50-04:00",
+    "source_cautions": [
+      "The combined RLS pp. 88–132 and Atlas nephrotic-only panels belong to the subsequent lecture and are not routed into R18.",
+      "The transcript anti-GBM treatment sentence conflicts with Atlas p. 16; no unsupported treatment rule is promoted.",
+      "The prep diagnostic flowchart is a beginner map, not an absolute diagnostic algorithm; Lecture Slides p. 6 supplies overlap caveats.",
+      "Atlas p. 17 shows relatively weak kappa in one IgA image, whereas professor teaching says both light chains are present."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/_pictures-by-lecture.json",
+    "candidates_inspected": 36,
+    "selected": 11,
+    "exact_duplicates_skipped": 0,
+    "near_duplicates_skipped": 8,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No clear multichannel full-house lupus IF panel in the verified local master library",
+      "No confidently labeled thin-GBM ultrastructure image found in the verified local master library"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R18",
+    "handoff_note": "64 user-supplied captures are present; no R18 Picture Quiz image review, import, or question generation was requested."
+  }
+}

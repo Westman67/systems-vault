@@ -1,0 +1,105 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_status": "notes-complete",
+  "completion_basis": "Guide-only practice-questions-only build for EX.11 per E0 Scholar Rx Bricks Scope (only Brick practice questions are quizzed; supplementary boxes and untested Brick prose excluded). Reconciled from the single supplied Scholar Rx Brick page capture against all 11 review questions (all 11 keyed with official explanations). Upgrade the same canonical files if an RLS arrives.",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "EX.11",
+  "title": "Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications",
+  "sources": [
+    {
+      "kind": "reading",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications.pdf",
+      "size": 9683812,
+      "mtime_ns": 1795316570771841155,
+      "sha256": "3edca25aeb94c9a6df70a770672b1dbcd8be3eb43e6e449147f904a0b36ceb5f",
+      "page_count": 1
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Characteristics of type 1 and type 2 diabetes mellitus.png",
+      "size": 195066,
+      "mtime_ns": 1795316397333637629,
+      "sha256": "79557e92920d3220d8cc48ab4630a67e7b3be495943de0d792919bee381f7f4b"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Flowchart for investigation of suspected type 1 diabetes.png",
+      "size": 588989,
+      "mtime_ns": 1795316430418953860,
+      "sha256": "0af1eb650626858280f1c80d23528268bbf9585d0389a40f02e8537c78edfd53"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Insulin resistance.png",
+      "size": 171720,
+      "mtime_ns": 1795316379896497046,
+      "sha256": "bba7ab18e26050d72ef2712de46be8afa511f04d36f06d36001e14447e0bc79e"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 1 Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS).png",
+      "size": 117873,
+      "mtime_ns": 1795316361491974737,
+      "sha256": "fcb42ced09d1ec41522faef3b5e9fcbef49db75cd33ec7877d717d9e49f8a89a"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/Table 2 Tests for diabetes mellitus.png",
+      "size": 151500,
+      "mtime_ns": 1795316411611376921,
+      "sha256": "7f9cbb70d002d982e1ac566abdb9f6374c195e3f195c489119751c66fe2d9d70"
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/EX RXBricks/EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
+      "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/lecturer-emphasis-ledger.json",
+    "photo_integration": "Endo/Other/Production/EX.11 - Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications/photo-integration.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-25T13:17:53-05:00"
+  },
+  "study_visuals": {
+    "status": "not_applicable",
+    "reason": "No lecture slide PDF supplied for this guide-only Scholar Rx Brick page capture. The user's RXBricks picture crops were integrated through integrate-photos, with per-photo dispositions in photo-integration.json."
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "No lecture slide export exists for this guide-only Brick, and the user's RXBricks crops were integrated through integrate-photos."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

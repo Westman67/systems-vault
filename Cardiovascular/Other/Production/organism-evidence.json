@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "system": "Cardiovascular",
+  "scope": "C1-C39 curated course materials",
+  "updated_at": "2026-09-09T10:56:20-04:00",
+  "purpose": "Source evidence for the organism-centered cardiovascular review. Disease-only examples such as COVID-19, smallpox, and anthrax are not upgraded to named organisms.",
+  "entries": [
+    {
+      "organism_as_taught": "*Staphylococcus aureus*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Current leading acute infective-endocarditis organism; highly virulent, associated with IV drug use, able to infect a normal native valve, destroy leaflets, and extend to myocardial abscess/heart block.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Case 1; bacteriology review"
+    },
+    {
+      "organism_as_taught": "coagulase-negative staphylococci (CoNS)",
+      "group": "Bacterium",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Lower-virulence skin-flora group important in prosthetic-valve, catheter, and shunt infection; can contaminate blood cultures.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Case 1; bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Staphylococcus epidermidis*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Most prevalent human-disease CoNS; normal skin flora with catheter, bacteremia, native/prosthetic-valve endocarditis, and resistance associations.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Case 1; bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Staphylococcus lugdunensis*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Comparator",
+      "course_synthesis": "Named coagulase-negative staphylococcal cause of native-valve endocarditis.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "viridans streptococci",
+      "group": "Bacterium",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Alpha-hemolytic oral/GI/GU flora causing subacute native-valve endocarditis, usually after bacteremia on a previously damaged valve.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Streptococcus mitis*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Named member of the viridans-streptococcal group associated with subacute endocarditis; S. mitis is also highlighted in neutropenic bacteremia.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Streptococcus mutans*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Named member of the viridans-streptococcal group associated with subacute endocarditis; S. mitis is also highlighted in neutropenic bacteremia.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Streptococcus sanguinis*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Named member of the viridans-streptococcal group associated with subacute endocarditis; S. mitis is also highlighted in neutropenic bacteremia.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Streptococcus gallolyticus* (formerly *S. bovis*)",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Group-D streptococcal endocarditis/bacteremia is a biomarker prompting colon-cancer evaluation.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "enterococci",
+      "group": "Bacterium",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Bowel flora and nosocomial pathogens reaching blood through urinary, intra-abdominal, or wound infection and then causing endocarditis.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Enterococcus faecalis*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Named enterococcal species in the nosocomial/urinary-source pathway to bacteremia and endocarditis.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Enterococcus faecium*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Named enterococcal species in the nosocomial/urinary-source pathway to bacteremia and endocarditis.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "pneumococci / *Streptococcus pneumoniae*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Comparator",
+      "course_synthesis": "Named streptococcal cause and high-virulence organism capable of infecting a normal valve.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review; Case 1 diagnostic discussion"
+    },
+    {
+      "organism_as_taught": "*Escherichia coli*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Comparator",
+      "course_synthesis": "High-virulence coliform example able to colonize a normal valve; urinary gram-negative bacteremia is a major source framework.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Case 1 diagnostic discussion"
+    },
+    {
+      "organism_as_taught": "HACEK group",
+      "group": "Bacterium",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Uncommon gram-negative oral/oropharyngeal flora causing native-valve endocarditis in younger patients and disproportionately contributing to culture-negative disease.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Haemophilus parainfluenzae*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Comparator",
+      "course_synthesis": "HACEK organism requiring V factor (NAD) for growth.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Aggregatibacter actinomycetemcomitans*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Comparator",
+      "course_synthesis": "HACEK oral colonizer, formerly classified as Actinobacillus.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Cardiobacterium hominis*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Comparator",
+      "course_synthesis": "Named HACEK organism.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Eikenella corrodens*",
+      "group": "Bacterium",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "HACEK oral colonizer also associated with human-bite infection and pitting of agar.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "*Kingella* species",
+      "group": "Bacterium",
+      "taxonomic_resolution": "genus",
+      "role": "Comparator",
+      "course_synthesis": "Genus-level HACEK member; no species was named.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Bacteriology review"
+    },
+    {
+      "organism_as_taught": "group A streptococci (GAS)",
+      "group": "Bacterium",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Antecedent pharyngitis triggers acute rheumatic fever by molecular mimicry; chronic valvular fibrosis can present decades later as rheumatic mitral disease.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C28-1 - Cardiovascular Pathology - Native Valve Disease.md",
+      "source_location": "Mitral stenosis — etiology/rheumatic fever"
+    },
+    {
+      "organism_as_taught": "coxsackie B virus",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Named viral association with myocarditis that can heal with fibrosis and progress to dilated cardiomyopathy.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C21-1 - Cardiovascular Pathology - Cardiomyopathies.md",
+      "source_location": "Myocarditis as a route to DCM"
+    },
+    {
+      "organism_as_taught": "adenovirus",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Named viral association with myocarditis and subsequent dilated dysfunction.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C21-1 - Cardiovascular Pathology - Cardiomyopathies.md",
+      "source_location": "Myocarditis as a route to DCM"
+    },
+    {
+      "organism_as_taught": "parvovirus B19",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Named myocarditis association; a biopsy-confirmed acute myocarditis case is shown elsewhere in the course.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C21-1 - Cardiovascular Pathology - Cardiomyopathies.md",
+      "source_location": "Myocarditis as a route to DCM"
+    },
+    {
+      "organism_as_taught": "*Trypanosoma cruzi* (Chagas disease)",
+      "group": "Parasite",
+      "taxonomic_resolution": "species",
+      "role": "Core organism",
+      "course_synthesis": "Triatomine-bug–transmitted protozoan causing myocarditis/dilated cardiomyopathy, biventricular failure, apical aneurysm/thrombus, and ventricular arrhythmia; amastigotes occur in myocytes and trypomastigotes in blood.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C21-1 - Cardiovascular Pathology - Cardiomyopathies.md",
+      "source_location": "Myocarditis as a route to DCM"
+    },
+    {
+      "organism_as_taught": "hepatitis B",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Comparator",
+      "course_synthesis": "Associated with polyarteritis nodosa through an immune-complex framework.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C14-1 - Cardiovascular Pathology - Vascular Pathology.md",
+      "source_location": "Vasculitis comparison"
+    },
+    {
+      "organism_as_taught": "hepatitis C",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Comparator",
+      "course_synthesis": "Also named in the PAN association visual/caption.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C14-1 - Cardiovascular Pathology - Vascular Pathology.md",
+      "source_location": "Polyarteritis nodosa supplement"
+    },
+    {
+      "organism_as_taught": "human herpesvirus 8 (HHV-8)",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Core organism",
+      "course_synthesis": "Causal virus of Kaposi sarcoma in the vascular-tumor supplement.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C14-1 - Cardiovascular Pathology - Vascular Pathology.md",
+      "source_location": "Vascular tumors — Kaposi sarcoma"
+    },
+    {
+      "organism_as_taught": "human immunodeficiency virus (HIV)",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Incidental mention",
+      "course_synthesis": "Appears as a heart-failure/cardiomyopathy evaluation or systemic-disease context rather than a taught cardiac infection.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure.md",
+      "source_location": "Heart-failure diagnostic workup"
+    },
+    {
+      "organism_as_taught": "West Nile virus",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Incidental mention",
+      "course_synthesis": "Emerging infectious-disease example requiring Medical Examiner referral in cause-of-death teaching.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Cause-of-death statement teaching"
+    },
+    {
+      "organism_as_taught": "novel influenza",
+      "group": "Virus",
+      "taxonomic_resolution": "broader group/common label",
+      "role": "Incidental mention",
+      "course_synthesis": "Emerging infectious-disease example requiring Medical Examiner referral.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md",
+      "source_location": "Cause-of-death statement teaching"
+    },
+    {
+      "organism_as_taught": "syphilis (organism not named)",
+      "group": "Bacterium",
+      "taxonomic_resolution": "unresolved wording",
+      "role": "Comparator",
+      "course_synthesis": "Tertiary syphilitic aortitis/aneurysm is shown as an aortitis differential; the course note does not name a species.",
+      "source_note": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C33-1 - Cardiovascular Pathology - Hypertension Aneurysm Dissection and Vasculitis.md",
+      "source_location": "Aneurysm terminology"
+    }
+  ]
+}

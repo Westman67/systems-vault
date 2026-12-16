@@ -1,0 +1,93 @@
+{
+  "schema_version": 4,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P21",
+  "title": "Overview of Sleep Disorders",
+  "build_scope": "notes",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P21 Obesity Related Pulmonary and Sleep Disorders (Pathology) RLS.pdf",
+      "size": 2284661,
+      "mtime_ns": 1788125911460809356,
+      "sha256": "a2981ad8e5c132b1d58e1e8ded7d0e8278e4cba7977b0dc598855c755b681507",
+      "page_count": 58
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P21 Obesity Related Pulmonary and Sleep Disorders (Pathology) Tran.pdf",
+      "size": 70565,
+      "mtime_ns": 1788125926027882616,
+      "sha256": "3d2de25a954c81cc5b82ceb30e83b6f968869a17befc3c9a80fe6c1c46e8a3af",
+      "page_count": 11
+    }
+  ],
+  "source_slide_count": 58,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How obstructive and central sleep apnea differ.md",
+      "Pulmonary/Study Material/Concepts/How the two-process model determines sleep timing.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How sleep-disordered breathing connects airway anatomy to ventilatory control.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P21 - Overview of Sleep Disorders/lecturer-emphasis-ledger.json",
+    "detailed_notes": "Pulmonary/Lecture/P21 - Overview of Sleep Disorders/P21 - Detailed Notes.md"
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "cache_reuse": {
+    "reused": false,
+    "reason": "First notes-only vault-complete build for P21."
+  },
+  "validation": {
+    "status": "notes_only",
+    "picture_quiz_extraction_produced": false,
+    "downstream_notes_updated": true,
+    "source_hashes_verified": true,
+    "unresolved_educational_units": 0,
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P21",
+      "result": "PASS_WITH_EXPECTED_NOTES_ONLY_WARNING"
+    },
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "topic_exam_guidance_complete": true,
+    "source_review_complete": true
+  },
+  "integration_candidates": [
+    {
+      "id": "P21-sleep-airway-control",
+      "title": "How sleep-study effort distinguishes airway obstruction from loss of respiratory drive",
+      "source_lectures": [
+        "P8",
+        "P21"
+      ],
+      "domains": [
+        "Physiology",
+        "Diagnostics",
+        "Clinical"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How sleep-disordered breathing connects airway anatomy to ventilatory control.md"
+    }
+  ],
+  "omissions": [
+    "The neurotransmitter inventory was presented as orientation rather than a required memorization list."
+  ],
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1
+}

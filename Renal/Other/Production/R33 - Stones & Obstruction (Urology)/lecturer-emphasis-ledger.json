@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R33",
+  "generated_at": "2026-10-17T23:48:24-04:00",
+  "items": [
+    {
+      "emphasis_id": "R33-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Use potassium citrate to alkalinize urine in the uric-acid stone mechanism.",
+      "source_wording": "Guys, that’s the answer to the question on the test.",
+      "exact_scope": "Uric-acid stones and urine pH; not potassium citrate for infected struvite stones.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R33 Stones and Obstruction (Urology) Tran.pdf",
+      "source_location": "Transcript p. 11",
+      "local_visible_destination": "Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R33-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Recognize cystinuria/COLA and hexagonal crystals, and struvite coffin-lid infection stones.",
+      "source_wording": "It shows up on tests all the time.",
+      "exact_scope": "Cystinuria is the repeatedly test-flagged rare stone; struvite coffin-lid recognition is separately flagged as something exam writers like.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R33 Stones and Obstruction (Urology) Tran.pdf",
+      "source_location": "Transcript pp. 11–12",
+      "local_visible_destination": "Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R33-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Drain an infected obstructed collecting system urgently with stent or nephrostomy before definitive stone treatment.",
+      "source_wording": "It is a emergency. Do not wait to drain one of these systems.",
+      "exact_scope": "Infected upper-tract obstruction, not every uncomplicated stone.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R33 Stones and Obstruction (Urology) Tran.pdf",
+      "source_location": "Transcript p. 6; RLS p. 32",
+      "local_visible_destination": "Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R33-EMPH-04",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The subtle delayed-nephrogram finding is not a test target in this lecture.",
+      "source_wording": "It’s called a delayed nephrogram. It’s something that we pick up all the time. That they won’t test you on.",
+      "exact_scope": "Only the subtle delayed-nephrogram image detail; obstruction/hydronephrosis remains core.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R33 Stones and Obstruction (Urology) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

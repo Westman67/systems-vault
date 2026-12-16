@@ -1,0 +1,104 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R34",
+  "title": "Renal Pathology - Renal Diseases - Slide Review",
+  "sources": [
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R34 Renal Pathology - Renal Diseases - Slide Review Lecture Slides.pdf",
+      "size": 66738395,
+      "mtime_ns": 1792344905309200724,
+      "sha256": "e234e96e346ef7430494c2c01e217d7ebdf05cc82901f4a0b5987673704cbe3f",
+      "page_count": 69
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R34 Renal Pathology - Renal Diseases - Slide Review RLS.pdf",
+      "size": 29325356,
+      "mtime_ns": 1792286414001745355,
+      "sha256": "a0d905ef1d467e39a42e2df504a1fc084d84ec59d1cb4c43d3ba76151a88a138",
+      "page_count": 105
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R34 Renal Pathology - Renal Diseases - Slide Review Tran.pdf",
+      "size": 93396,
+      "mtime_ns": 1792286552901932924,
+      "sha256": "c5c4c60655cdffb625dc484a92ef23c7c073ac0c3d5ee7f7ae9d3f869c00d008",
+      "page_count": 16
+    },
+    {
+      "kind": "rls_alternate",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R34_Renal_Pathology_-_Renal_Diseases_-_Slide_Review_RLS_19MB Shorter RLS.pdf",
+      "size": 18887444,
+      "mtime_ns": 1792294675347863626,
+      "sha256": "9dde8c035f0a4da7e2620b7b94cc2f041c1471414becc30a9f97ed56f78b373a",
+      "page_count": 105
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Bevacizumab.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R34 - Renal Pathology - Renal Diseases - Slide Review/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-18T14:37:55-04:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R34 - Renal Pathology - Renal Diseases - Slide Review",
+    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R34 - Renal Pathology - Renal Diseases - Slide Review/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "a0d905ef1d467e39a42e2df504a1fc084d84ec59d1cb4c43d3ba76151a88a138",
+      "LectureSlides": "e234e96e346ef7430494c2c01e217d7ebdf05cc82901f4a0b5987673704cbe3f"
+    },
+    "image_count": 174,
+    "reviewed_count": 174,
+    "verified": true
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R34 - Renal Pathology - Renal Diseases - Slide Review",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R34 - Renal Pathology - Renal Diseases - Slide Review/_pictures-by-lecture.json",
+    "candidates_inspected": 22,
+    "selected": 11,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No clear local-master TMA fibrin-thrombus picture, high-quality linear anti-GBM IF, or lambda-restricted renal amyloid IF; their complete source images are in the R34 study-visual export."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R34"
+  }
+}

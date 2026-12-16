@@ -1,0 +1,242 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P17",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The disease-grid quiz covers the material taught in the block, with special attention to common and distinguishing clinical manifestations.",
+      "source_wording": "You will have a quiz on the disease grid as it relates to the material covered; the differences are most important.",
+      "exact_scope": "The cue applies to covered disease-grid content and especially discriminating features, not every possible disease fact.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript pages 1–2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Localize tissue hypoxia along the oxygen pathway: inspired oxygen, lung gas exchange, blood oxygen content, cardiovascular delivery, and tissue use.",
+      "source_wording": "It's important to consider where the problem might be in the pathway for oxygen in the body.",
+      "exact_scope": "The emphasis applies to mechanism-based localization across the full oxygen pathway.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript pages 3–4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Altitude and barometric pressure are essential determinants of inspired oxygen.",
+      "source_wording": "Altitude and barometric pressure are extremely important.",
+      "exact_scope": "The cue applies to their effect on inspired oxygen and hypoxia evaluation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the A–a gradient in hypoxia to separate lung or shunt causes from extrapulmonary causes.",
+      "source_wording": "Calculating the A–a gradient is very important in the setting of hypoxia to figure out what is going on.",
+      "exact_scope": "The cue applies to diagnostic localization, not merely arithmetic.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript page 4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Quiet inspiration is driven primarily by diaphragmatic descent; alveolar interdependence and surfactant make lung expansion easier.",
+      "source_wording": "Diaphragm descent is the primary and most important action; two important properties are interdependence and surfactant.",
+      "exact_scope": "The cue applies to quiet breathing and the two named facilitators of expansion.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript page 6",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-05",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Alveolar tethering keeps small noncartilaginous airways open during expiration; emphysema disrupts this support.",
+      "source_wording": "What's the important pathological correlate? In emphysema the damaged septa and framework cause tethering to be lost.",
+      "exact_scope": "The emphasis applies to the structure-function link between septal tethering and expiratory airway patency.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript page 8",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-06",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Focus on medium airways as the normal site of greatest resistance and on how small-airway disease can markedly increase resistance.",
+      "source_wording": "I highlighted with an asterisk two things: medium-sized airways have greatest resistance, and small-airway disease can significantly augment resistance.",
+      "exact_scope": "The cue covers the two asterisked airway-resistance points.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript page 9",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-07",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize normal specialized respiratory epithelium and cigarette-associated squamous metaplasia with loss of mucociliary function.",
+      "source_wording": "Knowing what specialized respiratory epithelium looks like is important here.",
+      "exact_scope": "The emphasis applies to recognizing normal epithelium and the shown metaplastic alteration.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript page 10",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-08",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Diffusion depends on large surface area, a very short blood-air path, maintained concentration gradients, hemoglobin binding, and cardiac output.",
+      "source_wording": "Focus on the specific features that contribute to diffusion functioning as needed.",
+      "exact_scope": "The cue applies to the named structural and physiological determinants of gas exchange.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript page 12",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-09",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Type II pneumocytes both produce surfactant and proliferate, migrate, and transdifferentiate to replace injured type I pneumocytes.",
+      "source_wording": "Type II pneumocytes serve at least two important functions; the second is as important as surfactant production.",
+      "exact_scope": "The emphasis applies to both named functions in injury and repair.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript pages 13–14",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-10",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Ventilation-perfusion matching is a central alveolar concept; low V/Q units directly cause hypoxemia.",
+      "source_wording": "V/Q is a very important concept; ideally it should be one.",
+      "exact_scope": "The cue applies to alveolar V/Q matching, nonuniformity, and the low-V/Q mechanism of hypoxemia.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P17 Introduction to Respiratory Pathophysiology (Pathology) Tran.pdf",
+      "source_location": "Transcript page 14",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P17-EMPH-11",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

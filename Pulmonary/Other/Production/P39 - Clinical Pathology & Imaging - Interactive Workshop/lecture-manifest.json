@@ -1,0 +1,114 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P39",
+  "title": "Clinical Pathology & Imaging - Interactive Workshop",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/P39 Clinical Pathology & Imaging - Interactive Workshop RLS.pdf",
+      "size": 18872510,
+      "mtime_ns": 1789066723635644020,
+      "sha256": "871593d4ba62fe8d45b8f7297a6cf3e26003ec23aec75ddcfc336965e2896202",
+      "page_count": 79
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/P39 Clinical Pathology & Imaging - Interactive Workshop Tran.pdf",
+      "size": 199283,
+      "mtime_ns": 1789217593491896993,
+      "sha256": "f5814352d80925dddc8401a45beaa900d5791fa4a415de0d71ea6095c97de972",
+      "page_count": 86
+    }
+  ],
+  "source_slide_count": 79,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "detailed_notes": "Pulmonary/Lecture/P39 - Clinical Pathology & Imaging - Interactive Workshop/P39 - Detailed Notes.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How pathology and imaging converge across five pulmonary syndromes.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How clinicopathologic cases connect mechanism imaging and confirmation.md"
+    ],
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P39 - Clinical Pathology & Imaging - Interactive Workshop/lecturer-emphasis-ledger.json",
+    "lecture_extraction": "Pulmonary/Other/Production/P39 - Clinical Pathology & Imaging - Interactive Workshop/lecture-extraction.json",
+    "lecture_synthesis": "Pulmonary/Other/Production/P39 - Clinical Pathology & Imaging - Interactive Workshop/lecture-synthesis.json"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "Built from the complete scoped source set; no prior structured cache was reused."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "organism_inventory_complete": true,
+    "organism_counts": {
+      "Bacterium": 10,
+      "Virus": 2,
+      "Fungus": 1,
+      "Parasite": 0
+    },
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P39",
+      "result": "PASS",
+      "checked_at": "2026-09-12T09:24:45-04:00"
+    }
+  },
+  "integration_candidates": [],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "added P39 marker-bounded exam-core section"
+    ],
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "added five-syndrome pathology-and-imaging retrieval concept"
+    ],
+    "drugs": [],
+    "integration": [
+      "added clinicopathologic case synthesis linking mechanism, imaging, pathology, and confirmation"
+    ],
+    "organisms": [
+      "merged workshop pneumonia, viral, tuberculosis, and Aspergillus references into the organism review and evidence ledger"
+    ],
+    "diagrams": [
+      "added and rendered the P39 clinicopathologic image-interpretation flowchart"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

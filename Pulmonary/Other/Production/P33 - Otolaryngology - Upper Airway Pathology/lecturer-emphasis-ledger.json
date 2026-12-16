@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P33",
+  "generated_at": "2026-09-09T15:57:15-04:00",
+  "items": [
+    {
+      "emphasis_id": "P33-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The laryngeal lumen normally obliterates at 6 weeks before recanalizing; failed recanalization explains congenital obstruction.",
+      "source_wording": "By six weeks the laryngeal lumen is obliterated. That is important because it closes before it reopens.",
+      "exact_scope": "Normal embryology and recanalization-related congenital obstruction.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases Tran.pdf",
+      "source_location": "Transcript page 2",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P33-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Distinguish Mucor broad nonseptate approximately 90\u00b0 branching from Aspergillus septate approximately 45\u00b0 branching.",
+      "source_wording": "If you ever get asked about that, remember Mucor versus Aspergillus by their names.",
+      "exact_scope": "Morphologic discriminator only; exact species were not taught.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases Tran.pdf",
+      "source_location": "Transcript page 6",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P33-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The cricothyroid membrane is the fastest emergency surgical airway route.",
+      "source_wording": "You are going to want to remember this; if you have to get into the airway fastest, that is the spot.",
+      "exact_scope": "Emergency cricothyrotomy access, not routine tracheostomy placement.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases Tran.pdf",
+      "source_location": "Transcript page 7",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P33-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Laryngomalacia is the most common congenital cause of stridor and is usually inspiratory.",
+      "source_wording": "The most common cause of congenital stridor; more commonly inspiratory stridor.",
+      "exact_scope": "Congenital-stridor localization.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases Tran.pdf",
+      "source_location": "Transcript page 7",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P33-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Epiglottitis requires controlled airway protection and IV antibiotics; croup is usually treated supportively with racemic epinephrine and steroid.",
+      "source_wording": "This is your cheat sheet for how to remember which is which.",
+      "exact_scope": "The epiglottitis-versus-croup emergency-management split.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases Tran.pdf",
+      "source_location": "Transcript page 10; RLS slide 36",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P33-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In suspected tracheomalacia, history and physical examination localize the dynamic problem before bronchoscopy/imaging.",
+      "source_wording": "History and physical is your key to everything.",
+      "exact_scope": "Initial localization in tracheomalacia; confirmatory tests remain necessary.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P33 ENT:Airway Diseases Tran.pdf",
+      "source_location": "Transcript page 12",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

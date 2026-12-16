@@ -1,0 +1,176 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R9",
+  "title": "Acid-Base Regulation (Physiology)",
+  "sources": [
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 1 Tran.pdf",
+      "size": 18503,
+      "mtime_ns": 1791238939195173813,
+      "sha256": "3d1707adc3eac6799fbc3c810e220b35fca94a49aa9e4234c19b3e3f93657246",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 2 Tran.pdf",
+      "size": 20764,
+      "mtime_ns": 1791238889125548935,
+      "sha256": "4aa3974589333285665157122841213f6232f6ef6883aefc6125c0e812ee9fe8",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 3 Tran.pdf",
+      "size": 18722,
+      "mtime_ns": 1791239185646328345,
+      "sha256": "836c7f711463d5c7c39af7d475aeb6d61d1786343bed5c40737f76f7c02757ac",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 4 Tran.pdf",
+      "size": 29331,
+      "mtime_ns": 1791242374863786883,
+      "sha256": "8a17a56cad5cc3d5c48d612a5fe729ffe08d7db6f3b0fbe81d0053bd587231ef",
+      "page_count": 4
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 5 Tran.pdf",
+      "size": 14218,
+      "mtime_ns": 1791242350114435217,
+      "sha256": "328fc7ba32c91468c09b5beb2a08ac130e1f404f0264002a484bf3ea28166202",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 6 Tran.pdf",
+      "size": 28198,
+      "mtime_ns": 1791243358529752714,
+      "sha256": "d61912a1c8e774a44d92a34b5d5972b4b626e722c6e3573e382b207ae0a67bea",
+      "page_count": 3
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) - Part 7 Tran.pdf",
+      "size": 21225,
+      "mtime_ns": 1791243598520123565,
+      "sha256": "84e1954180acecbc08a7b5b3f77ea3207093c7ecbb6e02254eabfab776c56fa7",
+      "page_count": 2
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) Lecture Slides.pdf",
+      "size": 8498478,
+      "mtime_ns": 1791243932163479335,
+      "sha256": "573f0450bbd2172a5ae3502521e0f9bf93e7984fbcfd7cc4b978b95716b4be61",
+      "page_count": 28
+    },
+    {
+      "kind": "professor-notes",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) Notes.pdf",
+      "size": 1238718,
+      "mtime_ns": 1791207572828960573,
+      "sha256": "d39b7cf72f01556c31eead1aad43ed5398907d0a75e4d58b2571511992538f94",
+      "page_count": 12
+    },
+    {
+      "kind": "quiz",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) Quiz.pdf",
+      "size": 251897,
+      "mtime_ns": 1791207573057378567,
+      "sha256": "af76f1a4c57bb698d998c699a48a91d792c95e08270a6e22ff79a22ba0026cec",
+      "page_count": 3
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R9 Acid-Base Regulation (Physiology) RLS.pdf",
+      "size": 1299013,
+      "mtime_ns": 1791207572018936153,
+      "sha256": "310a01f2be06a2d17d759c517d19d2ff73ce8b0bda2bb0fc1f0cef7b2213a8d1",
+      "page_count": 42
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R9 - Acid-Base Regulation (Physiology)/R9 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Renal Acid-Base Handling.md",
+      "Renal/Study Material/Concepts/Anion Gap Interpretation.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R9 - Acid-Base Regulation (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-05T22:28:37-04:00",
+    "source_cautions": [
+      "Part 5 transcript has an isolated K⁺ excretion direction slip; reconciled with RLS/Notes as decreased excretion in its acidosis mechanism.",
+      "Notes p. 6 misprints HCO₃⁻ range units as mm Hg; RLS p. 4 and Notes p. 3 use mEq/L.",
+      "User-annotated Lecture Slides p. 28 qualifies possible elevated serum K⁺ in DKA by total-body K⁺ deficit."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R9 - Acid-Base Regulation (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R9 - Acid-Base Regulation (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 76,
+    "selected": 9,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [],
+    "verified": true,
+    "copied_this_pass": 1,
+    "retained_existing": 8,
+    "manual_capture_copies": 1
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R9",
+    "capture_inventory": [
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R9/Anion Gap.png",
+        "sha256": "e46716fa2ccbe15b520d9abc35bcdc7ef377744fa53f7ecdcdfdc4973f03e934",
+        "size": 274212
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R9/Metabolic Acidosis Anion Gap Types.png",
+        "sha256": "0c345e5fcd28a5c3552a685a927f16bc41e90d9d6e0b7ed0b03e77c3eb3bf58e",
+        "size": 229628
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R9/Metabolic acidosis caused by increased fixed acids Anion Gap.png",
+        "sha256": "246a4d4fc81c6ce59b5d904f048ea3954e02ac076d49428e28c4042620668beb",
+        "size": 393139
+      },
+      {
+        "path": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R9/Where NH3 Comes from.png",
+        "sha256": "3bc2fc96c06c0eb1cf049fc323662fb0a17fe7943c814746929080d377eed9c1",
+        "size": 812841
+      }
+    ],
+    "quiz_status": "generated_and_validated",
+    "quiz_app_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal Quiz App",
+    "scored_source_count": 3,
+    "scored_question_count": 4,
+    "coverage": "partial; see quiz app data/coverage.json"
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "system": "Renal",
+  "updated_at": "2026-10-21T19:50:48-04:00",
+  "purpose": "Machine-readable provenance for the organism-centered review.",
+  "lectures": {
+    "R39": {
+      "detailed_note": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "History reports negative HIV/STI tests for patient and partner; no infection is diagnosed.",
+          "source_locations": "RLS p. 3; Lecture Slides p. 2; transcript p. 2"
+        }
+      ]
+    },
+    "R40": {
+      "detailed_note": "Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "TB",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Culture-negative pyuria consideration; no species named.",
+          "source_locations": "Handout p. 5"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Chlamydia*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Culture-negative pyuria consideration.",
+          "source_locations": "Handout p. 5"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Secondary FSGS association.",
+          "source_locations": "Handout p. 10"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Strep / post-Strep / Group A Strep",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Antecedent infection in postinfectious GN; nephritogenic Group A strains distinguished from rheumatic-fever strains. No species is named.",
+          "source_locations": "Handout pp. 11, 14–15"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Hep B",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Secondary membranous nephropathy association.",
+          "source_locations": "Handout p. 15"
+        }
+      ]
+    },
+    "R37": {
+      "detailed_note": "Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "staph",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "P. 16 postinfectious-GN flowchart says IgA deposits may follow “staph infection”; no species named",
+          "source_locations": "RLS p. 16"
+        }
+      ]
+    },
+    "R13": {
+      "detailed_note": "Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "retroviruses",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Unspecified endogenous viruses in pig genetic material are raised as a xenotransplant safety concern; no species named.",
+          "source_locations": "Transcript p. 23"
+        }
+      ]
+    },
+    "R11": {
+      "detailed_note": "Renal/Lecture/R11 - Micturition (Self-Study)/R11 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "pseudorabies virus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Optional paper uses transneuronal viral tracing to map bladder-linked neural circuits; not a renal infection or exam organism.",
+          "source_locations": "Review Paper p. 4; references p. 12"
+        }
+      ]
+    },
+    "R15": {
+      "detailed_note": "Renal/Lecture/R15 - Urinalysis/R15 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus mirabilis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Urease can alkalinize delayed urine.",
+          "source_locations": "RLS p. 5; Lecture Slides p. 8"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Urease/struvite association; listed nitrate converter.",
+          "source_locations": "RLS pp. 31, 35; Lecture Slides pp. 34, 38"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Klebsiella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Urease/struvite association; listed nitrate converter.",
+          "source_locations": "RLS pp. 31, 35; Lecture Slides pp. 34, 38"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Pseudomonas*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "UTI can discolor urine blue/green; nitrate-converter list.",
+          "source_locations": "RLS pp. 4, 35; Lecture Slides pp. 7, 38"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Escherichia coli* (E. coli)",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Listed among nitrite-positive nitrate converters.",
+          "source_locations": "RLS p. 35; Lecture Slides p. 38"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Enterobacteria",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Named in nitrite slide's converter list without finer resolution.",
+          "source_locations": "RLS p. 35; Lecture Slides p. 38"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Staphylococcus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Listed in slide's “Gram-negative” group, a source classification error; user annotation also notes some species can be nitrite-negative.",
+          "source_locations": "RLS p. 35; Lecture Slides p. 38"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Enterococcus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Named as a nitrite false-negative context.",
+          "source_locations": "RLS p. 35; Lecture Slides p. 38"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "adenovirus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Hemorrhagic cystitis example in nonglomerular hematuria discussion.",
+          "source_locations": "Transcript p. 6"
+        }
+      ]
+    },
+    "R18": {
+      "detailed_note": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "group A β-hemolytic streptococci",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Nephritogenic subset after pharyngitis/impetigo; postinfectious immune-complex GN, low C3",
+          "source_locations": "RLS pp. 46–50; transcript pp. 9–10; Atlas pp. 12–13"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Staphylococcus* / staphylococci",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Post-staphylococcal infection-associated GN can show IgA-dominant IF",
+          "source_locations": "RLS p. 48; transcript p. 10"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HBV (hepatitis B virus)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Infection-associated immune-complex GN may have MPGN pattern",
+          "source_locations": "RLS p. 50; transcript p. 10"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HCV (hepatitis C virus)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Infection-associated immune-complex GN may have MPGN pattern",
+          "source_locations": "RLS p. 50; transcript p. 10"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Endothelial tubuloreticular inclusions are not lupus-specific",
+          "source_locations": "RLS p. 87; transcript p. 17"
+        }
+      ]
+    },
+    "R19": {
+      "detailed_note": "Renal/Lecture/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/R19 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "HIV-associated nephropathy is a collapsing-glomerulopathy setting",
+          "source_locations": "RLS p. 15; transcript p. 3"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "hepatitis B virus (HBV)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Appears in recap summary of infection-related GN from R18, not a new R19 disease mechanism",
+          "source_locations": "RLS p. 43"
+        }
+      ]
+    },
+    "R20": {
+      "detailed_note": "Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Escherichia coli* / E. coli",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Leading ascending UTI example; gas-forming pyelonephritis",
+          "source_locations": "RLS pp. 30, 48; transcript pp. 5, 8; Atlas pp. 8, 11"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "UTI list and XGP association",
+          "source_locations": "RLS pp. 30, 46; Atlas pp. 8, 11"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Klebsiella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Genus-level ascending UTI list",
+          "source_locations": "RLS p. 30; Atlas p. 8"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Klebsiella pneumoniae*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Species named for emphysematous pyelonephritis",
+          "source_locations": "RLS p. 48"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Enterobacter*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Gram-negative UTI list",
+          "source_locations": "RLS p. 30"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Pseudomonas aeruginosa*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Illustrated transplant-kidney tubular infection",
+          "source_locations": "RLS p. 32; transcript p. 5; Atlas p. 10"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Legionella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Atlas infection-associated TIN example only",
+          "source_locations": "Atlas p. 7"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Streptococcus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Atlas infection-associated TIN example only",
+          "source_locations": "Atlas p. 7"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Staphylococcus* / staphylococcus",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Atlas example of hematogenous UTI spread",
+          "source_locations": "Atlas p. 8"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Mycobacterium*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Genus-level granulomatous renal infection",
+          "source_locations": "RLS p. 42; transcript p. 7"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Mycobacterium tuberculosis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Atlas identifies the renal tuberculosis species",
+          "source_locations": "Atlas p. 15"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida parapsilosis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Illustrated transplant-kidney tubular infection",
+          "source_locations": "RLS p. 33; transcript p. 5; Atlas p. 10"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "polyomavirus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Immunocompromised infection group",
+          "source_locations": "RLS p. 30; transcript p. 5; Atlas p. 8"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "BK virus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Viral cytopathic nephropathy in renal allograft",
+          "source_locations": "RLS p. 34; transcript p. 5; Atlas p. 8"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "JC virus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Named as another polyomavirus, not the taught kidney-allograft example",
+          "source_locations": "Transcript p. 5"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "cytomegalovirus / CMV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Immunocompromised UTI/renal infection list",
+          "source_locations": "RLS p. 30; Atlas pp. 7–8"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "adenovirus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Immunocompromised UTI/renal infection list",
+          "source_locations": "RLS p. 30"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Atlas differential for interstitial injury",
+          "source_locations": "Atlas p. 7"
+        }
+      ]
+    },
+    "R21": {
+      "detailed_note": "Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Escherichia coli* / E. coli",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Atlas names Shiga-toxin-producing E. coli in typical HUS, whereas RLS names Shiga toxin only",
+          "source_locations": "Atlas p. 3; RLS p. 7 (toxin only)"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "hepatitis C virus / hepatitis C",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Infection may indirectly stimulate vasculitis",
+          "source_locations": "RLS p. 28; Atlas p. 12"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "hepatitis B virus / hepatitis B",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Atlas lists association with PAN",
+          "source_locations": "Atlas p. 14"
+        }
+      ]
+    },
+    "R27": {
+      "detailed_note": "Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Pneumococcal (organism not otherwise named)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "The enteral-feeding hypernatremia case labels the pneumonia pneumococcal; no species-level organism teaching is provided.",
+          "source_locations": "Hypernatremia Guide p. 13"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Named only in the foscarnet-use parenthetical in a non-memorization DI cause list.",
+          "source_locations": "Hypernatremia Guide p. 17"
+        }
+      ]
+    },
+    "R29": {
+      "detailed_note": "Renal/Lecture/R29 - Renal Imaging - Part 2 (Radiology)/R29 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Urease-associated struvite staghorn calculus, obstruction and infection; no species named",
+          "source_locations": "RLS p. 42; annotated slides p. 42"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "human papillomavirus (HPV)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Annotated cervical-cancer/ureter-obstruction context; no strain specified",
+          "source_locations": "Annotated slides pp. 38–39"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "BCG",
+          "taxonomic_resolution": "unresolved wording",
+          "role": "Incidental mention",
+          "lecture_context": "Intravesical bladder-cancer treatment example; source does not expand its taxon",
+          "source_locations": "Annotated slides p. 31"
+        }
+      ]
+    },
+    "R31": {
+      "detailed_note": "Renal/Lecture/R31 - Treatment Strategies & Dialysis/R31 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Selected HIV-positive donor/transplant-program example; no viral subtype named",
+          "source_locations": "Annotated slides p. 21; transcript p. 12"
+        }
+      ]
+    },
+    "R33": {
+      "detailed_note": "Renal/Lecture/R33 - Stones & Obstruction (Urology)/R33 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Pseudomonas*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Lecturer's urease-producing struvite example; no species supplied",
+          "source_locations": "RLS p. 47; transcript p. 12; Lecture Slides p. 30"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Lecturer's urease-producing struvite example; no species supplied",
+          "source_locations": "RLS p. 47; transcript p. 12; Lecture Slides p. 30"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Klebsiella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "RLS prints “Klebsiealla”; transcript and annotation resolve genus spelling",
+          "source_locations": "RLS p. 47; transcript p. 12; Lecture Slides p. 30"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Staph aureus*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Abbreviated name as spoken/printed in urease list; no other staphylococcal species inferred",
+          "source_locations": "RLS p. 47; transcript p. 12; Lecture Slides p. 30"
+        }
+      ]
+    },
+    "R34": {
+      "detailed_note": "Renal/Lecture/R34 - Renal Pathology - Renal Diseases - Slide Review/R34 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Streptococcus pyogenes*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Two-week pharyngitis antecedent to case 4 infection-associated GN",
+          "source_locations": "RLS pp. 44, 54; transcript pp. 7–9; Lecture Slides pp. 28, 34"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "hepatitis B virus (HBV)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "Negative serology in the case panels; no HBV-specific pathology taught here",
+          "source_locations": "RLS pp. 44, 56, 68, 76, 83; Lecture Slides pp. 28, 36, 44, 48, 53"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "hepatitis C virus (HCV)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "Negative serology in the case panels; no HCV-specific pathology taught here",
+          "source_locations": "RLS pp. 44, 56, 68, 76, 83; Lecture Slides pp. 28, 36, 44, 48, 53"
+        }
+      ]
+    },
+    "R36": {
+      "detailed_note": "Renal/Lecture/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/R36 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Pseudomonas aeruginosa*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Multidrug-resistant UTI in gentamicin case",
+          "source_locations": "RLS p. 5; Lecture Slides p. 4; transcript p. 5"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Candidemia requiring antifungal in amphotericin case; species not named",
+          "source_locations": "RLS p. 7; Lecture Slides p. 6; transcript p. 7"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "MRSA",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Comparator",
+          "lecture_context": "Bacteremia treated with vancomycin in cisplatin case; source uses abbreviation",
+          "source_locations": "RLS p. 9; Lecture Slides p. 8; transcript p. 9"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "COVID",
+          "taxonomic_resolution": "unresolved wording",
+          "role": "Comparator",
+          "lecture_context": "Source uses disease label “COVID” among secondary FSGS viral associations; no virus species supplied",
+          "source_locations": "RLS p. 18; Lecture Slides p. 15"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Secondary/collapsing FSGS and antiretroviral case",
+          "source_locations": "RLS pp. 18, 31–32; Lecture Slides pp. 15, 25; transcript pp. 15, 27"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "leptospirosis",
+          "taxonomic_resolution": "unresolved wording",
+          "role": "Comparator",
+          "lecture_context": "Disease label placed under “Viruses” in AIN slide; bacterial, not a virus",
+          "source_locations": "RLS p. 30; Lecture Slides p. 24"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Legionella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Placed under “Viruses” in AIN slide; bacterial genus",
+          "source_locations": "RLS p. 30; Lecture Slides p. 24"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "cytomegalovirus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "AIN infectious differential",
+          "source_locations": "RLS p. 30; Lecture Slides p. 24"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Epstein–Barr virus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "AIN infectious differential",
+          "source_locations": "RLS p. 30; Lecture Slides p. 24"
+        }
+      ]
+    },
+    "R41": {
+      "detailed_note": "Renal/Lecture/R41 - Renal Gross Specimen Review/R41 - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "streptococci / Strep / nephritogenic streptococcal strains",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Antecedent infection and proposed exotoxin B antigen in post-streptococcal GN; species not specified.",
+          "source_locations": "RLS p. 5; guide p. 1"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "staphylococci",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Infective-endocarditis-associated postinfectious GN example; no species named.",
+          "source_locations": "Guide p. 1"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "hepatitis B virus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Listed alternative infection associated with PIGN.",
+          "source_locations": "Guide p. 1"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "*Plasmodium falciparum*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Malaria listed as another PIGN-associated infection.",
+          "source_locations": "Guide p. 1"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Classical urease-producing UTI association with alkaline urine and struvite staghorn calculus; no species named.",
+          "source_locations": "Guide p. 9"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "coliform bacteria",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Usual high-colony-count urine-culture group in the pyelonephritis case; no genus or species named.",
+          "source_locations": "Guide p. 10"
+        }
+      ]
+    }
+  }
+}

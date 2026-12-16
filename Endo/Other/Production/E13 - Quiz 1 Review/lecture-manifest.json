@@ -1,0 +1,104 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E13",
+  "title": "Quiz 1 Review",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review RLS.pdf",
+      "size": 53391065,
+      "mtime_ns": 1796089495948304041,
+      "sha256": "74f84ed52884bfdd2706fe7ac76f20223445410bd32a6ded2807e875f9faf841",
+      "page_count": 34,
+      "note": "34-page screen recording of the Quiz 1 review slides, with a title slide, 30 questions with keyed answers and explanations, and three added teaching slides. Image only with no text layer, so it was read visually."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "size": 24080,
+      "mtime_ns": 1796089605192410775,
+      "sha256": "d0b992872b31c5618cb378f7fa9dd484f62ec022965cb2d57ebad7c5ce6c73f7",
+      "page_count": 10,
+      "note": "Written transcript of the recorded review supplied by the user, with speech-recognition errors preserved. The opening line has no timestamp and the text ends mid-sentence at 29:58."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
+      "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E13 - Quiz 1 Review/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-01T10:13:15-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E13",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E13/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "74f84ed52884bfdd2706fe7ac76f20223445410bd32a6ded2807e875f9faf841"
+    },
+    "image_count": 6,
+    "reviewed_count": 6,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Dorsal and Ventral Pancreatic Bud Development - Diagram.png",
+      "Dose-Response Curves for Four Hormones - Diagram.png",
+      "Peptide and Steroid Hormone Comparison Table - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E13 - Quiz 1 Review",
+    "note": "The extractor found no figures because the RLS pages are screen captures, so the three figures were cropped by hand from the rendered pages with their crop boxes and source hash in the index, and full-slide views were kept beside them. The pages carry cursor and participant tile overlays."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E13 - Quiz 1 Review",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E13 - Quiz 1 Review/_pictures-by-lecture.json",
+    "candidates_inspected": 100,
+    "selected": 30,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the dose-response curves with EC50 potency",
+      "No library image of the dorsal bud agenesis with the early-onset diabetes caption",
+      "No library image of the receptor binding assay or SERM action in breast and bone"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E13",
+    "note": "2 captures in the folder and 1 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated. The folder's index hashes match the manifest RLS hash."
+  }
+}

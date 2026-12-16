@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R23",
+  "generated_at": "2026-11-09T23:24:06-05:00",
+  "items": [
+    {
+      "emphasis_id": "R23-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Sterile pyuria is tested a lot and is essentially code for tuberculosis",
+      "source_wording": "they love to test about sterile pyuria, which is essentially code for tuberculosis",
+      "exact_scope": "Sterile pyuria",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Repro/Lecture/R23 Clinical GU II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R23-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A young woman with a UTI is the stem whose test answer is Staphylococcus saprophyticus",
+      "source_wording": "this is a question that they love to test ... young woman with UTI, what bacteria does she have? ... Staph saprophyticus",
+      "exact_scope": "Staphylococcus saprophyticus",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II Tran.pdf",
+      "source_location": "Transcript p. 2; RLS p. 8",
+      "local_visible_destination": "Repro/Lecture/R23 Clinical GU II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R23-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Ischemic priapism is a urologic emergency",
+      "source_wording": "ischemic priapism is what we call a urological emergency",
+      "exact_scope": "Ischemic priapism",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II Tran.pdf",
+      "source_location": "Transcript p. 12; RLS p. 46",
+      "local_visible_destination": "Repro/Lecture/R23 Clinical GU II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R23-EMPH-04",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The detailed innervation and receptor pathways of micturition do not need to be memorized",
+      "source_wording": "this is not something that you need to memorize",
+      "exact_scope": "Micturition innervation",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II Tran.pdf",
+      "source_location": "Transcript p. 5; RLS pp. 21–22",
+      "local_visible_destination": "Repro/Lecture/R23 Clinical GU II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R23-EMPH-05",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The microscopic hematuria risk stratification table does not need to be memorized",
+      "source_wording": "again, you don't need to memorize this at all",
+      "exact_scope": "Microhematuria risk table",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R23 Clinical GU II Tran.pdf",
+      "source_location": "Transcript p. 10; RLS pp. 39–40",
+      "local_visible_destination": "Repro/Lecture/R23 Clinical GU II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

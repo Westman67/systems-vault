@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P25",
+  "generated_at": "2026-09-02T15:28:00.399094-04:00",
+  "items": [
+    {
+      "emphasis_id": "P25-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Ankylosing spondylitis is a Step 1 chest-wall cause of restrictive lung disease.",
+      "source_wording": "A seronegative (Step 1) spondyloarthropathy causing bamboo-spine and SI-joint fusion can lead to restrictive lung disease.",
+      "exact_scope": "The slide cue covers recognition of ankylosing spondylitis and its restrictive chest-wall effect.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P25 Radiology Restrictive Diseases.pdf",
+      "source_location": "RLS slide 12",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P25-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Congenital diaphragmatic hernia, omphalocele, gastroschisis, and prune-belly syndrome were labeled Step 1 causes associated with pulmonary hypoplasia.",
+      "source_wording": "Congenital defects—pulmonary hypoplasia (Step 1): congenital diaphragmatic hernia, omphalocele, gastroschisis, and prune-belly syndrome.",
+      "exact_scope": "The cue applies to the listed congenital associations and not every cause of pulmonary hypoplasia.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P25 Radiology Restrictive Diseases.pdf",
+      "source_location": "RLS slide 16",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Clinical.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P25-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Asbestos causes restriction through pleural plaques/thickening and basal-predominant diffuse interstitial fibrosis.",
+      "source_wording": "Inhaled asbestos causes restrictive disease through pleural thickening/plaques and basal diffuse interstitial lung disease that may progress to fibrosis.",
+      "exact_scope": "The cue covers the two pulmonary mechanisms displayed in the asbestos section.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P25 Radiology Restrictive Diseases.pdf",
+      "source_location": "RLS slide 19",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P25-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Recognize cyclophosphamide, carmustine, busulfan, methotrexate, amiodarone, and bleomycin as classic drugs associated with pulmonary fibrosis.",
+      "source_wording": "The Step 1 drug-induced fibrosis slide lists cyclophosphamide, carmustine, busulfan, methotrexate, amiodarone, and bleomycin.",
+      "exact_scope": "The cue is association recognition; the slide does not teach detailed mechanisms or toxicity management.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P25 Radiology Restrictive Diseases.pdf",
+      "source_location": "RLS slide 23",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

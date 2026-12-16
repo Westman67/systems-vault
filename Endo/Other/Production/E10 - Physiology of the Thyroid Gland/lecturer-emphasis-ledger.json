@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E10",
+  "generated_at": "2026-11-28T17:50:08-05:00",
+  "items": [
+    {
+      "emphasis_id": "E10-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer specifically emphasizes familiarity with the seven steps of thyroid hormone synthesis",
+      "source_wording": "You should be familiar with these steps, so let's go through them again",
+      "exact_scope": "The seven steps of thyroid hormone synthesis from iodide trapping to proteolysis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 3, Lecture Slides p. 12",
+      "local_visible_destination": "Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E10-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer says Hashimoto thyroiditis is a condition to be very familiar with",
+      "source_wording": "So one condition that you should be very familiar with is Hashimoto's thyroiditis",
+      "exact_scope": "Hashimoto thyroiditis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 7, Lecture Slides p. 33",
+      "local_visible_destination": "Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E10-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer says Graves disease is a condition to be very familiar with",
+      "source_wording": "Another condition you should be very familiar with is Graves disease",
+      "exact_scope": "Graves disease",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 7, Lecture Slides p. 34",
+      "local_visible_destination": "Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E10-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Measure thyroid hormone levels of every baby after birth, because early detection prevents problems with mental development",
+      "source_wording": "That's why it is so important to measure the thyroid hormone levels of a baby after it is born",
+      "exact_scope": "Newborn thyroid hormone measurement for congenital hypothyroidism",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 5, Lecture Slides p. 26",
+      "local_visible_destination": "Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E10-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be aware of the major clinical manifestations of hypothyroidism and hyperthyroidism covered in the lecture",
+      "source_wording": "you should be aware of some of the major symptoms we have covered in this podcast",
+      "exact_scope": "Major symptoms of hypothyroidism and hyperthyroidism covered in the lecture",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 8, Lecture Slides p. 41",
+      "local_visible_destination": "Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E10-EMPH-06",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The full table of clinical manifestations of thyroid hormone deficiency and excess does not have to be memorized",
+      "source_wording": "you are not required to memorize all of the information found in this table",
+      "exact_scope": "The closing table of manifestations only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E10 Physiology of the Thyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 8, Lecture Slides p. 41",
+      "local_visible_destination": "Endo/Lecture/E10 Physiology of the Thyroid Gland - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

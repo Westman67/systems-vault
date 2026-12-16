@@ -1,0 +1,130 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E15",
+  "title": "Treatment of Thyroid Disorders",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E15 Treatment of Thyroid Disorders RLS.pdf",
+      "size": 2320464,
+      "mtime_ns": 1796140052200399970,
+      "sha256": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435",
+      "page_count": 25,
+      "note": "25-slide pharmacology deck on thyroid hormones and antithyroid drugs, taught by C. Andrew Powers, PhD, with a text layer and slide figures and tables."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E15 Treatment of Thyroid Disorders Lecture Slides.pdf",
+      "size": 5433918,
+      "mtime_ns": 1796166270837643775,
+      "sha256": "a39092eeded82609d2c0c714f6c25d8c942463f495613f34db30201f67d9c03d",
+      "page_count": 25,
+      "note": "25-page user-annotated slide set with typed notes under each slide, including lecturer emphasis and the poll answers."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E15 Treatment of Thyroid Disorders Tran.pdf",
+      "size": 97389,
+      "mtime_ns": 1796166892008895510,
+      "sha256": "2b34f9d29f50428db1250601d200252a35d9a0815e67e70a8d030596cc143536",
+      "page_count": 16,
+      "note": "Machine-generated transcript of the recorded lecture with speech-recognition errors preserved, such as Einstein deficiency for iodine deficiency and creatinineism for cretinism."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E15 Treatment of Thyroid Disorders - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Thyroid Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
+      "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "Endo/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
+      "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E15 - Treatment of Thyroid Disorders/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-01T20:14:58-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E15",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E15/_extraction_index.csv",
+    "source_sha256": {
+      "E15 RLS": "a51a01568ecd97b42f43c6c76f828671d7e916c5b9c19731ac6194c018b54435"
+    },
+    "image_count": 25,
+    "reviewed_count": 25,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Cretinism Infant - Clinical Photo.png",
+      "Endemic Goiter Patient - Clinical Photo.png",
+      "Etiology and Pathogenesis of Hypothyroidism Table - Diagram.png",
+      "Factors Influencing Oral Levothyroxine Therapy Table - Diagram.png",
+      "Factors That Alter Binding of Thyroxine to TBG Table - Diagram.png",
+      "Graves Orbitopathy Bulging Eyes - Diagram.png",
+      "Hyperthyroidism Signs and Symptoms - Diagram.png",
+      "Hypothyroidism Common and Rare Symptoms - Diagram.png",
+      "Methimazole and PTU Percent Euthyroid Over Time - Diagram.png",
+      "Orbital Fibroblast Pathway in Graves Orbitopathy - Diagram.png",
+      "Pharmacologic Properties of Levothyroxine and Liothyronine Table - Diagram.png",
+      "Selected Pharmacokinetic Features of Antithyroid Drugs Table - Diagram.png",
+      "Thioamide Drug Structures - Diagram.png",
+      "Thyroid Hormone Receptor Gene Regulation Model - Diagram.png",
+      "Thyroid Hormone Synthesis in the Follicular Cell - Diagram.png",
+      "Thyroid Storm Drugs and Doses Table - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E15 - Treatment of Thyroid Disorders",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E15 - Treatment of Thyroid Disorders",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E15 - Treatment of Thyroid Disorders/_pictures-by-lecture.json",
+    "candidates_inspected": 140,
+    "selected": 32,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the thyroid hormone receptor corepressor and coactivator model",
+      "No library image of the levothyroxine absorption and metabolism interaction table",
+      "No library image of the thioamide structures, the PTU versus methimazole euthyroid time course, or the thioamide pharmacokinetic table",
+      "No library image of the thyroid storm drugs and doses table",
+      "No library image of the orbital fibroblast pathway or teprotumumab",
+      "No library image of radioactive iodine therapy or myxedema coma management"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E15",
+    "note": "8 captures in the folder and 8 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

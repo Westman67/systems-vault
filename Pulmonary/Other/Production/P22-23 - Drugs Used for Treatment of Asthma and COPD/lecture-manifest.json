@@ -1,0 +1,132 @@
+{
+  "schema_version": 4,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P22-23",
+  "title": "Drugs Used for Treatment of Asthma and COPD",
+  "build_scope": "notes",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P22-23 Drugs Used for Treatment of Asthma and COPD RLS.pdf",
+      "size": 5668952,
+      "mtime_ns": 1788126037377944127,
+      "sha256": "ffb8d0d197270f03e6af768c5b8d40b1b24b7bca04d788bb36f8e554c9184faa",
+      "page_count": 106
+    },
+    {
+      "kind": "lecture-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P22-23 Drugs Used for Treatment of Asthma and COPD Lecture Slides.pdf",
+      "size": 16449437,
+      "mtime_ns": 1788319381621096692,
+      "sha256": "0f1f7b5e7840e30d1c9f00168dd2771a3de92eed9eb03954784d490ab982f8e9",
+      "page_count": 80
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 1.pdf",
+      "size": 72418,
+      "mtime_ns": 1788311087482304762,
+      "sha256": "67e996836f67ef6c3b69b1494d9c47d4067a03b3c1dc0bf8a6cbe5a4c4230025",
+      "page_count": 12
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P22-23 Pharmacology Inhaled Asthma:COPD MEDS Tran Part 2.pdf",
+      "size": 96463,
+      "mtime_ns": 1788319032016191065,
+      "sha256": "fa3890dade1a57a00b4a606d131f080c6803fe1d525f148555ec374d64a229d6",
+      "page_count": 16
+    }
+  ],
+  "source_slide_count": 106,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Clinical.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How inhaled corticosteroids and beta2 agonists reinforce each other.md",
+      "Pulmonary/Study Material/Concepts/How asthma and COPD drug strategies differ.md"
+    ],
+    "drugs": [
+      "Pulmonary/Study Material/Drugs/Albuterol.md",
+      "Pulmonary/Study Material/Drugs/Salmeterol.md",
+      "Pulmonary/Study Material/Drugs/Formoterol.md",
+      "Pulmonary/Study Material/Drugs/Ipratropium.md",
+      "Pulmonary/Study Material/Drugs/Tiotropium.md",
+      "Pulmonary/Study Material/Drugs/Budesonide.md",
+      "Pulmonary/Study Material/Drugs/Prednisone.md",
+      "Pulmonary/Study Material/Drugs/Montelukast.md",
+      "Pulmonary/Study Material/Drugs/Zileuton.md",
+      "Pulmonary/Study Material/Drugs/Theophylline.md",
+      "Pulmonary/Study Material/Drugs/Roflumilast.md",
+      "Pulmonary/Study Material/Drugs/Omalizumab.md",
+      "Pulmonary/Study Material/Drugs/Mepolizumab.md",
+      "Pulmonary/Study Material/Drugs/Benralizumab.md",
+      "Pulmonary/Study Material/Drugs/Dupilumab.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How obstructive pathology determines asthma and COPD drug choice.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P22-23 - Drugs Used for Treatment of Asthma and COPD/lecturer-emphasis-ledger.json",
+    "detailed_notes": "Pulmonary/Lecture/P22-23 - Drugs Used for Treatment of Asthma and COPD/P22-23 - Detailed Notes.md"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "reason": "First notes-only Vault Complete build for the clarified combined P22-23 Pharmacology lecture."
+  },
+  "validation": {
+    "status": "notes_only",
+    "picture_quiz_extraction_produced": false,
+    "downstream_notes_updated": true,
+    "source_hashes_verified": true,
+    "unresolved_educational_units": 0,
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P22-23",
+      "result": "PASS"
+    },
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "topic_exam_guidance_complete": true,
+    "source_review_complete": true
+  },
+  "integration_candidates": [
+    {
+      "id": "P22-23-obstructive-pathology-drugs",
+      "title": "How asthma and COPD pathology determines pharmacologic priorities",
+      "source_lectures": [
+        "P19",
+        "P22-23"
+      ],
+      "domains": [
+        "Pathology",
+        "Pharmacology",
+        "Clinical"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How obstructive pathology determines asthma and COPD drug choice.md"
+    }
+  ],
+  "source_conflicts": [
+    "The RLS identifies Symbicort inconsistently as formoterol-fluticasone on one slide and formoterol-budesonide later.",
+    "The sources conflict about omalizumab anaphylaxis: one transcript sentence calls it non-anaphylactogenic, while the RLS and later teaching emphasize office observation and a black-box warning.",
+    "The annotated Lecture Slides clarify that elevated IgE supports omalizumab selection but is not a general marker of resistance to other asthma drugs."
+  ],
+  "omissions": [
+    "Picture Quiz extraction was not run because the notes-only request excluded the RLS derivative workflow."
+  ],
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "pictures_by_lecture_schema_version": 1
+}

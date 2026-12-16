@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R3",
+  "generated_at": "2026-10-29T10:38:17-04:00",
+  "items": [
+    {
+      "emphasis_id": "R3-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Become familiar with the menstrual disorders and their causes.",
+      "source_wording": "You should become familiar with some of these disorders and the causes of these disorders.",
+      "exact_scope": "Familiarity with some of the six menstrual disorders and their causes. The disorders return in more detail during the reproduction module.",
+      "qualifiers": [
+        "The transcript says some of these disorders",
+        "The lecture slide annotation says the disorders discussed and their underlying causes"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R3 Physiology of the Menstrual Cycle.pdf",
+      "source_location": "Transcript pp. 1 and 3; Lecture Slides p. 14",
+      "local_visible_destination": "Repro/Lecture/R3 Physiology of the Menstrual Cycle - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R3-EMPH-02",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Do not memorize the details of each genetic defect, but know that they affect the feedback loop.",
+      "source_wording": "You are not required to know all the details of each of these genetic defects, but you should be aware that they do affect the feedback loop.",
+      "exact_scope": "The genetic defects named on the slide (Kallmann's syndrome, FSH receptor defect, LH receptor defect, FSH beta subunit defect). Their effect on the hypothalamic-pituitary-gonadal feedback loop is still required.",
+      "qualifiers": [
+        "Awareness that the defects affect the feedback loop is still expected"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R3 Physiology of the Menstrual Cycle.pdf",
+      "source_location": "Transcript p. 6; Lecture Slides p. 24",
+      "local_visible_destination": "Repro/Lecture/R3 Physiology of the Menstrual Cycle - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

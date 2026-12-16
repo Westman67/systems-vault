@@ -1,0 +1,1250 @@
+{
+  "schema_version": 1,
+  "system": "Repro",
+  "updated_at": "2026-11-16T22:13:51.451330-05:00",
+  "purpose": "Machine-readable provenance for the organism-centered review.",
+  "lectures": {
+    "R5": {
+      "detailed_note": "Repro/Lecture/R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "bacteria of tuberculosis",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Example of a large agent that the placental barrier fully blocks",
+          "source_locations": "Part 2 transcript p. 8"
+        }
+      ]
+    },
+    "R9": {
+      "detailed_note": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Infects immature squamous cells of the cervical transformation zone, tied to E6, E7, p53, and RB",
+          "source_locations": "RLS pp. 29–30; Lecture Slides pp. 19–20"
+        }
+      ]
+    },
+    "R10": {
+      "detailed_note": "Repro/Lecture/R10 Gyn Pathology I - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Cause of vulvovaginal candidiasis, with pseudohyphae and yeast forms",
+          "source_locations": "RLS pp. 5, 8–13; Lecture Slides pp. 10–13; transcript pp. 1–3"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida albicans*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Named on the culture image and among species to identify",
+          "source_locations": "RLS p. 11; Lecture Slides p. 11; transcript p. 3"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida glabrata*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Named among the many Candida species",
+          "source_locations": "transcript p. 3"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "Candida species written as duolepsis",
+          "taxonomic_resolution": "unresolved wording",
+          "role": "Comparator",
+          "lecture_context": "Third species named in the transcript",
+          "source_locations": "transcript p. 3"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Lactobacillus*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Normal protective gram-positive anaerobic rod that makes lactic acid",
+          "source_locations": "RLS pp. 15–16; Lecture Slides pp. 15–16; transcript pp. 3–4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Gardnerella vaginalis*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Increased in bacterial vaginosis, with a molecular test for its RNA",
+          "source_locations": "RLS pp. 5, 17, 19; transcript pp. 1, 4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Mobiluncus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Increased in bacterial vaginosis",
+          "source_locations": "RLS p. 17; transcript p. 4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Mycoplasma hominis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Increased in bacterial vaginosis and implicated in preterm delivery",
+          "source_locations": "RLS pp. 5, 17; transcript p. 4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Ureaplasma*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Implicated in preterm deliveries",
+          "source_locations": "RLS p. 5; transcript p. 1"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Prevotella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Anaerobic gram-negative rod increased in bacterial vaginosis",
+          "source_locations": "RLS p. 17; transcript p. 4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Porphyromonas*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Anaerobic gram-negative rod increased in bacterial vaginosis",
+          "source_locations": "RLS p. 17"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Bacteroides*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Anaerobic gram-negative rod increased in bacterial vaginosis",
+          "source_locations": "RLS p. 17; transcript p. 4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Peptostreptococcus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Species increased in bacterial vaginosis, written as peptostreptococcus species",
+          "source_locations": "RLS p. 17"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Haemophilus*",
+          "taxonomic_resolution": "genus",
+          "role": "Incidental mention",
+          "lecture_context": "Older name in Haemophilus vaginitis",
+          "source_locations": "RLS p. 17; transcript p. 4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Corynebacterium*",
+          "taxonomic_resolution": "genus",
+          "role": "Incidental mention",
+          "lecture_context": "Older name in Corynebacterium vaginitis",
+          "source_locations": "RLS p. 17; transcript p. 4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Neisseria*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Infertility cause and listed as Neisseria Gonorrhea for independent reading",
+          "source_locations": "RLS pp. 5, 8; Lecture Slides p. 8; transcript pp. 1–2"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Chlamydia*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Major cause of infertility, written as Chlamidia on the slide",
+          "source_locations": "RLS p. 5; transcript p. 1"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "*Trichomonas vaginalis*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Flagellated protozoan with yellow-green discharge and strawberry cervix",
+          "source_locations": "RLS pp. 23–28; Lecture Slides pp. 25–28; transcript pp. 4–5"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HSV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Linear double stranded DNA virus causing genital herpes",
+          "source_locations": "RLS pp. 29–35; Lecture Slides pp. 30–35; transcript pp. 5–7"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HSV-1",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "Upper body infection, but about one third of genital infections",
+          "source_locations": "RLS p. 30; Lecture Slides p. 30; transcript pp. 5–6"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HSV-2",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "Genital HSV and the most frequent sexually transmitted disease worldwide",
+          "source_locations": "RLS p. 30; Lecture Slides p. 30; transcript p. 5"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Involved in vulvar, vaginal, and cervical cancer and in condyloma acuminatum",
+          "source_locations": "RLS pp. 5, 46, 54–55; transcript pp. 1, 9, 11"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV types 6 and 11",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "Low oncogenic risk types causing condyloma acuminatum",
+          "source_locations": "RLS p. 46; Lecture Slides p. 46; transcript p. 9"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 16",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "High-risk type tied to classic VIN",
+          "source_locations": "RLS p. 55; Lecture Slides p. 54; transcript p. 11"
+        }
+      ]
+    },
+    "RX": {
+      "detailed_note": "Repro/Lecture/RX Gyn Task Trainers Guide - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Gonococcus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "GC/CT screening sampled with the Pap smear and gonorrhea as a cervicitis cause",
+          "source_locations": "Einstein guide p. 4; Stanford page"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Chlamydia trachomatis*",
+          "taxonomic_resolution": "species",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "GC/CT screening sampled with the Pap smear and chlamydia as a cervicitis cause",
+          "source_locations": "Einstein guide p. 4; Stanford page"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "*Trichomonas*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Trichomonas infection causing a strawberry cervix",
+          "source_locations": "Stanford page"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Human papillomavirus (HPV)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Patient education, HPV vaccine, and HPV DNA testing",
+          "source_locations": "Einstein guide pp. 1, 4; Stanford page"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Herpes",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Listed sexually transmitted infection",
+          "source_locations": "Stanford page"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "Yeast",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Yeast vulvovaginitis contrasted with bacterial vaginosis",
+          "source_locations": "Stanford page"
+        }
+      ]
+    },
+    "R12": {
+      "detailed_note": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Double-stranded DNA virus causing dysplasia, cervical cancer, and other HPV cancers",
+          "source_locations": "RLS pp. 3, 5, 9–12, 30–31; transcript pp. 1–3, 6–7"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV types 6 and 11",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "Low oncogenic risk types that cause benign changes and genital warts",
+          "source_locations": "RLS pp. 9–10, 30; transcript p. 2"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 16",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "High-risk type found in 45.3% of HSIL and about 70% of invasive cancers with type 18",
+          "source_locations": "RLS pp. 9–10, 25, 30; transcript pp. 2, 5"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 18",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "High-risk type found in 6.9% of HSIL and most often tied to adenocarcinoma in situ",
+          "source_locations": "RLS pp. 9–10, 25, 30, 33; transcript pp. 2, 7"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 31",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Comparator",
+          "lecture_context": "Found in 8.6% of HSIL and covered by Gardasil-9",
+          "source_locations": "RLS pp. 10, 30"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV types 33, 52, and 58",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Comparator",
+          "lecture_context": "Next most common types in HSIL after 16, 18, and 31 and covered by Gardasil-9",
+          "source_locations": "RLS pp. 10, 30"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 45",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "Listed only among the types covered by Gardasil-9",
+          "source_locations": "RLS p. 30"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Other HPV types in the oncogenic risk table",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Comparator",
+          "lecture_context": "Types 42, 43, 44, 53, 35, 39, 51, 56, 59, 66, 26, 68, 73, and 82 listed by risk group",
+          "source_locations": "RLS p. 10"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida*",
+          "taxonomic_resolution": "genus",
+          "role": "Incidental mention",
+          "lecture_context": "Infection named on the gynecologic pathology map",
+          "source_locations": "RLS p. 3; transcript p. 1"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "*Trichomonas vaginalis*",
+          "taxonomic_resolution": "species",
+          "role": "Incidental mention",
+          "lecture_context": "Infection named on the gynecologic pathology map",
+          "source_locations": "RLS p. 3; transcript p. 1"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HSV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Infection named on the gynecologic pathology map",
+          "source_locations": "RLS p. 3; transcript p. 1"
+        }
+      ]
+    },
+    "R15": {
+      "detailed_note": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*E. coli*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Most common bacterial cause of cystitis",
+          "source_locations": "RLS p. 17; Lecture Slides p. 17; transcript p. 3"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Bacterial cause of cystitis",
+          "source_locations": "RLS p. 17; transcript p. 3"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Klebsiella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Bacterial cause of cystitis",
+          "source_locations": "RLS p. 17; transcript p. 3"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Enterobacter*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Bacterial cause of cystitis",
+          "source_locations": "RLS p. 17; transcript p. 3"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "TB",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Bladder TB usually secondary to renal TB",
+          "source_locations": "RLS p. 17; Lecture Slides p. 17; transcript p. 3"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Chlamydia*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Listed among other infectious causes of cystitis",
+          "source_locations": "RLS p. 17; transcript p. 3"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Mycoplasma*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Listed among other infectious causes of cystitis",
+          "source_locations": "RLS p. 17; transcript p. 3"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Bacillus Calmette-Guérin",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "Intravesical BCG immunotherapy named for non-muscle-invasive tumors",
+          "source_locations": "RLS p. 32; Lecture Slides p. 32; transcript p. 7"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Cystitis cause, Candida balanitis with new-onset diabetes, and shish kebab pseudohyphae on Pap smear",
+          "source_locations": "RLS pp. 17, 47; RLS Extra p. 6; Lecture Slides p. 47; transcript pp. 3, 9–10"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Cryptococcus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Fungal cause of cystitis",
+          "source_locations": "RLS p. 17; transcript p. 3"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Adenovirus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Cause of hemorrhagic cystitis",
+          "source_locations": "RLS pp. 17–18; transcript p. 3"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Cause of condyloma and penile carcinoma and of koilocytes in LSIL",
+          "source_locations": "RLS pp. 48–49; RLS Extra pp. 2, 8; transcript pp. 9–10"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV types 6 and 11",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "Low-risk types that cause condyloma acuminatum",
+          "source_locations": "RLS p. 48; Lecture Slides pp. 48–49; transcript p. 9"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV types 16 and 18",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "High-risk types often involved in invasive penile squamous cell carcinoma",
+          "source_locations": "RLS p. 49; Lecture Slides p. 49; transcript p. 9"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Herpes simplex virus",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Triple M cytology of multinucleation, chromatin margination, and nuclear molding",
+          "source_locations": "RLS Extra p. 7; transcript p. 10"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "*Schistosoma haematobium*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Cause of bladder squamous cell carcinoma with eggs seen in tissue",
+          "source_locations": "RLS pp. 17, 26, 38, 40; Lecture Slides p. 40; transcript pp. 3, 6, 8"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "*Trichomonas vaginalis*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Organism on Pap smear that mimics debris, and cause of strawberry cervix",
+          "source_locations": "RLS Extra pp. 4, 9; transcript p. 10"
+        }
+      ]
+    },
+    "R16": {
+      "detailed_note": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*E. coli*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Acute and chronic prostatitis cause and orchitis cause over age 35",
+          "source_locations": "RLS pp. 7, 30; Lecture Slides p. 7; transcript pp. 1, 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Enterococci",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Prostatitis cause",
+          "source_locations": "RLS p. 7; transcript p. 1"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Staphylococci",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Prostatitis cause",
+          "source_locations": "RLS p. 7; transcript p. 1"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Chlamydia trachomatis*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Orchitis and epididymitis cause under age 35",
+          "source_locations": "RLS p. 30; transcript p. 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Neisseria gonorrhoeae*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Orchitis and epididymitis cause under age 35",
+          "source_locations": "RLS p. 30; transcript p. 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Pseudomonas*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Orchitis and epididymitis cause over age 35",
+          "source_locations": "RLS p. 30; transcript p. 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "TB",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Systemic TB causes granulomatous prostatitis and TB granulomatous orchiepididymitis",
+          "source_locations": "RLS pp. 7, 30; Lecture Slides p. 30; transcript pp. 1, 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "BCG",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "BCG treatment for superficial bladder cancer causes granulomatous prostatitis",
+          "source_locations": "RLS p. 7; transcript p. 1"
+        }
+      ]
+    },
+    "R17": {
+      "detailed_note": "Repro/Lecture/R17 Placenta Pathology - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*E. coli*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Ascending infection of the placenta",
+          "source_locations": "RLS p. 12; transcript p. 5"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*S. aureus*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Ascending infection of the placenta",
+          "source_locations": "RLS p. 12; transcript p. 5"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Streptococcus* species",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Ascending infection, including GBS",
+          "source_locations": "RLS p. 12; transcript p. 5"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Group B streptococci",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Screened in pregnancy because of ascending infection",
+          "source_locations": "RLS p. 12; Lecture Slides p. 12; transcript p. 5"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Pseudomonas aeruginosa*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Ascending infection, written as S. aeruginosa on the slide",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Haemophilus vaginalis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Ascending infection",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Mycoplasma",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Other ascending infection",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Ureaplasma*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Other ascending infection",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Chlamydia trachomatis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Other ascending infection",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Listeria monocytogenes*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Common hematogenous infection with fetal morbidity and mortality",
+          "source_locations": "RLS p. 12; transcript pp. 5–6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Treponema pallidum*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Syphilis reaching the membranes by blood",
+          "source_locations": "RLS p. 12; transcript p. 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Mycobacterium tuberculosis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Hematogenous infection",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Common ascending infection",
+          "source_locations": "RLS p. 12; transcript p. 5"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "Toxoplasma",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "TORCH agent",
+          "source_locations": "RLS p. 12; transcript p. 6"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "Malaria",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Other hematogenous agent",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "Trypanosomes",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Other hematogenous agent",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "Filariae",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Other hematogenous agent",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HSV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Ascending infection with genital herpes and a TORCH agent",
+          "source_locations": "RLS p. 12; transcript pp. 5–6"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Rubella virus",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "TORCH agent",
+          "source_locations": "RLS p. 12; transcript p. 6"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Cytomegalovirus",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "TORCH agent",
+          "source_locations": "RLS p. 12; transcript p. 6"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Vaccinia",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Other hematogenous virus",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HBV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Other hematogenous virus",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "EBV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Other hematogenous virus",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Variola minor",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Other hematogenous virus",
+          "source_locations": "RLS p. 12"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Other hematogenous virus",
+          "source_locations": "RLS p. 12"
+        }
+      ]
+    },
+    "R18": {
+      "detailed_note": "Repro/Lecture/R18 Pathology of Breast Diseases - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Staphylococcus*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Most common cause of acute mastitis during breastfeeding",
+          "source_locations": "RLS p. 15; transcript p. 4"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Streptococcus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Sometimes causes acute mastitis",
+          "source_locations": "RLS p. 15; transcript p. 4"
+        }
+      ]
+    },
+    "R22": {
+      "detailed_note": "Repro/Lecture/R22 Clinical GU I - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Neisseria gonorrhoeae*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Epididymo-orchitis in men under 35",
+          "source_locations": "RLS p. 57; transcript p. 13"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Chlamydia trachomatis*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Epididymo-orchitis in men under 35",
+          "source_locations": "RLS p. 57; transcript p. 13"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*E. coli*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Epididymo-orchitis over 35 from a gram-negative UTI",
+          "source_locations": "RLS p. 57; transcript pp. 12–13"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Pseudomonas*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Epididymo-orchitis over 35",
+          "source_locations": "RLS p. 57; transcript pp. 12–13"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Named by the lecturer as an epididymo-orchitis organism over 35",
+          "source_locations": "transcript pp. 12–13"
+        }
+      ]
+    },
+    "R23": {
+      "detailed_note": "Repro/Lecture/R23 Clinical GU II - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Uropathogenic *Escherichia coli*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "About 85% of UTIs, adheres to the urinary tract and evades immunity",
+          "source_locations": "RLS pp. 8–9; Lecture Slides p. 8; transcript p. 2"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Staphylococcus saprophyticus*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "10 to 20% of UTIs in young women, a favored exam answer",
+          "source_locations": "RLS pp. 8–9; Lecture Slides p. 8; transcript p. 2"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Klebsiella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Listed UTI pathogen, *K. pneumoniae* on the pie chart",
+          "source_locations": "RLS pp. 8–9"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Enterococcus*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Listed UTI pathogen",
+          "source_locations": "RLS pp. 8–9"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Group B *Streptococcus*",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Often a commensal, may cause cystitis in some women",
+          "source_locations": "RLS pp. 8–9; Lecture Slides p. 8; transcript p. 2"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Proteus mirabilis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Listed UTI pathogen",
+          "source_locations": "RLS pp. 8–9"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Pseudomonas aeruginosa*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Listed UTI pathogen",
+          "source_locations": "RLS pp. 8–9"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Staphylococcus aureus*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Listed UTI pathogen",
+          "source_locations": "RLS pp. 8–9"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Mycobacterium tuberculosis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Sterile pyuria is the exam code for tuberculosis, which is named as tuberculosis only",
+          "source_locations": "transcript p. 1; Lecture Slides p. 5"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida*",
+          "taxonomic_resolution": "genus",
+          "role": "Core organism",
+          "lecture_context": "Candidal UTI missed by antibacterials and routine cultures",
+          "source_locations": "RLS p. 9; transcript pp. 2–3"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "BK virus",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Cause of hemorrhagic cystitis in immunocompromised patients",
+          "source_locations": "transcript p. 11; Lecture Slides p. 42"
+        }
+      ]
+    },
+    "R24": {
+      "detailed_note": "Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Rectal microbes",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Enter the shorter female urethra and cause UTI",
+          "source_locations": "RLS p. 6; transcript p. 2"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Chlamydia",
+          "taxonomic_resolution": "genus",
+          "role": "Incidental mention",
+          "lecture_context": "Listed in the objectives and not taught",
+          "source_locations": "RLS p. 2"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "Trichomonas",
+          "taxonomic_resolution": "genus",
+          "role": "Incidental mention",
+          "lecture_context": "Listed in the objectives and not taught",
+          "source_locations": "RLS p. 2"
+        }
+      ]
+    },
+    "R26": {
+      "detailed_note": "Repro/Lecture/R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Staphylococcus aureus*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Common cause of lactational mastitis and breast abscess, favored by retained sugar-rich milk",
+          "source_locations": "RLS p. 22; Lecture Slides p. 21; transcript p. 8"
+        }
+      ]
+    },
+    "R28": {
+      "detailed_note": "Repro/Lecture/R28 Clinical GYN Oncology Part II - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Double-stranded DNA virus causing nearly all cervical cancer and HPV-driven vulvar disease, with E6 and E7 oncoproteins",
+          "source_locations": "RLS pp. 5–8, 12, 19; Lecture Slides pp. 3–4, 8, 13; transcript pp. 1–2, 5"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 16",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "Most oncogenic type, about 55–60% of cervical cancers, squamous cell histology",
+          "source_locations": "RLS pp. 6–7, 12; Lecture Slides pp. 3, 8; transcript pp. 1–2"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 18",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Core organism",
+          "lecture_context": "About 10–15% of cervical cancers, tied to adenocarcinoma that is harder to detect on cytology",
+          "source_locations": "RLS pp. 6–7, 12; Lecture Slides pp. 3, 8; transcript pp. 1–3"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 6, 11, 42, 43, and 44",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Comparator",
+          "lecture_context": "Low-risk types, with 6 and 11 causing genital warts and rarely progressing to cancer",
+          "source_locations": "RLS pp. 6–7; Lecture Slides p. 3; transcript p. 2"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV 31, 33, 35, 39, 45, 51, 52, 56, 58, 59, and 68",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Comparator",
+          "lecture_context": "Other high-risk types listed, with 31, 33, 45, 52, and 58 also covered by Gardasil-9",
+          "source_locations": "RLS pp. 6–7; Lecture Slides pp. 3–4; transcript p. 2"
+        }
+      ]
+    },
+    "R29": {
+      "detailed_note": "Repro/Lecture/R29 GU and GI Diseases - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Parasite",
+          "organism_as_taught": "*Trichomonas vaginalis*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Flagellated protozoan causing the strawberry cervix and frothy green discharge in Case 2, seen as ghost-like organisms on the Pap smear and treated with metronidazole",
+          "source_locations": "Case packet pp. 3–5; Follow-up guide pp. 4–6; Cases deck pp. 16–29"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Gardnerella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Bacterial cause of vulvovaginitis in the differential, with thin gray fishy discharge",
+          "source_locations": "Follow-up guide p. 5; Cases deck pp. 22–23"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Yeast cause of vulvovaginitis in the differential, with thick white discharge",
+          "source_locations": "Follow-up guide p. 5; Cases deck pp. 22–23"
+        },
+        {
+          "group": "Fungus",
+          "organism_as_taught": "*Candida albicans*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Listed as unlikely to indicate sexual abuse in a child",
+          "source_locations": "Follow-up guide p. 6; Cases deck p. 26"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Koilocytic halos of HPV in condyloma are larger than the halos of trichomonas, HPV vaccination after an STI, and HPV as a bladder cancer risk factor",
+          "source_locations": "Follow-up guide pp. 5–6 and 12"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "Post-exposure prophylaxis considered after an STI by risk",
+          "source_locations": "Follow-up guide p. 6"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Hepatitis B",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Vaccine/diagnostic reference",
+          "lecture_context": "Post-exposure prophylaxis or vaccination considered after an STI",
+          "source_locations": "Follow-up guide p. 6"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Herpes 1 (genital)",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Comparator",
+          "lecture_context": "Possible sexual abuse in a child unless autoinoculation",
+          "source_locations": "Follow-up guide p. 6; Cases deck p. 26"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Herpes 2",
+          "taxonomic_resolution": "strain/serotype/variant",
+          "role": "Comparator",
+          "lecture_context": "Probable sexual abuse in a child",
+          "source_locations": "Follow-up guide p. 6; Cases deck p. 26"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Chlamydia trachomatis*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Probable sexual abuse in a child when not perinatally acquired, with culture the only reliable diagnostic method",
+          "source_locations": "Follow-up guide p. 6; Cases deck p. 26"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Mycobacterium bovis*",
+          "taxonomic_resolution": "species",
+          "role": "Core organism",
+          "lecture_context": "Live attenuated strain forms BCG, the intravesical therapy for non-muscle-invasive bladder cancer",
+          "source_locations": "Follow-up guide p. 12; Cases deck p. 64"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "*Schistosoma haematobium*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Eggs lodge in the bladder wall, and schistosomiasis probably explains more squamous carcinoma outside the US",
+          "source_locations": "Follow-up guide p. 12; Cases deck p. 61"
+        }
+      ]
+    },
+    "R30": {
+      "detailed_note": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "TB (tuberculosis)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Classic infection causing night sweats and flushing in the differential",
+          "source_locations": "RLS p. 26; Lecture Slides p. 9; transcript p. 4"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HIV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Incidental mention",
+          "lecture_context": "Infection listed among systemic diseases with flushing through inflammatory mediators",
+          "source_locations": "RLS p. 26; Lecture Slides p. 9"
+        }
+      ]
+    },
+    "R31": {
+      "detailed_note": "Repro/Lecture/R31 Pathology of the GU System Radiology - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Gonococcus (GC)",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Core organism",
+          "lecture_context": "Most common cause of male urethral stricture, with antibiotic-resistant supergonorrhea needing multi-level antibiotic therapy and raising concern about a return of strictures",
+          "source_locations": "RLS p. 44; Lecture Slides p. 44; transcript p. 13"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "HPV",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Plays a role in causing most cervical cancers, prevented by Pap smear screening and the HPV vaccine, which does not cover every strain",
+          "source_locations": "RLS p. 39; Lecture Slides p. 39; transcript p. 12"
+        }
+      ]
+    },
+    "R33": {
+      "detailed_note": "Repro/Lecture/R33 Nutrition And Pregnancy - Detailed Notes.md",
+      "rows": [
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Listeria*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Named first among the foodborne infections to avoid and tied to unpasteurized dairy and inadequately cleaned deli equipment",
+          "source_locations": "RLS p. 23; Lecture Slides pp. 25, 28; transcript p. 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Salmonella*",
+          "taxonomic_resolution": "genus",
+          "role": "Comparator",
+          "lecture_context": "Named among the foodborne infections to avoid with raw eggs and undercooked poultry",
+          "source_locations": "RLS p. 23; transcript p. 6"
+        },
+        {
+          "group": "Parasite",
+          "organism_as_taught": "Toxoplasmosis",
+          "taxonomic_resolution": "unresolved wording",
+          "role": "Comparator",
+          "lecture_context": "Named as a foodborne infection to avoid and the causative parasite is not named",
+          "source_locations": "RLS p. 23; transcript p. 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*Clostridium botulinum*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Named in the Lecture Slides annotation as the organism that can survive improper home canning and make toxin, with botulism on the slide list",
+          "source_locations": "RLS p. 23; Lecture Slides p. 28; transcript p. 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "*E. coli*",
+          "taxonomic_resolution": "species",
+          "role": "Comparator",
+          "lecture_context": "Named among the foodborne infections to avoid",
+          "source_locations": "RLS p. 23; transcript p. 6"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Hep A",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Named among the foodborne infections to avoid",
+          "source_locations": "RLS p. 23; transcript p. 6"
+        },
+        {
+          "group": "Bacterium",
+          "organism_as_taught": "Campylobacteriosis",
+          "taxonomic_resolution": "unresolved wording",
+          "role": "Comparator",
+          "lecture_context": "Named as a foodborne infection to avoid and the causative organism is not named",
+          "source_locations": "RLS p. 23; transcript p. 6"
+        },
+        {
+          "group": "Virus",
+          "organism_as_taught": "Norovirus",
+          "taxonomic_resolution": "broader group/common label",
+          "role": "Comparator",
+          "lecture_context": "Named among the foodborne infections to avoid",
+          "source_locations": "RLS p. 23; transcript p. 6"
+        }
+      ]
+    }
+  }
+}

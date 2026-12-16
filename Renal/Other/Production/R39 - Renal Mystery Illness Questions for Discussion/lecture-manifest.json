@@ -1,0 +1,104 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R39",
+  "title": "Renal Mystery Illness Questions for Discussion",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R39 Renal Mystery Illness Questions for Discussion RLS.pdf",
+      "size": 968279,
+      "mtime_ns": 1792519210811672912,
+      "sha256": "5ad3976eddc156f8a6f3e19a4b39db1066c17c89218c749803427f2f6a367e3b",
+      "page_count": 38
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R39 Renal Mystery Illness Questions for Discussion Lecture Slides.pdf",
+      "size": 4235180,
+      "mtime_ns": 1792548678743155720,
+      "sha256": "775fe1dad3bbac779ecff8acb926960805e203bd6fdac6ed023b762c69aaf482",
+      "page_count": 23
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R39 Mystery Illness Review Session Tran.pdf",
+      "size": 99566,
+      "mtime_ns": 1792548537601690440,
+      "sha256": "dc20ff717fe6c8759113c618fa2320739540831ee65497af779b683abf63dc21",
+      "page_count": 15
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R39 - Renal Mystery Illness Questions for Discussion/R39 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md",
+      "Renal/Study Material/Concepts/Renal Clearance and Solute Handling.md",
+      "Renal/Study Material/Concepts/Mineralocorticoid Escape.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Amiloride.md",
+      "Renal/Study Material/Drugs/Spironolactone.md",
+      "Renal/Study Material/Drugs/Finerenone.md",
+      "Renal/Study Material/Drugs/Ibuprofen.md"
+    ],
+    "integration": [
+      "Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R39 - Renal Mystery Illness Questions for Discussion/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-20T22:25:18-04:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R39 - Renal Mystery Illness Questions for Discussion",
+    "index": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R39 - Renal Mystery Illness Questions for Discussion/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "5ad3976eddc156f8a6f3e19a4b39db1066c17c89218c749803427f2f6a367e3b",
+      "LectureSlides": "775fe1dad3bbac779ecff8acb926960805e203bd6fdac6ed023b762c69aaf482"
+    },
+    "image_count": 25,
+    "reviewed_count": 25,
+    "verified": true
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R39 - Renal Mystery Illness Questions for Discussion",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R39 - Renal Mystery Illness Questions for Discussion/_pictures-by-lecture.json",
+    "candidates_inspected": 15,
+    "selected": 4,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No existing master-library image was verified to show all three RLS mechanisms of mineralocorticoid escape together; the lecture note and separately exported RLS slides preserve them."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "Automatic extraction is disabled. An existing R39 Manual folder contains crop-index metadata and is not verified as user-made captures for the manual Picture Quiz handoff.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null,
+    "unverified_existing_folder": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R39"
+  }
+}

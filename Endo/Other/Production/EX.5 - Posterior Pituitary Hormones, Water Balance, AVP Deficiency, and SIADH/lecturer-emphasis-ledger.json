@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "lecture_id": "EX.5",
+  "generated_at": "2026-11-21T20:32:41-05:00",
+  "items": [
+    {
+      "emphasis_id": "EX.5-EMPH-01",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The last 30 minutes of the linked water balance and hypernatremia video, which covers clinical case management, are not quizzed and may be skipped",
+      "source_wording": "Only the first 30 minutes is needed. Last 30 minutes is clinical case management. You won't be quizzed on that and may skip.",
+      "exact_scope": "Covers only the last 30 minutes of the linked video. The first 30 minutes is needed, and the brick text itself is not excluded.",
+      "qualifiers": [
+        "The video was not supplied for this build"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.5 Posterior Pituitary hormones, Water Balance, AVP deficiency, SIADH.pdf",
+      "source_location": "EX.5 Brick, video note",
+      "local_visible_destination": "Endo/Lecture/EX RXBricks/EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

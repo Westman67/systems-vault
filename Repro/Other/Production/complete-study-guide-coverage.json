@@ -1,0 +1,4063 @@
+{
+  "input_path": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+  "input_sha256": "5383cd140a843aeedb1a153042078d3e58fc689ddf8a3bfc7059c658203134a5",
+  "output_path": "Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide.md",
+  "output_sha256": "93d3267c1432fbc3f585193de9c502ef2d20ec1d20d32cd8ddc5e23f10062efe",
+  "items": [
+    {
+      "id": "R0-01",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-02",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-03",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-04",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-05",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-06",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-07",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-08",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-09",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-10",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-11",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-12",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-13",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-14",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-15",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R0-16",
+      "source_marker": "R0",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-01",
+      "source_marker": "R1",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-02",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-03",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-04",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-05",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-06",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-07",
+      "source_marker": "R1",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-08",
+      "source_marker": "R1",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-09",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-10",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-11",
+      "source_marker": "R1",
+      "destination_heading": "17. Retrieval checklist and scope limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-12",
+      "source_marker": "R1",
+      "destination_heading": "7. Contraception and cycle pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-13",
+      "source_marker": "R1",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R1-14",
+      "source_marker": "R1",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R1-15",
+      "source_marker": "R1",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R1-16",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R1-17",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R1-18",
+      "source_marker": "R1",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R1-19",
+      "source_marker": "R1",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R1-20",
+      "source_marker": "R1",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R1-21",
+      "source_marker": "R1",
+      "destination_heading": "7. Contraception and cycle pharmacology",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R1-22",
+      "source_marker": "R1",
+      "destination_heading": "7. Contraception and cycle pharmacology",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-01",
+      "source_marker": "R2",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-02",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-03",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-04",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-05",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-06",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-07",
+      "source_marker": "R2",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-08",
+      "source_marker": "R2",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-09",
+      "source_marker": "R2",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-10",
+      "source_marker": "R2",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-11",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-12",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-13",
+      "source_marker": "R2",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R2-14",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-15",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-16",
+      "source_marker": "R2",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-17",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-18",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-19",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-20",
+      "source_marker": "R2",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-21",
+      "source_marker": "R2",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-22",
+      "source_marker": "R2",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-23",
+      "source_marker": "R2",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-24",
+      "source_marker": "R2",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-25",
+      "source_marker": "R2",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-26",
+      "source_marker": "R2",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R2-27",
+      "source_marker": "R2",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R3-01",
+      "source_marker": "R3",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-02",
+      "source_marker": "R3",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-03",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-04",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-05",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-06",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-07",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-08",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-09",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-10",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-11",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-12",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-13",
+      "source_marker": "R3",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-14",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-15",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-16",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-17",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-18",
+      "source_marker": "R3",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R3-19",
+      "source_marker": "R3",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R4-01",
+      "source_marker": "R4",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-02",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-03",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-04",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-05",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-06",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-07",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-08",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-09",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-10",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-11",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-12",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-13",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-14",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-15",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-16",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R4-17",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R4-18",
+      "source_marker": "R4",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R4-19",
+      "source_marker": "R4",
+      "destination_heading": "4. The female cycle",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R4-20",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R4-21",
+      "source_marker": "R4",
+      "destination_heading": "7. Contraception and cycle pharmacology",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R4-22",
+      "source_marker": "R4",
+      "destination_heading": "8. Menopause",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-01",
+      "source_marker": "R5",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-02",
+      "source_marker": "R5",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-03",
+      "source_marker": "R5",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-04",
+      "source_marker": "R5",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-05",
+      "source_marker": "R5",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-06",
+      "source_marker": "R5",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-07",
+      "source_marker": "R5",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-08",
+      "source_marker": "R5",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-09",
+      "source_marker": "R5",
+      "destination_heading": "11. Placental hormones and maternal adaptation",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-10",
+      "source_marker": "R5",
+      "destination_heading": "11. Placental hormones and maternal adaptation",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-11",
+      "source_marker": "R5",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-12",
+      "source_marker": "R5",
+      "destination_heading": "11. Placental hormones and maternal adaptation",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-13",
+      "source_marker": "R5",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-14",
+      "source_marker": "R5",
+      "destination_heading": "13. Lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-15",
+      "source_marker": "R5",
+      "destination_heading": "13. Lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-16",
+      "source_marker": "R5",
+      "destination_heading": "17. Retrieval checklist and scope limits",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-17",
+      "source_marker": "R5",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R5-18",
+      "source_marker": "R5",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-19",
+      "source_marker": "R5",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-20",
+      "source_marker": "R5",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-21",
+      "source_marker": "R5",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-22",
+      "source_marker": "R5",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-23",
+      "source_marker": "R5",
+      "destination_heading": "11. Placental hormones and maternal adaptation",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-24",
+      "source_marker": "R5",
+      "destination_heading": "11. Placental hormones and maternal adaptation",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-25",
+      "source_marker": "R5",
+      "destination_heading": "11. Placental hormones and maternal adaptation",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-26",
+      "source_marker": "R5",
+      "destination_heading": "13. Lactation",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R5-27",
+      "source_marker": "R5",
+      "destination_heading": "13. Lactation",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R6-01",
+      "source_marker": "R6",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-02",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-03",
+      "source_marker": "R6",
+      "destination_heading": "13. Lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-04",
+      "source_marker": "R6",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-05",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-06",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-07",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-08",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-09",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-10",
+      "source_marker": "R6",
+      "destination_heading": "13. Lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-11",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-12",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-13",
+      "source_marker": "R6",
+      "destination_heading": "13. Lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-14",
+      "source_marker": "R6",
+      "destination_heading": "12. Parturition",
+      "status": "mapped"
+    },
+    {
+      "id": "R6-15",
+      "source_marker": "R6",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-01",
+      "source_marker": "R7",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-02",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-03",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-04",
+      "source_marker": "R7",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-05",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-06",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-07",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-08",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-09",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-10",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-11",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-12",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-13",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-14",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-15",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-16",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-17",
+      "source_marker": "R7",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R7-18",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R7-19",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R7-20",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R7-21",
+      "source_marker": "R7",
+      "destination_heading": "14. Fetal circulation and the transition at birth",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R7-22",
+      "source_marker": "R7",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R7-23",
+      "source_marker": "R7",
+      "destination_heading": "10. Implantation, hCG, and the placenta",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R7-24",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R7-25",
+      "source_marker": "R7",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin",
+      "status": "mapped",
+      "kind": "visual"
+    },
+    {
+      "id": "R8-01",
+      "source_marker": "R8",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-02",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-03",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-04",
+      "source_marker": "R8",
+      "destination_heading": "8. Menopause",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-05",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-06",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-07",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-08",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-09",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-10",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-11",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-12",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-13",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-14",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-15",
+      "source_marker": "R8",
+      "destination_heading": "9. Sex determination and urogenital development",
+      "status": "mapped"
+    },
+    {
+      "id": "R8-16",
+      "source_marker": "R8",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-01",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-02",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-03",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-04",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-05",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-06",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-07",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-08",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-09",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-10",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-11",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-12",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-13",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-14",
+      "source_marker": "RX",
+      "destination_heading": "16. Breast and pelvic examination",
+      "status": "mapped"
+    },
+    {
+      "id": "RX-15",
+      "source_marker": "RX",
+      "destination_heading": "1. Module frame and assessments",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-c1",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-c2",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-t1",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-t2",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-t3",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-t4",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-t5",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-t6",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-b1",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-b2",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R9-p1",
+      "source_marker": "R9",
+      "destination_heading": "17. Histology of the reproductive tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-c1",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-c2",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-c1",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-c2",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-t1",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-t2",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-t3",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-t4",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-t5",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-t1",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-t2",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-t3",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-t4",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-t5",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-i1",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-i1",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-b1",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-b2",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-b3",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-b1",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-b2",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R13-p1",
+      "source_marker": "R13",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.2-p1",
+      "source_marker": "R14.2",
+      "destination_heading": "18. Puberty and its disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-c1",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-c2",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-t1",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-t2",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-t3",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-t4",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-t5",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-t6",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-i1",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-b1",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-b2",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-b3",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R19-p1",
+      "source_marker": "R19",
+      "destination_heading": "19. Amenorrhea and the anovulation workup",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-c1",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-c2",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-t1",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-t2",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-t3",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-t4",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-t5",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-t6",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-i1",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-b1",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R30-p1",
+      "source_marker": "R30",
+      "destination_heading": "20. Menopause in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-c1",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-c2",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-c1",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-c2",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-t1",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-t2",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-t3",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-t4",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-t5",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-t6",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-i1",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-b1",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-b2",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-b3",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-t1",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-t2",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-t3",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-t4",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-t5",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-t6",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-t7",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-t8",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-i1",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-b1",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R20-p1",
+      "source_marker": "R20",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R25-p1",
+      "source_marker": "R25",
+      "destination_heading": "21. Sex hormone pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-c1",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-t1",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-t2",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-t3",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-t4",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-t5",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-t6",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-t1",
+      "source_marker": "R32",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-b2",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-b3",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-p1",
+      "source_marker": "R11",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-c1",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-c2",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-t1",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-t2",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-t3",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-t4",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-t5",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-t6",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-t7",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-t2",
+      "source_marker": "R29",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-b1",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-b2",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-b3",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R10-p1",
+      "source_marker": "R10",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-c1",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-c2",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-c1",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-c2",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-c1",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-c2",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-c1",
+      "source_marker": "R29",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-c2",
+      "source_marker": "R29",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-c2",
+      "source_marker": "R31",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-c2",
+      "source_marker": "R32",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t1",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t2",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-t1",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-t2",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-t3",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-t4",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-t5",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-i1",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-i1",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t3",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t4",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-t6",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-t7",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-t8",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-t4",
+      "source_marker": "R31",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-i1",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t5",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t6",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t7",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t8",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-t9",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-t1",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-t2",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-t3",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-t4",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-t5",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-t2",
+      "source_marker": "R31",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-t1",
+      "source_marker": "R29",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-t3",
+      "source_marker": "R29",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-t5",
+      "source_marker": "R32",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-t6",
+      "source_marker": "R32",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-t7",
+      "source_marker": "R32",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-i1",
+      "source_marker": "R29",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-i1",
+      "source_marker": "R31",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-i1",
+      "source_marker": "R32",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-b1",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-b2",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-b3",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-b1",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-b1",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-b1",
+      "source_marker": "R31",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-b1",
+      "source_marker": "R32",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R12-p1",
+      "source_marker": "R12",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R27-p1",
+      "source_marker": "R27",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-p1",
+      "source_marker": "R28",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-p1",
+      "source_marker": "R29",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-p1",
+      "source_marker": "R31",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-p1",
+      "source_marker": "R32",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-c1",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-c2",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-c2",
+      "source_marker": "R11",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-t1",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-t2",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-t3",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-t4",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-t5",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-t6",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-t7",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-t7",
+      "source_marker": "R11",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-t8",
+      "source_marker": "R11",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-t6",
+      "source_marker": "R28",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R28-t7",
+      "source_marker": "R28",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-i1",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-b1",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-b2",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R11-b1",
+      "source_marker": "R11",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R17-p1",
+      "source_marker": "R17",
+      "destination_heading": "25. Trophoblastic disease and placental pathology",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-c1",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-c2",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t1",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t2",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t3",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t4",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t5",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t6",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t7",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t8",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t9",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-t10",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-i1",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-b1",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-b2",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R21-p1",
+      "source_marker": "R21",
+      "destination_heading": "26. Hypertension in pregnancy",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-c1",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-c2",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-t1",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-t2",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-t3",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-t4",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-t5",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-i1",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-b1",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-b2",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R14.1-p1",
+      "source_marker": "R14.1",
+      "destination_heading": "27. Labor assessment in the clinic",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-c1",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-c2",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-t1",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-t2",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-t3",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-t4",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-t5",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-t6",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-i1",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-b1",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R33-p1",
+      "source_marker": "R33",
+      "destination_heading": "28. Nutrition in pregnancy and lactation",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-c1",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-c2",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-c1",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-c2",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-c1",
+      "source_marker": "R31",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t1",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t2",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t3",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t4",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t5",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t6",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t7",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t8",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t9",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t10",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-t11",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-t1",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-t2",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-t3",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-t4",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-t5",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-t6",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-t7",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-t8",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-t1",
+      "source_marker": "R31",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-i1",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-i1",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-b1",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-b2",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-b1",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R18-p1",
+      "source_marker": "R18",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R26-p1",
+      "source_marker": "R26",
+      "destination_heading": "29. Breast disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-c1",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-c2",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-c1",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-c2",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-c1",
+      "source_marker": "R32",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-t1",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-t2",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-t3",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-t4",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-t5",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-t6",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t1",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t2",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t3",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t4",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t5",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t6",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t7",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t8",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-t9",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-t3",
+      "source_marker": "R31",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-t5",
+      "source_marker": "R31",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R31-t6",
+      "source_marker": "R31",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-t2",
+      "source_marker": "R32",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-t3",
+      "source_marker": "R32",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R32-t4",
+      "source_marker": "R32",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-t4",
+      "source_marker": "R29",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-i1",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-i1",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-b1",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-b2",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-b1",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-b2",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R16-p1",
+      "source_marker": "R16",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R22-p1",
+      "source_marker": "R22",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-c1",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-c2",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-c1",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-c2",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-t1",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-t2",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-t3",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-t4",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-t5",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-t6",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-t7",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t1",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t2",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t3",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t4",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t5",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t6",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t7",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t8",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t9",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-t10",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-t5",
+      "source_marker": "R29",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-i1",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-i1",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-b1",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-b2",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-b3",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-b1",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-b2",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R15-p1",
+      "source_marker": "R15",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R23-p1",
+      "source_marker": "R23",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-c1",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-c2",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t1",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t2",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t3",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t4",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t5",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t6",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t7",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t8",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-t9",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-i1",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-b1",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R24-p1",
+      "source_marker": "R24",
+      "destination_heading": "32. Urologic pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "R29-p1",
+      "source_marker": "R29",
+      "destination_heading": "provenance-only",
+      "status": "provenance-only",
+      "provenance_path": "Repro/Lecture/R29 GU and GI Diseases - Detailed Notes.md"
+    },
+    {
+      "id": "R21-p1",
+      "source_marker": "R21",
+      "destination_heading": "provenance-only",
+      "status": "provenance-only",
+      "provenance_path": "Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes.md"
+    },
+    {
+      "id": "R29-p1",
+      "source_marker": "R29",
+      "destination_heading": "provenance-only",
+      "status": "provenance-only",
+      "provenance_path": "Repro/Lecture/R29 GU and GI Diseases - Detailed Notes.md"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "R1-14",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Early menstrual cycles and HPG axis immaturity - Pearl.png",
+      "status": "reused",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis"
+    },
+    {
+      "id": "R1-15",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Basophil hormones (B-FLAT) - Pearl.png",
+      "status": "reused",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis"
+    },
+    {
+      "id": "R1-16",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Primary oocytes as ovarian reserve - Pearl.png",
+      "status": "reused",
+      "destination_heading": "4. The female cycle"
+    },
+    {
+      "id": "R1-17",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Timing of oocyte vs sperm production - Pearl.png",
+      "status": "reused",
+      "destination_heading": "4. The female cycle"
+    },
+    {
+      "id": "R1-18",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Oocyte meiotic arrest mnemonic - Pearl.png",
+      "status": "reused",
+      "destination_heading": "4. The female cycle"
+    },
+    {
+      "id": "R1-19",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Testosterone and estrogen precursor synthesis - Pearl.png",
+      "status": "reused",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles"
+    },
+    {
+      "id": "R1-20",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Hydrophilic vs lipophilic hormone storage - Pearl.png",
+      "status": "reused",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis"
+    },
+    {
+      "id": "R1-21",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Estrogen and thrombosis risk - Pearl.png",
+      "status": "reused",
+      "destination_heading": "7. Contraception and cycle pharmacology"
+    },
+    {
+      "id": "R1-22",
+      "source_marker": "R1",
+      "asset": "Repro/Other/Media/3rd Party/R1/Copper IUD heavy menstrual bleeding (caution) - Pearl.png",
+      "status": "reused",
+      "destination_heading": "7. Contraception and cycle pharmacology"
+    },
+    {
+      "id": "R2-14",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Gametes produced per primordial germ cell - Pearl.png",
+      "status": "reused",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens"
+    },
+    {
+      "id": "R2-15",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Spermatogonium and spermatozoon mnemonic - Pearl.png",
+      "status": "reused",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens"
+    },
+    {
+      "id": "R2-16",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Timing of oocyte vs sperm production - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R1/Timing of oocyte vs sperm production - Pearl.png",
+      "destination_heading": "4. The female cycle"
+    },
+    {
+      "id": "R2-17",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Ejaculatory pathway mnemonic (SEVEN UP) - Pearl.png",
+      "status": "reused",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens"
+    },
+    {
+      "id": "R2-18",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/PDE-5 inhibitors and erection - Pearl.png",
+      "status": "reused",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens"
+    },
+    {
+      "id": "R2-19",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Male sexual response innervation mnemonic (Point, Squeeze, Shoot) - Pearl.png",
+      "status": "reused",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens"
+    },
+    {
+      "id": "R2-20",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/S2-S4 penile innervation mnemonic - Pearl.png",
+      "status": "reused",
+      "destination_heading": "5. Male gonad, spermatogenesis, and androgens"
+    },
+    {
+      "id": "R2-21",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.png",
+      "status": "reused",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles"
+    },
+    {
+      "id": "R2-22",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Leydig cells mnemonic (Leydigs Love Testosterone) - Pearl.png",
+      "status": "reused",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles"
+    },
+    {
+      "id": "R2-23",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Sertoli cell S-rule mnemonic - Pearl.png",
+      "status": "reused",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles"
+    },
+    {
+      "id": "R2-24",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Sertoli cells and blood-testis barrier mnemonic - Pearl.png",
+      "status": "reused",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles"
+    },
+    {
+      "id": "R2-25",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Androstenedione and testosterone sources - Pearl.png",
+      "status": "reused",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles"
+    },
+    {
+      "id": "R2-26",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Testosterone and estrogen precursor synthesis - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R1/Testosterone and estrogen precursor synthesis - Pearl.png",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles"
+    },
+    {
+      "id": "R2-27",
+      "source_marker": "R2",
+      "asset": "Repro/Other/Media/3rd Party/R2/Basophil hormones (B-FLAT) - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R1/Basophil hormones (B-FLAT) - Pearl.png",
+      "destination_heading": "2. The hypothalamic–pituitary–gonadal axis"
+    },
+    {
+      "id": "R3-19",
+      "source_marker": "R3",
+      "asset": "Repro/Other/Media/3rd Party/R3/Hymen atresia - Pearl.png",
+      "status": "reused",
+      "destination_heading": "6. Menstrual disorders and disrupted feedback"
+    },
+    {
+      "id": "R4-17",
+      "source_marker": "R4",
+      "asset": "Repro/Other/Media/3rd Party/R4/Smoking and menopause onset - Pearl.png",
+      "status": "reused",
+      "destination_heading": "8. Menopause"
+    },
+    {
+      "id": "R4-18",
+      "source_marker": "R4",
+      "asset": "Repro/Other/Media/3rd Party/R4/Primary oocytes as ovarian reserve - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R1/Primary oocytes as ovarian reserve - Pearl.png",
+      "destination_heading": "4. The female cycle"
+    },
+    {
+      "id": "R4-19",
+      "source_marker": "R4",
+      "asset": "Repro/Other/Media/3rd Party/R4/Timing of oocyte vs sperm production - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R1/Timing of oocyte vs sperm production - Pearl.png",
+      "destination_heading": "4. The female cycle"
+    },
+    {
+      "id": "R4-20",
+      "source_marker": "R4",
+      "asset": "Repro/Other/Media/3rd Party/R4/Menopausal symptoms mnemonic (HAVOCS) - Pearl.png",
+      "status": "reused",
+      "destination_heading": "8. Menopause"
+    },
+    {
+      "id": "R4-21",
+      "source_marker": "R4",
+      "asset": "Repro/Other/Media/3rd Party/R4/Estrogen and thrombosis risk - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R1/Estrogen and thrombosis risk - Pearl.png",
+      "destination_heading": "7. Contraception and cycle pharmacology"
+    },
+    {
+      "id": "R4-22",
+      "source_marker": "R4",
+      "asset": "Repro/Other/Media/3rd Party/R4/Estrogen and colon cancer risk - Pearl.png",
+      "status": "reused",
+      "destination_heading": "8. Menopause"
+    },
+    {
+      "id": "R5-18",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Default sex in sexual development - Pearl.png",
+      "status": "reused",
+      "destination_heading": "9. Sex determination and urogenital development"
+    },
+    {
+      "id": "R5-19",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Leydig and Sertoli cell roles - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R2/Leydig and Sertoli cell roles - Pearl.png",
+      "destination_heading": "3. Gonadal steroid synthesis and cell roles"
+    },
+    {
+      "id": "R5-20",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Cytotrophoblast vs syncytiotrophoblast mnemonic - Pearl.png",
+      "status": "reused",
+      "destination_heading": "10. Implantation, hCG, and the placenta"
+    },
+    {
+      "id": "R5-21",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.png",
+      "status": "reused",
+      "destination_heading": "10. Implantation, hCG, and the placenta"
+    },
+    {
+      "id": "R5-22",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.png",
+      "status": "reused",
+      "destination_heading": "10. Implantation, hCG, and the placenta"
+    },
+    {
+      "id": "R5-23",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Insulin therapy for diabetes in pregnancy - Pearl.png",
+      "status": "reused",
+      "destination_heading": "11. Placental hormones and maternal adaptation"
+    },
+    {
+      "id": "R5-24",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Unconjugated estriol in prenatal screening - Pearl.png",
+      "status": "reused",
+      "destination_heading": "11. Placental hormones and maternal adaptation"
+    },
+    {
+      "id": "R5-25",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Hypercoagulability in pregnancy - Pearl.png",
+      "status": "reused",
+      "destination_heading": "11. Placental hormones and maternal adaptation"
+    },
+    {
+      "id": "R5-26",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Acidophil hormones (PiG on Acid) - Pearl.png",
+      "status": "reused",
+      "destination_heading": "13. Lactation"
+    },
+    {
+      "id": "R5-27",
+      "source_marker": "R5",
+      "asset": "Repro/Other/Media/3rd Party/R5/Breast milk passive immunity - Pearl.png",
+      "status": "reused",
+      "destination_heading": "13. Lactation"
+    },
+    {
+      "id": "R7-18",
+      "source_marker": "R7",
+      "asset": "Repro/Other/Media/3rd Party/R7/APGAR mnemonic - Pearl.png",
+      "status": "reused",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin"
+    },
+    {
+      "id": "R7-19",
+      "source_marker": "R7",
+      "asset": "Repro/Other/Media/3rd Party/R7/Ductus arteriosus mnemonic - Pearl.png",
+      "status": "reused",
+      "destination_heading": "14. Fetal circulation and the transition at birth"
+    },
+    {
+      "id": "R7-20",
+      "source_marker": "R7",
+      "asset": "Repro/Other/Media/3rd Party/R7/Ductus arteriosus patency and prostaglandins (FEEtal) - Pearl.png",
+      "status": "reused",
+      "destination_heading": "14. Fetal circulation and the transition at birth"
+    },
+    {
+      "id": "R7-21",
+      "source_marker": "R7",
+      "asset": "Repro/Other/Media/3rd Party/R7/Right vs left heart pressure in fetal circulation - Pearl.png",
+      "status": "reused",
+      "destination_heading": "14. Fetal circulation and the transition at birth"
+    },
+    {
+      "id": "R7-22",
+      "source_marker": "R7",
+      "asset": "Repro/Other/Media/3rd Party/R7/Umbilical vein and artery blood flow direction - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R5/Umbilical vein and artery blood flow direction - Pearl.png",
+      "destination_heading": "10. Implantation, hCG, and the placenta"
+    },
+    {
+      "id": "R7-23",
+      "source_marker": "R7",
+      "asset": "Repro/Other/Media/3rd Party/R7/Umbilical artery vs vein oxygenation - Pearl.png",
+      "status": "deduplicated",
+      "identical_to": "Repro/Other/Media/3rd Party/R5/Umbilical artery vs vein oxygenation - Pearl.png",
+      "destination_heading": "10. Implantation, hCG, and the placenta"
+    },
+    {
+      "id": "R7-24",
+      "source_marker": "R7",
+      "asset": "Repro/Other/Media/3rd Party/R7/Antenatal glucocorticoids for fetal lung maturity - Pearl.png",
+      "status": "reused",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin"
+    },
+    {
+      "id": "R7-25",
+      "source_marker": "R7",
+      "asset": "Repro/Other/Media/3rd Party/R7/Newborn protection against cooling - Pearl.png",
+      "status": "reused",
+      "destination_heading": "15. The newborn lung, heart, temperature, and bilirubin"
+    },
+    {
+      "id": "R9-v1",
+      "source_marker": "R9",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R9/Proliferative vs Secretory vs Premenstrual Endometrium - Histology.png",
+      "status": "reused",
+      "destination_heading": "17. Histology of the reproductive tract"
+    },
+    {
+      "id": "R9-v2",
+      "source_marker": "R9",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R9/Graafian Follicle Labeled - Histology.png",
+      "status": "reused",
+      "destination_heading": "17. Histology of the reproductive tract"
+    },
+    {
+      "id": "R9-v3",
+      "source_marker": "R9",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R9/Cervical Squamocolumnar Junction Metaplasia - Histology.png",
+      "status": "reused",
+      "destination_heading": "17. Histology of the reproductive tract"
+    },
+    {
+      "id": "R9-v4",
+      "source_marker": "R9",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R9/Normal Prostate p63 Immunostain - Histology.png",
+      "status": "reused",
+      "destination_heading": "17. Histology of the reproductive tract"
+    },
+    {
+      "id": "R13-v1",
+      "source_marker": "R13",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R13/Sequence of Pubertal Events by Sex - Diagram.png",
+      "status": "reused",
+      "destination_heading": "18. Puberty and its disorders"
+    },
+    {
+      "id": "R14.2-v1",
+      "source_marker": "R14.2",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R14.2/SMR Female Breast and Pubic Hair Stages - Diagram.png",
+      "status": "reused",
+      "destination_heading": "18. Puberty and its disorders"
+    },
+    {
+      "id": "R19-v1",
+      "source_marker": "R19",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R19/Primary Amenorrhea Algorithm - Algorithm.png",
+      "status": "reused",
+      "destination_heading": "19. Amenorrhea and the anovulation workup"
+    },
+    {
+      "id": "R30-v1",
+      "source_marker": "R30",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R30/FSH and Estradiol Around Final Menstrual Period - Diagram.png",
+      "status": "reused",
+      "destination_heading": "20. Menopause in the clinic"
+    },
+    {
+      "id": "R20-v1",
+      "source_marker": "R20",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R20/DVT Rate with Oral Contraceptives and Factor V Leiden - Diagram.png",
+      "status": "reused",
+      "destination_heading": "21. Sex hormone pharmacology"
+    },
+    {
+      "id": "R25-v1",
+      "source_marker": "R25",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R25/Aromatase Inhibitors Mechanism - Diagram.png",
+      "status": "reused",
+      "destination_heading": "21. Sex hormone pharmacology"
+    },
+    {
+      "id": "R11-v1",
+      "source_marker": "R11",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R11/Mullerian Duct Anomalies Uterus full slide - Diagram.png",
+      "status": "reused",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract"
+    },
+    {
+      "id": "R32-v1",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/CAIS Blind Ending Vaginal Pouch MRI - Radiograph.png",
+      "status": "reused",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract"
+    },
+    {
+      "id": "R32-v2",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/CAIS Undescended Testes MRI - Radiograph.png",
+      "status": "reused",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract"
+    },
+    {
+      "id": "R32-v3",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/Bicornuate Uterus MRI - Radiograph.png",
+      "status": "reused",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract"
+    },
+    {
+      "id": "R32-v4",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/Bicornuate Uterus HSG - Radiograph.png",
+      "status": "reused",
+      "destination_heading": "22. Anatomy, anomalies, and imaging of the genitourinary tract"
+    },
+    {
+      "id": "R10-v1",
+      "source_marker": "R10",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R10/Candida Shish Kebab Pap Smear - Histology.png",
+      "status": "reused",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions"
+    },
+    {
+      "id": "R10-v2",
+      "source_marker": "R10",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R10/Clue Cells Wet Prep - Histology.png",
+      "status": "reused",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions"
+    },
+    {
+      "id": "R10-v3",
+      "source_marker": "R10",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R10/Trichomonas Pap Smear with Arrows - Histology.png",
+      "status": "reused",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions"
+    },
+    {
+      "id": "R10-v4",
+      "source_marker": "R10",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R10/HSV Multinucleated Cell Molding - Histology.png",
+      "status": "reused",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions"
+    },
+    {
+      "id": "R10-v5",
+      "source_marker": "R10",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R10/Classic vs Differentiated VIN full slide - Diagram.png",
+      "status": "reused",
+      "destination_heading": "23. Genital infections and vulvovaginal lesions"
+    },
+    {
+      "id": "R12-v1",
+      "source_marker": "R12",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R12/Spectrum of CIN with caption - Histology.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R28-v1",
+      "source_marker": "R28",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R28/Vulvar Cancer Pathways HPV Associated vs Independent - Diagram.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R27-v1",
+      "source_marker": "R27",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R27/Endometrial Hyperplasia Panels - Histology.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R32-v5",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/Endometrial Polyp Single Feeding Vessel Ultrasound - Echo.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R31-v1",
+      "source_marker": "R31",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R31/Epithelial Ovarian Tumors US and CT - Radiograph.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R32-v6",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/Meigs Syndrome Ultrasound - Echo.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R32-v7",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/Meigs Syndrome Coronal CT - CT.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R31-v2",
+      "source_marker": "R31",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma Gross - Gross.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R31-v3",
+      "source_marker": "R31",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R31/Mature Teratoma CT - CT.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R12-v2",
+      "source_marker": "R12",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R12/Granulosa Cell Tumor Call-Exner Bodies - Histology.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R29-v1",
+      "source_marker": "R29",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R29/Case 5 Bladder Biopsy 2 - Histology.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R31-v4",
+      "source_marker": "R31",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R31/Germ Cell Tumor Classification Flowchart - Algorithm.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R32-v8",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/Bell Clapper Deformity and Torsion Illustration - Diagram.png",
+      "status": "reused",
+      "destination_heading": "24. Cervical, uterine, and ovarian disease"
+    },
+    {
+      "id": "R17-v1",
+      "source_marker": "R17",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R17/Origin of Complete and Partial Moles Diagram with Legend - Diagram.png",
+      "status": "reused",
+      "destination_heading": "25. Trophoblastic disease and placental pathology"
+    },
+    {
+      "id": "R17-v2",
+      "source_marker": "R17",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R17/Complete Mole Vesicles Gross - Gross.png",
+      "status": "reused",
+      "destination_heading": "25. Trophoblastic disease and placental pathology"
+    },
+    {
+      "id": "R17-v3",
+      "source_marker": "R17",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R17/Partial Mole Gross - Gross.png",
+      "status": "reused",
+      "destination_heading": "25. Trophoblastic disease and placental pathology"
+    },
+    {
+      "id": "R17-v4",
+      "source_marker": "R17",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R17/Ectopic Pregnancy Fallopian Tube Gross - Gross.png",
+      "status": "reused",
+      "destination_heading": "25. Trophoblastic disease and placental pathology"
+    },
+    {
+      "id": "R21-v1",
+      "source_marker": "R21",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R21/Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.png",
+      "status": "reused",
+      "destination_heading": "26. Hypertension in pregnancy"
+    },
+    {
+      "id": "R14.1-v1",
+      "source_marker": "R14.1",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R14.1/Labor Curve Phases and Stages - Diagram.png",
+      "status": "reused",
+      "destination_heading": "27. Labor assessment in the clinic"
+    },
+    {
+      "id": "R33-v1",
+      "source_marker": "R33",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R33/Neural Tube Defects Before and After Folic Acid Fortification - Diagram.png",
+      "status": "reused",
+      "destination_heading": "28. Nutrition in pregnancy and lactation"
+    },
+    {
+      "id": "R33-v2",
+      "source_marker": "R33",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R33/Safe Internal Temperatures for Food Safety - Diagram.png",
+      "status": "reused",
+      "destination_heading": "28. Nutrition in pregnancy and lactation"
+    },
+    {
+      "id": "R33-v3",
+      "source_marker": "R33",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R33/Micronutrient RDI Comparison Non-Pregnant Pregnant Lactation - Diagram.png",
+      "status": "reused",
+      "destination_heading": "28. Nutrition in pregnancy and lactation"
+    },
+    {
+      "id": "R18-v1",
+      "source_marker": "R18",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R18/Major Pathways of Breast Cancer Development - Diagram.png",
+      "status": "reused",
+      "destination_heading": "29. Breast disease"
+    },
+    {
+      "id": "R26-v1",
+      "source_marker": "R26",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R26/BI-RADS Assessment Categories - Diagram.png",
+      "status": "reused",
+      "destination_heading": "29. Breast disease"
+    },
+    {
+      "id": "R18-v2",
+      "source_marker": "R18",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R18/Invasive Carcinoma Mammogram Spiculated Mass - Radiograph.png",
+      "status": "reused",
+      "destination_heading": "29. Breast disease"
+    },
+    {
+      "id": "R18-v3",
+      "source_marker": "R18",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R18/Inflammatory Carcinoma Clinical Photo - Clinical Photo.png",
+      "status": "reused",
+      "destination_heading": "29. Breast disease"
+    },
+    {
+      "id": "R31-v5",
+      "source_marker": "R31",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R31/Breast Density Categories A-D - Radiograph.png",
+      "status": "reused",
+      "destination_heading": "29. Breast disease"
+    },
+    {
+      "id": "R16-v1",
+      "source_marker": "R16",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R16/Testicular GCT Histogenesis - Diagram.png",
+      "status": "reused",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease"
+    },
+    {
+      "id": "R22-v1",
+      "source_marker": "R22",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R22/Gleason Grade Score Group - Diagram.png",
+      "status": "reused",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease"
+    },
+    {
+      "id": "R16-v2",
+      "source_marker": "R16",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R16/Seminoma Gross Cut Surface with caption - Gross.png",
+      "status": "reused",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease"
+    },
+    {
+      "id": "R32-v9",
+      "source_marker": "R32",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R32/Testicular Torsion Intraoperative Photo - Clinical Photo.png",
+      "status": "reused",
+      "destination_heading": "30. Male genital, prostate, and scrotal disease"
+    },
+    {
+      "id": "R15-v1",
+      "source_marker": "R15",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R15/Classification of Urothelial Lesions - Diagram.png",
+      "status": "reused",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence"
+    },
+    {
+      "id": "R23-v1",
+      "source_marker": "R23",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R23/Nerve Pathways and OAB Treatment Mode of Action - Diagram.png",
+      "status": "reused",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence"
+    },
+    {
+      "id": "R15-v2",
+      "source_marker": "R15",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R15/Low Grade Papillary Urothelial Carcinoma Histology with caption - Histology.png",
+      "status": "reused",
+      "destination_heading": "31. Bladder, penis, urinary infection, and incontinence"
+    },
+    {
+      "id": "R24-v1",
+      "source_marker": "R24",
+      "asset": "Repro/Other/Media/Lecture Slides Photos/R24/Uncomplicated Lower UTI Antimicrobials - Diagram.png",
+      "status": "reused",
+      "destination_heading": "32. Urologic pharmacology"
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "new_guide_visuals": [
+    "Mermaid x8 schematics from the first pass plus Mermaid x3 (amenorrhea workup, ovarian tumor markers, hypertension in pregnancy classification) created for sections 19, 24, and 26 from running-guide facts",
+    "Lecture-slide photos reused from Repro/Other/Media/Lecture Slides Photos"
+  ],
+  "scope_note": "Running guide covers R0 through R33 and RX. Sections 1 to 16 map R0 through R8 and RX, and sections 17 to 32 map R9 through R33 by topic. Source-discrepancy and production-only statements stay in the detailed lecture notes and are recorded as provenance-only.",
+  "validated": true,
+  "validated_at": "2026-11-16T22:28:08.793098-05:00",
+  "result": "pass",
+  "print_pdf": "Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide - Print.pdf",
+  "print_pdf_sha256": "4ea6abde02191ad2bf02a5f3036881a60b919e473fe4b82c250ec980c2779d9c",
+  "print_pdf_note": "Built from the guide HTML with headless Chrome, images downscaled to 1100 px, 136 pages, section page breaks. Inspected on sampled pages."
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "lecture_id": "RX",
+  "generated_at": "2026-11-01T18:38:33-05:00",
+  "items": [
+    {
+      "emphasis_id": "RX-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use the strip technique for breast palpation, which the instructor calls the recommended technique and the best because it covers all the breast tissue.",
+      "source_wording": "So as you can see, okay, so the recommended technique that we do, and you can see this in your handouts, is the strip technique... This technique is the best because it makes sure that you're not just focusing on the center of the breast, but you're also getting all of this breast tissue.",
+      "exact_scope": "Breast palpation on the task trainers.",
+      "qualifiers": [
+        "Machine transcript of the video narration"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/GYNBreast Task Trainers.transcript.txt",
+      "source_location": "Task trainers video transcript 10:46–10:58 and 11:45–11:56",
+      "local_visible_destination": "Repro/Lecture/RX Gyn Task Trainers Guide - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "RX-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "All providers should have a chaperone in the room during a pelvic exam, for the protection of the provider and the patient.",
+      "source_wording": "All providers should have a chaperone in the room with them while conducting a pelvic examination. This is for your protection, as well as the patient.",
+      "exact_scope": "Every pelvic examination.",
+      "qualifiers": [
+        "Machine transcript of the video narration"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/RX Guide Pelvic Exam.transcript.txt",
+      "source_location": "Pelvic exam video transcript 01:25–01:31",
+      "local_visible_destination": "Repro/Lecture/RX Gyn Task Trainers Guide - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "RX-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Use neutral language such as normal or healthy and not good, and say foot pedal and not stirrup.",
+      "source_wording": "You want to be sure you use neutral language in communicating with your patient, terms such as normal or healthy, as opposed to the word good. Also, I recommend using the term foot pedal instead of stirrup.",
+      "exact_scope": "Communication with the patient during the pelvic exam.",
+      "qualifiers": [
+        "Machine transcript of the video narration"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/RX Guide Pelvic Exam.transcript.txt",
+      "source_location": "Pelvic exam video transcript 00:59–01:14",
+      "local_visible_destination": "Repro/Lecture/RX Gyn Task Trainers Guide - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

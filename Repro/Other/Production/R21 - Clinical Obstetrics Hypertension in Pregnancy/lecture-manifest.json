@@ -1,0 +1,129 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS and answered and unanswered practice questions reconciled into the canonical note and routed study layers. No transcript, annotated Lecture Slides, or objectives file was supplied, so no lecturer emphasis cues were recorded. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R21",
+  "title": "Clinical Obstetrics Hypertension in Pregnancy",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy RLS.pdf",
+      "size": 6268576,
+      "mtime_ns": 1794426080719259831,
+      "sha256": "cca929a097110222940685e5c1958e1c59249c4873fb4524cc05c150a4a1bda6",
+      "page_count": 82
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy PQs with answers.pdf",
+      "size": 237910,
+      "mtime_ns": 1794235821386202457,
+      "sha256": "19a3bc9a7e9c4a0ae04f965b85189e8cf821c34095f0d7d79dcd49fc6db54536",
+      "page_count": 11
+    },
+    {
+      "kind": "practice_questions_unanswered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R21 Clinical Obstetrics Hypertension in Pregnancy PQs without answers.pdf",
+      "size": 176017,
+      "mtime_ns": 1794235820683256776,
+      "sha256": "cbe34d3e08ec361bf9f576285c1fc8854cfcdec4a6d32d39717383fdc41609a7",
+      "page_count": 6
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Clinical.md",
+      "Repro/Study Material/Topics/Pharmacology.md",
+      "Repro/Study Material/Topics/Pathology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity.md",
+      "Repro/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Magnesium Sulfate.md",
+      "Repro/Study Material/Drugs/Labetalol.md",
+      "Repro/Study Material/Drugs/Hydralazine.md",
+      "Repro/Study Material/Drugs/Nifedipine.md",
+      "Repro/Study Material/Drugs/Methyldopa.md"
+    ],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Hypertensive Disorders of Pregnancy.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R21 - Clinical Obstetrics Hypertension in Pregnancy/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T15:45:11.017560-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R21",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R21/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "cca929a097110222940685e5c1958e1c59249c4873fb4524cc05c150a4a1bda6"
+    },
+    "image_count": 153,
+    "reviewed_count": 153,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Abnormal Placentation Current Theory - Diagram.png",
+      "Automated BP Measurement Clinical Photo - Clinical Photo.png",
+      "BP Measurement Steps Table - Diagram.png",
+      "Blood Pressure in Normal Pregnancy Graph - Diagram.png",
+      "Blood Volume Changes in Pregnancy Graph - Diagram.png",
+      "CA-PAMR Chance to Alter Outcome Table - Diagram.png",
+      "CDC Cause of Death 2006 to 2011 Table - Diagram.png",
+      "Calcium Channel Blockers Mechanism - Diagram.png",
+      "Cause of Death in Preeclampsia CA-PAMR - Diagram.png",
+      "Common Oral Antihypertensive Agents in Pregnancy Table - Diagram.png",
+      "Cuff Size and Placement Arm Circumference Chart - Diagram.png",
+      "Diagnostic Criteria for Preeclampsia Table - Diagram.png",
+      "Eclampsia Algorithm CMQCC - Algorithm.png",
+      "Healthy Pregnancy vs Preeclampsia Placenta - Diagram.png",
+      "Heart Rate Stroke Volume Cardiac Output in Pregnancy Graph - Diagram.png",
+      "Magnesium Sulfate Anticonvulsant Mechanism of Action - Diagram.png",
+      "Maternal Mortality Rate NYS 2001 to 2010 Graph - Diagram.png",
+      "Normal Pregnancy vs Preeclampsia Placental Remodeling - Diagram.png",
+      "Oral Nifedipine Algorithm - Algorithm.png",
+      "Pitocin Mechanism of Action Myometrial Cell - Diagram.png",
+      "Preeclampsia Pathophysiology Organ Effects - Diagram.png",
+      "Preeclampsia Risk Factors Risk Ratio Table - Diagram.png",
+      "Preeclampsia Systemic Vasospasm Organs - Diagram.png",
+      "Pregnant Patient BP Measurement Clinical Photo - Clinical Photo.png",
+      "Severe Hypertension Treatment Algorithm - Algorithm.png",
+      "Total Peripheral Resistance Across Gestation Graph - Diagram.png",
+      "US Maternal Deaths Since 1990 by Country Graph - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R21",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R21",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R21"
+  }
+}

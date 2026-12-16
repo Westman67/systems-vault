@@ -1,0 +1,144 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R4",
+  "title": "Menopause",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R4 Menopause RLS.pdf",
+      "size": 3763923,
+      "mtime_ns": 1793202664386888589,
+      "sha256": "6d0528007907aa3d51980e475fa7cf8592aaa07a1efe23ce5d8ff890a7c48e00",
+      "page_count": 21
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R4 Menopause Lecture Slides.pdf",
+      "size": 22733729,
+      "mtime_ns": 1794426083088320751,
+      "sha256": "137549deb72bfbc7583c49cfad164aa365d8694fca473f84f7daa8f4545b83d9",
+      "page_count": 28
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R4 Menopause Tran.pdf",
+      "size": 111880,
+      "mtime_ns": 1793224427359004904,
+      "sha256": "5ff799efadccedea2890c368f1031a46e67a40e4a8cff5454f787dccc88f64fc",
+      "page_count": 9
+    },
+    {
+      "kind": "lecture_video",
+      "path": "/Users/chriselwell/Desktop/Repro/Videos/R4 Menopause Movie.mp4",
+      "size": 35144804,
+      "mtime_ns": 1793203401765707253,
+      "sha256": "493dfdb77b6c3015b4dd98bad500ef1a815015eca81bf78af22ee61d270c293f",
+      "duration_seconds": 1619.506667
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R4 Menopause - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Pharmacology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md",
+      "Repro/Study Material/Drugs/Veozah.md",
+      "Repro/Study Material/Drugs/Elinzanetant.md",
+      "Repro/Study Material/Drugs/Bisphosphonates.md",
+      "Repro/Study Material/Drugs/Denosumab.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R4 - Menopause/lecturer-emphasis-ledger.json",
+    "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Neonatal and Menopausal Conditions.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-29T10:38:17-04:00",
+    "rls_reconciliation_complete": true
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R4"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R4",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R4/_extraction_index.csv",
+    "source_sha256": {
+      "R4 Menopause RLS.pdf": "6d0528007907aa3d51980e475fa7cf8592aaa07a1efe23ce5d8ff890a7c48e00"
+    },
+    "image_count": 27,
+    "reviewed_count": 27,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Estrone Excretion Across Lifespan - Diagram.png",
+      "HAVOCS Symptoms of Menopause - Diagram.png",
+      "Hot Flash Thermoregulation Medial Preoptic Area - Diagram.png",
+      "Menopause Hormone Levels LH and FSH - Diagram.png",
+      "Menopause Transition - Diagram.png",
+      "Menopause and Osteoporosis - Diagram.png",
+      "Phases of Menopause - Diagram.png",
+      "Physiological Changes in Female Reproductive Tract - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R4",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R4",
+    "secondary_crops_used": []
+  },
+  "third_party_photos": {
+    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R4",
+    "media_copy_root": "Repro/Other/Media/3rd Party/R4",
+    "embedded": [
+      "Estrogen and thrombosis risk - Pearl.png",
+      "Hormone replacement therapy table - Diagram.png",
+      "Menopausal changes due to decreased estrogen - Diagram.jpg",
+      "Menopausal symptoms mnemonic (HAVOCS) - Pearl.png",
+      "Menopause - Table.png",
+      "Menopause clinical features - Diagram.jpg",
+      "Primary oocytes as ovarian reserve - Pearl.png",
+      "Treatment of menopause - Algorithm.png",
+      "Underlying physiology of menopause symptoms - Table.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Hormone replacement therapy table - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "schema_version": 1,
+  "lecture_id": "E36",
+  "source_hash": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+  "question_keys": [
+    {
+      "number": 4,
+      "key_status": "explicit_key",
+      "marked_answer": "D",
+      "split_pages": [
+        1
+      ],
+      "original_locations": [
+        {
+          "page": 1,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "key_status": "explicit_key",
+      "marked_answer": "B",
+      "split_pages": [
+        2
+      ],
+      "original_locations": [
+        {
+          "page": 1,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "key_status": "explicit_key",
+      "marked_answer": "D",
+      "split_pages": [
+        3
+      ],
+      "original_locations": [
+        {
+          "page": 2,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "key_status": "explicit_key",
+      "marked_answer": "B",
+      "split_pages": [
+        4,
+        5
+      ],
+      "original_locations": [
+        {
+          "page": 2,
+          "panel": 2
+        },
+        {
+          "page": 3,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "key_status": "explicit_key",
+      "marked_answer": "B",
+      "split_pages": [
+        6,
+        7
+      ],
+      "original_locations": [
+        {
+          "page": 3,
+          "panel": 2
+        },
+        {
+          "page": 4,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "key_status": "explicit_key",
+      "marked_answer": "D",
+      "split_pages": [
+        8
+      ],
+      "original_locations": [
+        {
+          "page": 4,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "key_status": "explicit_key",
+      "marked_answer": "C",
+      "split_pages": [
+        9
+      ],
+      "original_locations": [
+        {
+          "page": 5,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "key_status": "explicit_key",
+      "marked_answer": "D",
+      "split_pages": [
+        10,
+        11
+      ],
+      "original_locations": [
+        {
+          "page": 5,
+          "panel": 2
+        },
+        {
+          "page": 6,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "key_status": "explicit_key",
+      "marked_answer": "A",
+      "split_pages": [
+        12
+      ],
+      "original_locations": [
+        {
+          "page": 6,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "key_status": "explicit_key",
+      "marked_answer": "B",
+      "split_pages": [
+        13,
+        14
+      ],
+      "original_locations": [
+        {
+          "page": 7,
+          "panel": 1
+        },
+        {
+          "page": 7,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "key_status": "explicit_key",
+      "marked_answer": "B",
+      "split_pages": [
+        15,
+        16
+      ],
+      "original_locations": [
+        {
+          "page": 8,
+          "panel": 1
+        },
+        {
+          "page": 8,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "key_status": "explicit_key",
+      "marked_answer": "A",
+      "split_pages": [
+        17
+      ],
+      "original_locations": [
+        {
+          "page": 9,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "key_status": "explicit_key",
+      "marked_answer": "C",
+      "split_pages": [
+        18,
+        19
+      ],
+      "original_locations": [
+        {
+          "page": 9,
+          "panel": 2
+        },
+        {
+          "page": 10,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "key_status": "explicit_key",
+      "marked_answer": "C",
+      "split_pages": [
+        20
+      ],
+      "original_locations": [
+        {
+          "page": 10,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "key_status": "explicit_key",
+      "marked_answer": "B",
+      "split_pages": [
+        21
+      ],
+      "original_locations": [
+        {
+          "page": 11,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "key_status": "explicit_key",
+      "marked_answer": "C",
+      "split_pages": [
+        22
+      ],
+      "original_locations": [
+        {
+          "page": 11,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "key_status": "explicit_key",
+      "marked_answer": "A",
+      "split_pages": [
+        23
+      ],
+      "original_locations": [
+        {
+          "page": 12,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "key_status": "explicit_key",
+      "marked_answer": "D",
+      "split_pages": [
+        24
+      ],
+      "original_locations": [
+        {
+          "page": 13,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "key_status": "explicit_key",
+      "marked_answer": "C",
+      "split_pages": [
+        25
+      ],
+      "original_locations": [
+        {
+          "page": 13,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "key_status": "explicit_key",
+      "marked_answer": "A",
+      "split_pages": [
+        26
+      ],
+      "original_locations": [
+        {
+          "page": 14,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "key_status": "explicit_key",
+      "marked_answer": "B",
+      "split_pages": [
+        27
+      ],
+      "original_locations": [
+        {
+          "page": 14,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "key_status": "explicit_key",
+      "marked_answer": "C",
+      "split_pages": [
+        28,
+        29
+      ],
+      "original_locations": [
+        {
+          "page": 15,
+          "panel": 1
+        },
+        {
+          "page": 15,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "key_status": "explicit_key",
+      "marked_answer": "C",
+      "split_pages": [
+        30
+      ],
+      "original_locations": [
+        {
+          "page": 16,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "key_status": "explicit_key",
+      "marked_answer": "D",
+      "split_pages": [
+        31
+      ],
+      "original_locations": [
+        {
+          "page": 16,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "key_status": "explicit_key",
+      "marked_answer": "C",
+      "split_pages": [
+        32
+      ],
+      "original_locations": [
+        {
+          "page": 17,
+          "panel": 1
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "key_status": "explicit_key",
+      "marked_answer": "A",
+      "split_pages": [
+        33
+      ],
+      "original_locations": [
+        {
+          "page": 17,
+          "panel": 2
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "key_status": "explicit_key",
+      "marked_answer": "D",
+      "split_pages": [
+        34
+      ],
+      "original_locations": [
+        {
+          "page": 18,
+          "panel": 1
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "source_page": 1,
+      "source_panel": 1,
+      "asset": "slide-01-1.png",
+      "sha256": "3e77e08948ce4733f03c5897d155c1efacc15b29ea0044ce3fd09de2681d0b11"
+    },
+    {
+      "slide": 2,
+      "source_page": 1,
+      "source_panel": 2,
+      "asset": "slide-01-2.png",
+      "sha256": "b6000c1ece3228e7d09ce6d497228e5a6c964ba64a03c122fdf778c2cbf025a5"
+    },
+    {
+      "slide": 3,
+      "source_page": 2,
+      "source_panel": 1,
+      "asset": "slide-02-1.png",
+      "sha256": "11661a4130d5ac9a1493d0803939bce620d4c6d12aa65e833a027b0e3bf368fb"
+    },
+    {
+      "slide": 4,
+      "source_page": 2,
+      "source_panel": 2,
+      "asset": "slide-02-2.png",
+      "sha256": "a7a2e34f44c635c9b06cebbc1a98ab236c40c9634dc2c6ad2c8b84f5ba17e87f"
+    },
+    {
+      "slide": 5,
+      "source_page": 3,
+      "source_panel": 1,
+      "asset": "slide-03-1.png",
+      "sha256": "c17901eb9ec646d5bbb9221e7783929ec01bcb85c75b3995dfaa0356dc1f4f04"
+    },
+    {
+      "slide": 6,
+      "source_page": 3,
+      "source_panel": 2,
+      "asset": "slide-03-2.png",
+      "sha256": "86d38bfafcfcc7f706f7c4d102c278bceee7fc1b5ee790e75ef1bd10dc32f94b"
+    },
+    {
+      "slide": 7,
+      "source_page": 4,
+      "source_panel": 1,
+      "asset": "slide-04-1.png",
+      "sha256": "196e17c7ed7accb8f6f0b2c1a75fe23feefa3c946bd74c900528bd35063f2722"
+    },
+    {
+      "slide": 8,
+      "source_page": 4,
+      "source_panel": 2,
+      "asset": "slide-04-2.png",
+      "sha256": "4f7608186b616e4056a68c93a40fe3985b0662c13340d888c425d4962c85612d"
+    },
+    {
+      "slide": 9,
+      "source_page": 5,
+      "source_panel": 1,
+      "asset": "slide-05-1.png",
+      "sha256": "acaea995bb8fbea3d565b80f4e9d3ce68460e5414acb4fa326e631ccddbdb02b"
+    },
+    {
+      "slide": 10,
+      "source_page": 5,
+      "source_panel": 2,
+      "asset": "slide-05-2.png",
+      "sha256": "89a39fc960c1fa10d4b78d49e32103e831a4c7552030d933215b2f164204d00f"
+    },
+    {
+      "slide": 11,
+      "source_page": 6,
+      "source_panel": 1,
+      "asset": "slide-06-1.png",
+      "sha256": "ac7a3c88982f642f39b5f1c081440f86efdbe99fb397de48f06da69cf0cdbde0"
+    },
+    {
+      "slide": 12,
+      "source_page": 6,
+      "source_panel": 2,
+      "asset": "slide-06-2.png",
+      "sha256": "c38323e52325ebb10952643961599ae328d5b787bb0ee76d2f1d83fa1ae5ed3e"
+    },
+    {
+      "slide": 13,
+      "source_page": 7,
+      "source_panel": 1,
+      "asset": "slide-07-1.png",
+      "sha256": "74db07bbff6da53ce0e98ede275d611ca01020d7391492d0a63f7e2762b3859e"
+    },
+    {
+      "slide": 14,
+      "source_page": 7,
+      "source_panel": 2,
+      "asset": "slide-07-2.png",
+      "sha256": "3b26c47303b945189da2d3cf3e8b542e993b3ac34112f5e20ef584d3bde29731"
+    },
+    {
+      "slide": 15,
+      "source_page": 8,
+      "source_panel": 1,
+      "asset": "slide-08-1.png",
+      "sha256": "754d499e9242e3f3692d3eaf673d02a38e256a596db2c14c59d4a9596336582a"
+    },
+    {
+      "slide": 16,
+      "source_page": 8,
+      "source_panel": 2,
+      "asset": "slide-08-2.png",
+      "sha256": "c687bad0abe3897e6f6387b049b120d1b6d46ff236ee3a14a7a3f6129ccea72a"
+    },
+    {
+      "slide": 17,
+      "source_page": 9,
+      "source_panel": 1,
+      "asset": "slide-09-1.png",
+      "sha256": "7fd3856b6cb6c2223a99046e65e17c32d5d7c5c04116953778778fab9e412902"
+    },
+    {
+      "slide": 18,
+      "source_page": 9,
+      "source_panel": 2,
+      "asset": "slide-09-2.png",
+      "sha256": "08ff96451e146125e4be915eaabadf60b02bc6d719e6a4fd3ff67d13eb549850"
+    },
+    {
+      "slide": 19,
+      "source_page": 10,
+      "source_panel": 1,
+      "asset": "slide-10-1.png",
+      "sha256": "68245fa7065008be963141c8056fc6382eb2049cd9cd2a5e3b89da18062115d8"
+    },
+    {
+      "slide": 20,
+      "source_page": 10,
+      "source_panel": 2,
+      "asset": "slide-10-2.png",
+      "sha256": "aa4f5dd738358c2537acddc3760ad89f3dd9a50c6866eb609c685d413cc89492"
+    },
+    {
+      "slide": 21,
+      "source_page": 11,
+      "source_panel": 1,
+      "asset": "slide-11-1.png",
+      "sha256": "f7ac8d490cc10b7fdc93954d68aef2035f061999f60382af44bc694bccec8f9e"
+    },
+    {
+      "slide": 22,
+      "source_page": 11,
+      "source_panel": 2,
+      "asset": "slide-11-2.png",
+      "sha256": "0a5906b825065a1c13067b56cd8095f40973443ded9c4ed77bb833f51c5a58ee"
+    },
+    {
+      "slide": 23,
+      "source_page": 12,
+      "source_panel": 1,
+      "asset": "slide-12-1.png",
+      "sha256": "f353ef09e00ac94ec36f48ed5b89149717c6b57ce5aa2a509bc58b55baa49780"
+    },
+    {
+      "slide": 24,
+      "source_page": 13,
+      "source_panel": 1,
+      "asset": "slide-13-1.png",
+      "sha256": "51469a45f3727d6f400146034790fdb5decfa8157ffd9d2e56ca30672977617d"
+    },
+    {
+      "slide": 25,
+      "source_page": 13,
+      "source_panel": 2,
+      "asset": "slide-13-2.png",
+      "sha256": "39eeb36c4a5c04cef48c6645c15bc5ce353d04d68853d85d16be379b715fd370"
+    },
+    {
+      "slide": 26,
+      "source_page": 14,
+      "source_panel": 1,
+      "asset": "slide-14-1.png",
+      "sha256": "4ed87975e75c8298374335098b5aaacfdad18b3b6a366aa3a30a8cbfda64a78b"
+    },
+    {
+      "slide": 27,
+      "source_page": 14,
+      "source_panel": 2,
+      "asset": "slide-14-2.png",
+      "sha256": "c8d7ebd41139ef738ecc83ab3c926fe3e9a715b0334db9b63895ce78f00ef4e9"
+    },
+    {
+      "slide": 28,
+      "source_page": 15,
+      "source_panel": 1,
+      "asset": "slide-15-1.png",
+      "sha256": "64cf670ade48f8cd9e3af23cdb22d08b3e4247bcc1d48bf32b91bd8d21aada16"
+    },
+    {
+      "slide": 29,
+      "source_page": 15,
+      "source_panel": 2,
+      "asset": "slide-15-2.png",
+      "sha256": "5feeaa515e02900f0fda4e7b9f35639efa179aabb7c5bf2653445ad2ded28318"
+    },
+    {
+      "slide": 30,
+      "source_page": 16,
+      "source_panel": 1,
+      "asset": "slide-16-1.png",
+      "sha256": "27ab012d70fe94c384fa02bdac45456f0242718a6259c41ba04c82da8d9a6639"
+    },
+    {
+      "slide": 31,
+      "source_page": 16,
+      "source_panel": 2,
+      "asset": "slide-16-2.png",
+      "sha256": "e0ddcb24512fdd901f30a1d2df681f2e63d402aa7dabb31f9e07344d6f6c3e47"
+    },
+    {
+      "slide": 32,
+      "source_page": 17,
+      "source_panel": 1,
+      "asset": "slide-17-1.png",
+      "sha256": "6ff32c49b515b3fefe1a9fab51042aabd6cbdc7b5f760e037f67e591f9357988"
+    },
+    {
+      "slide": 33,
+      "source_page": 17,
+      "source_panel": 2,
+      "asset": "slide-17-2.png",
+      "sha256": "f6bf05ecd4cf25dbae58379ea64866983c5a2a6b587fbea04a3f9c759f8875bd"
+    },
+    {
+      "slide": 34,
+      "source_page": 18,
+      "source_panel": 1,
+      "asset": "slide-18-1.png",
+      "sha256": "fa9bef2ba6111998b0d69d09e8d8429f05c019543dcf6f47a4d1641b1369b96e"
+    },
+    {
+      "slide": 35,
+      "source_page": 18,
+      "source_panel": 2,
+      "asset": "slide-18-2.png",
+      "sha256": "1727847e1c903a792b7c1ec9e58098b1feee9515070e6fde9e14b55f5f5c44ff"
+    },
+    {
+      "slide": 36,
+      "source_page": 19,
+      "source_panel": 1,
+      "asset": "slide-19-1.png",
+      "sha256": "6339a53c160d32c87557b1c8ee9cdcf52d7f8171a0291254f7b733686f79a100"
+    }
+  ],
+  "nonquestion_review_pages": [
+    35,
+    36
+  ],
+  "source_gaps": [
+    "Q1–Q3 absent from supplied file",
+    "Q12 separate follow-on explanation slide absent; on-slide explanation present"
+  ],
+  "annotation": {
+    "handout_page": 1,
+    "text": "Obesity is NOT a risk factor for osteoporosis"
+  },
+  "inventory": {
+    "emphasized": 8,
+    "standard": 69,
+    "excluded_supplementary": 0
+  }
+}

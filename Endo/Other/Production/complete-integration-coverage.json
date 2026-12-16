@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "layer": "Integration",
+  "input_notes": [
+    {
+      "path": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "sha256": "ed2d43c7a602345e5c14774d3fee18fa9c07cc1d530c4dae5126a9d410ee7235"
+    },
+    {
+      "path": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "sha256": "b8e9e310858d27255755f4cac8280a9648c541754d779c65789709cfa3151c8a"
+    },
+    {
+      "path": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "sha256": "427e16fc28e6efc6b4eedbb18089eb66711a590ef9614a464835a40cabd654b2"
+    }
+  ],
+  "output_path": "Endo/Study Material/Integration/Completed/Endo Integration - Completed.md",
+  "output_sha256": "4797bd0452e591fb9df6faa98b13b9a895493ad17fbe1ad587953ad19ef3b736",
+  "source_visuals": [],
+  "items": [
+    {
+      "id": "Integration-energy-homeostasis-fuel-switching-and-an-01",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-energy-homeostasis-fuel-switching-and-an-02",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-energy-homeostasis-fuel-switching-and-an-03",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "Part A: Fuel-switching states (E20 & EX.12)",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-energy-homeostasis-fuel-switching-and-an-04",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "Part B: Appetite signaling & where anti-obesity drugs intervene (E21, E22 & EX.12)",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-energy-homeostasis-fuel-switching-and-an-05",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-energy-homeostasis-fuel-switching-and-an-06",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-energy-homeostasis-fuel-switching-and-an-07",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-energy-homeostasis-fuel-switching-and-an-08",
+      "source_note": "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "3. Energy balance, fuel switching, and anti-obesity therapy",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-01",
+      "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. Calcium, PTH, and phosphate workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-02",
+      "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "1. Calcium, PTH, and phosphate workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-03",
+      "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "1. Calcium, PTH, and phosphate workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-04",
+      "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "1. Calcium, PTH, and phosphate workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-05",
+      "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "1. Calcium, PTH, and phosphate workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-06",
+      "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "1. Calcium, PTH, and phosphate workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-07",
+      "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "1. Calcium, PTH, and phosphate workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-hypercalcemia-and-calcium-phosphate-work-08",
+      "source_note": "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "1. Calcium, PTH, and phosphate workup",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-thyroid-function-tests-uptake-and-treatm-01",
+      "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-thyroid-function-tests-uptake-and-treatm-02",
+      "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "source_excerpt": "Mental model",
+      "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-thyroid-function-tests-uptake-and-treatm-03",
+      "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "source_excerpt": "Master synthesis",
+      "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-thyroid-function-tests-uptake-and-treatm-04",
+      "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "source_excerpt": "Why the pattern occurs",
+      "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-thyroid-function-tests-uptake-and-treatm-05",
+      "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "source_excerpt": "What changes when...",
+      "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-thyroid-function-tests-uptake-and-treatm-06",
+      "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "source_excerpt": "Common confusions and exceptions",
+      "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-thyroid-function-tests-uptake-and-treatm-07",
+      "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "source_excerpt": "Retrieval prompts",
+      "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    },
+    {
+      "id": "Integration-thyroid-function-tests-uptake-and-treatm-08",
+      "source_note": "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "source_excerpt": "Sources",
+      "destination_heading": "2. Thyroid tests, uptake, and treatment selection",
+      "status": "mapped"
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": true,
+  "validation_timestamp_utc": "2026-12-13T15:37:42Z"
+}

@@ -1,0 +1,262 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_status": "notes-complete",
+  "completion_basis": "User requested Vault Complete for the RX guide set and authorized a guide-only build and local video transcription. No RLS or lecture slide PDF exists for this session. The two written guides and the Stanford page capture were read, and the three videos were transcribed locally with faster-whisper small.en and reviewed in full against the guides. The transcripts are machine transcripts and not professor transcripts, and clear recognition errors were corrected while uncertain wording was kept and flagged. Per user instruction the NYMC student guide is the superior source where sources differ.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "RX",
+  "title": "Gyn Task Trainers Guide",
+  "sources": [
+    {
+      "kind": "student_guide",
+      "path": "/Users/chriselwell/Desktop/Repro/Extra/RX Guide 2 Gyn Task Trainers .pdf",
+      "size": 415878,
+      "mtime_ns": 1793314057630640123,
+      "sha256": "7af74068b807493ee44e1be850aa623500bddf234746d80172ca7cad972970ed",
+      "page_count": 6
+    },
+    {
+      "kind": "reading",
+      "path": "/Users/chriselwell/Desktop/Repro/Extra/RX Guide Gyn Task Trainers.pdf",
+      "size": 169130,
+      "mtime_ns": 1793314000267296487,
+      "sha256": "0d33abe87ab99cfdbab5d84b52a84f98068c2f5bcd198dcfb8d70a7724ba1dd1",
+      "page_count": 6
+    },
+    {
+      "kind": "web_capture",
+      "path": "/Users/chriselwell/Desktop/Repro/Extra/RX Guide Gyn Task Trainers Stanford.png",
+      "size": 8704805,
+      "mtime_ns": 1793314285866454254,
+      "sha256": "c83d18ee0aff3c14fa4b70cd0a9f8555322854626359a21e2cfe0be1e37eefa6"
+    },
+    {
+      "kind": "lecture_video",
+      "path": "/Users/chriselwell/Desktop/Repro/Videos/RX Guide Pelvic Exam.mp4",
+      "size": 36087496,
+      "mtime_ns": 1793314520234515403,
+      "sha256": "9d03986cdcc1a0cbb76b4761a1373c3cbe7026c7969b4e43ea24e12461b3683f",
+      "duration_seconds": 522.005333
+    },
+    {
+      "kind": "lecture_video",
+      "path": "/Users/chriselwell/Desktop/Repro/Videos/RX Guide Breast Exam.mp4",
+      "size": 8859270,
+      "mtime_ns": 1793314486512613088,
+      "sha256": "b4707d8c51bb314042bbdebe454f1a7e7d45f4570f06c63e92463bb0dbb8e2ae",
+      "duration_seconds": 129.642667
+    },
+    {
+      "kind": "lecture_video",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/GYNBreast Task Trainers.mp4",
+      "size": 96756990,
+      "mtime_ns": 1793314144613545834,
+      "sha256": "a0f179a3e928280aed8a9eed953379b4dac8b327944df4e3c7df3d8ce462a937",
+      "duration_seconds": 877.12
+    },
+    {
+      "kind": "video_transcript",
+      "path": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/RX Guide Pelvic Exam.transcript.txt",
+      "size": 8390,
+      "mtime_ns": 1793576139665003713,
+      "sha256": "b02071ee7a791e599ce12d289619cf28e96c27e2b13ded1ac4048a560bdf9bca",
+      "derived_from_sha256": "9d03986cdcc1a0cbb76b4761a1373c3cbe7026c7969b4e43ea24e12461b3683f",
+      "model": "small.en",
+      "library": "faster-whisper 1.2.1",
+      "duration_seconds": 522.005333
+    },
+    {
+      "kind": "video_transcript",
+      "path": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/RX Guide Pelvic Exam.transcript.json",
+      "size": 13589,
+      "mtime_ns": 1793758801640442516,
+      "sha256": "1693f34209ead57cb308c259358d8f5adc3eda158ab48472cf6567173a2ec168",
+      "derived_from_sha256": "9d03986cdcc1a0cbb76b4761a1373c3cbe7026c7969b4e43ea24e12461b3683f",
+      "model": "small.en",
+      "library": "faster-whisper 1.2.1",
+      "duration_seconds": 522.005333
+    },
+    {
+      "kind": "video_transcript",
+      "path": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/RX Guide Breast Exam.transcript.txt",
+      "size": 1717,
+      "mtime_ns": 1793576139663670673,
+      "sha256": "eb390f2f6ef8206ea871002a1b904d3469e57322d0f837f452a4db6662a588d1",
+      "derived_from_sha256": "b4707d8c51bb314042bbdebe454f1a7e7d45f4570f06c63e92463bb0dbb8e2ae",
+      "model": "small.en",
+      "library": "faster-whisper 1.2.1",
+      "duration_seconds": 129.642667
+    },
+    {
+      "kind": "video_transcript",
+      "path": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/RX Guide Breast Exam.transcript.json",
+      "size": 3007,
+      "mtime_ns": 1793758801639358185,
+      "sha256": "5fd20c2d295d7fbb4a3b5064fe598eabdc242446c2486b8349fe5a722987453d",
+      "derived_from_sha256": "b4707d8c51bb314042bbdebe454f1a7e7d45f4570f06c63e92463bb0dbb8e2ae",
+      "model": "small.en",
+      "library": "faster-whisper 1.2.1",
+      "duration_seconds": 129.642667
+    },
+    {
+      "kind": "video_transcript",
+      "path": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/GYNBreast Task Trainers.transcript.txt",
+      "size": 11962,
+      "mtime_ns": 1793576139662767341,
+      "sha256": "15513aea373e372d6775a55606722fb388ef3574af1cbe0129c8023e6832232f",
+      "derived_from_sha256": "a0f179a3e928280aed8a9eed953379b4dac8b327944df4e3c7df3d8ce462a937",
+      "model": "small.en",
+      "library": "faster-whisper 1.2.1",
+      "duration_seconds": 877.12
+    },
+    {
+      "kind": "video_transcript",
+      "path": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault/Repro/Other/Production/RX - Gyn Task Trainers Guide/video-transcripts/GYNBreast Task Trainers.transcript.json",
+      "size": 18225,
+      "mtime_ns": 1793576139662355467,
+      "sha256": "5e555d0783cfec51d853899cced3e062d05b0d6e0999b929964acf24187f743f",
+      "derived_from_sha256": "a0f179a3e928280aed8a9eed953379b4dac8b327944df4e3c7df3d8ce462a937",
+      "model": "small.en",
+      "library": "faster-whisper 1.2.1",
+      "duration_seconds": 877.12
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/RX Gyn Task Trainers Guide - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Breast and Pelvic Exam Sequence.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/RX - Gyn Task Trainers Guide/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Vulvovaginal Infections and Lesions.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-01T18:38:33-05:00",
+    "rls_reconciliation_complete": false
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. The embedded images are non-destructive crops of the supplied Stanford page capture."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  },
+  "photo_derivatives": {
+    "source_sha256": "c83d18ee0aff3c14fa4b70cd0a9f8555322854626359a21e2cfe0be1e37eefa6",
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/RX",
+    "crops": [
+      {
+        "file": "Speculum Types Graves Duckbill - Photo.png",
+        "crop_box": [
+          1130,
+          2640,
+          1830,
+          3410
+        ],
+        "size": [
+          700,
+          770
+        ],
+        "sha256": "40d7a990ed9358d73f83ad8bdfaa1a1ad28096ffb84b29296385b3734939d712"
+      },
+      {
+        "file": "Pederson vs Graves Speculum Sizes - Diagram.png",
+        "crop_box": [
+          430,
+          3440,
+          1830,
+          4960
+        ],
+        "size": [
+          1400,
+          1520
+        ],
+        "sha256": "b06cdde88e83c11e52ead1959ebad29165c56f2396dc5c755b1c979df43baf3f"
+      },
+      {
+        "file": "Lichen Sclerosis - Clinical Photo.png",
+        "crop_box": [
+          1475,
+          9020,
+          1830,
+          9430
+        ],
+        "size": [
+          355,
+          410
+        ],
+        "sha256": "9eaf1059ea74544fdb9f26c421dcd4225a894a14d10d47b8cdbace45d39e7ee9"
+      },
+      {
+        "file": "Yeast Vulvovaginitis - Clinical Photo.png",
+        "crop_box": [
+          1475,
+          9500,
+          1830,
+          10085
+        ],
+        "size": [
+          355,
+          585
+        ],
+        "sha256": "ca53bb8df2187f4714bdec29939b423e9a7729f6c03184829d581cf823c48956"
+      },
+      {
+        "file": "Trichomonas Strawberry Cervix - Clinical Photo.png",
+        "crop_box": [
+          1475,
+          10160,
+          1830,
+          10665
+        ],
+        "size": [
+          355,
+          505
+        ],
+        "sha256": "af0b094e281ecf65ee7945cb0c8b3f199eec425bb563ac452eeaa8a9918ef347"
+      },
+      {
+        "file": "Position of Uterus - Diagram.png",
+        "crop_box": [
+          1365,
+          11240,
+          1830,
+          11690
+        ],
+        "size": [
+          465,
+          450
+        ],
+        "sha256": "5c0762389da4b61299f975c6fca75ffa7a1e98be027d60790be568a2e04d2d2e"
+      }
+    ],
+    "note": "Crops from the supplied Stanford Medicine 25 pelvic exam page capture. No slide PDF exists for this guide set, so no study-visual export applies."
+  },
+  "study_visuals_schema_version": 1,
+  "study_visuals": {
+    "status": "not_applicable",
+    "reason": "No lecture slide PDF was supplied for this guide-only build."
+  },
+  "source_precedence": "NYMC student guide (RX Guide 2 Gyn Task Trainers .pdf) governs; Einstein guide, Stanford page, and video transcripts are secondary where they differ. Instructed by the user on 2026-11-01."
+}

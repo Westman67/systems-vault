@@ -1,0 +1,108 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R17",
+  "generated_at": "2026-11-09T15:30:44-05:00",
+  "items": [
+    {
+      "emphasis_id": "R17-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Ectopic pregnancy is critical clinically and for the exam",
+      "source_wording": "critical, clinically, and it's very important for placenta, and also for the exam purpose",
+      "exact_scope": "Ectopic pregnancy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Tran.pdf",
+      "source_location": "Transcript p. 2",
+      "local_visible_destination": "Repro/Lecture/R17 Placenta Pathology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R17-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A friable very hemorrhagic uterine mass after molar pregnancy with high beta-hCG should suggest choriocarcinoma",
+      "source_wording": "they wanted you to say choriocarcinoma",
+      "exact_scope": "Choriocarcinoma recognition",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Tran.pdf",
+      "source_location": "Transcript p. 12; Lecture Slides p. 33",
+      "local_visible_destination": "Repro/Lecture/R17 Placenta Pathology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R17-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For complete mole focus on beta-hCG, 46 chromosomes XX or XY, and exclusive paternal derivation",
+      "source_wording": "These are the things that we need to remember",
+      "exact_scope": "Complete mole genetics and follow-up",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Tran.pdf",
+      "source_location": "Transcript p. 9; RLS pp. 15 and 20",
+      "local_visible_destination": "Repro/Lecture/R17 Placenta Pathology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R17-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Partial mole has 69 chromosomes with a third maternal",
+      "source_wording": "let's try to remember that",
+      "exact_scope": "Partial mole chromosome number",
+      "qualifiers": [
+        "The Lecture Slides annotation says 69 chromosomes is triploidy and not trisomy"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Tran.pdf",
+      "source_location": "Transcript pp. 9–10; RLS pp. 23 and 27",
+      "local_visible_destination": "Repro/Lecture/R17 Placenta Pathology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R17-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "p57 is lost in complete mole and retained in partial mole and normal villi",
+      "source_wording": "I want you all to know about it",
+      "exact_scope": "p57 immunostain",
+      "qualifiers": [
+        "The lecturer says it may not be in the lecture slides"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Tran.pdf",
+      "source_location": "Transcript p. 9; Lecture Slides p. 20",
+      "local_visible_destination": "Repro/Lecture/R17 Placenta Pathology - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 4,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P18",
+  "title": "Basic Interpretation of Chest X-Ray",
+  "build_scope": "notes",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P18 Radiology - Basic Interpretation of Chest X-Ray RLS.pdf",
+      "size": 4203052,
+      "mtime_ns": 1788125781750897325,
+      "sha256": "b2dbf015a3c908888cfc1fbbb07a57a55a7421db5b5f40a867c1bc3edb5b0d50",
+      "page_count": 56
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P18 Radiology - Basic Interpretation of Chest X-Ray Tran.pdf",
+      "size": 75402,
+      "mtime_ns": 1788125793045973113,
+      "sha256": "1dc2dbd195834b0da18688f02715b6449add12a3072f5b23f047e4138f6cd873",
+      "page_count": 12
+    }
+  ],
+  "source_slide_count": 56,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How mediastinal shift distinguishes collapse effusion and tension pneumothorax.md",
+      "Pulmonary/Study Material/Concepts/How radiographic patterns localize pulmonary pathology.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P18 - Basic Interpretation of Chest X-Ray/lecturer-emphasis-ledger.json",
+    "detailed_notes": "Pulmonary/Lecture/P18 - Basic Interpretation of Chest X-Ray/P18 - Detailed Notes.md"
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "cache_reuse": {
+    "reused": false,
+    "reason": "First notes-only vault-complete build for P18."
+  },
+  "validation": {
+    "status": "notes_only",
+    "picture_quiz_extraction_produced": false,
+    "downstream_notes_updated": true,
+    "source_hashes_verified": true,
+    "unresolved_educational_units": 0,
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P18",
+      "result": "PASS_WITH_EXPECTED_NOTES_ONLY_WARNING"
+    },
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "topic_exam_guidance_complete": true,
+    "source_review_complete": true
+  },
+  "integration_candidates": [
+    {
+      "id": "P18-dyspnea-imaging-localization",
+      "title": "How chest radiography joins history and examination to localize pulmonary dyspnea",
+      "source_lectures": [
+        "P12",
+        "P13",
+        "P15",
+        "P18"
+      ],
+      "domains": [
+        "Clinical",
+        "Diagnostics",
+        "Pathology"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How history examination and initial tests localize pulmonary dyspnea.md"
+    }
+  ],
+  "omissions": [
+    "The complete ABCDE chest-radiograph survey and detailed cardiac interpretation were explicitly deferred by the lecturer."
+  ],
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1
+}

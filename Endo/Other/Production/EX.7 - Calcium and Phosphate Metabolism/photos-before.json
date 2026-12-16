@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+  "system": "Endo",
+  "lecture_id": "EX.7",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism",
+  "asset_count": 7,
+  "exact_duplicate_groups": [],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 0,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 7
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": "Calcium regulation.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Calcium regulation.png",
+      "sha256": "e649e10bb79e9c528b42e4f8e247a4097137829a7ea1140efb685a88e146f83c",
+      "bytes": 225258,
+      "mtime_ns": 1795314853237017412,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Effects of acidemia and alkalemia on free ionized calcium levels.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Effects of acidemia and alkalemia on free ionized calcium levels.png",
+      "sha256": "e264425d6e3196022e84a60ce05d5b553135be4d30d4d984827474ff7dbeea2b",
+      "bytes": 51528,
+      "mtime_ns": 1795314718871780055,
+      "status": "unreviewed"
+    },
+    {
+      "source": "PTH.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/PTH.png",
+      "sha256": "36ac59ab257a238925efebd115233dd0b68d8c9c108ee8734b3034aff75a52f2",
+      "bytes": 793649,
+      "mtime_ns": 1795314823112553594,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Protein bound Ca.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Protein bound Ca.png",
+      "sha256": "7bae35d5cc54b4998be500253eea55305a15ce80d5f10aabeb8828efc82134c9",
+      "bytes": 25140,
+      "mtime_ns": 1795314652439883356,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Summary table showing the effects of Parathyroid Hormone (PTH) and Calcitonin .png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Summary table showing the effects of Parathyroid Hormone (PTH) and Calcitonin .png",
+      "sha256": "4b35afac10c8255873b87a99c23eb43300f9e1939211fd7ba36935707ec618eb",
+      "bytes": 140222,
+      "mtime_ns": 1795315457097756935,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Types of Rickets.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Types of Rickets.png",
+      "sha256": "df3de5aae662a0a57603ed2a1177c7452e3a057dd684ac14a0b6788e0a0608b3",
+      "bytes": 134317,
+      "mtime_ns": 1795315463571824651,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Vitamin D.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Vitamin D.png",
+      "sha256": "d76d01341511997908f983b61b87fd6f7dfde82386e44d58c535824534af5cf9",
+      "bytes": 447182,
+      "mtime_ns": 1795314837928929169,
+      "status": "unreviewed"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R37",
+  "title": "Clinical Nephrology Case Studies (SEA Session)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R37 Clinical Nephrology Case Studies SEA Session RLS.pdf",
+      "size": 2528314,
+      "mtime_ns": 1792503123190611434,
+      "sha256": "97b75b47df3a7c5af6e0dcf8eed04ecaed0a3259e9bbdde4580fd27651050222",
+      "page_count": 37
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R37 - Clinical Nephrology Case Studies (SEA Session)/R37 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Pathology.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Urinalysis Pattern Localization.md",
+      "Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md",
+      "Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Pantoprazole.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R37 - Clinical Nephrology Case Studies (SEA Session)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-20T12:55:40-04:00"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R37 - Clinical Nephrology Case Studies (SEA Session)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R37 - Clinical Nephrology Case Studies (SEA Session)/_pictures-by-lecture.json",
+    "candidates_inspected": 13,
+    "selected": 8,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No verified local image clearly showed the small, scarred kidneys of Case 5.",
+      "No verified local image specifically showed a WBC cast for Case 3."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

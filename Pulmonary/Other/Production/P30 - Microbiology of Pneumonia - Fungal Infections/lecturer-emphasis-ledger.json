@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P30",
+  "generated_at": "2026-09-08T12:24:03-04:00",
+  "items": [
+    {
+      "emphasis_id": "P30-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Chitin in the fungal cell wall and ergosterol in the membrane are important distinctions and antifungal targets.",
+      "source_wording": "The lecturer states that chitin in the wall and ergosterol in the membrane are important.",
+      "exact_scope": "Applies to structural comparison and drug targeting, not to all fungal biochemical pathways.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P30 Microbiology of Pneumonia - Fungal Infections RLS.pdf",
+      "source_location": "transcript page 1; RLS introductory structure slides",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pharmacology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P30-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Thermal dimorphism and geographic/exposure history are important for recognizing systemic endemic mycoses.",
+      "source_wording": "Thermal dimorphism is important, and geography/exposure is important.",
+      "exact_scope": "Applies to endemic/systemic fungi taught in this lecture.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P30 Microbiology of Pneumonia - Fungal Infections RLS.pdf",
+      "source_location": "transcript pages 3–6; RLS systemic fungi section",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P30-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Recognize Aspergillus as a mold with septate acute-angle dichotomous hyphae and syndromes ranging from allergy/aspergilloma to invasive disease in immunocompromised hosts.",
+      "source_wording": "High yield Aspergillus summary.",
+      "exact_scope": "Applies to morphology, major syndromes, and host risk on the high-yield slide.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P30 Microbiology of Pneumonia - Fungal Infections RLS.pdf",
+      "source_location": "RLS slide 27, labeled High yield",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P30-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Recognize Cryptococcus as an encapsulated yeast acquired by inhalation that can disseminate from lung to CNS; identify capsule tests and the amphotericin-plus-flucytosine treatment framework.",
+      "source_wording": "High yield Cryptococcus summary.",
+      "exact_scope": "Applies to the capsule, pulmonary-to-CNS spread, diagnostic tests, and treatment summary on the high-yield slide.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P30 Microbiology of Pneumonia - Fungal Infections RLS.pdf",
+      "source_location": "RLS slide 31, labeled High yield",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

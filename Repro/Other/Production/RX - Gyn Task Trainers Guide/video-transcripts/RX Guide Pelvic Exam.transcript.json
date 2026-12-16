@@ -1,0 +1,513 @@
+{
+ "source_path": "/Users/chriselwell/Desktop/Repro/Videos/RX Guide Pelvic Exam.mp4",
+ "source_size": 36087496,
+ "source_sha256": "9d03986cdcc1a0cbb76b4761a1373c3cbe7026c7969b4e43ea24e12461b3683f",
+ "duration_seconds": 522.005333,
+ "model": "small.en",
+ "library": "faster-whisper 1.2.1",
+ "language": "en",
+ "generated_at": "2026-11-01T18:32:25-05:00",
+ "note": "Machine transcript of the video audio. It is not a professor transcript and may contain recognition errors.",
+ "segments": [
+  {
+   "start": 6.93,
+   "end": 13.73,
+   "text": "Hi, I'm Dr. Erin Nelson, Associate Professor with the Department of Obstetrics and Gynecology"
+  },
+  {
+   "start": 13.73,
+   "end": 16.93,
+   "text": "here at the University of Texas Health Science Center in San Antonio."
+  },
+  {
+   "start": 16.93,
+   "end": 20.93,
+   "text": "We're going to be talking about the breast and pelvic exam today."
+  },
+  {
+   "start": 20.93,
+   "end": 24.93,
+   "text": "It is very common for students to feel nervous or anxious"
+  },
+  {
+   "start": 24.93,
+   "end": 28.93,
+   "text": "when it comes to examination of the female reproductive tract."
+  },
+  {
+   "start": 28.93,
+   "end": 32.93,
+   "text": "Exhibiting a calm, professional demeanor is important."
+  },
+  {
+   "start": 32.93,
+   "end": 39.93,
+   "text": "Additionally, there are small things you can do that demonstrate caring and compassion for your patient."
+  },
+  {
+   "start": 39.93,
+   "end": 46.93,
+   "text": "You can explain the process or procedure of the exam before, as well as during the examination."
+  },
+  {
+   "start": 46.93,
+   "end": 51.93,
+   "text": "Letting your patient know what to expect, allowing her to ask questions,"
+  },
+  {
+   "start": 51.93,
+   "end": 55.93,
+   "text": "as well as letting her know she can stop the examination at any time,"
+  },
+  {
+   "start": 55.93,
+   "end": 59.93,
+   "text": "help the patient to feel less vulnerable and anxious."
+  },
+  {
+   "start": 59.93,
+   "end": 64.93,
+   "text": "You want to be sure you use neutral language in communicating with your patient,"
+  },
+  {
+   "start": 64.93,
+   "end": 69.93,
+   "text": "terms such as normal or healthy, as opposed to the word good."
+  },
+  {
+   "start": 69.93,
+   "end": 74.93,
+   "text": "Also, I recommend using the term foot pedal instead of stirrup."
+  },
+  {
+   "start": 74.93,
+   "end": 79.93,
+   "text": "By the way, you can leave the foot pedals in the exam table until it's time to use them."
+  },
+  {
+   "start": 79.93,
+   "end": 85.93,
+   "text": "If you haven't already, when you enter the room, introduce yourself to your patient."
+  },
+  {
+   "start": 85.93,
+   "end": 91.93,
+   "text": "All providers should have a chaperone in the room with them while conducting a pelvic examination."
+  },
+  {
+   "start": 91.93,
+   "end": 95.93,
+   "text": "This is for your protection, as well as the patient."
+  },
+  {
+   "start": 95.93,
+   "end": 97.93,
+   "text": "Thank you for your attention."
+  },
+  {
+   "start": 97.93,
+   "end": 102.93,
+   "text": "Your patient should be on the examination table with the head slightly up,"
+  },
+  {
+   "start": 102.93,
+   "end": 105.93,
+   "text": "allowing you to maintain eye contact with her at all times."
+  },
+  {
+   "start": 105.93,
+   "end": 108.93,
+   "text": "She should have a sheet draped across her lap."
+  },
+  {
+   "start": 108.93,
+   "end": 114.93,
+   "text": "At this point, you'll take the pedals out and help the patient to position her feet within them."
+  },
+  {
+   "start": 114.93,
+   "end": 122.9,
+   "text": "Instruct the patient to use her hands to feel the edge of the table"
+  },
+  {
+   "start": 122.9,
+   "end": 125.9,
+   "text": "and scoot herself down to the end of the table."
+  },
+  {
+   "start": 125.9,
+   "end": 130.9,
+   "text": "Sometimes, patients will scoot down prior to laying down in the supine position,"
+  },
+  {
+   "start": 130.9,
+   "end": 135.9,
+   "text": "and this causes her bottom to retract higher back up on the table."
+  },
+  {
+   "start": 135.9,
+   "end": 139.9,
+   "text": "She's going to need to come down some more on the table to be properly positioned."
+  },
+  {
+   "start": 139.9,
+   "end": 142.9,
+   "text": "I always explain to the patient that if she's at the end of the table,"
+  },
+  {
+   "start": 142.9,
+   "end": 146.9,
+   "text": "the exam will actually be smoother and more comfortable for her."
+  },
+  {
+   "start": 146.9,
+   "end": 151.9,
+   "text": "If she's not at the end of the table, the problems that you may run across include"
+  },
+  {
+   "start": 151.9,
+   "end": 153.9,
+   "text": "running into the table edge with the speculum,"
+  },
+  {
+   "start": 153.9,
+   "end": 157.9,
+   "text": "which makes proper insertion and visualization difficult."
+  },
+  {
+   "start": 157.9,
+   "end": 162.9,
+   "text": "The patient should have her arms at her sides or folded across her chest"
+  },
+  {
+   "start": 162.9,
+   "end": 165.9,
+   "text": "in order not only to enhance eye contact,"
+  },
+  {
+   "start": 165.9,
+   "end": 168.9,
+   "text": "but also to reduce tightening of the abdominal musculature."
+  },
+  {
+   "start": 168.9,
+   "end": 174.9,
+   "text": "Her thighs should be flexed, ab ducted, and externally rotated at the hips."
+  },
+  {
+   "start": 174.9,
+   "end": 177.9,
+   "text": "She should have a pillow underneath her head."
+  },
+  {
+   "start": 177.9,
+   "end": 182.9,
+   "text": "Begin the examination by touching a neutral part of her body, i.e. the leg,"
+  },
+  {
+   "start": 182.9,
+   "end": 185.9,
+   "text": "and say to the patient, you're going to feel my hand now."
+  },
+  {
+   "start": 185.9,
+   "end": 190.9,
+   "text": "You want to avoid any sudden or unexpected movements."
+  },
+  {
+   "start": 190.9,
+   "end": 192.9,
+   "text": "Components of the external exam."
+  },
+  {
+   "start": 192.9,
+   "end": 199.9,
+   "text": "The first portion of the pelvic exam is to visually inspect the external female genitalia."
+  },
+  {
+   "start": 200.9,
+   "end": 211.9,
+   "text": "You want to look at the mons, labia, clitoris, urethral meatus, perineum, and anus."
+  },
+  {
+   "start": 211.9,
+   "end": 217.9,
+   "text": "You're going to note any inflammation, ulceration, discharge, swelling, or lesions."
+  },
+  {
+   "start": 217.9,
+   "end": 220.9,
+   "text": "Next, the speculum examination."
+  },
+  {
+   "start": 220.9,
+   "end": 226.9,
+   "text": "Make two fingers of your non-dominant hand into a V to create posterior pressure."
+  },
+  {
+   "start": 226.9,
+   "end": 231.9,
+   "text": "The vagina is a potential space with most of this located posteriorly."
+  },
+  {
+   "start": 231.9,
+   "end": 237.9,
+   "text": "You want to avoid the anterior structures that are more sensitive, i.e. the clitoris and urethra,"
+  },
+  {
+   "start": 237.9,
+   "end": 240.9,
+   "text": "and you do this by using this technique."
+  },
+  {
+   "start": 240.9,
+   "end": 246.9,
+   "text": "You may use a small amount of water-soluble gel or even water to lubricate the speculum"
+  },
+  {
+   "start": 246.9,
+   "end": 249.9,
+   "text": "to make the examination more comfortable for the patient."
+  },
+  {
+   "start": 250.9,
+   "end": 258.9,
+   "text": "You want to hold the speculum at roughly a 45 degree angle, insert it gently and smoothly into the introitus."
+  },
+  {
+   "start": 258.9,
+   "end": 264.9,
+   "text": "After the speculum has entered the vagina, remove your non-dominant hand from the introitus."
+  },
+  {
+   "start": 264.9,
+   "end": 271.9,
+   "text": "Gently rotate the speculum to the correct angle while exerting steady downward pressure."
+  },
+  {
+   "start": 271.9,
+   "end": 277.9,
+   "text": "The vagina extends at approximately a 30 degree angle posteriorly in the direction of the sacrum."
+  },
+  {
+   "start": 277.9,
+   "end": 282.9,
+   "text": "When the speculum has been fully inserted, slowly open the blades."
+  },
+  {
+   "start": 282.9,
+   "end": 285.9,
+   "text": "The cervix should drop into view."
+  },
+  {
+   "start": 285.9,
+   "end": 292.9,
+   "text": "If it is not, likely this is because the cervix is either just above or just below your anterior blade."
+  },
+  {
+   "start": 292.9,
+   "end": 297.9,
+   "text": "Pull the speculum back slightly and readjust, then reopen the blades."
+  },
+  {
+   "start": 297.9,
+   "end": 302.9,
+   "text": "When the cervix is in view, you are ready to begin your examination."
+  },
+  {
+   "start": 302.9,
+   "end": 309.9,
+   "text": "When evaluating the cervix, you want to assess size, color, and configuration of the oss."
+  },
+  {
+   "start": 309.9,
+   "end": 316.9,
+   "text": "Additionally, you will note any bleeding, discharge, erosion, masses, or tumors."
+  },
+  {
+   "start": 316.9,
+   "end": 321.9,
+   "text": "Using a spatula, you place the long end of the spatula into the cervical oss."
+  },
+  {
+   "start": 321.9,
+   "end": 329.9,
+   "text": "You rotate the spatula 360 degrees in a clockwise fashion in order to collect your sample for papiniculo."
+  },
+  {
+   "start": 329.9,
+   "end": 335.9,
+   "text": "The cider brush is inserted then and rotated through 180 degrees and removed."
+  },
+  {
+   "start": 335.9,
+   "end": 340.9,
+   "text": "Both the spatula and brush are placed into the liquid collection container."
+  },
+  {
+   "start": 340.9,
+   "end": 346.9,
+   "text": "When the speculum examination has been concluded, withdraw the speculum 1-2 cm enough to clear the cervix"
+  },
+  {
+   "start": 346.9,
+   "end": 350.9,
+   "text": "before allowing the blades of the speculum to close."
+  },
+  {
+   "start": 350.9,
+   "end": 354.9,
+   "text": "You do this by releasing your thumb from the speculum."
+  },
+  {
+   "start": 354.9,
+   "end": 362.9,
+   "text": "This avoids pinching the cervix while also allowing the smallest AP diameter of the speculum to come out during removal."
+  },
+  {
+   "start": 362.9,
+   "end": 365.9,
+   "text": "Finally, the bimanual exam."
+  },
+  {
+   "start": 365.9,
+   "end": 370.9,
+   "text": "For the bimanual exam, you want to use your dominant hand as the vaginal hand."
+  },
+  {
+   "start": 370.9,
+   "end": 374.9,
+   "text": "Place a small amount of lubricant on the glove in a sterile fashion."
+  },
+  {
+   "start": 374.9,
+   "end": 379.9,
+   "text": "From a standing position, insert the index and middle fingers vertically,"
+  },
+  {
+   "start": 379.9,
+   "end": 383.9,
+   "text": "then rotate your hand so the palm is facing up."
+  },
+  {
+   "start": 383.9,
+   "end": 389.9,
+   "text": "Your thumb should be abducted and the last two fingers flexed into your palm."
+  },
+  {
+   "start": 389.9,
+   "end": 395.9,
+   "text": "This minimizes the likelihood of your fingers disturbing anterior structures."
+  },
+  {
+   "start": 395.9,
+   "end": 400.9,
+   "text": "Place your two fingers, your first and second fingers, behind the cervix."
+  },
+  {
+   "start": 400.9,
+   "end": 404.9,
+   "text": "For a point of reference, the cervix feels like the tip of your nose."
+  },
+  {
+   "start": 404.9,
+   "end": 410.9,
+   "text": "Push the cervix and therefore the uterus up towards the anterior abdominal wall."
+  },
+  {
+   "start": 410.9,
+   "end": 414.9,
+   "text": "You will then use your abdominal hand, which will be your non-dominant hand,"
+  },
+  {
+   "start": 414.9,
+   "end": 419.9,
+   "text": "to exert pressure sweeping from the abdomen towards the pelvis,"
+  },
+  {
+   "start": 419.9,
+   "end": 423.9,
+   "text": "beginning midway between the umbilicus and symphysis pubis."
+  },
+  {
+   "start": 423.9,
+   "end": 429.9,
+   "text": "Your goal will be to trap and palpate the uterus between your abdominal and vaginal hand."
+  },
+  {
+   "start": 429.9,
+   "end": 436.9,
+   "text": "In evaluating the uterus, you're evaluating the size, consistency, mobility,"
+  },
+  {
+   "start": 436.9,
+   "end": 440.9,
+   "text": "and also whether or not there is pain during the examination."
+  },
+  {
+   "start": 440.9,
+   "end": 446.9,
+   "text": "Finally, to assess the adnexa, you're going to sweep the two fingers of your vaginal hand out to the lateral fornix."
+  },
+  {
+   "start": 446.9,
+   "end": 448.9,
+   "text": "This is the vaginal part."
+  },
+  {
+   "start": 448.9,
+   "end": 453.9,
+   "text": "With the abdominal hand, you're generally going to start on the anterior superior iliac spine"
+  },
+  {
+   "start": 453.9,
+   "end": 457.9,
+   "text": "and sweep in and down towards the vaginal hand."
+  },
+  {
+   "start": 457.9,
+   "end": 461.9,
+   "text": "The ovary should slip between your two hands."
+  },
+  {
+   "start": 461.9,
+   "end": 467.9,
+   "text": "The normal ovary is about the size of an almond, not always palpable in a normal female."
+  },
+  {
+   "start": 467.9,
+   "end": 473.9,
+   "text": "Be careful not to exert too much pressure, as this can cause the patient to feel slightly nauseous."
+  },
+  {
+   "start": 473.9,
+   "end": 480.9,
+   "text": "Next, you're going to turn your body slightly and do the same examination on the opposite side"
+  },
+  {
+   "start": 480.9,
+   "end": 483.9,
+   "text": "to evaluate the opposite ovary."
+  },
+  {
+   "start": 483.9,
+   "end": 493.9,
+   "text": "When palpating the adnexa, you want to note the size, shape, consistency, mobility, and tenderness of each ovary."
+  },
+  {
+   "start": 493.9,
+   "end": 500.9,
+   "text": "At this point, you will withdraw the vaginal hand slowly, remove your gloves, and assist your patient to sit up."
+  },
+  {
+   "start": 500.9,
+   "end": 507.9,
+   "text": "In conclusion, you want to briefly summarize your findings to the patient before you walk out of the room,"
+  },
+  {
+   "start": 507.9,
+   "end": 510.9,
+   "text": "so that they eat everything looks very normal or healthy."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P14",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know the obstructive disease categories identified in the introductory disease map.",
+      "source_wording": "Here are the obstructive ones you should know.",
+      "exact_scope": "The cue applies to the obstructive diseases named on the referenced overview slide.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P14 Intro To Pulmonary Pathology Tran.pdf",
+      "source_location": "Transcript page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P14-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pay attention to the disease names and compare how the obstructive entities differ in pathology, clinical features, and treatment.",
+      "source_wording": "Pay attention to these names and really look at how each of these are different.",
+      "exact_scope": "The emphasis applies to comparing the named obstructive diseases rather than treating the overview as a detailed standalone lecture.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P14 Intro To Pulmonary Pathology Tran.pdf",
+      "source_location": "Transcript page 2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P14-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Pathology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

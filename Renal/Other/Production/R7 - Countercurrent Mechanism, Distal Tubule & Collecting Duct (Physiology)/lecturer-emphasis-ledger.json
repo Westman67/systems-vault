@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R7",
+  "generated_at": "2026-10-04T15:47:38-04:00",
+  "items": [
+    {
+      "emphasis_id": "R7-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the TAL Na⁺/K⁺/2Cl⁻ transporter, K⁺ recycling, lumen-positive paracellular transport, and its macula-densa and loop/Bartter roles.",
+      "source_wording": "The main transporter to know in the thick ascending limb is Na-2Cl-K; some of the key things for you to know include K back leak.",
+      "exact_scope": "This TAL mechanism and named consequences, not all possible TAL channel isoforms.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Part 3 pp. 1–3",
+      "local_visible_destination": "Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R7-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the key distal and collecting-duct cell and transporter assignments, not just the summary picture.",
+      "source_wording": "Do not limit yourself to learning just these main transporters in each nephron segment, as you should understand what is going on in each nephron segment as I have outlined.",
+      "exact_scope": "The full taught Type 1/Type 2, principal/α/β distinctions; no unsupported transporter catalog.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) Notes.pdf",
+      "source_location": "Notes p. 12",
+      "local_visible_destination": "Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R7-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understand the multi-step ENaC, K⁺ secretion, α-intercalated H⁺/HCO₃⁻ mechanism of possible hypokalemia and metabolic alkalosis.",
+      "source_wording": "Make sure that you know and understand these critical mechanisms. It’s very important.",
+      "exact_scope": "Bartter, Gitelman, Liddle, and loop/thiazide comparisons as taught; possible, not inevitable, outcomes.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Part 3 p. 8",
+      "local_visible_destination": "Renal/Lecture/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/R7 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

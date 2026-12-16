@@ -1,0 +1,96 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for the module orientation lecture and the syllabus. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R0",
+  "title": "Repro Syllabus",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation RLS.pdf",
+      "size": 6922588,
+      "mtime_ns": 1793311621724779257,
+      "sha256": "183edd160caa67e652ef6a0e95f3cca0de6c78227dd7ff8883540e95539aefa5",
+      "page_count": 48
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
+      "size": 75388,
+      "mtime_ns": 1793311643793187230,
+      "sha256": "2e2b05ad14030349d3d58ceb9c67d79dabc85ebd13858fd8e8d189b221e0cbd5",
+      "page_count": 11
+    },
+    {
+      "kind": "syllabus",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Syllabus.pdf",
+      "size": 829788,
+      "mtime_ns": 1793203298494877670,
+      "sha256": "e67baa87b1cabce3a80d9b1aa39f853c776a1567002222ad648ff8923ab61752",
+      "page_count": 25
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R0 Repro Syllabus - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Pharmacology.md",
+      "Repro/Study Material/Topics/Pathology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R0 - Repro Syllabus/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-29T18:16:16-04:00",
+    "rls_reconciliation_complete": true
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  },
+  "study_visuals_schema_version": 1,
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R0",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R0/_extraction_index.csv",
+    "source_sha256": {
+      "R0 Repro Module Orientation RLS.pdf": "183edd160caa67e652ef6a0e95f3cca0de6c78227dd7ff8883540e95539aefa5"
+    },
+    "image_count": 78,
+    "reviewed_count": 78,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Course Grade Determination - Table.png",
+      "Week 1 Schedule - Table.png",
+      "Week 2 Schedule - Table.png",
+      "Week 3 Schedule - Table.png",
+      "Week 4 Schedule - Table.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R0",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R0",
+    "secondary_crops_used": [],
+    "export_note": "Study visuals were extracted for R0 because no R0 folder existed. Decorative photos and duplicates are set aside in _Clip art with a reason in the index."
+  }
+}

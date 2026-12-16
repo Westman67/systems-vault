@@ -1,0 +1,126 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P29",
+  "title": "Microbiology of Pneumonia - Viral Infections of the Respiratory Tract",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral Infections of Respiratory Track RLS.pdf",
+      "size": 3160820,
+      "mtime_ns": 1788366448412971088,
+      "sha256": "b172e9509d9e0a40b7d806845cb130e53b3c48f504d8b08068a05c4f981367b3",
+      "page_count": 42
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral Infections of Respiratory Track Tran.pdf",
+      "size": 64077,
+      "mtime_ns": 1788382192309332585,
+      "sha256": "fbfa6e49570c5d9635ea5983731c9506422ffbfa5f8b3cafe24687bbf0c7e7cd",
+      "page_count": 10
+    },
+    {
+      "kind": "practice-questions",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P29 Microbiology of Pneumonia - Viral questions.pdf",
+      "size": 136832,
+      "mtime_ns": 1788366448723478947,
+      "sha256": "ba6e772be1f6acec14eebd91c0d1b22ca377a7c73b8cc1b153b6f157ae72b35e",
+      "page_count": 4
+    }
+  ],
+  "source_slide_count": 42,
+  "outputs": {
+    "detailed_notes": "Pulmonary/Lecture/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/P29 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How respiratory viruses differ by genome and clinical pattern.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P29 - Microbiology of Pneumonia - Viral Infections of the Respiratory Tract/lecturer-emphasis-ledger.json",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "No prior source-reconciled cache existed."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P29",
+      "result": "PASS",
+      "checked_at": "2026-09-08T12:58:15-04:00"
+    }
+  },
+  "integration_candidates": [
+    {
+      "id": "P29-pulmonary-infection",
+      "title": "How radiology and microbiology converge on pulmonary infection",
+      "source_lectures": [
+        "P27",
+        "P28",
+        "P29",
+        "P30"
+      ],
+      "domains": [
+        "Diagnostics",
+        "Pathology",
+        "Microbiology",
+        "Clinical",
+        "Pharmacology"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    }
+  ],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "created/replaced marker-bounded P29 section"
+    ],
+    "topics": [
+      "Pathology",
+      "Pharmacology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "How respiratory viruses differ by genome and clinical pattern"
+    ],
+    "drugs": [],
+    "integration": [
+      "How radiology and microbiology converge on pulmonary infection"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

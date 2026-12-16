@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P1",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Goblet-cell mucin forms the mucus layer above the aqueous periciliary layer, supporting mucociliary clearance.",
+      "source_wording": "What's important to note is that these goblet cells will be releasing mucin to form the mucus layer.",
+      "exact_scope": "The emphasis applies to the layered mucociliary arrangement and clearance mechanism, not every label in the figure.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P1 Review Histology of the Lungs Tran.pdf",
+      "source_location": "Transcript page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P1-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

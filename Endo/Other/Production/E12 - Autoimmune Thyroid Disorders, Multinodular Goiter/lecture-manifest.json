@@ -1,0 +1,142 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E12",
+  "title": "Autoimmune Thyroid Disorders, Multinodular Goiter",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Autoimmune Thyroid Disorders, Multinodular Goiter RLS.pdf",
+      "size": 11147685,
+      "mtime_ns": 1796072628017812126,
+      "sha256": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3",
+      "page_count": 60,
+      "note": "60-slide deck on the non-neoplastic diseases of the thyroid, taught by Praveen N. Chander, MD, with a text layer and slide figures."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Autoimmune Thyroid Disorders, Multinodular Goiter Lecture Slides.pdf",
+      "size": 18072666,
+      "mtime_ns": 1796144512693069229,
+      "sha256": "15a20035df4268ac3c0e5abd97bcb50ec157beb9ec8abb93411bbaba7e4a35ad",
+      "page_count": 49,
+      "note": "49-page annotated version of the RLS slides with typed notes under each slide, read visually because the notes are image text. Some notes record lecturer emphasis, and the unmarked slide text duplicates the RLS."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E12 Pathology - Autoimmune Thyroid Disorders, Multinodular Goiter Tran.pdf",
+      "size": 75786,
+      "mtime_ns": 1796094594845385537,
+      "sha256": "55f1bc2701cd5319324f2206e60dcbb5ce26d4ef2242d1dd2e6cf24a04a6599a",
+      "page_count": 11,
+      "note": "Machine-generated transcript of the recorded lecture with speech-recognition errors preserved, such as Wolf-Chakov for Wolff-Chaikoff and renal stroma for Riedel struma."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Thyroid Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
+      "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-01T14:46:04-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E12",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E12/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3"
+    },
+    "image_count": 62,
+    "reviewed_count": 62,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Aberrant and Normal Thyroid Tissue Locations - Diagram.png",
+      "Causes of Hyperthyroidism Summary - Diagram.png",
+      "Colloid Goiter Iodine Deficiency - Clinical Photo.png",
+      "De Quervain Thyroiditis Microscopic - Histology.png",
+      "Diffuse Colloid Goiter - Histology.png",
+      "Goiter Patient Illustrations - Diagram.png",
+      "Graves Disease Gross - Gross.png",
+      "Graves Disease Microscopic Panel 1 - Histology.png",
+      "Graves Disease Ophthalmopathy Patient 1 - Clinical Photo.png",
+      "Graves Disease Ophthalmopathy Patient 2 - Clinical Photo.png",
+      "Graves Disease RAIU - Radiograph.png",
+      "Hashimoto Thyroiditis Gross - Gross.png",
+      "Hashimoto Thyroiditis Microscopic 1 - Histology.png",
+      "Hashimoto Thyroiditis Microscopic 2 - Histology.png",
+      "Hashimoto Thyroiditis Microscopic 3 - Histology.png",
+      "Hashimoto Thyroiditis Neck - Clinical Photo.png",
+      "Hashimoto Thyroiditis RAIU - Radiograph.png",
+      "Hypothalamic Pituitary Thyroid Axis - Diagram.png",
+      "Hypothyroidism Clinical Presentation - Clinical Photo.png",
+      "Multinodular Goiter Gross Specimen - Gross.png",
+      "Multinodular Goiter Microscopic Labeled - Histology.png",
+      "Multinodular Goiter Neck - Clinical Photo.png",
+      "Multinodular Goiter RAIU Patchy Uptake - Radiograph.png",
+      "Normal Thyroid Histology - Histology.png",
+      "Pathogenesis of Multinodular Goiter - Diagram.png",
+      "Riedel Thyroiditis Gross - Gross.png",
+      "Riedel Thyroiditis Microscopic High Power - Histology.png",
+      "Thyroid Autoantibody Summary - Diagram.png",
+      "Thyroid Gland Anatomy - Diagram.png",
+      "Thyroid Histology Follicles - Histology.png",
+      "Toxic Multinodular Goiter RAIU Hot Nodules - Radiograph.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/_pictures-by-lecture.json",
+    "candidates_inspected": 220,
+    "selected": 50,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the Graves, Hashimoto, Riedel, or multinodular goiter gross specimens beyond the lecture slides",
+      "No library image of postpartum lymphocytic thyroiditis histology, and the library comparison slide that names no antibodies conflicts with the lecture so it was not used",
+      "No library image of Riedel thyroiditis gross or neck findings, or of the IgG4 plasma cell stain",
+      "No library image of multinodular goiter histology or of the pathogenesis of multinodular goiter",
+      "No library image of the TPO, TSH-receptor, and thyroglobulin antibody summary table"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E12",
+    "note": "61 captures in the folder and 1 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E17",
+  "generated_at": "2026-11-30T12:35:47-05:00",
+  "items": [
+    {
+      "emphasis_id": "E17-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A definitive diagnosis of parathyroid carcinoma requires unequivocal identification of invasion and/or metastasis, which the lecturer calls a really important point in parathyroid tumor diagnosis",
+      "source_wording": "So I'm going to emphasize that because it's a really really important point in parathyroid tumor diagnosis",
+      "exact_scope": "Invasion or metastasis is required to diagnose parathyroid carcinoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Pathology of the Parathyroid Gland Tran.pdf",
+      "source_location": "Transcript pp. 4–5, 7, RLS pp. 11, 18, 22",
+      "local_visible_destination": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E17-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be able to define the key words from the lecture, or say a couple of sentences about each, because that prepares you for any type of exam question",
+      "source_wording": "if you can either define those words or depending what they are, maybe be able to just say a couple sentences about them",
+      "exact_scope": "The key words list of the study sheet",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Pathology of the Parathyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 1, LO p. 1",
+      "local_visible_destination": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E17-EMPH-03",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "The cell cycle regulation diagram does not have to be memorized, and the lecturer says to focus only on cyclin D1 overexpression or upregulation",
+      "source_wording": "I did not put this diagram here because I want you to memorize it",
+      "exact_scope": "The cell cycle diagram on the adenoma genetics slide",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Pathology of the Parathyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 6, RLS p. 15",
+      "local_visible_destination": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E17-EMPH-04",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The flowchart of features that suggest carcinoma and its numbers are not to be memorized and are only a thinking aid",
+      "source_wording": "I wouldn't expect you to memorize anything on here at all",
+      "exact_scope": "The carcinoma suspicion flowchart and its numbers",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Pathology of the Parathyroid Gland Tran.pdf",
+      "source_location": "Transcript p. 9, RLS p. 22",
+      "local_visible_destination": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E17-EMPH-05",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The example functions of menin and parafibromin and any one MEN1 mutation do not have to be memorized",
+      "source_wording": "you don't have to memorize these example functions",
+      "exact_scope": "Example functions of menin and parafibromin and individual MEN1 mutations",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Pathology of the Parathyroid Gland Tran.pdf",
+      "source_location": "Transcript pp. 11, 14, RLS pp. 27, 36",
+      "local_visible_destination": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E17-EMPH-06",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The gene testing algorithm and the closing summary charts are optional, and items on them that were not covered, such as CASR, AP2S1, and GNA11, will not be asked",
+      "source_wording": "I would never ask you an exam question or expect you to know about those",
+      "exact_scope": "Items on the gene testing algorithm and summary charts that were not covered",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Pathology of the Parathyroid Gland Tran.pdf",
+      "source_location": "Transcript pp. 15–16, RLS pp. 39–41",
+      "local_visible_destination": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E17-EMPH-07",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Ectopic parathyroid tumors are beyond the scope of the lecture, and MEN2B is not covered because it does not affect the parathyroid",
+      "source_wording": "That's a little bit beyond the scope here",
+      "exact_scope": "Ectopic parathyroid tumors and MEN2B",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E17 Pathology of the Parathyroid Gland Tran.pdf",
+      "source_location": "Transcript pp. 1, 12, RLS p. 3",
+      "local_visible_destination": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

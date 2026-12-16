@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R20",
+  "generated_at": "2026-11-09T09:55:03-05:00",
+  "items": [
+    {
+      "emphasis_id": "R20-EMPH-01",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Which 19-nortestosterone progestin has which androgenic or estrogenic effect does not need to be memorized, only that they differ",
+      "source_wording": "I'm not going to tell you that you need to memorize which one is a weak androgen plus anti-estrogenic, and which one has no androgenic and or estrogenic effects. But just be aware that they are different",
+      "exact_scope": "Differences among 19-nortestosterone progestins",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm Tran.pdf",
+      "source_location": "Transcript p. 10; Lecture Slides p. 23",
+      "local_visible_destination": "Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R20-EMPH-02",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The conjugated estrogen daily dose does not need to be memorized",
+      "source_wording": "you don't need to memorize that number",
+      "exact_scope": "Conjugated estrogen daily dose",
+      "qualifiers": [
+        "Slide and transcript give different values"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm Tran.pdf",
+      "source_location": "Transcript p. 15; Lecture Slides p. 36",
+      "local_visible_destination": "Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R20-EMPH-03",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "The finer pattern of GnRH pulse timing and amplitude is for understanding since the interplay is all students need",
+      "source_wording": "that's all you need to know, that you have this very intricate interplay in terms of the timing and the amplitude of the GnRH pulses",
+      "exact_scope": "GnRH pulse figure details",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R20 Sex Hormones Pharm Tran.pdf",
+      "source_location": "Transcript pp. 5–6; Lecture Slides p. 14",
+      "local_visible_destination": "Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

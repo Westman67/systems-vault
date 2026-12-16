@@ -1,0 +1,89 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R21",
+  "title": "Vascular Diseases (Pathology)",
+  "sources": [
+    {
+      "kind": "atlas",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) Atlas.pdf",
+      "size": 5300259,
+      "mtime_ns": 1792012790119712938,
+      "sha256": "8152b5cbf7ea5cbba74a77eabc3da4023c97e15a9d3e18efbb11e99a73f188f4",
+      "page_count": 19
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) Lecture Slides.pdf",
+      "size": 20332735,
+      "mtime_ns": 1792015091937685966,
+      "sha256": "45652d0d24a4e861b54dabcbc1dcd848c634644b8e3dc3444b42abee68517bb9",
+      "page_count": 24
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) RLS.pdf",
+      "size": 4282281,
+      "mtime_ns": 1792012789233485318,
+      "sha256": "d140f8b7a8b384948f93260f557a97d4507a47cdc31ccabb0b21ee9b2903b336",
+      "page_count": 45
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R21 Renal Pathology - Vascular Diseases (Pathology) Tran.pdf",
+      "size": 46722,
+      "mtime_ns": 1792158949736998010,
+      "sha256": "c9a2a1f12e698685c7af5630bdbe8a3e3d068c96f45214b591b58747e4511c94",
+      "page_count": 7
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R21 - Vascular Diseases (Pathology)/R21 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R21 - Vascular Diseases (Pathology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-16T10:47:15-04:00",
+    "source_cautions": [
+      "The recovered seven-page professor transcript was reconciled; no explicit lecture-specific exam-priority instruction was found."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R21 - Vascular Diseases (Pathology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R21 - Vascular Diseases (Pathology)/_pictures-by-lecture.json",
+    "candidates_inspected": 88,
+    "selected": 7,
+    "exact_duplicates_skipped": 0,
+    "near_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R21",
+    "handoff_note": "43 user-supplied image captures present; quiz audit/import is a separate requested workflow."
+  }
+}

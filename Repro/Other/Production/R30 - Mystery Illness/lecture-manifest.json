@@ -1,0 +1,138 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, transcript, intro video transcript, intro notes, and labs handout reconciled into the canonical note and routed study layers. The handout and intro notes carry the same labs and discussion questions and a 23-year-old variation that differs from the RLS 18-year-old, and the difference is recorded as a source conflict. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R30",
+  "title": "Mystery Illness",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness RLS.pdf",
+      "size": 2158132,
+      "mtime_ns": 1794491615116010959,
+      "sha256": "ae714b306f9a3e25ea77b69a9657e314a7092de1be6d5ff281dfaffe568dd84c",
+      "page_count": 85
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Lecture Slides.pdf",
+      "size": 20053070,
+      "mtime_ns": 1794491615108843118,
+      "sha256": "36f2a126ec1fbd91f11b048705477f612dccdacd6409611ae2952c71e4191327",
+      "page_count": 46
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "size": 111062,
+      "mtime_ns": 1794491615112210396,
+      "sha256": "b487e8f1ca463a55f396ae5263b83c3ca7617fa004509456160309f35afcec31",
+      "page_count": 17
+    },
+    {
+      "kind": "video_transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Intro Tran.pdf",
+      "size": 21059,
+      "mtime_ns": 1794491615081152572,
+      "sha256": "f2b7425ec3c73ff6b3c4bcef6dcf5a6e95be98a2916cd05072053a50c72475d8",
+      "page_count": 4
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Intro Notes.pdf",
+      "size": 97246,
+      "mtime_ns": 1794491615076728770,
+      "sha256": "0cd78ec139eccffbbbfad4ba4b58ac2f74e84916971f2fafb5dd8770257ab211",
+      "page_count": 1
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
+    "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Clinical.md",
+      "Repro/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Flushing Differential by Systemic Cause.md",
+      "Repro/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Paroxetine.md",
+      "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md"
+    ],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Neonatal and Menopausal Conditions.md",
+      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R30 - Mystery Illness/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-12T14:10:47.302740-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R30",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R30/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "ae714b306f9a3e25ea77b69a9657e314a7092de1be6d5ff281dfaffe568dd84c"
+    },
+    "image_count": 24,
+    "reviewed_count": 24,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "FSH and Estradiol Around Final Menstrual Period - Diagram.png",
+      "Functional Hypothalamic Amenorrhea Axis Changes - Diagram.png",
+      "Hot Flash Thermoregulatory Physiology - Diagram.png",
+      "Hypothalamic Pituitary Ovarian Axis - Diagram.png",
+      "Menopause Two Key Physiological Changes full slide - Diagram.png",
+      "Menopause-related Symptoms Table - Diagram.png",
+      "Vaginal Epithelium Premenopausal vs Postmenopausal - Diagram.png",
+      "Womans Lifetime Perimenopause and Menopause - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R30",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R30",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R30"
+  },
+  "unavailable_sources": [
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Labs and Discussion.docx",
+      "size": 18302,
+      "mtime_ns": 1794491615119384320,
+      "sha256": "9900760ab80f338c05d388507ad0231fbb13bedbb5f7822aad5ff88dcbc45b07",
+      "reason": "File no longer present in Repro/Lectures. The user directed on 2026-11-16 to ignore it for system completion. Teaching already reconciled into the detailed note is retained."
+    }
+  ]
+}

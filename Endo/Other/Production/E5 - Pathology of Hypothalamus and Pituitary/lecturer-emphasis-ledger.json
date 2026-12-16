@@ -1,0 +1,199 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E5",
+  "generated_at": "2026-11-25T13:17:40-05:00",
+  "items": [
+    {
+      "emphasis_id": "E5-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Bilateral hemianopia (bitemporal) is the visual defect of a pituitary mass to memorize",
+      "source_wording": "bilateral hemionopoeia, that's one that you should really try to memorize",
+      "exact_scope": "Bitemporal visual field defect as the pituitary mass sign",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Apoplexy should be suspected from a sudden worst headache with visual defects in a patient with pituitary disease, a medical and surgical emergency",
+      "source_wording": "if you see the combination of these, especially if you know the patient had history, either of hypophysitis, or PitNET, immediately suspect apoplexy. Why? Because majority of these cases, these are medical emergencies, surgical emergency",
+      "exact_scope": "Recognition of pituitary apoplexy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 9, Lecture Slides p. 21",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know micro versus macro adenoma for radiologic classification",
+      "source_wording": "just as long as you remember micro and macro, you're good",
+      "exact_scope": "Micro under 1 cm versus macro over 1 cm only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 11, Lecture Slides p. 27",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know that prolactin secretion is controlled by dopamine, so prolactin is not always from a pituitary tumor",
+      "source_wording": "The major mechanism of control is suppression by dopamine. So, you would imagine if there is any lesion within hypothalamus or stalk that interrupts this suppression by dopamine, you will have increased prolactin",
+      "exact_scope": "Dopamine control of prolactin and the stalk effect",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 2, Lecture Slides p. 4",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish adamantinomatous and papillary craniopharyngiomas by age, histology, genetics, and cysts",
+      "source_wording": "The difference between childhood tumors and adulthood tumors, not just in age, but also in histological appearance",
+      "exact_scope": "Adamantinomatous versus papillary craniopharyngioma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 13, Lecture Slides p. 33",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Prolactinoma is the most common functional PitNET and gonadotroph tumor is the most common nonfunctioning PitNET",
+      "source_wording": "Prolactinoma is most common, and this is the most common clinically functional tumor. While gonadotroph tumor is the most common non-functional tumor",
+      "exact_scope": "Most common functional and nonfunctioning PitNET",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 11, Lecture Slides p. 28",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-07",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The genes of congenital pituitary anomalies need not be memorized",
+      "source_wording": "Majority are related to the genetic mutations, no need to memorize those genes",
+      "exact_scope": "Genes of congenital pituitary anomalies only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-08",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The GNAS and USP8 mutation associations need not be memorized",
+      "source_wording": "These are more common for corticotroph tumors, but you don't need to memorize that",
+      "exact_scope": "GNAS and USP8 mutation associations only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 10, Lecture Slides p. 23",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-09",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The densely and sparsely granulated subtypes need not be memorized",
+      "source_wording": "sometimes the subtypes, densely granulated, sparsely granulated subtypes, I don't think you need to memorize those",
+      "exact_scope": "Granulation subtypes only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 10, Lecture Slides p. 25",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E5-EMPH-10",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Memorizing the giant adenoma category and detailed patterns of tumor extension is unnecessary",
+      "source_wording": "just as long as you remember micro and macro, you're good ... I don't know that it's so relevant to you",
+      "exact_scope": "Giant adenoma category and tumor extension patterns",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E5 Pathology of Hypothalamus and Pituitary Tran.pdf",
+      "source_location": "Transcript p. 11, Lecture Slides p. 27",
+      "local_visible_destination": "Endo/Lecture/E5 Pathology of Hypothalamus and Pituitary - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

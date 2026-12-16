@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "lecture_id": "EX.1",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System",
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/3rd week of gestation.png",
+      "sha256": "d79ee06afb4fbe15463f3bb7150bcd578ca188b7dcbb2111f50cf84ba94c47a2",
+      "status": "integrated",
+      "teaching_role": "thyroid descent along the thyroglossal duct",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroid descent.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Adrenal Gland Development.png",
+      "sha256": "df496f21cf97b3f858b9a3d2cab19ef471d019e79ebef64b92302e708327f1b0",
+      "status": "excluded",
+      "teaching_role": "timeline of adrenal zone development",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Adrenal gland development.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Chemical Messengers.png",
+      "sha256": "57428a44d810af0b1a86b1054aa0ba0dc76c796e6f4aad8a175df45f8012a770",
+      "status": "excluded",
+      "teaching_role": "source table for the thyroid comparison",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Chemical messengers table.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Craniopharyngiomas.png",
+      "sha256": "2388e819c861d1d5c0c6e8634d2a700fe3f4a3ab6a31a55dfaf3c183e06b45b6",
+      "status": "excluded",
+      "teaching_role": "MRI of the suprasellar tumor with the box text",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Craniopharyngioma MRI.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Ectopic Thyroid tissue.png",
+      "sha256": "a58825e274b883d2100e27ae699bc71f2ffd82ead9254a461c4490d6a5d3766a",
+      "status": "integrated",
+      "teaching_role": "clinical photo of lingual thyroid",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Ectopic thyroid tissue.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Hormone Signaling Types.png",
+      "sha256": "306981f6e8e529984eb144a4d50c9ed57affa948136b5845f42772011b5aac54",
+      "status": "integrated",
+      "teaching_role": "source table for the thyroid comparison",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.3 - General Principles of Endocrinology, Receptors and Hormone Action/Hormone signaling types.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded in the comparator as the hormone signaling types box, filed in the EX.1 pictures folder but belonging to the EX.3 brick, embedded in the EX.3 note at the user's direction"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Mature Pituitary Glands.png",
+      "sha256": "d0e145b3999d897a2b43d8052cba82bf7b8e0da07b493234cba376b998a20649",
+      "status": "excluded",
+      "teaching_role": "portal blood system between hypothalamus and anterior pituitary",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Mature pituitary gland.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Pancreatic Divisium .png",
+      "sha256": "34251067eb6e3c96753b1eaf3a19e0b4f4e1f1fba15b5f7fdeaf8a701b735c1d",
+      "status": "excluded",
+      "teaching_role": "bud fusion and rotation anomalies",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Pancreatic bud development.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Parathyroid Glands.png",
+      "sha256": "1de29fa81736cc7a6d156ae8d31a0ae779e5a7b1cb12c00a0da77b05f62e38dc",
+      "status": "irrelevant",
+      "teaching_role": "",
+      "destinations": [],
+      "derivatives": [],
+      "duplicate_of": null,
+      "reason": "Text-only crop that repeats the parathyroid development bullets already in the note"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Pituitary Development.png",
+      "sha256": "241101d8620a6f23a1ba913adf12a138ad2e4b71a43fea192755ceedb3301186",
+      "status": "integrated",
+      "teaching_role": "show oral ectoderm and diencephalic origins of the two lobes",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Pituitary development.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Unchanged media copy embedded beside the teaching it illustrates, with the brick's own labels and no added claim"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Rathke Crystal Crests.png",
+      "sha256": "fbdce527e68cecc6554d117b32e5415e5075082ca8fe97281d66c0c282e1ec10",
+      "status": "excluded",
+      "teaching_role": "MRI recognition of a Rathke cleft cyst",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Rathke cleft cyst MRI.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Some hormones and their cells of origin.png",
+      "sha256": "c6d4cf8b3be0ba3f0569128789215489d54d30482499c3c97959f19bc25b8b44",
+      "status": "irrelevant",
+      "teaching_role": "",
+      "destinations": [],
+      "derivatives": [],
+      "duplicate_of": null,
+      "reason": "Table that repeats the note's own hormone and cell of origin table"
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.1 Development of the Endocrine System/Thyroglossal duct.png",
+      "sha256": "5e206379e5419d009fd714ab9848ecf4281a4549797cfb068dfe2c73d819b256",
+      "status": "excluded",
+      "teaching_role": "recognition of a midline neck cyst",
+      "destinations": [
+        "Endo/Lecture/EX RXBricks/EX.1 Development of the Endocrine System - Detailed Notes.md"
+      ],
+      "derivatives": [
+        "Endo/Other/Media/EX.1 - Development of the Endocrine System/Thyroglossal duct cyst.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Excluded from detailed note per E0 Brick scope (supplementary box / non-question Brick content not quizzed); media derivative retained for shared notes"
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

@@ -1,0 +1,961 @@
+{
+  "schema_version": 1,
+  "system": "Endo",
+  "layer": "Drugs",
+  "input_notes": [
+    {
+      "path": "Endo/Study Material/Drugs/Acarbose.md",
+      "sha256": "0288e37df68ec3d9d143fc75288ae7ea4540823cb703594218c2ed518663d58e"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "sha256": "69f5423012dd89f5d03f3cb6d326954b4d04edd66843cfbc4c17227623999bd1"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "sha256": "32dd7f70d69cc34e51e6242871cd7e6668da58570d81886398daa01a230afc86"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "sha256": "9c400a47b19184b9ec17538c3848913145130ec7eb204ec6c1bffda5e6f70066"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "sha256": "f7ceaad4cb778c0511619a04a8b135b5e6cea97e683e32f287846b6f6656a5ce"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Etomidate.md",
+      "sha256": "ece4097ee76eff1c2ccf532697acfe34cf3527be0ce1baae55389a81224ebc6d"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Exenatide.md",
+      "sha256": "33d3126c403bce190e99d341986d588c5cf2943fdc2340034bfa892ce2c20765"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Glyburide.md",
+      "sha256": "710e4800d60d245149271f6c206e2d572ac72f8bc6c76c03cb12a7df8e0160f9"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Insulin.md",
+      "sha256": "2bbeb4bfbff904acb76781514238310b9fb0cd7865324f7245a16f2d43c75e4b"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Ketoconazole.md",
+      "sha256": "f8712e9ad457c2030b8a024c00a4f23729446447a6420afc6680cb1c52acb577"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Metformin.md",
+      "sha256": "2ed555288b817b56d4d7c8cda3e00b10735ea2619b8ea3ac8fff9977534d8cea"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Metyrapone.md",
+      "sha256": "1f4abaed93989c15de108934e0e2b48a745bce73a757568ef7a019a5b2f3226e"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Mifepristone.md",
+      "sha256": "e868c054eeef69331910f0ec60304f2c584a13ca242daed6dc4c27c7a9569d0a"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "sha256": "205db6feee15ee6093a3cc9d35ea812414d764571be73aa376b7dc815a1aef3e"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Pramlintide.md",
+      "sha256": "9cfe222625d8252661a2769dedb46da25cf1b730bbf1061dca150c18d813916c"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Semaglutide.md",
+      "sha256": "ec2287ec62910e166443645108341fc1bea572e3fb241fa331cacb3879a5f939"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "sha256": "b6d4360c0ea89c781fbde835e4df9dc4962704b297dd9675dee7ceb35c0f320f"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Teplizumab.md",
+      "sha256": "550ca70bae51cce5a778c039d361b20e8d9047037fe0c0c2a01e466be23f3ea2"
+    },
+    {
+      "path": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "sha256": "84bd6f010ff29e8d97d8c41e614cdb0f183c0357379c001522ea0e548798eee9"
+    }
+  ],
+  "output_path": "Endo/Study Material/Drugs/Completed/Endo Drugs - Completed.md",
+  "output_sha256": "0b0e7f70f7ab8c3877a429c1b4b3e89cab6fb3ad33957aa139329f49d873e0ff",
+  "source_visuals": [],
+  "items": [
+    {
+      "id": "Drugs-acarbose-01",
+      "source_note": "Endo/Study Material/Drugs/Acarbose.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-acarbose-02",
+      "source_note": "Endo/Study Material/Drugs/Acarbose.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-acarbose-03",
+      "source_note": "Endo/Study Material/Drugs/Acarbose.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-acarbose-04",
+      "source_note": "Endo/Study Material/Drugs/Acarbose.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-acarbose-05",
+      "source_note": "Endo/Study Material/Drugs/Acarbose.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-acarbose-06",
+      "source_note": "Endo/Study Material/Drugs/Acarbose.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-acarbose-07",
+      "source_note": "Endo/Study Material/Drugs/Acarbose.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-acarbose-08",
+      "source_note": "Endo/Study Material/Drugs/Acarbose.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-bromocriptine-01",
+      "source_note": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "5. A central dopaminergic agent",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-bromocriptine-02",
+      "source_note": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "5. A central dopaminergic agent",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-bromocriptine-03",
+      "source_note": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "5. A central dopaminergic agent",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-bromocriptine-04",
+      "source_note": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "5. A central dopaminergic agent",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-bromocriptine-05",
+      "source_note": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "5. A central dopaminergic agent",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-bromocriptine-06",
+      "source_note": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "5. A central dopaminergic agent",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-bromocriptine-07",
+      "source_note": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "5. A central dopaminergic agent",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-bromocriptine-08",
+      "source_note": "Endo/Study Material/Drugs/Bromocriptine.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "5. A central dopaminergic agent",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-canagliflozin-01",
+      "source_note": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-canagliflozin-02",
+      "source_note": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-canagliflozin-03",
+      "source_note": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-canagliflozin-04",
+      "source_note": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-canagliflozin-05",
+      "source_note": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-canagliflozin-06",
+      "source_note": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-canagliflozin-07",
+      "source_note": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-canagliflozin-08",
+      "source_note": "Endo/Study Material/Drugs/Canagliflozin.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-dapagliflozin-01",
+      "source_note": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-dapagliflozin-02",
+      "source_note": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-dapagliflozin-03",
+      "source_note": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-dapagliflozin-04",
+      "source_note": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-dapagliflozin-05",
+      "source_note": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-dapagliflozin-06",
+      "source_note": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-dapagliflozin-07",
+      "source_note": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-dapagliflozin-08",
+      "source_note": "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-empagliflozin-01",
+      "source_note": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-empagliflozin-02",
+      "source_note": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-empagliflozin-03",
+      "source_note": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-empagliflozin-04",
+      "source_note": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-empagliflozin-05",
+      "source_note": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-empagliflozin-06",
+      "source_note": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-empagliflozin-07",
+      "source_note": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-empagliflozin-08",
+      "source_note": "Endo/Study Material/Drugs/Empagliflozin.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "4. Blocking glucose absorption and renal reabsorption",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-etomidate-01",
+      "source_note": "Endo/Study Material/Drugs/Etomidate.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Lowering or blocking cortisol",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-exenatide-01",
+      "source_note": "Endo/Study Material/Drugs/Exenatide.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-exenatide-02",
+      "source_note": "Endo/Study Material/Drugs/Exenatide.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-exenatide-03",
+      "source_note": "Endo/Study Material/Drugs/Exenatide.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-exenatide-04",
+      "source_note": "Endo/Study Material/Drugs/Exenatide.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-exenatide-05",
+      "source_note": "Endo/Study Material/Drugs/Exenatide.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-exenatide-06",
+      "source_note": "Endo/Study Material/Drugs/Exenatide.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-exenatide-07",
+      "source_note": "Endo/Study Material/Drugs/Exenatide.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-exenatide-08",
+      "source_note": "Endo/Study Material/Drugs/Exenatide.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-glyburide-01",
+      "source_note": "Endo/Study Material/Drugs/Glyburide.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-glyburide-02",
+      "source_note": "Endo/Study Material/Drugs/Glyburide.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-glyburide-03",
+      "source_note": "Endo/Study Material/Drugs/Glyburide.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-glyburide-04",
+      "source_note": "Endo/Study Material/Drugs/Glyburide.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-glyburide-05",
+      "source_note": "Endo/Study Material/Drugs/Glyburide.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-glyburide-06",
+      "source_note": "Endo/Study Material/Drugs/Glyburide.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-glyburide-07",
+      "source_note": "Endo/Study Material/Drugs/Glyburide.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-glyburide-08",
+      "source_note": "Endo/Study Material/Drugs/Glyburide.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-insulin-01",
+      "source_note": "Endo/Study Material/Drugs/Insulin.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-insulin-02",
+      "source_note": "Endo/Study Material/Drugs/Insulin.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-insulin-03",
+      "source_note": "Endo/Study Material/Drugs/Insulin.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-insulin-04",
+      "source_note": "Endo/Study Material/Drugs/Insulin.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-insulin-05",
+      "source_note": "Endo/Study Material/Drugs/Insulin.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-insulin-06",
+      "source_note": "Endo/Study Material/Drugs/Insulin.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-insulin-07",
+      "source_note": "Endo/Study Material/Drugs/Insulin.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-insulin-08",
+      "source_note": "Endo/Study Material/Drugs/Insulin.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-ketoconazole-01",
+      "source_note": "Endo/Study Material/Drugs/Ketoconazole.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Lowering or blocking cortisol",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metformin-01",
+      "source_note": "Endo/Study Material/Drugs/Metformin.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metformin-02",
+      "source_note": "Endo/Study Material/Drugs/Metformin.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metformin-03",
+      "source_note": "Endo/Study Material/Drugs/Metformin.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metformin-04",
+      "source_note": "Endo/Study Material/Drugs/Metformin.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metformin-05",
+      "source_note": "Endo/Study Material/Drugs/Metformin.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metformin-06",
+      "source_note": "Endo/Study Material/Drugs/Metformin.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metformin-07",
+      "source_note": "Endo/Study Material/Drugs/Metformin.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metformin-08",
+      "source_note": "Endo/Study Material/Drugs/Metformin.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-metyrapone-01",
+      "source_note": "Endo/Study Material/Drugs/Metyrapone.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Lowering or blocking cortisol",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-mifepristone-01",
+      "source_note": "Endo/Study Material/Drugs/Mifepristone.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "6. Lowering or blocking cortisol",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pioglitazone-01",
+      "source_note": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pioglitazone-02",
+      "source_note": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pioglitazone-03",
+      "source_note": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pioglitazone-04",
+      "source_note": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pioglitazone-05",
+      "source_note": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pioglitazone-06",
+      "source_note": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pioglitazone-07",
+      "source_note": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pioglitazone-08",
+      "source_note": "Endo/Study Material/Drugs/Pioglitazone.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "3. Lowering hepatic output and insulin resistance",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pramlintide-01",
+      "source_note": "Endo/Study Material/Drugs/Pramlintide.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pramlintide-02",
+      "source_note": "Endo/Study Material/Drugs/Pramlintide.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pramlintide-03",
+      "source_note": "Endo/Study Material/Drugs/Pramlintide.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pramlintide-04",
+      "source_note": "Endo/Study Material/Drugs/Pramlintide.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pramlintide-05",
+      "source_note": "Endo/Study Material/Drugs/Pramlintide.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pramlintide-06",
+      "source_note": "Endo/Study Material/Drugs/Pramlintide.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pramlintide-07",
+      "source_note": "Endo/Study Material/Drugs/Pramlintide.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-pramlintide-08",
+      "source_note": "Endo/Study Material/Drugs/Pramlintide.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-semaglutide-01",
+      "source_note": "Endo/Study Material/Drugs/Semaglutide.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-semaglutide-02",
+      "source_note": "Endo/Study Material/Drugs/Semaglutide.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-semaglutide-03",
+      "source_note": "Endo/Study Material/Drugs/Semaglutide.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-semaglutide-04",
+      "source_note": "Endo/Study Material/Drugs/Semaglutide.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-semaglutide-05",
+      "source_note": "Endo/Study Material/Drugs/Semaglutide.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-semaglutide-06",
+      "source_note": "Endo/Study Material/Drugs/Semaglutide.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-semaglutide-07",
+      "source_note": "Endo/Study Material/Drugs/Semaglutide.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-semaglutide-08",
+      "source_note": "Endo/Study Material/Drugs/Semaglutide.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-sitagliptin-01",
+      "source_note": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-sitagliptin-02",
+      "source_note": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-sitagliptin-03",
+      "source_note": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-sitagliptin-04",
+      "source_note": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-sitagliptin-05",
+      "source_note": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-sitagliptin-06",
+      "source_note": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-sitagliptin-07",
+      "source_note": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-sitagliptin-08",
+      "source_note": "Endo/Study Material/Drugs/Sitagliptin.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-teplizumab-01",
+      "source_note": "Endo/Study Material/Drugs/Teplizumab.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-teplizumab-02",
+      "source_note": "Endo/Study Material/Drugs/Teplizumab.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-teplizumab-03",
+      "source_note": "Endo/Study Material/Drugs/Teplizumab.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-teplizumab-04",
+      "source_note": "Endo/Study Material/Drugs/Teplizumab.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-teplizumab-05",
+      "source_note": "Endo/Study Material/Drugs/Teplizumab.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-teplizumab-06",
+      "source_note": "Endo/Study Material/Drugs/Teplizumab.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-teplizumab-07",
+      "source_note": "Endo/Study Material/Drugs/Teplizumab.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-teplizumab-08",
+      "source_note": "Endo/Study Material/Drugs/Teplizumab.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "1. Replacing insulin and delaying type 1 diabetes",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-tirzepatide-01",
+      "source_note": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "source_excerpt": "Overview",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-tirzepatide-02",
+      "source_note": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "source_excerpt": "Rapid recall",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-tirzepatide-03",
+      "source_note": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "source_excerpt": "Key facts",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-tirzepatide-04",
+      "source_note": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "source_excerpt": "Mechanism",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-tirzepatide-05",
+      "source_note": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "source_excerpt": "Clinical use",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-tirzepatide-06",
+      "source_note": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "source_excerpt": "Adverse effects and cautions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-tirzepatide-07",
+      "source_note": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "source_excerpt": "Distinguishing features",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    },
+    {
+      "id": "Drugs-tirzepatide-08",
+      "source_note": "Endo/Study Material/Drugs/Tirzepatide.md",
+      "source_excerpt": "Lecture conclusions",
+      "destination_heading": "2. Driving insulin secretion and incretin tone",
+      "status": "mapped"
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": true,
+  "validation_timestamp_utc": "2026-12-13T15:39:55Z"
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E34",
+  "title": "Endocrine Mystery Illness Exercise",
+  "lecturer": "Michael Goldberg, MD",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise RLS.pdf",
+      "size": 1126043,
+      "mtime_ns": 1796925854643943923,
+      "sha256": "ec5731b4054a90ab65eeafbc8014ce5d651fa91efae0b8d8632ee92e995a7b26",
+      "page_count": 35
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Notes.pdf",
+      "size": 219412,
+      "mtime_ns": 1796925814587162687,
+      "sha256": "fb42c677c56bde37bae94c9b0bf8f092552f493399502be310689f0b9b1aa958",
+      "page_count": 2
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E34 Endocrine Mystery Illness Exercise Tran.pdf",
+      "size": 30780,
+      "mtime_ns": 1796925776306241397,
+      "sha256": "51d15c30cbf4d4e406827d03af2174e2263bbfc588e7d5efb0c125b202fc0e63",
+      "page_count": 6
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E34 Endocrine Mystery Illness Exercise - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md",
+      "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Clinical.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [],
+    "drugs": [
+      "Endo/Study Material/Drugs/Bromocriptine.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E34 - Endocrine Mystery Illness Exercise/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-11T11:25:00-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E34",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E34/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "ec5731b4054a90ab65eeafbc8014ce5d651fa91efae0b8d8632ee92e995a7b26"
+    },
+    "image_count": 18,
+    "reviewed_count": 18,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Hyperprolactinemia Mechanisms by Level - Diagram.png",
+      "Hyperprolactinemia-Induced Hypogonadism Mechanism - Diagram.png",
+      "Estrogen Regulation of Bone Remodeling - Diagram.png",
+      "Large Sellar Mass Gadolinium MRI with caption - Radiograph.png",
+      "Lactotroph Macroadenoma Shrinkage with Cabergoline with caption - Radiograph.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E34 - Endocrine Mystery Illness Exercise",
+    "note": "Existing study-visual export reused after hash and visual verification"
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Core pituitary and MEN-1 visuals already curated in E4, E5, E6, E8, E11, E17 and E34 study visuals."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E34",
+    "note": "16 quiz-eligible PNG captures present in manual E34 folder."
+  }
+}

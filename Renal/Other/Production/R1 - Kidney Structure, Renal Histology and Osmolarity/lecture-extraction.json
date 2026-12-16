@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "lecture_id": "R1",
+  "generated_at": "2026-09-29T13:45:55-04:00",
+  "sources": [
+    {
+      "code": "S1",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Kidney Structure Quiz.pdf",
+      "size": 401205,
+      "mtime_ns": 1790698168662238947,
+      "sha256": "49ab6b2b379bffec064205cd00dedb27ae9d9dbcd002a7f61a72fe0b18bf3d09",
+      "page_count": 4,
+      "kind": "practice-material"
+    },
+    {
+      "code": "S2",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Kidney Structure Tran.pdf",
+      "size": 27181,
+      "mtime_ns": 1790698194229791194,
+      "sha256": "005bf8c3fc57a43b7479263baab42cf20e3071b1d07809cc2892bb4506575b45",
+      "page_count": 3,
+      "kind": "transcript"
+    },
+    {
+      "code": "S3",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Osmolarity and Osmolarity Biochemistry Tran.pdf",
+      "size": 29754,
+      "mtime_ns": 1790698335266096152,
+      "sha256": "a0beb67a429e3d95b06b237234f63fddd04e1299534d387c17e76669c20a16c1",
+      "page_count": 4,
+      "kind": "transcript"
+    },
+    {
+      "code": "S4",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Renal Histology Tran.pdf",
+      "size": 38352,
+      "mtime_ns": 1790698275763360883,
+      "sha256": "25b87e3e96d267e52239909519ad6c3244282f8f64860f460236df00ab04eff8",
+      "page_count": 5,
+      "kind": "transcript"
+    },
+    {
+      "code": "S5",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure Lecture Slides.pdf",
+      "size": 6028581,
+      "mtime_ns": 1790700694048402269,
+      "sha256": "409b118492bca8e1a60299f815eaa72b40b27c01bd45a7dc8c6c2c1bc7969db9",
+      "page_count": 7,
+      "kind": "annotated-slides"
+    },
+    {
+      "code": "S6",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure.pdf",
+      "size": 1518887,
+      "mtime_ns": 1790698168508595123,
+      "sha256": "8513256d8e58a00687b8090829e4e03f114f564dabff91e30e3edef203b92091",
+      "page_count": 9,
+      "kind": "rls"
+    },
+    {
+      "code": "S7",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology Lecture Slides.pdf",
+      "size": 24941250,
+      "mtime_ns": 1790702031053084011,
+      "sha256": "72aa1b397db0edf64b6f3838179b511e0baef4d9ca4b98845ae98f5536d5a4fe",
+      "page_count": 10,
+      "kind": "annotated-slides"
+    },
+    {
+      "code": "S8",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology.pdf",
+      "size": 1968652,
+      "mtime_ns": 1790698170175053315,
+      "sha256": "3636356c86bc8b86e4ac579e0fde04f36fa0f62ae91afc2b050913860843e522",
+      "page_count": 14,
+      "kind": "rls"
+    },
+    {
+      "code": "S9",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R1.3 Review - Osmolarity and Osmolarity Biochemistry.pdf",
+      "size": 1348155,
+      "mtime_ns": 1790698170649061327,
+      "sha256": "9f40e036b0ecd639e8da0045767a7533ce12473d054dada2ae83dd97dcc1fd0c",
+      "page_count": 15,
+      "kind": "rls"
+    }
+  ],
+  "page_count": 71,
+  "units": [
+    {
+      "source_code": "S1",
+      "pages": [
+        1
+      ],
+      "teaching": "Questions 1–5, alternatives, three layers, size and charge, small solute radii, protein distractor, vessel sequence",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Supplied structure self-assessment review",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S1",
+      "pages": [
+        2
+      ],
+      "teaching": "Questions 6–8, secondary-bed role, long-loop sequence and epithelial contrasts",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Supplied structure self-assessment review",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S1",
+      "pages": [
+        3
+      ],
+      "teaching": "Answer key and expanded arterial/capillary/venous diagram",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Blood flow",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S1",
+      "pages": [
+        4
+      ],
+      "teaching": "Additional cortical and juxtamedullary teaching, proportions, location typo context",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Filtrate flow and nephron types",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S2",
+      "pages": [
+        1
+      ],
+      "teaching": "Gross position, size, regions, nephron count and first vascular bed",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Kidney structure and two flow routes",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S2",
+      "pages": [
+        2
+      ],
+      "teaching": "Second vascular bed, tubular sequence, collecting numbers, corpuscle, pedicels, barrier dimensions and constituents",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Renal corpuscle and filtration barrier",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S2",
+      "pages": [
+        3
+      ],
+      "teaching": "Charge/size qualifiers, exact emphasis cue, external and luminal SEM surfaces",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Interpret the size and charge graph",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S3",
+      "pages": [
+        1
+      ],
+      "teaching": "Solute, solvent, electrolyte, osmoles, NaCl/glucose/MgCl2, mass-denominator calculations",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Count particles after dissociation",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S3",
+      "pages": [
+        2
+      ],
+      "teaching": "Volume calculations, water density, 37 C precision, measurement usage, tonicity categories",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Mass versus volume denominators",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S3",
+      "pages": [
+        3
+      ],
+      "teaching": "Effective versus ineffective osmoles, permeability context, charge versus particle accounting",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Tonicity requires a membrane context",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S3",
+      "pages": [
+        4
+      ],
+      "teaching": "Four mEq worked calculations",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Milliequivalents count charge",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S4",
+      "pages": [
+        1
+      ],
+      "teaching": "Intro nomenclature, cortex, medulla, rays, corpuscle layers",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Begin with regional landmarks",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S4",
+      "pages": [
+        2
+      ],
+      "teaching": "Tuft nuclei, mesangial functions, proximal/distal comparison and macula densa",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Cortical structures and tubular discrimination",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S4",
+      "pages": [
+        3
+      ],
+      "teaching": "Urinary continuity and vessel tracing, parent artery route",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Urinary pole, vascular pole, and afferent identification",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S4",
+      "pages": [
+        4
+      ],
+      "teaching": "JG renin, A–F TEM key and fused basal lamina, cortical/juxtamedullary loop cartoons, outer-medullary field",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Filtration apparatus on transmission electron microscopy",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S4",
+      "pages": [
+        5
+      ],
+      "teaching": "Mitochondria, collecting-cell borders, ureter layers, bladder urothelium and stroma",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Medulla on electron and light microscopy",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S5",
+      "pages": [
+        1
+      ],
+      "teaching": "Title and body-position source annotations",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Position, gross regions, and drainage",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S5",
+      "pages": [
+        2
+      ],
+      "teaching": "Gross region labels and blood versus urinary drainage",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Position, gross regions, and drainage",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S5",
+      "pages": [
+        3
+      ],
+      "teaching": "Nephron count and cortical glomeruli",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Filtrate flow and nephron types",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S5",
+      "pages": [
+        4
+      ],
+      "teaching": "Vascular/tubular comparison, collecting numbers, yellow squamous-versus-cuboidal teaching",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Filtrate flow and nephron types",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S5",
+      "pages": [
+        5
+      ],
+      "teaching": "Corpuscle and podocyte images, mesangial note",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Corpuscle architecture",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S5",
+      "pages": [
+        6
+      ],
+      "teaching": "Yellow additions on collagen/nidogen and three negative-charge sites, slit diaphragm",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Three layers in the direction of filtration",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S5",
+      "pages": [
+        7
+      ],
+      "teaching": "Graph and SEM context",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Interpret the size and charge graph",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S6",
+      "pages": [
+        1
+      ],
+      "teaching": "Title and lecturer identification, administrative material omitted",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Sources reconciled",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S6",
+      "pages": [
+        2,
+        3
+      ],
+      "teaching": "Gross anatomy and kidney regions",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Position, gross regions, and drainage",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S6",
+      "pages": [
+        4,
+        5
+      ],
+      "teaching": "Nephron count, cortex, vascular versus tubular segments",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Kidney structure and two flow routes",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S6",
+      "pages": [
+        6
+      ],
+      "teaching": "Corpuscle and podocyte microscopy",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Corpuscle architecture",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S6",
+      "pages": [
+        7
+      ],
+      "teaching": "Three barrier layers and dimensions",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Three layers in the direction of filtration",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S6",
+      "pages": [
+        8
+      ],
+      "teaching": "Axes and three charge curves",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Interpret the size and charge graph",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S6",
+      "pages": [
+        9
+      ],
+      "teaching": "Luminal fenestrae and external pedicels, 2 micrometer scale and magnification",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Interpret the size and charge graph",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S7",
+      "pages": [
+        1,
+        2
+      ],
+      "teaching": "Intro and annotated cortex/medulla landmarks",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Begin with regional landmarks",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S7",
+      "pages": [
+        3,
+        4
+      ],
+      "teaching": "Capsule layers, space, tuft and mesangial explanations",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Corpuscle architecture",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S7",
+      "pages": [
+        5,
+        6
+      ],
+      "teaching": "PCT/DCT features, terminal distal straight segment, macula densa, urinary pole",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Cortical structures and tubular discrimination",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S7",
+      "pages": [
+        7
+      ],
+      "teaching": "Interlobular-parent tracing and JG cells, TEM introduction",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Urinary pole, vascular pole, and afferent identification",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S7",
+      "pages": [
+        8
+      ],
+      "teaching": "A–F reveal, fused basal lamina, medullary TEM interpretation",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Filtration apparatus on transmission electron microscopy",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S7",
+      "pages": [
+        9
+      ],
+      "teaching": "Thin/thick/collecting distinction and ureter annotation",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Medulla on electron and light microscopy",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S7",
+      "pages": [
+        10
+      ],
+      "teaching": "Umbrella/binucleate cells, interweaving muscle and connective tissue",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Ureter and bladder",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        1
+      ],
+      "teaching": "Intro corpuscle labels and podocyte SEM",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Corpuscle architecture",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        2
+      ],
+      "teaching": "Low-power human kidney specimen 54C",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Begin with regional landmarks",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "teaching": "Sequential identification reveals on the cortical field",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Cortical structures and tubular discrimination",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        7
+      ],
+      "teaching": "Second cortical field and urinary pole, specimen 54A",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Urinary pole, vascular pole, and afferent identification",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        8
+      ],
+      "teaching": "Arteriole tracing to parent interlobular artery",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Urinary pole, vascular pole, and afferent identification",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        9,
+        10
+      ],
+      "teaching": "TEM A–F identification and reveal",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Filtration apparatus on transmission electron microscopy",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        11
+      ],
+      "teaching": "Loop cartoons and medullary TEM",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Medulla on electron and light microscopy",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        12
+      ],
+      "teaching": "Medullary H&E specimen 54C",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Medulla on electron and light microscopy",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        13
+      ],
+      "teaching": "Ureter specimen 56",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Ureter and bladder",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S8",
+      "pages": [
+        14
+      ],
+      "teaching": "Bladder specimen 57A",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Ureter and bladder",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        1,
+        2
+      ],
+      "teaching": "Title and solute-unit outline",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Learning objectives",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        3
+      ],
+      "teaching": "Homeostasis, diagnosis, monitoring, treatment-decision rationale",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Why these measures matter",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        4
+      ],
+      "teaching": "Solute/solvent/electrolyte definitions and conductivity images",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Why these measures matter",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        5,
+        6
+      ],
+      "teaching": "Moles/osmoles and three dissociation examples including Mg charge typo",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Count particles after dissociation",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        7,
+        8
+      ],
+      "teaching": "Osmolality and three worked examples",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Mass versus volume denominators",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        9
+      ],
+      "teaching": "Osmolarity and two worked examples with solvent/solution wording caveat",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Mass versus volume denominators",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        10,
+        11
+      ],
+      "teaching": "Water density precision, temperature, osmometer and clinical usage",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Mass versus volume denominators",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        12,
+        13
+      ],
+      "teaching": "Net water and RBC volume illustrations, nonpenetrating versus total osmoles",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Tonicity requires a membrane context",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        14
+      ],
+      "teaching": "Effective/ineffective table, sodium and urea membrane diagrams, glucose/insulin exception",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Tonicity requires a membrane context",
+      "review_status": "preserved"
+    },
+    {
+      "source_code": "S9",
+      "pages": [
+        15
+      ],
+      "teaching": "Valence formula and four worked examples",
+      "visible_destination": "Renal/Lecture/R1 - Kidney Structure, Renal Histology and Osmolarity/R1 - Detailed Notes.md#Milliequivalents count charge",
+      "review_status": "preserved"
+    }
+  ],
+  "review_method": "Full transcript and text review, slide/annotation/practice figures rendered and inspected, selected dense annotations inspected at full size. No automatic Picture Quiz extraction.",
+  "organism_inventory": {
+    "Bacterium": [],
+    "Virus": [],
+    "Fungus": [],
+    "Parasite": []
+  },
+  "unresolved": [],
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1 Kidney Structure Quiz.pdf": "49ab6b2b379bffec064205cd00dedb27ae9d9dbcd002a7f61a72fe0b18bf3d09",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Kidney Structure Tran.pdf": "005bf8c3fc57a43b7479263baab42cf20e3071b1d07809cc2892bb4506575b45",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Osmolarity and Osmolarity Biochemistry Tran.pdf": "a0beb67a429e3d95b06b237234f63fddd04e1299534d387c17e76669c20a16c1",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1 Review - Renal Histology Tran.pdf": "25b87e3e96d267e52239909519ad6c3244282f8f64860f460236df00ab04eff8",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure Lecture Slides.pdf": "409b118492bca8e1a60299f815eaa72b40b27c01bd45a7dc8c6c2c1bc7969db9",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.1 Review - Kidney Structure.pdf": "8513256d8e58a00687b8090829e4e03f114f564dabff91e30e3edef203b92091",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology Lecture Slides.pdf": "72aa1b397db0edf64b6f3838179b511e0baef4d9ca4b98845ae98f5536d5a4fe",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.2 Review - Renal Histology.pdf": "3636356c86bc8b86e4ac579e0fde04f36fa0f62ae91afc2b050913860843e522",
+    "/Users/chriselwell/Desktop/Renal/Lectures/R1.3 Review - Osmolarity and Osmolarity Biochemistry.pdf": "9f40e036b0ecd639e8da0045767a7533ce12473d054dada2ae83dd97dcc1fd0c"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R38",
+  "generated_at": "2026-10-20T21:32:58-04:00",
+  "items": [
+    {
+      "emphasis_id": "R38-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Rule out acute MI when this patient presents with new CHF.",
+      "source_wording": "What is the most important thing you need to rule out? ... A heart attack, an acute MI ... Very important.",
+      "exact_scope": "The initial rule-out in this new-onset CHF case, not a claim that all dyspnea has the same diagnosis.",
+      "qualifiers": ["The RLS later says serial ECGs and enzymes ruled out MI in this case."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R38 Nephrology Clinical Case Discussion Tran.pdf",
+      "source_location": "Transcript p. 1; RLS p. 3",
+      "local_visible_destination": "Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Clinical.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R38-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Initially resuscitate this profoundly hypotensive unresponsive patient with saline, then reassess for CHF-related overload.",
+      "source_wording": "Someone comes in, they're hypotensive and unresponsive, give them fluid. Absolutely ... this is important stuff.",
+      "exact_scope": "Immediate initial stabilization in the presented case, followed by source-taught caution with sustained high-rate fluids in CHF.",
+      "qualifiers": ["Fluid response may reflect hypovolemia or vasodilation; it does not prove one mechanism."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R38 Nephrology Clinical Case Discussion Tran.pdf",
+      "source_location": "Transcript p. 2; RLS pp. 4–5; Lecture Slides p. 5",
+      "local_visible_destination": "Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Clinical.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R38-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Explain and apply urine sodium, osmolality, urine/plasma creatinine, and FENa to distinguish conservation from tubular injury.",
+      "source_wording": "these numbers are important ... this is really important physiology",
+      "exact_scope": "The four-index prerenal versus intrinsic pattern and its mechanism in this patient.",
+      "qualifiers": ["FENa is percent filtered sodium excreted, not reabsorbed.", "Interpret the table alongside sediment and course, not as universal stand-alone thresholds."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R38 Nephrology Clinical Case Discussion Tran.pdf",
+      "source_location": "Transcript pp. 8–9; RLS p. 18; Lecture Slides p. 18",
+      "local_visible_destination": "Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Diagnostics.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R38-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the acute-dialysis indications and identify refractory overload as the developing concern in this case.",
+      "source_wording": "what are the indications for dialysis? And this is something you really should be aware of. This is important.",
+      "exact_scope": "Refractory K, acidosis, overload, symptomatic uremia, or a dialyzable toxin; application to this patient.",
+      "qualifiers": ["K and acidosis are controlled at the slide's decision point; overload is only a possible impending indication."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R38 Nephrology Clinical Case Discussion Tran.pdf",
+      "source_location": "Transcript pp. 12–13; RLS p. 23; Lecture Slides p. 23",
+      "local_visible_destination": "Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Clinical.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R38-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know ATN initiation, maintenance, and recovery, especially polyuria before full tubular recovery.",
+      "source_wording": "these are the phases of ATN that you should be aware of",
+      "exact_scope": "Source-taught phases, mechanisms, and this patient's diuretic recovery hazard.",
+      "qualifiers": ["The phases are a teaching framework, not a guarantee that each patient follows exact timing."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R38 Nephrology Clinical Case Discussion Tran.pdf",
+      "source_location": "Transcript pp. 13–14; RLS pp. 24–27",
+      "local_visible_destination": "Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Pathology.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R38-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Connect cardiac, pulmonary, infectious, medication, and renal processes as the case's take-home point.",
+      "source_wording": "they're all interconnected ... that's the take-home point of this",
+      "exact_scope": "Integrated interpretation of the R38 case, not an additional unshown diagnosis.",
+      "qualifiers": ["The final patient outcome remains residual renal impairment after clinical stabilization."],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R38 Nephrology Clinical Case Discussion Tran.pdf",
+      "source_location": "Transcript pp. 15–16; RLS p. 30",
+      "local_visible_destination": "Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [{"topic_path": "Renal/Study Material/Topics/Clinical.md", "section": "Emphasized Exam Content"}],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

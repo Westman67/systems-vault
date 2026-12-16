@@ -1,0 +1,124 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E4",
+  "title": "Physiology of the Hypothalamus and Pituitary",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E4 Physiology of the Hypothalamus and Pituitary RLS.pdf",
+      "size": 2163579,
+      "mtime_ns": 1795540678987372794,
+      "sha256": "62a5d34a6f0cad280c9d5189989db84b729e5acb702599dc1e467c398d8810b5",
+      "page_count": 32
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E4 Physiology of the Hypothalamus and Pituitary Notes.pdf",
+      "size": 1628195,
+      "mtime_ns": 1795540679644162528,
+      "sha256": "205268fb12390a9de6be08cb7be7c12d837b3b32e901d7997f7bbd17078ca495",
+      "page_count": 21
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E4 Physiology of the Hypothalamus and Pituitary Lecture Slides.pdf",
+      "size": 5489501,
+      "mtime_ns": 1795548612953580325,
+      "sha256": "ed1ec597bfe2956b4288314e1a2df7311b6e57f5dd4166bb08db03d996ba9359",
+      "page_count": 19
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E4 Physiology of the Hypothalamus and Pituitary Tran.pdf",
+      "size": 75220,
+      "mtime_ns": 1795548422080923015,
+      "sha256": "c5c59d890e74b46767f6a8103b35b8c64f41765a51202a1f11c4507c6e29bacc",
+      "page_count": 11
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
+      "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
+      "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E4 - Physiology of the Hypothalamus and Pituitary/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-25T13:17:40-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E4",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E4/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "62a5d34a6f0cad280c9d5189989db84b729e5acb702599dc1e467c398d8810b5"
+    },
+    "image_count": 21,
+    "reviewed_count": 21,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Anterior Pituitary Portal Circulation - Diagram.png",
+      "Clinically Administered Hypothalamic Factors - Diagram.png",
+      "Environmental Integration of Pituitary Control - Diagram.png",
+      "Glycoprotein Hormone Subunits and Receptors - Diagram.png",
+      "Hypothalamic Factors Controlling Pituitary - Diagram.png",
+      "Hypothalamus and Pituitary Hormone Overview - Diagram.png",
+      "Posterior Pituitary Hormone Release - Diagram.png",
+      "Primary Secondary Tertiary Endocrine Disease - Diagram.png",
+      "Prolactin Physiological Function - Diagram.png",
+      "Prolactin Regulation by TRH and Dopamine - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E4 - Physiology of the Hypothalamus and Pituitary",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E4 - Physiology of the Hypothalamus and Pituitary",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E4 - Physiology of the Hypothalamus and Pituitary/_pictures-by-lecture.json",
+    "candidates_inspected": 280,
+    "selected": 27,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the glycoprotein hormone alpha and beta subunit family",
+      "No library image of primary, secondary, and tertiary disease with long and short loops",
+      "No library image of pulsatile GnRH versus continuous GnRH desensitization",
+      "No library image of environmental integration of pituitary control"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E4",
+    "note": "13 captures in the folder and 0 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

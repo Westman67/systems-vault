@@ -1,0 +1,135 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P38",
+  "title": "Mystery Illness Review Session - Interactive Workshop",
+  "sources": [
+    {
+      "kind": "supplement",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Extra.pdf",
+      "size": 433333,
+      "mtime_ns": 1789066701936008833,
+      "sha256": "7904c8b02acefb10e53093c2e7a0657d52269709a615d9ca90ac154f302196c7",
+      "page_count": 2
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf",
+      "size": 4698846,
+      "mtime_ns": 1789066557964419369,
+      "sha256": "f3dd9cf04cbe595e135aaef1382841df1b3aa6030672752d8f65b32bf74eecac",
+      "page_count": 43
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf",
+      "size": 135501,
+      "mtime_ns": 1789217522182542652,
+      "sha256": "50ee75bfc4115aad7d3ff65e8650952a373c4ccf36f02a2b988d49e938eddf12",
+      "page_count": 52
+    }
+  ],
+  "source_slide_count": 43,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "detailed_notes": "Pulmonary/Lecture/P38 - Mystery Illness Review Session - Interactive Workshop/P38 - Detailed Notes.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How cystic fibrosis connects genetics obstruction infection and gas exchange.md",
+      "Pulmonary/Study Material/Concepts/How CFTR mutation class predicts modulator responsiveness.md"
+    ],
+    "drugs": [
+      "Pulmonary/Study Material/Drugs/Dornase alfa.md",
+      "Pulmonary/Study Material/Drugs/Hypertonic saline.md",
+      "Pulmonary/Study Material/Drugs/Elexacaftor-tezacaftor-ivacaftor.md",
+      "Pulmonary/Study Material/Drugs/Tezacaftor-ivacaftor.md",
+      "Pulmonary/Study Material/Drugs/Lumacaftor-ivacaftor.md",
+      "Pulmonary/Study Material/Drugs/Vanzacaftor-tezacaftor-deutivacaftor.md",
+      "Pulmonary/Study Material/Drugs/Ivacaftor.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How cystic fibrosis integrates genetics physiology infection and precision therapy.md"
+    ],
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P38 - Mystery Illness Review Session - Interactive Workshop/lecturer-emphasis-ledger.json",
+    "lecture_extraction": "Pulmonary/Other/Production/P38 - Mystery Illness Review Session - Interactive Workshop/lecture-extraction.json",
+    "lecture_synthesis": "Pulmonary/Other/Production/P38 - Mystery Illness Review Session - Interactive Workshop/lecture-synthesis.json"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "Built from the complete scoped source set; no prior structured cache was reused."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "organism_inventory_complete": true,
+    "organism_counts": {
+      "Bacterium": 2,
+      "Virus": 0,
+      "Fungus": 0,
+      "Parasite": 0
+    },
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P38",
+      "result": "PASS",
+      "checked_at": "2026-09-12T09:24:45-04:00"
+    }
+  },
+  "integration_candidates": [],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "added P38 marker-bounded exam-core section"
+    ],
+    "topics": [
+      "Physiology",
+      "Pathology",
+      "Pharmacology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "added two reusable cystic-fibrosis concepts"
+    ],
+    "drugs": [
+      "added airway-clearance and CFTR-modulator drug notes"
+    ],
+    "integration": [
+      "added genetics-physiology-infection-precision-therapy synthesis"
+    ],
+    "organisms": [
+      "merged Pseudomonas aeruginosa and Burkholderia cepacia complex teaching into the system organism review and evidence ledger"
+    ],
+    "diagrams": [
+      "added and rendered the P38 cystic-fibrosis integrated reasoning flowchart"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

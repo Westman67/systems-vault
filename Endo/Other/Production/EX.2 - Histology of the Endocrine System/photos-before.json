@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+  "system": "Endo",
+  "lecture_id": "EX.2",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System",
+  "asset_count": 8,
+  "exact_duplicate_groups": [],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 0,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 8
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": "Adrenal Medulla.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System/Adrenal Medulla.png",
+      "sha256": "9927c2f060b542a6c70d30443e9ea6f1c750fe324ebeca758fbd95aa42f915c9",
+      "bytes": 762469,
+      "mtime_ns": 1795118975530342093,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Histology of the adrenal medulla.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System/Histology of the adrenal medulla.png",
+      "sha256": "c18bb79a4f03792cba36576ae44a0bb4c0953d33c73436c77cc135774b41de5c",
+      "bytes": 392257,
+      "mtime_ns": 1795118982119120323,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Histology of the anterior pituitary gland.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System/Histology of the anterior pituitary gland.png",
+      "sha256": "c3133468008c9fbeb32902a43ed797187a2f70044543cca7664e814a5db5e1b3",
+      "bytes": 490708,
+      "mtime_ns": 1795118910033118340,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Histology of the parathyroid glands.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System/Histology of the parathyroid glands.png",
+      "sha256": "ab64ff7da43bc369d7cc0e625481d0b8ee3cc721c17394453f882a8e9c7bba7c",
+      "bytes": 588473,
+      "mtime_ns": 1795118953044589083,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Histology of the posterior pituitary gland.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System/Histology of the posterior pituitary gland.png",
+      "sha256": "5dae414ccd30095c6339016e4aaf05f2958ca79dba23b5af11a3b3e8b21fed04",
+      "bytes": 924213,
+      "mtime_ns": 1795118929838896508,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Histology of the thyroid gland.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System/Histology of the thyroid gland.png",
+      "sha256": "35dfa1e630b4608c260116a12e663ea1481cb0de5821b50af4529a6fa12b592a",
+      "bytes": 763709,
+      "mtime_ns": 1795118937645721863,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Islets of Langerhans.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System/Islets of Langerhans.png",
+      "sha256": "b0aefe78224bdf9550891f080eb51c1f4159eab4db294492d87ed1e238636fd9",
+      "bytes": 1043786,
+      "mtime_ns": 1795118965293170589,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Thyroid gland follicles.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.2 Histology of the Endocrine System/Thyroid gland follicles.png",
+      "sha256": "35f149821cd68757e616b56b39d76588f937dfac1375905bd22d00b89cfa8d91",
+      "bytes": 589600,
+      "mtime_ns": 1795118945373477555,
+      "status": "unreviewed"
+    }
+  ]
+}

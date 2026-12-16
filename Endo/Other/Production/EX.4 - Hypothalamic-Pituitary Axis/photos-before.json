@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+  "system": "Endo",
+  "lecture_id": "EX.4",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis",
+  "asset_count": 5,
+  "exact_duplicate_groups": [],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 0,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 5
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": " Endocrine function of hypothalamus and pituitary gland.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/ Endocrine function of hypothalamus and pituitary gland.png",
+      "sha256": "ad653fe4a0c90a6d87564b6951e0f4251e732b17f1afc464980558b5c8c0fdd0",
+      "bytes": 241530,
+      "mtime_ns": 1795307889926075079,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Endocrine function of anterior and posterior pituitary.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Endocrine function of anterior and posterior pituitary.png",
+      "sha256": "badcfacdde357be6caa22c37f92fa7f9795fbbd326f2aaf19f6fb0a7392f613a",
+      "bytes": 364295,
+      "mtime_ns": 1795308023157913593,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Negative feedback on hypothalamus and pituitary.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Negative feedback on hypothalamus and pituitary.png",
+      "sha256": "d1da9bb5cd69ad726229e9bad8ff3a600387c258295805766df8637cc07a033b",
+      "bytes": 224629,
+      "mtime_ns": 1795307975847303208,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Normal anatomy and MRI imaging.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Normal anatomy and MRI imaging.png",
+      "sha256": "b34cb4de00f71e520a80bc25283c79d762031a03faa5fd1ca6a0141e6520f2ca",
+      "bytes": 603168,
+      "mtime_ns": 1795308003784500456,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Prolactin.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Prolactin.png",
+      "sha256": "7c663438d875a3f7a52682d2c2cbab670f6173b2682106c474580c55db6a4d0c",
+      "bytes": 190112,
+      "mtime_ns": 1795307965150584114,
+      "status": "unreviewed"
+    }
+  ]
+}

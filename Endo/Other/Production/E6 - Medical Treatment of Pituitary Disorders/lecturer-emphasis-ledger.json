@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E6",
+  "generated_at": "2026-11-25T14:11:47-05:00",
+  "items": [
+    {
+      "emphasis_id": "E6-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "hCG has biological activity identical to LH",
+      "source_wording": "hCG, which is very much similar to LH, and biological activity is identical to LH, it's an important point to know",
+      "exact_scope": "hCG versus LH biological activity",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 5",
+      "local_visible_destination": "Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E6-EMPH-02",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The cost of a vial of ACTH gelatin suspension is not tested",
+      "source_wording": "I'm not going to test you on it or anything",
+      "exact_scope": "Price of the ACTH vial only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2 p. 4",
+      "local_visible_destination": "Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E6-EMPH-03",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Which gonadotropin preparations are recombinant versus naturally derived, and their historical urinary sources, are not tested",
+      "source_wording": "I'm not going to test you on that in terms of which one of these is a recombinant DNA product versus a natural product",
+      "exact_scope": "Recombinant versus natural source of each preparation, and the original urinary sources",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2 p. 6, Lecture Slides p. 18",
+      "local_visible_destination": "Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E6-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Be able to identify which type of gonadotropin agent is used for a given indication, as tested on exam questions",
+      "source_wording": "I'll just want you to know, be able to identify what type of agent would be used for a given indication, okay? And on exam questions",
+      "exact_scope": "Agent type for an indication, not the individual preparation source",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2 p. 6, Lecture Slides p. 18",
+      "local_visible_destination": "Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E6-EMPH-05",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Detailed IVF protocols are not required, and only the available pharmacological options need to be known",
+      "source_wording": "I'm not trying to give you a course on in vitro fertilization. Let us know what options are available",
+      "exact_scope": "Detail of IVF protocols only, the hormonal agents at each step remain taught",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders - Part 2 Tran.pdf",
+      "source_location": "Transcript Part 2 p. 12, Lecture Slides p. 33",
+      "local_visible_destination": "Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

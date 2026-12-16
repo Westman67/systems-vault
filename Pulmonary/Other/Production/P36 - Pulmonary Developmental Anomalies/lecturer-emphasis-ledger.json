@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P36",
+  "generated_at": "2026-09-11T20:46:07-04:00",
+  "items": [
+    {
+      "emphasis_id": "P36-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Lung development begins around 3 weeks and continues into childhood; remember the major airway, alveolar, vascular, and surfactant milestones.",
+      "source_wording": "The first and foremost thing that you need to know is that growth and development starts around 3 weeks and continues through about 8 years.",
+      "exact_scope": "Developmental timing: branching by ~16 weeks, surfactant from ~24 weeks, alveolar number through 2\u20138 years.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "source_location": "Transcript pp. 1\u20132; RLS slides 3\u20135",
+      "local_visible_destination": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P36-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Use clinical and structural cues with congenital-thoracic images rather than making an image-only diagnosis.",
+      "source_wording": "There will be, on the test, enough cues to give you a definitive diagnosis; look for more than just an image.",
+      "exact_scope": "Applies to congenital lesions taught in P36; it does not imply that an unlabeled image alone must establish the diagnosis.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "source_location": "Transcript p. 2",
+      "local_visible_destination": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P36-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Distinguish agenesis/aplasia/hypoplasia, bronchogenic cyst, CPAM, pulmonary sequestration, and congenital lobar emphysema by their defining anatomy.",
+      "source_wording": "These are straight out of your content specs; these are the ones that are more important that we know.",
+      "exact_scope": "The five small-airway/parenchymal groups on RLS slide 12.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "source_location": "Transcript p. 3; RLS slides 12\u201351",
+      "local_visible_destination": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P36-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Systemic arterial blood supply defines pulmonary sequestration, which usually does not communicate with the tracheobronchial tree.",
+      "source_wording": "This is what I want you to really take home about sequestrations.",
+      "exact_scope": "Core structural definition and diagnostic vessel finding.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "source_location": "Transcript pp. 9\u201310; RLS slides 39\u201345",
+      "local_visible_destination": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P36-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A pulmonary AVM is a true shunt; recognize its association with HHT and its cerebral abscess or thrombosis risk.",
+      "source_wording": "Most importantly, I want you to know that there is an association with HHT, the diagnostic criteria, and that this is a shunt.",
+      "exact_scope": "Pulmonary AVM physiology, HHT recognition, and systemic embolic/infectious complications.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "source_location": "Transcript p. 12; RLS slides 54\u201357",
+      "local_visible_destination": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P36-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In congenital diaphragmatic hernia, pulmonary-hypoplasia severity drives survival; intubate and decompress the stomach instead of bag-mask ventilating.",
+      "source_wording": "The magnitude of pulmonary hypoplasia determines survival; intubate right away and decompress the gastric contents.",
+      "exact_scope": "Delivery-room stabilization and the principal prognostic determinant.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "source_location": "Transcript pp. 13\u201314; Lecture Slides p. 65; RLS slides 63\u201365",
+      "local_visible_destination": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P36-EMPH-07",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Understand that sequestration has systemic blood supply; do not memorize which proposed developmental theory is correct.",
+      "source_wording": "There are a lot of proposed theories; not really critically important that you understand which one it is.",
+      "exact_scope": "The exclusion applies only to choosing among the proposed etiologic theories, not to the systemic-supply definition.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "source_location": "Transcript p. 9; RLS slide 39",
+      "local_visible_destination": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "P36-EMPH-08",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Large-airway anomalies were assigned to the preceding ENT lecture rather than retaught in P36.",
+      "source_wording": "Large airways were covered by ENT; tracheomalacia and tracheoesophageal fistula are covered already.",
+      "exact_scope": "P36 focuses on small airways/parenchyma, vessels, and chest wall.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P36 Pulmonary Developmental Anomalies Tran.pdf",
+      "source_location": "Transcript p. 1; RLS slide 2",
+      "local_visible_destination": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

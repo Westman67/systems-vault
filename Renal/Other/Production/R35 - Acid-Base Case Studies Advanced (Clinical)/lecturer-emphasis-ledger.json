@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R35",
+  "generated_at": "2026-10-17T14:52:01-04:00",
+  "items": [
+    {
+      "emphasis_id": "R35-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Repeatedly work through pH, primary process, anion gap and expected compensation; remember Winter's formula for metabolic acidosis.",
+      "source_wording": "The most famous formula is the Winter's formula, so remember that as well.",
+      "exact_scope": "The stepwise acid-base calculation and Winter's formula, not a promise about every illustrative number.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R35 Acid-Base Case Studies Advanced (Clinical) Tran.pdf",
+      "source_location": "Transcript page 9; repeated case sequence pages 2 and 10",
+      "local_visible_destination": "Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R35-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For non-diarrheal normal-gap metabolic acidosis, use serum potassium and then urine pH to classify the course RTA patterns, remembering proximal urine-pH variability with bicarbonate load.",
+      "source_wording": "We look at the serum potassium, and that's a key marker to differentiate the big groups of the RTAs, and then you look at the urine pH.",
+      "exact_scope": "The RTA case-discrimination sequence; urine pH must be interpreted with serum bicarbonate and sample reliability.",
+      "qualifiers": [
+        "The pre-lecture narrator asks learners to get acquainted with the RTA flowchart."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/R35 Acid-Base Case Studies Advanced (Clinical) Tran.pdf",
+      "source_location": "Transcript page 10; Pre Lecture pages 8–10",
+      "local_visible_destination": "Renal/Lecture/R35 - Acid-Base Case Studies Advanced (Clinical)/R35 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

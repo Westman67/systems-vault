@@ -1,0 +1,248 @@
+[
+[
+"Volume and sodium",
+"Severe blood or fluid loss in shock",
+"More than 20% of blood or body fluid",
+"more than 20% blood or body-fluid loss"
+],
+[
+"Volume and sodium",
+"Orthostatic hypotension on standing",
+"Systolic down over 20 mmHg or diastolic down over 10 mmHg",
+"more than 20 mmHg systolic or 10 mmHg diastolic"
+],
+[
+"Volume and sodium",
+"Volume depletion severity by weight loss",
+"Mild 3–5%, moderate 6–9%, severe over 10%",
+"mild 3–5%, moderate 6–9%, and severe over 10%"
+],
+[
+"Volume and sodium",
+"Urine Na⁺ in hypovolemic hyponatremia",
+"Below about 20 mEq/L extrarenal, above 20 renal loss",
+"Urine sodium** under about 20 mEq/L"
+],
+[
+"Volume and sodium",
+"Water excretion limit with low solute",
+"Urine at 80 mOsm/kg removes only about 1 L if the load is 80 mOsm",
+"Even urine at 80 mOsm/kg removes only about 1 L"
+],
+[
+"Volume and sodium",
+"Stool output in severe cholera",
+"About 12 L/day",
+"about **12 L/day**"
+],
+[
+"Potassium",
+"Hypokalemia and hyperkalemia cutoffs",
+"Below 3.5 mEq/L and above 5.5 mEq/L",
+"below 3.5 mEq/L"
+],
+[
+"Calcium and magnesium",
+"Serum calcium partition",
+"About 40% protein-bound, 12% complexed, 48% ionized",
+"40% protein-bound, 12% complexed, 48% ionized"
+],
+[
+"Calcium and magnesium",
+"Corrected calcium",
+"Measured Ca + 0.8 × (4 − albumin), so Ca 7 with albumin 2 gives 8.6 mg/dL",
+"corrected Ca = measured Ca + 0.8 × (4 − albumin)"
+],
+[
+"Calcium and magnesium",
+"Hypermagnesemia toxicity",
+"Hypotension and ileus from 4–6 mg/dL, hyporeflexia and flaccid weakness from about 8–12 mg/dL",
+"4–6 mg/dL"
+],
+[
+"Calcium and magnesium",
+"Renal versus GI magnesium loss",
+"FEK⁺ over 9% and FEMg over 4% mean renal loss, FEMg under 2% means GI loss",
+"FEMg above 4%"
+],
+[
+"Acid–base",
+"Winter formula, metabolic acidosis",
+"pCO₂ = 1.5 × HCO₃⁻ + 8 ± 2",
+"pCO₂ = 1.5 × HCO₃⁻ + 8 ± 2"
+],
+[
+"Acid–base",
+"Compensation, metabolic alkalosis",
+"pCO₂ = 40 + 0.7 × (HCO₃⁻ − 24) ± 2",
+"pCO₂ = 40 + 0.7 × (HCO₃⁻ − 24) ± 2"
+],
+[
+"Acid–base",
+"Respiratory acidosis compensation",
+"HCO₃⁻ up about 1 acutely or 4 chronically per 10 mmHg pCO₂ rise",
+"HCO₃⁻ rises about **1 acutely or 4 chronically per 10 mmHg pCO₂ rise**"
+],
+[
+"Acid–base",
+"Respiratory alkalosis compensation",
+"HCO₃⁻ down about 2 acutely or 4 chronically per 10 mmHg pCO₂ fall",
+"falls about **2 acutely or 4 chronically per 10 mmHg fall**"
+],
+[
+"Acid–base",
+"Chronic respiratory alkalosis floor",
+"HCO₃⁻ near 12 mEq/L",
+"practical renal floor near 12 mEq/L"
+],
+[
+"Acid–base",
+"Distal RTA urine pH",
+"Persistently above 6.0 (RLS) or 5.5 and above (workshop)",
+"persistently above 6.0"
+],
+[
+"Glomerular disease",
+"Nephrotic syndrome",
+"Protein 3.5 g/day or more, albumin below 3.0 g/dL",
+"urine protein ≥3.5 g/day, albumin <3.0 g/dL"
+],
+[
+"Glomerular disease",
+"Lupus nephritis classes III, IV, VI",
+"III under 50%, IV 50% or more, VI over 90% sclerosis",
+"over 90% of glomeruli"
+],
+[
+"Glomerular disease",
+"Fibril width",
+"Amyloid 7–12 nm, fibrillary 18–20 nm",
+"7–12 nm"
+],
+[
+"Glomerular disease",
+"Thin basement membrane",
+"Adult GBM under 264 nm",
+"264 nm"
+],
+[
+"Glomerular disease",
+"IgA nephropathy course",
+"30–40% microscopic hematuria, 15–40% ESRD in 20 years, recurrence about 70%",
+"15–40% progression to ESRD over 20 years"
+],
+[
+"Glomerular disease",
+"Poststreptococcal GN recovery",
+"About 95% of children recover",
+"95% pediatric recovery"
+],
+[
+"Tubular injury",
+"ATN phases",
+"Initiation about 36 h, maintenance 40–400 mL/day, recovery up to 3 L/day",
+"40–400 mL/day"
+],
+[
+"Tubular injury",
+"Share of AKI from ATI",
+"About 50%",
+"about **50% of AKI presentations**"
+],
+[
+"Tubular injury",
+"AIN timing and rash",
+"Onset about two weeks, rash in 25%, AKI in about 50%",
+"rash in 25%"
+],
+[
+"CKD and dialysis",
+"CKD definition",
+"GFR below 60 mL/min/1.73 m² for at least three months",
+"GFR below 60 mL/min/1.73 m² for at least three months"
+],
+[
+"CKD and dialysis",
+"Dialysis triggers",
+"GFR below 10 (below 15 in diabetes), albumin below 3.5 g/dL",
+"below 10 mL/min"
+],
+[
+"CKD and dialysis",
+"Anemia target with ESAs",
+"Hb about 10–11 g/dL, since 13–14 raised MI, stroke, and mortality",
+"10–11 g/dL"
+],
+[
+"CKD and dialysis",
+"Bicarbonate target",
+"Above 22 mEq/L",
+"above 22 mEq/L"
+],
+[
+"Stones",
+"Uric acid solubility",
+"Urine pH about 5–5.5",
+"pH about 5–5.5"
+],
+[
+"Stones",
+"ESWL less favorable",
+"Skin-to-stone over 9 cm, over 900 HU, lower-pole stone over 9 mm",
+"over 9 cm"
+],
+[
+"Stones",
+"Obstruction damage",
+"Permanent damage can begin around two weeks",
+"around **two weeks**"
+],
+[
+"Tumors",
+"RCC size staging",
+"T1a under 4 cm, T1b over 4 to 7 cm, T2 over 7 cm",
+"T1a <4 cm"
+],
+[
+"Tumors",
+"RCC venous thrombus levels",
+"1 renal vein, 2 IVC below hepatic veins, 3 above them, 4 cardiac",
+"1 renal vein only"
+],
+[
+"Tumors",
+"VHL renal cell carcinoma",
+"Up to 70% by age 60",
+"70% RCC"
+],
+[
+"Congenital",
+"Fetal urine and amniotic fluid",
+"Over 90% of amniotic fluid after 20 weeks",
+"over 90% of amniotic fluid"
+],
+[
+"Congenital",
+"Frequency",
+"ADPKD 1:1000, ARPKD 1:20,000, CAKUT 0.3–1.6 per 1000 births",
+"1:20,000"
+],
+[
+"Congenital",
+"UPJ obstruction surgery thresholds",
+"Function below 40%, pelvis over 30 mm",
+"below 40%"
+],
+[
+"Congenital",
+"Hydronephrosis grades",
+"Mild below 10 mm, moderate 10–15, severe above 15",
+"mild below 10 mm"
+],
+[
+"Bladder",
+"Bladder filling",
+"First sensation about 150–200 mL, strong urge about 400–600 mL",
+"150–200 mL"
+]
+]

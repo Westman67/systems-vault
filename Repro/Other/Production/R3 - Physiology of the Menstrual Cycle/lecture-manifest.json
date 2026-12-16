@@ -1,0 +1,148 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R3",
+  "title": "Physiology of the Menstrual Cycle",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R3 Physiology of the Menstrual Cycle RLS.pdf",
+      "size": 1812592,
+      "mtime_ns": 1793202644771596448,
+      "sha256": "041caa6dfd4fb1cbe4512c948d8395b49b952d9402e62d84276e361a8f081256",
+      "page_count": 25
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R3 Physiology of the Menstrual Cycle Lecture Slides.pdf",
+      "size": 30303497,
+      "mtime_ns": 1794426082766552031,
+      "sha256": "4fb2cb181fd64606820bb2d475681f42effe25823f70ab7ee5d94df25a5d64fc",
+      "page_count": 34
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R3 Physiology of the Menstrual Cycle.pdf",
+      "size": 80647,
+      "mtime_ns": 1793225055669830412,
+      "sha256": "8b20ec27826b026de783973326e47df79aafbc8cf45486c211b7274ef4440579",
+      "page_count": 6
+    },
+    {
+      "kind": "lecture_video",
+      "path": "/Users/chriselwell/Desktop/Repro/Videos/R3 Physiology of the Menstrual Cycle Lecture.mp4",
+      "size": 21808499,
+      "mtime_ns": 1793203397022397420,
+      "sha256": "2da142d3274d201901f70ca83a8fd838d894b4ae17331be84d8afdab7486db33",
+      "duration_seconds": 975.578333
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R3 Physiology of the Menstrual Cycle - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "Repro/Study Material/Concepts/GnRH Suppression Pathways.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R3 - Physiology of the Menstrual Cycle/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md",
+      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-29T10:38:17-04:00",
+    "rls_reconciliation_complete": true
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R3"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R3",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R3/_extraction_index.csv",
+    "source_sha256": {
+      "R3 Physiology of the Menstrual Cycle RLS.pdf": "041caa6dfd4fb1cbe4512c948d8395b49b952d9402e62d84276e361a8f081256"
+    },
+    "image_count": 10,
+    "reviewed_count": 10,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Follicular Phase HPO Axis Feedback - Diagram.png",
+      "Hormonal Changes During Menstrual Cycle - Diagram.png",
+      "LH and FSH Secretion Throughout Life - Diagram.png",
+      "Luteal Phase HPO Axis Feedback - Diagram.png",
+      "Thyroid Axis Feedback Loop - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R3",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R3",
+    "secondary_crops_used": [
+      "Hormonal Changes During Menstrual Cycle - Diagram.png"
+    ]
+  },
+  "third_party_photos": {
+    "lecture_folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Lecture Specific/R3",
+    "media_copy_root": "Repro/Other/Media/3rd Party/R3",
+    "embedded": [
+      "Abnormal uterine bleeding table - Diagram.png",
+      "Adenomyosis vs fibroids - Diagram.jpg",
+      "Delayed puberty table - Diagram.png",
+      "Functional hypothalamic amenorrhea table - Diagram.png",
+      "Kallmann syndrome - Diagram.png",
+      "Menstrual cycle ovarian hormonal and endometrial phases - Diagram.png",
+      "Most common causes of anovulation table - Diagram.png",
+      "Page 668 - Uterine Leiomyomas - Gross Pathology.png",
+      "Polycystic ovarian syndrome - Ultrasound.png",
+      "Polyendocrine metabolic ovarian syndrome clinical manifestations - Diagram.png",
+      "Primary amenorrhea evaluation - Algorithm.jpg",
+      "Primary dysmenorrhea table - Diagram.png",
+      "Primary ovarian insufficiency table - Diagram.png",
+      "Prolactin & amenorrhea - Diagram.jpg",
+      "Slide 040 - Endometriosis - Sites and Laparoscopic Appearance.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Abnormal uterine bleeding table - Diagram.png",
+          "Delayed puberty table - Diagram.png",
+          "Functional hypothalamic amenorrhea table - Diagram.png",
+          "Menstrual cycle ovarian hormonal and endometrial phases - Diagram.png",
+          "Most common causes of anovulation table - Diagram.png",
+          "Polycystic ovarian syndrome - Ultrasound.png",
+          "Primary dysmenorrhea table - Diagram.png",
+          "Primary ovarian insufficiency table - Diagram.png"
+        ]
+      }
+    ]
+  }
+}

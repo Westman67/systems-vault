@@ -1,0 +1,154 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers, with no objectives, Lecture Notes, or practice questions supplied (the transcript covers the first hour only and the interactive cases are in R32). Study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R31",
+  "title": "Pathology of the GU System Radiology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology RLS.pdf",
+      "size": 5645295,
+      "mtime_ns": 1794601289464870732,
+      "sha256": "ad2c6675a8289bb8d9c8c3b62c8f5f58bb07703735c07663a83065f7b673d4fe",
+      "page_count": 45
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Lecture Slides.pdf",
+      "size": 18035938,
+      "mtime_ns": 1794601289460041678,
+      "sha256": "f5cd0949385b61eb48da5a0a575431a085a51b41072259c8112b4bc2af8308b2",
+      "page_count": 45
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R31 Pathology of the GU System Radiology Tran.pdf",
+      "size": 90025,
+      "mtime_ns": 1794601289465378937,
+      "sha256": "c5e706dcc4feee6a4a475c23330bcc6c2265c415a26045bf230b4ed7a2575f02",
+      "page_count": 14
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R31 Pathology of the GU System Radiology - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
+    "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
+      "Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia.md"
+    ],
+    "drugs": [
+      "Repro/Study Material/Drugs/Leuprolide.md"
+    ],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md",
+      "Repro/Study Material/Conditions/Scrotal and Testicular Conditions.md",
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R31 - Pathology of the GU System Radiology/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-15T18:06:59.467583-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R31",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R31/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "ad2c6675a8289bb8d9c8c3b62c8f5f58bb07703735c07663a83065f7b673d4fe"
+    },
+    "image_count": 104,
+    "reviewed_count": 104,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Breast After Menopause - Histology.png",
+      "Breast Density Categories A-D - Radiograph.png",
+      "Breast Duct and Lobule Anatomy - Diagram.png",
+      "Breast Lactational Change - Histology.png",
+      "Cervical Cancer MRI 1 - Radiograph.png",
+      "DCIS Mammogram - Radiograph.png",
+      "DCIS vs Invasive Ductal Carcinoma Illustration - Diagram.png",
+      "Early Pubescent Breast - Histology.png",
+      "Epithelial Ovarian Tumor Ultrasound - Echo.png",
+      "Epithelial Ovarian Tumors US and CT - Radiograph.png",
+      "Fibroadenoma Mammography - Radiograph.png",
+      "Fibroadenoma Ultrasound - Echo.png",
+      "Fibrocystic Breasts MRI - Radiograph.png",
+      "Fibroid MRI Before and After UFE - Radiograph.png",
+      "Germ Cell Tumor Classification Flowchart - Algorithm.png",
+      "High Risk Breast Screening Graphic - Diagram.png",
+      "Hydroureter and Dilated Renal Pelvis Ultrasound - Echo.png",
+      "Immature Teratoma MRI - Radiograph.png",
+      "Invasive Carcinoma Mammogram - Radiograph.png",
+      "Krukenberg Tumors full slide - Diagram.png",
+      "Mammographic Breast Density Decreasing with Age - Radiograph.png",
+      "Mammography Screening Guidelines Table - Diagram.png",
+      "Mature Teratoma CT - CT.png",
+      "Mature Teratoma Gross - Gross.png",
+      "Mature Teratoma MRI - Radiograph.png",
+      "Mature Teratoma Ultrasound - Echo.png",
+      "Non-Seminomatous Tumor Markers Table - Diagram.png",
+      "Normal Adult Breast Tissue TDLU - Histology.png",
+      "Normal Ovary Cell Types - Diagram.png",
+      "Omental Caking CT - CT.png",
+      "Pathology of the Endometrium full slide - Diagram.png",
+      "Prostate Cancer Mass in PZ Illustration - Diagram.png",
+      "Prostate Cancer Mass in PZ MRI - Radiograph.png",
+      "Prostate Zonal Anatomy Diagram - Diagram.png",
+      "Prostate Zonal Anatomy MRI - Radiograph.png",
+      "Pulmonary Metastases Chest Radiograph - Radiograph.png",
+      "Saline Infused Sonography Illustration and Sonogram - Diagram.png",
+      "Seminoma Testicular Ultrasound - Echo.png",
+      "Sex Cord Stromal Tumors full slide - Diagram.png",
+      "Simple Breast Cyst Ultrasound - Echo.png",
+      "Submucosal Fibroid Saline Infused Sonogram - Echo.png",
+      "Testicular Tumor Classification Flowchart - Algorithm.png",
+      "Types of Breast Cancer - Diagram.png",
+      "Urethral Diverticulum MRI - Radiograph.png",
+      "Urethral Diverticulum Ultrasound - Echo.png",
+      "Urethral Stricture Retrograde Urethrogram - Radiograph.png",
+      "Urethral Tear Retrograde Urethrogram - Radiograph.png",
+      "Uterine Artery Embolization Angiogram - Radiograph.png",
+      "Uterine Fibroid Locations - Diagram.png",
+      "Uterine Fibroids MRI full slide - Diagram.png",
+      "Uterine Fibroids US full slide - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R31",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R31",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R31"
+  }
+}

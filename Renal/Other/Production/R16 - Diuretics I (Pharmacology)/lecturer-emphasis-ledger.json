@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R16",
+  "generated_at": "2026-10-14T10:29:01-04:00",
+  "items": [
+    {
+      "emphasis_id": "R16-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know acetazolamide as the principal carbonic-anhydrase inhibitor discussed.",
+      "source_wording": "The only one you really need to know is acetazolamide.",
+      "exact_scope": "Know acetazolamide as the principal carbonic-anhydrase inhibitor discussed.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R16 Diuretics I (Pharmacology) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Ethacrynic acid is the non-sulfonamide loop exception.",
+      "source_wording": "That would be on an exam",
+      "exact_scope": "Ethacrynic acid is the non-sulfonamide loop exception.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R16 Diuretics I (Pharmacology) Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-03",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "CA-inhibitor pharmacokinetic details are excluded from this exam.",
+      "source_wording": "That’s not going to be on an exam.",
+      "exact_scope": "CA-inhibitor pharmacokinetic details are excluded from this exam.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R16 Diuretics I (Pharmacology) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-04",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Other osmotic agents urea, glycerin, and isosorbide are not test targets.",
+      "source_wording": "Certainly, that will not be on a test.",
+      "exact_scope": "Other osmotic agents urea, glycerin, and isosorbide are not test targets.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R16 Diuretics I (Pharmacology) Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Renal/Lecture/R16 - Diuretics I (Pharmacology)/R16 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pharmacology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

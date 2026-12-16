@@ -1,0 +1,120 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P37",
+  "title": "Advanced Spirometry Review - Interactive Workshop",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) RLS.pdf",
+      "size": 11905739,
+      "mtime_ns": 1789066604228310387,
+      "sha256": "615c15a1707020b9ed387516d2492e894c86233eb116b1eaad293ed4dd38fe65",
+      "page_count": 40
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Lecture Slides.pdf",
+      "size": 9046640,
+      "mtime_ns": 1789182225108793148,
+      "sha256": "2ff136a3e3c730dbd3e64678e473ce8ea44d5bdee51a42b120864603412f5f38",
+      "page_count": 40
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P37 Advanced Spirometry Review - Interactive Workshop (Physiology) Tran.pdf",
+      "size": 102348,
+      "mtime_ns": 1789182157942214233,
+      "sha256": "21f6e0625d60fa1de32525df22f1ee6616524085642efbe3d94cb28f62c066ad",
+      "page_count": 17
+    }
+  ],
+  "source_slide_count": 40,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "detailed_notes": "Pulmonary/Lecture/P37 - Advanced Spirometry Review - Interactive Workshop/P37 - Detailed Notes.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How spirometry quality artifacts distort interpretation.md",
+      "Pulmonary/Study Material/Concepts/How inspiratory and expiratory flow-volume limbs localize airway obstruction.md",
+      "Pulmonary/Study Material/Concepts/How spirometry separates obstructive from restrictive disease.md",
+      "Pulmonary/Study Material/Concepts/Which lung volumes cannot spirometry measure.md",
+      "Pulmonary/Study Material/Concepts/How intrinsic and extrinsic tracheomalacia differ.md"
+    ],
+    "drugs": [
+      "Pulmonary/Study Material/Drugs/Albuterol.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How symptoms and flow-volume loops distinguish asthma from upper-airway obstruction.md"
+    ],
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P37 - Advanced Spirometry Review - Interactive Workshop/lecturer-emphasis-ledger.json",
+    "lecture_extraction": "Pulmonary/Other/Production/P37 - Advanced Spirometry Review - Interactive Workshop/lecture-extraction.json",
+    "lecture_synthesis": "Pulmonary/Other/Production/P37 - Advanced Spirometry Review - Interactive Workshop/lecture-synthesis.json"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "Built from the complete authentic RLS, independently annotated Lecture Slides, and transcript; no prior P37 structured cache was reused."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P37",
+      "result": "PASS",
+      "checked_at": "2026-09-11T23:40:45-04:00"
+    }
+  },
+  "integration_candidates": [],
+  "omissions": [
+    "No qualifying named bacterium, virus, fungus, or parasite appeared in the scoped educational sources; no organism-review entry was added."
+  ],
+  "downstream_changes": {
+    "study_guide": [
+      "added P37 marker-bounded exam-core section"
+    ],
+    "topics": [
+      "Physiology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "added two reusable concepts and updated three cumulative concepts"
+    ],
+    "drugs": [
+      "updated Albuterol with its diagnostic bronchodilator-response role"
+    ],
+    "integration": [
+      "added asthma-versus-upper-airway-obstruction synthesis linking P33, P34, and P37"
+    ],
+    "organisms": [],
+    "diagrams": [
+      "added and rendered the P37 spirometry quality and pattern interpretation flowchart"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

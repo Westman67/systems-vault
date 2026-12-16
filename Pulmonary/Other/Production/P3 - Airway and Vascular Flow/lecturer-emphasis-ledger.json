@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P3",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understand the two airflow graphs and the major factors that determine airway flow.",
+      "source_wording": "Understand these two graphs. It's important to understand major factors that affect airflow through the airways.",
+      "exact_scope": "The emphasis is conceptual interpretation of the two graphs and airflow determinants.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3, page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P3-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Alveolar oxygen is the major regulator of pulmonary blood flow.",
+      "source_wording": "One main important aspect of the pulmonary circulation is that oxygen is the major regulator of pulmonary blood flow.",
+      "exact_scope": "The cue prioritizes the oxygen-pulmonary vascular relationship while acknowledging other modulators.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P3 Respiration Basics - Part 2 - Airway And Vascular Resistance (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Transcript Part 4, page 2",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P3-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

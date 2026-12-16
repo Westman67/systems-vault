@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+  "system": "Endo",
+  "lecture_id": "EX.6",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid",
+  "asset_count": 6,
+  "exact_duplicate_groups": [],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 0,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 6
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": "Autonomous hyperfunctioning nodule .png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Autonomous hyperfunctioning nodule .png",
+      "sha256": "573d484da893b476e8339ea719fce8e75b12a18f8535be1b49024354078099c6",
+      "bytes": 78733,
+      "mtime_ns": 1795309099139868565,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Key Steps in Thyroid Hormone Synthesis.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Key Steps in Thyroid Hormone Synthesis.png",
+      "sha256": "30fcf41c8c26fe9e7c38b40f34a37bb643f8845c5c2c8328c70bdf889143a2e1",
+      "bytes": 423734,
+      "mtime_ns": 1795309015083621401,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Papillary thyroid carcinoma.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Papillary thyroid carcinoma.png",
+      "sha256": "5ccc87dec8c409f4240cd6c32b72a909c3734ff59352c9f69359eebbeb8af394",
+      "bytes": 469705,
+      "mtime_ns": 1795309144758388193,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Screenshot 2026-11-21 at 7.58.39\u202fPM.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Screenshot 2026-11-21 at 7.58.39\u202fPM.png",
+      "sha256": "312018c99f44923c13ecb1a2aee172fff417eb4719ac70e0d19c839bde3f0666",
+      "bytes": 1153774,
+      "mtime_ns": 1795309122950385517,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Thyroid Diseases.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Thyroid Diseases.png",
+      "sha256": "1140cfd93d3250e4bbcc9ecb29a0279dd1e8b6d7aaab82b6045cce736b092e79",
+      "bytes": 154648,
+      "mtime_ns": 1795309077655673585,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Thyroid nodules and Thyroid Cancer.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Thyroid nodules and Thyroid Cancer.png",
+      "sha256": "019b92f3eb361d6e27f54b5d1fb9b76952f90d5e98ea755b5c4f46fb1b076a17",
+      "bytes": 55542,
+      "mtime_ns": 1795309158907245958,
+      "status": "unreviewed"
+    }
+  ]
+}

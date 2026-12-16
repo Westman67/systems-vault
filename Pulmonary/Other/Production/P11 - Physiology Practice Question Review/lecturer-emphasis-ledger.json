@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P11",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Be able to calculate and interpret FEV1/FVC from a spirogram, including by counting graph blocks.",
+      "source_wording": "You might be asked to do this on the quiz: count these blocks.",
+      "exact_scope": "The cue applies to extracting FEV1 and FVC from the provided graph and interpreting their ratio.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) Tran.pdf",
+      "source_location": "Transcript page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P11-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Read oxygen-transport graph axes precisely and distinguish oxygen content from hemoglobin saturation.",
+      "source_wording": "Take note of each axis; students get these wrong because they fail to know whether it is saturation or total oxygen content.",
+      "exact_scope": "The emphasis is axis identification and the content-versus-saturation distinction.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) Tran.pdf",
+      "source_location": "Transcript page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P11-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "At altitude the oxyhemoglobin curve shifts left acutely, then right later as 2,3-BPG rises.",
+      "source_wording": "Important point here about going up in elevation: it first shifts left and then shifts right.",
+      "exact_scope": "The cue applies to the time-dependent direction of the altitude shift and later 2,3-BPG adaptation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) Tran.pdf",
+      "source_location": "Transcript page 4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P11-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know the standing apex-to-base V/Q gradient and the shunt-versus-dead-space extremes before the quiz.",
+      "source_wording": "You should be familiar with this going into the quiz: the zones and different V/Q ratios.",
+      "exact_scope": "The cue covers the upright lung zones and their V/Q relationships, including the extreme patterns.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) Tran.pdf",
+      "source_location": "Transcript page 5",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P11-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know the differences between central and peripheral chemoreceptors and use blood gases to identify the ventilatory stimulus.",
+      "source_wording": "You definitely need to know this stuff: the difference between central and peripheral chemoreceptors.",
+      "exact_scope": "The cue covers location, sensed variables, and response to hypoxemia versus hypercapnia.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P10-11 Optional Interactive Workshop Practice Question Review Session (Physiology) Tran.pdf",
+      "source_location": "Transcript page 9",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P11-EMPH-05",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

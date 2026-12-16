@@ -1,0 +1,445 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R12",
+  "generated_at": "2026-11-06T11:56:53-05:00",
+  "items": [
+    {
+      "emphasis_id": "R12-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know at least a minimum base of every tumor in this lecture, because students will meet them on the wards next year",
+      "source_wording": "Don't overlook anything in this lecture ... you need to know at least a minimum base, basic knowledge",
+      "exact_scope": "Whole lecture, with some items more important than others",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Low-risk HPV types are 6 and 11 and high-risk types are 16 and 18, and these are the types to remember",
+      "source_wording": "This is very important. Low-risk oncogene and high-risk oncogene ... I want you to remember only this. 6 and 11, low risk ... 16 and 18",
+      "exact_scope": "HPV oncogenic risk types, with the wider type lists excluded",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 2",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "HPV vaccines cannot protect against established infections or against all HPV types, so all women including vaccinated women should follow cervical cancer screening guidelines",
+      "source_wording": "What you do need to know, though, is that the HPV vaccines cannot protect against established infections, and do not protect against all types of HPV",
+      "exact_scope": "Vaccine limitation and the continued need for screening, with product names, composition, and dosing excluded",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript pp. 6–7; RLS p. 31",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For atypical endometrial hyperplasia, remember PTEN, KRAS, and beta-catenin",
+      "source_wording": "If you remember one, remember this. P10, KRAS, and beta-catenate",
+      "exact_scope": "Genes named for atypical hyperplasia",
+      "qualifiers": [
+        "The transcript renders PTEN as P10"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 9",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Malignant transformation of a leiomyoma to leiomyosarcoma is extremely rare",
+      "source_wording": "And very, very importantly, malignant transformation to a leiomyosarcoma is extremely rare",
+      "exact_scope": "Leiomyoma only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 12",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Many type 2 ovarian tumors come from the fallopian tube precursor STIC, which shares the p53 mutation",
+      "source_wording": "In other words, in summary, the type 2 ovarian tumors, they come from the tubal precursor called STIC",
+      "exact_scope": "Type 2 ovarian epithelial tumors, with the Lecture Slides annotation attributing the emphasis to the lecturer",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 16; Lecture Slides p. 68",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For ovarian mucinous carcinoma the keyword is primary, because a nonprimary tumor is secondary from another organ",
+      "source_wording": "The keyword here is primary",
+      "exact_scope": "Primary ovarian mucinous carcinoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 18",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Clear cell carcinoma and endometrioid carcinoma of the ovary are the two associated with endometriosis",
+      "source_wording": "Pay attention to this endometriosis thing, because there's two associations of endometriosis that this might come up in a question",
+      "exact_scope": "Ovarian clear cell carcinoma and ovarian endometrioid carcinoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 19",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Germinomas are pure or associated with other germ cell elements",
+      "source_wording": "These germinomas, that's a very important idea, are pure or associated with other germ cell elements",
+      "exact_scope": "Ovarian dysgerminoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 20",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Malignant transformation of a dermoid cyst is usually to squamous cell carcinoma and occurs in about 1%",
+      "source_wording": "Malignant transformation, important idea ... usually it's a squamous cell carcinoma ... in about 1% of the cases",
+      "exact_scope": "Mature cystic teratoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 20",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For embryonal carcinoma only the items in bold or red on the slide need to be known, namely primitive embryonal cell origin, component of mixed germ cell tumor, and elevated AFP",
+      "source_wording": "Whatever you need to know, it's in bold or red",
+      "exact_scope": "The embryonal carcinoma slide, not other slides",
+      "qualifiers": [
+        "Applies to the immunostain discussion on the embryonal carcinoma slide"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 22; RLS p. 96",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-12",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Yolk sac tumor needs two features, Schiller-Duval bodies and hyaline PAS-positive bodies that contain AFP",
+      "source_wording": "Two things that you have to know for this tumor, yolk sac tumor, the Schiller-Duval bodies ... and also these hyaline PAS-positive bodies",
+      "exact_scope": "Yolk sac tumor",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 22",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-13",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Signet ring is the key word for the Krukenberg tumor",
+      "source_wording": "Signet ring, this is the key word",
+      "exact_scope": "Krukenberg tumor",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 23",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-14",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The HPV type distribution beyond types 6, 11, 16, and 18 is not to be remembered",
+      "source_wording": "I don't want you to remember all of this. I just want you to see which are the most common",
+      "exact_scope": "HPV type lists and meta-analysis percentages beyond the four named types",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 2; RLS p. 10",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-15",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The cervical cancer screening guideline updates are not for memorization",
+      "source_wording": "Now, this is not for you to memorize ... not for you to memorize, but just to see that according to the age group, there are recommendations",
+      "exact_scope": "Guideline update slides only, not the importance of screening",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 3; RLS pp. 15–16",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        },
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-16",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The HPV vaccine product names, composition, and dosing schedule only need to be known as existing",
+      "source_wording": "You don't need to learn this, just to be aware that they exist, a dosing schedule, and so on",
+      "exact_scope": "Vaccine product details, not the vaccine limitation taught as required",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 6; RLS p. 30",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-17",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The endometrial carcinoma grading criteria are for knowledge and not for memorization",
+      "source_wording": "More information, if you want to know, you don't need to memorize this. Just for your knowledge",
+      "exact_scope": "Architectural and nuclear grade criteria, not the meaning of grade versus stage",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 11; RLS pp. 50–51",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-18",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The use of CK7 and CK20 immunostains in mucinous tumors is not required",
+      "source_wording": "You don't need to memorize this. This is just if you're curious",
+      "exact_scope": "CK7 and CK20 pattern only",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 18; RLS p. 79",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-19",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Students do not have to memorize all the pathologic detail of the ovarian tumors taught before the germ cell section",
+      "source_wording": "You don't have memorized all that detail, okay? Don't be depressed",
+      "exact_scope": "Stated after the ovarian clear cell carcinoma slides and just before the germ cell tumors, with no explicit scope",
+      "qualifiers": [
+        "The scope is not stated explicitly by the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 19",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-20",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The detailed pathologic information in the germ cell tumor section need not be memorized",
+      "source_wording": "The lecturer explicitly states that students do not need to memorize all the detailed pathological information presented in this section",
+      "exact_scope": "Germ cell tumor section as written in the user's annotation",
+      "qualifiers": [
+        "Annotation attributing the statement to the lecturer, with the user's own margin remark omitted"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 85",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-21",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The immunostain panel for embryonal carcinoma and the germ cell tumor marker tables are not memorized",
+      "source_wording": "Nobody memorizes this, okay? ... I don't want you to memorize this",
+      "exact_scope": "Embryonal carcinoma immunostains and the marker tables",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript pp. 22–23; RLS pp. 96, 107",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-22",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The gynecologic tract markers PAX8, p16, and WT1 are shown only for those who are curious",
+      "source_wording": "For those of you who are curious ... Pax8, very important, P16, WT1",
+      "exact_scope": "Marker panels in the last slide",
+      "qualifiers": [
+        "The lecturer calls PAX8 very important in passing but frames the whole slide as for the curious"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R12 Gyn Pathology II Tran.pdf",
+      "source_location": "Transcript p. 24",
+      "local_visible_destination": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P5",
+  "title": "Spirometry, Obstructive and Restrictive Pulmonary Diseases",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) RLS.pdf": "1f5b60438e77e81f9040da21e8e90db20628828de1f6a24ebba4bd0aa6c18672",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Lecture Slides.pdf": "3102b855b31ad2460aea9317536e63899f47fa35f2e6040713300aa72897ca0f",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Notes.pdf": "b6f1e55ae9a59461143a0087c5fe1cc5a5c40b5e74b63f0caacff0c8aef567b4",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Forced Expiration.pdf": "7de563292be126e0be6168b926d83e4b2af812f8000c1e269c21450ced3d043a",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 1 Tran.pdf": "8d1042a818aa2dd03b14a59a13af768e8858f538866cfad48cf3351a0cd5bc98",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 2 Tran.pdf": "edbe9dbd80123c2aab02224bedad8e033eea7ca406edc5c0288718eb97d14985",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 3 Tran.pdf": "464b4093ea19c8e729f0e6489e7dd199d6bb9daf41d1b94b4999e1dd55ac0446",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 4 Tran.pdf": "ed2bacb37d54f6eafaa414b89c13803e76c8c44017127bed629bbe1424e653f5",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 5 Tran.pdf": "445b1b9f5a88e8dfc6f611a8ef86b06ab75d7b239e27243aa1e19e696b169857",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P5 Spirometry - Obstructive and Restrictive Pulmonary Diseases (Physiology) - Part 6 Tran.pdf": "68c30fc14564199ebfa67981c5773167e80be590430f94a20aa24ad54aace57f",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test without answers.pdf": "820398b9549ee3887d9cdec7ff979e15ed5e1ce856002b05be7f757a40dd8d5b",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/PQs/P5 Obstructive and Restrictive Pulmonary Diseases (Physiology) Practice Test Answers.pdf": "4ce8e4e0feacd62efc55d752dee9792957acc082966f65df8194f8062bb91922",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/PP/PP5 Obstructive and Restrictive Pulmonary Diseases.pdf": "a1c7dd80e956a5034d2ad5c793c3030c3a636c7295f65ccfefaebf77831772ac",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/Flow-volume loop in obstructive and restrictive lung diseases.jpg": "dcf8885276e0079b487a159dcbaabb86be663adc7595f4ffd0899d528469c069",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/lung-compliance-emphysema-vs-fibrosis.png": "fedc426d4c175f2de4cee72846a7050bf2338f57ad5cc655b2cb9ac10be7635b",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P5 - Spirometry, Obstructive and Restrictive Pulmonary Diseases/Pulmonary fibrosis.jpg": "caecbb60e111676bb050e17e47300631df924a9c6e2277bb305553dc8454b3b4"
+  },
+  "objectives": [
+    "Identify the lung volumes and capacities measured by spirometry and shown on a spirogram.",
+    "Differentiate restrictive and obstructive lung disease using spirometric abnormalities and compliance.",
+    "Explain changes in TLC, FRC, and RV in obstructive and restrictive disease.",
+    "Explain forced expiration and why it can collapse airways in an obstructed lung.",
+    "Distinguish effort dependent and effort independent expiration.",
+    "Summarize common ventilator modes and their effects on alveolar and pleural pressures."
+  ],
+  "exam_core": [
+    "A low FEV1 over FVC ratio supports obstruction.",
+    "Restriction reduces lung volume while preserving or increasing FEV1 over FVC.",
+    "Dynamic airway compression explains effort independent forced expiratory flow.",
+    "PEEP keeps alveolar pressure positive at end expiration and raises FRC."
+  ],
+  "topic_routing": {
+    "Physiology": [],
+    "Diagnostics": [],
+    "Pathology": [],
+    "Clinical": []
+  },
+  "concept_candidates": [
+    "How spirometry separates obstructive from restrictive disease",
+    "Why forced expiration compresses obstructed airways",
+    "How positive pressure ventilation changes lung pressures"
+  ],
+  "integration_candidates": [
+    {
+      "title": "How structure, surfactant, resistance, and mechanics keep alveoli ventilated",
+      "lectures": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "domains": [
+        "Histology",
+        "Physiology",
+        "Pathology",
+        "Diagnostics"
+      ]
+    }
+  ],
+  "yellow_box_policy": "Preserve readable source components and faithfully reflow dense text when necessary.",
+  "omissions": [],
+  "validated": true,
+  "validated_at": "2026-08-21T15:51:44-04:00",
+  "atomic_unit_count": 344,
+  "updated_at": "2026-08-21T15:51:44-04:00",
+  "generated_at": "2026-09-12T11:55:33-04:00"
+}

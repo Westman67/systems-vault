@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P20",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Obstructive disease limits expiratory airflow, producing air trapping and hyperinflation.",
+      "source_wording": "There is one key thing you have to remember: obstructive disease limits expiratory airflow.",
+      "exact_scope": "The cue applies to the causal chain from expiratory obstruction to air trapping and hyperinflation.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P20 Radiology of Obstructive Disease Tran.pdf",
+      "source_location": "Transcript page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P20-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "More than 11 posterior ribs on an adequate inspiratory chest radiograph supports hyperinflation.",
+      "source_wording": "Once you get past 11 ribs, we start talking about hyperinflation.",
+      "exact_scope": "The cue applies to the lecture's radiographic rib-count threshold in context of image quality.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P20 Radiology of Obstructive Disease Tran.pdf",
+      "source_location": "Transcript page 3",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P20-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A left hemidiaphragm higher than the right is pathologic until proven otherwise.",
+      "source_wording": "If you see the left hemidiaphragm higher, that's pathologic until proven otherwise; that is 100% correct.",
+      "exact_scope": "The cue applies to the usual right-greater-than-left diaphragm relationship on chest radiography.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P20 Radiology of Obstructive Disease Tran.pdf",
+      "source_location": "Transcript page 4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P20-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the mosaic, reticular, nodular, and reticulonodular imaging terminology at this stage.",
+      "source_wording": "These are terms you don't need to know; even reticular, nodular, and reticulonodular are probably above your pay grade at this point.",
+      "exact_scope": "The exclusion applies to terminology memorization in this lecture, not recognizing the taught obstructive findings.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/P20 Radiology of Obstructive Disease Tran.pdf",
+      "source_location": "Transcript page 7",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P20-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Diagnostics.md#Not%20Required"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

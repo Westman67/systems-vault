@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R27",
+  "generated_at": "2026-10-15T18:06:40-04:00",
+  "items": [
+    {
+      "emphasis_id": "R27-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Higher filtration fraction increases proximal reclamation in volume depletion and heart failure.",
+      "source_wording": "So memorize, learn that.",
+      "exact_scope": "Low-EABV proximal reabsorption relationship in both states.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) Tran.pdf",
+      "source_location": "Transcript p. 16",
+      "local_visible_destination": "Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Assess the cause and volume state before acting on serum sodium alone.",
+      "source_wording": "If I can teach you anything today, it's that",
+      "exact_scope": "Central case-workshop clinical reasoning instruction.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) Tran.pdf",
+      "source_location": "Transcript p. 20",
+      "local_visible_destination": "Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-03",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Be familiar with, but do not memorize, the complete SIADH cause list.",
+      "source_wording": "You do not need to memorize all of these causes. Instead, just be familiar with them.",
+      "exact_scope": "SIADH etiology list only; not the SIADH mechanism or case discriminators.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) Hyponatremia.pdf",
+      "source_location": "Hyponatremia Guide p. 41",
+      "local_visible_destination": "Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R27-EMPH-04",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Be familiar with, but do not memorize, the complete diabetes-insipidus cause list.",
+      "source_wording": "You do not need to memorize these. Instead, just be familiar with the causes.",
+      "exact_scope": "DI cause list only; not central versus nephrogenic mechanism.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R27 Fluid Imbalance Case Studies (Clinical) Study Guide Hypernatremia.pdf",
+      "source_location": "Hypernatremia Guide p. 17",
+      "local_visible_destination": "Renal/Lecture/R27 - Fluid Imbalance Case Studies (Clinical)/R27 - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

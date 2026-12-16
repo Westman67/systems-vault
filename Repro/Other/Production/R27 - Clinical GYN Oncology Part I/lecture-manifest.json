@@ -1,0 +1,115 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers. The transcript covers Part 1 only. The source set was supplied as Part I files, and the Part II transcript that arrived beside them belongs to the next lecture and was not used. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R27",
+  "title": "Clinical GYN Oncology Part I",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I RLS.pdf",
+      "size": 2999319,
+      "mtime_ns": 1794418966043155313,
+      "sha256": "8153801d600ae96964ce57a4034c33d403d7e70193583f143614411d4b232d56",
+      "page_count": 47
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Lecture Slides.pdf",
+      "size": 10514101,
+      "mtime_ns": 1794449145451360353,
+      "sha256": "7d57756a5804ec5524d87d3c41659d6fdfdca0301311bb5e95d24309a01a14b5",
+      "page_count": 32
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R27 Clinical GYN Oncology Part I Tran.pdf",
+      "size": 89531,
+      "mtime_ns": 1794449145454367637,
+      "sha256": "f9eec226ffd0e6cb2113f1d6a535bcec36dc4ae7ba07d7128c4bf309a63ff33b",
+      "page_count": 14
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md",
+      "Repro/Study Material/Topics/Clinical.md",
+      "Repro/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch.md",
+      "Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Uterine and Ovarian Conditions.md",
+      "Repro/Study Material/Conditions/Repro - Condition Comparators.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R27 - Clinical GYN Oncology Part I/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-11T21:18:25.635222-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R27",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R27/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "8153801d600ae96964ce57a4034c33d403d7e70193583f143614411d4b232d56"
+    },
+    "image_count": 113,
+    "reviewed_count": 113,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "BRCA Carrier Screening Timeline full slide - Diagram.png",
+      "CT Abdomen Omental Findings - CT.png",
+      "CT Pelvis Complex Ovarian Mass - CT.png",
+      "Carcinosarcoma - Histology.png",
+      "Dysgerminoma - Histology.png",
+      "Endodermal Sinus Tumor Schiller-Duval Bodies - Histology.png",
+      "Endometrial Cancer Molecular Classification - Algorithm.png",
+      "Endometrial Cancer Risk Factors Table - Diagram.png",
+      "Endometrial Hyperplasia Panels - Histology.png",
+      "Endometriosis Laparoscopic Findings - Clinical Photo.png",
+      "Mature Cystic Teratoma - Gross.png",
+      "Open Surgical Debulking - Clinical Photo.png",
+      "Ovarian Cell Origins and Follicle - Diagram.png",
+      "Pseudomyxoma Peritonei - Gross.png",
+      "STIC Lesion Fallopian Tube - Histology.png",
+      "Sentinel Node Mapping Laparoscopic Views - Clinical Photo.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R27",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R27",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R27"
+  }
+}

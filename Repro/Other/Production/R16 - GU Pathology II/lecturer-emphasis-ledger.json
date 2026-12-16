@@ -1,0 +1,146 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R16",
+  "generated_at": "2026-11-09T15:27:43-05:00",
+  "items": [
+    {
+      "emphasis_id": "R16-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The diagnosis of prostate adenocarcinoma rests on a single luminal cell layer with loss of the basal cell layer",
+      "source_wording": "what you need to remember",
+      "exact_scope": "Prostate glands lacking basal cells",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "source_location": "Transcript p. 3; RLS p. 16; Lecture Slides p. 16",
+      "local_visible_destination": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The dominant Gleason pattern must be reported first because it changes prognosis",
+      "source_wording": "you have to tell the clinician which one is the predominant pattern",
+      "exact_scope": "3+4 versus 4+3",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "source_location": "Transcript p. 5; RLS pp. 21–22",
+      "local_visible_destination": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Cryptorchidism should not be treated before one year of age",
+      "source_wording": "Don't jump to treat this condition before they reach one year of age",
+      "exact_scope": "Undescended testis in infants",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "source_location": "Transcript p. 6; RLS p. 29",
+      "local_visible_destination": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Testicular torsion is an emergency needing detorsion within 6 hours",
+      "source_wording": "It is an emergency. Urological emergency",
+      "exact_scope": "Torsion management",
+      "qualifiers": [
+        "Lecture Slides says 6 hours is the preferred window and not an absolute cutoff"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "source_location": "Transcript p. 6; RLS p. 31",
+      "local_visible_destination": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Seminoma is so important that the other germ cell tumors are grouped as non-seminomatous",
+      "source_wording": "Seminoma is so important",
+      "exact_scope": "Classification of testicular germ cell tumors",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Choriocarcinoma is recognized first by its strikingly hemorrhagic gross appearance",
+      "source_wording": "strikes you and helps you make a diagnosis from the door",
+      "exact_scope": "Gross recognition of choriocarcinoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "source_location": "Transcript p. 11; RLS p. 51",
+      "local_visible_destination": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R16-EMPH-07",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "The long list of cytologic and secretory findings on the prostate cancer slide is not to be memorized",
+      "source_wording": "There's a lot of details here. But what you need to see is this",
+      "exact_scope": "Recognition focus on single luminal layer with loss of basal cells",
+      "qualifiers": [
+        "The slide lists enlarged nuclei, hyperchromasia, nucleoli, mitoses, and secretions"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R16 GU Pathology II Tran.pdf",
+      "source_location": "Transcript p. 3; Lecture Slides p. 16",
+      "local_visible_destination": "Repro/Lecture/R16 GU Pathology II - Detailed Notes.md ## Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

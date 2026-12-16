@@ -1,0 +1,1198 @@
+{
+  "schema_version": 2,
+  "system": "Pulmonary",
+  "lecture_id": "P4",
+  "title": "Mechanics, Compliance and Ventilation",
+  "source_slide_count": 55,
+  "objectives": [
+    "Describe the role of pressure gradients (including intra-alveolar pressure and intrapleural pressure) that allow for inhalation and exhalation to occur. Explain how these gradients are created.",
+    "Describe lung transmural pressure (also called transpulmonary pressure) and how to calculate it.",
+    "Define and summarize lung compliance (including hysteresis), and how it is affected by lung volumes.",
+    "Summarize the pressure-volume (compliance) curves for the lungs, chest wall, and respiratory system.",
+    "Compare and contrast the different types of dead space, and total vs. alveolar ventilation.",
+    "Explain what occurs during different types of pneumothoraxes and how they affect intrapleural pressure."
+  ],
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) RLS.pdf",
+      "size": 2421996,
+      "mtime_ns": 1787081000375098910,
+      "sha256": "9265cb43281ec8114037591d6d5a5235526209c5f893bbf9a4201b9e943aeadd",
+      "page_count": 55
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "size": 940639,
+      "mtime_ns": 1787081002136158631,
+      "sha256": "bf5fc3782ed77484335fe8161714051667a44e71d65d7475fd26799f0cac713d",
+      "page_count": 12
+    },
+    {
+      "kind": "lecture-slides",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P4 Mechanics, Compliance And Ventilation Lecture Slides.pdf",
+      "size": 11583975,
+      "mtime_ns": 1787283738070313232,
+      "sha256": "add935f3610c2a3c65e5844e82c9c11554472777381706acca74bb4a52fc2ffd",
+      "page_count": 32
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 1 Tran.pdf",
+      "size": 12096,
+      "mtime_ns": 1787283860232767325,
+      "sha256": "6888b146b8297464b251f6e32277ab2085dccb551bc70cd52c39e2cf38ddfe3b",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "size": 48648,
+      "mtime_ns": 1787283842244324519,
+      "sha256": "43d771fb4fac29d4c20c0f268e5c1fb635cebf41dc7f24dbce7b911d440f191d",
+      "page_count": 7
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "size": 34224,
+      "mtime_ns": 1787283923397469585,
+      "sha256": "3ef12818c32830bbb871fba3bbe19061e835dc5aed774f6bebd2fb53b36a83b8",
+      "page_count": 5
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "size": 36289,
+      "mtime_ns": 1787283815504715399,
+      "sha256": "27f776d036189450d4c0e4f95bf72745f07a10ea5da18ac826c2657811623e3b",
+      "page_count": 5
+    },
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/P4 Breathing Animation.pdf",
+      "size": 509936,
+      "mtime_ns": 1787081103849424903,
+      "sha256": "ac4e56e211b625731ae46e0baa639a6f6307cd9d0c8f0d66d79f5b9d00a99251",
+      "page_count": 6
+    }
+  ],
+  "photos": [
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/alveolar-and-pleural-pressures-tidal-breathing.png",
+      "original_source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveolar-and-pleural-pressures-tidal-breathing.png",
+      "size": 226883,
+      "mtime_ns": 1787176487295586758,
+      "sha256": "ca1795d4d92e979eaf1555127d83bf6851f9caabe41582d130747907aad4a553",
+      "page_count": null,
+      "filename": "alveolar-and-pleural-pressures-tidal-breathing.png"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/chest-wall-lung-combined-compliance-curves.png",
+      "original_source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/chest-wall-lung-combined-compliance-curves.png",
+      "size": 199245,
+      "mtime_ns": 1787172606632870780,
+      "sha256": "a5bfa65b25724d706fd25d0a058f0a6c0521919eb106e63db335e92e22ea5a9a",
+      "page_count": null,
+      "filename": "chest-wall-lung-combined-compliance-curves.png"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/low-tidal-volume-dead-space-ventilation.png",
+      "original_source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/low-tidal-volume-dead-space-ventilation.png",
+      "size": 355667,
+      "mtime_ns": 1787172238816063984,
+      "sha256": "f73214a3d70fcbf3efa1d3b2ba7e6791624b9a0799c33dd34ff622339e8a20a7",
+      "page_count": null,
+      "filename": "low-tidal-volume-dead-space-ventilation.png"
+    }
+  ],
+  "slides": [
+    {
+      "source_slide": 1,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 1",
+      "anchor": [],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "Respiration Basics \u2013 Pt 3: Mechanics, Compliance & Ventilation Costanzo: Ch. 5 Berne & Levy: Ch. 20-23 All materials found in this PowerPoint may be subject to copyright protection, and are restricted from further dissemination, retention or copying. Dr. Brian Ratliff Brian_Ratliff@nymc.edu Office: BSB C-23"
+    },
+    {
+      "source_slide": 2,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 2",
+      "anchor": [
+        "Lung Structure",
+        "Lung Volumes",
+        "Airflow & Airway Resistance"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "\u2022 Lung Structure \u2022 Lung Volumes \u2022 Surfactant \u2022 Airflow & Airway Resistance \u2022 Pulmonary Circulation \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space Lecture Outline Detailed lecture objectives can be found in the supplemental notes that accompany this lecture. \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space"
+    },
+    {
+      "source_slide": 3,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 3",
+      "anchor": [
+        "Lung Structure",
+        "Lung Volumes",
+        "Airflow & Airway Resistance"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "\u2022 Lung Structure \u2022 Lung Volumes \u2022 Surfactant \u2022 Airflow & Airway Resistance \u2022 Pulmonary Circulation \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space Lecture Outline Detailed lecture objectives can be found in the supplemental notes that accompany this lecture. \u2022Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space"
+    },
+    {
+      "source_slide": 4,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 4",
+      "anchor": [
+        "The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung.",
+        "What are the basic physiological mechanics of breathing? .\u2026including the forces that permit inhalation / expiration to occur?",
+        "What are intrapleural pressure and intra-alveolar pressure? \u2026.how do these pressures change during inhalation / expiration,\u2026"
+      ],
+      "context": [
+        "Describe the role of pressure gradients (including intra-alveolar pressure and intrapleural pressure) that allow for inhalation and exhalation to occur.",
+        "By convention, transmural pressure is calculated as intra-alveolar pressure minus intrapleural pressure."
+      ],
+      "source_text": "Case Study for Beginners In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung. What are the basic physiological mechanics of breathing? .\u2026including the forces that permit inhalation / expiration to occur? What are intrapleural pressure and intra-alveolar pressure? \u2026.how do these pressures change during inhalation / expiration, ultimately allowing breathing to occur? What happens during a pneumothorax that affects these pressures causing the lung to collapse? What makes up transmural pressure? \u2026.why is it important to keep this pressure positive?"
+    },
+    {
+      "source_slide": 5,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 5",
+      "anchor": [
+        "Lung Mechanics How do we breathe?",
+        "How do we inhale?",
+        "How do we exhale?"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "Lung Mechanics How do we breathe? How do we inhale? How do we exhale? How is breathing controlled? This will be discussed in a later lecture on the \u201cControl of Respiration\u201d (nervous system) We know the muscles involved in breathing, but what are the physiological mechanics of breathing?"
+    },
+    {
+      "source_slide": 6,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 6",
+      "anchor": [
+        "Breathing Muscles How do we breathe?"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Basically, breathing in larger and larger volumes of air requires more work by the inhalation muscles."
+      ],
+      "source_text": "Breathing Muscles How do we breathe? Lung Rib Intercostal muscle Visceral pleura Parietal pleura Pleural cavity Intrapleural space of the pleural cavity contains a small amount of fluid (15 ml) and holds the lungs to the chest wall (holds via a vacuum) A major player in breathing is the Intrapleural Space (pleural cavity)!!!"
+    },
+    {
+      "source_slide": 7,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 7",
+      "anchor": [
+        "The chest wall wanting to expand out",
+        "The elastic recoil of lungs wanting to collapse How do we breathe?",
+        "Connection between chest wall / diaphragm & lungs is the Intrapleural Space (pleural cavity)!!"
+      ],
+      "context": [
+        "The reason that intrapleural pressure is negative is because the opposing forces of the lungs trying to collapse and the chest wall trying to expand create a\u2026",
+        "Recall Boyle\u2019s Law, which illustrates that as the chest wall pulls away from the lung whose elastic recoil tries to collapse the lung, that the airtight pleural\u2026"
+      ],
+      "source_text": "https://en.wikipedia.org/wiki/Pleural_cavity Chest Wall pulls out Elastic tissue of the lungs constantly pulls them in (collapse) Chest Wall constantly pulls outward The vacuum effect of the intrapleural space holds the lungs to the chest wall The lungs stay open due to equilibrium between: \u2022 The chest wall wanting to expand out \u2022 The elastic recoil of lungs wanting to collapse How do we breathe? Connection between chest wall / diaphragm & lungs is the Intrapleural Space (pleural cavity)!! Lungs pull in (collapse) The key to understanding how we breathe is to understand how the pressures in the different lung compartments change during inhalation & expiration. Specifically, these critical pressures include the intra-alveolar pressure (IAP) and the intrapleural pressure (IPP)\u2026 \u2026.the differences between these two pressures difference is called TRANSMURAL PRESSURE."
+    },
+    {
+      "source_slide": 8,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 8",
+      "anchor": [],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "https://en.wikipedi a.org/wiki/Pleural _cavity https://en.wikipedi a.org/wiki/Pleural _cavity Intra- Alveolar Pressure (IAP) is 760 mmHg These pressures are converted to cm of H2O relative to atmospheric pressure (Patm) -5 00 -5 Intrapleural Pressure (IPP) is 756.3 mmHg At rest, intra-alveolar pressure equals atmospheric pressure At rest, the expanding force of the chest wall is equal to the collapsing force of the lungs\u2026 \u2026.this is called what??? FRC AT REST: The negative values for intrapleural pressure is a \u201csucking\u201d force that holds the lungs open and prevents the chest wall from springing out. 0 cm of H2O relative to atmospheric pressure (Patm) Transmural Pressure IPPIAP= - =0 -5- +5 This means there is an expanding pressure of +5 cm H20 on the lungs, this keeps the lungs open!! If this value becomes negative, the lungs collapse Pressure Changes: Key for Inhalation / Exhalation AT REST: Atmospheric Pressure is 760 mmHg The low intrapleural pressure is explained by the Ideal Gas Law (Boyle\u2019s Law) PV = nRT (pressure)\u25cf(vol) = (moles)\u25cf(gas constant)\u25cf(temp) constant As the elastic recoil of the chest wall pulls out and the lungs pull in, the intrapleural space is stretched. The fluid volume in the intrapleural space remains the same, but the overall empty volume increases creating a vacuum, which causes the intrapleural pressure (IPP) to decrease."
+    },
+    {
+      "source_slide": 9,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 9",
+      "anchor": [],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "Negative values are a \u201csucking\u201d force\u2026. \u2026negative IPP holds lungs open & negative IAP pulls air in. https://en.wikipedi a.org/wiki/Pleural _cavity https://en.wikipedi a.org/wiki/Pleural _cavity IPP Atmospheric Pressure is 760 mmHg -5 00 -5 DURING INSPIRATION: 0 O2O2 -2 -2 -8 -8 What about transmural pressure? Transmural Pressure IPPIAP= - =-2 -8- +6 Positive, so lungs stay open DURING INSPIRATION: 1) The chest wall / diaphragm expands outwards. 2) As the chest wall / diaphragm pulls away from the lungs, IPP decreases (becomes more negative). 3) The decrease in IPP pulls the lungs open. 4) As the lungs pull open, IAP decreases. 5) The decrease in IAP works as a vacuum to pull air into the lungs \u2192 air moves down pressure gradients. IAP 760 mmHg 758.5 mmHg756.3 mmHg 754.1 mmHg O2O2 1 Pressure Changes: Key for Inhalation / Exhalation cm of H2O relative to atmospheric pressure (Patm) AIR moves down the pressure gradient!!"
+    },
+    {
+      "source_slide": 10,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 10",
+      "anchor": [],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "https://en.wikipedi a.org/wiki/Pleural _cavity https://en.wikipedi a.org/wiki/Pleural _cavity IAP IPP Atmospheric Pressure is 760 mmHg 760 mmHg At the end of inspiration, the lungs have filled with air (O2), and IAP goes back up to atmospheric pressure. 00 END OF INSPIRATION: Negative IPP values are a \u201csucking\u201d force\u2026. \u2026..holds lungs open. 0 cm of H2O relative to atmospheric pressure (Patm) 754.1 mmHg 758.5 mmHg O2 O2 O2O2 -2 -2 -8 -8 What about transmural pressure? Transmural Pressure IPPIAP= - =0 -8- +8 Positive, so lungs stay open END OF INSPIRATION: The chest wall and diaphragm are still expanded out, so IPP remains low. 2 Pressure Changes: Key for Inhalation / Exhalation"
+    },
+    {
+      "source_slide": 11,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 11",
+      "anchor": [
+        "Transmural Pressure IPPIAP= - =+2 -5- +7 Positive, so lungs stay open CO2CO2 CO2CO2 Positive IAP values are a \u201cpushing\u201d\u2026",
+        "DURING EXPIRATION: The elastic recoil of the lungs partially collapse the lungs, which increases IAP and pushes air (CO2)\u2026",
+        "This is exhalation. 3 Pressure Changes: Key for Inhalation / Exhalation AIR moves down the pressure gradient!!"
+      ],
+      "context": [
+        "Point D: During a passive expiration, the elastic recoil of the lungs compresses the gases in the intra-alveolar space; IAP rises into the positive range and air\u2026",
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr."
+      ],
+      "source_text": "https://en.wikipedi a.org/wiki/Pleural _cavity https://en.wikipedi a.org/wiki/Pleural _cavity IAP IPP Atmospheric Pressure is760 mmHg 760 mmHg 756.3 mmHg The chest wall and diaphragm relax and no longer pull the lungs open and IPP returns back down to its resting value. 00 -5 -5 DURING EXPIRATION: 0 cm of H2O relative to atmospheric pressure (Patm) 754.1 mmHg 761.5 mmHg +2 +2 -8 -8 What about transmural pressure? Transmural Pressure IPPIAP= - =+2 -5- +7 Positive, so lungs stay open CO2CO2 CO2CO2 Positive IAP values are a \u201cpushing\u201d force\u2026that pushes air out. DURING EXPIRATION: The elastic recoil of the lungs partially collapse the lungs, which increases IAP and pushes air (CO2) out of the lungs. This is exhalation. 3 Pressure Changes: Key for Inhalation / Exhalation AIR moves down the pressure gradient!!"
+    },
+    {
+      "source_slide": 12,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 12",
+      "anchor": [
+        "Air (CO2) has been expelled.",
+        "IAP and IPP return to \u201cresting values\u201d.",
+        "END OF EXPIRATION: Negative IPP values are a \u201csucking\u201d force\u2026. \u2026holds lungs open. 760 mmHg What about transmural pressure?"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Point E: End of expiration: IAP = TBP = 0 cm H2O (no pressure gradient, no flow)."
+      ],
+      "source_text": "https://en.wikipedi a.org/wiki/Pleural _cavity https://en.wikipedi a.org/wiki/Pleural _cavity IAP IPP Atmospheric Pressure is 760 mmHg 761.5 mmHg 756.3 mmHg The chest wall and diaphragm are relaxed. Air (CO2) has been expelled. IAP and IPP return to \u201cresting values\u201d. END OF EXPIRATION: Negative IPP values are a \u201csucking\u201d force\u2026. \u2026holds lungs open. 760 mmHg What about transmural pressure? Transmural Pressure IPPIAP= - =0 -5- +5 Positive, so lungs stay open CO2CO2 At rest, the expanding force of the chest wall is equal to the collapsing force of the lungs\u2026 \u2026.this is called what??? FRC RETURN TO RESTING STATE -5 00 -5 0 cm of H2O relative to atmospheric pressure (Patm) CO2CO2 END OF EXPIRATION: 4 Pressure Changes: Key for Inhalation / Exhalation"
+    },
+    {
+      "source_slide": 13,
+      "title": "Let\u2019s summarize by plotting what we just looked at into a few graphs",
+      "anchor": [],
+      "context": [
+        "Define and summarize lung compliance (including hysteresis), and how it is affected by lung volumes.",
+        "Summarize the pressure-volume (compliance) curves for the lungs, chest wall, and respiratory system."
+      ],
+      "source_text": "Let\u2019s summarize by plotting what we just looked at into a few graphs"
+    },
+    {
+      "source_slide": 14,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 14",
+      "anchor": [],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "-5 to -8 0 to 0.5 0 to -2 or +2 0 to -0.5 or +0.5 Inspiration Intrapleural Pressure (IPP) (cm of H20) Expiration -5 -8 0 Intra-Alveolar Pressure (IAP) (cm of H20) Inspiration Expiration +2 -2 Air Flow (L/sec) Inspiration Expiration +0.5 -0.5 0 Intrapleural Pressure Intra- Alveolar Pressure Air Flow In & Out of Lungs Volume of Breath Volume of Breath (L) Inspiration Expiration 0.5 0 Pressure, Flow & Volume Changes During Inspiration & Expiration Inspiration: IPP drops from -5 to -8, pulls the lungs open Inspiration: IAP initial drops from 0 to -2, but as air fills the lungs IAP rises Inspiration: air flow in is initially fast, but slows as lungs fill Inspiration: lung volume steadily increases Expiration: IPP rises from -8 to -5, recoil collapses the lungs Expiration: IAP initial rises from 0 to +2, but as air leaves the lungs IAP drops Expiration: air flow in is initially fast, but slows as lungs empty Expiration: lung volume steadily decreases"
+    },
+    {
+      "source_slide": 15,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 15",
+      "anchor": [
+        "The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung.",
+        "What are the basic physiological mechanics of breathing? .\u2026including the forces that permit inhalation / expiration to occur?",
+        "What are intrapleural pressure and intra-alveolar pressure? \u2026.how do these pressures change during inhalation / expiration,\u2026"
+      ],
+      "context": [
+        "Describe the role of pressure gradients (including intra-alveolar pressure and intrapleural pressure) that allow for inhalation and exhalation to occur.",
+        "By convention, transmural pressure is calculated as intra-alveolar pressure minus intrapleural pressure."
+      ],
+      "source_text": "Case Study for Beginners In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung. What are the basic physiological mechanics of breathing? .\u2026including the forces that permit inhalation / expiration to occur? What are intrapleural pressure and intra-alveolar pressure? \u2026.how do these pressures change during inhalation / expiration, ultimately allowing breathing to occur? What happens during a pneumothorax that affects these pressures causing the lung to collapse? What makes up transmural pressure? \u2026.why is it important to keep this pressure positive?"
+    },
+    {
+      "source_slide": 16,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 16",
+      "anchor": [
+        "Case Study for Beginners What are the basic physiological mechanics of breathing? .\u2026including the forces that permit\u2026",
+        "The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "Case Study for Beginners What are the basic physiological mechanics of breathing? .\u2026including the forces that permit inhalation / expiration to occur? In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+    },
+    {
+      "source_slide": 17,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 17",
+      "anchor": [
+        "Case Study for Beginners What are the basic physiological mechanics of breathing? .\u2026including the forces that permit\u2026",
+        "The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung.",
+        "During inspiration, the chest wall expands outward, which pulls on the intrapleural space creating a more negative\u2026"
+      ],
+      "context": [
+        "Point D: During a passive expiration, the elastic recoil of the lungs compresses the gases in the intra-alveolar space; IAP rises into the positive range and air\u2026",
+        "The reason that intrapleural pressure is negative is because the opposing forces of the lungs trying to collapse and the chest wall trying to expand create a\u2026"
+      ],
+      "source_text": "Case Study for Beginners What are the basic physiological mechanics of breathing? .\u2026including the forces that permit inhalation / expiration to occur? In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung. During inspiration, the chest wall expands outward, which pulls on the intrapleural space creating a more negative intrapleural pressure (IPP). The more negative IPP pulls open the lungs and aveoli, which creates a negative intra-alveolar pressure (IAP). The negative IAP sucks air in from the outside environment through the mouth / nose and trachea. During expiration, the chest wall relaxes inward, which compresses on the intrapleural space creating a less negative intrapleural pressure (IPP). The less negative IPP allows the elastic recoil of the lungs to pull inward and collapse the aveoli, which creates a positive intra-alveolar pressure (IAP). The positive IAP pushes air out from alveoli, up the trachea and out the mouth / nose."
+    },
+    {
+      "source_slide": 18,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 18",
+      "anchor": [
+        "What are intrapleural pressure and intra-alveolar pressure? \u2026.how do these pressures change during inhalation / expiration,\u2026",
+        "The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+      ],
+      "context": [
+        "Describe the role of pressure gradients (including intra-alveolar pressure and intrapleural pressure) that allow for inhalation and exhalation to occur.",
+        "So as the diver ascends and pressure declines, gas in the lungs expands\u2026and if the person is holding their breath, alveolar rupture can occur causing the alveolar\u2026"
+      ],
+      "source_text": "What are intrapleural pressure and intra-alveolar pressure? \u2026.how do these pressures change during inhalation / expiration, ultimately allowing breathing to occur? Case Study for Beginners In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+    },
+    {
+      "source_slide": 19,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 19",
+      "anchor": [
+        "What are intrapleural pressure and intra-alveolar pressure? \u2026.how do these pressures change during inhalation / expiration,\u2026",
+        "The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung.",
+        "During inspiration, the chest wall expands outward, which pulls on the intrapleural space creating a more negative\u2026"
+      ],
+      "context": [
+        "Point D: During a passive expiration, the elastic recoil of the lungs compresses the gases in the intra-alveolar space; IAP rises into the positive range and air\u2026",
+        "This pulling open of alveoli creates a small decrease in intra-alveolar pressure, which promotes air flow from the outside environment into the lungs due to the\u2026"
+      ],
+      "source_text": "What are intrapleural pressure and intra-alveolar pressure? \u2026.how do these pressures change during inhalation / expiration, ultimately allowing breathing to occur? Case Study for Beginners In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung. During inspiration, the chest wall expands outward, which pulls on the intrapleural space creating a more negative intrapleural pressure (IPP). The more negative IPP pulls open the lungs and aveoli, which creates a negative intra-alveolar pressure (IAP). The negative IAP sucks air in from the outside environment through the mouth / nose and trachea. During expiration, the chest wall relaxes inward, which compresses on the intrapleural space creating a less negative intrapleural pressure (IPP). The less negative IPP allows the elastic recoil of the lungs to pull inward and collapse the aveoli, which creates a positive intra-alveolar pressure (IAP). The positive IAP pushes air out from alveoli, up the trachea and out the mouth / nose."
+    },
+    {
+      "source_slide": 20,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 20",
+      "anchor": [
+        "Case Study for Beginners What makes up transmural pressure? \u2026.why is it important to keep this pressure positive?",
+        "The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "If transmural pressure is positive, it is an expanding pressure on the lung and the yellow arrow points outward."
+      ],
+      "source_text": "Case Study for Beginners What makes up transmural pressure? \u2026.why is it important to keep this pressure positive? In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+    },
+    {
+      "source_slide": 21,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 21",
+      "anchor": [
+        "Case Study for Beginners What makes up transmural pressure? \u2026.why is it important to keep this pressure positive?",
+        "The pressure difference between the lungs (intra-alveolar pressure: IAP) and the intrapleural pressure (IPP) is called\u2026",
+        "The equation to calculate transmural pressure is: A positive transmural pressure means there is an expanding pressure on the\u2026"
+      ],
+      "context": [
+        "The transmural pressure across the lungs at rest is +5 cm H 2O ( intra-alveolar pressure minus intrapleural pressure), which means that these structures will be\u2026",
+        "For example, if intra-alveolar pressure is zero and intrapleural pressure is \u22125 cm H 2O, there is an expanding pressure on the lungs of +5 cm H 2O (0 \u2212 [\u22125 cm H2O]\u2026"
+      ],
+      "source_text": "Case Study for Beginners What makes up transmural pressure? \u2026.why is it important to keep this pressure positive? The pressure difference between the lungs (intra-alveolar pressure: IAP) and the intrapleural pressure (IPP) is called TRANSMURAL PRESSURE. The equation to calculate transmural pressure is: A positive transmural pressure means there is an expanding pressure on the lungs, this keeps the lungs open!! If the transmural pressure becomes negative, the lungs collapse. Simply put, IAP needs to stay larger than IPP or the lungs collapse. Transmural Pressure IPPIAP= - In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+    },
+    {
+      "source_slide": 22,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 22",
+      "anchor": [
+        "Case Study for Beginners What happens during a pneumothorax that affects these pressures causing the lung to collapse?",
+        "The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Pneumothorax: Since IPP is negative, perforation of the chest wall or the lung causes air to move into the intrapleural space (IPS)."
+      ],
+      "source_text": "Case Study for Beginners What happens during a pneumothorax that affects these pressures causing the lung to collapse? In your 4th week as a volunteer in the pulmonary department at a nearby hospital, a patient comes into the emergency room after being in a car accident, in which she sustained an impact wound to the right side of her chest. The impact broke a rib, which punctured her interpleural space causing a pneumothorax and collapsing of her right lung."
+    },
+    {
+      "source_slide": 23,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 23",
+      "anchor": [
+        "Without a negative IAP , air is it not sucked into the lungs, and therefore, breathing does not occur."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Ventilation Rates Ventilation rate is the volume of air moved into and out of the lungs per unit time."
+      ],
+      "source_text": "What happens during a pneumothorax? (collapsed lung) Abnormal collection of air in the pleural space \u2192 increases IPP Without the negative IPP pressure to hold the lungs open, the lungs collapse. 2 Types of Pneumothorax: 1) Traumatic Pneumothorax Caused by injury, stab, broken rib, accident, etc. 2) Non-Traumatic Pneumothorax (spontaneous pneumothorax) Caused by non-disease (unknown) causes and by numerous diseases (COPD, pneumonia, infection, cancer, etc.) Without the negative IPP to keep the chest wall from expanding, the chest wall springs out. Without a negative IAP , air is it not sucked into the lungs, and therefore, breathing does not occur."
+    },
+    {
+      "source_slide": 24,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 24",
+      "anchor": [
+        "Lung Structure",
+        "Lung Volumes",
+        "Airflow & Airway Resistance"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "\u2022 Lung Structure \u2022 Lung Volumes \u2022 Surfactant \u2022 Airflow & Airway Resistance \u2022 Pulmonary Circulation \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space Lecture Outline Detailed lecture objectives can be found in the supplemental notes that accompany this lecture. \u2022Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space"
+    },
+    {
+      "source_slide": 25,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 25",
+      "anchor": [
+        "Lung Structure",
+        "Lung Volumes",
+        "Airflow & Airway Resistance"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "\u2022 Lung Structure \u2022 Lung Volumes \u2022 Surfactant \u2022 Airflow & Airway Resistance \u2022 Pulmonary Circulation \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space Lecture Outline Detailed lecture objectives can be found in the supplemental notes that accompany this lecture. \u2022 Lung Mechanics \u2192 how do we breathe? \u2022Lung Compliance & Graphs \u2022 Ventilation & Dead Space"
+    },
+    {
+      "source_slide": 26,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 26",
+      "anchor": [
+        "The next graph is a Classic Physiological Respiratory Pressure-Volume Curve Highlights opposing forces: outward pull of\u2026"
+      ],
+      "context": [
+        "Summarize the pressure-volume (compliance) curves for the lungs, chest wall, and respiratory system.",
+        "These pressure-volume curves illustrate the compliance of the lungs, chest wall, and combined lung and chest -wall system."
+      ],
+      "source_text": "The next graph is a Classic Physiological Respiratory Pressure-Volume Curve Highlights opposing forces: outward pull of chest wall vs. lung inward recoil"
+    },
+    {
+      "source_slide": 27,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 27",
+      "anchor": [
+        "As pleural pressure decreases, lungs fill more.",
+        "Ptranspulmonary = Palveolar \u2013 Ppleural Pressure differences across lung.",
+        "AT FRC, these two opposing forces are at equilibrium."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "These pressure-volume curves illustrate the compliance of the lungs, chest wall, and combined lung and chest -wall system."
+      ],
+      "source_text": "- Expand Outward + Collapse Inward 0 Net Recoil Pressure (pressure to collapse / expand) Lung Volume Chest Wall Lung Chest Wall + Lung Ptransmural chest wall = Ppleural \u2013 Poutside barometric Pressure differences chest wall. As pleural pressure decreases, lungs fill more. Ptranspulmonary = Palveolar \u2013 Ppleural Pressure differences across lung. As pleural pressure decreases, lungs fill more. Chest wall wants to spring out (negative recoil pressure \u2192 at low volumes it pulls outward) But there are limits, once the chest wall expands too much, it wants to collapse (positive recoil pressure). Lungs want to recoil and collapse (positive recoil pressure \u2192 pull inwards) FRC Combined Chest Wall + Lung: When expanding force of chest wall equals collapsing force of lungs, this is FRC. AT FRC, these two opposing forces are at equilibrium. Equilibrium between Chest Wall Expansion & Lung Recoil (collapse) pull outward pull inward Transmural Pressurechest wall = Ppleural \u2013 Poutside Transmural Pressurelung = Palveolar \u2013 Ppleural"
+    },
+    {
+      "source_slide": 28,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 28",
+      "anchor": [
+        "What is lung compliance?",
+        "Are these the same thing?"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "What is lung compliance? Transmural Pressure (cm H2O) (Transmural Pressure = IAP-IPP) Compliance is the change in lung volume associated with the change in distending (expanding) pressure (Units \u2192 vol / pressure)\u2026 \u2026or in other words, the ability of the lung to stretch and comply with increasing volume. High compliance \u2192 easily distended (stretched) Low compliance \u2192 stiff lung You will see changes in lung compliance when we talk about emphysema & fibrotic lung disease TLC Lung Lung Compliance \u2206 Vol \u2206 Pressure TLC This line that represents the change in lung volume versus pressure illustrates lung compliance Remember: Compliance = \u0394Vol / \u0394Pressure \u2206 Vol \u2206 Pressure Lung compliance decreases with increasing lung volume Transmural Pressure (cm H2O) (Transmural Pressure = IAP-IPP) Lung Volume This slides shows Transmural Pressure on the x-axis, while in the previous slide, Net Recoil Pressure was on the x-axis. Are these the same thing?"
+    },
+    {
+      "source_slide": 29,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 29",
+      "anchor": [
+        "Surfactant produced by type II alveolar epithelial cells reduces surface tension of the air-filled lung; without it, greater\u2026",
+        "Surfactant makes the lungs more compliant!!",
+        "Air-Filled Lung vs."
+      ],
+      "context": [
+        "Briefly, surfactant (a phospholipid produced by type II alveolar cells) functions as a detergent to reduce surface tension and increase lung compliance.",
+        "During inflation of the lung, surfactant newly produced by type II alveolar cells, enters the liquid layer lining the alveoli and breaks up these intermolecular\u2026"
+      ],
+      "source_text": "Compliance of the Lung Greater pressure is required to inflate an air-filled lung compared with a saline solution\u2013filled lung because of the surface tension at the air- alveolar interface in the air-filled lung. Surfactant is produced by type II alveolar epithelial cells and reduces surface tension of the air-filled lung; without it, even greater force would be required to inflate the lungs with air. Hysteresis Negative Intrapleural Pressure Outside Lung (basically the amount of work needed) Lung Volume Air-FilledSaline-Filled Lung Compliance Hysteresis \u2192 takes more work to fill then to empty Greater pressure is needed to inflate an air-filled lung as compared to a saline solution\u2013filled lung. \u2026because of the surface tension at the air-alveolar interface in the air-filled lung!! Surfactant produced by type II alveolar epithelial cells reduces surface tension of the air-filled lung; without it, greater force is required to inflate the lungs. Surfactant makes the lungs more compliant!! Why? Air-Filled Lung vs. Saline-Filled Lung Deflated alveoli have smaller radii; plus, type II alveolar cells slowly secrete surfactant \u2192 high surface tension Surfactant coats alveoli, but substantial work is still needed to pull open the lungs / alveoli Work is still needed to keep the lungs open during expiration; surfactant is still around so that helps"
+    },
+    {
+      "source_slide": 30,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 30",
+      "anchor": [
+        "In your 2nd week as a volunteer in the pulmonary department at a nearby hospital, you are shadowing a pediatric\u2026",
+        "A mother gives birth to baby girl that is born premature at only 28 weeks (gestational age).",
+        "Normal gestation length is 40 weeks."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "The change in IPP from -5 down to -8 represents the inhalation of a normal \"tidal volume\" of approximately 500 ml."
+      ],
+      "source_text": "In your 2nd week as a volunteer in the pulmonary department at a nearby hospital, you are shadowing a pediatric pulmonologist. A mother gives birth to baby girl that is born premature at only 28 weeks (gestational age). Normal gestation length is 40 weeks. The premature baby has respiratory distress syndrome, which in general means the baby is having a hard time breathing because the lungs are not developed and expanding properly. This is a common condition with premature babies born before approximately 34 weeks of gestation and can lead to something called atelectasis. Remember from an earlier case study the premature baby that was born at 28 weeks of gestation?"
+    },
+    {
+      "source_slide": 31,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 31",
+      "anchor": [
+        "Lung Compliance (Premature vs.",
+        "Full Term Infant) Surfactant Levels (Premature vs.",
+        "Remember from an earlier case study the premature baby that was born at 28 weeks of gestation?"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "As expiration proceeds, surfactant is removed from the liquid lining and the density of surfactant remains relatively constant, as does the compliance of the lung."
+      ],
+      "source_text": "Lung Compliance (Premature vs. Full Term Infant) Surfactant Levels (Premature vs. Full Term Infant) A) \u2191 \u2193 B) \u2191 \u2191 C) \u2193 \u2193 D) \u2193 \u2191 E) \u2191 F) \u2193 Which of the following best describes the comparison of the lung compliance and surfactant levels in a premature infant with respiratory distress syndrome versus a normal full-term infant? Remember from an earlier case study the premature baby that was born at 28 weeks of gestation?"
+    },
+    {
+      "source_slide": 32,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 32",
+      "anchor": [
+        "Lung Compliance (Premature vs.",
+        "Full Term Infant) Surfactant Levels (Premature vs.",
+        "Alveolar Surface Tension Surfactant \u2192 \u2192 Lung Compliance Remember from an earlier case study the premature baby that was born\u2026"
+      ],
+      "context": [
+        "Briefly, surfactant (a phospholipid produced by type II alveolar cells) functions as a detergent to reduce surface tension and increase lung compliance.",
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr."
+      ],
+      "source_text": "Lung Compliance (Premature vs. Full Term Infant) Surfactant Levels (Premature vs. Full Term Infant) A) \u2191 \u2193 B) \u2191 \u2191 C) \u2193 \u2193 D) \u2193 \u2191 E) \u2191 F) \u2193 Which of the following best describes the comparison of the lung compliance and surfactant levels in a premature infant with respiratory distress syndrome versus a normal full-term infant? Alveolar Surface Tension Surfactant \u2192 \u2192 Lung Compliance Remember from an earlier case study the premature baby that was born at 28 weeks of gestation?"
+    },
+    {
+      "source_slide": 33,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 33",
+      "anchor": [
+        "Lung Structure",
+        "Lung Volumes",
+        "Airflow & Airway Resistance"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "\u2022 Lung Structure \u2022 Lung Volumes \u2022 Surfactant \u2022 Airflow & Airway Resistance \u2022 Pulmonary Circulation \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space Lecture Outline Detailed lecture objectives can be found in the supplemental notes that accompany this lecture. \u2022 Lung Mechanics \u2192 how do we breathe? \u2022Lung Compliance & Graphs \u2022 Ventilation & Dead Space"
+    },
+    {
+      "source_slide": 34,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 34",
+      "anchor": [
+        "Lung Structure",
+        "Lung Volumes",
+        "Airflow & Airway Resistance"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "\u2022 Lung Structure \u2022 Lung Volumes \u2022 Surfactant \u2022 Airflow & Airway Resistance \u2022 Pulmonary Circulation \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space Lecture Outline Detailed lecture objectives can be found in the supplemental notes that accompany this lecture. \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022Ventilation & Dead Space"
+    },
+    {
+      "source_slide": 35,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 35",
+      "anchor": [
+        "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist.",
+        "Smoke has smoked 25-30 cigarettes per day for 42 years."
+      ],
+      "context": [
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus).",
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr."
+      ],
+      "source_text": "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema. What is dead space? \u2026.what is the difference between anatomical, functional and physiological dead space? What is ventilation? ...what is the difference between minute (total) and alveolar ventilation? How does dead space impact ventilation? How could Mr. Smoke increase his alveolar ventilation?"
+    },
+    {
+      "source_slide": 36,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 36",
+      "anchor": [
+        "Ventilation tells us: How much air that we breath in.",
+        "How much air that we breathe in that actually participates in gas exchange.",
+        "There are equations to calculate this stuff."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Equations for minute (total) and alveolar ventilation are as follows: Dead Space (VD): Air in the respiratory tree that does not engage in gas exchange."
+      ],
+      "source_text": "Ventilation tells us: How much air that we breath in. How much air that we breathe in that actually participates in gas exchange. There are equations to calculate this stuff."
+    },
+    {
+      "source_slide": 37,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 37",
+      "anchor": [
+        "When we refer to \u201cventilation\u201d, we are typically referring to \u201cventilation rates\u201d.",
+        "Ventilation rate is the volume of air that moves into and out of the lungs (or alveoli) per unit of time."
+      ],
+      "context": [
+        "Ventilation Rates Ventilation rate is the volume of air moved into and out of the lungs per unit time.",
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr."
+      ],
+      "source_text": "Alveolar Ventilation Minute ventilation corrected for dead space; The actual amount of air that makes it into alveoli that participates in gas exchange VA = (VT \u2013 VD) F. . When we refer to \u201cventilation\u201d, we are typically referring to \u201cventilation rates\u201d. Ventilation rate is the volume of air that moves into and out of the lungs (or alveoli) per unit of time. Ventilation rate can be expressed 2 ways: Minute (Total) Ventilation The total amount of air you take in during a breath; also referred to as \u201ctotal ventilation\u201d V = VT F. Ventilation minute ventilation tidal volume frequency (breaths per min) alveolar ventilation tidal volume frequency (breaths per min)dead space let\u2019s talk more about dead space ."
+    },
+    {
+      "source_slide": 38,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 38",
+      "anchor": [],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Why are the inspiration and expiration limbs of the lung compliance curve different?"
+      ],
+      "source_text": "Dead space makes up \u2248 150 ml of a typical 500 ml VT Ventilation \u2013 Dead Space Dead space is the volume of air in the airways and lungs that does NOT participate in gas exchange Types of dead space: 1) anatomical dead space: airways segments that do not have alveoli and therefore do not participate in gas exchange (i.e. nose, trachea, conducting zone bronchi & bronchioles) 2) functional (alveolar) dead space: alveoli which have no blood flowing through their adjacent capillaries and thus do not participate in gas exchange (i.e. alveoli that are ventilated but not perfused with blood) The blue areas are anatomical dead space 3) physiological dead space: total dead space, which includes both anatomical & functional (alveolar) dead space No blood flow to certain alveoli"
+    },
+    {
+      "source_slide": 39,
+      "title": "Let\u2019s take a look at a few questions",
+      "anchor": [],
+      "context": [
+        "Let's take a look now and a few questions to wrap up this video podcast."
+      ],
+      "source_text": "Let\u2019s take a look at a few questions"
+    },
+    {
+      "source_slide": 40,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 40",
+      "anchor": [
+        "Assuming a respiratory rate of 12 breaths/min, calculate the minute (total) ventilation.",
+        "A) 1 L/min B) 2 L/min C) 4 L/min D) 5 L/min E) 6 L/min 500 ml Minute (Total) Ventilation?"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Equations for minute (total) and alveolar ventilation are as follows: Dead Space (VD): Air in the respiratory tree that does not engage in gas exchange."
+      ],
+      "source_text": "Assuming a respiratory rate of 12 breaths/min, calculate the minute (total) ventilation. A) 1 L/min B) 2 L/min C) 4 L/min D) 5 L/min E) 6 L/min 500 ml Minute (Total) Ventilation?"
+    },
+    {
+      "source_slide": 41,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 41",
+      "anchor": [
+        "Assuming a respiratory rate of 12 breaths/min, calculate the minute (total) ventilation."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Equations for minute (total) and alveolar ventilation are as follows: Dead Space (VD): Air in the respiratory tree that does not engage in gas exchange."
+      ],
+      "source_text": "Assuming a respiratory rate of 12 breaths/min, calculate the minute (total) ventilation. A) 1 L/min B) 2 L/min C) 4 L/min D) 5 L/min E) 6 L/min minute ventilation tidal volume frequency (breaths per min) V = VT F. . 500 ml = 0.5 L 12.6 L/min Minute (Total) Ventilation?"
+    },
+    {
+      "source_slide": 42,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 42",
+      "anchor": [
+        "Assuming a respiratory rate of 12 breaths/min, dead space of 150 ml during the tidal volume, calculate the alveolar\u2026"
+      ],
+      "context": [
+        "To calculate alveolar ventilation, the physiologic dead space first must be measured.",
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr."
+      ],
+      "source_text": "Assuming a respiratory rate of 12 breaths/min, dead space of 150 ml during the tidal volume, calculate the alveolar ventilation. 500 ml Alveolar Ventilation?"
+    },
+    {
+      "source_slide": 43,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 43",
+      "anchor": [
+        "VA = (VT \u2013 VD) F. \u25cf alveolar ventilation tidal volume frequency (breaths per min) dead space"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "To calculate alveolar ventilation, the physiologic dead space first must be measured."
+      ],
+      "source_text": "Assuming a respiratory rate of 12 breaths/min, dead space of 150 ml during the tidal volume, calculate the alveolar ventilation. 500 ml = (0.500 L \u2013 0.150 L) 12.4.2 L/min Minute (Total) Respiration = 6 L / min Alveolar Ventilation = 4.2 L / min Alveolar Ventilation? VA = (VT \u2013 VD) F. \u25cf alveolar ventilation tidal volume frequency (breaths per min) dead space"
+    },
+    {
+      "source_slide": 44,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 44",
+      "anchor": [
+        "Breath Frequency (F) Tidal Volume (VT) Total Ventilation (V = VT \u25cf F)."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "The volume of air inspired in one breath is the tidal volume (VT), which is approximately 0.5 L."
+      ],
+      "source_text": "Breath Frequency (F) Tidal Volume (VT) Total Ventilation (V = VT \u25cf F). Alveolar Volume (Valv = VT - VD) Alveolar Ventilation (VA = (VT - VD ) \u25cf F). 15 7.5 30 250 1000 500 breaths per minute ml of air breathed in total volume (ml) of air breathed in per minute air (ml) that makes it to the alveoli for gas exchange with each breath (subtract dead space) total volume (ml) of breathed in air available for gas exchange per minute normal breaths slow deep breaths quick shallow breaths dead space (VD) = 150 ml What offers better ventilation? \u2026.normal, slow deep, or quick shallow breathing?"
+    },
+    {
+      "source_slide": 45,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 45",
+      "anchor": [
+        "Breath Frequency (F) Tidal Volume (VT) Total Ventilation (V = VT \u25cf F)."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "The volume of air inspired in one breath is the tidal volume (VT), which is approximately 0.5 L."
+      ],
+      "source_text": "Breath Frequency (F) Tidal Volume (VT) Total Ventilation (V = VT \u25cf F). Alveolar Volume (Valv = VT - VD) Alveolar Ventilation (VA = (VT - VD ) \u25cf F). 15 7.5 30 250 1000 500 7500 7500 7500 350 850 3000100 6375 5250 breaths per minute ml of air breathed in total volume (ml) of air breathed in per minute air (ml) that makes it to the alveoli for gas exchange with each breath (subtract dead space) total volume (ml) of breathed in air available for gas exchange per minute normal breaths slow deep breaths quick shallow breaths dead space (VD) = 150 ml Bring in same volume of air with each, but with \u201cslow deep breaths\u201d, more air is available for gas exchange What offers better ventilation? \u2026.normal, slow deep, or quick shallow breathing?"
+    },
+    {
+      "source_slide": 46,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 46",
+      "anchor": [
+        "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist.",
+        "Smoke has smoked 25-30 cigarettes per day for 42 years."
+      ],
+      "context": [
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus).",
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr."
+      ],
+      "source_text": "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema. What is dead space? \u2026.what is the difference between anatomical, functional and physiological dead space? What is ventilation? ...what is the difference between minute (total) and alveolar ventilation? How does dead space impact ventilation? How could Mr. Smoke increase his alveolar ventilation?"
+    },
+    {
+      "source_slide": 47,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 47",
+      "anchor": [
+        "Case Study for Beginners What is dead space? \u2026.what is the difference between anatomical, functional and physiological dead\u2026",
+        "In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist."
+      ],
+      "context": [
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus).",
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr."
+      ],
+      "source_text": "Case Study for Beginners What is dead space? \u2026.what is the difference between anatomical, functional and physiological dead space? In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema."
+    },
+    {
+      "source_slide": 48,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 48",
+      "anchor": [
+        "Case Study for Beginners What is dead space? \u2026.what is the difference between anatomical, functional and physiological dead\u2026",
+        "In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist."
+      ],
+      "context": [
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus).",
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr."
+      ],
+      "source_text": "Case Study for Beginners What is dead space? \u2026.what is the difference between anatomical, functional and physiological dead space? In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema. 1) anatomical dead space: airways segments that do not have alveoli and therefore do not participate in gas exchange (i.e. nose, trachea, conducting zone bronchi & bronchioles) 2) functional (alveolar) dead space: alveoli which have no blood flowing through their adjacent capillaries and thus do not participate in gas exchange (i.e. alveoli that are ventilated but not perfused with blood) 3) physiological dead space: total dead space, which includes both anatomical & functional (alveolar) dead space Normally, dead space makes up \u2248 150 ml of a typical 500 ml VT"
+    },
+    {
+      "source_slide": 49,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 49",
+      "anchor": [
+        "Case Study for Beginners What is ventilation? ...what is the difference between minute (total) and alveolar ventilation?",
+        "In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist."
+      ],
+      "context": [
+        "Ventilation rate can be expressed either as the minute ventilation, which is the total rate of air movement into and out of the lungs, or as alveolar ventilation,\u2026",
+        "Equations for minute (total) and alveolar ventilation are as follows: Dead Space (VD): Air in the respiratory tree that does not engage in gas exchange."
+      ],
+      "source_text": "Case Study for Beginners What is ventilation? ...what is the difference between minute (total) and alveolar ventilation? In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema."
+    },
+    {
+      "source_slide": 50,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 50",
+      "anchor": [
+        "Case Study for Beginners What is ventilation? ...what is the difference between minute (total) and alveolar ventilation?",
+        "In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist."
+      ],
+      "context": [
+        "Ventilation rate can be expressed either as the minute ventilation, which is the total rate of air movement into and out of the lungs, or as alveolar ventilation,\u2026",
+        "Equations for minute (total) and alveolar ventilation are as follows: Dead Space (VD): Air in the respiratory tree that does not engage in gas exchange."
+      ],
+      "source_text": "Case Study for Beginners What is ventilation? ...what is the difference between minute (total) and alveolar ventilation? In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema. When we refer to ventilation, we are typically referring to ventilation rates. Ventilation rate is the volume of air that moves into and out of the lungs (or alveoli) per unit of time. Ventilation rate can be expressed 2 ways:"
+    },
+    {
+      "source_slide": 51,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 51",
+      "anchor": [
+        "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist.",
+        "Smoke has smoked 25-30 cigarettes per day for 42 years."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema. How does dead space impact ventilation?"
+    },
+    {
+      "source_slide": 52,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 52",
+      "anchor": [
+        "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist.",
+        "Smoke has smoked 25-30 cigarettes per day for 42 years."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema. How does dead space impact ventilation? An increase in dead space will decrease alveolar ventilation. This means that less of the air that is initially breathed in through the nose / mouth makes it into functioning alveoli and is available for gas exchange."
+    },
+    {
+      "source_slide": 53,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 53",
+      "anchor": [
+        "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist.",
+        "Smoke has smoked 25-30 cigarettes per day for 42 years."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema. How could Mr. Smoke increase his alveolar ventilation?"
+    },
+    {
+      "source_slide": 54,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 54",
+      "anchor": [
+        "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr.",
+        "Smoke, a 62 year-old male comes in to see a pulmonologist.",
+        "Smoke has smoked 25-30 cigarettes per day for 42 years."
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "Case Study for Beginners In your 5th and final week as a volunteer in the pulmonary department at a nearby hospital, Mr. Smoke, a 62 year-old male comes in to see a pulmonologist. Mr. Smoke has smoked 25-30 cigarettes per day for 42 years. Over the past 4 years, he has developed a cough and dyspnea (difficulty breathing). A CT scan reveals that both the air sacs (alveoli) and pulmonary capillaries in his lungs have been damaged and destroyed. These effects have increased the physiological dead space in his lungs and has impacted his ventilation. Mr. Smoke is diagnosed with emphysema. How could Mr. Smoke increase his alveolar ventilation? By increasing the frequency of breaths taken, alveolar ventilation increases\u2026 \u2026and/or by increasing his tidal volume each breath"
+    },
+    {
+      "source_slide": 55,
+      "title": "Mechanics, Compliance and Ventilation \u2014 source slide 55",
+      "anchor": [
+        "Lung Structure",
+        "Lung Volumes",
+        "Airflow & Airway Resistance"
+      ],
+      "context": [
+        "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation Dr.",
+        "Functional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus)."
+      ],
+      "source_text": "\u2022 Lung Structure \u2022 Lung Volumes \u2022 Surfactant \u2022 Airflow & Airway Resistance \u2022 Pulmonary Circulation \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022 Ventilation & Dead Space Lecture Outline Detailed lecture objectives can be found in the supplemental notes that accompany this lecture. \u2022 Lung Mechanics \u2192 how do we breathe? \u2022 Lung Compliance & Graphs \u2022Ventilation & Dead Space"
+    }
+  ],
+  "appendix_chunks": [
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 1,
+      "text": "Respiration Basics Pt 3: Mechanics, Compliance & Ventilation\n\nDr.\n\nBrian Ratliff\n\nOBJECTIVES\n\n1.\n\nDescribe the role of pressure gradients (including intra-alveolar pressure and intrapleural pressure) that allow for inhalation and exhalation to occur.\n\nExplain how these gradients are created.\n\n2.\n\nDescribe lung transmural pressure (also called transpulmonary pressure) and how to calculate it.\n\n3.\n\nDefine and summarize lung compliance (including hysteresis), and how it is affected by lung volumes.\n\n4.\n\nSummarize the pressure-volume (compliance) curves for the lungs, chest wall, and respiratory system.\n\n5.\n\nCompare and contrast the different types of dead space, and total vs.\n\nalveolar ventilation.\n\n6.\n\nExplain what occurs during different types of pneumothoraxes and how they affect intrapleural pressure.\n\nAir Movement into the Lungs: Air flows from regions of high pressure to regions of low pressure.\n\nContraction of the respiratory muscles during inspiration, the diaphragm and external intercostals, enlarges the thoracic cavity and pulls open the alveoli.\n\nThis pulling open of alveoli creates a small decrease in intra-alveolar pressure, which promotes air flow from the outside environment into the lungs due to the flow of air down the pressure gradient.\n\nThe lungs are in close apposition to the respiratory muscles, separated from them by the pleural \"space\", which contains no gas and only a small volume of fluid (<15 ml).\n\nThis fluid acts as a liquid seal that works as a \u201cglue\u201d between the lungs and the inside of the thoracic cavity."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 2,
+      "text": "Thus, when the thoracic cavity enlarges, the lungs also enlarge.\n\nBreathing Cycle The breathing cycle is divided into 3 phases: rest (the period between breaths), inspiration, and expiration.\n\nThe three parameters are shown graphically to describe the breathing cycle: volume of air moved in and out of the lungs, intrapleural pressure, and intra-alveolar pressure.\n\nPressures during normal breathing cycle.\n\nThe numbers give pressures in cm H 2O relative to atmospheric pressure (Patm ).\n\nThe numbers over the yellow arrows give the magnitude of transmural pressures.\n\nThe wide blue arrows show air flow into and out of the lungs.\n\nA) Rest; B) halfway through inspiration; C) end of inspiration; D) halfway through expiration.\n\nThe above figure contains a picture of the lungs (represented by an alveolus), the chest wall, and the intrapleural space between the lung and chest wall.\n\nPressures, in centimeters of water, are shown at different points in the breathing cycle.\n\nAtmospheric pressure is zero, and value s for intra-alveolar and intrapleural pressure are given in the appropriate spaces.\n\nThe yellow arrows show the direction and magnitude of the transmural pressure across the lungs.\n\nBy convention, transmural pressure is calculated as intra-alveolar pressure minus intrapleural pressure.\n\nIf transmural pressure is positive, it is an expanding pressure on the lung and the yellow arrow points outward.\n\nFor example, if intra-alveolar pressure is zero and intrapleural pressure is \u22125 cm H 2O, there is an expanding pressure on the lungs of +5 cm H 2O (0 \u2212 [\u22125 cm H2O] = +5 cm H 2O)."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 3,
+      "text": "If transmural pressure is negative, it is a collapsing pressure on the lung and the yellow arrow points inward (not illustrated in this figure).\n\nNote that for all phases of the normal breathing cycle, despite changes in intra-alveolar and intrapleural pressures, transmural pressures across the lungs are such that they always remain open.\n\nThe wide blue arrows show the direction of air flow into or out of the lungs.\n\nRest Rest is the period between breathing cycles when the diaphragm is at its equilibrium position.\n\nAt rest, no air is moving into or out of the lungs.\n\nIntra-alveolar pressure equals atmospheric pressure (the total barometric pressure at sea level is about 760 mmHg ), and because lung pressures are always referred to atmospheric pressure, intra-alveolar pressure is said to be zero.\n\nThere is no air flow at rest because there is no pressure difference between the atmosphere (the mouth or nose) and the alveoli.\n\nAt rest, intrapleural pressure is negative, or approximately \u22125 cm H 2O.\n\nThe reason that intrapleural pressure is negative is because the opposing forces of the lungs trying to collapse and the chest wall trying to expand create a negative pressure in the intrapleural space between them.\n\nRecall Boyle\u2019s Law, which illustrates that as the chest wall pulls away from the lung whose elastic recoil tries to collapse the lung, that the airtight pleural space increases its \u201cempty\u201d volume, and thus causes pressure in the intrapleural space to decrease.\n\nT he negative intrapleural pressure keeps the lungs inflated or expanded."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 4,
+      "text": "The transmural pressure across the lungs at rest is +5 cm H 2O ( intra-alveolar pressure minus intrapleural pressure), which means that these structures will be open.\n\nThe volume present in the lungs at rest is the equilibrium volume or FRC, which by definition, is the volume remaining in the lungs after a normal expiration.\n\nInspiration During inspiration, the diaphragm contracts, causing the volume of the thorax to increase.\n\nAs lung volume increases, the pressure in the lungs must decrease.\n\n(Boyle's law states that P \u00d7 V is constant at a given temperature.) Halfway through inspiration, intra-alveolar pressure falls below atmospheric pressure (\u22121 cm H 2O; in lecture I gave an intra -alveolar pressure of -2).\n\nThe pressure gradient between the atmosphere and the alveoli drives air flow into the lung.\n\nAir flows into the lungs until, at the end of inspiration, intra-alveolar pressure is once again equal to atmospheric pressure; the pressure gradient between the atmosphere and the alveoli has dissipated, and air flow into the lungs cease.\n\nThe volume of air inspired in one breath is the tidal volume (VT), which is approximately 0.5 L.\n\nThus, the volume present in the lungs at the end of normal inspiration is the FRC plus one tidal volume (FRC + VT).\n\nDuring inspiration, intrapleural pressure (IPP) becomes even more negative than at rest.\n\nAs lung volume increases, the elastic recoil of the lungs also increases and pulls more forcefully against the intrapleural space, causing and IPP to decrease and become more negative, or approximately \u22128 cm H2O at the end of inspiration."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 5,
+      "text": "Expiration Normally, expiration is a passive process.\n\nIntra-alveolar pressure (IAP) becomes positive (higher than atmospheric pressure) because the elastic forces of the lungs compress the greater volume of air in the alveoli.\n\nWhen intra-alveolar pressure increases above atmospheric pressure, air flows out of the lungs and the volume in the lungs returns to FRC.\n\nThe volume expired is the tidal volume.\n\nAt the end of expiration, all volumes and pressures return to their values at rest and the system is ready to begin the next breathing cycle.\n\nChanges in Alveolar and Pleural Pressure During Quiet Breathing (Tidal Volume):\n\nThe relationship between changes in pressure, changes in airflow, and changes in volume during inspiration and exhalation is displayed in the graphs below.\n\nInspiration is represented to the left of the vertical dotted line, and exhalation is represented to the right of it.\n\nPositive (in relation to atmospheric) pressures are represented above the horizontal dotted line, and negative pressures are represented below it.\n\nThe change in IPP from -5 down to -8 represents the inhalation of a normal \"tidal volume\" of approximately 500 ml.\n\nBut if you want to instead inhale a deeper breath of 1000 ml, how would IPP be impacted?\n\nTo inhale a larger volume of air into the lungs, a more negative IPP is needed to pull open the lungs even more and accommodate the expanding air volume within the alveoli.\n\nBasically, breathing in larger and larger volumes of air requires more work by the inhalation muscles."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 6,
+      "text": "This \"extra work\" translates into the generation of a more negative IPP (<-8 mm Hg) that promotes the inhalation and accommodation of a larger air volume.\n\nUltimately, as IPP decreases, transmural pressure increases.\n\nIntra-Alveolar Pressure: The graph below depicts the change in Intra-alveolar pressure (IAP) during quiet breathing: By convention, Total Barometric Pressure (TBP) = 0 cm H2O\n\nPoint A: Prior to inspiration: IAP = TBP = 0 cm H2O: (no pressure gradient, no flow).\n\nPoint B: During inspiration, lungs expand and IAP falls.\n\nAir moves into lungs as the result of the creation of a negative (sub-atmospheric) pressure in the intra-alveolar space during inspiration.\n\nPoint C: End of inspiration: IAP = TBP = 0 cm H2O (no pressure gradient, no flow).\n\nPoint D: During a passive expiration, the elastic recoil of the lungs compresses the gases in the intra-alveolar space; IAP rises into the positive range and air flows out of lungs.\n\nPoint E: End of expiration: IAP = TBP = 0 cm H2O (no pressure gradient, no flow).\n\nIntrapleural Pressure during a Normal Respiratory Cycle:\n\nPoint A: IPP is negative at rest Point B: During inspiration, the thorax enlarges; a greater distending force is placed on the fluid in the intrapleural space and IPP becomes more negative.\n\nPoint C: At the end of inspiration, IPP is more negative than at the beginning.\n\nThis is because the more an elastic structure (the lung) is stretched, the harder it pulls back.\n\nPoint D: During a passive expiration, IPP returns to its pre-inspiratory level."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 7,
+      "text": "Sequence of events in a normal respiratory cycle 1) The inspiratory muscles (diaphragm, external intercostals) contract.\n\n2) The thorax enlarges.\n\n3) IPP becomes more negative.\n\n4) The lungs enlarge.\n\n5) IAP becomes negative.\n\n6) Air moves into lungs.\n\n7) Expiration depends on the elastic recoil of the lungs.\n\nPressure-Volume Curves for the Lungs, Chest Wall, and Combined Lung + Chest Wall Pressure-volume curves can be obtained for the lungs alone, for the chest wall alone, and for the combined lung and chest -wall system, as shown in the figure to the right.\n\nThese pressure-volume curves illustrate the compliance of the lungs, chest wall, and combined lung and chest -wall system.\n\nThe equilibrium position is at functional residual capacity (FRC), where the expanding force on the chest wall is exactly equal to the collapsing force on the lungs.\n\nThe slope of each of the curves is compliance (compliance is the change in lung volume associated with the change in distending (expanding) pressure (Units \u2192 vol / pressure)\u2026\u2026or in other words, the ability of the lung / chest wall to stretch and comply with increasing volume).\n\nThe easiest way to interpret the curves in the figure is to begin at the volume called FRC, which is the resting, or equilibrium, volume of the combined lung and chest-wall system.\n\nFRC is the volume present in the lungs after a person has expired a normal tidal breath.\n\nWhen you understand the graphs at FRC, then compare the graphs at volumes less than FRC and greater than FRC.\n\nVolume is FRC."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 8,
+      "text": "When the volume is FRC, the combined lung and chest -wall system is at equilibrium.\n\nAirway pressure is equal to atmospheric pressure, which is called zero.\n\n(Note that when the volume is FRC, the combined lung and chest -wall curve intersects the X -axis at an airway pressure of zero.) At FRC, because they are elastic structures, the lungs \u201cwant\u201d to collapse, and the chest wall \u201cwants\u201d to expand.\n\nIf these elastic forces were unopposed, the structures would do exactly that!\n\nHowever, at FRC, the equilibrium position, the collapsing force on the lungs is exactly equal to the expanding force on the chest wall; the combined lung and chest-wall system neither has a tendency to collapse nor to expand.\n\nVolume is less than FRC.\n\nWhen the volume in the system is less than FRC, there is less volume in the lungs and the collapsing (elastic) force of the lungs is smaller.\n\nThe expanding force on the chest wall is greater, however, and the combined lung and chest-wall system \u201cwants\u201d to expand.\n\n(Notice on the graph that at volumes less than FRC, the collapsing force on the lungs is smaller than the expanding force on the chest wall and that airway pressure for the combined system is negative; thus, the combined system tends to expand, as air flows into the lungs down the pressure gradient.) Volume is greater than FRC.\n\nWhen the volume in the system is greater than FRC, there is more volume in the lungs and the collapsing (elastic) force of the lungs is greater."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 9,
+      "text": "The expanding force on the chest wall is smaller, however, and the combined lung and chest -wall system \u201cwants\u201d to collapse.\n\n(Notice on the graph that at volumes greater than FRC, the collapsing force on the lungs is greater than the expanding force on the chest wall and that airway pressure for the combined system is positive; thus, the overall system tends to collapse, as air flows out of the lungs down the pressure gradient.) At highest lung volumes, both the lungs and the chest wall \u201cwant\u201d to collapse (notice that the chest wall curve has crossed the vertical axis at high volumes), and there is a large collapsing force on the combined system.\n\nCompliance of the Lung When looking at the compliance of the lung alone, you can see that as the lungs fill with air, they become less compliant.\n\nThis makes sense in that as the lungs fill past a certain point, they become more resistant to filling with more volume and essentially overfilling.\n\nAn unusual feature of the pressure -volume loop for the air -filled lung is that the slopes for inspiration and expiration are different (see graph below to the right), a phenomenon called hysteresis (filling of the lung during inspiration requires more work than expiration).\n\nBecause the slope of the pressure-volume relationship is compliance, it follows that lung compliance also must differ for inspiration and for expiration.\n\nWhy are the inspiration and expiration limbs of the lung compliance curve different?"
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 10,
+      "text": "Different curves are produced for inspiration and expiration in the air-filled lung as follows: As compliance is an intrinsic property of the lung that depends on the amount of elastic tissue, one would think that the two curves would be the same.\n\nThe explanation for the different curves (i.e., hysteresis) lies in surface tension at the liquid -air interface of the air -filled lung .\n\nThe intermolecular attractive forces between liquid molecules lining the lung are much stronger than the forces between liquid and air molecules, thus surface tension is created by the attractive forces between liquid molecules that coat the inside wall of alveoli.\n\nOn the inspiration limb, one begins at low lung volume where the liquid molecules are closest together and intermolecular forces are highest; to inflate the lung, one must first break up these intermolecular forces.\n\nSurfactant, which was discussed earlier, plays a role in hysteresis.\n\nBriefly, surfactant (a phospholipid produced by type II alveolar cells) functions as a detergent to reduce surface tension and increase lung compliance.\n\nDuring inflation of the lung, surfactant newly produced by type II alveolar cells, enters the liquid layer lining the alveoli and breaks up these intermolecular forces to reduce surface tension.\n\nIn the initial part of the inspiration curve, at lowest lung volumes, the lung surface area is increasing faster than surfactant can be added to the liquid layer; thus, surfactant density is low, surface tension is high, compliance is low, and the curve is flat."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 11,
+      "text": "As inflation proceeds, the surfactant density increases, which decreases surface tension, increases compliance, and increases the slope of the curve.\n\nOn the expiration limb, one begins at high lung volume, where intermolecular forces between liquid molecules are low; one does not need to break up intermolecular forces to deflate the lung.\n\nDuring deflation of the lung, lung surface area decreases faster than surfactant can be r emoved from the liquid lining and the density of surfactant molecules rapidly increases, which decreases surface tension and increases compliance; thus, the initial portion of the expiration limb is flat.\n\nAs expiration proceeds, surfactant is removed from the liquid lining and the density of surfactant remains relatively constant, as does the compliance of the lung.\n\nIn summary, for the air -filled lung, the observed compliance curves are determined in part by the intrinsic compliance of the lung and in part by surface tension at the liquid -air interface.\n\nThe role of surface tension is demonstrated by repeating the expe riment in a saline-filled lung.\n\nIn the saline -filled lung, surface tension is eliminated (surface tension requires the water-air interface; surface tension occurs as water molecules attract to each other in opposition to air).\n\nWithout surface tension in the saline filled lung, much less energy is needed to inhale and exhale (fill and empty) the lungs.\n\nVentilation Rates Ventilation rate is the volume of air moved into and out of the lungs per unit time."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 12,
+      "text": "Ventilation rate can be expressed either as the minute ventilation, which is the total rate of air movement into and out of the lungs, or as alveolar ventilation, which corrects for the physiologic dead space.\n\nTo calculate alveolar ventilation, the physiologic dead space first must be measured.\n\nEquations for minute (total) and alveolar ventilation are as follows:\n\nDead Space (VD): Air in the respiratory tree that does not engage in gas exchange.\n\nThere are different types of dead space: 1) Anatomical Dead Space : The walls of the conducting airways (trachea to the terminal bronchioles) are too thick for gas exchange.\n\nAir in the conducting airways occupies the anatomical dead space.\n\nThe anatomical dead space must be taken into account when calculating the volume of fresh air that enters the alveoli.\n\nA person\u2019s i deal weight in pounds is a useful predictor of the ml of air in the anatomical dead space for that person.\n\nFor example, a 150 pound person will have approximately 150 ml of anatomical dead space.\n\nNote: Due to the presence of the anatomical dead space, for any given minute volume, a slow, deep pattern of breathing is more effective in ventilating alveoli with fresh air than is a rapid, shallow pattern.\n\n2.\n\nFunctional (Alveolar) Dead Space: Air in the gas exchange portions (alveoli) of the lung that does not engage in gas exchange (e.g., pulmonary embolus).\n\nUnder normal physiological conditions, functional (alveolar) dead space is nearly zero.\n\n3."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 13,
+      "text": "Physiological Dead Space : Techniques for measuring dead space generally do not distinguish between different sources of dead space.\n\nThus, the total measured dead space is referred to as Physiological Dead Space and includes all sources contributing to the total dead space, including anatomical and functional.\n\nTotal (physiological) VD = anatomical VD + alveolar VD anatomical VD = physiological VD \u2192 NORMAL physiological VD > anatomical VD \u2192 Indicates presence of alveolar VD\n\nAlveoli with attached conducting airway (in which no gas exchange occurs)\n\nPneumothorax: Since IPP is negative, perforation of the chest wall or the lung causes air to move into the intrapleural space (IPS).\n\nThe presence of air in the IPS breaks the liquid seal that attaches the lungs to the chest wall and as expected, that region of the lung collapses and the chest wall expands.\n\nIf the volume of air in the IPS is small, it will eventually be absorbed into venous blood; if large it must be drained using a chest tube.\n\n2 Types of Pneumothorax: 1) Traumatic pneumothorax: A stab wound or puncturing wound to the chest causes a pneumothorax as ai r move s from the environment into the IPS.\n\nRupture of an alveolus by barotrauma (e.g., inflation pressure > 50 cm H2O during positive pressure respiration) or volume trauma (e.g., pulmonary barotrauma as occurs in a diver who fails to exhale during a rapid ascent) are also causes of traumatic pneumothorax ."
+    },
+    {
+      "kind": "notes",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf",
+      "part": 14,
+      "text": "Pulmonary barotrauma generally occurs at the end of a dive when trapped gas causes alveoli to expand during ascent and ultimately rupture if normal exhalation is impaired by breath -holding or a lung problem.\n\nThis phenomenon is explained by Boyle\u2019s Law, which states a volume of gas varies inversely with the pressure to which it is subject to.\n\nSo as the diver ascends and pressure declines, gas in the lungs expands\u2026and if the person is holding their breath, alveolar rupture can occur causing the alveolar air to leak into the intrapleural space causing a pneumothorax.\n\n2) Non-traumatic (spontaneous) pneumothorax: The spontaneous rupture of an alveolus causes air to move from the intra-alveolar space into the IPS.\n\nThis occurs most commonly at the apex where the more negative IPP is suspected of imposing a large stress on the alveolar wall.\n\nThe flaps of the ruptured wall usually reseal and limit the volume of air that accumulates.\n\nIf air continues to accumulate, the lungs will completely collapse and seriously compromise gas exchange and is considered a medical emergency."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 1 Tran.pdf",
+      "part": 1,
+      "text": "Lecture, Respiration Basics, Part 3, Mechanics, Compliance, and Ventilation.\n\nAnd this is the introductory video podcast.\n\nRecall that these first three lectures are a series of lectures on the physiological fundamentals of respiration.\n\nAnd this is the third and final lecture in that three-part lecture series.\n\nHere is the lecture outline for this third lecture.\n\nFollowing this introductory video podcast, the next video podcast will be on lung mechanics.\n\nAnd in that video podcast, I will explain how we breathe.\n\nThen the next video podcast will be on lung compliance and graphs.\n\nAnd the final video podcast in this lecture will be on ventilation and dead space.\n\nAnd that concludes his introductory video podcast."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 1,
+      "text": "Lecture, Respiration Basics, Part 3, Mechanics, Compliance, and Ventilation, Video Podcasts, Lung Mechanics, How Do We Breathe?\n\nSo let's go back and look at our case study scenario.\n\nYou are now in your fourth week as a volunteer in the pulmonary department at that nearby hospital.\n\nA patient comes into the emergency room after being in a car accident in which she sustained an impact wound to the right side of her chest.\n\nThis impact wound broke a rib which punctured her interporeal space causing the pneumothorax and collapsing of her right lung.\n\nSo what should you be thinking about over the course of this video podcast?\n\nWell, what are the basic physiological mechanics of breathing, including the forces that permit inhalation and expiration to occur?\n\nWhat are interporeal pressure and inter alveolar pressure?\n\nAnd how do these pressures change their inhalation and expiration, ultimately allowing breathing to occur?\n\nwhat makes up something called transmural pressure and why is it important to keep this pressure positive and finally what happens during a pneumothorax that affects these pressures causing the lung to collapse go back and revisit these questions at the end of this video podcast so here we're going to be talking about the physiological long mechanics of breathing first how is breathing control that's not going to be covered in this lecture in this video podcast that's going to be discussed later on the lecture that deals with the control respiration as it deals with the nervous system.\n\nSo again, that's coming up later.\n\nHow do we breathe?\n\nHow do we inhale?"
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 2,
+      "text": "How do we exhale?\n\nWell, we know the muscles involved in breathing, but what are the physiological mechanics of breathing?\n\nThat's what's going to be covered in this video podcast.\n\nSo how do we breathe?\n\nA major player in breathing is the interplural space, the plural cavity.\n\nWhat is this plural cavity?\n\nI gave you this diagram in an earlier video podcast when I was talking about the breathing muscles of inspiratory and excretory muscles.\n\nBut if we zero in right here on this space where the lung meets the chest wall, that's what we want to talk about.\n\nThat's where this intertile perils space, the plural cavity is.\n\nSo it's zero in on that.\n\nSo here you have the lung and some of the chest wall, the intercostal muscles, the rib.\n\nAnd you can see that on the outside of this lung, where the lung meets that chest wall, we say the chest wall, this intercostal muscles, the rib.\n\nthat you have these two membranes, these two plural layers.\n\nYou have visceral plural.\n\nAgain, that's just the membrane that covers the outside of lung, and then you have the parietal plural that extends out and connects the lung to the chest wall.\n\nIt's another membrane.\n\nAnd between the visceral plural and the parietal plural, is that interporeal space, is that plural cavity.\n\nAnd this peril cavity contains a really small amount of fluid, about 15 mils, and it holds the lungs to the chest wall.\n\nwall.\n\nSee the lungs have a lot of elastic recoil.\n\nThey're going to want to coil in, collapse, while the chest wall wants to expand out."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 3,
+      "text": "So this enter pearl space, this pearl cavity, serves as this holding mechanism that holds the lung to the chest wall.\n\nAnd because this fluid stays consistent in its amount, this is airtight space.\n\nThis pearl cavity is airtight.\n\nEach lung has their own pearl cavity.\n\nSo what happens here, it creates a vacuum in this pearl cavity that allows the lung to stay open and not collapse because of its own recoil and as the chest wall expands out it's going to pull the lung open that's what we're going to look at here in this video podcast how do we breathe here's our lungs you know the trachea branching the bronchi the bronchial and then the alveoli which are not pictured here are going to fill up your lungs but this in general there's the lungs pulling they collapse because the lungs are made up this elastic tissue and they're constantly wanting to recoil and pull in.\n\nMeanwhile, you've got the chest wall that's pulling out.\n\nIt wants to spring out.\n\nAnd in between there is this interpyrill space, the pearl cavity.\n\nThat's the connection between the chest wall, the diaphragm, and the\n\nlungs.\n\nSo the lungs stay open due to the equilibrium between the chest wall wanting to expand out and the elastic recoil lungs wanting to collapse.\n\nAnd that is important for breathing, both in inhalation and exhalation.\n\nAnd the key to understanding how we breathe is to understand how the pressures and the different lung compartments change during inhalation and expiration.\n\nThe changes in these pressures allow inhalation, allow expiration."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 4,
+      "text": "And specifically, the critical pressures I'm referring to include the intra-alveolar pressure and the intra-pural pressure.\n\nIntra-alveolar pressure is the pressure inside the alveolar line.\n\nWe abbreviate intra-avial pressure, IAP, the intrapural pressure, and the intra-plural pressure, It's the pressure inside the interprudal space.\n\nAnd we abbreviate interprol pressure IPP.\n\nAnd the differences between these two pressures.\n\nIt's called transmural pressure.\n\nYou should be familiar with transmural pressure and what this means.\n\nAs I walk through the mechanisms of breathing, I will refer back to transmural pressure.\n\nAnd as you will see, this transmittal pressure must stay positive in order to keep the lungs open.\n\nAnd again, the key to inhalation and exhalation, which is breathing, are changes in intra-elveolar pressure, the pressure inside the alveolar line, and changes in interporeal pressure, the pressure in the interporeal pressure, the normal atmospheric pressure is 760 millimeters of mercury, and that's at sea level.\n\nThe air and the air pressure inside the alveoli wants to equilibrate with the air and the atmospheric pressure outside of the body.\n\nSo normally, intra-elveolar pressure is 760 millimeters of mercury, but you're going to be able to be sure.\n\ngoing to see that the pressure in the alveoli, the intra-elveolar pressure, or IAP, changes during inhalation and exhalation, thus driving air to enter the lungs during inhalation and pushing air out during exhalation, therefore allowing us to breathe."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 5,
+      "text": "Then there is inter-plural pressure, IPP, which is not at atmospheric pressure, no, 3 millimeters of mercury.\n\nit's slightly lower at 756.\n\nThe plural cavity is a sealed-off vacuum space that has a defined small amount of fluid, but the chest's wall is pulling the plural space outward, while the lungs are trying to collapse inward.\n\nThus, the opposing forces pull the plural cavity in opposite direction simultaneously.\n\nThis pull in opposite direction subsequently pulls the plural cavity opening a little bit more, creating an empty volume in this closed-off-sealed plural space.\n\nThus, the inter-plural pressure drops.\n\nThe decrease in temporal pressure to more negative values is explained by Boyle's law, also known as the ideal gas law, which tells us how the pressure of a gas relates to its volume when the temperature stays the same.\n\nThe equation for the ideal gas law is PV is equal to NRT.\n\nThe law states that within a defined space, pressure multiplied by volume, is equal to the amount of gas in moles times the gas constant, temperature.\n\nTherefore, this is basically saying that NRT is a constant.\n\nThat is because the temperature and the amount of fluid remains the same in the interprol space during a breathing cycle.\n\nThe amount of fluid stays the same because, again, the pleural cavity is a sealed-off airtight space.\n\nSo the amount of fluid does not change during inhalation or exhalation.\n\nAs you breathe in and the chest wall pulls away from the collapsing lungs, this motion pulls and stretches the plural space further open, creating more empty volume in this space."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 6,
+      "text": "No further fluid is added to the interprol space during inhalation or exhalation, so the pulling and stretching open of the plural space creates empty volume.\n\nThus, based on Boyle's Law, with the right side of this equation being a maintained constant, the increase in empty volume will drive interpore pressure down, which increases the vacuum effect or sucking force of the plural space.\n\nThe more negative entropro pressure works as a sucking force that pulls open the lungs and alveoli.\n\nOr in other words, the plural space and its negative pressure works as a glue that holds the lungs to the chest wall.\n\nAs the chest\n\nwall pulls out during inhalation, this glue, the plural space, pulls the lungs open.\n\nThis is the physics behind the changes in interpural pressure during breathing.\n\nAt rest, the expanding force of the chest wall is equal to the collapsing force of the lungs.\n\nThis is called what?\n\nAt what point do these forces equal each other?\n\nAt FRC, functional residual capacity.\n\nDo you remember what FRC is?\n\nIs the volume of gas in the lungs at the end of a passive respiratory maneuver?\n\nOr in other words, the volume of gas in the lungs after.\n\ntaking a normal breath in and breathing it out.\n\nMoving on.\n\nTypically, we describe pressures in the units of millimeters of mercury.\n\nHowever, in respiratory physiology, when we are looking at the intra-elveolar and intraplural pressures, we instead use a different unit of measurement.\n\nWe use centimeters of water instead of millimeters of mercury.\n\nThis is for two reasons.\n\nFirst, centimeters of water gives us rank."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 7,
+      "text": "round numbers instead of decimal points and percentages of numbers that comes with using millimeters of mercury.\n\nAnd secondly, using centimeters of water is more sensitive to pressure changes in these compartments during a breathing cycle.\n\nThat is because one centimeter of water is equal to 1.36 millimeters of mercury.\n\nAnd we make the units of centimeters of water all relative to normal atmospheric pressure.\n\nLet's take a look at this on the right side of the screen.\n\nEverything I'm about to show you here on the right side is exactly the same as what I've already shown you over here on the left side.\n\nBut the difference is I will use the units of centimeters of water when describing changes in interprol pressure and intravalular pressure.\n\nSo first, we set atmospheric pressure to zero and then show IPP and IAP pressures in centimeters of water relative to atmospheric pressure.\n\nAt the onset, inter alveolar pressure is equilibrated with atmospheric pressure.\n\nThis means IAP is zero centimeters of water.\n\nThis is before we inhale or exhale.\n\nInterpolis pressure IPP is negative 5 centimeters of water.\n\nWe get this value because in units of millimeters of mercury, enterplural pressure is 3.7 millimeters of mercury lower than atmospheric pressure.\n\nConverting millimeters of mercury to centimeters of water gives us an IPP value of negative 5.\n\nRemember, the conversion constant is 1 centimeter of water is equal to 1.36 millimeters of mercury."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 8,
+      "text": "And once again, the negative value of this enterpural pressure, IPP, is a sucking for us or glue that holds the lungs open and prevents the chest wall from springing outward.\n\nLet's also bring in our transmiral pressure calculation.\n\nRecall the transmittal pressure gives us insight into if the lungs are going to stay open.\n\nTo calculate transmiral pressure, we take the pressure inside the lungs into alveolar pressure, which is zero in this case here before we start inhalation and to attract from it the pressure outside of the lungs, the enter pro-pressure IPP, which is negative 5 here.\n\nAfter we plug those values into the equation, we can see that the calculation gives us a transmittal pressure of plus 5.\n\nThis means that there is an expanding pressure of plus 5 centimeters of water on the lungs.\n\nThis keeps the lungs open.\n\nTo keep the lungs open, the transmural pressure must be positive.\n\nIf this value becomes negative, then the lungs collapse.\n\nThis essentially means that the intra-avialer pressure needs to be greater than the interprol pressure in order to keep the lungs open.\n\nOkay.\n\nSo now, please stay with me over the next four slides.\n\nI will go over how these pressure changes, inter alveolar and interporeal pressure changes during in inhalation and exhalation.\n\ntherefore allowing us to breathe.\n\nHere we go.\n\nDuring inhalation, what happens?\n\nBefore we begin to inhale, into alveolar pressure is 760 millimeters of mercury because it is at equilibrium with pressure outside of the body, atmospheric pressure."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 9,
+      "text": "Meanwhile, interplural pressure is slightly lower at 756.3 millimeters of mercury.\n\nTo initiate inhalation, the chest wall and diaphragm expand outward, this movement pulls and stretches the plural space open to a greater degree.\n\nAs the interprol space gets stretched open further, the pressure in the interprol space decreases and becomes more negative down to 1 millimeters of\n\nmercury.\n\n754.\n\nRemember that the negative pressure of the IPP is a sucking force that pulls open, the lungs, and the alveoli.\n\nAs the alveoli I get pulled open, intra-elveolar pressure also becomes negative as IAP goes from 760 5 millimeters of mercury.\n\ndown to 758.\n\nNow the intravalor pressure is negative as relative to the air pressure outside of the body.\n\nAnytime you have a negative pressure in any of these lung compartments, it is a sucking force.\n\nWith a negative IAP working as a sucking force, As a vacuum, air oxygening it pulled them from the outside environment through the nose and mouth, down the trachea and airways into the alveoli.\n\nIn other words, air moves down the newly established pressure gradient.\n\nAir moves from the higher pressure outside of the body to the lower pressure in the alveoli.\n\nWe can look at the same phenomenon in different units.\n\nWe can look at this in units of centimeters of water instead of millimeters of mercury.\n\nRemember, that's what we use here in respiratory physiology, centimeters of water.\n\nWe can see here on the right side that the same thing will happen as what I explained over here on the left side."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 10,
+      "text": "As the chest wall and diaphragm move outward away from the lungs to initiate inhalation into pro-pressure decreases from negative 5 down to negative 8.\n\nThis increases the vacuum, the sucking force of the pearl space that pulls open the lungs and the alveoli, which subsequently causes intra-elveolar pressure to drop from zero down to negative 2 centimeters of water.\n\nThe negative IAP then pulls air in from the outside into the nose and mouth and down the airways into the alveoli because air is moving down the pressure gradient that has just been established between the outside environment and the alveoli.\n\nWhat about transmittal pressure?\n\nIf we plug values in for IAP and IPP, which is negative 2 for IAP and negative 8 for IPP, then do the calculation, we get a value of positive 6.\n\nThis positive value for the transmittal pressure means the lungs, stay open.\n\nIAP is still greater than IPP, so the lungs do not collapse.\n\nNow at the end of inspiration, what happens?\n\nAt the end of inhalation, the lungs and alveoli have filled with air from the outside environment.\n\nThe intra-alveolar pressure has equilibrated with the pressure outside the body.\n\nThis means inter-avial pressure goes back up to 760 millimeters of mercury, which is atmospheric pressure.\n\nThe chest's wall and the diaphragm are still expanded out, so interoperal pressure still remains low.\n\nIt stays at 754.1 millimeters of mercury, which holds the lungs and the alveoli open as they remain filled with air."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 11,
+      "text": "If we look at this in units of centimeters of water over here on the right side, the low intra-elveolar pressure, which was at negative 2 centimeters of water has pulled air into the lungs from the outside environment.\n\nThis has allowed the air and the pressure in the alveoli to equilibrate with the air pressure outside of the body.\n\nAnd thus, into alveolar pressure rises back up to zero centimeters of water in equilibrium with the air pressure outside of the body.\n\nInto plural pressure stays at negative 8 centimeters of water as to continue to hold the air filled lungs open.\n\nWhat about transmoral pressure at the end of inspiration?\n\nIAP is zero.\n\nIPP is negative 8.\n\nSo, transmittal pressure is positive 8.\n\nWhich means the lungs stay open and do not collapse since the transmittal pressure is a positive value.\n\nNow let's look at what happens during expiration.\n\nTo start expiration, the chest wall and the diaphragm relax and no longer hold or pull the lungs open.\n\nThe plural space is no longer stretched and pulled open.\n\nAs a result, interpural pressure goes up.\n\nIt rises from 754.1 millimeters of mercury, up to 756.3 millimeters of mercury.\n\nWith the increase in IPP, the lungs are allowed to recoil and collapse back down to the resting state position.\n\nThis is because of the intrinsic elastic recoil properties of the lungs.\n\nThis recoil, or partial collapse of the lungs, compresses air in the alveoli, which causes intra-alveolar pressure to increase from 760 up to 761.5 millimeters of mercury."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 12,
+      "text": "The increase into alveolar pressure pushes air out of the alveolar, out of the lungs, up through the respiratory tract, and out through the nose and mouth to the outside environment.\n\nSo again, air is moving down the pressure gradient.\n\nIt is moving from the alveoli that now has a slightly higher air pressure.\n\nAnd the alveolar pressure has increased to 761.5 millimeters of mercury.\n\nOut to the outside environment where air pressure is a little lower at 760 millimeters of mercury.\n\nLooking at expiration using the units of centimeters of water instead?\n\nThe chest wall and diaphragm relax and collapse inward, the inward movement of the movement of the the chest wall and diaphragm compresses the pleural space, which raises interplural pressure from negative 8 up to its resting value of negative 5.\n\nThe increase in interprol pressure means the sucking force of the pearl space to pull open the lungs and alveoline has decreased.\n\nThis allows the lungs to partially collapse down, which effectively compresses the alveoline, raising intra-avial pressure from zero up to two centimeters of water, which thereby pushes the air and the lungs up through the respiratory track, out through the mouth and nose.\n\nRemember, a positive pressure is a pushing force, while a negative pressure is a sucking force.\n\nThus, you have expiration.\n\nWhat about transmittal pressure?\n\nThe inter alveolar pressure is plus two, while interprol pressure is negative 5, so the transmittal pressure is plus 7."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 13,
+      "text": "And with the positive transmittal pressure, we know that lungs have stayed open during expiration and at the completion expiration, therefore they have not undergone complete collapse.\n\nFinally, what has occurred at the end of expiration?\n\nThe chest wall and the diaphragm are relaxed.\n\nInter-pro pressure and intraviolar pressure have returned to the resting values of 756.3 and 760 millimeters of mercury, respectively.\n\nCarbon dioxide has been exhaled out of the lungs.\n\nThe entire pulmonary system has returned to its resting state.\n\nAt rest, the expanding force of the chest wall is equal to the collapsing force of the lungs.\n\nThese two forces are at equilibrium.\n\nThis is called what?\n\nThis is FRC.\n\nThe lungs are at FRC.\n\nThe volume in the lungs is at functional residual capacity, FRC.\n\nLooking at the end of expiration, using centimeters of water instead of millimeters of mercury, and again, this is relative to atmospheric pressure, interpural pressure has returned to its resting value of negative 5 centimeters of water, Interpro pressure is still negative and still holds the lungs open to some degree as to prevent their complete collapse.\n\nAir, carbon dioxide, has been breathed out, which has allowed intra-elveolar pressure to also return to its resting value of zero.\n\nAnd once more, what about transmittal pressure?\n\nIntralveolar pressure is zero, inter-pro pressure is negative 5.\n\nThis gives us a transmittal pressure, a positive 5.\n\nwhich tells us that the lungs are indeed staying open."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 14,
+      "text": "Yes, they have moved inward and have partially collapsed during expiration, but they remain open and are not fully collapsed.\n\nA full collapse would be bad.\n\nSo this is what occurs during inhalation and exhalation during a normal breathing cycle.\n\nNow let's summarize what I just went over by plotting the pressure changes that I just reviewed in a few graphs.\n\nAnd these are key graphs.\n\nYou need to understand these graphs and what's in them.\n\nSo let's put some graphs in for pressure, enterpro pressure, into alveolar pressure, for air flow in and out of lungs, and the volume of breath.\n\nWe're taking in and expiring.\n\nFour different graphs.\n\nHere, here, here, and here.\n\nSo enter pro pressure, into alveolar pressure, airflow in and out of the lungs, and volume of breath.\n\nAnd you can see each of these graphs are broken up into two quadrants, well, four quadrants.\n\nover here because I've added an extra line that separates out positive and negative pressure.\n\nBut\n\noverall, the left and right of these graphs is indicating inspiration and expiration.\n\nAnd let's go over what happens to each of these pressures, airflow, and breath and volume during inspiration.\n\nAnd then separately during expiration, so during inspiration, the chest wall expands out, pulls out.\n\nIt's pulling on that interpural space, that plural cavity.\n\ncausing the pressure to become more negative, from negative 5 to about negative 8, that pulls the lungs open.\n\nSo the intra-alveolar pressure initially becomes more negative, pulling that air in."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 15,
+      "text": "But as the lungs fill with air, the intra-alveolar pressure becomes more positive.\n\nAnd by the end of inspiration, intra-avialial pressure has equilibrated with the outside environment and intra-avial pressure has come back to zero.\n\nNow, this is in units of centimeters of water.\n\nNow, how about airflow?\n\nWell, when you're breathing in, as the lungs get pulled open, air flow is initially really fast, and it's negative because it's going into the lungs.\n\nWhen we're breathing out, it's going to be positive.\n\nSo air flow is initially fast, but as the lungs fill, that flow slows down, and at the end of inspiration, there's no flow because the lungs have filled.\n\nAnd how about volume of breath?\n\nWell, as you're breathing in, lung volume steadily increases until you fill the lungs.\n\nAll right, now during expiration, what happens?\n\nFirst look at enterplural pressure.\n\nSo as your chest wall, your diaphragm relaxes, collapses, the elastic recoil of the lungs are going to cause the lungs, those alveolar like to collapse.\n\nAnd as that chest wall and diaphragm relaxes, the interporeal pressure is going to rise because you're not pulling open that interpillar space.\n\nThe interpillar pressure rises from about negative 8 to negative 5.\n\nAnd the recall, the elastic recoil of lungs, causes the lungs and the alveolar line to collapse.\n\nSo the interpro pressure, the beginning of expiration was at negative 8, quickly goes up back to negative 5.\n\nWhat happens to intra-alveolar pressure?"
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 16,
+      "text": "Well, as that chest wall relaxes, it's compressing the lungs, is pushing on those alveoli, so that causes intra-avialer pressure to increase, to peak about halfway through expiration, and then as you breathe in that air out, starting to equilibrate that air in the alveolar line with the outside environments, losing that volume of air and the alveolar line.\n\nSo at the end of expiration, into alveolar pressure is back at zero.\n\nIt's equilibrated with the pressure outside of the body.\n\nNow what about airflow?\n\nVery similar what you saw with inspiration.\n\nInitially the airflow is very fast in expiration but as you blow a lot of that air out then the flow starts slowing down and how about the volume of breath?\n\nWell it's quickly this air is quickly being blown out and then slows down as you breathe a lot of that air out.\n\nSo this is a nice summary of what's going on during breathing, during inspiration, expiration, be familiar with these graphs, know what's happening during inspiration, during expiration, know what's going on at the end of inspiration, at the end of expiration, and how these values change, how interpropressure, into alveolar pressure, changes through a respiratory cycle.\n\nSo let's now go back and go over the answers to this case study.\n\nRemember, there was this patient that came in that had been in a car accident in which she sustained an impact wound to her chest.\n\nThis caused one of her ribs to break, punctured her interprol space, causing a pneumothorax, and collapsing of her right one.\n\nSo let's go through these questions one by one."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 17,
+      "text": "First question, what are the basic physiological mechanics of breathing, including the forces that permit inhalation and expiration to occur?\n\nWell, during inspiration, the chest wall expands outward, which poles on the intraperal space pressure pulls open the lungs and alveoli, which creates a negative intra-elveolar pressure, and it's that negative intra-avial pressure that then sucks air in from the outside environment through the mouth, the nose, and the trachea.\n\nHow about expiration?\n\nWell, during expiration, the chest wall relaxes inward, which compresses on the interprol space creating a less negative interprol pressure.\n\nAnd that less negative intipro pressure allows the elastic recoil the lungs to pull inward and collapse the alveoli, which creates a positive intra-elviolar pressure.\n\nAnd it's that positive intra-avial pressure that pushes air out of the alveoli, up the trachea, and out of the mouth and nose.\n\nNow, if I change the question to instead ask, what are inter-plural pressure and intra-elvial pressure?\n\nAnd how do these pressures change in inhalation and expiration ultimately allowing breathing to occur?\n\nWell, the answer would be exactly the same.\n\nI already he gave it to you.\n\nSo let's move on to the next question.\n\nWhat makes up transmittal pressure?\n\nAnd why is this important?\n\nWhy is it important to keep a positive transmittal pressure?\n\nWell, the pressure difference between the lungs to the ovular pressure and the intraprudal pressure IPP is called transmittal pressure.\n\nAnd here's the equation.\n\nIEP minus IPP.\n\nThat's a transmittal pressure."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 18,
+      "text": "And a positive transmittal pressure means there is an expanding pressure on the lungs and this keeps the lungs open.\n\nSo this The transmittal pressure needs to stay positive.\n\nAnd if that transmittal pressure becomes negative, then the lungs collapse.\n\nSimply put, intra-alveolar pressure needs to stay larger than interprol pressure or the lungs collapse.\n\nWell, what happens during a pneumothorax that affects these pressures causing the lung to collapse?\n\nWhat happened to this patient?\n\nHer rib, her broken rib punctured her interprudal space, causing pneumothorics, collapsing of her right lung.\n\nWhat happened here?\n\nWhat happens during her pneumothorax, collapsing in the lung?\n\nwhile there's abnormal collection of air in the pearl space, in the inter-prol space, in the pearl cavity, and this increases inter-prol pressure.\n\nSo remember, that interporeal space, that plural cavity, is a sealed chamber.\n\nIt's air-tight.\n\nNo air can come in or out.\n\nIt's got a little bit of fluid.\n\nThat fluid volume stays the same.\n\nBut again, it's air-tight.\n\nNow, if you puncture that inter-prol space, now some air can rush in.\n\nThat increases the intraporel pressure.\n\nit's no longer negative, and without that negative intra-pro pressure to hold the lungs open, the lungs collapse.\n\nAnd without that negative interpro pressure to keep the chest wall from expand out, the chest wall will also expand out, will spring out."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 19,
+      "text": "And thus, since you do not have an interprol pressure that is negative anymore, pulling those lungs open, pulling those alveolar eye open, you no longer have a negative intra-alveolar pressure, therefore air is no longer sucked into the lungs, and therefore breathing no longer.\n\nSo you just puncture that airtight chamber, that pleural cavity.\n\nYou've ruined that negative pressure that pulls the lungs open.\n\nSo the lungs collapse because of its own elastic recoil.\n\nYou cannot generate a negative intra-avial pressure, thus you cannot breathe in that long.\n\nAnd each lung has its own plural cavity.\n\nSo you can puncture one lung, but the other one stays okay.\n\nAnd in general, there are two types of pneumothorax.\n\nThere is a traumatic pneumothorax.\n\nThis is caused by injury, such as we saw with this patient.\n\nWhen in a car accident, you get stabbed, a broken rib, an accident.\n\nHere you can see someone getting shot with an arrow.\n\nThose are going to cause traumatic pneumothoraxis.\n\nThen you have non- traumatic pneumothoraxis, which are also referred to a spontaneous pneumothoraxes.\n\nThese can be caused by non-disease conditions, unknown causes.\n\nAnd also, they can occur during numerous diseases, such as COPD, pneumonia, infection, and cancer.\n\nAnd in both of these types of pneumothorax, that airtight seal on that plural cavity, on the interprol space is disrupted.\n\nThe air is going to come in and destroy that negative interpillar pressure, cause the interpillar pressure to become positive."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf",
+      "part": 20,
+      "text": "Therefore, the elastic recoil the lungs causes the lungs collapse and you can't have breathing.\n\nAnd that concludes this video podcast on lung mechanics, how do we breathe?"
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 1,
+      "text": "Lecture, respiration basics, part three, mechanics, compliance, and ventilation, video podcast, lung compliance, and graphs.\n\nAnd here in this video podcast, we're going to start off by looking at a graph that is a classical, physiological, respiratory, long pressure volume curve.\n\nAnd this graph highlights those opposing forces, the outward pole of the chest wall versus the lung inward recoil, the elasticity of lung pulling up.\n\nLet's take a look at that graph.\n\nSo, here you have on the y-axis, long volume, and on the x-axis is net recoil pressure.\n\nThus, we have our pressure volume curve.\n\nThe net recoil pressure is the pressure to collapse inward or to expand outward.\n\nThat is in simplest terms.\n\nTechnically, and in more complex terms, the net recoil pressure is transmural pressure.\n\nWe have talked about transmural pressure a little bit earlier in the level.\n\nthis lecture when we discuss the mechanisms of breathing.\n\nTransmarital pressure is defined as the difference in pressure between two sides of a wall or equivalent separator.\n\nWhen we talked about transmoral pressure before, we talked about it in regard to the lungs.\n\nThe transmittal pressure for the lung would refer to the pressure in the lungs versus the pressure outside of the lung.\n\nIn other words, the transmittal pressure of the lungs is the intra-elveolar pressure, which is the pressure inside the lungs, minus the pressure outside of the lungs, or rather the intraplural pressure."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 2,
+      "text": "And we say as long as the intra-elviolar pressure remains greater than intraplural pressure, that the lungs and alveoli will not collapse.\n\nThe lung transmittal pressure would stay positive in that instance, which would be synonymous with saying there is a positive net recoil pressure, meaning that as the lungs fill with air, they want to spring back and collapse due to their elasticity, due to their recoil.\n\nThat is a positive net recoil pressure.\n\nSo let's take a look at the lungs' transmural pressure here on this graph.\n\nLike I said, the lungs have a positive net recoil pressure, or simply put a collapsing force inward.\n\nAgain, this is due to their elasticity.\n\nThe positive net recoil pressure comes from a positive transmural pressure across the lungs.\n\nFor the lungs, as illustrated here, transmural pressure is intra-elveolar pressure, that is the inside pressure, minus interplural pressure, the outside pressure.\n\nInside, intra-elveolar pressure normally stays greater than outside interplural pressure.\n\nSo, the net recoil pressure is positive, meaning the lungs want to collapse inward.\n\nSo conceptually, in simple terms, As the lungs inflate to greater lung volumes, the collapsing force of the lungs increases because they are stretched.\n\nThe lungs are stretched out.\n\nThey want to snap back.\n\nInterprol pressure becomes more negative to pull the lungs open, meaning lung transmural pressure becomes more positive.\n\nSo the net recoil pressure is more positive.\n\nAnd the lungs have a greater pull to collapse.\n\nThat makes sense because the lungs are full and they want to recoil."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 3,
+      "text": "I know this is rather complex, so let's keep it simple.\n\nFor the lungs, the primary thing to know is that as the lungs fill with air, their desire to collapse intensifies as the net recoil pressure becomes more and more positive.\n\nThat is all you need to know for the lungs.\n\nThe concept of transmural pressure can also be applied to the chest wall.\n\nIn regard to the chest wall, the transmural pressure would be the pressure inside the chest wall, which is the interplural pressure, minus the pressure outside of the chest wall, which is the atmospheric pressure.\n\nInterplural pressure is normally lower or smaller since it is a negative pressure than atmospheric pressure.\n\nThis means the transmural pressure, or in other words, the net recoil pressure, is negative.\n\nAgain, I know this is complex stuff, so let's keep it simple.\n\nAll you need to understand at this point is that with a negative net recoil pressure, the chest wall wants to expand outward.\n\nSo at low to medium lung filling, or lung volumes, the chest wall wants to continue to expand outward, to pull outward.\n\nThe catch to this, though, is up here at high lung volume.\n\nWhat happens here?\n\nWell, in this upper lung volume range, net\n\nrecoil pressure becomes positive.\n\nIn this case, the chest wall has expanded out too much and wants to relax inward a little bit.\n\nThis really only happens, though, when interpillar pressure becomes positive and increases significantly.\n\nAnd that really pushes the chest wall outward too much."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 4,
+      "text": "Again, you can see that exemplified using the transmural pressure equation in which the inside pressure, the interpural pressure, becomes greater than the outside pressure, the atmospheric pressure, thus create a positive chest wall transmittal pressure, or in other words, a positive inward-polling net recoil pressure is created.\n\nThe chest wall has been pulled out too much at very high long volumes, and it wants to collapse.\n\njust a little bit.\n\nNow let's take a look at the combined chest wall long system.\n\nWe can see at low lung volumes the chest wall wants to expand out.\n\nThis helps pull the lungs open for inhalation.\n\nThat is the dominating force, the outward expansion.\n\nBut at greater long volumes, the lungs are filled in stretch and they want to collapse.\n\nThis lung collapsing force dominates and helps with exhalation at higher lung volumes.\n\nAs the lungs fill with more, more and more air, the lung collapsing force continues to increase.\n\nWhen the inward collapsing force of the lungs is in equilibrium with the outward pole of the chest wall, we are at this point right here on the graph.\n\nWhat would this point be?\n\nWhen is the collapsing force of the lungs at equilibrium with the outward pole of the chest wall?\n\nAt FRC, at functional residual capacity.\n\nWhen do we reach FRC?\n\nAt the end of a tidal volume?\n\nTry it.\n\nTake a breath in.\n\nand release it.\n\nWhen is your chest and your lungs most relaxed?\n\nAt FRC."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 5,
+      "text": "At FRC, when you breathed out, your tidal volume, your chest wall, and your lungs are relaxed because the outward pole of your chest wall is in equilibrium with elastic recoil of your lungs.\n\nAs it turns out, the pressure volume curve for the lung also represents lung compliance.\n\nThis line represents the change in lung volume versus the change in pressure, and that illustrates long compliance.\n\nRemember the equation for compliance.\n\nCompliance is equal to the change in volume versus the change in pressure.\n\nAnd that's what you have here on the y and x-axis.\n\nOn the y-axis is lung volume.\n\nOn the x-axis is pressure.\n\nTransmural pressure.\n\nTransmural pressure is equal to intraveolar pressure minus interprol pressure.\n\nSo that allows us to look at compliance of the lungs because it illustrates the change in lung volume versus the change in pressure that is associated with that change in long volume.\n\nSo what does this mean in layman's terms?\n\nWhat is lung compliance?\n\nWell, compliance is the change in lung volume associated with the change in distending, expanding pressure.\n\nAnd here's the units, and the volume over pressure.\n\nOr in other words, it's the ability the lungs to stretch and comply to agree with increasing violence.\n\nvolume.\n\nAnd that's what's illustrated on the graph.\n\nWith an increase in lung volume, you're going to get an increase in pressure as those lungs fill with air.\n\nSo a lung that has high compliance is easily distendable.\n\nIt's easily stretched.\n\nIt's agreeable to increase in volume.\n\nIn contrast, a lung low compliance is stiff."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 6,
+      "text": "It's not agreeable to increase in lung volume.\n\nIt's not going to easily comply with that.\n\nAnd you can see here in this pressure volume curve for the lung, that lung compliance decreases with increasing volume.\n\nAs the lung gets full, it reaches its capacity or nears its capacity, and then compliance decreases.\n\nAnd this makes sense because the lungs can only hold so much as they get filled up.\n\nThey don't want more lung volume, so they become less compliance.\n\nAnd you will see changes in lung compliance later on when we talk about different diseases, such as emphysema and fibrotic lung disease.\n\nThose diseases will affect lung compliance.\n\nWell, one more thing.\n\nThis slide shows transmural pressure on the x- axis, while in the previous slide, net recoil pressure was on the x-axis.\n\nAre these pressures the same thing?\n\nThe answer is yes.\n\nWe just talked about this.\n\nThe transnal pressure for the lung is the net recoil pressure of the lung.\n\nThe lung transmural pressure is calculated by subtracting intraplural pressure from intra-alveolar pressure, Since intra-elveolar pressure is greater than intra- plural pressure, the resulting lung transmural pressure will be positive, which indicates two things.\n\nThe alveoli, or lungs, will stay open even though there is a positive inward pulling net recoil pressure due to the lungs elasticity.\n\nSo again, yes, transmural pressure is the same thing as net recoil pressure.\n\nSo I have one more graph on lung compliance."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 7,
+      "text": "And here in this graph, we are going to compare an air-filled lung with a sailing-filled lung, and we will look at the difference in compliance between both of those lungs.\n\nSo let's use this graph to compare, filling along with air versus filling along with sailing.\n\nAnd what we have on this graph, on the y-axis is lung volume, on the x-axis is negative interprol pressure on the outside of the lung.\n\nBasically, this just means the amount of work that is needed.\n\nWhat do I mean by that?\n\ngenerate a more negative intrapural pressure, which will open the lungs more and more during inhalation, and allow air to be pulled in, the breathing muscles must work and exert energy, and that includes your diaphragm, your external intercostals, and potentially other accessory muscles.\n\nSo that is how we equate generating a negative interpropro pressure with the amount of work that is needed to generate that negative intrapural pressure.\n\nOkay, so let's go ahead.\n\nand fill our lungs with air.\n\nLet's look at inspiration, inhalation.\n\nSo you can see, to fill the lung with air, to increase lung volume, that requires a consistently decreasing interporeal pressure.\n\nSo that means to allow the lung to be pulled open and pull that air into those alveol line, more and more work is needed in order to generate that decrease in intreprual pressure.\n\nAnd there's some phases here.\n\nFirst, you have this early phase where negative integral pressure decreasing rapidly.\n\nThe amount of work that is needed is increasing, but lung volume isn't changing much.\n\nWhy is that?"
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 8,
+      "text": "Well, here, we're starting off, and the alveo line are deflated, so they have smaller radii.\n\nRemember that equation that they gave you when I talked about surfactant?\n\nI told you that collapsing pressure is equal to two times tension divided by the radius of the spear of the alveolar.\n\nSo here, when these alveoli are deflated, they're smaller.\n\nThey have a smaller radii.\n\nSo they are going to generate a greater collapsing pressure.\n\nPlus, type 2, alveolar cells slowly secrete surfactant.\n\nAnd surfactant overcomes that surface tension inside of these alveolar line.\n\nSo these two things add to high surface tension, which means there is more work required to pull these alveoli open requires ever decreasing into pro pressure.\n\nThen the next phase, the increase in volume, still increasing the amount of work\n\nthat is required to pull those lungs open, but not as much work as you had down here, much different slope.\n\nWhy?\n\nWell, here, that surfactant's been released now by these type 2 alveolar cells.\n\nThe surfactant is sufficiently coating the inside of these alveoli, so you don't need as much work to pull open the lungs, but you still do require some work to pull the lungs open to allow for inspiration.\n\nThen once the lungs get filled, you can start expiration.\n\nAnd in general, expiration does not take as nearly as much energy as inspiration did.\n\nStill does require some energy, some work.\n\nIt requires a negative intipro pressure.\n\nWhy?\n\nBecause you want to maintain control during expiration, to maintain a control expiration."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 9,
+      "text": "And also, they're still surfactant around, so that helps keep these lungs.\n\nThese alveoli open during expiration prevents their collapse.\n\nAnd the difference between the amount of work that it takes, fill the lungs versus empty the lung, the difference in the amount of work require for inspiration versus expiration.\n\nIt's called hysteresis.\n\nAnd it takes more work to fill than to empty the lungs.\n\nOkay.\n\nOkay, now let's take a look at the sailing field.\n\nWell, here's the sailing field long.\n\nYou're filling up, not with air, but with sailing, but with sailing, it doesn't take too much energy.\n\nAnd the same thing goes when you empty it.\n\nIt doesn't take too much energy.\n\nSo here we're comparing air-filled lung with the sailing fill- long.\n\nSo what's the difference here?\n\nWell, in general, a greater pressure is needed to inflate an aired-filled lung as compared to a sailing solution fill- long.\n\nWhy?\n\nBecause of surface tension at that air alveolar interface in the air- ed-fill lung.\n\nWhat does this mean?\n\nWhat do you remember surface tension?\n\nI talked about that in an earlier video podcast when I went over surfactant.\n\nI told you that the alveolar line have a small film of water on their inside surface.\n\nAnd this water, this moisture, the water molecules in that moisture, attract to each other, and that causes surface tension.\n\nAnd that surface tension wants to collapse these alveolar line.\n\nAnd for that surface tension to occur, you have to have not only that surface layer of water, but it has to have the interface with air.\n\nAnd you have that in the alveolar."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 10,
+      "text": "Thus, you have the surface tension that's trying to collapse those alveolar, thus they're in inspiration.\n\nYou have to put energy into the system in order to open those lungs and overcome that surface tension.\n\nAnd you need the surfactant in there to help overcome that surface tension as well.\n\nBut with the sailing field long, there is no surface tension.\n\nWhy is that?\n\nBecause these alveoline are completely filled with water.\n\nSo you don't have that water air interface.\n\nYou just have sailing water all throughout the alveol line.\n\nAnd again, that water air interface is what creates the surface tension.\n\nAs those water molecules are pulling together, they're trying to pull away from the air.\n\nThey're trying to pull away from that air interface.\n\nBut you don't have that in the sailing field long in those alveoling.\n\nbecause they're completely filled with fluid.\n\nSo the fluid's not going to try to pull away from fluid, so there's no surface tension.\n\nSo thus, it takes less energy to fill the saline-filled lung with fluid compared to filling the alveoli, the lung with air, because of the presence of that surface tension.\n\nAnd just recall that surfactant is produced by type 2 alveolar epithel cells, and surfactant reduces surface tension in the air-filled lung without it greater force is required to inflate the lungs.\n\nSo the bottom line is surfactant makes the lungs more compliant by overcoming that surface tension.\n\nAnd that surface tension is created by that thin, femal water on the inside of the alveolar line."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 11,
+      "text": "Those water molecules attract each other, try to escape, pull away from that air interface.\n\nFill the lungs up with water, with salient, you don't have that water air interface, so you don't have surface tension.\n\nSo on the topic of surfactant, remember from an earlier video podcast when I presented this case study, to you, the premature baby that was born at 28 weeks, a gestation, she had respiratory\n\ndistress syndrome, had a hard time breathing, and that intensely led to adlectuses, alveolar collapse?\n\nWell, which of the following best describes the comparison of the lung compliance and surfactant levels in a premature infant with respiratory distress syndrome versus a normal full-term infant?\n\nSo we have lung compliance here on the left, in a premature versus full-term infant, and we have surfactant levels on the right side here.\n\nAnd this is surfactant levels in a premature versus full-term infant.\n\nWell, this is first.\n\nLooked at surfactant levels in a premature baby, born before 34, 35 weeks age.\n\nAnd remember, surfactant is not produced in the fetal lungs until gestation a week 22 to 24, but it is not in sufficient amount in those fetal lungs until about week 34 of gestation.\n\nSo a premature baby born at 28 weeks of gestation is going to have reduced levels of surfactant.\n\nSo we can cross off here surfactant levels that are increased, these up barrels.\n\nOkay, so lung compliance.\n\nIf you have a reduction in surfactant levels, are you going to have an increase or decrease in compliance?\n\nIt's not going to be increased.\n\nLong compliance is not going to remain the same."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf",
+      "part": 12,
+      "text": "Well, without surfactant or reduced amounts of surfactant, you are going to get increased alveolar surface tension, which will reduce lung compliance.\n\nSo there's the answer.\n\nAnd that reduction in lung compliance as a result of reduction in surfactant levels leaves the premature baby prone."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 1,
+      "text": "Lecture, Respiration Basics, Part 3, Mechanics, Compliance, and Ventilation, and Dead Space.\n\nHere we are back with our case study scenario.\n\nNow you're in your fifth and final week as a volunteer in that pulmonary department at the nearby hospital.\n\nAnd while you're volunteering, Mr.\n\nSmoke, a 62-year-old male, comes in to see a pulmonologist.\n\nMr.\n\nSmoked has smoked 25 to 30 cigarettes per day for 42 years.\n\nOver the past four years, he has developed a cough and dipsneal, which is difficult breathing.\n\nA CT scan reveals that both the air sacs is alveolar line and pulmonary capillaries in his lungs have been damaged and destroyed.\n\nThese effects have increased the physiological dead space in his lungs and has impacted his ventilation.\n\nMr.\n\nSmoke is diagnosed with emphysema.\n\nSo let me give you some questions to think about during this video podcast.\n\nWhat is dead space?\n\nand what is the difference between anatomical, functional, and physiological debt space?\n\nWhat is ventilation?\n\nAnd what's the difference between minute total and alveolar ventilation?\n\nHow does dead space impact ventilation?\n\nAnd how can Mr.\n\nSmoke increase this alveolar ventilation?\n\nGo back and revisit this case study and answer these questions at the end of this video podcast.\n\nSo ventilation tells us a few different things.\n\nHow much air we breathe in?\n\nHow much air that we breathe in that actually participates in gas exchange?\n\nIt's going to make it into the alveoli and participate in the gas exchange.\n\nAnd, of course, we have equations to calculate this stuff."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 2,
+      "text": "But first, when we refer to ventilation, we are typically referring to ventilation rates.\n\nAnd ventilation rate is the volume of air that moves into and out of the lungs or the alveoli per unit of time.\n\nAnd we can express ventilation rates in two ways with two separate equations.\n\nThe first way is using the minute or total ventilation.\n\nventilation equation.\n\nNow, this means minute ventilation or total ventilation means the total amount of air that you take in during a breath.\n\nAnd here's that equation.\n\nThe B stands for minute ventilation, total ventilation.\n\nThe B of T stands for your tidal volume.\n\nAnd the F stands for frequency, the number of breasts that you take per minute.\n\nThe second way of ventilation can be expressed is in the alveolar ventilation equation.\n\nAlveolar ventilation, this equation, takes a minute ventilation and corrects it for debt space.\n\nAlveolar ventilation is a measure of the actual amount of air that makes it into the alveolar line and that actually participates in gas exchange.\n\nAnd here's that equation, very similar to the minute total ventilation equation, but you have this other element here, debt space.\n\nSo this equation is, alveolar ventilation is equal to the tidal volume minus debt space, multiplied by the frequency of breath.\n\nTake them per minute.\n\nSo it does accounts for the debt space.\n\nIt corrects for the amount of debt space.\n\nAnd this tells us the actual amount of air that makes it into the alveolar line and participates in gas exchange.\n\nSo what is this dead space?\n\nLet's talk more about debt space."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 3,
+      "text": "So dead space is the volume of air in the airways and lungs that does not participate in gas exchange.\n\nAnd there's different types of debt space.\n\nthere's anatomical debt space.\n\nThis includes the airway segments that do not have alveoli and therefore do not participate in gas exchange.\n\nExamples are the nose, trachea, conducting zone bronchia, and bronchial.\n\nSo when you breathe in air, that air is not only going to fill up your alveoli where gas exchange is occurring, but you have air all throughout your bronchial, the bronchia, the trachea, and that air in those airway segments are not going to participate in gas exchange.\n\nSo that is dead space.\n\nSo if we look over here in the schematic, the blue areas are anatomical dead space.\n\nEven down here in the respiratory broncos, those respiratory broncos, are dead space as well because no gas exchange is occurring.\n\nIt is the area in the alveoli that's actually undergoing gas exchange.\n\nAll these segments of the airways are\n\ndead space.\n\nSo an average person's title volume is about 500 mils, and typically a person has about 150, mils of debt space.\n\nSo when a person breathes in 500 mils, only about 350 mils of that air is making it into the alveoli and is available for gas exchange.\n\nThe other 150 mils is in this anatomical debt space and is not available for gas exchange.\n\nThe second type of dead space is functional alveolar dead space.\n\nAnd this is alveoli, which have no blood flowing through their adjacent capillaries and thus do not participate in gas exchange."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 4,
+      "text": "The air is making it into the alveoli, but these alveoli are not being perfused with blood, so you don't have gas exchange.\n\nSo these alveoli are well ventilated, but not perfused by blood.\n\nSomeone that smokes a lot, they're going to destroy their alveoli, but they're going to also destroy a lot of their pulmonary capillaries.\n\nSo some of the alveoli in the lungs will still be filled with air and are ventilated, but due to destruction of pulmonary vascular and alveolar capillaries, these air-filled ventilated alveoli are not receiving.\n\nblood.\n\nThey are not perfused.\n\nThus, the air in these alveoli do not participate in gas exchange.\n\nThese such areas are called functional or alveolar dead space.\n\nOr if there is a pulmonary embolism and the vessels and arterials that feed the alveolar capillaries get blocked so that blood is not flowing through the alveolar capillaries and not flowing over the surface of the alveoli, then gas exchange will also not occur.\n\nThe alveoli are ventilated, but the pulmonary embolism has prevented perfusion, blood perfusion, of the alveolar capillaries, and thus prevented blood profusion of the alveoli.\n\nAgain, this prevents gas exchange in the affected alveoli.\n\nThat is functional dead space, which is also called alveolar dead space.\n\nFinally, there is physiological dead space.\n\nThis is total dead space, which includes both anatomical and functional alveolar dead space.\n\nSo simply put, physiological dead space is the total collective dead space.\n\nLet's take a look now and a few questions to wrap up this video podcast."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 5,
+      "text": "So first question, let's see if we can calculate minute total ventilation.\n\nAnd here, let's assume a respiratory rate of 12 breast per minute.\n\nWe have some answer options down here.\n\nAnd then we have the breathing pattern for an individual.\n\nNow, recall our lung volumes.\n\nIt looks like this person is taking some normal tidal breast.\n\nAnd then they take a maximum inspiration, followed by a maximum expiration, and then they resume quiet breathing tidal breaths.\n\nSo let's look at our minute total ventilation equation.\n\nMinute total ventilation is equal to tidal volume multiplied by frequency.\n\nSo going back over here to our graph, we identified these little curves as the tidal breast, and the tidal volume, according to this y-axis, is about 500 mils.\n\nSo let's plug 500 mils into our equation, along with the frequency of breasts, our respiratory rate, which is 12 breasts per minute.\n\nSo we'll stick in 500 mils for the tidal volume, which is 0.5 liters, multiplied by the frequency of breathing, frequency of breaths per minute, which is 12.\n\n0.5\n\ntimes 12 equals 6 liters per minute.\n\nThat is minute or total ventilation.\n\nHere's the answer.\n\nNow let's take a look at alveolar ventilation in this same person.\n\nAnd this person has the same respiratory rate, 12 breasts per minute.\n\nAnd here we're going to assume dead space is 150 mils of the tidal volume.\n\nAnd that is a pretty average dead space quantity.\n\nTidal breath is still 500.\n\nSo let's look at our alveolar ventilation equation.\n\nAlveolar ventilation is equal to tidal volume minus debt space multiplied by frequency."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 6,
+      "text": "So our tidal volume is 500 mils or 0.5 liters.\n\ndead space is 150.\n\nSo if you do the math, 500 mils, 0.5 liters, minus that dead space, 150 mils, 0.15 liters.\n\nMultiplied by the frequency, the amount of breast the person is taking per minute, comes out to 4.2 liters.\n\nSo in the previous slide, it calculated the person's minute total respiration, which was 6 liters per minute.\n\nAlveolar ventilation is 4.2 liters per minute.\n\nSo this really highlights that the person is breathing it, 6 liters per minute, but only 4.2 liters of that air the person is breathing in.\n\nIt's making it to the alveolar line and it's available for gas exchange.\n\nWhy is that?\n\nBecause of the dead space that takes up your respiratory tract, anatomical dead space.\n\nAnd if the person had some disease or something wrong with their lungs, that can increase functional dead space, which would potentially decrease alveolar ventilation even more.\n\nFinal question.\n\nWhich pattern of breathing offers the best ventilation and the most optimal level of alveolar ventilation and gas exchange?\n\nIs it normal breathing, slow, deep breathing, or quick, shallow breathing?\n\nTake a look at that in this table, and we have some different headers.\n\nWe have breath frequency, how many breaths you're taking per minute, tidal volume, what that is.\n\nHere is our minute total ventilation equation.\n\nThen we have alveolar ventilation, we have that equation, and this is something new.\n\nAlveolar volume.\n\nWhat is this?\n\nWell, this is just our alveolar ventilation equation minus the frequency, basically the alveolar volume."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 7,
+      "text": "You can see here that the alveolar volume is equal to your tidal volume minus dead space.\n\nSo let's walk through this and compare normal breathing to slow, deep breathing, to quick, shallow breathing.\n\nWhat's the best?\n\nWhat offers the best ventilation?\n\nNormal breaths.\n\nWe take 15 breasts per minute with a normal tidal volume of 500 mils.\n\nWe can use these two values to calculate total ventilation.\n\n15 times 500 is 7,500.\n\nThen if we calculate alveolar volume, how do we do that?\n\nWe just take the tidal volume, subtract dead space.\n\nAnd let's say that this person just has normal physiological dead space.\n\nSo they have anatomical dead space and no functional alveolar dead space.\n\nAnd what is normal anatomical dead space?\n\nit's about 150 mils.\n\nSo 500 minus 150 mils, that gives us 350.\n\nWe multiply this alveolar volume, frequency, and that gives us alveolar ventilation, which is 5,250 mils.\n\nNow, it's the total volume of breathing air available for gas exchange per minute.\n\nNow let's look at slower breathing.\n\nAnd let's say here our breathing frequency is 7.5 breaths per minute.\n\nLet's say we double tidal volume.\n\nSo with each breath, we're bringing in 1,000.\n\nmils.\n\nWhat would that give us for total ventilation?\n\nWell, that's tidal volume, multiplied by frequency, which gives us 7,500 mils that is breathed in per minute.\n\nAgain, that's total ventilation.\n\nWhat is our alveolar volume?\n\nWell, that's our tidal volume, minus dead space.\n\nDead space is 150 mils.\n\nSo we'll take 1,000 minus this 150."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 8,
+      "text": "That gives us 850 mils that makes it into alveoli for gas exchange with each breath.\n\nAnd how about alveolar ventilation?\n\nSo we'll take our alveolar volume, multiply it by frequency, and that will give us alveolar ventilation.\n\nSo 850 multiplied by 5 is 6,375 mils.\n\n7.\n\nAnd this is the amount of breathing air available for gas exchange each minute.\n\nThird condition, quick, shallow breathing.\n\nAnd let's say here, we take 30 breaths per minute.\n\nBut our tidal volume shrinks down.\n\nAnd let's say that our tidal volume is only 250 mils.\n\nSo with every breath, you're bringing in 250 mils of air.\n\nTotal ventilation, how do we calculate that?\n\nTake tidal volume multiplied by breathing frequency.\n\nSo 250 times 30, 70,500.\n\nSo in all of these situations, in all these different breathing patterns, total ventilation has remained the same.\n\nFor normal breathing, slow deep breathing, quick shallow breathing, altered breathing frequency, altered tidal volume.\n\nBut again, total ventilation has remained the same.\n\nThe total amount of air that is breathed in per minute is the same.\n\nIt's 7,500 mils.\n\nOkay, we're going back here to quick, shallow breathing.\n\nWhat is alveolar volume?\n\nThat's tidal volume, minus dead space.\n\nSo, 250 mils, minus 150 mils.\n\nThat gives us 100.\n\nNow we calculate alveolar ventilation, which we take the alveolar volume.\n\nmultiplied by frequency, and that gives us 3,000 mils.\n\nAgain, this is the amount of breathing air available for gas exchange per minute.\n\nSo who offers best ventilation?\n\nWho's the winter?\n\nWell, the winter is deep, slow breathing.\n\nWhy is that?"
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 9,
+      "text": "So here.\n\nAgain, total ventilation was the same when we used each of these different breathing patterns, 7,500 mils in each of these situations.\n\nSo why did slow, deep breathing, when?\n\nWhy does slow deep breathing offer the best ventilation?\n\nbecause the percentage of total ventilated air, the occupied dead space was larger for more shallow breathing and even for normal breathing.\n\nSo by taking in deeper breaths, a larger volume of air is deviable for gas exchange in the alveoli.\n\nSo what does that mean?\n\nWell, if you breathe in during quick, shallow breathing, 250 mils of air, 150 of that is locked up in dead space and not going to undergo gas exchange.\n\nSo you're losing a big percentage of that total ventilated air to dead space.\n\nNow, on the other hand, if you take in a tidal volume of 1,000 mils, you're only losing about 150 of that due to debt space.\n\nSo the bulk of that volume of air that you're breathing in, it's going to make it into the alveoli and be available for gas exchange.\n\nSo let's go back and revisit Mr.\n\nSmoke.\n\nRemember Mr.\n\nSmoke, who smoked a lot of cigarettes.\n\nHe had emphysema.\n\nHis lungs were severely damaged.\n\nNot only did he have to destroy alveolide, but he had a lot of damage to pulmonary caparice, creating a lot of physiological debt space.\n\nSo what is dead space?\n\nLet's go through here and answer these questions first.\n\nWhat is dead space?\n\nWhat is the difference between anatomical, functional, and physiological debt space?\n\nAnatomical dead space are the airway segments that do not have alveoli and therefore do not participate in gas exchange."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 10,
+      "text": "That includes the nose, the trachea, the conducting zone bronchion and bronchial, and the respiratory bronchial.\n\ninclude the respiratory bronchios in there because gas exchange does not occur in the bronchios even the respiratory bronchial.\n\nGas exchange only occurs in the alveolar.\n\nFunctional alveolar dead space are alveoli which have no blood flowing through their adjacent pulmonary capillaries and thus do not participate in gas exchange.\n\nThese are alveoli that are ventilated but not profused with blood.\n\nAnd then you have physiological dead space.\n\nThis is just total debt space and this includes both anatomical and functional debt space.\n\nWhat is ventilation and what's the difference between minute and alveolar ventilation.\n\nWell, when we refer to ventilation, we are typically referred to ventilation rates.\n\nAnd ventilation rate is the volume of air that moves into and out of the lungs or alveoli per unit time.\n\nI gave you two equations.\n\nThere's two different ways that we can express ventilation rates.\n\nThere's minute total ventilation.\n\nThis is the total amount of air that you take in during a breath.\n\nHere's the equation.\n\nAnd then you also have alveolar ventilation.\n\nAnd this is total ventilation corrected for dead space.\n\nSo it's actually subtracting out the debt space.\n\nand this is the actual amount of air that makes it into alveola and participates in gas exchange.\n\nHow does dead space impact ventilation?\n\nAn increase in dead space will decrease alveolar ventilation.\n\nAnd you can see it.\n\nHere's the alveolar ventilation equation."
+    },
+    {
+      "kind": "transcript",
+      "source": "/Users/chriselwell/Desktop/Desktop Download/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf",
+      "part": 11,
+      "text": "And dead space is a component of that equation.\n\nYou increase dead space, decrease alveolar ventilation.\n\nAnd that means that less of the air that is initially breathed in, then the nose and mouth makes it into function alveoli and is available for gas exchange.\n\nSo how can Mr.\n\nSmoke increase his alveolar ventilation?\n\nTake a look at the alveolar ventilation equation.\n\nTo increase alveolar ventilation, what could he do?\n\nWell, he can't change dead space.\n\nHe stuck with that.\n\nHe could do two things.\n\nHe could increase the frequency of breast that takes per minute, or he could increase his tidal volume with each breath.\n\nAnd you're going to see later on, and later lecture, that this is what happens to individuals that have different kinds of pulmonary diseases.\n\ntheir alveolar ventilation is affected.\n\nHow do they compensate for that by breathing more or taking deeper breaths?\n\nBut that takes more energy, that takes more work by your breathing muscles, the accessory muscles, and that in itself is a problem.\n\nHow long can someone maintain the work, the extra work that takes in breathing?\n\nAnd that concludes this video podcast on ventilation and dead space."
+    }
+  ],
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) RLS.pdf": "9265cb43281ec8114037591d6d5a5235526209c5f893bbf9a4201b9e943aeadd",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) Notes.pdf": "bf5fc3782ed77484335fe8161714051667a44e71d65d7475fd26799f0cac713d",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Mechanics, Compliance And Ventilation Lecture Slides.pdf": "add935f3610c2a3c65e5844e82c9c11554472777381706acca74bb4a52fc2ffd",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 1 Tran.pdf": "6888b146b8297464b251f6e32277ab2085dccb551bc70cd52c39e2cf38ddfe3b",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 2 Tran.pdf": "43d771fb4fac29d4c20c0f268e5c1fb635cebf41dc7f24dbce7b911d440f191d",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 3 Tran.pdf": "3ef12818c32830bbb871fba3bbe19061e835dc5aed774f6bebd2fb53b36a83b8",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Respiration Basics - Part 3 - Mechanics, Compliance And Ventilation (Physiology) - Part 4 Tran.pdf": "27f776d036189450d4c0e4f95bf72745f07a10ea5da18ac826c2657811623e3b",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P4 Breathing Animation.pdf": "ac4e56e211b625731ae46e0baa639a6f6307cd9d0c8f0d66d79f5b9d00a99251",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/alveolar-and-pleural-pressures-tidal-breathing.png": "ca1795d4d92e979eaf1555127d83bf6851f9caabe41582d130747907aad4a553",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/chest-wall-lung-combined-compliance-curves.png": "a5bfa65b25724d706fd25d0a058f0a6c0521919eb106e63db335e92e22ea5a9a",
+    "/Users/chriselwell/Desktop/Picture Quiz/Pulmonary/P4 - Mechanics, Compliance and Ventilation/low-tidal-volume-dead-space-ventilation.png": "f73214a3d70fcbf3efa1d3b2ba7e6791624b9a0799c33dd34ff622339e8a20a7"
+  },
+  "module": "Pulmonary",
+  "atomic_unit_count": 244,
+  "updated_at": "2026-08-21T14:07:44-04:00",
+  "validated": true,
+  "validated_at": "2026-08-21T14:07:44-04:00",
+  "generated_at": "2026-09-12T11:55:33-04:00"
+}

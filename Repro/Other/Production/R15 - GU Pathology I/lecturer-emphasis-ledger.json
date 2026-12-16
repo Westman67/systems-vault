@@ -1,0 +1,144 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R15",
+  "generated_at": "2026-11-09T09:42:43-05:00",
+  "items": [
+    {
+      "emphasis_id": "R15-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The roadmap slide lists the most important entities to learn",
+      "source_wording": "these are the most important entities that you should touch",
+      "exact_scope": "The listed bladder, prostate, penis, testis, and urethra entities and not every genitourinary disease",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Base adenocarcinoma of the bladder follows cystitis glandularis whereas dome adenocarcinoma is usually urachal",
+      "source_wording": "That's a very important idea",
+      "exact_scope": "Origin of bladder adenocarcinomas by site",
+      "qualifiers": [
+        "The Lecture Slides annotation calls the base link a proposed association"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "source_location": "Transcript p. 3; RLS p. 16",
+      "local_visible_destination": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Urothelial carcinoma tends to spread by local extension to surrounding tissue",
+      "source_wording": "This is very important to remember",
+      "exact_scope": "Spread pattern of urothelial carcinoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "source_location": "Transcript p. 6; RLS p. 26",
+      "local_visible_destination": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Staging at initial diagnosis is the most important prognostic factor",
+      "source_wording": "the most important prognostic factor",
+      "exact_scope": "Extent of invasion and spread at initial diagnosis of urothelial carcinoma",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "source_location": "Transcript p. 7; RLS p. 32",
+      "local_visible_destination": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The cytologist's most important role is to say whether high-grade urothelial carcinoma is present",
+      "source_wording": "That's the most important diagnosis that they have to make",
+      "exact_scope": "Urine cytology follow-up",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "FISH is the most important ancillary test on urine cytology",
+      "source_wording": "On urine cytology, most important is FISH",
+      "exact_scope": "Ancillary tests listed on the slide",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "source_location": "Transcript p. 7; RLS p. 35",
+      "local_visible_destination": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R15-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Shish kebab equals Candida on a Pap smear",
+      "source_wording": "You have to remember shish kebab equals Candida",
+      "exact_scope": "Cytology recognition of Candida pseudohyphae",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "source_location": "Transcript p. 10; RLS Extra p. 6",
+      "local_visible_destination": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

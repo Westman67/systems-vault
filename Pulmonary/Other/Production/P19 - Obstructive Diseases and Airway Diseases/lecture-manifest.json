@@ -1,0 +1,91 @@
+{
+  "schema_version": 4,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P19",
+  "title": "Obstructive Diseases and Airway Diseases",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 RLS.pdf",
+      "size": 7413790,
+      "mtime_ns": 1788125819693049312,
+      "sha256": "a09bf2d1fbad05af2a5739ea2defa3ad25017abb2bb47b796794eed02e8ad2d9",
+      "page_count": 81
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases : Airway Diseases (Pathology) - Part 1 Tran.pdf",
+      "size": 131879,
+      "mtime_ns": 1788125835423945664,
+      "sha256": "7002101bb8ad7747a76f3d0ddc0072b21bce669db9f94b5deb2e30b9ec476364",
+      "page_count": 23
+    },
+    {
+      "kind": "lecture-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P19 Diseases of the Respiratory Tract - Part 1 - Obstructive Diseases _ Airway Diseases (Pathology) - Part 1 Lecture Slides.pdf",
+      "size": 29078175,
+      "mtime_ns": 1788234651199033336,
+      "sha256": "1ae2f826c9fe5bf16a527bcbfe0cbfa01123c376324e3c4b2c3b2c8cbf9e90ef",
+      "page_count": 81
+    }
+  ],
+  "source_slide_count": 81,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How pathology separates asthma emphysema chronic bronchitis and bronchiectasis.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P19 - Obstructive Diseases and Airway Diseases/lecturer-emphasis-ledger.json",
+    "detailed_notes": "Pulmonary/Lecture/P19 - Obstructive Diseases and Airway Diseases/P19 - Detailed Notes.md",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "cache_reuse": {
+    "reused": false
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "unresolved_educational_units": 0,
+    "source_slides_total": 81,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "topic_exam_guidance_complete": true,
+    "source_review_complete": true
+  },
+  "integration_candidates": [
+    {
+      "id": "P19-obstructive-pathology-pft",
+      "title": "How obstructive pathology produces spirometry, lung-volume, and DLCO patterns",
+      "source_lectures": [
+        "P5",
+        "P19"
+      ],
+      "domains": [
+        "Physiology",
+        "Pathology",
+        "Diagnostics"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns.md"
+    }
+  ],
+  "omissions": [],
+  "topic_exam_guidance_schema_version": 1,
+  "build_scope": "notes",
+  "pictures_by_lecture_schema_version": 1,
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 4,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P8",
+  "title": "Control of Ventilation",
+  "build_scope": "notes",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) RLS.pdf",
+      "size": 3990005,
+      "mtime_ns": 1787149667191899224,
+      "sha256": "06ecdbfa426515cfc5ee97a4ee96eb2db08f2c555fbb0bc82d1813c28dd500ff",
+      "page_count": 41
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) Notes.pdf",
+      "size": 1539422,
+      "mtime_ns": 1787149667541077050,
+      "sha256": "a01110c632e5590af81d9dd12c7e7d454e0602fdaf3a56c506d6e43e62507d06",
+      "page_count": 18
+    },
+    {
+      "kind": "lecture-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) Lecture Slides.pdf",
+      "size": 10707689,
+      "mtime_ns": 1787533088237308240,
+      "sha256": "d388a9735fa0e0256b69807b8da3d80d16f621cc72593f1b61328a4b2879bcb2",
+      "page_count": 26,
+      "classification_note": "Not independently re-read for this notes-only build; same underlying deck as the RLS without the lecturer's live annotations, per the same convention used for P6 and P7."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) - Part 1 Tran.pdf",
+      "size": 16912,
+      "mtime_ns": 1787149684328400797,
+      "sha256": "76488773280179ea3e5b8b7aea2ba97b874304c62ddcbd544f6db26b3ce861ec",
+      "page_count": 1
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) - Part 2 Tran.pdf",
+      "size": 45181,
+      "mtime_ns": 1787149828066254853,
+      "sha256": "8cf2e49c11bc26cba8c3549b2417ed52acf8c3534681d7e29f609ead424cb28d",
+      "page_count": 7
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) - Part 3 Tran.pdf",
+      "size": 31828,
+      "mtime_ns": 1787149893583171812,
+      "sha256": "2ada2a661d2b49cc20969874d7e13670219b881b29aed56939e46b7c183930e7",
+      "page_count": 4
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) - Part 4 Tran.pdf",
+      "size": 32921,
+      "mtime_ns": 1787149969253138421,
+      "sha256": "066f79022af4d694da49520036e492671a27fe73c79075dc5a2339ea3fe669d0",
+      "page_count": 4
+    }
+  ],
+  "source_slide_count": 41,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How the DRG, VRG, apneustic, and pneumotaxic centers generate and shape breathing.md",
+      "Pulmonary/Study Material/Concepts/How brainstem transection level predicts the resulting breathing pattern.md",
+      "Pulmonary/Study Material/Concepts/Why central and peripheral chemoreceptors detect different things.md",
+      "Pulmonary/Study Material/Concepts/How lung stretch, irritant, and J receptors trigger breathing reflexes.md",
+      "Pulmonary/Study Material/Concepts/How ventilation adapts immediately and over days to high altitude.md",
+      "Pulmonary/Study Material/Concepts/How feedforward and feedback control ventilation during exercise.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "integration": [
+      "Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated.md"
+    ],
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P8 - Control of Ventilation/lecturer-emphasis-ledger.json",
+    "detailed_notes": "Pulmonary/Lecture/P8 - Control of Ventilation/P8 - Detailed Notes.md"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "reason": "First vault-complete build for this lecture."
+  },
+  "validation": {
+    "status": "notes_only",
+    "picture_quiz_extraction_produced": false,
+    "downstream_notes_updated": true,
+    "checker": {
+      "command": "python3 .claude/skills/vault-complete/scripts/check_vault.py . --mode study-guide --system Pulmonary && python3 .claude/skills/vault-complete/scripts/check_vault.py . --mode topics --system Pulmonary && python3 .claude/skills/vault-complete/scripts/check_vault.py . --mode general"
+    },
+    "checked_at": "2026-08-23",
+    "topic_exam_guidance_complete": true,
+    "source_review_complete": true,
+    "unresolved_educational_units": 0
+  },
+  "integration_candidates": [
+    {
+      "id": "P8-alveoli-ventilated-integration",
+      "title": "How structure, surfactant, resistance, and mechanics keep alveoli ventilated",
+      "lectures": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "domains": [
+        "Histology",
+        "Physiology",
+        "Pathology",
+        "Diagnostics"
+      ]
+    }
+  ],
+  "omissions": [
+    "P8 Lecture Slides.pdf not independently re-read; treated as a duplicate of the annotated RLS deck.",
+    "P8 Practice Test and Practice Quiz files exist in Lectures/PQs but were not scoped into this build."
+  ],
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  }
+}

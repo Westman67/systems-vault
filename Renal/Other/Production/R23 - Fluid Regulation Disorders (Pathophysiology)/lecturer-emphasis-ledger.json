@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R23",
+  "generated_at": "2026-10-15T18:06:40-04:00",
+  "items": [
+    {
+      "emphasis_id": "R23-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish free-water dehydration from salt-and-water volume depletion and do not infer EABV from serum sodium.",
+      "source_wording": "Please, if you learn anything in today's lecture. Learn that.",
+      "exact_scope": "Free-water loss versus salt loss and the separate meaning of serum sodium.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R23-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In low EABV, rising filtration fraction increases proximal salt and water reclamation.",
+      "source_wording": "Learn this fact, too.",
+      "exact_scope": "Filtration fraction and proximal reclamation in low effective arterial volume.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pp. 15–16",
+      "local_visible_destination": "Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R23-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "When EABV is low, volume-driven ADH can persist despite hypotonicity.",
+      "source_wording": "volume has precedence",
+      "exact_scope": "Nonosmotic ADH stimulus during clinically significant low EABV.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript p. 17",
+      "local_visible_destination": "Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R23-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Calculate tonicity separately from osmolality when urea is elevated.",
+      "source_wording": "It was so important. I doubled the slide by accident.",
+      "exact_scope": "Urea omitted from effective osmolality; bedside calculation with glucose.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Tran.pdf",
+      "source_location": "Transcript pp. 3–4",
+      "local_visible_destination": "Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

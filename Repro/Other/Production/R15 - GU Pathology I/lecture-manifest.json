@@ -1,0 +1,161 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, RLS Extra image-review pages, and transcript reconciled into the canonical note and routed study layers. The lecture covers the bladder and penis only, and the prostate, testis, and urethra are announced for the next lecture. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R15",
+  "title": "GU Pathology I",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I RLS.pdf",
+      "size": 6122429,
+      "mtime_ns": 1794194854761229799,
+      "sha256": "0d5a28c43fa0edc76ff0667a94ddb3569411249b561418bc8c51d7fd981a1b46",
+      "page_count": 50
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Lecture Slides.pdf",
+      "size": 17076569,
+      "mtime_ns": 1794426078373516730,
+      "sha256": "29d44ec4e906872b3dd008603b6ab732c42ae22546b6d35af3dca033c2970599",
+      "page_count": 53
+    },
+    {
+      "kind": "rls_extra",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I RLS Extra.pdf",
+      "size": 12272903,
+      "mtime_ns": 1794194854747662361,
+      "sha256": "a2d626c031f03256057aafc052654f7e1c024a7f6e2aa3fc196e9355a3f5a555",
+      "page_count": 11
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R15 GU Pathology I Tran.pdf",
+      "size": 73992,
+      "mtime_ns": 1794194854762802191,
+      "sha256": "e48a6541fa0063b3bc042000ea0ecb672d745abc9500c70833a7a7672ee72020",
+      "page_count": 11
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Cancer.md",
+      "Repro/Study Material/Conditions/Urogenital Malformations.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R15 - GU Pathology I/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T09:42:43.383608-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R15",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R15/_extraction_index.csv",
+    "source_sha256": {
+      "R15 GU Pathology I RLS.pdf": "0d5a28c43fa0edc76ff0667a94ddb3569411249b561418bc8c51d7fd981a1b46",
+      "R15 GU Pathology I RLS Extra.pdf": "a2d626c031f03256057aafc052654f7e1c024a7f6e2aa3fc196e9355a3f5a555"
+    },
+    "image_count": 143,
+    "reviewed_count": 143,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Adenocarcinoma in Situ of Bladder Histology with caption - Histology.png",
+      "Adenocarcinoma of Bladder with caption - Gross.png",
+      "Bladder Adenocarcinoma NOS Histology - Histology.png",
+      "Bladder Exstrophy with Epispadias with caption - Clinical Photo.png",
+      "Bladder Flat Carcinoma in Situ - Gross.png",
+      "Bladder Papillary Urothelial Carcinoma - Gross.png",
+      "Brunn Nests Histology with caption - Histology.png",
+      "Candida Balanitis - Clinical Photo.png",
+      "Candida Pseudohyphae on Pap Smear with caption - Histology.png",
+      "Cervical Adenocarcinoma Biopsy with caption - Histology.png",
+      "Chronic Cystitis Histology - Histology.png",
+      "Classification of Urothelial Lesions - Diagram.png",
+      "Collecting System Urothelium Histology - Histology (2).png",
+      "Collecting System Urothelium Histology - Histology.png",
+      "Condyloma Acuminatum of Penis with caption - Clinical Photo.png",
+      "Cystitis Cystica et Glandularis Histology with caption - Histology.png",
+      "Cystoscopic Biopsy vs Urine Cytology - Diagram.png",
+      "Endometriosis Glands and Stroma in Smooth Muscle with caption - Histology.png",
+      "Endometriosis of Bladder with caption - Gross.png",
+      "Flat Urothelial Carcinoma in Situ Histology with caption - Histology.png",
+      "Herpes Simplex Multinucleated Cells with caption - Histology.png",
+      "High Grade Papillary Urothelial Carcinoma Histology - Histology.png",
+      "High Grade Papillary Urothelial Carcinoma Necrosis Histology with caption - Histology.png",
+      "Hypospadias and Epispadias full slide - Diagram.png",
+      "Invasive Urothelial Carcinoma Tentacular Pattern Histology with caption - Histology.png",
+      "Kidneys Ureters Bladder and Urethra full slide - Diagram.png",
+      "Koilocytes on Pap Smear LSIL with caption - Histology.png",
+      "LSIL CIN1 Cervical Biopsy with caption - Histology.png",
+      "Lichen Sclerosus with caption - Histology.png",
+      "Low Grade Papillary Urothelial Carcinoma Histology with caption - Histology.png",
+      "Malakoplakia Bladder with caption - Gross.png",
+      "Malakoplakia Michaelis-Gutmann Bodies Histology with caption - Histology.png",
+      "Mature Cystic Teratoma Dermoid Cyst with caption - Gross.png",
+      "Mucinous Bladder Adenocarcinoma Histology - Histology.png",
+      "Noninvasive Papillary Urothelial Neoplasm Outcomes Table - Diagram.png",
+      "Normal Bladder Wall Layers Histology - Histology.png",
+      "Papilloma Histology - Histology.png",
+      "Paraphimosis with caption - Clinical Photo.png",
+      "Pathogenesis of Urothelial Carcinoma Two Pathways - Diagram.png",
+      "Penile Intraepithelial Neoplasia Plaque with caption - Clinical Photo.png",
+      "Phimosis with caption - Clinical Photo.png",
+      "Renal Pelvic Papillary Urothelial Carcinoma - Gross.png",
+      "SCC Intercellular Bridges Histology - Histology.png",
+      "SCC Keratin Pearl Histology - Histology.png",
+      "Schistosoma Associated SCC Histology - Histology.png",
+      "Schistosoma haematobium Eggs - Histology.png",
+      "Signet Ring Cell Bladder Adenocarcinoma Histology - Histology.png",
+      "Squamous Cell Carcinoma of Bladder Histology - Histology.png",
+      "Trichomonas Strawberry Cervix with caption - Clinical Photo.png",
+      "Trichomonas vaginalis on Pap Smear with caption - Histology.png",
+      "Urachal Fistula Cyst and Sinus full slide - Diagram.png",
+      "Ureteral Papillary Urothelial Carcinoma - Gross.png",
+      "Urine Cytology Other Malignancies - Urine Microscopy.png",
+      "Urine Cytology Urothelial Carcinoma with caption - Urine Microscopy.png",
+      "Uterine Leiomyomas Submucosal Intramural Subserosal with caption - Gross.png",
+      "Well Differentiated SCC with Keratin Pearls with caption - Histology.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R15",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R15",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R15"
+  }
+}

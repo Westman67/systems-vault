@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R30",
+  "generated_at": "2026-11-12T14:10:47.302740-05:00",
+  "items": [
+    {
+      "emphasis_id": "R30-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The most important estrogen is estradiol before menopause and estrone after menopause",
+      "source_wording": "this is a test question. The most important estrogen in a premenopausal woman is estradiol, and the most important estrogen in a postmenopausal woman is estrone",
+      "exact_scope": "Predominant estrogen before versus after menopause",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 5",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Estrone is made in peripheral fat from androstenedione, which is worth knowing",
+      "source_wording": "The third estrogen is important, because it's estrone. Estrone is not made in the ovary. Estrone is made in the peripheral fat",
+      "exact_scope": "Source of estrone",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 5",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Oocytes are lost by atresia and not by ovulation, so taking pills does not save eggs or delay menopause",
+      "source_wording": "What's important to know is you don't lose them because you ovulated them out",
+      "exact_scope": "Mechanism of oocyte loss",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 6",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "A day 3 FSH over 10 and relative infertility come long before menopause, and this is important to know",
+      "source_wording": "This is important to know. You have a relative infertility way before you have menopause",
+      "exact_scope": "Day 3 FSH over 10 and the 10 to 30 range",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript pp. 6–7",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Menopause is a clinical diagnosis, and FSH is the best blood test if one is wanted",
+      "source_wording": "Again, this is important. Menopause is a clinical diagnosis. You don't really need a blood test, but if you want a blood test, FSH is the best blood test",
+      "exact_scope": "Diagnosis of typical menopause",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Increased osteoclastic bone resorption is the cause of primary osteoporosis, and this is an important point",
+      "source_wording": "you have increased bone resorption. This is an important point",
+      "exact_scope": "Mechanism of estrogen-related bone loss",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 9",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Clomiphene is always the answer for the infertility drug in a PCOS patient",
+      "source_wording": "Chlomiphene is always the answer to which drug do you use for infertility in a polycystic ovarian patient",
+      "exact_scope": "Clomiphene for infertility in PCOS",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The only indication for hormone replacement is symptoms the patient cannot tolerate, and this is important",
+      "source_wording": "This is important. The only indication for hormone replacement is symptoms the patient cannot tolerate",
+      "exact_scope": "Indication for menopausal hormone therapy",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 13",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The timing hypothesis is an important new addition after the WHI was revisited",
+      "source_wording": "That's an important new addition after the WHI was revisited",
+      "exact_scope": "Age under 60 or within 10 years of menopause",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 13",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Paroxetine is the only FDA-approved nonhormonal therapy for vasomotor symptoms, and this is a test question",
+      "source_wording": "this is a test question here. Paroxetine is the only non-hormonal therapy that is approved by the FDA for the treatment of vasomotor symptoms",
+      "exact_scope": "Paroxetine specifically",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 14",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-11",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The sensitivity and specificity values for pheochromocytoma tests do not need to be compared or memorized",
+      "source_wording": "identifies plasma metanephrines and 24-hour urinary catecholamine collection as diagnostic options without requiring comparison or memorization of the sensitivity and specificity values",
+      "exact_scope": "Pheochromocytoma test statistics, while the two tests are recognized as options",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 7",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-12",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The remaining rare causes of flushing and night sweats are not discussed individually",
+      "source_wording": "these are even more rare things here, which I'm not going to go through",
+      "exact_scope": "Rare infectious and systemic causes beyond the four main ones",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R30-EMPH-13",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "The details of carcinoid syndrome are left to another module",
+      "source_wording": "You'll probably learn about this in other… some other module",
+      "exact_scope": "Carcinoid syndrome beyond its flushing and diarrhea clues",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R30 Mystery Illness Tran.pdf",
+      "source_location": "Transcript p. 4",
+      "local_visible_destination": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

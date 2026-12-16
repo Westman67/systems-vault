@@ -1,0 +1,181 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E24",
+  "title": "Physiology of the Adrenal Glands",
+  "lecturer": "Dr. Brian Ratliff",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands RLS.pdf",
+      "size": 12649503,
+      "mtime_ns": 1796663573063987296,
+      "sha256": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2",
+      "page_count": 82
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 1 Tran.pdf",
+      "size": 105682,
+      "mtime_ns": 1796749060150415435,
+      "sha256": "fc17ab35c4e74f7f0c6664c9e1fcfb78fc2d7f180bd85c7ea4bde609c196ae1a",
+      "page_count": 17
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands - Part 2 Tran.pdf",
+      "size": 81338,
+      "mtime_ns": 1796749086053896822,
+      "sha256": "7ebd3e8b11f37090b7207b592a693d6f28eb84a404cf29841758de1f37ac9412",
+      "page_count": 12
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands Lecture Slides.pdf",
+      "size": 33462180,
+      "mtime_ns": 1796758532926842211,
+      "sha256": "b2ed455e8859c5b1aa2ffc7cdaaca45f68689fb628eba361420f6b419a662de6",
+      "page_count": 64
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands Notes.pdf",
+      "size": 3315480,
+      "mtime_ns": 1796663577514342810,
+      "sha256": "e70269b65f7b3b52d4b87f954466353fd4ba835e36a5aaeb3f80eb227facec00",
+      "page_count": 30
+    },
+    {
+      "kind": "practice_questions",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands Moderate PQs with Answers.pdf",
+      "size": 46017,
+      "mtime_ns": 1796663579753912077,
+      "sha256": "4ea2c655823f17727aea9d484a49105af6154169d5a8b16218827599820a2993",
+      "page_count": 3
+    },
+    {
+      "kind": "practice_questions",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands Moderate PQs no Answers.pdf",
+      "size": 45838,
+      "mtime_ns": 1796663578325821403,
+      "sha256": "45694dc3596cec1831a86c01b15a0e9dd8b6eb1ca79e710b8a650b91312834c1",
+      "page_count": 3
+    },
+    {
+      "kind": "practice_questions",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands Hard PQs with Answers.pdf",
+      "size": 150198,
+      "mtime_ns": 1796663580486822410,
+      "sha256": "97483b7fc8d514f2b518136bd7f72ea64a042fd89773daf2c036e48b7dff5778",
+      "page_count": 8
+    },
+    {
+      "kind": "practice_questions",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E24 Physiology of the Adrenal Glands Hard PQs no Answers.pdf",
+      "size": 128742,
+      "mtime_ns": 1796663579156095303,
+      "sha256": "a6423115c686af5f98fa882be17c5363e5b2583d4499d668f65c17ef1f071bfd",
+      "page_count": 7
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E24 Physiology of the Adrenal Glands - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Adrenal Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
+      "Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
+      "Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E24 - Physiology of the Adrenal Glands/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-08T14:57:26-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E24",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E24/_extraction_index.csv",
+    "source_sha256": {
+      "E24 RLS": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2"
+    },
+    "image_count": 111,
+    "reviewed_count": 111,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "11 Beta HSD2 Cortisol to Cortisone Conversion - Diagram.png",
+      "11 Beta-Hydroxylase Deficiency Pathway - Diagram.png",
+      "17 Alpha-Hydroxylase Deficiency Pathway - Diagram.png",
+      "21-Hydroxylase Deficiency Pathway - Diagram.png",
+      "ACTH Signaling in Adrenocortical Cell full slide - Diagram.png",
+      "Addison Disease Features - Diagram.png",
+      "Addison Disease Skin Crease Pigmentation - Clinical Photo.png",
+      "Adrenal Arterial Supply and Venous Drainage - Diagram.png",
+      "Adrenal Cortex Steroidogenesis Pathway - Diagram.png",
+      "Adrenal Disease Hormone Summary Table - Diagram.png",
+      "Adrenal Zones and Hormones Released - Diagram.png",
+      "Adrenergic Receptor Actions - Diagram.png",
+      "Blood Flow Within the Adrenal Gland - Diagram.png",
+      "CRH ACTH Hypothalamic Pituitary Adrenal Axis - Diagram.png",
+      "Catecholamine Synthesis Pathway - Diagram.png",
+      "Circadian Rhythm of Cortisol and ACTH - Diagram.png",
+      "Cortisol Actions by Organ System - Diagram.png",
+      "Cushing Syndrome Body Features - Diagram.png",
+      "Cushing Syndrome Purple Striae - Clinical Photo.png",
+      "Cushing Syndrome Symptom Frequency - Diagram.png",
+      "Hyperkalemia Mechanism of Aldosterone Release - Diagram.png",
+      "Renin Angiotensin Aldosterone System - Diagram.png",
+      "StAR and Cholesterol Desmolase Deficiency - Diagram.png",
+      "Steroidogenesis Enzyme Table full slide - Diagram.png",
+      "Synthetic Corticosteroid Relative Potency Table full slide - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E24 - Physiology of the Adrenal Glands",
+    "note": "Reused the existing RLS export whose index PDF hash matches the manifest RLS hash. Every published PNG was reviewed on contact sheets. Three crops that cut off text (RLS pp. 16, 22, 38) were re-cropped from the source page, with the clipped originals and the earlier index kept in Lecture Slides/_Set Aside/E24. The Lecture Slides PDF re-renders the RLS slides with typed commentary and small annotation diagrams, whose teaching is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E24 - Physiology of the Adrenal Glands",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E24 - Physiology of the Adrenal Glands/_pictures-by-lecture.json",
+    "candidates_inspected": 42,
+    "selected": 24,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library figure for ACTH signaling through MC2R and StAR, lipoid CAH, the corticosteroid potency table, or the adrenal hormone summary table; the E24 slide export covers these",
+      "The only 17-alpha-hydroxylase block schematic in the library conflicts with E24 and was left out"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E24",
+    "note": "50 captures were already in the folder before this run, with extractor index files and a _Not for quiz set-aside folder, the same layout as E1 to E22. Recorded as supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

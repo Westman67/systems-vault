@@ -1,0 +1,112 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_status": "notes-complete",
+  "completion_basis": "Guide-only practice-questions-only build for EX.6 per E0 Scholar Rx Bricks Scope (only Brick practice questions are quizzed; supplementary boxes and untested Brick prose excluded). Reconciled from the single supplied Scholar Rx Brick page capture against all 17 review questions (10 keyed, 7 unkeyed without displayed answer/explanation: Q11, Q12, Q13, Q14, Q15, Q16, Q17). Upgrade the same canonical files if an RLS arrives.",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "EX.6",
+  "title": "All About the Thyroid",
+  "sources": [
+    {
+      "kind": "reading",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.6 All about the Thyroid.pdf",
+      "size": 9439011,
+      "mtime_ns": 1795310134378690300,
+      "sha256": "26c6be0341a5b38cfa3fa9366cc94a4fd303aa32578e82838f8d2ac902efd690",
+      "page_count": 1
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Autonomous hyperfunctioning nodule .png",
+      "size": 78733,
+      "mtime_ns": 1795309099139868565,
+      "sha256": "573d484da893b476e8339ea719fce8e75b12a18f8535be1b49024354078099c6"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Key Steps in Thyroid Hormone Synthesis.png",
+      "size": 423734,
+      "mtime_ns": 1795309015083621401,
+      "sha256": "30fcf41c8c26fe9e7c38b40f34a37bb643f8845c5c2c8328c70bdf889143a2e1"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Papillary thyroid carcinoma.png",
+      "size": 469705,
+      "mtime_ns": 1795309144758388193,
+      "sha256": "5ccc87dec8c409f4240cd6c32b72a909c3734ff59352c9f69359eebbeb8af394"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Screenshot 2026-11-21 at 7.58.39 PM.png",
+      "size": 1153774,
+      "mtime_ns": 1795309122950385517,
+      "sha256": "312018c99f44923c13ecb1a2aee172fff417eb4719ac70e0d19c839bde3f0666"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Thyroid Diseases.png",
+      "size": 154648,
+      "mtime_ns": 1795309077655673585,
+      "sha256": "1140cfd93d3250e4bbcc9ecb29a0279dd1e8b6d7aaab82b6045cce736b092e79"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.6 All about the Thyroid/Thyroid nodules and Thyroid Cancer.png",
+      "size": 55542,
+      "mtime_ns": 1795309158907245958,
+      "sha256": "019b92f3eb361d6e27f54b5d1fb9b76952f90d5e98ea755b5c4f46fb1b076a17"
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/EX RXBricks/EX.6 All About the Thyroid - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/EX.6 - All About the Thyroid/lecturer-emphasis-ledger.json",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Thyroid Disorders.md"
+    ],
+    "photo_integration": "Endo/Other/Production/EX.6 - All About the Thyroid/photo-integration.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-21T20:35:36-05:00"
+  },
+  "study_visuals": {
+    "status": "not_applicable",
+    "reason": "No lecture slide PDF supplied for this guide-only Scholar Rx Brick page capture. The user's RXBricks picture crops were integrated through integrate-photos, with per-photo dispositions in photo-integration.json."
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Endo has no master picture library to curate yet, and no lecture slide export exists for this guide-only Brick. The user's RXBricks crops were integrated through integrate-photos."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

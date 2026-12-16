@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "P8",
+  "generated_at": "2026-09-01T23:13:16-04:00",
+  "items": [
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Peripheral chemoreceptor ventilation rises sharply when PaO2 falls below about 60 mm Hg.",
+      "source_wording": "An important aspect is that peripheral chemoreceptors do not respond strongly until PaO2 drops below 60 millimeters of mercury.",
+      "exact_scope": "The emphasis is the approximate PaO2 threshold and peripheral, not central, oxygen sensing.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3, pages 3–4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P8-EMPH-01",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know that carotid and aortic body glomus cells detect arterial O2, CO2, and pH and signal the brainstem through cranial nerves IX and X.",
+      "source_wording": "All that you need to know is what is labeled in these two red boxes.",
+      "exact_scope": "The cue is limited to the two red-boxed detector and afferent-pathway facts.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3, page 4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P8-EMPH-02",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    },
+    {
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the other labels and mechanistic details on the peripheral chemoreceptor schematic.",
+      "source_wording": "You do not need to know all of these things that are labeled; only the two red boxes.",
+      "exact_scope": "The two red-boxed facts remain required; only the remaining schematic labels are excluded.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3, page 4",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P8-EMPH-03",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Not%20Required"
+    },
+    {
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know that the respiratory control center lies in the pons and medulla and includes the DRG, VRG, apneustic center, and pneumotaxic center.",
+      "source_wording": "You should know now where the respiratory control center is and that it includes four main components.",
+      "exact_scope": "The emphasis applies to location and the four named main components.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P8 Control of Ventilation (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Transcript Part 4, page 1",
+      "topic_routes": [
+        {
+          "topic_path": "Pulmonary/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "emphasis_id": "P8-EMPH-04",
+      "local_visible_destination": "Pulmonary/Study Material/Topics/Physiology.md#Emphasized%20Exam%20Content"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

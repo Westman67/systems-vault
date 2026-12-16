@@ -1,0 +1,86 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R38",
+  "title": "Nephrology Clinical Case Discussion",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R38 Nephrology Clinical Case Discussion RLS.pdf",
+      "size": 1746296,
+      "mtime_ns": 1792519132659317167,
+      "sha256": "17fc68d1e246fed953b9964d7ae8c6c82cb827da72c02313bdc1ce196cc80847",
+      "page_count": 30
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R38 Nephrology Clinical Case Discussion Lecture Slides.pdf",
+      "size": 6520589,
+      "mtime_ns": 1792543978307792750,
+      "sha256": "eef02178dad99a0bf04314ff8078d4f702628a138c42eabe08b3c6cbfd10ae9c",
+      "page_count": 30
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R38 Nephrology Clinical Case Discussion Tran.pdf",
+      "size": 102963,
+      "mtime_ns": 1792543811650946046,
+      "sha256": "cf83eb8519e8c7735686fc7d48cdbdcba5ae437c6bfb69b1009c6a218b742d3f",
+      "page_count": 16
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R38 - Nephrology Clinical Case Discussion/R38 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "topics": [
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Physiology.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md",
+      "Renal/Study Material/Concepts/Urinalysis Pattern Localization.md",
+      "Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Furosemide.md"
+    ],
+    "integration": [
+      "Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R38 - Nephrology Clinical Case Discussion/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-20T21:32:58-04:00"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R38 - Nephrology Clinical Case Discussion",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R38 - Nephrology Clinical Case Discussion/_pictures-by-lecture.json",
+    "candidates_inspected": 16,
+    "selected": 4,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No verified image of the full prerenal-versus-intrinsic four-index table was found in the master picture library; the lecture note preserves the numbers in text.",
+      "No verified local diagram depicts all three ATN phases with the source-taught mechanisms; the lecture note provides the mechanism table."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "Automatic extraction is disabled. An existing R38 Manual folder contains crop-index metadata and is not verified as user-made captures for the manual Picture Quiz handoff.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null,
+    "unverified_existing_folder": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R38"
+  }
+}

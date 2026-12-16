@@ -1,0 +1,2549 @@
+{
+  "schema_version": 2,
+  "system": "Renal",
+  "artifact": "Renal - Conditions Study Review",
+  "rebuild": "descriptive study review, 201 entries in 18 groups",
+  "baseline_sha256": "d6238baab464fd2ed72ca5ab3c2053e08387c37be8ba34704ba694d09dc29522",
+  "output_sha256": "a67a7542c89819c79e647375742a26bbfd032b28f17b76c1cde154cbf385c1be",
+  "source_entries": 362,
+  "mapped_entries": 361,
+  "omitted_entries": 1,
+  "new_entries": 200,
+  "items": [
+    {
+      "condition": "Acute kidney injury (AKI)",
+      "metadata": "Kind: clinical syndrome · Role: Core · Lectures: R5, R13, R14, R20, R24, R27, R32, R34",
+      "destination_entry": "Acute kidney injury (AKI)",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Azotemia and uremia",
+      "metadata": "Kind: clinical states · Role: Core · Lectures: R14",
+      "destination_entry": "Azotemia, uremia, and prerenal azotemia",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Chronic kidney disease (CKD)",
+      "metadata": "Kind: clinical syndrome · Role: Core · Lectures: R3, R10, R13, R14, R19, R20, R22, R24, R27, R32, R34",
+      "destination_entry": "Chronic kidney disease (CKD)",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "CKD anemia, secondary hyperparathyroidism, and renal osteodystrophy",
+      "metadata": "Kind: CKD complications · Role: Core · Lectures: R13, R14",
+      "destination_entry": "CKD anemia",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "End-stage kidney disease (ESKD/ESRD)",
+      "metadata": "Kind: clinical state · Role: Core · Lectures: R14, R18, R19, R22, R32",
+      "destination_entry": "End-stage kidney disease (ESKD/ESRD)",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hematuria, hemoglobinuria, and myoglobinuria",
+      "metadata": "Kind: urinary presentations · Role: Core · Lectures: R14, R15, R18, R21",
+      "destination_entry": "Hematuria, hemoglobinuria, and myoglobinuria",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Medical renal disease",
+      "metadata": "Kind: clinical syndrome · Role: Core · Lectures: R25",
+      "destination_entry": "Renal failure and medical renal disease",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Nephritic syndrome",
+      "metadata": "Kind: clinical syndrome · Role: Core · Lectures: R14, R15, R18, R34",
+      "destination_entry": "Nephritic syndrome",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Nephrotic syndrome",
+      "metadata": "Kind: clinical syndrome · Role: Core · Lectures: R14, R15, R18, R19, R24, R27, R34",
+      "destination_entry": "Nephrotic syndrome",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Orthostatic proteinuria",
+      "metadata": "Kind: clinical condition · Role: Core · Lectures: R15",
+      "destination_entry": "Orthostatic, transient, and tubular proteinuria",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Primary diabetes mellitus, obesity, and hypertension",
+      "metadata": "Kind: systemic conditions/risk contexts · Role: Core · Lectures: R1, R13, R14, R15, R19, R24, R27",
+      "destination_entry": "Diabetes mellitus, obesity, hypertension, and metabolic syndrome",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Rapidly progressive glomerulonephritis (RPGN)",
+      "metadata": "Kind: clinical course/presentation · Role: Core · Lectures: R14, R18, R34",
+      "destination_entry": "Rapidly progressive glomerulonephritis (RPGN)",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal cortical scarring",
+      "metadata": "Kind: named lesion · Role: Core · Lectures: R25",
+      "destination_entry": "Renal cortical scarring",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal failure",
+      "metadata": "Kind: clinical syndrome · Role: Core · Lectures: R26, R25",
+      "destination_entry": "Renal failure and medical renal disease",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Sepsis",
+      "metadata": "Kind: acute conditions · Role: Core · Lectures: R26, R35",
+      "destination_entry": "Sepsis and critical illness",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Transient proteinuria and tubular proteinuria",
+      "metadata": "Kind: clinical patterns · Role: Core · Lectures: R15",
+      "destination_entry": "Orthostatic, transient, and tubular proteinuria",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Urinary tract obstruction and hydronephrosis",
+      "metadata": "Kind: anatomic/clinical conditions · Role: Core · Lectures: R3, R11, R14, R20, R22, R33",
+      "destination_entry": "Urinary tract obstruction and hydronephrosis",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Uremic pericarditis, encephalopathy, and peripheral neuropathy",
+      "metadata": "Kind: uremic complications · Role: Comparator · Lectures: R14",
+      "destination_entry": "Uremic syndrome and uremic complications",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cerebral edema and seizure",
+      "metadata": "Kind: neurologic conditions · Role: Core · Lectures: R23, R24",
+      "destination_entry": "Cerebral edema, seizure, and osmotic demyelination",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Conn syndrome",
+      "metadata": "Kind: endocrine syndrome · Role: Core · Lectures: R30, R39",
+      "destination_entry": "Primary hyperaldosteronism (Conn syndrome)",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Diabetes insipidus and primary polydipsia",
+      "metadata": "Kind: water-balance disorders · Role: Core · Lectures: R2, R8, R10, R13, R15, R17, R23, R24, R27",
+      "destination_entry": "Diabetes insipidus and primary polydipsia",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Heart failure and cirrhosis",
+      "metadata": "Kind: systemic conditions · Role: Core · Lectures: R2, R7, R8, R13, R16, R17, R23, R24, R27",
+      "destination_entry": "Heart failure, cirrhosis, and cardiorenal syndrome",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hyperaldosteronism and hypoaldosteronism",
+      "metadata": "Kind: endocrine conditions · Role: Core · Lectures: R8, R16, R17, R24, R27, R32, R39",
+      "destination_entry": "Primary hyperaldosteronism (Conn syndrome)",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypernatremia and hyponatremia",
+      "metadata": "Kind: electrolyte conditions · Role: Core · Lectures: R2, R13, R17, R23, R24, R27",
+      "destination_entry": "Hypernatremia and hyponatremia",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypertonic hyponatremia",
+      "metadata": "Kind: electrolyte condition · Role: Core · Lectures: R24",
+      "destination_entry": "Hypertonic hyponatremia",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypovolemic shock",
+      "metadata": "Kind: clinical syndrome · Role: Core · Lectures: R2, R5, R12",
+      "destination_entry": "Hypovolemic shock",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Isosmotic volume depletion and hyperosmotic dehydration",
+      "metadata": "Kind: clinical states · Role: Core · Lectures: R2, R6, R8, R10, R13, R23, R24, R27",
+      "destination_entry": "Isosmotic volume depletion and hyperosmotic dehydration",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Orthostatic hypotension",
+      "metadata": "Kind: hemodynamic condition · Role: Core · Lectures: R2, R23, R24, R27",
+      "destination_entry": "Orthostatic hypotension",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pitting edema",
+      "metadata": "Kind: clinical condition · Role: Core · Lectures: R24",
+      "destination_entry": "Pitting edema and lymphedema",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pseudohyponatremia",
+      "metadata": "Kind: laboratory/clinical condition · Role: Core · Lectures: R24, R27",
+      "destination_entry": "Pseudohyponatremia",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pyloric obstruction",
+      "metadata": "Kind: gastrointestinal obstruction · Role: Core · Lectures: R12",
+      "destination_entry": "Pyloric obstruction",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+      "metadata": "Kind: water-balance syndrome · Role: Core · Lectures: R17, R23, R24, R27",
+      "destination_entry": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Adrenal adenoma / bilateral adrenal hyperplasia",
+      "metadata": "Kind: adrenal lesions · Role: Comparator · Lectures: R27, R39",
+      "destination_entry": "Primary hyperaldosteronism (Conn syndrome)",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cardiorenal syndrome",
+      "metadata": "Kind: heart–kidney interaction · Role: Comparator · Lectures: R13",
+      "destination_entry": "Heart failure, cirrhosis, and cardiorenal syndrome",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cardiorenal syndrome and diuretic resistance",
+      "metadata": "Kind: heart–kidney syndrome and treatment-response state · Role: Comparator · Lectures: R27",
+      "destination_entry": "Heart failure, cirrhosis, and cardiorenal syndrome",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cerebral edema",
+      "metadata": "Kind: neurologic condition · Role: Comparator · Lectures: R27",
+      "destination_entry": "Cerebral edema, seizure, and osmotic demyelination",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cerebral salt wasting",
+      "metadata": "Kind: renal/neurologic syndrome · Role: Comparator · Lectures: R24, R27",
+      "destination_entry": "Cerebral salt wasting",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Glucocorticoid deficiency",
+      "metadata": "Kind: endocrine condition · Role: Comparator · Lectures: R24",
+      "destination_entry": "Glucocorticoid deficiency, adrenal insufficiency, and Addison disease",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Glucocorticoid deficiency / adrenal insufficiency / Addison disease",
+      "metadata": "Kind: endocrine condition · Role: Comparator · Lectures: R27",
+      "destination_entry": "Glucocorticoid deficiency, adrenal insufficiency, and Addison disease",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Glucocorticoid-remediable aldosteronism",
+      "metadata": "Kind: inherited endocrine disorder · Role: Comparator · Lectures: R39",
+      "destination_entry": "Primary hyperaldosteronism (Conn syndrome)",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hyporeninemic hypoaldosteronism",
+      "metadata": "Kind: endocrine/renal disorder · Role: Comparator · Lectures: R30, R32",
+      "destination_entry": "Hypoaldosteronism and mineralocorticoid deficiency",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Mineralocorticoid deficiency",
+      "metadata": "Kind: endocrine condition · Role: Comparator · Lectures: R24, R27",
+      "destination_entry": "Hypoaldosteronism and mineralocorticoid deficiency",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Prerenal azotemia",
+      "metadata": "Kind: renal clinical state · Role: Comparator · Lectures: R27",
+      "destination_entry": "Azotemia, uremia, and prerenal azotemia",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Reset osmostat",
+      "metadata": "Kind: water-balance condition · Role: Comparator · Lectures: R27",
+      "destination_entry": "Reset osmostat",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Tuberculosis as a pulmonary SIADH association",
+      "metadata": "Kind: infectious disease · Role: Comparator · Lectures: R24, R27",
+      "destination_entry": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Analgesic nephropathy",
+      "metadata": "Kind: drug-associated renal condition · Role: Incidental · Lectures: R5",
+      "destination_entry": "NSAID-associated kidney injury and analgesic nephropathy",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Beer potomania and tea-and-toast low-solute intake",
+      "metadata": "Kind: dietary water-balance syndromes · Role: Incidental · Lectures: R23, R24, R27",
+      "destination_entry": "Beer potomania and tea-and-toast low-solute intake",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cholera",
+      "metadata": "Kind: infectious disease · Role: Incidental · Lectures: R2, R23, R24",
+      "destination_entry": "Cholera",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Lymphedema and rhabdomyolysis",
+      "metadata": "Kind: interstitial-fluid condition and muscle-injury syndrome · Role: Incidental · Lectures: R27",
+      "destination_entry": "Pitting edema and lymphedema",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Osmotic demyelination / rapid-correction neurologic injury",
+      "metadata": "Kind: neurologic condition · Role: Incidental · Lectures: R23",
+      "destination_entry": "Cerebral edema, seizure, and osmotic demyelination",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Osmotic demyelination syndrome",
+      "metadata": "Kind: neurologic condition · Role: Incidental · Lectures: R27",
+      "destination_entry": "Cerebral edema, seizure, and osmotic demyelination",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Bartter syndrome, including type V",
+      "metadata": "Kind: inherited tubulopathy · Role: Core · Lectures: R26, R32",
+      "destination_entry": "Bartter syndrome, including type V",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Bartter, Gitelman, Liddle, and Gordon syndromes",
+      "metadata": "Kind: named tubular transport disorders · Role: Core · Lectures: R3, R7, R10, R17, R32, R39",
+      "destination_entry": "Bartter syndrome, including type V",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cardiac arrhythmia",
+      "metadata": "Kind: drug toxicity/cardiac conditions · Role: Core · Lectures: R26",
+      "destination_entry": "Digoxin cardiotoxicity, cardiac arrhythmia, and torsades de pointes",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Digoxin cardiotoxicity",
+      "metadata": "Kind: drug toxicity/cardiac conditions · Role: Core · Lectures: R26",
+      "destination_entry": "Digoxin cardiotoxicity, cardiac arrhythmia, and torsades de pointes",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Familial hypocalciuric hypercalcemia",
+      "metadata": "Kind: inherited condition · Role: Core · Lectures: R26",
+      "destination_entry": "Familial hypocalciuric hypercalcemia (FHH)",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Gitelman syndrome",
+      "metadata": "Kind: inherited tubulopathy · Role: Core · Lectures: R26, R32",
+      "destination_entry": "Gitelman syndrome",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Heart failure and cardiorenal syndrome; digitalis intoxication",
+      "metadata": "Kind: cardiac and drug-associated conditions · Role: Core · Lectures: R32",
+      "destination_entry": "Heart failure, cirrhosis, and cardiorenal syndrome",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypermagnesemia",
+      "metadata": "Kind: electrolyte disorder · Role: Core · Lectures: R26",
+      "destination_entry": "Hypermagnesemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypochloremia, hypocalcemia, hypomagnesemia, and hyperphosphatemia",
+      "metadata": "Kind: electrolyte conditions · Role: Core · Lectures: R12, R13, R14, R17, R27",
+      "destination_entry": "Hypocalcemia, hypochloremia, and hyperphosphatemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypokalemia",
+      "metadata": "Kind: electrolyte disorder · Role: Core · Lectures: R26, R35",
+      "destination_entry": "Hypokalemia",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypokalemia and hyperkalemia",
+      "metadata": "Kind: electrolyte conditions · Role: Core · Lectures: R7, R8, R9, R13, R16, R17, R27, R32, R39",
+      "destination_entry": "Hypokalemia",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypomagnesemia",
+      "metadata": "Kind: electrolyte disorder · Role: Core · Lectures: R26",
+      "destination_entry": "Hypomagnesemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypomagnesemia with secondary hypocalcemia",
+      "metadata": "Kind: inherited tubulopathy · Role: Core · Lectures: R26",
+      "destination_entry": "Inherited hypomagnesemias",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Parathyroid adenoma",
+      "metadata": "Kind: endocrine disease/lesion · Role: Core · Lectures: R26",
+      "destination_entry": "Primary hyperparathyroidism and parathyroid adenoma",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Primary hyperparathyroidism",
+      "metadata": "Kind: endocrine disease/lesion · Role: Core · Lectures: R26",
+      "destination_entry": "Primary hyperparathyroidism and parathyroid adenoma",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pseudohyperkalemia",
+      "metadata": "Kind: laboratory artifact · Role: Core · Lectures: R32",
+      "destination_entry": "Pseudohyperkalemia",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Torsades de pointes",
+      "metadata": "Kind: drug toxicity/cardiac conditions · Role: Core · Lectures: R26",
+      "destination_entry": "Digoxin cardiotoxicity, cardiac arrhythmia, and torsades de pointes",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Autosomal dominant hypomagnesemia",
+      "metadata": "Kind: inherited tubulopathies · Role: Comparator · Lectures: R26",
+      "destination_entry": "Inherited hypomagnesemias",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Familial hypercalciuric hypocalcemia",
+      "metadata": "Kind: inherited condition · Role: Comparator · Lectures: R26",
+      "destination_entry": "Autosomal dominant hypocalcemia and familial hypercalciuric hypocalcemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Gout and osteoporosis",
+      "metadata": "Kind: systemic conditions · Role: Comparator · Lectures: R15, R17, R22",
+      "destination_entry": "Osteoporosis and gout",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hungry-bone syndrome",
+      "metadata": "Kind: post-treatment condition · Role: Comparator · Lectures: R26",
+      "destination_entry": "Hypoparathyroidism and hungry-bone syndrome",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypoparathyroidism",
+      "metadata": "Kind: endocrine disorder · Role: Comparator · Lectures: R26",
+      "destination_entry": "Hypoparathyroidism and hungry-bone syndrome",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Isolated recessive renal hypomagnesemia with normocalciuria",
+      "metadata": "Kind: inherited tubulopathies · Role: Comparator · Lectures: R26",
+      "destination_entry": "Inherited hypomagnesemias",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Osteoporosis / postmenopausal bone loss",
+      "metadata": "Kind: bone condition · Role: Comparator · Lectures: R26",
+      "destination_entry": "Osteoporosis and gout",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Rickets and osteomalacia",
+      "metadata": "Kind: bone-mineral conditions · Role: Comparator · Lectures: R20",
+      "destination_entry": "Rickets and osteomalacia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Vitamin D deficiency",
+      "metadata": "Kind: nutrient disorders · Role: Comparator · Lectures: R26",
+      "destination_entry": "Vitamin D deficiency and vitamin D toxicity",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Vitamin D toxicity",
+      "metadata": "Kind: nutrient disorders · Role: Comparator · Lectures: R26",
+      "destination_entry": "Vitamin D deficiency and vitamin D toxicity",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Vomiting and hypokalemic or hyperkalemic periodic paralysis",
+      "metadata": "Kind: gastrointestinal condition and shift syndromes · Role: Comparator · Lectures: R32",
+      "destination_entry": "Hypokalemic and hyperkalemic periodic paralysis",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Tumor lysis syndrome",
+      "metadata": "Kind: conditions · Role: Incidental · Lectures: R26",
+      "destination_entry": "Tumor lysis syndrome",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Tumor lysis syndrome; sickle-cell disease; systemic lupus erythematosus",
+      "metadata": "Kind: systemic disorders · Role: Incidental · Lectures: R32",
+      "destination_entry": "Tumor lysis syndrome",
+      "destination_heading": "4. Potassium disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Chronic obstructive pulmonary disease and emphysema",
+      "metadata": "Kind: pulmonary conditions · Role: Core · Lectures: R12",
+      "destination_entry": "Chronic obstructive pulmonary disease and emphysema",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Diabetic ketoacidosis (DKA)",
+      "metadata": "Kind: metabolic syndrome · Role: Core · Lectures: R9, R12, R13, R15, R35, R32",
+      "destination_entry": "Diabetic ketoacidosis (DKA)",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Diarrhea",
+      "metadata": "Kind: GI condition · Role: Core · Lectures: R30, R35, R32",
+      "destination_entry": "Diarrhea",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "High-anion-gap metabolic acidosis",
+      "metadata": "Kind: acid–base disorder · Role: Core · Lectures: R30",
+      "destination_entry": "High-anion-gap metabolic acidosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hyperemesis gravidarum",
+      "metadata": "Kind: pregnancy/GI condition · Role: Core · Lectures: R35",
+      "destination_entry": "Hyperemesis gravidarum",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Lactic acidosis",
+      "metadata": "Kind: acid–base disorder · Role: Core · Lectures: R30, R35",
+      "destination_entry": "Lactic acidosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Loop-diuretic–associated metabolic alkalosis",
+      "metadata": "Kind: drug-related acid–base condition · Role: Core · Lectures: R35",
+      "destination_entry": "Loop-diuretic–associated metabolic alkalosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Metabolic acidosis",
+      "metadata": "Kind: acid–base conditions · Role: Core · Lectures: R26",
+      "destination_entry": "Metabolic acidosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Metabolic acidosis and renal tubular acidosis (RTA)",
+      "metadata": "Kind: acid–base disorders · Role: Core · Lectures: R9, R10, R12, R14, R16, R20",
+      "destination_entry": "Metabolic acidosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Metabolic alkalosis",
+      "metadata": "Kind: acid–base disorder · Role: Core · Lectures: R7, R9, R12, R13, R16, R17, R26, R39",
+      "destination_entry": "Metabolic alkalosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Methanol poisoning",
+      "metadata": "Kind: toxic condition · Role: Core · Lectures: R35",
+      "destination_entry": "Toxic alcohol poisoning from methanol and ethylene glycol",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Normal-anion-gap metabolic acidosis",
+      "metadata": "Kind: acid–base disorder · Role: Core · Lectures: R30",
+      "destination_entry": "Normal-anion-gap (hyperchloremic) metabolic acidosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Post-hypercapnic metabolic alkalosis",
+      "metadata": "Kind: acid–base disorder · Role: Core · Lectures: R35",
+      "destination_entry": "Post-hypercapnic metabolic alkalosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pulmonary embolism",
+      "metadata": "Kind: thromboembolic condition · Role: Core · Lectures: R35",
+      "destination_entry": "Pulmonary embolism",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Respiratory acidosis",
+      "metadata": "Kind: acid–base conditions · Role: Core · Lectures: R26",
+      "destination_entry": "Respiratory acidosis and respiratory alkalosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Respiratory acidosis and alkalosis",
+      "metadata": "Kind: acid–base disorders · Role: Core · Lectures: R30",
+      "destination_entry": "Respiratory acidosis and respiratory alkalosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Respiratory acidosis and respiratory alkalosis",
+      "metadata": "Kind: acid–base disorders · Role: Core · Lectures: R10, R12",
+      "destination_entry": "Respiratory acidosis and respiratory alkalosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Respiratory alkalosis",
+      "metadata": "Kind: acid–base conditions · Role: Core · Lectures: R26",
+      "destination_entry": "Respiratory acidosis and respiratory alkalosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Type 1 distal renal tubular acidosis",
+      "metadata": "Kind: tubular disorder · Role: Core · Lectures: R30, R35, R33",
+      "destination_entry": "Type 1 distal renal tubular acidosis",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Type 2 proximal renal tubular acidosis",
+      "metadata": "Kind: tubular disorder · Role: Core · Lectures: R30, R35",
+      "destination_entry": "Type 2 proximal renal tubular acidosis",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Type 4 renal tubular acidosis",
+      "metadata": "Kind: tubular disorder · Role: Core · Lectures: R30, R35, R32",
+      "destination_entry": "Type 4 renal tubular acidosis",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Alcoholic ketoacidosis",
+      "metadata": "Kind: acid–base disorder · Role: Comparator · Lectures: R35",
+      "destination_entry": "Alcoholic ketoacidosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Diabetic ketoacidosis",
+      "metadata": "Kind: disease/condition · Role: Comparator · Lectures: R26, R32",
+      "destination_entry": "Diabetic ketoacidosis (DKA)",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Ethylene glycol poisoning",
+      "metadata": "Kind: toxic condition · Role: Comparator · Lectures: R35",
+      "destination_entry": "Toxic alcohol poisoning from methanol and ethylene glycol",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hyperchloremic non-anion-gap metabolic acidosis",
+      "metadata": "Kind: acid–base condition · Role: Comparator · Lectures: R27",
+      "destination_entry": "Normal-anion-gap (hyperchloremic) metabolic acidosis",
+      "destination_heading": "6. Acid–base disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Alport syndrome and thin basement membrane lesion",
+      "metadata": "Kind: inherited GBM disorders · Role: Core · Lectures: R18, R19",
+      "destination_entry": "Alport syndrome and thin basement membrane lesion",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "ANCA-associated necrotizing glomerulonephritis",
+      "metadata": "Kind: vasculitic glomerular disease pattern · Role: Core · Lectures: R14, R18, R21, R34",
+      "destination_entry": "ANCA-associated necrotizing glomerulonephritis",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Anti-GBM disease and Goodpasture syndrome",
+      "metadata": "Kind: antibody-mediated disease and pulmonary–renal syndrome · Role: Core · Lectures: R14, R15, R18, R34",
+      "destination_entry": "Anti-GBM disease and Goodpasture syndrome",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "C3 glomerulopathy, C3GN, and dense deposit disease",
+      "metadata": "Kind: complement-mediated glomerular disease family · Role: Core · Lectures: R18",
+      "destination_entry": "C3 glomerulopathy, C3GN, and dense deposit disease",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Collapsing glomerulopathy",
+      "metadata": "Kind: glomerular lesion pattern · Role: Core · Lectures: R19",
+      "destination_entry": "Collapsing glomerulopathy",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Diabetic nephropathy",
+      "metadata": "Kind: metabolic glomerular/vascular disease · Role: Core · Lectures: R4, R8, R13, R19, R34",
+      "destination_entry": "Diabetic nephropathy (diabetic kidney disease)",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Fibrillary glomerulonephritis",
+      "metadata": "Kind: organized-deposit glomerular disease · Role: Core · Lectures: R19",
+      "destination_entry": "Fibrillary glomerulonephritis",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Focal segmental glomerulosclerosis (FSGS)",
+      "metadata": "Kind: glomerular scarring pattern · Role: Core · Lectures: R19, R34",
+      "destination_entry": "Focal segmental glomerulosclerosis (FSGS)",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "IgA nephropathy (Berger disease)",
+      "metadata": "Kind: glomerular disease · Role: Core · Lectures: R14, R15, R18, R34",
+      "destination_entry": "IgA nephropathy (Berger disease)",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "IgA vasculitis (Henoch–Schönlein purpura)",
+      "metadata": "Kind: systemic vasculitis · Role: Core · Lectures: R15, R18, R21, R34",
+      "destination_entry": "IgA vasculitis (Henoch–Schönlein purpura)",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Lupus nephritis",
+      "metadata": "Kind: immune-complex glomerular disease · Role: Core · Lectures: R15, R18, R19, R34",
+      "destination_entry": "Lupus nephritis",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Membranoproliferative glomerulonephritis (MPGN) pattern",
+      "metadata": "Kind: morphologic pattern · Role: Core · Lectures: R15, R18, R21",
+      "destination_entry": "Membranoproliferative glomerulonephritis (MPGN) pattern",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Membranous nephropathy",
+      "metadata": "Kind: immune-deposit glomerular disease · Role: Core · Lectures: R10, R19, R20, R34",
+      "destination_entry": "Membranous nephropathy",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Minimal change disease (MCD)",
+      "metadata": "Kind: podocyte disease · Role: Core · Lectures: R10, R15, R19, R34",
+      "destination_entry": "Minimal change disease (MCD)",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Postinfectious glomerulonephritis (PIGN)",
+      "metadata": "Kind: glomerular disease family · Role: Core · Lectures: R10, R15, R18, R34",
+      "destination_entry": "Postinfectious glomerulonephritis (PIGN)",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal amyloidosis, AL, AA, and ATTR",
+      "metadata": "Kind: protein-deposition diseases · Role: Core · Lectures: R19, R34",
+      "destination_entry": "Renal amyloidosis (AL, AA, and ATTR)",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Fabry disease",
+      "metadata": "Kind: inherited systemic disease · Role: Comparator · Lectures: R19",
+      "destination_entry": "Fabry disease",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Focal segmental glomerulosclerosis",
+      "metadata": "Kind: glomerular lesion · Role: Comparator · Lectures: R31",
+      "destination_entry": "Focal segmental glomerulosclerosis (FSGS)",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "HIV-associated nephropathy and COVID-19-associated collapsing lesion",
+      "metadata": "Kind: named disease context and viral-associated lesion · Role: Comparator · Lectures: R19",
+      "destination_entry": "HIV-associated nephropathy and COVID-19-associated collapsing lesion",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "IgA nephropathy",
+      "metadata": "Kind: glomerular disease · Role: Comparator · Lectures: R31",
+      "destination_entry": "IgA nephropathy (Berger disease)",
+      "destination_heading": "8. Nephritic and immune glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Acute and chronic pyelonephritis",
+      "metadata": "Kind: kidney infections · Role: Core · Lectures: R15, R20",
+      "destination_entry": "Acute and chronic pyelonephritis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Acute interstitial nephritis and chronic tubulointerstitial nephritis (AIN/TIN)",
+      "metadata": "Kind: inflammatory renal diseases · Role: Core · Lectures: R14, R15, R17, R20, R34",
+      "destination_entry": "Acute and chronic interstitial nephritis (AIN/TIN)",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Acute tubular injury and acute tubular necrosis (ATI/ATN)",
+      "metadata": "Kind: tubular injury spectrum · Role: Core · Lectures: R15, R20, R34",
+      "destination_entry": "Acute tubular injury and acute tubular necrosis (ATI/ATN)",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "BK-virus nephropathy and renal tuberculosis",
+      "metadata": "Kind: infectious renal diseases · Role: Core · Lectures: R20",
+      "destination_entry": "BK-virus nephropathy and renal tuberculosis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Calcium oxalate stones",
+      "metadata": "Kind: condition · Role: Core · Lectures: R26, R33",
+      "destination_entry": "Calcium oxalate stones and calcium-stone risk states",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Calcium-stone risk states: hypercalciuria, hypocitraturia and hyperoxaluria",
+      "metadata": "Kind: metabolic conditions · Role: Core · Lectures: R33",
+      "destination_entry": "Calcium oxalate stones and calcium-stone risk states",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Crohn disease",
+      "metadata": "Kind: intestinal disease group · Role: Core · Lectures: R26",
+      "destination_entry": "Crohn disease, inflammatory bowel disease, and ulcerative colitis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cystinuria and cystine stones",
+      "metadata": "Kind: inherited transport disorder and stone disease · Role: Core · Lectures: R33",
+      "destination_entry": "Cystinuria and cystine stones",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Familial hypomagnesemia with hypercalciuria and nephrocalcinosis",
+      "metadata": "Kind: inherited tubulopathy · Role: Core · Lectures: R26",
+      "destination_entry": "Inherited hypomagnesemias",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Fanconi syndrome",
+      "metadata": "Kind: proximal-tubule syndrome · Role: Core · Lectures: R12, R15, R20",
+      "destination_entry": "Fanconi syndrome",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Infected obstructed collecting system; urosepsis and bacteremia",
+      "metadata": "Kind: infection presentations · Role: Core · Lectures: R33",
+      "destination_entry": "Infected obstructed collecting system, urosepsis, and bacteremia",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Inflammatory bowel disease",
+      "metadata": "Kind: intestinal disease group · Role: Core · Lectures: R26",
+      "destination_entry": "Crohn disease, inflammatory bowel disease, and ulcerative colitis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Light-chain proximal tubulopathy and light-chain cast nephropathy",
+      "metadata": "Kind: monoclonal-protein tubular lesions · Role: Core · Lectures: R20, R34",
+      "destination_entry": "Light-chain proximal tubulopathy and light-chain cast nephropathy",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Medullary and cortical nephrocalcinosis",
+      "metadata": "Kind: renal calcification patterns · Role: Core · Lectures: R29",
+      "destination_entry": "Medullary and cortical nephrocalcinosis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Nephrolithiasis and ureterolithiasis",
+      "metadata": "Kind: stone disease · Role: Core · Lectures: R29, R33",
+      "destination_entry": "Nephrolithiasis and ureterolithiasis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Nephrolithiasis, cystinuria, and Lesch–Nyhan syndrome",
+      "metadata": "Kind: stone disease and inherited metabolic disorders · Role: Core · Lectures: R14, R15, R17, R22, R33",
+      "destination_entry": "Nephrolithiasis and ureterolithiasis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "NSAID-associated kidney injury",
+      "metadata": "Kind: drug-associated renal disease group · Role: Core · Lectures: R5, R19, R20",
+      "destination_entry": "NSAID-associated kidney injury and analgesic nephropathy",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Papillary necrosis, pyonephrosis, and renal abscess",
+      "metadata": "Kind: infectious/ischemic complications · Role: Core · Lectures: R15, R20",
+      "destination_entry": "Papillary necrosis, pyonephrosis, and renal abscess",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Struvite or infection stones",
+      "metadata": "Kind: infection-associated stone disease · Role: Core · Lectures: R33",
+      "destination_entry": "Struvite or infection stones and staghorn calculus",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Ulcerative colitis",
+      "metadata": "Kind: intestinal disease group · Role: Core · Lectures: R26",
+      "destination_entry": "Crohn disease, inflammatory bowel disease, and ulcerative colitis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Uric acid stones and metabolic syndrome",
+      "metadata": "Kind: stone disease and metabolic condition · Role: Core · Lectures: R33",
+      "destination_entry": "Uric acid stones and metabolic syndrome",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Urinary tract infection",
+      "metadata": "Kind: infection/condition · Role: Core · Lectures: R25",
+      "destination_entry": "Urinary tract infection, urethritis, and cystitis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Urinary tract infection, urethritis, and cystitis",
+      "metadata": "Kind: urinary infections · Role: Core · Lectures: R11, R15, R20",
+      "destination_entry": "Urinary tract infection, urethritis, and cystitis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Xanthogranulomatous and emphysematous pyelonephritis",
+      "metadata": "Kind: pyelonephritis variants · Role: Core · Lectures: R20",
+      "destination_entry": "Xanthogranulomatous and emphysematous pyelonephritis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cystinosis and Lowe syndrome",
+      "metadata": "Kind: inherited systemic disorders · Role: Comparator · Lectures: R20",
+      "destination_entry": "Cystinosis and Lowe syndrome",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Dent disease and familial renal glycosuria",
+      "metadata": "Kind: inherited tubular disorders · Role: Comparator · Lectures: R15",
+      "destination_entry": "Dent disease and familial renal glycosuria",
+      "destination_heading": "7. Tubular transport disorders and renal tubular acidosis",
+      "status": "mapped"
+    },
+    {
+      "condition": "Granulomatous tubulointerstitial nephritis",
+      "metadata": "Kind: interstitial lesion pattern · Role: Comparator · Lectures: R20",
+      "destination_entry": "Granulomatous interstitial nephritis, sarcoidosis, and TINU syndrome",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Nephrolithiasis",
+      "metadata": "Kind: condition · Role: Comparator · Lectures: R26, R25",
+      "destination_entry": "Nephrolithiasis and ureterolithiasis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Oxalosis",
+      "metadata": "Kind: metabolic condition · Role: Comparator · Lectures: R29",
+      "destination_entry": "Primary hyperoxaluria and oxalosis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Primary hyperoxaluria type 1",
+      "metadata": "Kind: inherited metabolic condition · Role: Comparator · Lectures: R33",
+      "destination_entry": "Primary hyperoxaluria and oxalosis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Sarcoidosis",
+      "metadata": "Kind: systemic granulomatous disease · Role: Comparator · Lectures: R26, R20, R27",
+      "destination_entry": "Granulomatous interstitial nephritis, sarcoidosis, and TINU syndrome",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Tubulointerstitial nephritis and uveitis (TINU) syndrome",
+      "metadata": "Kind: inflammatory syndrome · Role: Comparator · Lectures: R20",
+      "destination_entry": "Granulomatous interstitial nephritis, sarcoidosis, and TINU syndrome",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Xanthogranulomatous pyelonephritis",
+      "metadata": "Kind: inflammatory renal condition · Role: Comparator · Lectures: R29, R33",
+      "destination_entry": "Xanthogranulomatous and emphysematous pyelonephritis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Crohn disease and primary hyperparathyroidism",
+      "metadata": "Kind: gastrointestinal and endocrine disorders · Role: Incidental · Lectures: R33",
+      "destination_entry": "Crohn disease, inflammatory bowel disease, and ulcerative colitis",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal tuberculosis",
+      "metadata": "Kind: infection · Role: Incidental · Lectures: R29",
+      "destination_entry": "BK-virus nephropathy and renal tuberculosis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Atheroembolic renal disease and renal infarction",
+      "metadata": "Kind: ischemic vascular lesions · Role: Core · Lectures: R21",
+      "destination_entry": "Atheroembolic renal disease and renal infarction",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Diffuse cortical necrosis and sickle renal injury",
+      "metadata": "Kind: ischemic/medullary lesions · Role: Core · Lectures: R15, R20, R21",
+      "destination_entry": "Diffuse cortical necrosis",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Granulomatosis with polyangiitis and eosinophilic granulomatosis with polyangiitis",
+      "metadata": "Kind: systemic vasculitides · Role: Core · Lectures: R18, R21",
+      "destination_entry": "Granulomatosis with polyangiitis and eosinophilic granulomatosis with polyangiitis",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypertensive nephrosclerosis and malignant hypertension",
+      "metadata": "Kind: renal vascular disease and pressure state · Role: Core · Lectures: R13, R14, R21",
+      "destination_entry": "Hypertensive nephrosclerosis and malignant hypertension",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Polyarteritis nodosa and microscopic polyangiitis",
+      "metadata": "Kind: necrotizing vasculitides · Role: Core · Lectures: R20, R21",
+      "destination_entry": "Polyarteritis nodosa and microscopic polyangiitis",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal artery stenosis, atherosclerosis, and fibromuscular dysplasia",
+      "metadata": "Kind: arterial diseases · Role: Core · Lectures: R13, R21, R39",
+      "destination_entry": "Renal artery stenosis, atherosclerosis, and fibromuscular dysplasia",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal vein thrombosis",
+      "metadata": "Kind: venous disease · Role: Core · Lectures: R19, R21",
+      "destination_entry": "Renal vein thrombosis",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Sickle cell nephropathy",
+      "metadata": "Kind: renal complication of hemoglobinopathy · Role: Core · Lectures: R21",
+      "destination_entry": "Sickle cell nephropathy and sickle-cell trait",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Thrombotic microangiopathy (TMA)",
+      "metadata": "Kind: vascular lesion syndrome · Role: Core · Lectures: R20, R21, R34",
+      "destination_entry": "Thrombotic microangiopathy (TMA), TTP, and hemolytic uremic syndrome (HUS)",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Acute myocardial infarction",
+      "metadata": "Kind: cardiovascular conditions · Role: Comparator · Lectures: R26",
+      "destination_entry": "Myocardial infarction",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Antiphospholipid disease and scleroderma",
+      "metadata": "Kind: systemic vascular/autoimmune conditions · Role: Comparator · Lectures: R21",
+      "destination_entry": "Antiphospholipid disease and scleroderma",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Eclampsia",
+      "metadata": "Kind: obstetric conditions · Role: Comparator · Lectures: R26",
+      "destination_entry": "Preeclampsia and eclampsia",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypertensive nephropathy",
+      "metadata": "Kind: renal vascular disease alias · Role: Comparator · Lectures: R21",
+      "destination_entry": "Hypertensive nephrosclerosis and malignant hypertension",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Kawasaki disease",
+      "metadata": "Kind: pediatric vasculitis · Role: Comparator · Lectures: R21",
+      "destination_entry": "Kawasaki disease",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Myocardial infarction",
+      "metadata": "Kind: cardiac disease · Role: Comparator · Lectures: R27",
+      "destination_entry": "Myocardial infarction",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Preeclampsia",
+      "metadata": "Kind: obstetric conditions · Role: Comparator · Lectures: R26",
+      "destination_entry": "Preeclampsia and eclampsia",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Sjögren syndrome",
+      "metadata": "Kind: systemic autoimmune disease · Role: Comparator · Lectures: R20",
+      "destination_entry": "Sjögren syndrome",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Thrombotic thrombocytopenic purpura (TTP)",
+      "metadata": "Kind: TMA syndrome · Role: Comparator · Lectures: R21",
+      "destination_entry": "Thrombotic microangiopathy (TMA), TTP, and hemolytic uremic syndrome (HUS)",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Typical and atypical hemolytic uremic syndrome (HUS)",
+      "metadata": "Kind: TMA syndromes · Role: Comparator · Lectures: R15, R21",
+      "destination_entry": "Thrombotic microangiopathy (TMA), TTP, and hemolytic uremic syndrome (HUS)",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Acquired cystic kidney disease",
+      "metadata": "Kind: acquired cystic condition · Role: Core · Lectures: R22",
+      "destination_entry": "Acquired cystic kidney disease",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Autosomal dominant polycystic kidney disease (ADPKD)",
+      "metadata": "Kind: inherited cystic disease · Role: Core · Lectures: R20, R22",
+      "destination_entry": "Autosomal dominant polycystic kidney disease (ADPKD)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Autosomal dominant tubulointerstitial kidney disease (ADTKD)",
+      "metadata": "Kind: inherited tubulointerstitial disease · Role: Core · Lectures: R22",
+      "destination_entry": "Autosomal dominant tubulointerstitial kidney disease (ADTKD)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Autosomal recessive polycystic kidney disease (ARPKD)",
+      "metadata": "Kind: inherited cystic disease · Role: Core · Lectures: R22",
+      "destination_entry": "Autosomal recessive polycystic kidney disease (ARPKD)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Complex renal cyst",
+      "metadata": "Kind: cystic lesion · Role: Core · Lectures: R29",
+      "destination_entry": "Simple and complex renal cysts",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Congenital anomalies of the kidney and urinary tract (CAKUT)",
+      "metadata": "Kind: developmental disease group · Role: Core · Lectures: R22",
+      "destination_entry": "Congenital anomalies of the kidney and urinary tract (CAKUT)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Crossed-fused renal ectopia",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Horseshoe kidney, crossed-fused ectopia, and pelvic kidney",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Duplicated collecting system",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Duplicated collecting system, ectopic ureter, and ureterocele",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Ectopic ureter",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Duplicated collecting system, ectopic ureter, and ureterocele",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Horseshoe kidney",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Horseshoe kidney, crossed-fused ectopia, and pelvic kidney",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Horseshoe kidney and duplicated collecting system",
+      "metadata": "Kind: developmental urinary malformations · Role: Core · Lectures: R22",
+      "destination_entry": "Horseshoe kidney, crossed-fused ectopia, and pelvic kidney",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hydronephrosis",
+      "metadata": "Kind: clinical/imaging condition · Role: Core · Lectures: R25, R33",
+      "destination_entry": "Urinary tract obstruction and hydronephrosis",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Medullary sponge kidney",
+      "metadata": "Kind: collecting-duct malformation · Role: Core · Lectures: R22",
+      "destination_entry": "Medullary sponge kidney",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Multicystic dysplastic kidney",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Multicystic dysplastic kidney (MCDK)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Oligohydramnios",
+      "metadata": "Kind: fetal syndrome/conditions · Role: Core · Lectures: R25",
+      "destination_entry": "Potter sequence, oligohydramnios, and pulmonary hypoplasia",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Oligohydramnios and pulmonary hypoplasia",
+      "metadata": "Kind: fetal clinical conditions · Role: Core · Lectures: R22",
+      "destination_entry": "Potter sequence, oligohydramnios, and pulmonary hypoplasia",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pelvic kidney",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Horseshoe kidney, crossed-fused ectopia, and pelvic kidney",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Perinephric hematoma",
+      "metadata": "Kind: injury/lesion · Role: Core · Lectures: R25",
+      "destination_entry": "Renal trauma, laceration, avulsion, and perinephric hematoma",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Posterior urethral valves",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Posterior urethral valves (PUV)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Posterior urethral valves (PUV)",
+      "metadata": "Kind: congenital outlet obstruction · Role: Core · Lectures: R22",
+      "destination_entry": "Posterior urethral valves (PUV)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Potter sequence",
+      "metadata": "Kind: fetal syndrome/conditions · Role: Core · Lectures: R25",
+      "destination_entry": "Potter sequence, oligohydramnios, and pulmonary hypoplasia",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pulmonary hypoplasia",
+      "metadata": "Kind: fetal syndrome/conditions · Role: Core · Lectures: R25",
+      "destination_entry": "Potter sequence, oligohydramnios, and pulmonary hypoplasia",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal agenesis and ectopic kidney",
+      "metadata": "Kind: developmental renal malformations · Role: Core · Lectures: R19, R22",
+      "destination_entry": "Renal agenesis, hypoplasia, and dysplasia",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal artery avulsion",
+      "metadata": "Kind: injury · Role: Core · Lectures: R25",
+      "destination_entry": "Renal trauma, laceration, avulsion, and perinephric hematoma",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal hypoplasia and renal dysplasia",
+      "metadata": "Kind: developmental renal malformations · Role: Core · Lectures: R22",
+      "destination_entry": "Renal agenesis, hypoplasia, and dysplasia",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal laceration",
+      "metadata": "Kind: injury/lesion · Role: Core · Lectures: R25",
+      "destination_entry": "Renal trauma, laceration, avulsion, and perinephric hematoma",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal trauma",
+      "metadata": "Kind: injury · Role: Core · Lectures: R25",
+      "destination_entry": "Renal trauma, laceration, avulsion, and perinephric hematoma",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Tuberous sclerosis complex",
+      "metadata": "Kind: hereditary multisystem syndrome · Role: Core · Lectures: R22",
+      "destination_entry": "Tuberous sclerosis complex",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Unilateral renal agenesis",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Renal agenesis, hypoplasia, and dysplasia",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Ureterocele",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25",
+      "destination_entry": "Duplicated collecting system, ectopic ureter, and ureterocele",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Ureteropelvic junction obstruction",
+      "metadata": "Kind: congenital anomaly · Role: Core · Lectures: R25, R33",
+      "destination_entry": "Ureteropelvic junction (UPJ) obstruction",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Ureteropelvic-junction (UPJ) obstruction",
+      "metadata": "Kind: congenital or anatomic obstruction · Role: Core · Lectures: R22, R33",
+      "destination_entry": "Ureteropelvic junction (UPJ) obstruction",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Vesicoureteral reflux",
+      "metadata": "Kind: condition · Role: Core · Lectures: R25",
+      "destination_entry": "Vesicoureteral reflux (VUR)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Vesicoureteral reflux (VUR)",
+      "metadata": "Kind: urinary-flow malformation · Role: Core · Lectures: R20, R22",
+      "destination_entry": "Vesicoureteral reflux (VUR)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Von Hippel–Lindau disease (VHL)",
+      "metadata": "Kind: hereditary tumor syndrome · Role: Core · Lectures: R22",
+      "destination_entry": "Von Hippel–Lindau disease (VHL)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Autosomal dominant polycystic kidney disease",
+      "metadata": "Kind: disease · Role: Comparator · Lectures: R25",
+      "destination_entry": "Autosomal dominant polycystic kidney disease (ADPKD)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Autosomal recessive polycystic kidney disease",
+      "metadata": "Kind: disease · Role: Comparator · Lectures: R25",
+      "destination_entry": "Autosomal recessive polycystic kidney disease (ARPKD)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal lymphangiectasia",
+      "metadata": "Kind: named lesion · Role: Comparator · Lectures: R25",
+      "destination_entry": "Renal lymphangiectasia",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Ureteropelvic-junction obstruction",
+      "metadata": "Kind: congenital obstruction · Role: Comparator · Lectures: R29, R33",
+      "destination_entry": "Ureteropelvic junction (UPJ) obstruction",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Benign prostatic hyperplasia",
+      "metadata": "Kind: condition/lesion · Role: Incidental · Lectures: R25, R33",
+      "destination_entry": "Benign prostatic hyperplasia, prostate carcinoma, and cervical carcinoma",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cervical carcinoma",
+      "metadata": "Kind: condition/lesion · Role: Incidental · Lectures: R25",
+      "destination_entry": "Benign prostatic hyperplasia, prostate carcinoma, and cervical carcinoma",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Polycystic kidney disease",
+      "metadata": "Kind: renal disease · Role: Incidental · Lectures: R27",
+      "destination_entry": "Autosomal dominant polycystic kidney disease (ADPKD)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Prostate carcinoma",
+      "metadata": "Kind: condition/lesion · Role: Incidental · Lectures: R25",
+      "destination_entry": "Benign prostatic hyperplasia, prostate carcinoma, and cervical carcinoma",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Simple renal cyst",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Simple and complex renal cysts",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Angiomyolipoma",
+      "metadata": "Kind: benign renal tumor · Role: Core · Lectures: R29",
+      "destination_entry": "Angiomyolipoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Birt–Hogg–Dubé syndrome",
+      "metadata": "Kind: inherited tumor syndrome · Role: Core · Lectures: R28",
+      "destination_entry": "Chromophobe RCC and Birt–Hogg–Dubé syndrome",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Bladder urothelial carcinoma",
+      "metadata": "Kind: malignancy · Role: Core · Lectures: R29",
+      "destination_entry": "Urothelial carcinoma of the bladder and upper tract",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Chromophobe RCC",
+      "metadata": "Kind: malignant renal neoplasm · Role: Core · Lectures: R28",
+      "destination_entry": "Chromophobe RCC and Birt–Hogg–Dubé syndrome",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Clear cell (conventional) RCC",
+      "metadata": "Kind: malignant renal neoplasm · Role: Core · Lectures: R28",
+      "destination_entry": "Clear cell renal cell carcinoma (RCC)",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Clear cell renal cell carcinoma",
+      "metadata": "Kind: malignant tumor · Role: Core · Lectures: R29",
+      "destination_entry": "Clear cell renal cell carcinoma (RCC)",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Multiple myeloma",
+      "metadata": "Kind: cancers/condition · Role: Core · Lectures: R26, R35, R34",
+      "destination_entry": "Multiple myeloma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Papillary RCC type 1",
+      "metadata": "Kind: malignant renal neoplasm · Role: Core · Lectures: R28",
+      "destination_entry": "Papillary RCC type 1",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Papillary RCC type 2 and HLRCC",
+      "metadata": "Kind: malignant renal neoplasm and inherited syndrome · Role: Core · Lectures: R28",
+      "destination_entry": "Papillary RCC type 2 and hereditary leiomyomatosis and RCC (HLRCC)",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal oncocytoma",
+      "metadata": "Kind: benign renal tumor · Role: Core · Lectures: R29",
+      "destination_entry": "Renal oncocytoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Reninoma (juxtaglomerular-cell tumor)",
+      "metadata": "Kind: benign renal neoplasm · Role: Core · Lectures: R28",
+      "destination_entry": "Reninoma (juxtaglomerular-cell tumor)",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Staghorn calculus",
+      "metadata": "Kind: infected stone pattern · Role: Core · Lectures: R29, R33",
+      "destination_entry": "Struvite or infection stones and staghorn calculus",
+      "destination_heading": "12. Stones, crystals, and calcification",
+      "status": "mapped"
+    },
+    {
+      "condition": "Stauffer syndrome",
+      "metadata": "Kind: paraneoplastic syndrome · Role: Core · Lectures: R28",
+      "destination_entry": "Stauffer syndrome",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Upper-tract urothelial carcinoma",
+      "metadata": "Kind: malignancy · Role: Core · Lectures: R29",
+      "destination_entry": "Urothelial carcinoma of the bladder and upper tract",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Beckwith–Wiedemann syndrome",
+      "metadata": "Kind: inherited syndrome · Role: Comparator · Lectures: R29",
+      "destination_entry": "Beckwith–Wiedemann syndrome, WAGR syndrome, and trisomies",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Bladder squamous cell carcinoma",
+      "metadata": "Kind: malignancy · Role: Comparator · Lectures: R29",
+      "destination_entry": "Urothelial carcinoma of the bladder and upper tract",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Opsoclonus–myoclonus syndrome",
+      "metadata": "Kind: neurologic syndrome · Role: Comparator · Lectures: R29",
+      "destination_entry": "Wilms tumor and neuroblastoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Patent urachus",
+      "metadata": "Kind: congenital anomaly · Role: Comparator · Lectures: R29",
+      "destination_entry": "Patent urachus, urachal cyst, and vesicourachal diverticulum",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal angiomyolipoma",
+      "metadata": "Kind: tumor/lesion · Role: Comparator · Lectures: R25",
+      "destination_entry": "Angiomyolipoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal cell carcinoma, angiomyolipoma, lymphoma, and plasma-cell neoplasm",
+      "metadata": "Kind: neoplasms · Role: Comparator · Lectures: R19, R20, R22",
+      "destination_entry": "Renal lymphoma, metastases, and sarcoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal lymphoma",
+      "metadata": "Kind: malignancy · Role: Comparator · Lectures: R29",
+      "destination_entry": "Renal lymphoma, metastases, and sarcoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal metastases",
+      "metadata": "Kind: metastatic lesions · Role: Comparator · Lectures: R29",
+      "destination_entry": "Renal lymphoma, metastases, and sarcoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal sarcoma",
+      "metadata": "Kind: malignancy · Role: Comparator · Lectures: R29",
+      "destination_entry": "Renal lymphoma, metastases, and sarcoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Reninoma and renovascular hypertension / renal artery stenosis",
+      "metadata": "Kind: hormonal and vascular conditions · Role: Comparator · Lectures: R32",
+      "destination_entry": "Reninoma (juxtaglomerular-cell tumor)",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Urachal adenocarcinoma",
+      "metadata": "Kind: malignancy · Role: Comparator · Lectures: R29",
+      "destination_entry": "Urachal adenocarcinoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Urachal cyst and sinus",
+      "metadata": "Kind: congenital anomalies · Role: Comparator · Lectures: R29",
+      "destination_entry": "Patent urachus, urachal cyst, and vesicourachal diverticulum",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Vesicourachal diverticulum",
+      "metadata": "Kind: congenital anomaly · Role: Comparator · Lectures: R29",
+      "destination_entry": "Patent urachus, urachal cyst, and vesicourachal diverticulum",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "WAGR syndrome",
+      "metadata": "Kind: inherited syndrome · Role: Comparator · Lectures: R29",
+      "destination_entry": "Beckwith–Wiedemann syndrome, WAGR syndrome, and trisomies",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Wunderlich syndrome",
+      "metadata": "Kind: hemorrhagic renal presentation · Role: Comparator · Lectures: R28",
+      "destination_entry": "Wunderlich syndrome",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Beckwith–Wiedemann syndrome, Turner syndrome, and trisomies 13, 18, and 21",
+      "metadata": "Kind: congenital/genetic syndromes · Role: Incidental · Lectures: R22",
+      "destination_entry": "Beckwith–Wiedemann syndrome, WAGR syndrome, and trisomies",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Neuroblastoma",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Wilms tumor and neuroblastoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Obstructing pelvic or urinary tumors: bladder, upper-tract urothelial, urethral, cervical and uterine cancers; lymphoma, sarcoma and leiomyoma",
+      "metadata": "Kind: neoplasms and mass lesions · Role: Incidental · Lectures: R33",
+      "destination_entry": "Urothelial carcinoma of the bladder and upper tract",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Oncocytoma",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Renal oncocytoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal cell carcinoma",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Clear cell renal cell carcinoma (RCC)",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Squamous-cell carcinoma, multiple myeloma, prostate cancer, and lymphoma",
+      "metadata": "Kind: neoplasms · Role: Incidental · Lectures: R27",
+      "destination_entry": "Multiple myeloma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Urothelial carcinoma",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Urothelial carcinoma of the bladder and upper tract",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Wilms tumor",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Wilms tumor and neuroblastoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Neurogenic bladder and detrusor–sphincter dyssynergia",
+      "metadata": "Kind: neurologic urinary conditions · Role: Core · Lectures: R10, R11",
+      "destination_entry": "Neurogenic bladder and detrusor–sphincter dyssynergia",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Primary and secondary enuresis",
+      "metadata": "Kind: pediatric urinary presentations · Role: Core · Lectures: R11",
+      "destination_entry": "Primary and secondary enuresis",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Stress, urge, overflow, and mixed urinary incontinence",
+      "metadata": "Kind: urinary syndromes · Role: Core · Lectures: R10, R11, R13",
+      "destination_entry": "Stress, urge, overflow, and mixed urinary incontinence",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Neurogenic bladder",
+      "metadata": "Kind: clinical condition · Role: Comparator · Lectures: R25",
+      "destination_entry": "Neurogenic bladder and detrusor–sphincter dyssynergia",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Urethral or ureteral stricture, urinary retention and blood-clot obstruction",
+      "metadata": "Kind: obstructive conditions · Role: Comparator · Lectures: R33",
+      "destination_entry": "Urethral or ureteral stricture, urinary retention, and blood-clot obstruction",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Spinal shock and autonomic dysreflexia",
+      "metadata": "Kind: neurologic syndromes · Role: Incidental · Lectures: R11",
+      "destination_entry": "Spinal shock and autonomic dysreflexia",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "CKD anemia",
+      "metadata": "Kind: hematologic complication · Role: Core · Lectures: R31",
+      "destination_entry": "CKD anemia",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "CKD metabolic acidosis",
+      "metadata": "Kind: CKD complication · Role: Core · Lectures: R31",
+      "destination_entry": "CKD metabolic acidosis",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "CKD mineral-bone disorder",
+      "metadata": "Kind: CKD complication · Role: Core · Lectures: R31",
+      "destination_entry": "CKD mineral-bone disorder, secondary hyperparathyroidism, and renal osteodystrophy",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Diabetic kidney disease",
+      "metadata": "Kind: glomerular/metabolic disorder · Role: Core · Lectures: R31",
+      "destination_entry": "Diabetic nephropathy (diabetic kidney disease)",
+      "destination_heading": "9. Nephrotic and proteinuric glomerular disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "End-stage kidney disease",
+      "metadata": "Kind: kidney failure · Role: Core · Lectures: R31",
+      "destination_entry": "End-stage kidney disease (ESKD/ESRD)",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal osteodystrophy",
+      "metadata": "Kind: bone condition · Role: Core · Lectures: R31",
+      "destination_entry": "CKD mineral-bone disorder, secondary hyperparathyroidism, and renal osteodystrophy",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Renal transplant rejection",
+      "metadata": "Kind: graft condition · Role: Core · Lectures: R25",
+      "destination_entry": "Renal transplant rejection",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Secondary hyperparathyroidism",
+      "metadata": "Kind: endocrine/CKD complication · Role: Core · Lectures: R31",
+      "destination_entry": "CKD mineral-bone disorder, secondary hyperparathyroidism, and renal osteodystrophy",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Uremic pericarditis and pleuritis",
+      "metadata": "Kind: uremic complications · Role: Core · Lectures: R31",
+      "destination_entry": "Uremic syndrome and uremic complications",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Uremic syndrome",
+      "metadata": "Kind: kidney-failure syndrome · Role: Core · Lectures: R31",
+      "destination_entry": "Uremic syndrome and uremic complications",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Chronic kidney disease",
+      "metadata": "Kind: kidney disease · Role: Comparator · Lectures: R26",
+      "destination_entry": "Chronic kidney disease (CKD)",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Dialysis-associated hypotension",
+      "metadata": "Kind: treatment complication · Role: Comparator · Lectures: R31",
+      "destination_entry": "Dialysis-associated hypotension and peritonitis",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hemolytic uremic syndrome",
+      "metadata": "Kind: microangiopathic syndrome · Role: Comparator · Lectures: R29",
+      "destination_entry": "Thrombotic microangiopathy (TMA), TTP, and hemolytic uremic syndrome (HUS)",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Peritonitis",
+      "metadata": "Kind: infection · Role: Comparator · Lectures: R31",
+      "destination_entry": "Dialysis-associated hypotension and peritonitis",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Protein–energy wasting",
+      "metadata": "Kind: nutritional condition · Role: Comparator · Lectures: R31",
+      "destination_entry": "Protein–energy wasting",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Transplant rejection",
+      "metadata": "Kind: treatment complication · Role: Comparator · Lectures: R31",
+      "destination_entry": "Renal transplant rejection",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hepatitis C",
+      "metadata": "Kind: viral infection · Role: Incidental · Lectures: R31",
+      "destination_entry": "Hepatitis C and HIV infection in dialysis and transplant",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "HIV infection",
+      "metadata": "Kind: viral infection · Role: Incidental · Lectures: R31",
+      "destination_entry": "Hepatitis C and HIV infection in dialysis and transplant",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Uterine fibroids",
+      "metadata": "Kind: benign uterine tumors · Role: Incidental · Lectures: R29",
+      "destination_entry": "Uterine fibroids and preterm labor",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypercalcemia",
+      "metadata": "Kind: electrolyte disorder · Role: Core · Lectures: R26",
+      "destination_entry": "Hypercalcemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypocalcemia",
+      "metadata": "Kind: electrolyte disorder · Role: Core · Lectures: R26",
+      "destination_entry": "Hypocalcemia, hypochloremia, and hyperphosphatemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pseudohypercalcemia",
+      "metadata": "Kind: laboratory interpretation · Role: Core · Lectures: R26",
+      "destination_entry": "Pseudohypercalcemia and pseudohypocalcemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pseudohypocalcemia",
+      "metadata": "Kind: laboratory interpretation · Role: Core · Lectures: R26",
+      "destination_entry": "Pseudohypercalcemia and pseudohypocalcemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Addison disease and Wilson disease",
+      "metadata": "Kind: systemic diseases · Role: Comparator · Lectures: R8, R20, R32",
+      "destination_entry": "Glucocorticoid deficiency, adrenal insufficiency, and Addison disease",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Autosomal dominant hypocalcemia",
+      "metadata": "Kind: inherited condition · Role: Comparator · Lectures: R26",
+      "destination_entry": "Autosomal dominant hypocalcemia and familial hypercalciuric hypocalcemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Bicornuate uterus",
+      "metadata": "Kind: congenital anomaly · Role: Comparator · Lectures: R25",
+      "destination_entry": "Müllerian-duct anomalies and bicornuate uterus",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Breast cancer",
+      "metadata": "Kind: cancers/condition · Role: Comparator · Lectures: R26",
+      "destination_entry": "Breast, lung, colon, and other cancers cited in cases",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cushing syndrome and congenital adrenal hyperplasia",
+      "metadata": "Kind: endocrine disorders · Role: Comparator · Lectures: R32",
+      "destination_entry": "Cushing syndrome and congenital adrenal hyperplasia",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Erdheim–Chester disease",
+      "metadata": "Kind: disease · Role: Comparator · Lectures: R25",
+      "destination_entry": "Erdheim–Chester disease",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "G6PD deficiency and ABO-incompatible transfusion reaction",
+      "metadata": "Kind: hemolytic conditions · Role: Comparator · Lectures: R15",
+      "destination_entry": "Purpura, blood dyscrasias, and hemolytic conditions",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Glaucoma, altitude sickness, epilepsy, and rhabdomyolysis",
+      "metadata": "Kind: nonrenal diseases/conditions · Role: Comparator · Lectures: R15, R16",
+      "destination_entry": "Glaucoma, altitude sickness, and epilepsy",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypergammaglobulinemia / hyperproteinemia",
+      "metadata": "Kind: protein disorder · Role: Comparator · Lectures: R24, R27",
+      "destination_entry": "Pseudohyponatremia",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hyperlipidemia",
+      "metadata": "Kind: lipid disorder · Role: Comparator · Lectures: R24, R27",
+      "destination_entry": "Pseudohyponatremia",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypertension",
+      "metadata": "Kind: cardiovascular conditions · Role: Comparator · Lectures: R26",
+      "destination_entry": "Diabetes mellitus, obesity, hypertension, and metabolic syndrome",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hyperthyroidism",
+      "metadata": "Kind: endocrine disorder · Role: Comparator · Lectures: R39",
+      "destination_entry": "Hyperthyroidism and hypothyroidism",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hyposmotic volume contraction",
+      "metadata": "Kind: clinical state · Role: Comparator · Lectures: R23",
+      "destination_entry": "Isosmotic volume depletion and hyperosmotic dehydration",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypothyroidism",
+      "metadata": "Kind: endocrine condition · Role: Comparator · Lectures: R26, R24, R27",
+      "destination_entry": "Hyperthyroidism and hypothyroidism",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Inflammatory myopathy / polymyositis and myasthenia gravis",
+      "metadata": "Kind: neuromuscular conditions · Role: Comparator · Lectures: R39",
+      "destination_entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Lung cancer",
+      "metadata": "Kind: cancers/condition · Role: Comparator · Lectures: R26",
+      "destination_entry": "Breast, lung, colon, and other cancers cited in cases",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Malignancy-associated hypercalcemia",
+      "metadata": "Kind: cancers/condition · Role: Comparator · Lectures: R26",
+      "destination_entry": "Hypercalcemia",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Metastatic breast cancer",
+      "metadata": "Kind: neoplasm · Role: Comparator · Lectures: R27",
+      "destination_entry": "Breast, lung, colon, and other cancers cited in cases",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Milk-alkali syndrome",
+      "metadata": "Kind: syndrome · Role: Comparator · Lectures: R26",
+      "destination_entry": "Milk-alkali syndrome",
+      "destination_heading": "5. Calcium, magnesium, phosphate, and bone-mineral disorders",
+      "status": "mapped"
+    },
+    {
+      "condition": "Müllerian-duct anomaly",
+      "metadata": "Kind: congenital anomaly · Role: Comparator · Lectures: R25",
+      "destination_entry": "Müllerian-duct anomalies and bicornuate uterus",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Parkinson disease, Alzheimer disease, multiple sclerosis, and stroke",
+      "metadata": "Kind: neurologic conditions · Role: Comparator · Lectures: R10, R11",
+      "destination_entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pheochromocytoma",
+      "metadata": "Kind: catecholamine-producing tumor · Role: Comparator · Lectures: R39",
+      "destination_entry": "Pheochromocytoma",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Preterm labor",
+      "metadata": "Kind: obstetric conditions · Role: Comparator · Lectures: R26",
+      "destination_entry": "Uterine fibroids and preterm labor",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Small-cell lung cancer",
+      "metadata": "Kind: neoplasm · Role: Comparator · Lectures: R24, R27",
+      "destination_entry": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Subarachnoid hemorrhage",
+      "metadata": "Kind: neurologic condition · Role: Comparator · Lectures: R27",
+      "destination_entry": "Stroke, subdural hemorrhage, subarachnoid hemorrhage, and traumatic brain injury",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Tuberculosis",
+      "metadata": "Kind: granulomatous diseases · Role: Comparator · Lectures: R26",
+      "destination_entry": "BK-virus nephropathy and renal tuberculosis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Tuberous sclerosis",
+      "metadata": "Kind: syndrome · Role: Comparator · Lectures: R25",
+      "destination_entry": "Tuberous sclerosis complex",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Turner syndrome",
+      "metadata": "Kind: syndrome · Role: Comparator · Lectures: R25",
+      "destination_entry": "Turner syndrome",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Varicocele",
+      "metadata": "Kind: venous condition · Role: Comparator · Lectures: R29",
+      "destination_entry": "Cryptorchidism, hypospadias, and varicocele",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Von Hippel–Lindau disease",
+      "metadata": "Kind: syndrome · Role: Comparator · Lectures: R25",
+      "destination_entry": "Von Hippel–Lindau disease (VHL)",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "“SAME” (unexpanded source label)",
+      "metadata": "Kind: unresolved differential label · Role: Comparator · Lectures: R39",
+      "destination_entry": "“SAME” answer-option label",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "removed after rebuild",
+      "note": "entry no longer present in the review (unexpanded source label, not a condition)"
+    },
+    {
+      "condition": "Acute pancreatitis",
+      "metadata": "Kind: acute conditions · Role: Incidental · Lectures: R26",
+      "destination_entry": "Asthma and acute pancreatitis",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Addison disease",
+      "metadata": "Kind: conditions · Role: Incidental · Lectures: R26, R32",
+      "destination_entry": "Glucocorticoid deficiency, adrenal insufficiency, and Addison disease",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "AIDS",
+      "metadata": "Kind: infectious disease syndrome · Role: Incidental · Lectures: R27",
+      "destination_entry": "AIDS",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Asthma",
+      "metadata": "Kind: disease · Role: Incidental · Lectures: R26",
+      "destination_entry": "Asthma and acute pancreatitis",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Bipolar disorder",
+      "metadata": "Kind: psychiatric condition · Role: Incidental · Lectures: R27",
+      "destination_entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Blue-diaper syndrome, Hartnup disease, alkaptonuria, and porphyria",
+      "metadata": "Kind: inherited/metabolic diseases · Role: Incidental · Lectures: R15",
+      "destination_entry": "Blue-diaper syndrome, Hartnup disease, alkaptonuria, and porphyria",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Brain tumor",
+      "metadata": "Kind: neoplasm · Role: Incidental · Lectures: R24",
+      "destination_entry": "Brain and pituitary tumors",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Brain tumor / pituitary tumor",
+      "metadata": "Kind: neoplasm · Role: Incidental · Lectures: R27",
+      "destination_entry": "Brain and pituitary tumors",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Burns",
+      "metadata": "Kind: tissue-injury condition · Role: Incidental · Lectures: R24",
+      "destination_entry": "Burns",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cervical or uterine cancer in the Lucy case",
+      "metadata": "Kind: malignancy context · Role: Incidental · Lectures: R3",
+      "destination_entry": "Benign prostatic hyperplasia, prostate carcinoma, and cervical carcinoma",
+      "destination_heading": "15. Lower urinary tract, bladder, and trauma",
+      "status": "mapped"
+    },
+    {
+      "condition": "Chronic hepatitis C infection",
+      "metadata": "Kind: infectious disease · Role: Incidental · Lectures: R27",
+      "destination_entry": "Hepatitis C and HIV infection in dialysis and transplant",
+      "destination_heading": "17. CKD complications, dialysis, and transplant",
+      "status": "mapped"
+    },
+    {
+      "condition": "Colon cancer",
+      "metadata": "Kind: conditions · Role: Incidental · Lectures: R26",
+      "destination_entry": "Breast, lung, colon, and other cancers cited in cases",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Critical illness",
+      "metadata": "Kind: acute conditions · Role: Incidental · Lectures: R26",
+      "destination_entry": "Sepsis and critical illness",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cryptorchidism",
+      "metadata": "Kind: congenital condition · Role: Incidental · Lectures: R29",
+      "destination_entry": "Cryptorchidism, hypospadias, and varicocele",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Cushing syndrome",
+      "metadata": "Kind: endocrine syndrome · Role: Incidental · Lectures: R27",
+      "destination_entry": "Cushing syndrome and congenital adrenal hyperplasia",
+      "destination_heading": "3. Adrenal and hormonal states",
+      "status": "mapped"
+    },
+    {
+      "condition": "Encephalitis",
+      "metadata": "Kind: infectious/inflammatory condition · Role: Incidental · Lectures: R27",
+      "destination_entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Guillain–Barré syndrome",
+      "metadata": "Kind: neurologic syndrome · Role: Incidental · Lectures: R27",
+      "destination_entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hepatocellular carcinoma in the VEGF-inhibitor renal case",
+      "metadata": "Kind: neoplasm · Role: Incidental · Lectures: R34",
+      "destination_entry": "Breast, lung, colon, and other cancers cited in cases",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Hypospadias",
+      "metadata": "Kind: congenital condition · Role: Incidental · Lectures: R29",
+      "destination_entry": "Cryptorchidism, hypospadias, and varicocele",
+      "destination_heading": "14. Cystic, congenital, and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Lymphoma",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Renal lymphoma, metastases, and sarcoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Melanoma",
+      "metadata": "Kind: malignancy · Role: Incidental · Lectures: R15",
+      "destination_entry": "Breast, lung, colon, and other cancers cited in cases",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Meningitis",
+      "metadata": "Kind: infectious/inflammatory condition · Role: Incidental · Lectures: R27",
+      "destination_entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Metabolic syndrome",
+      "metadata": "Kind: conditions · Role: Incidental · Lectures: R26",
+      "destination_entry": "Diabetes mellitus, obesity, hypertension, and metabolic syndrome",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Metastatic disease",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Renal lymphoma, metastases, and sarcoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Migraine",
+      "metadata": "Kind: conditions · Role: Incidental · Lectures: R26",
+      "destination_entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Other lung tumors, mediastinal tumors, pancreatic cancer, prostate cancer, uterine cancer, and leukemia",
+      "metadata": "Kind: neoplasms · Role: Incidental · Lectures: R27",
+      "destination_entry": "Breast, lung, colon, and other cancers cited in cases",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pleural effusion as a heart-failure finding",
+      "metadata": "Kind: thoracic fluid condition · Role: Incidental · Lectures: R24, R27",
+      "destination_entry": "Heart failure, cirrhosis, and cardiorenal syndrome",
+      "destination_heading": "2. Volume, edema, and water balance",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pneumococcal pneumonia",
+      "metadata": "Kind: infectious disease · Role: Incidental · Lectures: R27",
+      "destination_entry": "Pneumonia, empyema, and pneumococcal pneumonia",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Pneumonia and empyema",
+      "metadata": "Kind: pulmonary infections · Role: Incidental · Lectures: R27",
+      "destination_entry": "Pneumonia, empyema, and pneumococcal pneumonia",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Postural orthostatic tachycardia syndrome and long COVID",
+      "metadata": "Kind: autonomic/postinfectious syndromes · Role: Incidental · Lectures: R27",
+      "destination_entry": "Meningitis, encephalitis, Guillain–Barré syndrome, and other neurologic conditions",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Purpura and blood dyscrasias",
+      "metadata": "Kind: hematologic conditions · Role: Incidental · Lectures: R29",
+      "destination_entry": "Purpura, blood dyscrasias, and hemolytic conditions",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Rhabdomyolysis",
+      "metadata": "Kind: conditions · Role: Incidental · Lectures: R26",
+      "destination_entry": "Rhabdomyolysis",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    },
+    {
+      "condition": "Sarcoma",
+      "metadata": "Kind: lesions and malignancies · Role: Incidental · Lectures: R25",
+      "destination_entry": "Renal lymphoma, metastases, and sarcoma",
+      "destination_heading": "16. Renal and urinary tumors",
+      "status": "mapped"
+    },
+    {
+      "condition": "Schistosomiasis",
+      "metadata": "Kind: parasitic disease · Role: Incidental · Lectures: R29",
+      "destination_entry": "Schistosomiasis",
+      "destination_heading": "11. Kidney and urinary tract infection",
+      "status": "mapped"
+    },
+    {
+      "condition": "Shellfish anaphylaxis",
+      "metadata": "Kind: allergic clinical condition · Role: Incidental · Lectures: R39",
+      "destination_entry": "Shellfish anaphylaxis",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Sickle-cell trait",
+      "metadata": "Kind: inherited blood condition · Role: Incidental · Lectures: R29",
+      "destination_entry": "Sickle cell nephropathy and sickle-cell trait",
+      "destination_heading": "13. Vascular, thrombotic, and vasculitic disease",
+      "status": "mapped"
+    },
+    {
+      "condition": "Stevens–Johnson syndrome and epidermal necrolysis",
+      "metadata": "Kind: severe cutaneous drug reactions · Role: Incidental · Lectures: R16",
+      "destination_entry": "Stevens–Johnson syndrome and epidermal necrolysis",
+      "destination_heading": "10. Tubulointerstitial and drug-related injury",
+      "status": "mapped"
+    },
+    {
+      "condition": "Stroke",
+      "metadata": "Kind: neurologic condition · Role: Incidental · Lectures: R27",
+      "destination_entry": "Stroke, subdural hemorrhage, subarachnoid hemorrhage, and traumatic brain injury",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Subdural hemorrhage",
+      "metadata": "Kind: neurologic condition · Role: Incidental · Lectures: R27",
+      "destination_entry": "Stroke, subdural hemorrhage, subarachnoid hemorrhage, and traumatic brain injury",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Traumatic brain injury",
+      "metadata": "Kind: neurologic condition · Role: Incidental · Lectures: R27",
+      "destination_entry": "Stroke, subdural hemorrhage, subarachnoid hemorrhage, and traumatic brain injury",
+      "destination_heading": "18. Systemic and nonrenal conditions in the course",
+      "status": "mapped"
+    },
+    {
+      "condition": "Type 2 diabetes",
+      "metadata": "Kind: conditions · Role: Incidental · Lectures: R26",
+      "destination_entry": "Diabetes mellitus, obesity, hypertension, and metabolic syndrome",
+      "destination_heading": "1. Kidney function and clinical syndromes",
+      "status": "mapped"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E3",
+  "title": "Hormones, Receptors and Cell Signaling",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E3 Hormones, Receptors and Cell Signalling RLS.pdf",
+      "size": 3617889,
+      "mtime_ns": 1795317068125780660,
+      "sha256": "37550b3a22d142e8458b84651153bce6b5ed577c39c22f71ba99ee68854648f7",
+      "page_count": 20
+    },
+    {
+      "kind": "learning_objectives",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E3 Hormones, Receptors and Cell Signalling LO.pdf",
+      "size": 75165,
+      "mtime_ns": 1795317033762699475,
+      "sha256": "5275f0c210933739a4a2252705a158bf8bbfa11188c2372cba1632b8ba1e03c1",
+      "page_count": 1
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E3 Hormones, Receptors and Cell Signaling Lecture Slides.pdf",
+      "size": 5078647,
+      "mtime_ns": 1795540573242190595,
+      "sha256": "042c96b352bdd2ff86e395474a31d1a07d98f2b695ff2f68a59d5a15bb748976",
+      "page_count": 20
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E3 Hormones, Receptors and Cell Signaling Tran.pdf",
+      "size": 52572,
+      "mtime_ns": 1795540364438575080,
+      "sha256": "27ecd07a59099d245dc27cf55dc257c59a08765d4be34bb978a3b5bb728d9981",
+      "page_count": 7
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E3 Hormones, Receptors and Cell Signaling - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
+      "Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
+      "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E3 - Hormones, Receptors and Cell Signaling/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-25T13:17:40-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E3",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E3/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "37550b3a22d142e8458b84651153bce6b5ed577c39c22f71ba99ee68854648f7"
+    },
+    "image_count": 39,
+    "reviewed_count": 39,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Classification of receptors - Diagram.png",
+      "Drugs targeting receptor signaling table - Diagram.png",
+      "GPCR activation cycle - Diagram.png",
+      "Gain of function endocrine therapy resistance - Diagram.png",
+      "General model of receptor signaling - Diagram.png",
+      "IP3 DAG signaling pathway - Diagram.png",
+      "Insulin and IGF signaling pathway - Diagram.png",
+      "Intracellular glucocorticoid receptor model - Diagram.png",
+      "JAK STAT pathway - Diagram.png",
+      "JAK STAT therapeutic targets - Diagram.png",
+      "Ligand gated ion channel - Diagram.png",
+      "Loss of function receptor mutations - Diagram.png",
+      "Major classes of GPCR effectors - Diagram.png",
+      "Modes of cell cell signaling - Diagram.png",
+      "Receptor classes signal transduction overview - Diagram.png",
+      "Receptor signaling integration amplification and feedback - Diagram.png",
+      "Receptor tyrosine kinase signaling - Diagram.png",
+      "Serine threonine kinase receptor signaling - Diagram.png",
+      "cAMP PKA signaling pathway - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E3 - Hormones, Receptors and Cell Signaling",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E3 - Hormones, Receptors and Cell Signaling",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E3 - Hormones, Receptors and Cell Signaling/_pictures-by-lecture.json",
+    "candidates_inspected": 240,
+    "selected": 16,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of ligand-gated ion channels",
+      "No library image of the Ras, Raf, MEK, ERK MAPK pathway",
+      "No library image of the TGF-β and Smad receptor pathway",
+      "No library image of the glucocorticoid receptor with HSP90",
+      "No library image of loss-of-function GPCR mutations or ERα Y537S resistance",
+      "No library image of signaling-targeted cancer drugs"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E3",
+    "note": "24 captures in the folder and 2 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

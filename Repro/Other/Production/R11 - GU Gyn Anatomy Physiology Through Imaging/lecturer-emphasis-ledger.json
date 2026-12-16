@@ -1,0 +1,221 @@
+{
+ "schema_version": 2,
+ "lecture_id": "R11",
+ "generated_at": "2026-11-08T13:00:00-05:00",
+ "items": [
+  {
+   "emphasis_id": "R11-EMPH-01",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "During urination the central zone closes the prostatic ducts, and during ejaculation the prostate and bladder sphincters close the urethra",
+   "source_wording": "what you need to know is that during urination, the central zone... Those will close the prostatic duct so that urine cannot enter in",
+   "exact_scope": "Prostate and bladder sphincter function during urination and ejaculation",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+   "source_location": "Transcript p. 3; RLS p. 7",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-02",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "The menstrual cycle is heavily tested and will be taught in depth by others",
+   "source_wording": "there's going to be a zillion New World questions about it",
+   "exact_scope": "Menstrual cycle physiology generally",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+   "source_location": "Transcript p. 12",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Physiology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-03",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Factor V Leiden, antiphospholipid antibodies, and protein C antibodies are other causes of first trimester loss that appear in UWorld and Step 1",
+   "source_wording": "as you start going through UWorld questions and Step 1 questions, Factor V Leiden, anti-phospholipid, protein C... can also cause patients to be first trimester aborters",
+   "exact_scope": "Causes of recurrent first trimester loss besides the septate uterus",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+   "source_location": "Transcript p. 11",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Clinical.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-04",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "Gestational trophoblastic disease and hydatidiform mole are repeated Step 1 targets",
+   "source_wording": "a lot of Step 1 questions that we'll have coming up... Boy, does step one love this",
+   "exact_scope": "GTD and hydatidiform mole",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+   "source_location": "Transcript p. 14; RLS pp. 41, 43",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-05",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "The genetic makeup of complete and partial moles is a favorite UWorld and Step 1 topic",
+   "source_wording": "what they love, for some reason, to test on is the genetic makeup",
+   "exact_scope": "Complete mole diploid and paternal, partial mole triploid",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+   "source_location": "Transcript p. 15; RLS p. 43",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-06",
+   "polarity": "positive",
+   "category": "explicitly_emphasized",
+   "statement": "The classic presentation and the treatment and follow-up of a molar pregnancy are tested",
+   "source_wording": "This also has a classic, classic presentation, which they like to talk about with Step 1",
+   "exact_scope": "Snowstorm, hyperemesis, high beta hCG, grape-like clusters, preeclampsia, evacuation, serial beta hCG, birth control",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+   "source_location": "Transcript p. 15; RLS p. 43",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Emphasized Exam Content",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Pathology.md",
+     "section": "Emphasized Exam Content"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-07",
+   "polarity": "negative",
+   "category": "not_tested",
+   "statement": "Understanding how transvaginal images are obtained is not required at this stage",
+   "source_wording": "I am not asking you at this point in your lives to understand how we obtain these transvaginal imaging",
+   "exact_scope": "Transvaginal probe orientation and image rotation only",
+   "qualifiers": [
+    "She shows it so it is familiar later in OBGYN",
+    "annotated slides repeat this in bold, Lecture Slides p. 15"
+   ],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+   "source_location": "Transcript p. 5",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Not Required",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Clinical.md",
+     "section": "Not Required"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-08",
+   "polarity": "negative",
+   "category": "background_only",
+   "statement": "The arcuate uterus is a normal variant that does not matter much",
+   "source_wording": "This is a normal variant. We don't really care too much about it",
+   "exact_scope": "Arcuate uterus only",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU:Gyn Anatomy:Physiology Through Imaging Tran.pdf",
+   "source_location": "Transcript p. 11; RLS p. 30",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Not Required",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Clinical.md",
+     "section": "Not Required"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-09",
+   "polarity": "negative",
+   "category": "not_tested",
+   "statement": "Memorizing the term bell clapper deformity is not required",
+   "source_wording": "memorization of the term \"bell clapper deformity\" is explicitly not required",
+   "exact_scope": "The term only, the intravaginal torsion mechanism is still taught",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU_Gyn Anatomy and Physiology Through Imaging Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 26",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Not Required",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Clinical.md",
+     "section": "Not Required"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-10",
+   "polarity": "negative",
+   "category": "background_only",
+   "statement": "Detailed hormonal regulation of testicular physiology is beyond the depth of this lecture, with more emphasis on female reproductive physiology",
+   "source_wording": "Detailed hormonal regulation of testicular physiology is beyond the depth covered in this lecture",
+   "exact_scope": "Testicular hormonal regulation only",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU_Gyn Anatomy and Physiology Through Imaging Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 11",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Not Required",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Clinical.md",
+     "section": "Not Required"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  },
+  {
+   "emphasis_id": "R11-EMPH-11",
+   "polarity": "negative",
+   "category": "background_only",
+   "statement": "The distinction between the terms vas deferens and ductus deferens is not important",
+   "source_wording": "the lecturer uses vas deferens and ductus deferens interchangeably so the terminology distinction is not important",
+   "exact_scope": "Terminology only",
+   "qualifiers": [],
+   "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R11 GU_Gyn Anatomy and Physiology Through Imaging Lecture Slides.pdf",
+   "source_location": "Lecture Slides p. 8",
+   "local_visible_destination": "Repro/Lecture/R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes.md ## Not Required",
+   "topic_routes": [
+    {
+     "topic_path": "Repro/Study Material/Topics/Clinical.md",
+     "section": "Not Required"
+    }
+   ],
+   "verification_status": "VERIFIED"
+  }
+ ],
+ "unresolved": [],
+ "verified": true
+}

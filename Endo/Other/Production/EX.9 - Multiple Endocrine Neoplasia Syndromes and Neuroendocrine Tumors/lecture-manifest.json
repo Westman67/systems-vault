@@ -1,0 +1,66 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_status": "notes-complete",
+  "completion_basis": "Guide-only practice-questions-only build for EX.9 per E0 Scholar Rx Bricks Scope (only Brick practice questions are quizzed; supplementary boxes and untested Brick prose excluded). Reconciled from the single supplied Scholar Rx Brick page capture against all 14 review questions (all 14 keyed with official explanations). Upgrade the same canonical files if an RLS arrives.",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "EX.9",
+  "title": "Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors",
+  "sources": [
+    {
+      "kind": "reading",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors.pdf",
+      "size": 8740891,
+      "mtime_ns": 1795315876213577709,
+      "sha256": "ae1e6bcbf69975e4c3c85b66708e9483dfd033f58c897e6ad5714e9a02daa903",
+      "page_count": 1
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/EX RXBricks/EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/EX.9 - Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors/lecturer-emphasis-ledger.json",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-21T22:12:12-05:00"
+  },
+  "study_visuals": {
+    "status": "not_applicable",
+    "reason": "No lecture slide PDF supplied for this guide-only Scholar Rx Brick page capture, and no RXBricks picture crops were supplied for this Brick yet."
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Endo has no master picture library to curate yet, no lecture slide export exists for this guide-only Brick, and no RXBricks crops were supplied for it."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

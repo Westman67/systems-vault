@@ -1,0 +1,103 @@
+{
+  "schema_version": 4,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P20",
+  "title": "Radiology of Obstructive Lung Disease",
+  "build_scope": "notes",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P20 Radiology of Obstructive Disease RLS.pdf",
+      "size": 5957691,
+      "mtime_ns": 1788125864370955060,
+      "sha256": "57c883852b03af39c15a94162f46021f2c5f352e41f482107d6d868b16af381e",
+      "page_count": 44
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P20 Radiology of Obstructive Disease Tran.pdf",
+      "size": 74558,
+      "mtime_ns": 1788125877256153821,
+      "sha256": "f21d7b12e69f3068b218e75d17a864bee07298a016b01659044206bb848dfdd4",
+      "page_count": 12
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P20 Radiology of Obstructive Disease Lecture Slides.pdf",
+      "size": 18756019,
+      "mtime_ns": 1788289335510504949,
+      "sha256": "096660c79099cf7c6171199b443bc83da8594d61fa22a9f024034c08608b196c",
+      "page_count": 44
+    }
+  ],
+  "source_slide_count": 44,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Clinical.md",
+      "Pulmonary/Study Material/Topics/Physiology.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How inspiratory and expiratory imaging reveals air trapping.md",
+      "Pulmonary/Study Material/Concepts/How pathology separates asthma emphysema chronic bronchitis and bronchiectasis.md",
+      "Pulmonary/Study Material/Concepts/How radiographic patterns localize pulmonary pathology.md"
+    ],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P20 - Radiology of Obstructive Lung Disease/lecturer-emphasis-ledger.json",
+    "detailed_notes": "Pulmonary/Lecture/P20 - Radiology of Obstructive Lung Disease/P20 - Detailed Notes.md",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "cache_reuse": {
+    "reused": false,
+    "reason": "First notes-only vault-complete build for P20."
+  },
+  "validation": {
+    "status": "notes_only",
+    "picture_quiz_extraction_produced": false,
+    "downstream_notes_updated": true,
+    "source_hashes_verified": true,
+    "unresolved_educational_units": 0,
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P20",
+      "result": "PASS_WITH_EXPECTED_NOTES_ONLY_WARNING"
+    },
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "topic_exam_guidance_complete": true,
+    "source_review_complete": true
+  },
+  "integration_candidates": [
+    {
+      "id": "P20-obstructive-imaging-pft",
+      "title": "How obstructive imaging findings reflect pathology and pulmonary function",
+      "source_lectures": [
+        "P5",
+        "P19",
+        "P20"
+      ],
+      "domains": [
+        "Physiology",
+        "Pathology",
+        "Diagnostics"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns.md"
+    }
+  ],
+  "omissions": [
+    "The full HRCT pattern chart was explicitly identified by the lecturer as not testable."
+  ],
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1
+}

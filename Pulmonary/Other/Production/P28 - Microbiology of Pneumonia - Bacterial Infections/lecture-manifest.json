@@ -1,0 +1,134 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P28",
+  "title": "Microbiology of Pneumonia - Bacterial Infections",
+  "sources": [
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection Lecture Slides.pdf",
+      "size": 3949174,
+      "mtime_ns": 1788384337558203951,
+      "sha256": "4a3bac15739bd8e28b7fdbceacadc3963deec11673270d6aa592dfd96c2b4564",
+      "page_count": 11
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection RLS.pdf",
+      "size": 814072,
+      "mtime_ns": 1788366450091535678,
+      "sha256": "3ce0207d11aabbc941b7cd558164b355c13d54761a04d0739c06e0593ed410ea",
+      "page_count": 19
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Infection Tran.pdf",
+      "size": 58560,
+      "mtime_ns": 1788384074487278416,
+      "sha256": "0cdad320c6be6ee4bc0f62729e3667fd0cf1daf5edf510eded88adb7bb08a55c",
+      "page_count": 8
+    },
+    {
+      "kind": "practice-questions",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P28 Microbiology of Pneumonia - Bacterial Questions.pdf",
+      "size": 43659,
+      "mtime_ns": 1788366451156394777,
+      "sha256": "725e295d72fee71eb181fe9f17101998e899a60740263a541cf2eb1a992a03c3",
+      "page_count": 2
+    }
+  ],
+  "source_slide_count": 19,
+  "outputs": {
+    "detailed_notes": "Pulmonary/Lecture/P28 - Microbiology of Pneumonia - Bacterial Infections/P28 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How acquisition setting and host factors narrow bacterial pneumonia.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P28 - Microbiology of Pneumonia - Bacterial Infections/lecturer-emphasis-ledger.json",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "No prior source-reconciled cache existed."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P28",
+      "result": "PASS",
+      "checked_at": "2026-09-08T12:58:15-04:00"
+    }
+  },
+  "integration_candidates": [
+    {
+      "id": "P28-pulmonary-infection",
+      "title": "How radiology and microbiology converge on pulmonary infection",
+      "source_lectures": [
+        "P27",
+        "P28",
+        "P29",
+        "P30"
+      ],
+      "domains": [
+        "Diagnostics",
+        "Pathology",
+        "Microbiology",
+        "Clinical",
+        "Pharmacology"
+      ],
+      "note": "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    }
+  ],
+  "omissions": [],
+  "downstream_changes": {
+    "study_guide": [
+      "created/replaced marker-bounded P28 section"
+    ],
+    "topics": [
+      "Pathology",
+      "Pharmacology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "How acquisition setting and host factors narrow bacterial pneumonia"
+    ],
+    "drugs": [],
+    "integration": [
+      "How radiology and microbiology converge on pulmonary infection"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

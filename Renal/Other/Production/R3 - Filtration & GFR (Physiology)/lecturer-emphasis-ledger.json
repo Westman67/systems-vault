@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R3",
+  "generated_at": "2026-10-01T15:48:23-04:00",
+  "items": [
+    {
+      "emphasis_id": "R3-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Understand the size- and charge-selective glomerular filtration barrier and the role of reflection coefficient σ in solute filtration.",
+      "source_wording": "I can guarantee somewhere along the line and some board exam they’re going to ask you something about that filtration barrier; the value of sigma is key for solute filtration.",
+      "exact_scope": "The cue refers to board-style relevance of barrier selectivity, and explicit importance of σ, not a promise that all barrier measurements are on the in-house exam.",
+      "qualifiers": [
+        "Board-style relevance, not explicit in-house test guarantee."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 3 Tran.pdf",
+      "source_location": "Transcript Part 3 pp. 1–3",
+      "local_visible_destination": "Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R3-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know and apply the kidney equations for fluid and solute filtration, excretion, clearance, GFR, and filtered load; calculate and reason through the supplied practice table.",
+      "source_wording": "important kidney equations that you need to know",
+      "exact_scope": "Applies to equations taught in this R3 lecture and Notes practice; not a command to memorize every table entry.",
+      "qualifiers": [
+        "Notes p. 16 asks students to calculate and reason, not merely memorize."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 1 Tran.pdf",
+      "source_location": "Transcript Part 1 p. 1; Notes p. 16",
+      "local_visible_destination": "Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R3-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be familiar with the lecture’s clinical kidney-function measurements and stated values, with GFR the leading measure.",
+      "source_wording": "Clinical measurements and values you should be familiar with",
+      "exact_scope": "The RLS clinical-measurement list; excludes FENa and urine specific gravity from in-house exam per later explicit guidance.",
+      "qualifiers": [
+        "Do not promote the explicitly excluded FENa and urine-specific-gravity details."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) RLS.pdf",
+      "source_location": "RLS p. 23; transcript Part 4 pp. 1–2",
+      "local_visible_destination": "Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R3-EMPH-04",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Fractional excretion of sodium and urine specific gravity are taught as supplemental measurements but are not on the in-house exam.",
+      "source_wording": "Fractional excretion of sodium and urine specific gravity will not be on the exam.",
+      "exact_scope": "Only FENa and urine-specific-gravity details in the in-house exam; the clinical-marker teaching remains visible.",
+      "qualifiers": [
+        "Retain the formulas and interpretation in the detailed note."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) Notes.pdf",
+      "source_location": "Notes p. 13; transcript Part 4 p. 2",
+      "local_visible_destination": "Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R3-EMPH-05",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The particular explanation for decreased overall GFR while protein filtration rises is not an in-house exam question.",
+      "source_wording": "I’m not going to ask you this on the exam",
+      "exact_scope": "The recurring student question about reduced GFR coexisting with increased protein passage, not all proteinuria or filtration mechanisms.",
+      "qualifiers": [
+        "The mechanism remains in the lecture note and Integration note."
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R3 Filtration & GFR (Physiology) - Part 4 Tran.pdf",
+      "source_location": "Transcript Part 4 p. 2",
+      "local_visible_destination": "Renal/Lecture/R3 - Filtration & GFR (Physiology)/R3 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

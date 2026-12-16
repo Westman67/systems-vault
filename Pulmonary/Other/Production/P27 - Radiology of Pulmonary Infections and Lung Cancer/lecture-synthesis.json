@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "lecture_id": "P27",
+  "source_hashes": {
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung Lecture Slides.pdf": "8b80c0e750c6813be3ffa957d67f4001fcfd3b2f02dceef891ad5bffead5c157",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung RLS.pdf": "39874b2c717438ab8cfc21a93bd904478bd32d4944ff37ee8726460ea7021ba6",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.1 Radiology Pulm Infections & Cancer of Lung Tran.pdf": "6c8d82ff3ac32322fb3f7bd6483f9756183fb2be70a7daab639413026361b24e",
+    "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P27.2 CXR Final Review.pdf": "38852f76683e8c441b3c0e72653d7487e073a15a34e1d2cf4bac31029143b4e0"
+  },
+  "unresolved": [],
+  "destinations": {
+    "detailed_notes": "Pulmonary/Lecture/P27 - Radiology of Pulmonary Infections and Lung Cancer/P27 - Detailed Notes.md",
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Physiology.md",
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How chest radiographic patterns separate pulmonary infection from malignancy.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    ],
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P27 - Radiology of Pulmonary Infections and Lung Cancer/lecturer-emphasis-ledger.json"
+  },
+  "generated_at": "2026-09-12T11:55:33-04:00"
+}

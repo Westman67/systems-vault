@@ -1,0 +1,1075 @@
+{
+  "schema_version": 1,
+  "system": "Renal",
+  "scope": "comprehensive-study-guide",
+  "photo_root": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos",
+  "selected_asset_count": 76,
+  "assets": [
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R1 - Kidney Structure, Renal Histology and Osmolarity/Bowman’s Efferent Capsule Arteriole Efferent Arteriole Afferent Arteriole Glomerular - Diagram.png",
+      "sha256": "75400c42e019db6439bf5b711b81069ac914d63214ed1a153cd4b60ae50084a4",
+      "status": "integrated",
+      "teaching_role": "Nephron vessels and the second capillary bed.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R1 - Kidney Structure, Renal Histology and Osmolarity/What is Tonicity - Diagram.png",
+      "sha256": "c57ee6f9e00dd3a3e8aa0e8e22bbefb54ea99955883e9af429b50e22f728d1b4",
+      "status": "integrated",
+      "teaching_role": "Hypertonic, hypotonic, and isotonic effects on a cell.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R2 - Fluid Regulation & Fluid Compartments (Physiology)/IMPORTANT Body Fluid Shifts What happens to intracellular and extracellular compartments when a hypertonic, isotonic or - Diagram.png",
+      "sha256": "ea2c17e78a4cf17bf194f11ddcbf69aa6c61824f82c0b67d2aff42343e8d1a59",
+      "status": "integrated",
+      "teaching_role": "Compartment shifts after adding fluids of different tonicities.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R2 - Fluid Regulation & Fluid Compartments (Physiology)/Electrolyte Concentrations in Each Compartment Key concentrations to remember 140 - Diagram.png",
+      "sha256": "e858d96c3332f1bcbf7a0feef913fdc915cc0092a27ad5cf8820f825b68e48e1",
+      "status": "integrated",
+      "teaching_role": "Reference ECF and ICF electrolyte concentrations.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 05.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R3 - Filtration & GFR (Physiology)/GLOMERULAR FILTRATION - FLUID Net Filtration Force What are the forces that determine fluid filtration - Histology.png",
+      "sha256": "ab059ac1e21912157942bb60abd801e69e57325cecbdc5c5ea14a3a3240addbb",
+      "status": "integrated",
+      "teaching_role": "Labeled glomerular corpuscle and vascular pole.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R3 - Guide photo 06.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R4 - Renal Plasma Flow (Physiology)/Changes in arteriole resistance alters RPF and GFR Filtration RPF P gc GFR Fraction glom aff eff Normal - Diagram.png",
+      "sha256": "521bb6e67efeba6e3d4d4c0ecb70f25e8b632d16a9985c662369773cac7f5510",
+      "status": "integrated",
+      "teaching_role": "Direction of RPF, glomerular pressure, GFR, and FF after arteriole changes.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R4 - Renal Plasma Flow (Physiology)/RPF also alters glomerular filtration through changes in the oncotic pressure (π gc ) profile Normal Fraction RPF - Diagram.png",
+      "sha256": "a05886fbba200d43cc9036b0f0a0022a57afd628718b69ce815e47a08b93daa2",
+      "status": "integrated",
+      "teaching_role": "Oncotic-pressure profiles along the glomerular capillary at different RPF.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 09.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R5 - Autoregulation & Renal Hemodynamics (Physiology)/Juxtaglomerular Apparatus → Includes 3 cell types full slide - Diagram.png",
+      "sha256": "cdf5453fa8f1f7a1783eb9e1d7e900103c829583db176ba5c446f647c57d0de0",
+      "status": "integrated",
+      "teaching_role": "Juxtaglomerular apparatus cells and their anatomic positions.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R6 - Proximal Tubule (Physiology)/Glucose Transport Proximal Tubule Lumen Blood Na + K + -ATPase K + - Diagram.png",
+      "sha256": "bb12e331d68ae94c5650ef2d849dce2df3257ee947450b49db5f8b5d0da3f408",
+      "status": "integrated",
+      "teaching_role": "Proximal SGLT and GLUT glucose transport.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R6 - Guide photo 12.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/Countercurrent Mechanism GLOMERULUS TAL Cortex - Diagram.png",
+      "sha256": "d99d500aa2e860629a775fa5afc101ddf20bb551eefa10295ef7db0d333bece5",
+      "status": "integrated",
+      "teaching_role": "Countercurrent flow and the corticomedullary osmotic gradient.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 15.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R7 - Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology)/Quick Review of Nephron Transporters ENaC & K + Secretion H + Secretion - Diagram.png",
+      "sha256": "47af4a35091f6ad9477f96993961cc0aa387d9b5ce75cbb21f3b58aa6da2a77e",
+      "status": "integrated",
+      "teaching_role": "Principal-cell K⁺ secretion and intercalated-cell H⁺ secretion.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 16.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R12 - Acid-Base Case Studies Beginners (Physiology)/Flow Chart How to Evaluate an Acid-Base Disorder full slide - Diagram.png",
+      "sha256": "7165b1ce21a9a75278b6e6691e2abcff78709511bf9d5d3d588b541a9ff018e9",
+      "status": "integrated",
+      "teaching_role": "Course flowchart for classifying an acid–base disorder.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R12 - Guide photo 21.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/RLS p07 Proximal Bicarbonate Reclamation - Diagram.png",
+      "sha256": "549beaa3365b4ec14a43dbc58555901849549a22c4d4f31bfaf91d8672558f33",
+      "status": "integrated",
+      "teaching_role": "Proximal bicarbonate reclamation schematic.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 22.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/RLS p39 Distal RTA Pump and Voltage Defects - Diagram.png",
+      "sha256": "c068afbc4ff1b820945ed2d10c8045ca4aa637e08aaae0663deeaf10f575b6ac",
+      "status": "integrated",
+      "teaching_role": "Distal acid-secretion pump and voltage-defect schematic.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 23.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R11 - Micturition (Self-Study)/Bladder Innervation Pontine Storage Center Pontine Micturition Center Guarding Reflex Micturition Reflex Activate - Diagram.png",
+      "sha256": "a9caae412a069e53c318b964984305b18702e58f50bf51991060a019de68ad35",
+      "status": "integrated",
+      "teaching_role": "Pontine storage and voiding control centers.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R11 - Micturition (Self-Study)/Bladder Innervation Micturition - EM.png",
+      "sha256": "47a78ab5bae30fcf86fd17603060368cb09b67c4e39475bd5dfbdcc648637837",
+      "status": "integrated",
+      "teaching_role": "Cystometrogram showing filling pressure and micturition contractions.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Glomerular Diseases RPGN & MPGN are patterns of kidney injury with caption - Histology.png",
+      "sha256": "ffcdb8a3899391e187737cbc39dd16f3ef21191242bc1eae7ea2087217523513",
+      "status": "integrated",
+      "teaching_role": "Crescentic glomerulonephritis histology.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 30.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/Acute pyelonephritis Pus casts formed by neutrophils - Histology.png",
+      "sha256": "9a5ba9608c33d9e2792d825a4dcc3daa389d0f8f5602aca506b6646cc0e6a04f",
+      "status": "integrated",
+      "teaching_role": "Neutrophil-rich tubular cast in acute pyelonephritis.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 32.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R21 - Vascular Diseases (Pathology)/Double contours in this case indicative of a chronic thrombotic angiopathy - Histology.png",
+      "sha256": "12f15e314e23ac4d60d207c2ddb1e8c3022d0826efb94f26017b7d7ec7609322",
+      "status": "integrated",
+      "teaching_role": "Double-contour glomerular histology in the labeled case.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 33.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/PATHOGENESIS FROM MUTATION TO CYST… - EM.png",
+      "sha256": "922c7f6caaead20013d50df01c23ce1631682014d508b87783c13b7271dc2740",
+      "status": "integrated",
+      "teaching_role": "CT image of enlarged bilateral cystic kidneys.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 35.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/HORSESHOE KIDNEY - EM.png",
+      "sha256": "9fadfd46e7683bfd5f5b9177aeb53f911ac555df7be2bbd2a35ff29b54afc00f",
+      "status": "integrated",
+      "teaching_role": "Horseshoe kidney on coronal imaging.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R22 - Guide photo 36.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R25 - Renal Imaging - Part 1 (Radiology)/RLS Slide 34 Hydronephrosis - EM.png",
+      "sha256": "dc99a4cc35f4d27d481157cf77746987d09ac26047e9045d0b103d402fb53507",
+      "status": "integrated",
+      "teaching_role": "Bilateral collecting-system dilation labeled hydronephrosis.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 37.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R28 - Renal & Urinary Tract Malignancies (Urology - Part 1)/R28 RLS p17 Notorious feature IVC involvement - Study Figure.png",
+      "sha256": "96bb738322a3f1a48e46e290d92d04c824118bd2627baaa751bb32635886e4b7",
+      "status": "integrated",
+      "teaching_role": "Renal mass with labeled renal-vein and IVC involvement.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R28 - Guide photo 38.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R29 - Renal Imaging - Part 2 (Radiology)/RLS p42 A large, branching kidney stone that fills the renal pelvis and major calyces  - Full slide.png",
+      "sha256": "849bfc521b63eea6bb35bb13a7193690c3790080f47aa2a3f3bb920fab66a48b",
+      "status": "integrated",
+      "teaching_role": "Staghorn calculus slide with CT examples.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R29 - Guide photo 40.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R24 - Electrolyte Disorders (Pathophysiology)/PSEUDOHYPONATREMIA Lab reports a Sodium of 129mEq L patient’s cholesterol is very high full slide - Diagram.png",
+      "sha256": "2f234391e9a0bdcac445f74e2c2f926833c3eb8bf9910e6e28bc7b25a8e7ab42",
+      "status": "integrated",
+      "teaching_role": "Pseudohyponatremia diagram with elevated plasma solids.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R24 - Guide photo 43.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R17 - Diuretics II (Pharmacology)/Aldosterone Binding to the MR Receptor Initiates Gene Transcription full slide - Diagram.png",
+      "sha256": "4975c2c74d3a793ab86635270154b178a60787b747c9ba350366a24b35fd8a62",
+      "status": "integrated",
+      "teaching_role": "Mineralocorticoid-receptor signaling and ENaC expression.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R17 - Guide photo 48.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/RLS p18 NH4 + Generation and Recycling ◼Formed in Proximal Tubule ◼Generated from Glutam - Full slide.png",
+      "sha256": "a074dd8963e321a4751c8b4220f6603a91372aeaa73781f0e59c738214597989",
+      "status": "integrated",
+      "teaching_role": "Proximal ammonium generation from glutamine.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 50.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R30 - Acid-Base Balance/RLS p37 NAG Acidosis from the Kidney (Renal Tubular Acidosis) ◼Proximal RTA (type 2) ◼Di - Full slide.png",
+      "sha256": "6408c45e1d4c7f68eaf8a005be70f009d18a8aa92b591a56347c1c3dc7d94543",
+      "status": "integrated",
+      "teaching_role": "Course categories of renal tubular acidosis.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R30 - Guide photo 51.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Readable source image placed beside matching guide explanation."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Infection associated glomerulonephritis (post-Strep) Endocapillary Coarse granular deposits composed of IgG and C3 - EM.png",
+      "sha256": "17eee19ce1ffa31a1c5ec0e89e5b1aebcb7ef0fdfbd5cc67ad45dc606e659f00",
+      "status": "integrated",
+      "teaching_role": "Subepithelial hump-like electron-dense deposit on EM in infection-associated GN.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 60.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Infection associated glomerulonephritis (post-Strep) Endocapillary Coarse granular deposits composed of IgG and C3 - Histology.png",
+      "sha256": "8ca60b8b551069b0c40c014f2479b7a63baab82cc4373833f6b473632982ee11",
+      "status": "integrated",
+      "teaching_role": "Endocapillary proliferation with neutrophils in capillary loops in infection-associated GN.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 61.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Immunofluorescence staining pattern of immune complexes GRANULAR - Immunofluorescence.png",
+      "sha256": "07e4d64480736ce27ee83e0079eeefb2b920c4ac48762a1df3dc1a1ed6667e74",
+      "status": "integrated",
+      "teaching_role": "Granular immunofluorescence pattern of immune complexes.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 62.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Immunofluorescence staining pattern of immune complexes LINEAR - Immunofluorescence.png",
+      "sha256": "a2106110d51381f0d941f69bdea10b6eae15faf53b94360f9f43f05e448049d8",
+      "status": "integrated",
+      "teaching_role": "Linear immunofluorescence pattern along the GBM.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 63.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Cellular crescent (extracapillary proliferation) - Histology.png",
+      "sha256": "4d077073f1aa537279ff7ecfb29d04d6e75b23eaabc852280048fe6448be3074",
+      "status": "integrated",
+      "teaching_role": "Cellular crescent (extracapillary proliferation).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 64.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Anti-GBM disease Cellular crescent with fibrinoid necrosis Linear IgG and C3 along the GBM - Immunofluorescence.png",
+      "sha256": "42e33f52beed2f90ad17c74585f967ca3c51c10d9dbcf92684df43f0db63754e",
+      "status": "integrated",
+      "teaching_role": "Linear IgG staining along the GBM in anti-GBM disease.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 65.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/C3 glomerulopathies differ by EM Intramembranous electron dense deposits Subepithelial “hump like” electron dense - Diagram.png",
+      "sha256": "4c0d154bc1a0f1844e4080b4e20155d7fda57f39f77f370871e3454ad1485887",
+      "status": "integrated",
+      "teaching_role": "Intramembranous deposits of dense deposit disease versus subepithelial hump-like deposits of C3 GN on EM.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 66.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Membranoproliferative pattern of glomerular injury “Tram track” appearance - Histology.png",
+      "sha256": "6ac6745d403668eda7faf5b2079e24d7dfd0c4d4afab0ee3d33a8a6ff4919a84",
+      "status": "integrated",
+      "teaching_role": "Membranoproliferative pattern with a “tram track” GBM on silver stain.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 67.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Lupus nephritis IgG IgM IgA - Diagram.png",
+      "sha256": "01fcfe609cd24d64cf9f6ac462ea21db308d6115187e5779a4a8a117aed33dcf",
+      "status": "integrated",
+      "teaching_role": "Lupus nephritis immunofluorescence for IgG, IgM, and IgA.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 68.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Lupus nephritis C3 C1q - Diagram.png",
+      "sha256": "e4b990573c6485d1c04067eeaefbac8dfe5c835a25919b77eb7cdde9bee2f4cf",
+      "status": "integrated",
+      "teaching_role": "Lupus nephritis immunofluorescence for C3 and C1q.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 69.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Alport syndrome - EM.png",
+      "sha256": "d0f6e17931a24fc9e230d02f935daa1a6cdf254b05bab2e2b32ea0f2a58361e7",
+      "status": "integrated",
+      "teaching_role": "Alport syndrome GBM on EM.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 70.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Thin basement membrane lesion - EM (2).png",
+      "sha256": "6aceb9e5bc654e4490cc58ab796172eb3430eff0ee1a38614fd5ab21dd3d7a7c",
+      "status": "integrated",
+      "teaching_role": "Thin basement membrane lesion on EM with measured GBM thickness.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 71.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Membranous nephropathy PAS stain shows thickened loops Jones stain with “crater” and “spike” defects - Histology.png",
+      "sha256": "1217ecf64333335f4b8030988e3b1666ec04296fef1e7f5842d19c7d3336005f",
+      "status": "integrated",
+      "teaching_role": "Membranous nephropathy on PAS with thickened capillary loops.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 72.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Membranous nephropathy PAS stain shows thickened loops Jones stain with “crater” and “spike” defects IgG granular - Immunofluorescence.png",
+      "sha256": "c09d738d83f78fad42b3cbe85788034e36cbcff4885f0b18641342bfa8eaebbd",
+      "status": "integrated",
+      "teaching_role": "Membranous nephropathy with granular IgG staining along capillary loops.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 73.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Minimal change disease - Histology.png",
+      "sha256": "9ffffc8331c23c9478c833557415bb7bd58030737d9c1d8a88c03e952589c7c0",
+      "status": "integrated",
+      "teaching_role": "Minimal change disease with a nearly normal glomerulus.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 74.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Idiopathic or primary focal segmental glomerulosclerosis Segmental sclerosis - Histology.png",
+      "sha256": "d68c754c2a77044120ac77ba15f587bba0adc63c899b774736cb91abab937803",
+      "status": "integrated",
+      "teaching_role": "Primary FSGS with segmental sclerosis.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 75.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Collapsing glomerulopathy - Histology.png",
+      "sha256": "66aff38bc3289291d566cd65e3489c62075e270d2bd6ac258fc3dfe29942d933",
+      "status": "integrated",
+      "teaching_role": "Collapsing glomerulopathy.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 76.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Podocyte injury (podocytopathy) - EM (2).png",
+      "sha256": "f24b4f3b477db755571ebeafce6c21030475904f73fe57950477accf0a500d1e",
+      "status": "integrated",
+      "teaching_role": "Podocyte injury (podocytopathy) on EM.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 77.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/Diabetic nephropathy Jones silver stains nodules positive Kimmelstiel-Wilson nodule - Histology.png",
+      "sha256": "fdd2dda92ad160fbece4826d8c3e393fa400b6953b2feb420a8c1c014854a996",
+      "status": "integrated",
+      "teaching_role": "Kimmelstiel-Wilson nodule in diabetic nephropathy on Jones silver stain.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R18 - Guide photo 78.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R19 - Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology)/Diabetic nephropathy Amyloid - Histology.png",
+      "sha256": "3c9e40c7595626174a27d1477ac3ca05712889f94f49fbbabfd059dcb665d7ae",
+      "status": "integrated",
+      "teaching_role": "Amyloid in a glomerulus on Jones silver stain.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R19 - Guide photo 79.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/BK nephropathy in the allograft kidney - Histology.png",
+      "sha256": "5b1d3860e672e6fdeeebcde31427c79d23c96f32cf974d74dd1fad2a398fd1a6",
+      "status": "integrated",
+      "teaching_role": "BK nephropathy in an allograft kidney.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 80.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/BK nephropathy in the allograft kidney Nuclear viral particles - EM.png",
+      "sha256": "5ff844dd7b81b101a28d37fd754f513e14a23b2529e1374e6f09166ba89665cf",
+      "status": "integrated",
+      "teaching_role": "Nuclear viral particles of BK nephropathy on EM.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 81.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/Candida parapsilosis - Histology.png",
+      "sha256": "1afdc2e437224cbb8c6991a0ae081ddde39caf3127b81137db9f81fa3b011478",
+      "status": "integrated",
+      "teaching_role": "Candida in the kidney.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 82.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/Xanthogranulomatous pyelonephritis - Histology.png",
+      "sha256": "27aed9dbe30605d8c4111f1513b67ec6b4b5001f3ebf5dbe7b788e7f85ca811b",
+      "status": "integrated",
+      "teaching_role": "Xanthogranulomatous pyelonephritis.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 83.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/Light chain cast nephropathy Light chain casts with acute tubular Casts positive for kappa light injury and inflammation - Histology.png",
+      "sha256": "1e43fc43ad7e575811f00b56abbb46aa325e04d524ab7817b018211ebde82d62",
+      "status": "integrated",
+      "teaching_role": "Light chain casts with acute tubular injury and inflammation.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 84.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/Light chain cast nephropathy Light chain casts with acute tubular Casts positive for kappa light - Immunofluorescence.png",
+      "sha256": "f9881a69ff937e50e45fd072aa7abd834cb55060b97ca13913eb975e8ba53441",
+      "status": "integrated",
+      "teaching_role": "Casts positive for kappa light chain by immunofluorescence.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 85.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R20 - Interstitial Diseases (Pathology)/Tubulointerstitial nephritis, acute - Histology (2).png",
+      "sha256": "c916efb88e585339c98e2004895e9a31e8d0c13786ec0d7feb985153d02e9d58",
+      "status": "integrated",
+      "teaching_role": "Acute tubulointerstitial nephritis with interstitial eosinophils.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R20 - Guide photo 86.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R21 - Vascular Diseases (Pathology)/Acute thrombotic angiopathy Arteriole with mural fibrinoid necrosis and remodeling Fibrin thrombus within a glomerular - Diagram.png",
+      "sha256": "104604b94e0a49d0d864d5c3ccc004351fca85c6176c033307770ee66ecad95a",
+      "status": "integrated",
+      "teaching_role": "Acute thrombotic angiopathy with mural fibrinoid necrosis and a fibrin thrombus.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 87.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R21 - Vascular Diseases (Pathology)/Atheroembolic disease - Histology.png",
+      "sha256": "f4312c803de9a9c72b9249f24083db26054b54b1cd77c703f26052ebb23e7f8c",
+      "status": "integrated",
+      "teaching_role": "Atheroembolic disease with cholesterol clefts.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 88.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R21 - Vascular Diseases (Pathology)/Diffuse cortical necrosis - Histology.png",
+      "sha256": "220e51d2403898b826a010dbd88eeb74e7aacee4f3bb77ef3b2238a5ff6f61f3",
+      "status": "integrated",
+      "teaching_role": "Diffuse cortical necrosis.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 89.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R21 - Vascular Diseases (Pathology)/Henoch Schönlein purpura Histopathology (2010) 56 3-23 - Histology.png",
+      "sha256": "617572a5ac5e12c25a27c83f2d754237d4660ed114c537d3a2dda3945c3faaa2",
+      "status": "integrated",
+      "teaching_role": "IgA vasculitis (Henoch-Schönlein purpura) with purpura, IgA staining, and skin histology.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 90.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R21 - Vascular Diseases (Pathology)/Renal infarction - Gross.png",
+      "sha256": "3330ab654912e2e54c9af493ba491564116b46e7edace626da13882ce3afaef1",
+      "status": "integrated",
+      "teaching_role": "Renal infarction.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 91.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R21 - Vascular Diseases (Pathology)/Kawasaki disease - Diagram.png",
+      "sha256": "496325fb640bb037b00e9c6a62a6e53d23287069894d16c98effee145111679d",
+      "status": "integrated",
+      "teaching_role": "Kawasaki disease clinical features.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R21 - Guide photo 92.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Glomerular Hematuria - Histology.png",
+      "sha256": "8c8cc9df9a190d30f42c62aed4351b711ffd8a845bde372a06ee8ebe00b5860d",
+      "status": "integrated",
+      "teaching_role": "RBC cast on urine microscopy (arrow).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 93.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Urinary Casts - Gross.png",
+      "sha256": "c0e996c133868ec16beb886a63eba46b65f1becaa7aaca13686763a3726d5411",
+      "status": "integrated",
+      "teaching_role": "Fatty cast with oval fat body (OFB).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 94.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Urinary Casts Muddy Brown - Gross and Histology.png",
+      "sha256": "4004ab80eaa18fdbceeef42a520249cdb6f36e3be3bedb4dbdec5b2d95c122ab",
+      "status": "integrated",
+      "teaching_role": "Coarsely granular (muddy brown) casts.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 95.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Non-Glomerular Hematuria - Histology.png",
+      "sha256": "6b2f7740bf6c9cf3b207da854db4b5928274bb4402ee30d65545467fb33fcfd1",
+      "status": "integrated",
+      "teaching_role": "Eumorphic red cells in non-glomerular hematuria.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 96.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Urinary Crystals - Diagram (3).png",
+      "sha256": "7062c47e9eab70f816445b7d67025b7b6265dde14fef7e7baeb5641b63ce8eee",
+      "status": "integrated",
+      "teaching_role": "Calcium oxalate crystals (envelope shape).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 97.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Urinary Crystals - EM.png",
+      "sha256": "ca3384a9bb949e320f40a42caf75aa239e15c78135a2765a0e3fb7ed871f7806",
+      "status": "integrated",
+      "teaching_role": "Struvite crystals (coffin-lid shape).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 98.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Urinary Crystals - Diagram (5).png",
+      "sha256": "3a784a94e553b3ce8f62491869a913dd618f814f2539eaee9c133aa2506a2dba",
+      "status": "integrated",
+      "teaching_role": "Cystine crystals (hexagonal).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 99.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Urinary Crystals - EM (2).png",
+      "sha256": "005bef01929058ffdc67b4cd226bf2fa36647e2d12c6bebfb856da048a8ff689",
+      "status": "integrated",
+      "teaching_role": "Uric acid crystals (rhomboid).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 100.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Urinary Crystals (Drugs) - EM.png",
+      "sha256": "17ddfef308369fc2b5627ae38ecea637a78211841698dbd19ab760f6e43ddd6d",
+      "status": "integrated",
+      "teaching_role": "Drug crystals (indinavir and acyclovir).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 101.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R15 - Urinalysis/Urinary Crystals (Drugs) - Gross.png",
+      "sha256": "3705b09fda0dac56c3348934ac9e8e86e9f76e1345ffa2503f9aa2311b54a6ef",
+      "status": "integrated",
+      "teaching_role": "Sulfa crystals (needle sheaves).",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R15 - Guide photo 102.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R25 - Renal Imaging - Part 1 (Radiology)/RLS Slide 38 - EM (2).png",
+      "sha256": "62ad40097150905697ece1c938983cea04d413df46f9ddfbc8ead05fd6c3ae72",
+      "status": "integrated",
+      "teaching_role": "Voiding cystourethrogram of posterior urethral valves.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 103.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R25 - Renal Imaging - Part 1 (Radiology)/RLS Slide 38 - EM.png",
+      "sha256": "54d03475da7416da23b85f55a8c8874e154e629f56ea632ad5695ac7a721ebca",
+      "status": "integrated",
+      "teaching_role": "Voiding cystourethrogram with high-grade vesicoureteral reflux and a trabeculated bladder.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 104.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R25 - Renal Imaging - Part 1 (Radiology)/RLS Slide 22 - EM.png",
+      "sha256": "9d3ac9713f73f50daa83ab9066ce18e1d47946bffd357807d20a0449cc35f319",
+      "status": "integrated",
+      "teaching_role": "Radionuclide renal scan with normal-function criteria.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 105.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R25 - Renal Imaging - Part 1 (Radiology)/RLS Slide 7 - Histology.png",
+      "sha256": "e68d109786849cb4a2fe84a4a786de799495d9110e4d9eb913e3d0e721d084e0",
+      "status": "integrated",
+      "teaching_role": "Renal CT phases correlated with histology.",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 106.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    },
+    {
+      "source_path": "/Users/chriselwell/Desktop/Renal Pictures/Lecture Slides Photos/R25 - Renal Imaging - Part 1 (Radiology)/RLS Slide 28 Renal Sinus Fat Collecting System - Histology.png",
+      "sha256": "74493e7fdbb331335da31bc6c845e06786458b19f881168e975874580dcc0798",
+      "status": "integrated",
+      "teaching_role": ".",
+      "destinations": [
+        "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md"
+      ],
+      "derivatives": [
+        "Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R25 - Guide photo 107.png"
+      ],
+      "duplicate_of": null,
+      "reason": "Legible recognition image added to the matching topic gallery after reviewing the lecture photo folder for pathology, urine microscopy, and imaging gaps."
+    }
+  ],
+  "unresolved": [],
+  "validated": true
+}

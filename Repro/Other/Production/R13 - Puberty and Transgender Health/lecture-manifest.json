@@ -1,0 +1,183 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. The transcript file name is R13 Pubertal Development Tran. The two practice question files differ only in bold answers. Gender-affirming care is preserved but the lecturer says it is not tested.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R13",
+  "title": "Puberty and Transgender Health",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Puberty:Transgender Health RLS.pdf",
+      "size": 3390929,
+      "mtime_ns": 1794007070301407122,
+      "sha256": "7504fa6c45124c1539d5be60c8f19158c8f5ddbc8dfccab61b26e5524e37be19",
+      "page_count": 71
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Puberty and Transgender Health Lecture Slides.pdf",
+      "size": 27009277,
+      "mtime_ns": 1794426077974119285,
+      "sha256": "a598b9d09a8e65818bf95107d702155ee8e7b6ec84847fb115d4fe9070278455",
+      "page_count": 80
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Pubertal Development Tran.pdf",
+      "size": 92983,
+      "mtime_ns": 1794007069926027462,
+      "sha256": "ceb87508286ee84bab63aa38829cd9d832acf43d49c34789add02aff8d6a56b1",
+      "page_count": 14
+    },
+    {
+      "kind": "practice_questions",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Puberty:Transgender Health PQs with Answers.pdf",
+      "size": 148267,
+      "mtime_ns": 1794007070225532479,
+      "sha256": "f88e090f5a0d58e4c2a4b6057b9a19b0bab6972f1f2974ed609e4be1dd2008af",
+      "page_count": 3
+    },
+    {
+      "kind": "practice_questions",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R13 Puberty:Transgender Health PQs without Answers.pdf",
+      "size": 122858,
+      "mtime_ns": 1794007070264211452,
+      "sha256": "c659ef27ea77990771a3c11046968cd837c52f111826b51cdbf3bc3a363a3a3c",
+      "page_count": 3
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche.md",
+      "Repro/Study Material/Concepts/Delayed Versus Precocious Puberty.md",
+      "Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Menstrual and Endocrine Disorders.md"
+    ],
+    "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
+    "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R13 - Puberty and Transgender Health/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-06T22:23:08.804248-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R13",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R13/_extraction_index.csv",
+    "source_sha256": {
+      "R13 Puberty:Transgender Health RLS.pdf": "7504fa6c45124c1539d5be60c8f19158c8f5ddbc8dfccab61b26e5524e37be19"
+    },
+    "image_count": 87,
+    "reviewed_count": 87,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Acne - Clinical Photo.png",
+      "Adrenarche vs Gonadarche Hormonal Axes - Diagram.png",
+      "Androgen Production by Organ - Diagram.png",
+      "Boys Stature and Weight for Age Growth Chart - Diagram.png",
+      "Boys vs Girls Weight Body Composition Bone Density - Diagram.png",
+      "Breast SMR Stages 1 to 5 with caption - Clinical Photo.png",
+      "Breast Tanner Stage 4 with caption - Clinical Photo.png",
+      "Breast Tanner Stage Ages Mean and Range - Diagram.png",
+      "Causes of Functional Hypogonadotropic Hypogonadism - Diagram.png",
+      "Causes of Gonadal Insufficiency - Diagram.png",
+      "Causes of Precocious Puberty Central vs Peripheral - Diagram.png",
+      "Constitutional Delay Growth Chart - Diagram.png",
+      "Emily Weight Growth Chart - Diagram.png",
+      "Estrogen Effects for Transfeminine Persons - Diagram.png",
+      "Female Pubic Hair SMR Stages 1 to 5 - Diagram.png",
+      "Functional Hypogonadotropic Hypogonadism HPG Axis - Diagram.png",
+      "Gender Dysphoria in Prepubertal Children - Diagram.png",
+      "Gonadotropin Pulse Patterns Across Life - Diagram.png",
+      "HPG Axis - Diagram.png",
+      "Hypergonadotropic Hypogonadism HPG Axis - Diagram.png",
+      "Initiation of Puberty Sequence - Diagram.png",
+      "Male Genital SMR Stages 1 to 5 - Diagram.png",
+      "Management of Precocious Puberty Central vs Peripheral - Diagram.png",
+      "Normal Pubertal Timing Mean and Range - Diagram.png",
+      "Other Pubertal Hormones and Changes - Diagram.png",
+      "Prader Orchidometer with Testicular Volume by SMR - Clinical Photo.png",
+      "Precocious Breast Development Tanner III with caption - Clinical Photo.png",
+      "Precocious Puberty Definitions - Diagram.png",
+      "Pseudogynecomastia in a Male with caption - Clinical Photo.png",
+      "Pubertal Suppression and Suicidality Univariate Analyses - Diagram.png",
+      "Puberty Blocker Features - Diagram.png",
+      "Role of FSH and LH in Girls and Boys - Diagram.png",
+      "Sagittal Brain MRI Hypothalamic Pituitary Region with caption - Radiograph.png",
+      "Sequence of Pubertal Events by Sex - Diagram.png",
+      "Sequence of Secondary Sex Characteristics Boys - Diagram.png",
+      "Sequence of Secondary Sex Characteristics Girls - Diagram.png",
+      "Testosterone Effects for Transmasculine People - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R13",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R13",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R13"
+  },
+  "third_party_photos": {
+    "lecture_folder": null,
+    "media_copy_root": "Repro/Other/Media/3rd Party/R13",
+    "embedded": [
+      "Delayed puberty table - Diagram.png",
+      "Functional hypothalamic amenorrhea table - Diagram.png",
+      "Gynecomastia - Clinical Photo.png",
+      "Kallmann syndrome table - Diagram.png",
+      "Precocious puberty table - Diagram.png",
+      "Tanner stages of sexual development table - Diagram.png"
+    ],
+    "returned_to_pool": [],
+    "returned_at": null,
+    "additional_sources": [
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/First Aid",
+        "files": [
+          "Tanner stages of sexual development table - Diagram.png",
+          "Delayed puberty table - Diagram.png",
+          "Precocious puberty table - Diagram.png",
+          "Kallmann syndrome table - Diagram.png",
+          "Functional hypothalamic amenorrhea table - Diagram.png"
+        ]
+      },
+      {
+        "folder": "/Users/chriselwell/Desktop/Repro Pictures/3rd Party/Boards and Beyond Slides",
+        "files": [
+          "Gynecomastia - Clinical Photo.png"
+        ]
+      }
+    ]
+  }
+}

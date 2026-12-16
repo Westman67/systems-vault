@@ -1,0 +1,132 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R0",
+  "generated_at": "2026-10-29T18:16:16-04:00",
+  "items": [
+    {
+      "emphasis_id": "R0-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Everything taught in the physiology lectures, including the recordings, is fair game for the physiology quiz.",
+      "source_wording": "Whatever you had, whatever they gave you as recordings online... everything that was taught to you, everything is in what's in that lecture, it's fair game for the quiz.",
+      "exact_scope": "The physiology quiz, covering the physiology lectures including the recorded ones.",
+      "qualifiers": [
+        "The quiz covers physiology only"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Repro/Lecture/R0 Repro Syllabus - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R0-EMPH-02",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Histology, radiology, and anatomy are not on the physiology quiz.",
+      "source_wording": "No histology... and there's no radiology, anatomy, and it's just really the first couple of days is mostly the physiology... it's just physiology.",
+      "exact_scope": "The physiology quiz only. This says nothing about the final exam.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Repro/Lecture/R0 Repro Syllabus - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R0-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The Evidence-Based Medicine session material can appear on the final exam, maybe one or two questions.",
+      "source_wording": "Will the evidence-based medicine material... there will be questions on the final exam. Maybe one or two questions.",
+      "exact_scope": "The Evidence-Based Medicine session and the final exam.",
+      "qualifiers": [
+        "Maybe one or two questions",
+        "The lecturer says they will try to minimize it because the session is two days before the exam"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
+      "source_location": "Transcript pp. 10–11",
+      "local_visible_destination": "Repro/Lecture/R0 Repro Syllabus - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R0-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Ovarian tumors are many and complicated and must be learned.",
+      "source_wording": "Ovarian tumors, of which there are many, and they're complicated. And you'll have lectures on that, and you do have to learn them.",
+      "exact_scope": "Ovarian tumors in the module lectures.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Repro/Lecture/R0 Repro Syllabus - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R0-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Teratogens are very important on Step 1.",
+      "source_wording": "Teratogens are very important on step one, and placental questions.",
+      "exact_scope": "The lecturer's statement about Step 1 relevance and not about this module's exam.",
+      "qualifiers": [
+        "Step 1 relevance as stated by the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Repro/Lecture/R0 Repro Syllabus - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R0-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The Apgar score comes up on Step 1.",
+      "source_wording": "APGAR score comes up on Step 1, so we've included it in the neonatology physiology lecture this week.",
+      "exact_scope": "The lecturer's statement about Step 1 relevance and not about this module's exam.",
+      "qualifiers": [
+        "Step 1 relevance as stated by the lecturer"
+      ],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R0 Repro Module Orientation Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Repro/Lecture/R0 Repro Syllabus - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

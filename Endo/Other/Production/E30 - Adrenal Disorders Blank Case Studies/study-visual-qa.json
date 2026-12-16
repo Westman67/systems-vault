@@ -1,0 +1,15 @@
+{
+  "lecture_id": "E30",
+  "indexed_images": 33,
+  "reviewed_images": 33,
+  "source_hashes_verified": true,
+  "indexed_png_hashes_verified": true,
+  "filename_types_verified": true,
+  "full_page_views": 15,
+  "nonfull_views": 18,
+  "preserved_unindexed_historical_files": 0,
+  "historical_filenames": [],
+  "repaired_clips": "E30 pages 11, 20, 28 and 33",
+  "qa_note": "Indexed PNGs visually reviewed; full-page renders preserve source-page borders, and non-full crops were reviewed at readable size. Unindexed historical PNGs were preserved without claiming review.",
+  "verified_at": "2026-12-09T15:26:04-05:00"
+}

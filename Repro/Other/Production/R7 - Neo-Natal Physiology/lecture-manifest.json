@@ -1,0 +1,139 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "notes-complete",
+  "completion_basis": "Notes, routed layers, and lecture photos from Repro Pictures/Lecture Slides completed for this lecture. The practice question set is shared with R5, whose pregnancy questions 1 to 23 are recorded there, so R7 records the neonatal questions 24 to 27 with the answer key. Pictures by Lecture is not applicable because Repro has no master library.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R7",
+  "title": "Neo-Natal Physiology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology RLS.pdf",
+      "size": 2241527,
+      "mtime_ns": 1793203053756674743,
+      "sha256": "4655391e18cd8da52304142ceaed3f896fba44d04bd85a6a157a256a86fa17c1",
+      "page_count": 16
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Lecture Slides.pdf",
+      "size": 3550588,
+      "mtime_ns": 1794426083874986937,
+      "sha256": "8b69384224c02b4e9d0952c30059ca279d702de5934abb4b6892703a3a980139",
+      "page_count": 20
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Lecture Notes.pdf",
+      "size": 232012,
+      "mtime_ns": 1793203052865213631,
+      "sha256": "165d05e08ac3c980f3455ee44ab5074453fc3099e96fb21ef951ae3dcb5d3b3d",
+      "page_count": 10
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology Tran.pdf",
+      "size": 77824,
+      "mtime_ns": 1793649680137410204,
+      "sha256": "f05ee9876454fc5272c6c474d246ffa4803e942238432e54238d3f69cb0a97df",
+      "page_count": 13
+    },
+    {
+      "kind": "objectives",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology LO.pdf",
+      "size": 56798,
+      "mtime_ns": 1793203050943989803,
+      "sha256": "9da92675b45c8b7bc7856961fc5e1177fb7783199c90ca2ba05b6414562f1d09",
+      "page_count": 1
+    },
+    {
+      "kind": "practice_questions_unanswered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology PQ no answers.pdf",
+      "size": 172380,
+      "mtime_ns": 1793203055173396721,
+      "sha256": "3d639afc89ef68154c2e1f4777371c6f8cbc9dbd616bfcf73a5b07cb63faa375",
+      "page_count": 6
+    },
+    {
+      "kind": "practice_questions_answered",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R7 Neo-Natal Physiology PQ with answers.pdf",
+      "size": 245681,
+      "mtime_ns": 1793203054085535191,
+      "sha256": "ec975f454ccc5998b466b8a30639c5c872560e4a3575d7e8959ea657d5493290",
+      "page_count": 9
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "topics": [
+      "Repro/Study Material/Topics/Physiology.md",
+      "Repro/Study Material/Topics/Clinical.md",
+      "Repro/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition.md",
+      "Repro/Study Material/Concepts/Non-Shivering Thermogenesis.md",
+      "Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R7 - Neo-Natal Physiology/lecturer-emphasis-ledger.json",
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Neonatal and Menopausal Conditions.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-02T15:15:20-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library to curate. Lecture photos came from the study-visual export in Repro Pictures/Lecture Slides."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R7"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R7",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R7/_extraction_index.csv",
+    "source_sha256": {
+      "R7 Neo-Natal Physiology RLS.pdf": "4655391e18cd8da52304142ceaed3f896fba44d04bd85a6a157a256a86fa17c1"
+    },
+    "image_count": 25,
+    "reviewed_count": 25,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Overview of Functional Cardiac Development full slide - Diagram.png",
+      "Fetal Circulation - Diagram.png",
+      "Pulmonary Vascular Resistance Fetus to Adult - Diagram.png",
+      "Transition to Neonatal Circulation full slide - Diagram.png",
+      "Pulmonary Surfactant Alveolar Surface Tension - Diagram.png",
+      "Summary of Transition to Neonatal Circulation - Diagram.png",
+      "Thermoregulation Control Pathways in Neonates - Diagram.png",
+      "Non-Shivering Thermogenesis via BAT full slide - Diagram.png",
+      "Bilirubin Metabolism - Diagram.png",
+      "Unconjugated vs Conjugated Bilirubin - Diagram.png",
+      "Neonatal Jaundice - Clinical Photo.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R7",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R7",
+    "secondary_crops_used": []
+  }
+}

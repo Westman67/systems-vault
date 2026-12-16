@@ -1,0 +1,4498 @@
+{
+ "source_path": "/Users/chriselwell/Desktop/Desktop Download/Basic-Science-and-Clinician-Case-Review.mp4",
+ "source_size": 168939096,
+ "source_sha256": "f4831ff9e139b74efcc8851a369b36519230596b75340a2721d3bb393428134e",
+ "duration_seconds": 6766.76,
+ "model": "small.en",
+ "library": "faster-whisper 1.2.1",
+ "language": "en",
+ "generated_at": "2026-11-27T19:25:16-05:00",
+ "note": "Machine transcript of the video audio. It is not a professor transcript and may contain recognition errors.",
+ "segments": [
+  {
+   "start": 2.86,
+   "end": 44.96,
+   "text": "Dr. Thompson is going to lead, and if there's any clinical aspects that I feel needs added"
+  },
+  {
+   "start": 44.96,
+   "end": 49.6,
+   "text": "I will be added, and there's some already thought through, and I'll talk at that time."
+  },
+  {
+   "start": 49.6,
+   "end": 57.0,
+   "text": "Yeah, I think the key thing to understand is there's no intent to present new information today,"
+  },
+  {
+   "start": 57.0,
+   "end": 65.12,
+   "text": "but a big intent of integrating that and how you would apply it to a case study. The cases were"
+  },
+  {
+   "start": 65.12,
+   "end": 72.84,
+   "text": "chosen relatively simple and straightforward. We're not asking for some, you know, dual problem to do"
+  },
+  {
+   "start": 72.84,
+   "end": 82.44,
+   "text": "it, but it would really help if it was interactive and give chances, provide some information. This"
+  },
+  {
+   "start": 82.44,
+   "end": 89.8,
+   "text": "will also help to straighten out the thought process as we go along. So I think there are nine cases"
+  },
+  {
+   "start": 89.8,
+   "end": 96.68,
+   "text": "altogether. Hopefully it'll be less than 10 minutes or so per case, hour and a half, and we'll be out."
+  },
+  {
+   "start": 96.68,
+   "end": 103.72,
+   "text": "There is a second lecture following at some point before lunch. But I'm not going to keep you long."
+  },
+  {
+   "start": 104.36,
+   "end": 110.44,
+   "text": "We'll go through the endocrine disease grid and quiz is posted. If you want to go through it,"
+  },
+  {
+   "start": 110.44,
+   "end": 115.56,
+   "text": "we can go through it, or if you look through it, no questions, I'll let you go early to study."
+  },
+  {
+   "start": 117.88,
+   "end": 125.48,
+   "text": "So I did post yesterday the cases just so you could have the text in front of you if you want"
+  },
+  {
+   "start": 125.56,
+   "end": 134.28,
+   "text": "to take notes on your whatever to do it. You can see the cases themselves, but take a quick read."
+  },
+  {
+   "start": 160.9,
+   "end": 166.74,
+   "text": "Do you want anyone to point out important points in this question? I'm going to ask them."
+  },
+  {
+   "start": 168.66,
+   "end": 172.74,
+   "text": "So what's the first thing you see here that you think is really abnormal?"
+  },
+  {
+   "start": 178.57,
+   "end": 184.97,
+   "text": "Prolactin, right? So you skipped through all of the things that were up here and immediately went"
+  },
+  {
+   "start": 184.97,
+   "end": 192.65,
+   "text": "to prolactin. I will point out that generally you wouldn't have this until after you looked at that"
+  },
+  {
+   "start": 193.37,
+   "end": 205.37,
+   "text": "and ordered these. So anything up here that you feel is unusual? Visual problems, headaches?"
+  },
+  {
+   "start": 206.09,
+   "end": 213.94,
+   "text": "Prior to that? Right. And the 42-year-old man, right?"
+  },
+  {
+   "start": 215.14,
+   "end": 222.58,
+   "text": "This is key. So this is suggesting what? What's the main controller over a sexual desire,"
+  },
+  {
+   "start": 222.58,
+   "end": 231.59,
+   "text": "erection, and things? Or does this originate? It could be testosterone, but it's a hypothalamic,"
+  },
+  {
+   "start": 231.59,
+   "end": 239.11,
+   "text": "pituitary axis type thing involving the gonadal thing. So that's what would lead you to think"
+  },
+  {
+   "start": 239.11,
+   "end": 248.15,
+   "text": "that this really is a real problem and to look at these. So down here, the testosterone levels"
+  },
+  {
+   "start": 248.15,
+   "end": 253.91,
+   "text": "are low and prolactin levels are high. So what are you thinking?"
+  },
+  {
+   "start": 254.79,
+   "end": 258.63,
+   "text": "So even prior to that, I would say you're taking history and examining."
+  },
+  {
+   "start": 259.43,
+   "end": 263.67,
+   "text": "There's another couple of clues there, right? So just keep that in mind. So that will guide"
+  },
+  {
+   "start": 263.67,
+   "end": 270.63,
+   "text": "you to order what labs need to be done. Right. So ionicomastia, galactorrhea, these are all"
+  },
+  {
+   "start": 270.63,
+   "end": 275.67,
+   "text": "things that's your key to it. So what would be your preliminary diagnosis? Where is my"
+  },
+  {
+   "start": 277.67,
+   "end": 293.34,
+   "text": "get to the cut through the chase person here? Yes, ma'am. Functional? I think I just didn't"
+  },
+  {
+   "start": 293.34,
+   "end": 304.31,
+   "text": "hear you. Okay. Functional pituitary anion with the lactotropes. We might call that a prolactinoma."
+  },
+  {
+   "start": 304.31,
+   "end": 311.19,
+   "text": "Is that what you're going with? Okay. So pretty good. I think it's a prolactin secreting tumor."
+  },
+  {
+   "start": 311.75,
+   "end": 318.07,
+   "text": "And how will we treat this? So this is one tumor. It's about your exams real life. Please do not"
+  },
+  {
+   "start": 318.07,
+   "end": 325.03,
+   "text": "send them to a surgeon. This is one tumor. You might not need surgery. It responds very well"
+  },
+  {
+   "start": 325.03,
+   "end": 331.11,
+   "text": "to cabergulin is what we use because it's once or twice a week or bromocryptin, but it's daily."
+  },
+  {
+   "start": 331.11,
+   "end": 336.79,
+   "text": "It responds very well. Very, very, very rarely they need surgery. But I want to ask a question."
+  },
+  {
+   "start": 336.79,
+   "end": 341.67,
+   "text": "Why didn't you think that it was a medication causing hyperlactin or any other causes of"
+  },
+  {
+   "start": 341.67,
+   "end": 357.48,
+   "text": "hyperlactin? What clued you into directly to a prolactinoma? Visual problems. And what kind"
+  },
+  {
+   "start": 357.48,
+   "end": 364.04,
+   "text": "of visual problems? Like you would send him to optometrist or ophthalmologist and what"
+  },
+  {
+   "start": 364.04,
+   "end": 370.2,
+   "text": "will they report in the visual field testing? Yeah. So pay attention to that. If it shows up"
+  },
+  {
+   "start": 370.2,
+   "end": 375.88,
+   "text": "anywhere in the exam quiz, keep that in mind. It need not be prolactinoma. All it says is some"
+  },
+  {
+   "start": 375.88,
+   "end": 381.08,
+   "text": "enlargement of the center pituitary because the optic nerves cross, right? So is there anything"
+  },
+  {
+   "start": 381.08,
+   "end": 391.27,
+   "text": "else that you could think of that would cause a hyperlactinemia? What normally controls prolactin"
+  },
+  {
+   "start": 391.27,
+   "end": 398.68,
+   "text": "release, right? So the inhibitory factors from the hypothalamus. So certain drugs"
+  },
+  {
+   "start": 400.04,
+   "end": 408.2,
+   "text": "that somebody was taking dopamine, for example, or blocking this dopamine production. So you want"
+  },
+  {
+   "start": 408.2,
+   "end": 412.12,
+   "text": "to ask questions about doing it. But what we usually see is the antipsychotics, like"
+  },
+  {
+   "start": 413.88,
+   "end": 417.8,
+   "text": "we are kind of going to the second generation, but there are still patients managed on this."
+  },
+  {
+   "start": 417.8,
+   "end": 423.16,
+   "text": "So history of medications, very, very important. And what do you expect as a result of this"
+  },
+  {
+   "start": 423.16,
+   "end": 433.32,
+   "text": "medication? What changes you might see from a symptomatic standpoint? Let's say four weeks"
+  },
+  {
+   "start": 433.32,
+   "end": 445.32,
+   "text": "go by. You expect the prolactin level to come down, right? What else? What's that?"
+  },
+  {
+   "start": 447.08,
+   "end": 451.88,
+   "text": "Yeah. So the vision also improves. And if it's a female, so this is like hypogonadism. If you"
+  },
+  {
+   "start": 451.96,
+   "end": 456.2,
+   "text": "look at the testosterone, that's also low, right? So the visual fields come back,"
+  },
+  {
+   "start": 456.2,
+   "end": 462.28,
+   "text": "the hypogonadism improves. And if it's a female, they present with amenorrhea,"
+  },
+  {
+   "start": 462.28,
+   "end": 466.68,
+   "text": "and the menstrual cycles will resume. So you will see all that. So doing follow up,"
+  },
+  {
+   "start": 466.68,
+   "end": 470.52,
+   "text": "keep all that in mind. If something is not improving, pay attention."
+  },
+  {
+   "start": 471.16,
+   "end": 481.48,
+   "text": "So what is the basis of the hypogonadism? All right. So prolactin suppresses gonadotropin"
+  },
+  {
+   "start": 481.48,
+   "end": 488.6,
+   "text": "releasing hormone. This is sort of illustrated here. We didn't talk about it as much, but this"
+  },
+  {
+   "start": 488.6,
+   "end": 495.16,
+   "text": "seems to involve prolactin working through the kisspeptin, right? In reproductive, you talked"
+  },
+  {
+   "start": 495.16,
+   "end": 502.04,
+   "text": "about kisspeptin and the hypothalamus being one of the key peptides that lead to control"
+  },
+  {
+   "start": 502.04,
+   "end": 507.96,
+   "text": "the gonadotropic releasing hormone. It may just change the frequency, the pulsations,"
+  },
+  {
+   "start": 507.96,
+   "end": 516.28,
+   "text": "and this can lead to an infertility because of inappropriate effects to control FSHLH to do this,"
+  },
+  {
+   "start": 516.28,
+   "end": 520.76,
+   "text": "right? So. Was it all covered into production? All the receptors, the kisspeptin."
+  },
+  {
+   "start": 524.82,
+   "end": 531.06,
+   "text": "Okay. As the tumor grows inside, what other factor might result in a decrease"
+  },
+  {
+   "start": 531.06,
+   "end": 540.23,
+   "text": "in the release of other pituitary hormones? Yeah, yeah. You could begin to have some type of"
+  },
+  {
+   "start": 540.23,
+   "end": 547.51,
+   "text": "destruction of this hypothalamal hypophyllia portal system. Remember, the hypothalamus communicates"
+  },
+  {
+   "start": 547.51,
+   "end": 553.67,
+   "text": "with the anterior pituitary through this blood supply, this portal system to do it. If the"
+  },
+  {
+   "start": 553.67,
+   "end": 561.67,
+   "text": "tumor got really big, it can begin to mechanically interfere with that, and you begin to see really"
+  },
+  {
+   "start": 561.67,
+   "end": 572.07,
+   "text": "a pan-hypopituitarism. Now, be careful because pan-hypopituitary is hypo on everything except"
+  },
+  {
+   "start": 573.75,
+   "end": 580.55,
+   "text": "prolactin, right? So, prolactin levels would tend to go up, so they can begin to contribute to"
+  },
+  {
+   "start": 582.15,
+   "end": 587.75,
+   "text": "this type of increase that's going on. All right. One more thing I want to add. The"
+  },
+  {
+   "start": 587.83,
+   "end": 592.31,
+   "text": "posterior pituitary function won't, like, you know, we don't see that often. So,"
+  },
+  {
+   "start": 592.31,
+   "end": 599.59,
+   "text": "there's a quiz in the, I think it's endocrine disease grid. So, that is, like, this is the"
+  },
+  {
+   "start": 599.59,
+   "end": 609.85,
+   "text": "aspect that is highlighted there. So, here we have a 51-year-old previously healthy man"
+  },
+  {
+   "start": 609.85,
+   "end": 616.01,
+   "text": "visits the primary care physician with the complaints of changes in the appearance of his"
+  },
+  {
+   "start": 616.01,
+   "end": 625.82,
+   "text": "face. Specifically, he is unhappy with recent increases in the size and shape of both his"
+  },
+  {
+   "start": 625.82,
+   "end": 633.02,
+   "text": "nose and ears. Later in his presentation, he states that he recently had to have his wedding ring"
+  },
+  {
+   "start": 633.82,
+   "end": 639.66,
+   "text": "removed because it was compressing his finger to the point of causing a sensory disturbance."
+  },
+  {
+   "start": 640.62,
+   "end": 646.86,
+   "text": "Notably, he states that he has not regained full sensation of several of the fingers"
+  },
+  {
+   "start": 647.42,
+   "end": 651.02,
+   "text": "in his right hand following the removal of the ring. On physical examination,"
+  },
+  {
+   "start": 651.66,
+   "end": 657.66,
+   "text": "the physician finds a man who peers his age with a distinct facial morphology,"
+  },
+  {
+   "start": 658.3,
+   "end": 665.02,
+   "text": "including a large, bulbous nose, enlarged oracles, and a protruding jaw. His hands are"
+  },
+  {
+   "start": 665.1,
+   "end": 672.06,
+   "text": "disproportionately large with sausage-shaped fingers. On neurologic examination, the only"
+  },
+  {
+   "start": 672.06,
+   "end": 682.62,
+   "text": "abnormal finding is decreased vision in both temporal fields. So, what's your first concern here?"
+  },
+  {
+   "start": 685.69,
+   "end": 694.81,
+   "text": "Okay? So, you once again jump through 21 thought processes. Went right for answer C on the exam"
+  },
+  {
+   "start": 694.81,
+   "end": 702.65,
+   "text": "to do this. What about changes in the appearance of his face? Very few patients will come in and"
+  },
+  {
+   "start": 702.65,
+   "end": 707.61,
+   "text": "say, you know, I think I have acromegalate today. But they do notice these changes."
+  },
+  {
+   "start": 708.25,
+   "end": 713.21,
+   "text": "And I see pediatric patients, they don't present like this. So, what changes do you think"
+  },
+  {
+   "start": 713.21,
+   "end": 722.36,
+   "text": "you might see? Yeah, rapid growth in height compared to, they are supposed to follow a"
+  },
+  {
+   "start": 722.36,
+   "end": 727.96,
+   "text": "certain percentile. And there is a calculation based on the pattern to the heights,"
+  },
+  {
+   "start": 727.96,
+   "end": 733.48,
+   "text": "they will just shoot past that. The weight does not go up that much, but the height proportion"
+  },
+  {
+   "start": 733.48,
+   "end": 739.4,
+   "text": "goes up significantly. And what else? And again, this is a 51-year-old, so."
+  },
+  {
+   "start": 741.0,
+   "end": 749.22,
+   "text": "So, you know why that's happening? Why acromegali here and not in pediatrics? Yeah,"
+  },
+  {
+   "start": 749.22,
+   "end": 754.34,
+   "text": "the epiphysis is close, right? So, and also the growth hormone, I think, has more control over,"
+  },
+  {
+   "start": 754.34,
+   "end": 761.3,
+   "text": "this is my own thought process, more so on the membranous bones than the cartilaginous bones."
+  },
+  {
+   "start": 761.3,
+   "end": 766.18,
+   "text": "So, if you see growth hormone deficiency in kids, you see frontal, balsamic, all the things with"
+  },
+  {
+   "start": 766.18,
+   "end": 771.86,
+   "text": "the skull. And also when there is excess, you see the facial changes, the jaw changes instead."
+  },
+  {
+   "start": 773.78,
+   "end": 778.34,
+   "text": "So, the key thing is that once you have closure of the epiphasal plates,"
+  },
+  {
+   "start": 779.06,
+   "end": 785.14,
+   "text": "bone extension is no longer occurring, but the bones can thicken. And so, one of the things"
+  },
+  {
+   "start": 785.14,
+   "end": 790.5,
+   "text": "that is really noticeable is this change in the appearance of the face, particularly the cartilage"
+  },
+  {
+   "start": 791.3,
+   "end": 801.22,
+   "text": "regions to do this. So, the most likely, somebody said it, acromegaly, which is secondary to a growth"
+  },
+  {
+   "start": 801.22,
+   "end": 810.9,
+   "text": "hormone releasing neoplasm of some type to do it. And there are lots of hints here that acromegaly,"
+  },
+  {
+   "start": 810.9,
+   "end": 821.37,
+   "text": "what's causing the finger problems? Same thing, the fingers are not elongating, but they can get"
+  },
+  {
+   "start": 821.37,
+   "end": 828.33,
+   "text": "increased tissue being laid down and doing this. What do you think is causing the sensory problems"
+  },
+  {
+   "start": 828.33,
+   "end": 846.12,
+   "text": "in the fingers? What goes through the sides? Yeah, a big part is probably just the mechanical,"
+  },
+  {
+   "start": 846.12,
+   "end": 853.08,
+   "text": "you know, their nerves, like compression of the nerves to do this. So, they sort of go together."
+  },
+  {
+   "start": 854.68,
+   "end": 856.92,
+   "text": "Before that, oh yeah, I think this will answer it."
+  },
+  {
+   "start": 858.12,
+   "end": 861.0,
+   "text": "Where do you think this neoplasm might be located?"
+  },
+  {
+   "start": 864.68,
+   "end": 869.8,
+   "text": "Yeah, so the growth hormone releasing will most frequently occur in the anterior pituitary."
+  },
+  {
+   "start": 869.8,
+   "end": 876.84,
+   "text": "This would be the most likely to do that where the somatotropes are normally active releasing"
+  },
+  {
+   "start": 876.84,
+   "end": 883.16,
+   "text": "growth hormone. Tumors are often non-responsive. And I think one of the things to keep in mind is"
+  },
+  {
+   "start": 883.16,
+   "end": 889.72,
+   "text": "that whereas the normal somatotropes are under the control of what? From the periphery. What"
+  },
+  {
+   "start": 890.92,
+   "end": 897.56,
+   "text": "regulates the secretory activity of the somatotropes from the periphery under normal conditions?"
+  },
+  {
+   "start": 900.71,
+   "end": 909.19,
+   "text": "Yeah, IGF-1. Could be some growth hormone in a local short-loop feedback, but the peripheral"
+  },
+  {
+   "start": 909.19,
+   "end": 915.91,
+   "text": "regulation by IGF-1 or somatomedin C, both names, I don't know. Somatomedin C is old."
+  },
+  {
+   "start": 916.79,
+   "end": 923.67,
+   "text": "Somatomedin C is old, but so am I. So, these are the same chemical, right? So,"
+  },
+  {
+   "start": 924.31,
+   "end": 932.47,
+   "text": "I think IGF-1 has become the accepted term. It's the major one. What else do we use IGF-1 for"
+  },
+  {
+   "start": 933.11,
+   "end": 942.78,
+   "text": "when thinking about growth hormone? Yeah, it's a preferred index of growth hormone secretion"
+  },
+  {
+   "start": 942.78,
+   "end": 950.62,
+   "text": "because IGF-1 has a much longer half-life, hours as opposed to minutes for growth hormones. So,"
+  },
+  {
+   "start": 951.42,
+   "end": 957.34,
+   "text": "the problem with growth hormone is released in these cultural things. So, when you take a blood"
+  },
+  {
+   "start": 957.34,
+   "end": 961.98,
+   "text": "sample, are you at the top of the pulse, the bottom of the pulse, during the pulse, it's hard"
+  },
+  {
+   "start": 961.98,
+   "end": 972.14,
+   "text": "to do. So, one can look at IGF as sort of an integrated response. If it's altered, this"
+  },
+  {
+   "start": 972.14,
+   "end": 978.78,
+   "text": "suggests that you need to do follow-up, right? Because if IGF-1 is altered, there are a couple"
+  },
+  {
+   "start": 978.78,
+   "end": 985.9,
+   "text": "possibilities. One is growth hormone. The other is IGF, right? So, you don't want to do it. So,"
+  },
+  {
+   "start": 985.9,
+   "end": 992.38,
+   "text": "this is where one would probably order a stimulation test, which usually I think is"
+  },
+  {
+   "start": 992.38,
+   "end": 998.14,
+   "text": "amino acids. There are a couple of different, particularly in kids that they can do in the"
+  },
+  {
+   "start": 998.14,
+   "end": 1004.54,
+   "text": "old days when we were calling it somatomedin C, they would make them run up and down the stairs"
+  },
+  {
+   "start": 1004.54,
+   "end": 1011.98,
+   "text": "to get an exercise-stimulated test. But I think those, now it's more convenient and reproducible"
+  },
+  {
+   "start": 1011.98,
+   "end": 1018.86,
+   "text": "to do an actual stimulation test to do it. And you want to ask them what are the stimulus to"
+  },
+  {
+   "start": 1018.86,
+   "end": 1025.34,
+   "text": "make growth hormone? You covered it in one of the lectures. What are the stimulus to stimulus"
+  },
+  {
+   "start": 1025.34,
+   "end": 1034.66,
+   "text": "for the growth hormone secretion? Exercise. So, how are you feeling about tomorrow?"
+  },
+  {
+   "start": 1034.82,
+   "end": 1041.62,
+   "text": "This is for the test. I'm not sure whether you have a question tomorrow, but"
+  },
+  {
+   "start": 1041.62,
+   "end": 1048.3,
+   "text": "what are the stimulus for growth hormone secretion? When is it maximum? Yes. At the"
+  },
+  {
+   "start": 1048.3,
+   "end": 1057.82,
+   "text": "beginning of sleep, hypoglycemia, exercise. What's it? Yeah, puberty. But even in puberty,"
+  },
+  {
+   "start": 1057.82,
+   "end": 1063.26,
+   "text": "these factors matter. So, this is not for the exam, but for clinical practice. Whichever"
+  },
+  {
+   "start": 1063.26,
+   "end": 1068.14,
+   "text": "field you are, if you have any concerns about growth hormone deficiency or excess,"
+  },
+  {
+   "start": 1068.14,
+   "end": 1073.26,
+   "text": "do not get a random growth hormone level. It does not tell you anything. Even during hypoglycemia,"
+  },
+  {
+   "start": 1073.26,
+   "end": 1077.9,
+   "text": "it's one of those last hormones that get secreted. It's not one of the glucagon,"
+  },
+  {
+   "start": 1077.9,
+   "end": 1083.98,
+   "text": "the first ones. So, you cannot make a growth hormone deficiency based on low growth hormone"
+  },
+  {
+   "start": 1083.98,
+   "end": 1090.94,
+   "text": "during hypoglycemia. But you should know these stimulus, the sleep hypoglycemia exercise."
+  },
+  {
+   "start": 1091.74,
+   "end": 1097.98,
+   "text": "And in endocrine, it's very easy. So, if there is any deficiency that you're thinking of,"
+  },
+  {
+   "start": 1097.98,
+   "end": 1102.86,
+   "text": "you do a stimulation test. If anything is excess, you do a suppression test."
+  },
+  {
+   "start": 1104.06,
+   "end": 1107.5,
+   "text": "So, here, there's excess. So, you try to suppress it and see if it gets suppressed."
+  },
+  {
+   "start": 1107.5,
+   "end": 1112.86,
+   "text": "Same thing with pushing. You try to suppress it and see. So, it's very logical that way."
+  },
+  {
+   "start": 1113.98,
+   "end": 1118.86,
+   "text": "Another thing like the history is the key. So, that's why I quoted Osler here."
+  },
+  {
+   "start": 1118.86,
+   "end": 1124.06,
+   "text": "History, history, and more history. So, the neurological examination, the only abnormal"
+  },
+  {
+   "start": 1124.06,
+   "end": 1129.74,
+   "text": "finding is the decreased vision. So, that should, right now, in the exam, when you see the question,"
+  },
+  {
+   "start": 1129.74,
+   "end": 1136.06,
+   "text": "it's very straightforward. A real patient, 16-year-old, who was admitted like three months ago,"
+  },
+  {
+   "start": 1136.78,
+   "end": 1141.9,
+   "text": "had history of migraines, was seeing a neurologist, was being treated. And typical"
+  },
+  {
+   "start": 1141.9,
+   "end": 1149.34,
+   "text": "teenager does not complain. And to a point, he almost lost both sides of vision. He didn't"
+  },
+  {
+   "start": 1149.34,
+   "end": 1154.46,
+   "text": "think too much of it. He says, I can still see the center part. So, he went on. But the headaches"
+  },
+  {
+   "start": 1154.46,
+   "end": 1163.02,
+   "text": "got worse. And then they saw for some reason, like he got a scan. I think it was a CT or MRI."
+  },
+  {
+   "start": 1163.02,
+   "end": 1168.3,
+   "text": "And he had acromegaly. He did not have any of the features. So, I walked into the room."
+  },
+  {
+   "start": 1168.3,
+   "end": 1174.78,
+   "text": "He was very tall for a 16-year-old with big features. So, even before the suspicion, I'm"
+  },
+  {
+   "start": 1174.78,
+   "end": 1181.58,
+   "text": "like, are you abnormally tall? They're like, oh, no, the whole family is tall. Even the tall"
+  },
+  {
+   "start": 1181.58,
+   "end": 1188.38,
+   "text": "stature does not make you think. So, the headaches, that's how they don't give you this full story."
+  },
+  {
+   "start": 1188.38,
+   "end": 1192.7,
+   "text": "So, you have to keep asking. And if there's any suspicion, you have to follow through."
+  },
+  {
+   "start": 1192.7,
+   "end": 1198.46,
+   "text": "And he was also taking a compound, which I had not heard of at MK668 or something. So,"
+  },
+  {
+   "start": 1198.46,
+   "end": 1204.06,
+   "text": "when I Googled it, it's like a compound growth hormone. I did say that if you take it long term,"
+  },
+  {
+   "start": 1204.06,
+   "end": 1208.7,
+   "text": "it can stimulate pituitary glands. But he was not taking it for that long. He was taking creatinine."
+  },
+  {
+   "start": 1208.7,
+   "end": 1215.02,
+   "text": "And this one was only for a week. So, that was not the cause. And when you send it for pathology,"
+  },
+  {
+   "start": 1215.02,
+   "end": 1221.26,
+   "text": "it need not be just growth hormones. Sometimes it can have prolactin cells. But it might not be"
+  },
+  {
+   "start": 1221.34,
+   "end": 1227.26,
+   "text": "secreting growth hormone. So, it is still an acromegaly. But if in the question,"
+  },
+  {
+   "start": 1227.26,
+   "end": 1243.37,
+   "text": "if you see staining for those cells, pay attention to the history again. Yeah. So, then it is not,"
+  },
+  {
+   "start": 1247.1,
+   "end": 1253.02,
+   "text": "most of the time, it will suppress. So, this is a confirmatory. The new guidelines say,"
+  },
+  {
+   "start": 1253.02,
+   "end": 1257.74,
+   "text": "just IGF-1 alone is enough. If IGF-1 level is very high, like three times high,"
+  },
+  {
+   "start": 1257.74,
+   "end": 1263.1,
+   "text": "you're suspicious. So, you send them for scanning. I think that we are going to deal with that in"
+  },
+  {
+   "start": 1263.1,
+   "end": 1271.42,
+   "text": "the question. The clinical importance, this was not emphasized at all. But, again, clinical"
+  },
+  {
+   "start": 1271.42,
+   "end": 1276.14,
+   "text": "experience, I think you all at least need to know there are other conditions. So, history again is"
+  },
+  {
+   "start": 1276.14,
+   "end": 1283.5,
+   "text": "the key. So, if this person, okay, you diagnose acromegaly, don't be at the first diagnosis. Don't"
+  },
+  {
+   "start": 1283.5,
+   "end": 1291.18,
+   "text": "be happy with just that diagnosis. Ask for more symptoms. So, in this case, what in family history,"
+  },
+  {
+   "start": 1291.18,
+   "end": 1295.34,
+   "text": "what in personal history that you would ask for? He's a 51-year-old."
+  },
+  {
+   "start": 1297.26,
+   "end": 1300.46,
+   "text": "Do you want to say anything about this, Minh Wan and Carnegie?"
+  },
+  {
+   "start": 1300.46,
+   "end": 1313.24,
+   "text": "Yeah, that's what I'm getting to. You gave it away. Thyroid problems? MEN-1? What is MEN-1?"
+  },
+  {
+   "start": 1313.72,
+   "end": 1321.48,
+   "text": "Yeah, it's all PPP. Pituitary, pancreas, peptic ulcer, paraparoid, all the P's. So, one thing is,"
+  },
+  {
+   "start": 1321.48,
+   "end": 1328.28,
+   "text": "are you on any H2 blockers? Like, are you on any also medications? Have you had? So, just you can"
+  },
+  {
+   "start": 1328.28,
+   "end": 1333.48,
+   "text": "go back and review. Has he seen a gastroenterologist and it's on chronic and family history? So,"
+  },
+  {
+   "start": 1333.48,
+   "end": 1338.68,
+   "text": "you should ask. Anybody in the family has any tumor. So, they might not know the names. And"
+  },
+  {
+   "start": 1339.56,
+   "end": 1344.68,
+   "text": "nobody will say, oh, I have MEN-1. So, the clinical suspicion is very, very important. So,"
+  },
+  {
+   "start": 1344.68,
+   "end": 1349.72,
+   "text": "that's why even if it's probably not going to show up in your exam, just know that there are"
+  },
+  {
+   "start": 1349.72,
+   "end": 1356.04,
+   "text": "other syndromes that can present like this. And I have seen patients with colony complex."
+  },
+  {
+   "start": 1356.04,
+   "end": 1360.68,
+   "text": "They came to me for screening for thyroid cancer. So, you screen for other hormones as"
+  },
+  {
+   "start": 1360.68,
+   "end": 1366.28,
+   "text": "baseline. So, IGF-1 was very elevated and he did have. So, he did not have thyroid cancer. His"
+  },
+  {
+   "start": 1366.36,
+   "end": 1370.52,
+   "text": "mother and maternal grandmother passed away from thyroid cancer. So, that is what led to the"
+  },
+  {
+   "start": 1370.52,
+   "end": 1379.32,
+   "text": "referral. But he had high, very high IGF-1. And again, 16, 17 year old, tall, but no other"
+  },
+  {
+   "start": 1379.32,
+   "end": 1386.04,
+   "text": "features. So, it can be missed. So, just know that these exist. And then I think I did put"
+  },
+  {
+   "start": 1386.04,
+   "end": 1391.32,
+   "text": "it in your grid. So, you can kind of, when you go to clinicals, you can quiz your attendings if"
+  },
+  {
+   "start": 1391.32,
+   "end": 1400.01,
+   "text": "they are not thinking of this. So, how would you confirm the diagnosis? A little bit of what"
+  },
+  {
+   "start": 1400.01,
+   "end": 1407.94,
+   "text": "you were talking about already. So, that would be a good way to do it. That wouldn't necessarily"
+  },
+  {
+   "start": 1407.94,
+   "end": 1419.77,
+   "text": "confirm, but support. Yeah. So, I think you would do that. You could do the IGF-1. I think"
+  },
+  {
+   "start": 1419.77,
+   "end": 1428.57,
+   "text": "doing some type of MRI really is the clincher in doing this. You expect to see these kinds of"
+  },
+  {
+   "start": 1428.57,
+   "end": 1437.29,
+   "text": "tumors. The suppression tests would also be ordered in doing this. I was going to say that"
+  },
+  {
+   "start": 1438.65,
+   "end": 1445.45,
+   "text": "it is not atypical that when you have these cancerous tumors that they become what is called"
+  },
+  {
+   "start": 1445.45,
+   "end": 1452.97,
+   "text": "autologous. So, they don't respond to the normal feedback. We started talking about that with IGF-1."
+  },
+  {
+   "start": 1452.97,
+   "end": 1460.81,
+   "text": "They continue to just produce it. In fact, the production of the hormone tends to be"
+  },
+  {
+   "start": 1460.81,
+   "end": 1467.37,
+   "text": "proportional to size, to mass, because they are not under any kind of feedback regulation. So,"
+  },
+  {
+   "start": 1467.37,
+   "end": 1473.53,
+   "text": "that is fine in lots of these different tumors as the common feature of doing it."
+  },
+  {
+   "start": 1473.53,
+   "end": 1479.13,
+   "text": "So, the usual mechanism for hypothalamic control. I think we talked about this."
+  },
+  {
+   "start": 1479.37,
+   "end": 1486.25,
+   "text": "Normally, the hypothalamus is for growth hormone, sending out growth hormone, releasing"
+  },
+  {
+   "start": 1487.13,
+   "end": 1496.41,
+   "text": "hormone to do this. The pituitary is there. There is an inhibitory hormone, and there is some"
+  },
+  {
+   "start": 1497.37,
+   "end": 1504.17,
+   "text": "indication that the peripheral feedback through IGF-1 is to stimulate the inhibitor."
+  },
+  {
+   "start": 1506.55,
+   "end": 1513.35,
+   "text": "Okay. The net effect is inhibition of the hormone. So, this is..."
+  },
+  {
+   "start": 1513.35,
+   "end": 1518.07,
+   "text": "Yeah, that is the inhibitory somatostatin. What is the half-life of somatostatin"
+  },
+  {
+   "start": 1518.07,
+   "end": 1525.8,
+   "text": "in your body? Pardon me?"
+  },
+  {
+   "start": 1527.32,
+   "end": 1533.48,
+   "text": "Somatostatin. What is the half-life? Not very long. Any of these stimulatory hormones has to be"
+  },
+  {
+   "start": 1533.48,
+   "end": 1537.72,
+   "text": "quick, because they are responding. They are feedback. So, you cannot use that for treatment."
+  },
+  {
+   "start": 1537.72,
+   "end": 1544.12,
+   "text": "There is octreotide, but again, the action is small. So, you can use it for short term,"
+  },
+  {
+   "start": 1544.12,
+   "end": 1551.8,
+   "text": "but for long term, you use the analogs. So, those analogs are octreotide, landreotide. So,"
+  },
+  {
+   "start": 1551.8,
+   "end": 1557.96,
+   "text": "those are the ones that's used. It's not just from hypothalamus. Just so you know,"
+  },
+  {
+   "start": 1557.96,
+   "end": 1565.24,
+   "text": "it's a peptide hormone made in other GI tract. So, it's also important in neuroendocrine tumors."
+  },
+  {
+   "start": 1566.2,
+   "end": 1570.84,
+   "text": "I don't know whether it's step one, but step two, usually they ask carcinoid syndrome,"
+  },
+  {
+   "start": 1570.84,
+   "end": 1577.4,
+   "text": "those kind of things. So, there also this somatostatin could be a treatment. Just a thought,"
+  },
+  {
+   "start": 1577.4,
+   "end": 1582.28,
+   "text": "afterthought. What are the common functional pituitary tumors? There are many pituitary"
+  },
+  {
+   "start": 1583.48,
+   "end": 1587.4,
+   "text": "cells, right, anterior pituitary cells, which are the ones in the order, do you know?"
+  },
+  {
+   "start": 1587.4,
+   "end": 1596.71,
+   "text": "Correct. Second is this, growth hormone, acromegaly. Third one is Cushing's disease."
+  },
+  {
+   "start": 1597.91,
+   "end": 1605.11,
+   "text": "And then very rare is the gonadotropin producing the, yes, the TSH circulating tumors are there,"
+  },
+  {
+   "start": 1605.11,
+   "end": 1613.91,
+   "text": "but again, it comes lower down. But if you see any of these tumors, prolactinoma, acromegaly,"
+  },
+  {
+   "start": 1613.91,
+   "end": 1618.71,
+   "text": "prior to, practically you're not sending for surgery, but acromegaly, before sending for"
+  },
+  {
+   "start": 1618.71,
+   "end": 1633.42,
+   "text": "surgery, you want to measure all the baseline anterior pituitary hormones. Why? Yeah. Not even"
+  },
+  {
+   "start": 1633.42,
+   "end": 1637.34,
+   "text": "long term, short term too, right? Sometimes the shock, they can have the DI because of the"
+  },
+  {
+   "start": 1638.06,
+   "end": 1646.22,
+   "text": "pressure on the stock. What if there is, so you are seeing that patient post-stop."
+  },
+  {
+   "start": 1647.02,
+   "end": 1651.66,
+   "text": "What is the two important hormones that you don't want to miss? Make sure that's checked"
+  },
+  {
+   "start": 1651.66,
+   "end": 1669.7,
+   "text": "before you discharge the patient. Why G and RH? Why? Like I'm talking like life threatening."
+  },
+  {
+   "start": 1672.3,
+   "end": 1677.98,
+   "text": "ADS, yeah, but you are going to discharge. So if ADH deficiency, you will see, you will not,"
+  },
+  {
+   "start": 1677.98,
+   "end": 1683.42,
+   "text": "so if you are astute, you are measuring like an isonose, you will see, okay, the output is more,"
+  },
+  {
+   "start": 1683.42,
+   "end": 1688.06,
+   "text": "what's wrong? So you can, a couple of things you won't even suspect are the other two hormones"
+  },
+  {
+   "start": 1688.06,
+   "end": 1695.67,
+   "text": "that was not mentioned. Cortisol and thyroid hormone. You need to know, right? Because if"
+  },
+  {
+   "start": 1695.67,
+   "end": 1701.35,
+   "text": "you don't know cortisol deficiency, the ACTS deficiency leading to low cortisol, and you"
+  },
+  {
+   "start": 1701.35,
+   "end": 1706.95,
+   "text": "noticed thyroid, everybody runs thyroid. So let's say somebody ran thyroid, did not bother about"
+  },
+  {
+   "start": 1707.59,
+   "end": 1712.87,
+   "text": "cortisol. You will replace the thyroid hormone that will ramp up their metabolic system and they"
+  },
+  {
+   "start": 1712.87,
+   "end": 1720.31,
+   "text": "can lead to adrenal crisis. So very, very important, you have to replace steroids before thyroid hormone."
+  },
+  {
+   "start": 1720.31,
+   "end": 1725.03,
+   "text": "Otherwise, like you are anticipating trouble. And even if it is transient, it's okay to send"
+  },
+  {
+   "start": 1725.03,
+   "end": 1730.47,
+   "text": "them home on stress dose steroids because post-op, you won't catch it because the surgeons like to"
+  },
+  {
+   "start": 1730.47,
+   "end": 1735.03,
+   "text": "give dexamethasone. So while in the hospital, they look great. So baseline is important."
+  },
+  {
+   "start": 1735.03,
+   "end": 1743.35,
+   "text": "So it's a major physiological action of growth hormone that would be going on here."
+  },
+  {
+   "start": 1745.35,
+   "end": 1752.23,
+   "text": "Abnormal. What does growth hormone do? This is a 51-year-old. Presumably,"
+  },
+  {
+   "start": 1753.03,
+   "end": 1761.03,
+   "text": "they're not normally growing very much at this point. Trust me. What else does growth hormone"
+  },
+  {
+   "start": 1761.03,
+   "end": 1771.7,
+   "text": "do besides its growth promoting effects? Yeah, yeah. Sort of, we call it glucose sparing, right? So"
+  },
+  {
+   "start": 1772.5,
+   "end": 1778.5,
+   "text": "we talk about an normal individual that causes lipolysis, provides free fatty acids. This is"
+  },
+  {
+   "start": 1778.5,
+   "end": 1786.26,
+   "text": "an alternative for many tissues. They're using glucose and it decreases sensitivity to insulin"
+  },
+  {
+   "start": 1786.26,
+   "end": 1794.34,
+   "text": "and many peripheral tissues, particularly those that involve this GLUT4 transporter that's there."
+  },
+  {
+   "start": 1794.34,
+   "end": 1799.86,
+   "text": "Doesn't affect the brain, right? The brain transport, as far as I know, is not altered"
+  },
+  {
+   "start": 1800.42,
+   "end": 1806.58,
+   "text": "in any way by growth hormone of doing this. Because that's, again, because of the glute"
+  },
+  {
+   "start": 1806.58,
+   "end": 1809.78,
+   "text": "receptors, right? Like, you know, look through the, I think one of the quiz, look through it."
+  },
+  {
+   "start": 1809.78,
+   "end": 1813.62,
+   "text": "I think I put in like the different glute receptors. You should know which ones are"
+  },
+  {
+   "start": 1813.62,
+   "end": 1818.18,
+   "text": "insulin dependent, which ones are insulin independent, right? So for the one second,"
+  },
+  {
+   "start": 1818.18,
+   "end": 1823.78,
+   "text": "the brain are insulin independent because brain meets glucose at all times, right? So it's,"
+  },
+  {
+   "start": 1823.78,
+   "end": 1829.14,
+   "text": "I think of it as like BBV, the RBCs needed. The brain says, like very important ones. The"
+  },
+  {
+   "start": 1829.14,
+   "end": 1833.46,
+   "text": "nature has put it with the receptor without hormone control so that the glucose can get"
+  },
+  {
+   "start": 1833.46,
+   "end": 1837.86,
+   "text": "into the cells. So I think it's important to recognize, I mean, we talk about all these"
+  },
+  {
+   "start": 1837.86,
+   "end": 1843.7,
+   "text": "hormones as though they're all equal. That's not really the case. So you can live without"
+  },
+  {
+   "start": 1843.7,
+   "end": 1851.14,
+   "text": "growth hormone. You'll be short, but it's not an essential hormone to do it. So short stature,"
+  },
+  {
+   "start": 1851.14,
+   "end": 1857.54,
+   "text": "we call it pituitary dwarfs. Now, we don't call it extreme short stature. And extreme short stature,"
+  },
+  {
+   "start": 1858.34,
+   "end": 1864.74,
+   "text": "children to do this, their exercise tolerance even is very close to normal. A little bit of a"
+  },
+  {
+   "start": 1864.74,
+   "end": 1871.06,
+   "text": "decrease, but not much. So even though growth hormone is there and it's present in adults,"
+  },
+  {
+   "start": 1871.06,
+   "end": 1877.7,
+   "text": "it's certainly not essential. And the reason is lots of redundancy on the catabolic side, right?"
+  },
+  {
+   "start": 1877.7,
+   "end": 1887.62,
+   "text": "So for releasing these nutrients, the substrate for energy from stores, there's lots of things"
+  },
+  {
+   "start": 1887.62,
+   "end": 1894.5,
+   "text": "they can do, glucagon, epinephrine, as well as growth hormone. So these are usually not"
+  },
+  {
+   "start": 1894.5,
+   "end": 1900.66,
+   "text": "huge effects, even though they could be important. Okay. Can we go back a minute? Like I want to"
+  },
+  {
+   "start": 1900.66,
+   "end": 1907.94,
+   "text": "point two important things, one for the test, the lipolysis. And so it is preventing that,"
+  },
+  {
+   "start": 1907.94,
+   "end": 1914.02,
+   "text": "you should know. And also the dye, it leads to insulin resistance. So we covered that during"
+  },
+  {
+   "start": 1914.02,
+   "end": 1919.14,
+   "text": "puberty. They're growing, making growth hormone that is causing insulin resistance. And that is"
+  },
+  {
+   "start": 1919.14,
+   "end": 1927.22,
+   "text": "why one of the peak times of presentation of type 1 diabetes is puberty because the growth hormone"
+  },
+  {
+   "start": 1927.22,
+   "end": 1933.78,
+   "text": "causing insulin resistance. Makes sense? So insulin resistance, so it finds whatever insulin"
+  },
+  {
+   "start": 1933.78,
+   "end": 1939.46,
+   "text": "is there is not enough. So the pancreas that creeps more. Times are changing. So since that"
+  },
+  {
+   "start": 1939.46,
+   "end": 1947.7,
+   "text": "dwarfism name came, we don't use terms like mid-jet script and dwarfism anymore, like short stature,"
+  },
+  {
+   "start": 1947.7,
+   "end": 1956.1,
+   "text": "all that. And again, like I said, 90% of the diagnosis is made by history. And always think"
+  },
+  {
+   "start": 1956.1,
+   "end": 1960.82,
+   "text": "this is when you go into clinicals. So not for exams, but it will help you as a clinician,"
+  },
+  {
+   "start": 1961.54,
+   "end": 1966.58,
+   "text": "make the person or the family sitting in front of you comfortable. They're vulnerable. They're"
+  },
+  {
+   "start": 1966.58,
+   "end": 1972.18,
+   "text": "coming to you and you are at the privileged position to offer the medical help. So your"
+  },
+  {
+   "start": 1972.18,
+   "end": 1978.34,
+   "text": "body language, extremely important. If possible, sit down, try to talk at eye level because then"
+  },
+  {
+   "start": 1978.34,
+   "end": 1983.62,
+   "text": "they are comfortable. Then the history comes. Then you can narrow down the number of labs and"
+  },
+  {
+   "start": 1983.62,
+   "end": 1988.34,
+   "text": "tests ordered. And that will lead to the diagnosis. And again, as times are changing,"
+  },
+  {
+   "start": 1988.34,
+   "end": 1994.34,
+   "text": "we are learning more and more growth hormone, although it's not important for growth in adults."
+  },
+  {
+   "start": 1994.98,
+   "end": 2000.74,
+   "text": "It's now well recognized that it's important for cardiac function. So if somebody has"
+  },
+  {
+   "start": 2000.74,
+   "end": 2006.5,
+   "text": "hypopitutrism, not on a regular basis, but if they do have hypopitutrism,"
+  },
+  {
+   "start": 2006.5,
+   "end": 2010.58,
+   "text": "there is a very small dose of growth hormone that we give as adults for the"
+  },
+  {
+   "start": 2010.58,
+   "end": 2016.5,
+   "text": "cardio-protective effect and also the lipid disposition, like how the body handles fat."
+  },
+  {
+   "start": 2017.06,
+   "end": 2022.1,
+   "text": "So that is there. And again, if there is hypopitutrism, we did not cover congenital"
+  },
+  {
+   "start": 2022.1,
+   "end": 2028.34,
+   "text": "hypopitutrism at all during this course. But kids sometimes are born without those"
+  },
+  {
+   "start": 2028.34,
+   "end": 2034.1,
+   "text": "like pituitary interruption syndrome. So that track is not well developed, right?"
+  },
+  {
+   "start": 2034.1,
+   "end": 2038.98,
+   "text": "Or if there are transcription factors missing, they present with hypoglycemia"
+  },
+  {
+   "start": 2040.1,
+   "end": 2046.98,
+   "text": "in the neonatal period. So if anybody is going to OBGYN or pediatric field, if a child has"
+  },
+  {
+   "start": 2046.98,
+   "end": 2054.02,
+   "text": "jaundice and hypoglycemia, and if there's nystagmus, so that condition is called septo-optic"
+  },
+  {
+   "start": 2054.02,
+   "end": 2058.82,
+   "text": "dysplasia, they are growth hormone deficient. That is one condition where you start growth"
+  },
+  {
+   "start": 2058.82,
+   "end": 2064.5,
+   "text": "hormone in the newborn period, just so that they don't have hypoglycemia. Because unlike us,"
+  },
+  {
+   "start": 2065.06,
+   "end": 2071.54,
+   "text": "they don't starve. Their body does not have reserve to starve. So they eat every two hours."
+  },
+  {
+   "start": 2071.54,
+   "end": 2076.1,
+   "text": "So if they skip a feed, they can have severe hypoglycemia. So they have to be given all"
+  },
+  {
+   "start": 2076.1,
+   "end": 2080.98,
+   "text": "the replacement hormones, including growth hormone. So those are the two places where"
+  },
+  {
+   "start": 2080.98,
+   "end": 2088.34,
+   "text": "you might need growth hormone as an adult if you have hypopitutrism and as a newborn."
+  },
+  {
+   "start": 2089.06,
+   "end": 2097.26,
+   "text": "Again, hypopitutrism. So you need not have all the... Oh, you've been asked. Oh, okay. No,"
+  },
+  {
+   "start": 2097.26,
+   "end": 2099.98,
+   "text": "no. My hour is also yours. So you're welcome to stay."
+  },
+  {
+   "start": 2102.79,
+   "end": 2107.67,
+   "text": "A 12-year-old boy presents to the emergency department with complaints of weight loss,"
+  },
+  {
+   "start": 2107.67,
+   "end": 2116.55,
+   "text": "fatigue, polydipsia, exe-fertile phagia, exe-hunger, and all your excess urination."
+  },
+  {
+   "start": 2117.11,
+   "end": 2123.83,
+   "text": "The patient has no history of past medical problems. On examination, he is a thin,"
+  },
+  {
+   "start": 2123.83,
+   "end": 2130.39,
+   "text": "ill-appearing male with a lean body habit, and no acute distress with normal vital signs."
+  },
+  {
+   "start": 2131.11,
+   "end": 2137.67,
+   "text": "There have been only a couple of family members with diabetes, so there is a strong family history"
+  },
+  {
+   "start": 2137.67,
+   "end": 2146.79,
+   "text": "of autoimmune endocrine diseases. His examination is otherwise unremarkable. Your analysis reveals"
+  },
+  {
+   "start": 2146.79,
+   "end": 2154.07,
+   "text": "buccus area and a markedly elevated serum fasting level without a lot of thought what you're"
+  },
+  {
+   "start": 2154.07,
+   "end": 2163.35,
+   "text": "hearing diagnosis. So I think we can jump. There's enough information to do right of all."
+  },
+  {
+   "start": 2165.56,
+   "end": 2180.44,
+   "text": "Okay. But you have to tell me why too. But then it could be type two, right?"
+  },
+  {
+   "start": 2181.48,
+   "end": 2184.36,
+   "text": "They can present the same thing. And we are seeing type twos in children too,"
+  },
+  {
+   "start": 2184.36,
+   "end": 2194.41,
+   "text": "so it's not an adult in the family and the age, right? And we did not say anything about"
+  },
+  {
+   "start": 2195.37,
+   "end": 2198.01,
+   "text": "BMI, like, you know, insulin resistance features."
+  },
+  {
+   "start": 2198.65,
+   "end": 2208.01,
+   "text": "In fact, he's very thin. So one of the interesting things is while overweight obesity is a risk factor"
+  },
+  {
+   "start": 2208.01,
+   "end": 2214.01,
+   "text": "for developing diabetes, once diabetes is well established, it's kind of associated with"
+  },
+  {
+   "start": 2214.01,
+   "end": 2221.93,
+   "text": "weight loss. You need insulin to store triglycerides and adipose tissue in the absence"
+  },
+  {
+   "start": 2221.93,
+   "end": 2228.73,
+   "text": "of appropriate insulin. You're not storing away the fat. You begin to also disinhibit the"
+  },
+  {
+   "start": 2228.73,
+   "end": 2235.85,
+   "text": "hormone sensitive likely. So you begin to lose weight. So this is likely a type like diabetes"
+  },
+  {
+   "start": 2235.85,
+   "end": 2252.1,
+   "text": "with loss of beta cells and the pancreas. What is the cause of the hyperglycemia? Okay. All cells."
+  },
+  {
+   "start": 2252.1,
+   "end": 2260.26,
+   "text": "All right. So there are a select type, but the big part of storing it in even more important"
+  },
+  {
+   "start": 2260.26,
+   "end": 2266.5,
+   "text": "you need in adipose tissue, right? Remember, you have to have glucose uptake in adipose"
+  },
+  {
+   "start": 2266.5,
+   "end": 2273.22,
+   "text": "in order to synthesize the triglycerides. You need a sort of visceral phosphate background for"
+  },
+  {
+   "start": 2273.22,
+   "end": 2283.78,
+   "text": "the triglyceride. What about the brain? Yeah, it's insulin incidence. So the uptake across the"
+  },
+  {
+   "start": 2283.78,
+   "end": 2291.3,
+   "text": "blood-brain barrier is not there. It's not sensitive to be good. So you get it. The other"
+  },
+  {
+   "start": 2291.3,
+   "end": 2301.38,
+   "text": "one is glucagon. So normally insulin inhibits glucagon secretion. With the loss of insulin,"
+  },
+  {
+   "start": 2301.38,
+   "end": 2310.02,
+   "text": "that break, if you will, that inhibition is removed. The alpha cells in the pancreas actually"
+  },
+  {
+   "start": 2310.1,
+   "end": 2319.54,
+   "text": "have an insulin sensitive transport using glucose. So in order for the alpha cell to sense plasma"
+  },
+  {
+   "start": 2319.54,
+   "end": 2327.3,
+   "text": "glucose, it needs insulin. So without the insulin, glucose is not picking up. The alpha cell"
+  },
+  {
+   "start": 2328.58,
+   "end": 2336.34,
+   "text": "interprets that and an alpha cell interpret on its own, closing up. It interprets that"
+  },
+  {
+   "start": 2336.34,
+   "end": 2343.62,
+   "text": "it's hypoglycemia. So it releases glucagon. Now we have a double whammy, lack insulin effects to"
+  },
+  {
+   "start": 2343.62,
+   "end": 2350.74,
+   "text": "store it, and we're telling the liver to put out more glucose. So the hypoglycemia can be rapid"
+  },
+  {
+   "start": 2350.74,
+   "end": 2355.22,
+   "text": "and severe. Yeah, that's very important. And didn't you teach us that it's a paracrine effect,"
+  },
+  {
+   "start": 2355.22,
+   "end": 2361.86,
+   "text": "right? Paracrine. You taught in the first lecture that it was a paracrine effect, right? So"
+  },
+  {
+   "start": 2362.1,
+   "end": 2367.54,
+   "text": "again, the receptors, I touched upon it, very important. One, two, three, insulin-dependent,"
+  },
+  {
+   "start": 2368.1,
+   "end": 2378.66,
+   "text": "glute two, knot, and glute one is what cannot wait for insulin. So that's in brain, blood,"
+  },
+  {
+   "start": 2378.66,
+   "end": 2385.86,
+   "text": "and then baby, the placenta, right? Yeah. I think three, I don't know. I haven't seen much. So one,"
+  },
+  {
+   "start": 2385.86,
+   "end": 2396.28,
+   "text": "two. Yeah, but like the independent glucose, independent ones,"
+  },
+  {
+   "start": 2396.52,
+   "end": 2401.64,
+   "text": "I'm sorry, insulin-independent ones you need to know. And then the cells, again, you need to remember"
+  },
+  {
+   "start": 2401.64,
+   "end": 2406.52,
+   "text": "the brain and blood cells. Don't forget, do not need insulin, and it needs glucose,"
+  },
+  {
+   "start": 2406.52,
+   "end": 2411.64,
+   "text": "cannot utilize ketones. Every other organ can utilize ketones, the brain needs glucose."
+  },
+  {
+   "start": 2412.84,
+   "end": 2420.12,
+   "text": "Oh, and do you want to go over that hormone-sensitive light place, right? Like one more time. Yeah."
+  },
+  {
+   "start": 2420.92,
+   "end": 2426.76,
+   "text": "So typically, when we look at the outer place issues, there are two different light places."
+  },
+  {
+   "start": 2427.56,
+   "end": 2435.4,
+   "text": "In order to store triglycerides, we need to break plasma levels of triglycerides down"
+  },
+  {
+   "start": 2435.4,
+   "end": 2443.88,
+   "text": "to 3.8. So the plasma levels from the LDLs and so forth have to be degraded. That is the"
+  },
+  {
+   "start": 2443.88,
+   "end": 2451.08,
+   "text": "lipoprotein lipase down on the surface of endothelial cells lining the capillaries."
+  },
+  {
+   "start": 2451.08,
+   "end": 2457.72,
+   "text": "It breaks it down. Interesting that lipoprotein lipase is probably too large and out of those"
+  },
+  {
+   "start": 2457.72,
+   "end": 2466.44,
+   "text": "cells, it's a translocation to do it. And with insulin, the activity is up-regulated,"
+  },
+  {
+   "start": 2466.44,
+   "end": 2473.32,
+   "text": "whether it's war enzyme or a gene, it's not so clear, probably both things are going wrong."
+  },
+  {
+   "start": 2473.32,
+   "end": 2480.2,
+   "text": "So we break it down. Once it is stored as a triglyceride, in order to re-enter the"
+  },
+  {
+   "start": 2480.2,
+   "end": 2485.72,
+   "text": "file-sensitive violence, to be released is a different lipase, which is now called the"
+  },
+  {
+   "start": 2485.72,
+   "end": 2493.32,
+   "text": "hormone-sensitive lipase. The hormone-sensitive lipase is normally pivoted by insulin. So insulin"
+  },
+  {
+   "start": 2493.32,
+   "end": 2501.96,
+   "text": "promotes the uptake, stores, and blocks the release. The hormone lipase, hormone-sensitive,"
+  },
+  {
+   "start": 2501.96,
+   "end": 2510.12,
+   "text": "is stimulated, probably named by hormones. We put growth hormone, epinephrine. We can argue"
+  },
+  {
+   "start": 2510.12,
+   "end": 2517.8,
+   "text": "later on about glucagon. We take very high levels of glucagon, but certainly in some of these"
+  },
+  {
+   "start": 2518.36,
+   "end": 2527.0,
+   "text": "pathological states, you may have the effect. So under normal conditions, the uptake with insulin"
+  },
+  {
+   "start": 2527.0,
+   "end": 2532.76,
+   "text": "is promoted, and the breakdown is inhibited in some levels. All that stops the storage"
+  },
+  {
+   "start": 2532.76,
+   "end": 2540.36,
+   "text": "and promotes the release by disinhibiting the hormone-sensitive lipase. On top of that,"
+  },
+  {
+   "start": 2540.36,
+   "end": 2546.76,
+   "text": "we stimulate the lipase. So pay attention, insulin deficiency or insulin resistance."
+  },
+  {
+   "start": 2546.76,
+   "end": 2551.72,
+   "text": "So very important in the fatty liver, not only for exams if you're thinking research,"
+  },
+  {
+   "start": 2551.72,
+   "end": 2554.68,
+   "text": "very hot field, if anybody is doing that research."
+  },
+  {
+   "start": 2556.68,
+   "end": 2563.48,
+   "text": "So what other metabolites might also be abnormally elevated? We've alluded to that a little bit."
+  },
+  {
+   "start": 2565.8,
+   "end": 2574.12,
+   "text": "We had a case last week, all of the days emerging here, where you had diabetics,"
+  },
+  {
+   "start": 2574.12,
+   "end": 2586.52,
+   "text": "ketoacidosis. So diabetics, ketoacidosis. What is D? Hyperglycemia, keto, ketone bodies,"
+  },
+  {
+   "start": 2587.16,
+   "end": 2596.55,
+   "text": "acidosis. So DKA. So what happens? Bicarb, false. And then all the other, like potassium is low,"
+  },
+  {
+   "start": 2596.55,
+   "end": 2601.27,
+   "text": "and the pseudo-hyponatremia, the whole thing. I think it's important to recognize the source"
+  },
+  {
+   "start": 2602.07,
+   "end": 2609.75,
+   "text": "of the ketone bodies is largely from high levels of liver. High levels of free fatty acid"
+  },
+  {
+   "start": 2609.75,
+   "end": 2614.87,
+   "text": "going through beta-oxidation can lead to production of ketone bodies,"
+  },
+  {
+   "start": 2615.83,
+   "end": 2621.75,
+   "text": "lots of tissues, peripheral tissues, can utilize ketone bodies to some degree,"
+  },
+  {
+   "start": 2621.75,
+   "end": 2628.95,
+   "text": "usually not as location, even in long-term starvation and things. The brain can begin to"
+  },
+  {
+   "start": 2628.95,
+   "end": 2635.35,
+   "text": "use ketones to meet some of its demands. I think it's important to note that that's not"
+  },
+  {
+   "start": 2635.35,
+   "end": 2642.63,
+   "text": "a quick response. That could take the really adaptation to utilize the ketone ketones."
+  },
+  {
+   "start": 2652.79,
+   "end": 2657.11,
+   "text": "That's again, that growth hormone, because they start the rapid growth phase for insulin"
+  },
+  {
+   "start": 2657.11,
+   "end": 2662.95,
+   "text": "resistance. So whenever there's insulin resistance, so they can make insulin,"
+  },
+  {
+   "start": 2662.95,
+   "end": 2669.43,
+   "text": "but that's not enough. So first of all, the better cells in the pancreas is under autoimmune attack."
+  },
+  {
+   "start": 2669.43,
+   "end": 2674.15,
+   "text": "So the lymphocytes are getting infiltrated, so it is already finding it hard to secrete."
+  },
+  {
+   "start": 2674.15,
+   "end": 2679.11,
+   "text": "Now the demand is more. So every time you eat something, you need like two times,"
+  },
+  {
+   "start": 2679.11,
+   "end": 2685.51,
+   "text": "the three times the effect. So I think Dr. Moschman or Dr. Goldberg presented that graph."
+  },
+  {
+   "start": 2685.51,
+   "end": 2690.31,
+   "text": "You can go back and look. So by the time the manifestations come, they are in stage three"
+  },
+  {
+   "start": 2690.31,
+   "end": 2697.91,
+   "text": "already, but they do have antibodies, right? So the attack to the better cells start very early."
+  },
+  {
+   "start": 2697.91,
+   "end": 2704.79,
+   "text": "So there's stage one, stage two, stage three. By stage two, you can have that impaired fasting"
+  },
+  {
+   "start": 2704.79,
+   "end": 2709.27,
+   "text": "and impaired glucose tolerance. Do you remember the numbers that was covered too? What is impaired"
+  },
+  {
+   "start": 2709.27,
+   "end": 2720.36,
+   "text": "glucose tolerance? After 75 gram glucose load, two hour glucose between 140 to 200. Over 200"
+  },
+  {
+   "start": 2720.36,
+   "end": 2728.68,
+   "text": "diabetes, 140 to 200 impaired glucose tolerance test. Anything above 100 impaired fasting."
+  },
+  {
+   "start": 2728.68,
+   "end": 2735.88,
+   "text": "Above 100 impaired fasting with two hour glucose, 140 to 200 impaired glucose tolerance test and"
+  },
+  {
+   "start": 2735.88,
+   "end": 2742.52,
+   "text": "over 200 diabetes and serum glucose. So that's the reason. So the insulin resistance which starts"
+  },
+  {
+   "start": 2742.52,
+   "end": 2751.35,
+   "text": "with the growth hormone secretion and then that happens. What do you think the C-peptide"
+  },
+  {
+   "start": 2751.35,
+   "end": 2762.95,
+   "text": "levels will be? It will be really low, right? This is a beta cell problem, not producing insulin."
+  },
+  {
+   "start": 2763.67,
+   "end": 2768.39,
+   "text": "Every time you normally release an insulin, you release the connection peptide,"
+  },
+  {
+   "start": 2768.39,
+   "end": 2774.63,
+   "text": "that final degradation occurs in the secretory granules. So this would be, as you admit,"
+  },
+  {
+   "start": 2774.63,
+   "end": 2779.99,
+   "text": "to look at this with beta cells. I think it's important to recognize, you know, you don't have"
+  },
+  {
+   "start": 2779.99,
+   "end": 2785.75,
+   "text": "this autoimmune and today you're fine, tomorrow you have no beta cells. If it's a progressive"
+  },
+  {
+   "start": 2786.31,
+   "end": 2791.51,
+   "text": "take part that you were asking about the 12-year-olds, he probably had some"
+  },
+  {
+   "start": 2791.51,
+   "end": 2797.67,
+   "text": "nutrition fees for a long time. It's now just getting to the point where the symptoms are really"
+  },
+  {
+   "start": 2798.55,
+   "end": 2804.79,
+   "text": "here. And I'm going to stop it right there. And now we have ways to predict that so we can measure"
+  },
+  {
+   "start": 2804.79,
+   "end": 2809.59,
+   "text": "the antibodies. And if there are more than two or three antibodies, you can predict that this"
+  },
+  {
+   "start": 2810.23,
+   "end": 2814.87,
+   "text": "child might develop diabetes within this many years. There are medications now coming in the"
+  },
+  {
+   "start": 2814.87,
+   "end": 2820.55,
+   "text": "market and all these medications, a TZ, FDA approved one, all these new medications,"
+  },
+  {
+   "start": 2820.55,
+   "end": 2826.07,
+   "text": "what they are trying to do, preserve the C-peptide levels. So that is a marker, C-peptide, which is a"
+  },
+  {
+   "start": 2826.07,
+   "end": 2831.51,
+   "text": "part of the insulin molecule, right? It's a two peptides and it's a linkage, that's a C-peptide."
+  },
+  {
+   "start": 2832.15,
+   "end": 2838.95,
+   "text": "So for every molecule of insulin, how many molecule of C-peptide separated? One to one."
+  },
+  {
+   "start": 2839.91,
+   "end": 2845.03,
+   "text": "Remember, the half-life of C-peptide is much longer and it makes it easier to"
+  },
+  {
+   "start": 2845.99,
+   "end": 2852.23,
+   "text": "compare. So what are the normal factors that control insulin? You have to pick one,"
+  },
+  {
+   "start": 2852.23,
+   "end": 2860.15,
+   "text": "and you only get to pick one. What are you going to go with? Glucose. Okay? So I think one of the"
+  },
+  {
+   "start": 2860.15,
+   "end": 2865.11,
+   "text": "things that happens when we get these lectures, we talk about glucose, and then we talk about"
+  },
+  {
+   "start": 2865.11,
+   "end": 2871.67,
+   "text": "10 other things that can modulate it. And in your mind, these all begin to, it's not,"
+  },
+  {
+   "start": 2872.31,
+   "end": 2880.07,
+   "text": "these other factors are really modifiers to me. So serum glucose levels and trigger levels of C,"
+  },
+  {
+   "start": 2880.95,
+   "end": 2887.03,
+   "text": "these ingredients we talked about, the ingredients are getting a lot of play today, GLP1,"
+  },
+  {
+   "start": 2887.99,
+   "end": 2895.35,
+   "text": "GIP are in the news every time you turn on the TV. They are important, but they're modified,"
+  },
+  {
+   "start": 2896.15,
+   "end": 2905.03,
+   "text": "right? So they seem to modify the response to glucose. Dr. Towers talked to you a lot about"
+  },
+  {
+   "start": 2906.87,
+   "end": 2913.11,
+   "text": "the pharmacological therapeutics that are doing it, and they can be used to modify the insulin"
+  },
+  {
+   "start": 2913.11,
+   "end": 2920.87,
+   "text": "response. So for exams, I always climbed on the pharmacology. A few hours before,"
+  },
+  {
+   "start": 2920.87,
+   "end": 2928.41,
+   "text": "just go through it. I just want to fix this to get the questions to come up."
+  },
+  {
+   "start": 2934.41,
+   "end": 2942.01,
+   "text": "I thought you wanted this. The parents were talking about whether they could use other treatments."
+  },
+  {
+   "start": 2942.01,
+   "end": 2950.25,
+   "text": "Would a sulfonyl urea drug work in this patient? No, because sulfonyl urea drugs."
+  },
+  {
+   "start": 2954.65,
+   "end": 2962.81,
+   "text": "So be careful about sensitivity. Sulfonyl urea drugs are working on this"
+  },
+  {
+   "start": 2963.29,
+   "end": 2970.89,
+   "text": "potassium ATPase channel, actually a different binding site than ATP, but the same effect"
+  },
+  {
+   "start": 2970.89,
+   "end": 2977.37,
+   "text": "that it shuts off the channel, depolarizes the cell, leaves the calcium and the calcium triggers,"
+  },
+  {
+   "start": 2977.37,
+   "end": 2986.65,
+   "text": "the exocytosis of the granule. So it only is effective if there is insulin present in the"
+  },
+  {
+   "start": 2986.65,
+   "end": 2994.97,
+   "text": "secretory of granules. So it's not going to work. Just to help you remember, if you look at the 3D"
+  },
+  {
+   "start": 2994.97,
+   "end": 3001.69,
+   "text": "models, this KATP channels, the outside is the ATP, and the inside is SUR, that's sulfonyl urea."
+  },
+  {
+   "start": 3002.25,
+   "end": 3006.41,
+   "text": "So that's where it acts. So cursor is that receptor's name. So think of that picture,"
+  },
+  {
+   "start": 3006.41,
+   "end": 3013.21,
+   "text": "outside potassium and the inside is sulfonyl urea. So what other plasma electrolytes might be off?"
+  },
+  {
+   "start": 3015.21,
+   "end": 3018.25,
+   "text": "So glucose is clearly a problem, and we've talked about"
+  },
+  {
+   "start": 3019.77,
+   "end": 3024.44,
+   "text": "these kinds of things. What else might be possible in the case?"
+  },
+  {
+   "start": 3024.44,
+   "end": 3036.47,
+   "text": "You did this for sure, and the base value of the sulfonyl urea. Calcium? No, potassium. All the time."
+  },
+  {
+   "start": 3036.47,
+   "end": 3045.72,
+   "text": "Yep. We'll talk about it in a second. What else? Well, yes, if you have a ketoacidosis,"
+  },
+  {
+   "start": 3045.72,
+   "end": 3050.36,
+   "text": "you would expect the Bicot to be altered. What else is not so intuitive?"
+  },
+  {
+   "start": 3052.2,
+   "end": 3060.04,
+   "text": "Sodium. Now, sodium is really important here to do it. So in the acidosis, the calcium, sodium,"
+  },
+  {
+   "start": 3060.04,
+   "end": 3068.2,
+   "text": "osmolality, these are the big things. The sodium, apparently, or maybe an attempt of the body to"
+  },
+  {
+   "start": 3068.2,
+   "end": 3076.12,
+   "text": "normalize osmolality. So we can get really high glucose level, 400 or so. It actually is a"
+  },
+  {
+   "start": 3076.12,
+   "end": 3086.44,
+   "text": "significant osmotic agent. The body depends osmosis a lot, right? And so the high osmolality would take"
+  },
+  {
+   "start": 3087.0,
+   "end": 3094.76,
+   "text": "order out of cell, right, trying to do it. So one of the things in the control of ADH, for example,"
+  },
+  {
+   "start": 3094.76,
+   "end": 3104.92,
+   "text": "primary osmolality would be to result in a lower sodium. So most of the time, you get a glucose"
+  },
+  {
+   "start": 3104.92,
+   "end": 3111.24,
+   "text": "corrected sodium level that are really important. So I wouldn't give you the value here, but the"
+  },
+  {
+   "start": 3111.24,
+   "end": 3118.12,
+   "text": "other day in that case, if it was an adult, it was like 132. Normally, that would be pretty low,"
+  },
+  {
+   "start": 3118.12,
+   "end": 3126.92,
+   "text": "but that patient had a 450 milligrams per cent or something. Glucose, probably nothing"
+  },
+  {
+   "start": 3126.92,
+   "end": 3132.92,
+   "text": "wrong with the sodiums for that level of glucose. So you want to take that into consideration."
+  },
+  {
+   "start": 3132.92,
+   "end": 3137.64,
+   "text": "A couple of points. Calcium, remember, you need correction for abdomen, sodium,"
+  },
+  {
+   "start": 3137.64,
+   "end": 3142.76,
+   "text": "correction for triglycerides, and glucose. So that's something to remember. Pay attention to"
+  },
+  {
+   "start": 3142.76,
+   "end": 3149.16,
+   "text": "osmolality. In questions, I don't know, Chris, but like overall in exams, they like to quiz you"
+  },
+  {
+   "start": 3149.16,
+   "end": 3155.96,
+   "text": "based on that. Don't forget, there's DKA, but there's like hyperosmolar non-ketotic coma."
+  },
+  {
+   "start": 3155.96,
+   "end": 3159.96,
+   "text": "The clue there will be the osmolality. It will be very high, and the glucose will be high."
+  },
+  {
+   "start": 3159.96,
+   "end": 3165.8,
+   "text": "And they probably might give you a scenario which resembles a type 2, although type 1s can also"
+  },
+  {
+   "start": 3165.8,
+   "end": 3171.16,
+   "text": "present like that. But if you see a type 2 diabetes kind of picture, osmolality is very"
+  },
+  {
+   "start": 3171.16,
+   "end": 3177.0,
+   "text": "high, like 300 plus. Think of the hyperosmolar non-ketotic hyperglycemic coma."
+  },
+  {
+   "start": 3177.0,
+   "end": 3183.56,
+   "text": "And so what is the clue? Anyway, we talked about this in the movement. You have a whole"
+  },
+  {
+   "start": 3184.76,
+   "end": 3192.38,
+   "text": "taste reason in small group things. But start pregnant, and they're going to have to be given"
+  },
+  {
+   "start": 3192.38,
+   "end": 3201.26,
+   "text": "in. So GLP1s and things are not going to work because those act on beta cells. Here's the"
+  },
+  {
+   "start": 3201.26,
+   "end": 3208.54,
+   "text": "problem with the lack of beta cells. So ideal would probably be one of the pumps,"
+  },
+  {
+   "start": 3210.22,
+   "end": 3214.46,
+   "text": "continuous glucose monitor, and someday they're all going to be hooked together"
+  },
+  {
+   "start": 3214.46,
+   "end": 3217.1,
+   "text": "so they begin to look like an artificial handprint."
+  },
+  {
+   "start": 3217.74,
+   "end": 3223.98,
+   "text": "You're almost there. We're almost there. The CGM's are talking too. I don't know at your level,"
+  },
+  {
+   "start": 3223.98,
+   "end": 3230.7,
+   "text": "but if they give you a scenario, a child is on a pump, diabetes, but then it's throwing up"
+  },
+  {
+   "start": 3230.78,
+   "end": 3236.62,
+   "text": "and they give you an acidotic-like picture. The pumps can fail. That is one of the drawbacks."
+  },
+  {
+   "start": 3236.62,
+   "end": 3244.62,
+   "text": "They can become acidotic. They can develop DKA very fast. Why? There is no long-acting"
+  },
+  {
+   "start": 3244.62,
+   "end": 3250.78,
+   "text": "basal insulin on board in pumps. Pumps only give the short-acting insulin. So the long-acting"
+  },
+  {
+   "start": 3250.78,
+   "end": 3256.86,
+   "text": "insulin are for the exams. Glargine, Lantus, if you hear the name, Glargine, the trade name is"
+  },
+  {
+   "start": 3256.86,
+   "end": 3262.62,
+   "text": "Lantus. Levimer is another one. So those are the long-acting depot insulin, the 24-hour ones."
+  },
+  {
+   "start": 3262.62,
+   "end": 3265.9,
+   "text": "So that's not there in a pump. So if there's a kink to the site,"
+  },
+  {
+   "start": 3265.9,
+   "end": 3268.22,
+   "text": "before you know, they develop diabetes ketosis."
+  },
+  {
+   "start": 3268.22,
+   "end": 3273.34,
+   "text": "And it's important to remember insulin is always at basal level and normal."
+  },
+  {
+   "start": 3274.54,
+   "end": 3281.82,
+   "text": "I'll show you that when we talk about exercise, right? So at the basal level and during exercise,"
+  },
+  {
+   "start": 3281.82,
+   "end": 3286.78,
+   "text": "there's a fall in it. That can be really important. That decrease in insulin"
+  },
+  {
+   "start": 3287.98,
+   "end": 3290.7,
+   "text": "initially is as important as a rise in glucagon."
+  },
+  {
+   "start": 3291.74,
+   "end": 3297.5,
+   "text": "So maintaining a basal level is really key to promote that topic."
+  },
+  {
+   "start": 3297.5,
+   "end": 3301.74,
+   "text": "So for hypoglycemia review, Dr. Thompson's lecture, was it on the 9th?"
+  },
+  {
+   "start": 3301.74,
+   "end": 3304.46,
+   "text": "You gave the energy home use test this lecture. This is a lecture."
+  },
+  {
+   "start": 3305.1,
+   "end": 3310.3,
+   "text": "In that, I remember seeing a graph. It says which hormones go up and then you"
+  },
+  {
+   "start": 3310.3,
+   "end": 3315.42,
+   "text": "show a synergistic curve. I think epinephrine and cortisol."
+  },
+  {
+   "start": 3316.06,
+   "end": 3321.5,
+   "text": "Yeah. So that, go back, review that slide. It teaches you a lot on hypoglycemia,"
+  },
+  {
+   "start": 3321.5,
+   "end": 3323.1,
+   "text": "and it can help in exams."
+  },
+  {
+   "start": 3323.1,
+   "end": 3327.58,
+   "text": "Moving on. Phase four. Otherwise, would it be all day?"
+  },
+  {
+   "start": 3328.62,
+   "end": 3330.14,
+   "text": "No, I'm giving you my hour, remember?"
+  },
+  {
+   "start": 3330.14,
+   "end": 3332.38,
+   "text": "Yeah, but at this rate, it will be two a day."
+  },
+  {
+   "start": 3332.38,
+   "end": 3332.86,
+   "text": "We'll stop."
+  },
+  {
+   "start": 3333.5,
+   "end": 3338.06,
+   "text": "All right. A 46-year-old man presents to refinery care physicians for complaints of"
+  },
+  {
+   "start": 3338.06,
+   "end": 3344.22,
+   "text": "confusion, headache, disorientation, and visual difficulties in the morning upon awakening."
+  },
+  {
+   "start": 3345.5,
+   "end": 3351.66,
+   "text": "He also has episodes of fart complications, sweating, and tremor in the morning."
+  },
+  {
+   "start": 3352.38,
+   "end": 3358.78,
+   "text": "All the symptoms hugely resolved after he eats breakfast and do not recur unless he skips the"
+  },
+  {
+   "start": 3358.78,
+   "end": 3365.42,
+   "text": "meal. His physical examination is completely normal. A complete blood count is normal,"
+  },
+  {
+   "start": 3365.42,
+   "end": 3372.62,
+   "text": "and a basic metabolic panel reveals a fasting blood sugar of less than 50 milligrams per"
+  },
+  {
+   "start": 3372.62,
+   "end": 3381.9,
+   "text": "deciliter. In addition, it is found that insulin and C-peptide levels are elevated."
+  },
+  {
+   "start": 3383.42,
+   "end": 3386.86,
+   "text": "The patient denies any alcohol or drugs."
+  },
+  {
+   "start": 3388.46,
+   "end": 3399.5,
+   "text": "So what are you thinking? And why do you say that?"
+  },
+  {
+   "start": 3400.06,
+   "end": 3402.06,
+   "text": "So what are the key findings that you think?"
+  },
+  {
+   "start": 3409.98,
+   "end": 3418.06,
+   "text": "So these symptoms that present pretty consistent with hypoglycemia, hypoglycemia,"
+  },
+  {
+   "start": 3418.78,
+   "end": 3425.66,
+   "text": "succulent, right? So it's sort of the opposite of what we were just talking about in the"
+  },
+  {
+   "start": 3426.14,
+   "end": 3433.02,
+   "text": "cases to do it. What do you, the insulin, C-peptide levels are elevated. What is that?"
+  },
+  {
+   "start": 3437.61,
+   "end": 3444.49,
+   "text": "And that's key. In the previous one, no beta-cell, no C-peptide, no insulin. So here,"
+  },
+  {
+   "start": 3444.49,
+   "end": 3449.45,
+   "text": "your diagnosis is a hypo-insulinic condition."
+  },
+  {
+   "start": 3450.17,
+   "end": 3451.61,
+   "text": "Hypoglycemic."
+  },
+  {
+   "start": 3453.21,
+   "end": 3459.77,
+   "text": "Aver-insulinic, thank you. Insuloma, I was talking about hypoglycemia."
+  },
+  {
+   "start": 3461.77,
+   "end": 3468.57,
+   "text": "It's plantifications that we've never talked about. These are pretty rare, I think."
+  },
+  {
+   "start": 3470.25,
+   "end": 3474.65,
+   "text": "More rare than the lack of insulin doing it."
+  },
+  {
+   "start": 3474.65,
+   "end": 3479.29,
+   "text": "But surprisingly, last month, I saw a 14-year-old here and we diagnosed insulinoma."
+  },
+  {
+   "start": 3479.61,
+   "end": 3485.85,
+   "text": "Very, very rare. What if this patient comes, the same picture,"
+  },
+  {
+   "start": 3486.57,
+   "end": 3495.21,
+   "text": "insulin is high, but the C-peptide is low? What are you thinking? Yeah, exogenous. Just keep that in mind."
+  },
+  {
+   "start": 3495.21,
+   "end": 3495.71,
+   "text": "Overdose."
+  },
+  {
+   "start": 3497.93,
+   "end": 3502.97,
+   "text": "What do you think are causing the cognitive and neurological symptoms?"
+  },
+  {
+   "start": 3503.69,
+   "end": 3513.37,
+   "text": "Yeah, this is typically a hypoglycemia that leads to this. What is that to catapolomate?"
+  },
+  {
+   "start": 3513.37,
+   "end": 3521.66,
+   "text": "Because they have on pancreatic islets that may be spoken to."
+  },
+  {
+   "start": 3521.66,
+   "end": 3525.98,
+   "text": "Yeah, they've been to decrease, right? Increased epithetics, decrease insulin secretion."
+  },
+  {
+   "start": 3526.94,
+   "end": 3533.98,
+   "text": "That is going on. So they also stimulate glucidone. So it's the counterregulatory"
+  },
+  {
+   "start": 3534.86,
+   "end": 3539.1,
+   "text": "reaction that's going on. So think when you're scared and you're running away,"
+  },
+  {
+   "start": 3539.1,
+   "end": 3542.86,
+   "text": "or like, you know, light and fight response, this is the action that you want. So"
+  },
+  {
+   "start": 3543.74,
+   "end": 3546.3,
+   "text": "that's how catapolomates. What do you think is going on with cortisol?"
+  },
+  {
+   "start": 3546.3,
+   "end": 3556.73,
+   "text": "Well, probably for long, fast, just equal time to the physical cortisol."
+  },
+  {
+   "start": 3562.33,
+   "end": 3568.41,
+   "text": "Probably continue the following normal basal pattern. Remember, cortisol is a steroid"
+  },
+  {
+   "start": 3568.41,
+   "end": 3576.57,
+   "text": "hormone. It's not going to be a quick responder. So what do you think is going on? Why is this"
+  },
+  {
+   "start": 3576.57,
+   "end": 3581.21,
+   "text": "particular talking about in the morning?"
+  },
+  {
+   "start": 3586.09,
+   "end": 3593.93,
+   "text": "Yeah, it's sort of like fast overnight. So he's waking up hypoglycemic to do it."
+  },
+  {
+   "start": 3593.93,
+   "end": 3600.01,
+   "text": "Cortisol levels are often feet early, early morning, late night, to do things so they're not"
+  },
+  {
+   "start": 3600.81,
+   "end": 3606.17,
+   "text": "probably still follow a fairly normal pattern to do this of responding to stress."
+  },
+  {
+   "start": 3606.17,
+   "end": 3611.69,
+   "text": "I think the key thing about cortisol, it's absolutely essential. In the absence of cortisol,"
+  },
+  {
+   "start": 3611.69,
+   "end": 3619.77,
+   "text": "you got 24 hours, something like that. So cortisol is essential, but it need not change."
+  },
+  {
+   "start": 3619.77,
+   "end": 3627.21,
+   "text": "This is that figure of synergism. Cortisol allows these other hormones to have a fairly normal"
+  },
+  {
+   "start": 3627.85,
+   "end": 3634.01,
+   "text": "response. And why is this pretty good at having a heart top to face?"
+  },
+  {
+   "start": 3646.42,
+   "end": 3651.62,
+   "text": "Yeah, well, indoor, well, associated with the hypoglycemia."
+  },
+  {
+   "start": 3651.62,
+   "end": 3657.86,
+   "text": "Actually, the next one is also called hypoglycemia."
+  },
+  {
+   "start": 3664.58,
+   "end": 3670.18,
+   "text": "Yeah, so I doubt that that's the case. I don't think it would be superior."
+  },
+  {
+   "start": 3670.9,
+   "end": 3680.5,
+   "text": "Probably a result of catecholines, right? So if you have hypoglycemia, this is viewed as a stress"
+  },
+  {
+   "start": 3680.5,
+   "end": 3688.66,
+   "text": "by the body. And the stress, one of the things would be to accredate the sympathetic nervous system,"
+  },
+  {
+   "start": 3689.38,
+   "end": 3696.34,
+   "text": "inhibit insulin, stimulate glucagon to help overcome the hypoglycemia. Catechola means"
+  },
+  {
+   "start": 3696.34,
+   "end": 3700.74,
+   "text": "sympathetic goes through a lot of places, not localized just to the beta cell."
+  },
+  {
+   "start": 3701.38,
+   "end": 3709.46,
+   "text": "So this can trigger complications just as a normal response to catecholines."
+  },
+  {
+   "start": 3710.66,
+   "end": 3713.62,
+   "text": "Yeah, I was thinking in terms of potassium. We do see lower protasms,"
+  },
+  {
+   "start": 3713.62,
+   "end": 3718.02,
+   "text": "but I've never seen them complain about heart palpitations from the potassium."
+  },
+  {
+   "start": 3720.9,
+   "end": 3724.66,
+   "text": "I don't know. Maybe it does not have that much of an effect in the arrhythmia."
+  },
+  {
+   "start": 3728.63,
+   "end": 3733.67,
+   "text": "Probably, yeah, I have not. In isolation, I haven't seen that. They complain about it."
+  },
+  {
+   "start": 3733.67,
+   "end": 3738.55,
+   "text": "Because in hemonchids, we do cableis all the time, but hypoglycemia definitely."
+  },
+  {
+   "start": 3739.51,
+   "end": 3748.1,
+   "text": "So we have a 15-year-old woman referred to in terms because of high calcium levels"
+  },
+  {
+   "start": 3748.82,
+   "end": 3756.5,
+   "text": "found during treatment for a fracture per piece, which was fractured at the mid-shaft by depression."
+  },
+  {
+   "start": 3757.06,
+   "end": 3762.5,
+   "text": "The injury should not have been severe enough to break the bone. During treatment, the patient"
+  },
+  {
+   "start": 3762.5,
+   "end": 3768.42,
+   "text": "was noticed at high calcium levels and was referred for further studies. The patient"
+  },
+  {
+   "start": 3768.42,
+   "end": 3774.42,
+   "text": "appeared healthy and exercised regularly before the injury. The left femur is immobilized,"
+  },
+  {
+   "start": 3774.98,
+   "end": 3782.18,
+   "text": "and the injury appears to be healing well. Vital signs, 37 degrees, 80 per minute pulse rate,"
+  },
+  {
+   "start": 3782.18,
+   "end": 3788.5,
+   "text": "respiratory rate, 15, blood pressure, I think it was 76, biomescent is at 6.6."
+  },
+  {
+   "start": 3790.18,
+   "end": 3791.54,
+   "text": "All is good to me."
+  },
+  {
+   "start": 3792.5,
+   "end": 3802.26,
+   "text": "The last analysis showed serum calcium at 14.2. Normal is 8 to 10. Phosphate level is 2.1."
+  },
+  {
+   "start": 3803.54,
+   "end": 3816.58,
+   "text": "It normally is 3, so we have hypercalcemia and hypo-phosphatemia. PTH levels are 220."
+  },
+  {
+   "start": 3817.54,
+   "end": 3830.55,
+   "text": "So what are your thoughts here? First of all, there was a hyperparathyroidism,"
+  },
+  {
+   "start": 3830.55,
+   "end": 3836.71,
+   "text": "but that would be key. How would that fit in with the symptoms that are due?"
+  },
+  {
+   "start": 3845.59,
+   "end": 3852.63,
+   "text": "So you can certainly get a low bone density. A low bone density would give the patient"
+  },
+  {
+   "start": 3852.79,
+   "end": 3863.03,
+   "text": "a low bone density towards fractures of doing so. What is the most likely? This is probably a"
+  },
+  {
+   "start": 3863.03,
+   "end": 3876.81,
+   "text": "primary hyperparathyroidism that's associated with it while trying it. So is high PTH normal"
+  },
+  {
+   "start": 3878.01,
+   "end": 3880.89,
+   "text": "in this state? No."
+  },
+  {
+   "start": 3881.61,
+   "end": 3886.89,
+   "text": "But high PTH could be due to many things. Remember, PTH resistance can present like this."
+  },
+  {
+   "start": 3886.89,
+   "end": 3891.93,
+   "text": "So that is where the history is important. So if Dr. Thompson did not show you the labs,"
+  },
+  {
+   "start": 3891.93,
+   "end": 3896.41,
+   "text": "based on the history, you have to kind of start thinking. Then you get these levels."
+  },
+  {
+   "start": 3897.93,
+   "end": 3903.45,
+   "text": "And the key is that it's primary, so the way I think about this is I look to see whether"
+  },
+  {
+   "start": 3903.45,
+   "end": 3912.17,
+   "text": "the endocrine gland is responding normally or admiral. So this is an abnormal response to the"
+  },
+  {
+   "start": 3912.17,
+   "end": 3923.38,
+   "text": "parathyroidism. You would expect PTH secretion with hypercalatinia to be really low. So this is"
+  },
+  {
+   "start": 3923.38,
+   "end": 3931.46,
+   "text": "an abnormal response to primary. There are secondary responses. What might cause a secondary"
+  },
+  {
+   "start": 3933.14,
+   "end": 3940.34,
+   "text": "hyperparathyroidism? What is secondary response?"
+  },
+  {
+   "start": 3944.02,
+   "end": 3951.86,
+   "text": "Something outside of the parathyroid. The parathyroid gland is probably responding"
+  },
+  {
+   "start": 3951.86,
+   "end": 3962.58,
+   "text": "normally to an outside of the gland abnormality. So this is often showing up in renal failure."
+  },
+  {
+   "start": 3962.58,
+   "end": 3967.94,
+   "text": "Why renal failure? What would be an abnormality that we think about?"
+  },
+  {
+   "start": 3968.34,
+   "end": 3970.34,
+   "text": "Black evacuation, vitamin B."
+  },
+  {
+   "start": 3970.34,
+   "end": 3975.46,
+   "text": "Vitamin B, right. That would be the first thing to think about. And what is the role of the"
+  },
+  {
+   "start": 3975.46,
+   "end": 3986.86,
+   "text": "kidney in controlling the possible separation of the two? So now we've got a renal filtration,"
+  },
+  {
+   "start": 3986.86,
+   "end": 3993.34,
+   "text": "reabsorption problem, as well as a hormone synthesis problem. All of these could lead to"
+  },
+  {
+   "start": 3994.3,
+   "end": 4001.42,
+   "text": "secondary stimulation of the parathyroid. But in that case, secondary, the parathyroid gland"
+  },
+  {
+   "start": 4001.42,
+   "end": 4007.18,
+   "text": "is kind of doing what it's told to do. It's responding to the prevailing levels of"
+  },
+  {
+   "start": 4007.18,
+   "end": 4012.54,
+   "text": "calcium preparing the normal way. So like Dr. Thompson asked, what is the major stimulus"
+  },
+  {
+   "start": 4012.54,
+   "end": 4017.18,
+   "text": "for insulin production? It's glucose. So what is the major stimulus for PTH production?"
+  },
+  {
+   "start": 4018.38,
+   "end": 4023.18,
+   "text": "Calcium, right? So that's how you kind of think. It was a major response to elevated"
+  },
+  {
+   "start": 4023.82,
+   "end": 4048.46,
+   "text": "plasma calcium. Elevated plasma calcium levels should do two things. Lower PTH, and if high enough,"
+  },
+  {
+   "start": 4051.1,
+   "end": 4056.7,
+   "text": "you might get some calcitonin rules. I want to be really careful. Calcitonin is one of those,"
+  },
+  {
+   "start": 4056.7,
+   "end": 4061.98,
+   "text": "for most people who call it, vestigial hormones to do this. It certainly doesn't seem to be"
+  },
+  {
+   "start": 4061.98,
+   "end": 4069.98,
+   "text": "essential. If you get a thyroidectomy and remove the thyroid gland, you're also removing the source"
+  },
+  {
+   "start": 4069.98,
+   "end": 4076.3,
+   "text": "of calcitonin. I'm unaware that calcitonin is normally supplemented in most cases."
+  },
+  {
+   "start": 4077.26,
+   "end": 4079.18,
+   "text": "For short term, like if you want to quickly bring it."
+  },
+  {
+   "start": 4079.18,
+   "end": 4081.42,
+   "text": "Yes. So following the surgery, there are"
+  },
+  {
+   "start": 4082.86,
+   "end": 4088.62,
+   "text": "damage to parathyroids, but once they recover a couple of weeks, it's usually pretty safe."
+  },
+  {
+   "start": 4089.26,
+   "end": 4098.14,
+   "text": "Calcitonin levels, normally are not essential in humans. Dr. Fowler has mentioned to you in"
+  },
+  {
+   "start": 4098.14,
+   "end": 4103.42,
+   "text": "other species, particularly seed-dwelling animals of different types, but in humans,"
+  },
+  {
+   "start": 4103.42,
+   "end": 4111.58,
+   "text": "land-dwelling animals, we are rarely faced with hypercalathemia unless we have some kind of"
+  },
+  {
+   "start": 4112.38,
+   "end": 4119.02,
+   "text": "hypercalathemia. So if doing it's a normal response, it's the lower PTH,"
+  },
+  {
+   "start": 4120.62,
+   "end": 4124.38,
+   "text": "this would result in an increased renal excretion."
+  },
+  {
+   "start": 4125.82,
+   "end": 4129.42,
+   "text": "PTH promotes recovery without them in the distal tubule."
+  },
+  {
+   "start": 4131.26,
+   "end": 4140.46,
+   "text": "And we also expect that the low level of PTH would be fighting deactivation."
+  },
+  {
+   "start": 4140.54,
+   "end": 4145.5,
+   "text": "So now we're not absorbing level of calcitonin, possibly."
+  },
+  {
+   "start": 4146.78,
+   "end": 4151.26,
+   "text": "Do they need to know the enzyme for the vitamin D activation? Anybody remember some renal module?"
+  },
+  {
+   "start": 4153.34,
+   "end": 4158.62,
+   "text": "One alpha hydroxylase, right? It becomes 125 dihydroxy from 25 to 125."
+  },
+  {
+   "start": 4158.62,
+   "end": 4164.14,
+   "text": "Again, 25 is the storage form. You don't measure 125 to know whether there's vitamin D deficiency."
+  },
+  {
+   "start": 4165.74,
+   "end": 4170.94,
+   "text": "I think Dr. Pinto talked to you a lot about, there is a 2425, which is enacted"
+  },
+  {
+   "start": 4170.94,
+   "end": 4175.1,
+   "text": "at the area of possibility that catheters could stop."
+  },
+  {
+   "start": 4176.62,
+   "end": 4180.78,
+   "text": "What was the most likely cause of the bone weakness? We talked about this"
+  },
+  {
+   "start": 4183.66,
+   "end": 4188.06,
+   "text": "to make an appropriate removal to accept it. Osteoplastic activity,"
+  },
+  {
+   "start": 4188.06,
+   "end": 4196.06,
+   "text": "and bone re-exertion. Just real quickly, how does the osteoblast get activated?"
+  },
+  {
+   "start": 4203.98,
+   "end": 4211.5,
+   "text": "This is an indirect effect mediated through the osteoblast releasing cytokines."
+  },
+  {
+   "start": 4211.5,
+   "end": 4217.18,
+   "text": "Talk about the right ligand. There's a combining that causes the macrophages,"
+  },
+  {
+   "start": 4217.18,
+   "end": 4222.94,
+   "text": "the precursors to fuse together, and through a variety of cytokines,"
+  },
+  {
+   "start": 4223.98,
+   "end": 4230.62,
+   "text": "activates the osteoblast that they did. So the osteoblast activity is indirectly"
+  },
+  {
+   "start": 4230.62,
+   "end": 4237.66,
+   "text": "mediated through the osteoblast that are going on. How does ferrothyroid increase"
+  },
+  {
+   "start": 4237.66,
+   "end": 4252.78,
+   "text": "interstitial calcium? What's the mechanism here? Vitamin D, again, is an indirect"
+  },
+  {
+   "start": 4252.78,
+   "end": 4259.82,
+   "text": "and neutral effect of one albionic droxolase that is activated during this."
+  },
+  {
+   "start": 4260.86,
+   "end": 4271.19,
+   "text": "What effect an elevated PTH-adol and Maryland phosphate increase excretion of oxygen?"
+  },
+  {
+   "start": 4271.19,
+   "end": 4278.87,
+   "text": "And it's important to recognize this effect of ferrothyroid bromide is occurring in the proximal"
+  },
+  {
+   "start": 4278.87,
+   "end": 4288.47,
+   "text": "tube. If you remember nothing else about what the proximal tubular is to work, that's the workbook."
+  },
+  {
+   "start": 4288.47,
+   "end": 4295.19,
+   "text": "Anything that axons talk to do has huge effects. So PTH control is probably 30 percent of the"
+  },
+  {
+   "start": 4295.19,
+   "end": 4301.83,
+   "text": "filtered load. In the absence of PTH, we re-absorb 90-plus percent of the phosphate."
+  },
+  {
+   "start": 4301.83,
+   "end": 4309.11,
+   "text": "With excess PTH, we only re-absorb maybe 60 percent. That's the 30 percent that can control"
+  },
+  {
+   "start": 4309.11,
+   "end": 4316.79,
+   "text": "5 feet of PTH. How much of the calcium will try to control by PTH? In the distal tube."
+  },
+  {
+   "start": 4319.66,
+   "end": 4327.34,
+   "text": "There are only maybe 5 percent of them, right? So it's not trivial, right, because it's 5 percent"
+  },
+  {
+   "start": 4327.42,
+   "end": 4335.02,
+   "text": "of 180 liters of phosphate. But it's a distal tube little effect. It's these sort of fine controls"
+  },
+  {
+   "start": 4335.02,
+   "end": 4345.26,
+   "text": "type of things. So what are the three factors out there that control it? We've talked about PTH"
+  },
+  {
+   "start": 4345.26,
+   "end": 4351.1,
+   "text": "controlling, the one-albionic droxolase. What else is the major factor?"
+  },
+  {
+   "start": 4351.1,
+   "end": 4364.22,
+   "text": "Right. It's currently written on the board here. D3 decrease at the 23. So it's actually,"
+  },
+  {
+   "start": 4364.22,
+   "end": 4372.22,
+   "text": "23 is produced by the bone cell in response to increased phosphate, maybe calcium. It normally"
+  },
+  {
+   "start": 4372.22,
+   "end": 4379.42,
+   "text": "inhibits the high enough levels to stimulate this. We inhibit vitamin D. We don't need to"
+  },
+  {
+   "start": 4379.42,
+   "end": 4389.26,
+   "text": "take in any more area of high levels to do this. And when you have low phosphate, you have"
+  },
+  {
+   "start": 4389.26,
+   "end": 4398.38,
+   "text": "low levels of FDF. It removes that inhibition, and we can get activation of vitamin D independent"
+  },
+  {
+   "start": 4398.38,
+   "end": 4405.9,
+   "text": "of parathyroid. But it's the only real place that I know of where phosphate directly controls"
+  },
+  {
+   "start": 4406.46,
+   "end": 4413.18,
+   "text": "it's about all of the other kind of following regulation of calcium. So I put in information"
+  },
+  {
+   "start": 4413.18,
+   "end": 4418.78,
+   "text": "about hypophosphatemic rickets. Do not worry about it for this module that was not covered,"
+  },
+  {
+   "start": 4418.78,
+   "end": 4423.58,
+   "text": "but you need to know the FGF23 is increased in one of them. So it's there. It might be useful"
+  },
+  {
+   "start": 4423.58,
+   "end": 4429.1,
+   "text": "for the steps. If not, it's just for your information, because I did get some messages"
+  },
+  {
+   "start": 4429.1,
+   "end": 4432.54,
+   "text": "saying, oh, how are we going to learn all that? You don't need to learn the endocrine disease"
+  },
+  {
+   "start": 4432.54,
+   "end": 4444.31,
+   "text": "grid. It's just for your information. We have a 48 year old woman. This is her family"
+  },
+  {
+   "start": 4444.31,
+   "end": 4451.91,
+   "text": "practitioner complaining of fatigue, weakness, and weight gain. The patient also states that"
+  },
+  {
+   "start": 4451.91,
+   "end": 4461.03,
+   "text": "she experiences frequent muscle cramping and always feels cold. When questioned, she indicates"
+  },
+  {
+   "start": 4461.03,
+   "end": 4467.83,
+   "text": "that she has experienced an increase in constipation and headaches during the past two months,"
+  },
+  {
+   "start": 4468.47,
+   "end": 4478.23,
+   "text": "vital signs, 36 degrees, pulse rate of 50. How do you feel about a pulse rate of 50 in a 48"
+  },
+  {
+   "start": 4478.23,
+   "end": 4487.67,
+   "text": "year old? Yeah, unless she's a marathon rider. So you want to make sure you ask, right? So 50 is"
+  },
+  {
+   "start": 4488.31,
+   "end": 4495.11,
+   "text": "quite possible in a really well trained athlete. Blood pressure is 100 over 64. How do you feel"
+  },
+  {
+   "start": 4495.11,
+   "end": 4512.71,
+   "text": "about that? So 164 is not light threatening by any means, but it's certainly on the low side of"
+  },
+  {
+   "start": 4512.71,
+   "end": 4533.94,
+   "text": "normal. What do you think her stroke volume would be with this? Certainly not low. So her cardiac output"
+  },
+  {
+   "start": 4534.66,
+   "end": 4542.66,
+   "text": "is probably okay. She has a low heart rate, but she probably has on the upper side,"
+  },
+  {
+   "start": 4542.66,
+   "end": 4553.45,
+   "text": "the stroke volume that's there. And what about her body mass index? Yeah, it's a little bit of"
+  },
+  {
+   "start": 4553.45,
+   "end": 4561.21,
+   "text": "right. This is borderline type 1 obesity. I'm doing this. So I begin to think about"
+  },
+  {
+   "start": 4561.21,
+   "end": 4571.94,
+   "text": "these kinds of things. Your patients read textbooks. It's all symptoms. Yes. So the physical exam"
+  },
+  {
+   "start": 4572.9,
+   "end": 4581.86,
+   "text": "is an overweight coach and a fossil female. Her skin is pale, dry, and thin. Her hair is brittle."
+  },
+  {
+   "start": 4581.86,
+   "end": 4595.06,
+   "text": "Red blood cell is a little bit low. So what would that lead? Who would you call that? Low red cells."
+  },
+  {
+   "start": 4600.18,
+   "end": 4610.68,
+   "text": "Hugely. And do you know why? Do you know what's going on, right? Or maybe I'll let you ask the"
+  },
+  {
+   "start": 4610.68,
+   "end": 4619.32,
+   "text": "question. Maybe he's coming to it. If not, I'll. So there are PSAs levels are 18 normal at 0.4 to 6."
+  },
+  {
+   "start": 4620.36,
+   "end": 4633.88,
+   "text": "Thyroid hormone 3.9, which is on the low side. The degree is on the low side. PSH receptor"
+  },
+  {
+   "start": 4633.88,
+   "end": 4641.48,
+   "text": "antibody is negative and thyroid antibodies are positive. So what are you thinking here?"
+  },
+  {
+   "start": 4644.12,
+   "end": 4652.36,
+   "text": "So we're beginning to look at why is TSA so much more elevated than. But I didn't like that diagnosis."
+  },
+  {
+   "start": 4652.36,
+   "end": 4663.94,
+   "text": "It's not complete. What does she have? What is the presentation? Hypothyroidism because of autoimmune,"
+  },
+  {
+   "start": 4663.94,
+   "end": 4679.77,
+   "text": "right, or Hashimoto's? So why is the TSH pelvis? Yeah. So the high levels of the TSH are an attempt"
+  },
+  {
+   "start": 4679.77,
+   "end": 4686.81,
+   "text": "for the body to overcome a decreased release of thyroid hormone. And I only bring this up because"
+  },
+  {
+   "start": 4686.81,
+   "end": 4695.45,
+   "text": "you could be u-thyroid but still have a problem. So even if your thyroid hormone levels are within"
+  },
+  {
+   "start": 4695.61,
+   "end": 4703.37,
+   "text": "normal range, usually low normal, but TSH is really elevated, then you begin to think about"
+  },
+  {
+   "start": 4703.37,
+   "end": 4710.89,
+   "text": "you require extreme stimulation of the thyroid gland in order to achieve normal thyroid. You're"
+  },
+  {
+   "start": 4711.61,
+   "end": 4722.41,
+   "text": "beginning to think that there is some type of thyroid problem. This is about a Hashimoto's"
+  },
+  {
+   "start": 4722.41,
+   "end": 4730.97,
+   "text": "thyroiditis, the autoimmune, the antibodies are there as markers. What is the antibody"
+  },
+  {
+   "start": 4730.97,
+   "end": 4740.14,
+   "text": "doing to the thyroid gland? It may not be destroying the thyroid gland."
+  },
+  {
+   "start": 4752.47,
+   "end": 4756.23,
+   "text": "The simplest explanation is just blocking the receptors for TSH."
+  },
+  {
+   "start": 4757.67,
+   "end": 4760.87,
+   "text": "Oh, you mean the TSH receptor antibody or which antibody did you mean?"
+  },
+  {
+   "start": 4761.83,
+   "end": 4773.19,
+   "text": "We call it immune responses here. So TSH somehow is not resulting in increased production of"
+  },
+  {
+   "start": 4773.19,
+   "end": 4773.91,
+   "text": "thyroid hormone."
+  },
+  {
+   "start": 4781.03,
+   "end": 4783.91,
+   "text": "It's not a, so the antibodies are just a reflection of the"
+  },
+  {
+   "start": 4784.87,
+   "end": 4789.67,
+   "text": "attacked thyroid gland, the broken thyroid gland, because these proteins are leaking out,"
+  },
+  {
+   "start": 4790.07,
+   "end": 4794.55,
+   "text": "the thyroid peroxidase, the thyroglobulin are inside the thyroid cells. So the lymphocytes,"
+  },
+  {
+   "start": 4794.55,
+   "end": 4799.27,
+   "text": "the autoimmune destruction of the gland causes these proteins to leak out. So this better cell"
+  },
+  {
+   "start": 4799.27,
+   "end": 4805.27,
+   "text": "response is what we see as antibodies. So that's not a cause unlike the other antibodies. So the"
+  },
+  {
+   "start": 4805.27,
+   "end": 4812.15,
+   "text": "TSH receptor antibody, what are we rolling out here? It's grapes, right? Trap TSH receptor"
+  },
+  {
+   "start": 4812.15,
+   "end": 4819.91,
+   "text": "antibody, if that is high. So that looks like TSH sits on the receptors and stimulating the gland."
+  },
+  {
+   "start": 4820.55,
+   "end": 4821.19,
+   "text": "Does that make sense?"
+  },
+  {
+   "start": 4838.66,
+   "end": 4844.82,
+   "text": "Yeah, so the thing, the classic fatigue, weakness, the weight gain, these are"
+  },
+  {
+   "start": 4845.78,
+   "end": 4853.06,
+   "text": "low metabolic rates, right? Weight is generally balanced between calories in, calories out,"
+  },
+  {
+   "start": 4853.06,
+   "end": 4860.34,
+   "text": "expenditure. We have a low basal metabolic rate, which is responsible for 70% of your total"
+  },
+  {
+   "start": 4862.42,
+   "end": 4868.74,
+   "text": "energy consumption to do it. So this could be a bigger thing. So the weight gain, all of these"
+  },
+  {
+   "start": 4868.82,
+   "end": 4875.94,
+   "text": "could be sort of the result of looking at this, the cold intolerance and traffic as well."
+  },
+  {
+   "start": 4877.06,
+   "end": 4888.55,
+   "text": "What happens then to thyroid hormone levels in the elderly? Yeah, there's a journal I've really"
+  },
+  {
+   "start": 4888.55,
+   "end": 4895.67,
+   "text": "after about the age of 40, there is a journal of decline in thyroid hormone. All of you that have"
+  },
+  {
+   "start": 4896.87,
+   "end": 4902.71,
+   "text": "showed this to your grandmother in her apartment, the apartment is set at 80 degrees,"
+  },
+  {
+   "start": 4902.71,
+   "end": 4906.07,
+   "text": "and she's wearing a sweater and complaining about being full."
+  },
+  {
+   "start": 4907.27,
+   "end": 4912.79,
+   "text": "And this is what could be attributed to changes in thyroid level."
+  },
+  {
+   "start": 4915.35,
+   "end": 4924.47,
+   "text": "How does the body control therapy at face level normally? What's the normal control?"
+  },
+  {
+   "start": 4929.51,
+   "end": 4935.51,
+   "text": "Interesting. P4 is probably more important for the negative feedback than P3. Within the"
+  },
+  {
+   "start": 4935.59,
+   "end": 4943.99,
+   "text": "pituitary gland, P4 is converted to P3, just like it is in the periphery, and seems to play a bigger"
+  },
+  {
+   "start": 4943.99,
+   "end": 4951.27,
+   "text": "role. And the enzymes responsible for the conversion are different in the pituitary than"
+  },
+  {
+   "start": 4951.27,
+   "end": 4956.31,
+   "text": "in many other peripheral tissues and can actually be a target for therapeutic control"
+  },
+  {
+   "start": 4958.23,
+   "end": 4966.31,
+   "text": "data here. The same name, different types. What is the enzyme that converts T4 to T3"
+  },
+  {
+   "start": 4966.31,
+   "end": 4974.65,
+   "text": "to the active form? Diodinase, right? So it's very simple. Four iodine molecules, one goes away,"
+  },
+  {
+   "start": 4974.65,
+   "end": 4980.09,
+   "text": "one goes from the three side, it's active, three prime, it becomes the reverse T3."
+  },
+  {
+   "start": 4980.09,
+   "end": 4987.69,
+   "text": "So Diodinase, taking the iodine. Type 2 is in pituitary. But I don't think they need to."
+  },
+  {
+   "start": 4994.57,
+   "end": 5000.17,
+   "text": "And also our lab in US, the T3. So that we didn't even cover, so next year I'm planning"
+  },
+  {
+   "start": 5000.17,
+   "end": 5006.09,
+   "text": "to bring in a session. Why not to trust labs? Because you need to know the assays. You need"
+  },
+  {
+   "start": 5006.09,
+   "end": 5011.45,
+   "text": "to know the affinity. So I think one of the lectures Dr. Thompson mentioned, the K50, right,"
+  },
+  {
+   "start": 5011.45,
+   "end": 5016.57,
+   "text": "like that affinity, very, very important. And also when you get the reference range, again,"
+  },
+  {
+   "start": 5016.57,
+   "end": 5021.61,
+   "text": "the curve, we are only looking at this. There could be outliers. So you always have to think"
+  },
+  {
+   "start": 5021.61,
+   "end": 5027.13,
+   "text": "about the symptoms. So yeah, the T3 assay is not good. Here in US, Europe, they are using"
+  },
+  {
+   "start": 5027.13,
+   "end": 5032.73,
+   "text": "more T3. And the body tries to maintain the active hormone to the extent possible."
+  },
+  {
+   "start": 5032.73,
+   "end": 5039.77,
+   "text": "So the TSH has to be very high to remember. I think it's really important, I just went through"
+  },
+  {
+   "start": 5039.77,
+   "end": 5047.21,
+   "text": "this first song. A couple weeks ago, you get one lab result, and it's a little bit elevated,"
+  },
+  {
+   "start": 5047.21,
+   "end": 5054.97,
+   "text": "and I have slightly elevated. First thing we did, we just did it again. And I went, amazingly,"
+  },
+  {
+   "start": 5054.97,
+   "end": 5065.21,
+   "text": "I cured my diabetes. 127, 298. And I don't think anything was cured, except we did another blood,"
+  },
+  {
+   "start": 5065.21,
+   "end": 5071.29,
+   "text": "or who knows what I ate before the first week. So when you get these sort of borderline ones,"
+  },
+  {
+   "start": 5071.29,
+   "end": 5079.13,
+   "text": "it's always good. So normally, the body controls, you know, if there's a hypothalamic,"
+  },
+  {
+   "start": 5079.13,
+   "end": 5089.69,
+   "text": "it's usually active. The creation of TRH is controlled. What treatment would you suggest"
+  },
+  {
+   "start": 5090.65,
+   "end": 5099.8,
+   "text": "for this patient? What's the name for it? Somebody said levothyroxine."
+  },
+  {
+   "start": 5101.96,
+   "end": 5115.75,
+   "text": "And why not give them T3? T4 is great. Half-life of seven days or something. So you forget to take"
+  },
+  {
+   "start": 5115.83,
+   "end": 5122.79,
+   "text": "your pill this morning, pick it up. Things are not going to change very good. So I don't want to say"
+  },
+  {
+   "start": 5122.79,
+   "end": 5128.79,
+   "text": "it's easy, but it's relatively easy compared for hormone replacement with thyroid hormone,"
+  },
+  {
+   "start": 5129.99,
+   "end": 5135.99,
+   "text": "certainly compared to most other hormone replacement. Pretty easy. You can take it orally."
+  },
+  {
+   "start": 5138.47,
+   "end": 5143.35,
+   "text": "Half-life is important. You need like four to five half-lives to reach a steady state."
+  },
+  {
+   "start": 5143.35,
+   "end": 5148.47,
+   "text": "So if you give somebody levothyroxine replacement, do not recheck the levels next day. Wait for a"
+  },
+  {
+   "start": 5148.47,
+   "end": 5154.15,
+   "text": "month to recheck the levels. Back to anemia. I don't think that's covered here. The thyroid"
+  },
+  {
+   "start": 5154.15,
+   "end": 5159.75,
+   "text": "hormone acts through erythropoietin. So it's directly and indirectly involved in the blood cell"
+  },
+  {
+   "start": 5159.75,
+   "end": 5168.47,
+   "text": "number. So then hypothyroidism, that can be seen. T3, you will make the cardiac surgeons unhappy."
+  },
+  {
+   "start": 5168.47,
+   "end": 5173.51,
+   "text": "They like to now start T3 drip. There's a controversial field. So there's some indication"
+  },
+  {
+   "start": 5173.51,
+   "end": 5178.23,
+   "text": "and T3 sometimes is also being used for depression. That's again, you don't need to know."
+  },
+  {
+   "start": 5179.75,
+   "end": 5183.67,
+   "text": "Okay, so 31 year old woman complained to her doctor about gaining weight,"
+  },
+  {
+   "start": 5184.31,
+   "end": 5191.27,
+   "text": "having a red moon case and irregular appearance. She had previously been diagnosed with high blood"
+  },
+  {
+   "start": 5191.27,
+   "end": 5197.67,
+   "text": "pressure and started treatment for that condition months before this recent medical visit on"
+  },
+  {
+   "start": 5197.67,
+   "end": 5205.75,
+   "text": "examination. It was confirmed that the patient had obesity in her torso, a moon face, buffalo hump,"
+  },
+  {
+   "start": 5207.27,
+   "end": 5215.51,
+   "text": "thin skin, excessive air growth, acne, and skin tri striam on her abdomen, arms and legs."
+  },
+  {
+   "start": 5215.51,
+   "end": 5221.35,
+   "text": "Other than that, perfectly normal laboratory test showed that the patient suffered from"
+  },
+  {
+   "start": 5221.35,
+   "end": 5229.51,
+   "text": "paper, glycemia, elevated level of cortisol in blood and urine, but ACTH level that were"
+  },
+  {
+   "start": 5229.51,
+   "end": 5242.25,
+   "text": "below normal. So what's going on here? What's the most likely?"
+  },
+  {
+   "start": 5249.06,
+   "end": 5258.26,
+   "text": "But it sounds like a cortisol problem. Yeah, the most likely the answer might be that"
+  },
+  {
+   "start": 5258.26,
+   "end": 5263.78,
+   "text": "right like exogenous glucocorticoids. So it all depends on like what is most likely all that."
+  },
+  {
+   "start": 5310.3,
+   "end": 5317.34,
+   "text": "How would you, so this is just sort of your normal ACTH stimulating,"
+  },
+  {
+   "start": 5317.34,
+   "end": 5328.92,
+   "text": "immunocorticoids, which is what he wants to do. When you have a lot of cortisol,"
+  },
+  {
+   "start": 5328.92,
+   "end": 5337.06,
+   "text": "you get overproduction of the pathway leading to cortisol symptoms. So"
+  },
+  {
+   "start": 5337.94,
+   "end": 5341.06,
+   "text": "what do you think are the causes to identify"
+  },
+  {
+   "start": 5344.31,
+   "end": 5349.11,
+   "text": "hospital policies that we can help you see in this general population, which is positive?"
+  },
+  {
+   "start": 5349.67,
+   "end": 5367.14,
+   "text": "So it could be that cooking to the long-term cortisol is a bit of a steroid therapy. I'm"
+  },
+  {
+   "start": 5367.14,
+   "end": 5372.66,
+   "text": "guessing it's probably one of the more prevalent products we're doing it for"
+  },
+  {
+   "start": 5372.66,
+   "end": 5379.86,
+   "text": "cognitive information. It could be a pituitary trauma that has overproduction of ACTH,"
+  },
+  {
+   "start": 5380.98,
+   "end": 5389.54,
+   "text": "non-pituitary tumors, generally a topic of ACTH, or a single tumor that will"
+  },
+  {
+   "start": 5389.54,
+   "end": 5395.22,
+   "text": "produce cortisol to do this. So I'm going to turn this over to the first one."
+  },
+  {
+   "start": 5404.39,
+   "end": 5406.55,
+   "text": "Cushing's what? Cushing's disease syndrome?"
+  },
+  {
+   "start": 5425.51,
+   "end": 5431.59,
+   "text": "No, Cushing's syndrome is the basic diagnosis, but the etiology of Cushing's syndrome. So there are"
+  },
+  {
+   "start": 5431.59,
+   "end": 5438.23,
+   "text": "many conditions. But with all the things that she has, this 3A, the high blood pressure,"
+  },
+  {
+   "start": 5439.75,
+   "end": 5445.35,
+   "text": "but to your answer, there are pseudo Cushing's, but then the labs and things will give it away."
+  },
+  {
+   "start": 5445.35,
+   "end": 5450.55,
+   "text": "So here everything fits, the serum, urine, midnight, salivary cortisol, so all that."
+  },
+  {
+   "start": 5450.55,
+   "end": 5454.79,
+   "text": "And you do suppression too, before getting to this point. So if it does not suppress,"
+  },
+  {
+   "start": 5454.79,
+   "end": 5461.75,
+   "text": "so excess hormones, you try to suppress. So if it all fits, no. But there are conditions and"
+  },
+  {
+   "start": 5463.75,
+   "end": 5468.55,
+   "text": "levels, even with weight increase, so you have to always make sure that you do suppression and"
+  },
+  {
+   "start": 5468.55,
+   "end": 5475.27,
+   "text": "rollout. And the other thing is, they can have these features, and these labs might not indicate"
+  },
+  {
+   "start": 5476.07,
+   "end": 5481.35,
+   "text": "these. So there are conditions where intermittent cortisol secretion. So PPNAD is like a long"
+  },
+  {
+   "start": 5481.35,
+   "end": 5487.51,
+   "text": "number. So adrenal glands have not one fixed tumor, but they're due to mutations. So yes,"
+  },
+  {
+   "start": 5488.15,
+   "end": 5493.43,
+   "text": "nothing else, but there are different reasons that cause this clinical presentation. Is that your"
+  },
+  {
+   "start": 5493.43,
+   "end": 5504.55,
+   "text": "question? Again, that term is not used. The weight position in the back of the neck."
+  },
+  {
+   "start": 5504.55,
+   "end": 5520.47,
+   "text": "No, no, we don't use that term. It's a fat deposition on the post upper part of the neck."
+  },
+  {
+   "start": 5524.26,
+   "end": 5531.94,
+   "text": "You know, I get a lot of referral because of that. That's not, it's like a poor thyroid gets blamed"
+  },
+  {
+   "start": 5531.94,
+   "end": 5537.14,
+   "text": "for everything from hair loss to weight. You very rarely see all these textbook symptoms and"
+  },
+  {
+   "start": 5537.14,
+   "end": 5542.82,
+   "text": "hypothyroidism like that. This one is an overrated. It's like here at normal fat deposition. But to"
+  },
+  {
+   "start": 5542.82,
+   "end": 5549.46,
+   "text": "get that from Pushing's, your Pushing's level have to be so high and chronic. And then, you know,"
+  },
+  {
+   "start": 5549.62,
+   "end": 5566.46,
+   "text": "we talk about what would be the treatment? Yeah, it's an overdose, top overdose. Back off a little bit."
+  },
+  {
+   "start": 5570.7,
+   "end": 5580.46,
+   "text": "APC8 levels are normal. Look at this. Should probably talk about some of these other"
+  },
+  {
+   "start": 5580.46,
+   "end": 5588.22,
+   "text": "symptoms, the acne, skin stray, abdomen, arms. I mean, these are all consistent with the high"
+  },
+  {
+   "start": 5588.22,
+   "end": 5604.31,
+   "text": "levels of what other symptoms of I2C. If you had overproduction due to increase"
+  },
+  {
+   "start": 5605.99,
+   "end": 5616.3,
+   "text": "ACTH level, what else might you see? Pigmentation problems. We'll come back to this,"
+  },
+  {
+   "start": 5616.3,
+   "end": 5622.86,
+   "text": "right? So there are a lot of hormones that are linked to the same precursor that ACTH"
+  },
+  {
+   "start": 5623.58,
+   "end": 5627.1,
+   "text": "is like the world. Don't get mad at me. I know time is precious,"
+  },
+  {
+   "start": 5627.1,
+   "end": 5632.78,
+   "text": "but I have to introduce pediatrics here. So Cushing's in pediatrics don't present like this."
+  },
+  {
+   "start": 5632.78,
+   "end": 5636.94,
+   "text": "Again, growth curve. When the weight goes up and then the height goes down,"
+  },
+  {
+   "start": 5636.94,
+   "end": 5641.9,
+   "text": "think endocrine. So all the time the weight goes up, the height will go up. Because as the weight"
+  },
+  {
+   "start": 5641.9,
+   "end": 5647.18,
+   "text": "goes up, the IGF1 is more and then the adipose tissue, so your height will improve. But"
+  },
+  {
+   "start": 5647.18,
+   "end": 5651.5,
+   "text": "anything weight goes up, the height percent has to go down. Hypothyroidism, Cushing's"
+  },
+  {
+   "start": 5651.5,
+   "end": 5657.58,
+   "text": "think endocrine causes until proven otherwise. The treatment, let's say you found an adrenal"
+  },
+  {
+   "start": 5657.58,
+   "end": 5662.78,
+   "text": "mass that's causing Cushing's, even if you're removing that one gland, post-stop. Again,"
+  },
+  {
+   "start": 5663.34,
+   "end": 5668.86,
+   "text": "don't discharge the patient. Give them stress dosing. Why? You're only taking one"
+  },
+  {
+   "start": 5668.86,
+   "end": 5683.5,
+   "text": "adrenal out. The other one is there. Yeah, so this both glands are washed in very high levels."
+  },
+  {
+   "start": 5683.5,
+   "end": 5687.5,
+   "text": "So what does the gland think? Oh, I don't have to work. So when you suddenly take that off,"
+  },
+  {
+   "start": 5687.5,
+   "end": 5693.34,
+   "text": "this gland will take time to recover. So send them on stress dose teaching and maintenance dose."
+  },
+  {
+   "start": 5703.11,
+   "end": 5707.35,
+   "text": "At some point, yes. So this is transient. And then you slowly ask them to stop the evening"
+  },
+  {
+   "start": 5707.35,
+   "end": 5710.31,
+   "text": "dose measure in the morning. And once the levels are okay, you can take them off."
+  },
+  {
+   "start": 5710.31,
+   "end": 5713.19,
+   "text": "But do not discharge. These are important things that get missed."
+  },
+  {
+   "start": 5713.91,
+   "end": 5716.07,
+   "text": "And then there are a lot of malpractice lawsuits."
+  },
+  {
+   "start": 5716.07,
+   "end": 5718.63,
+   "text": "And what do you expect the NCP8 levels?"
+  },
+  {
+   "start": 5722.98,
+   "end": 5724.02,
+   "text": "If it's adrenal, right?"
+  },
+  {
+   "start": 5724.02,
+   "end": 5733.74,
+   "text": "Why is it not off? You'd actually expect them to be low because you get a lot of feedback."
+  },
+  {
+   "start": 5742.94,
+   "end": 5750.06,
+   "text": "So ketoconazole suppresses many other hormones. So I've only used it very, very rarely as a palliative"
+  },
+  {
+   "start": 5750.06,
+   "end": 5754.86,
+   "text": "measure. So ectopic ACTH production and the patient is miserable with electrolyte imbalance."
+  },
+  {
+   "start": 5754.86,
+   "end": 5759.1,
+   "text": "When you give ketoconazole, because you're thinking 11, but it's blocking multiple"
+  },
+  {
+   "start": 5759.82,
+   "end": 5761.02,
+   "text": "levels of hormones. So it's not."
+  },
+  {
+   "start": 5767.21,
+   "end": 5772.49,
+   "text": "So John is a 21-year-old male who lives with his parents while attending a nearby community"
+  },
+  {
+   "start": 5772.49,
+   "end": 5778.89,
+   "text": "college at night. He has a part-time job at the postal service. The record requires him to lift"
+  },
+  {
+   "start": 5778.89,
+   "end": 5785.93,
+   "text": "boxes of the 60-pound. Recently he's been having problems lifting these boxes, becoming dizzy,"
+  },
+  {
+   "start": 5785.93,
+   "end": 5793.37,
+   "text": "and nearly fainting, and he works. He sometimes feels nauseous, and thus has not been eating as"
+  },
+  {
+   "start": 5793.37,
+   "end": 5800.57,
+   "text": "often. When he does have a meal, he uses a lot of salt to make the food taste better. His parents"
+  },
+  {
+   "start": 5800.57,
+   "end": 5807.69,
+   "text": "have noticed that his summer tan skin still looks dark in color, even though it is now"
+  },
+  {
+   "start": 5807.69,
+   "end": 5814.17,
+   "text": "January. John has to see a primary care physician and heart rate 78, blood pressure,"
+  },
+  {
+   "start": 5814.17,
+   "end": 5823.98,
+   "text": "a lot of things. For respiratory rate 16, the patient has abnormally tan skin and hyperpigmentation"
+  },
+  {
+   "start": 5823.98,
+   "end": 5830.38,
+   "text": "in multiple areas of the skin. Within the mouth, blood that shows low blood pressure."
+  },
+  {
+   "start": 5830.38,
+   "end": 5833.82,
+   "text": "So what do you think for this patient?"
+  },
+  {
+   "start": 5833.82,
+   "end": 5846.57,
+   "text": "Well, I would suggest that this is a primary care physician with a disease."
+  },
+  {
+   "start": 5849.21,
+   "end": 5854.33,
+   "text": "What is the biological condition for hairline, the symptoms, what is the tissue itself involved,"
+  },
+  {
+   "start": 5855.13,
+   "end": 5859.85,
+   "text": "and what is most likely the cause of this disease?"
+  },
+  {
+   "start": 5870.34,
+   "end": 5876.26,
+   "text": "Depends on where you are, right? Which part of the world you are at?"
+  },
+  {
+   "start": 5877.14,
+   "end": 5877.62,
+   "text": "Yeah."
+  },
+  {
+   "start": 5877.62,
+   "end": 5878.5,
+   "text": "Yeah, and develops."
+  },
+  {
+   "start": 5905.08,
+   "end": 5911.08,
+   "text": "That are there cells within the adrenal cortex responsible for these most likely cause, that's"
+  },
+  {
+   "start": 5911.72,
+   "end": 5917.08,
+   "text": "in the general population, is an autoimmune disorder that impacts the adrenal."
+  },
+  {
+   "start": 5917.88,
+   "end": 5924.12,
+   "text": "One reason to say this, both of these hormones, both cortisol and testosterone,"
+  },
+  {
+   "start": 5924.12,
+   "end": 5930.2,
+   "text": "currently are low. It's not like it's a metabolic deficiency of, and a lot of my"
+  },
+  {
+   "start": 5930.2,
+   "end": 5943.29,
+   "text": "thoughts go into this. What is the principal reason why John has a craving for salty food,"
+  },
+  {
+   "start": 5944.65,
+   "end": 5947.77,
+   "text": "and how do you explain the hyperpigmentation?"
+  },
+  {
+   "start": 5952.25,
+   "end": 5960.41,
+   "text": "So he needs a salt losing. Altosterone is a salt conservation hormone, so he's losing a lot of"
+  },
+  {
+   "start": 5960.41,
+   "end": 5970.14,
+   "text": "salt, and they'll have this. What about the hyperpigmentation? Probably a POMC issue, right?"
+  },
+  {
+   "start": 5970.14,
+   "end": 5974.38,
+   "text": "So what is so good along with ACTH? What is that whole, do you remember that?"
+  },
+  {
+   "start": 5977.02,
+   "end": 5982.86,
+   "text": "Yeah, but it has a three letter and sign, I think he would mention. Yeah."
+  },
+  {
+   "start": 5984.94,
+   "end": 5991.5,
+   "text": "So POMC is one of those prohormones that leads to a whole slew of others,"
+  },
+  {
+   "start": 5992.14,
+   "end": 6000.14,
+   "text": "SAGE, I think, but also ACTH itself contains much of the sequence found in the line of flight"
+  },
+  {
+   "start": 6000.14,
+   "end": 6007.26,
+   "text": "stimuli. So is it excess ACTH stimulating the hyperpigmentation or overproduction in MSH?"
+  },
+  {
+   "start": 6009.5,
+   "end": 6012.14,
+   "text": "It's coarser treated, right? It's an ACTH coarser."
+  },
+  {
+   "start": 6012.14,
+   "end": 6019.26,
+   "text": "It's hard to tell. So this is the case where the prohormone is getting overproduced to give"
+  },
+  {
+   "start": 6019.26,
+   "end": 6030.58,
+   "text": "a lack of feedback from the person. So what treatments might be prescribed to alleviate"
+  },
+  {
+   "start": 6030.58,
+   "end": 6043.16,
+   "text": "these symptoms? Yeah, in endocrine salt replacement. So you replace missing hormones, which are?"
+  },
+  {
+   "start": 6045.83,
+   "end": 6048.87,
+   "text": "So you probably need to give mineralylation as well."
+  },
+  {
+   "start": 6049.59,
+   "end": 6062.71,
+   "text": "So you give fluorineph, fluodrocortisone. So I have to say two or three points. Adhesins is the"
+  },
+  {
+   "start": 6062.71,
+   "end": 6067.99,
+   "text": "most common diagnosis I've seen missed. Many, many patients are very seriously sick before"
+  },
+  {
+   "start": 6067.99,
+   "end": 6072.55,
+   "text": "they come, but their symptoms were there. So most of the time they have hypoglycemia symptoms"
+  },
+  {
+   "start": 6072.55,
+   "end": 6078.15,
+   "text": "and nauseous and vomiting and people don't pay attention to the coloration. If you don't see"
+  },
+  {
+   "start": 6078.31,
+   "end": 6084.47,
+   "text": "it in the body, look at the mucosa, you will see that. So sometimes, oh, I'm just tanned,"
+  },
+  {
+   "start": 6084.47,
+   "end": 6088.87,
+   "text": "but look at the parts that don't get tanned. That's the clue. So then if it is there,"
+  },
+  {
+   "start": 6088.87,
+   "end": 6096.55,
+   "text": "please think of it. So I think of aldosterone, like PTH, phosphaturic. That's how I remember"
+  },
+  {
+   "start": 6096.55,
+   "end": 6101.83,
+   "text": "and like a track back. Like that aldosterone, retains sodium, excretes potassium. So when"
+  },
+  {
+   "start": 6101.83,
+   "end": 6107.03,
+   "text": "there's deficiency, you see the opposite. So congenital adrenal hyperplasia, you lack"
+  },
+  {
+   "start": 6107.03,
+   "end": 6111.59,
+   "text": "the aldosterone, so you see that effect. So think of what does the hormone do,"
+  },
+  {
+   "start": 6111.59,
+   "end": 6121.69,
+   "text": "then endocrine is easy. So what happens before and after? So that's one of the things that we"
+  },
+  {
+   "start": 6121.69,
+   "end": 6127.29,
+   "text": "ask for. So we follow a lot of patients with congenital adrenal hyperplasia. So you're"
+  },
+  {
+   "start": 6127.29,
+   "end": 6131.69,
+   "text": "replacing. So if they're saying, oh, I'm eating more salt chips, then you might want to adjust"
+  },
+  {
+   "start": 6131.69,
+   "end": 6137.05,
+   "text": "the fluorineph dose. And I think I said in one of the clinical discussions, in babies,"
+  },
+  {
+   "start": 6137.05,
+   "end": 6142.57,
+   "text": "since they cannot adjust with salt, we do give salt supplements in addition to glucocorticoid"
+  },
+  {
+   "start": 6142.57,
+   "end": 6147.93,
+   "text": "and natalocorticoid. So this is just sort of show that when you are thinking about these,"
+  },
+  {
+   "start": 6147.93,
+   "end": 6154.09,
+   "text": "I mean, there really is a process you can look at. Do you have positive or negative antibodies?"
+  },
+  {
+   "start": 6154.09,
+   "end": 6160.97,
+   "text": "This will give you an indication whether it's autoimmune or not. And you can kind of walk"
+  },
+  {
+   "start": 6160.97,
+   "end": 6166.65,
+   "text": "your way through at different levels. I think the tendency is to look at the symptoms"
+  },
+  {
+   "start": 6167.53,
+   "end": 6174.01,
+   "text": "make a leap of faith. For step one or step two, pay attention to that first three autoimmune"
+  },
+  {
+   "start": 6174.01,
+   "end": 6177.85,
+   "text": "polyglycidone and also this very long-chain fatty acid, the adrenal leukodystrophy."
+  },
+  {
+   "start": 6178.49,
+   "end": 6183.29,
+   "text": "You might see questions there. So the associations, again, like the MEAN one,"
+  },
+  {
+   "start": 6183.29,
+   "end": 6189.37,
+   "text": "if you don't think of these, so if you see somebody with adhesins and their blood cells are"
+  },
+  {
+   "start": 6189.37,
+   "end": 6194.81,
+   "text": "big, what do we call this? Megaloblastic anemia. So then you have to think about intrinsic factor"
+  },
+  {
+   "start": 6194.81,
+   "end": 6199.05,
+   "text": "deficiency. It's a part of this. So if you are following somebody with type 1 diabetes,"
+  },
+  {
+   "start": 6199.05,
+   "end": 6202.57,
+   "text": "all of a sudden, their blood sugars are getting better. A1C is getting better."
+  },
+  {
+   "start": 6202.57,
+   "end": 6206.57,
+   "text": "Think of adrenal inception. They are developing the adrenal insufficiency."
+  },
+  {
+   "start": 6208.01,
+   "end": 6212.49,
+   "text": "The ACTH, there is a condition like you don't need to know. Now there's a treatment for"
+  },
+  {
+   "start": 6213.45,
+   "end": 6220.01,
+   "text": "one of those rare monogenic forms of obesity, which is the MC4R receptor mutation. So we are"
+  },
+  {
+   "start": 6220.01,
+   "end": 6226.41,
+   "text": "replacing that hormone. So the side effect of giving that set melanotide is they become darker."
+  },
+  {
+   "start": 6226.41,
+   "end": 6232.33,
+   "text": "So that when the ACTH goes up, the MSH goes up, the color becomes darker. So remember that."
+  },
+  {
+   "start": 6233.53,
+   "end": 6243.21,
+   "text": "And you'll hear about this later. This APS is autoimmune polyglenular syndrome."
+  },
+  {
+   "start": 6244.17,
+   "end": 6248.97,
+   "text": "And they're different types. And they are implying that it's involving different"
+  },
+  {
+   "start": 6250.49,
+   "end": 6254.41,
+   "text": "groups of things to do it. All right. So last but not least,"
+  },
+  {
+   "start": 6256.09,
+   "end": 6261.45,
+   "text": "a 44-year-old woman presents to her gynecologist with complaints of not having had appeared in the"
+  },
+  {
+   "start": 6261.45,
+   "end": 6267.21,
+   "text": "last eight months. She reports a negative pregnancy test at home. Upon further questioning,"
+  },
+  {
+   "start": 6267.21,
+   "end": 6273.05,
+   "text": "she reports a daily headache changes in vision and a milky discharge from the breast."
+  },
+  {
+   "start": 6273.77,
+   "end": 6279.61,
+   "text": "She has no medical problems and is not taking any medications. On physical exam,"
+  },
+  {
+   "start": 6280.25,
+   "end": 6285.85,
+   "text": "she is noted to have galacterea and diminished peripheral vision bilaterally."
+  },
+  {
+   "start": 6285.85,
+   "end": 6291.61,
+   "text": "The remainder of her examination is normal. A pregnancy test is repeated and is negative."
+  },
+  {
+   "start": 6291.61,
+   "end": 6299.93,
+   "text": "A thyroid stimulating hormone level is drawn and is normal. Her serum prolactin level is elevated."
+  },
+  {
+   "start": 6299.93,
+   "end": 6310.54,
+   "text": "What are you going with here? All right. So hyperprolactinemia to do this. So she has"
+  },
+  {
+   "start": 6312.3,
+   "end": 6318.7,
+   "text": "high levels of prolactin to do this. Most likely a prolactin secreting adenoma,"
+  },
+  {
+   "start": 6318.7,
+   "end": 6324.3,
+   "text": "consistent with the neurological findings. What neurological findings would make you think"
+  },
+  {
+   "start": 6324.3,
+   "end": 6333.08,
+   "text": "this is an adenoma? Yeah. So much as we talked about, I guess it was in the first or second"
+  },
+  {
+   "start": 6333.08,
+   "end": 6340.12,
+   "text": "case to do this, this is probably a mechanical. It gets larger. It's impinging on these nerves,"
+  },
+  {
+   "start": 6340.12,
+   "end": 6348.36,
+   "text": "the vision problems that are going to do this. So these vision problems are likely to be this"
+  },
+  {
+   "start": 6348.36,
+   "end": 6354.52,
+   "text": "increased mass that's developing. How does the hyperprolactomeia cause amenorrhea?"
+  },
+  {
+   "start": 6357.58,
+   "end": 6367.1,
+   "text": "Yeah. So this is exactly the same as we described in the male that we talked about earlier."
+  },
+  {
+   "start": 6367.98,
+   "end": 6378.62,
+   "text": "Doing it, this is prolactin interfering with the kisptin interrupting the normal"
+  },
+  {
+   "start": 6378.62,
+   "end": 6384.54,
+   "text": "frequency of stimulation kinatotropic releasing hormone in the hypothalamus and causing"
+  },
+  {
+   "start": 6384.54,
+   "end": 6391.1,
+   "text": "disruption in infertility through inappropriate secretion of FSH and LH that are going on."
+  },
+  {
+   "start": 6393.66,
+   "end": 6398.78,
+   "text": "What would a physician need to check? Why would they need to check for thyroid status?"
+  },
+  {
+   "start": 6415.75,
+   "end": 6422.71,
+   "text": "Yeah. So under physiological conditions, I don't know of any requirement to TRH to stimulate"
+  },
+  {
+   "start": 6423.27,
+   "end": 6431.43,
+   "text": "for prolactin. But under high levels of TRH, you get this sort of cross reactivity between"
+  },
+  {
+   "start": 6431.43,
+   "end": 6438.63,
+   "text": "these different cell types, the lactotrophs. And so TRH by itself could stimulate high levels"
+  },
+  {
+   "start": 6438.63,
+   "end": 6449.38,
+   "text": "of prolactin. What else stimulates prolactin secretion? Loss of dopamine? What other"
+  },
+  {
+   "start": 6449.38,
+   "end": 6462.68,
+   "text": "hormone whose high levels would normally stimulate prolactin? Estrogen. So during"
+  },
+  {
+   "start": 6462.68,
+   "end": 6470.2,
+   "text": "pregnancy, there are very high levels of prolactin. This is probably largely due to estrogen stimulated"
+  },
+  {
+   "start": 6470.2,
+   "end": 6480.6,
+   "text": "release. So the TRH is sort of this cross where the anterior and the posterior pituitary,"
+  },
+  {
+   "start": 6481.56,
+   "end": 6489.32,
+   "text": "this was just an attempt to get a review in to do this. So the synthesis of anterior pituitary"
+  },
+  {
+   "start": 6489.32,
+   "end": 6497.96,
+   "text": "hormones are in the anterior pituitary. And the synthesis of posterior pituitary hormones,"
+  },
+  {
+   "start": 6497.96,
+   "end": 6509.46,
+   "text": "ADH oxytocin are in the hypothalamus. So you get this axonal transport that's going on"
+  },
+  {
+   "start": 6510.02,
+   "end": 6517.7,
+   "text": "to do this. So just a quickie to summarize when we look at things like prolactin,"
+  },
+  {
+   "start": 6519.54,
+   "end": 6527.22,
+   "text": "there are a lot of things that can cause hypo secretion or hyper secretion. So pregnancy,"
+  },
+  {
+   "start": 6527.22,
+   "end": 6536.42,
+   "text": "lactation, these are doing so you want to make sure you rule these out. A single prolactin level"
+  },
+  {
+   "start": 6536.42,
+   "end": 6544.02,
+   "text": "being very high, it was in the third trimester of pregnancy might be perfectly normal in a"
+  },
+  {
+   "start": 6544.02,
+   "end": 6551.22,
+   "text": "non-pregnant woman. So it's important to know the situation, not just look at the lab results"
+  },
+  {
+   "start": 6552.34,
+   "end": 6562.26,
+   "text": "of doing this. So there are idiopathic overproduction, hypothalamic pituitary"
+  },
+  {
+   "start": 6562.26,
+   "end": 6570.74,
+   "text": "stalk damage. We talked about that preventing the normal inhibition from arriving at the"
+  },
+  {
+   "start": 6571.62,
+   "end": 6579.94,
+   "text": "level of the pituitary. So this is the normal kind of control that's going on."
+  },
+  {
+   "start": 6581.38,
+   "end": 6588.9,
+   "text": "Once we get the high levels of prolactin, axonous kisspeptin, it affects gonadotropic releasing hormone"
+  },
+  {
+   "start": 6588.98,
+   "end": 6596.1,
+   "text": "leads to hypogonadism that are doing this. So I know we ran through the last of them"
+  },
+  {
+   "start": 6596.1,
+   "end": 6600.74,
+   "text": "fairly quickly. I want to add a couple of things about the size. The pituitary size is important."
+  },
+  {
+   "start": 6602.02,
+   "end": 6606.5,
+   "text": "Clinically, why is it important? So if somebody comes in after a motor vehicle accident,"
+  },
+  {
+   "start": 6606.5,
+   "end": 6611.38,
+   "text": "she's pregnant, you do a scan, pituitary is big, do not send them to neurosurgery."
+  },
+  {
+   "start": 6611.38,
+   "end": 6615.86,
+   "text": "I've had another, like children with severe hypothyroidism, the TSH is high,"
+  },
+  {
+   "start": 6615.86,
+   "end": 6620.98,
+   "text": "so the pituitary is big. They were sent to neurosurgeon, but you replace the thyroid,"
+  },
+  {
+   "start": 6620.98,
+   "end": 6625.78,
+   "text": "TSH comes down, the pituitary size gets bigger. So always take things in perspective"
+  },
+  {
+   "start": 6625.78,
+   "end": 6632.5,
+   "text": "and know the physiology. So if end hormone is low, the stimulating hormone would be high."
+  },
+  {
+   "start": 6633.38,
+   "end": 6639.14,
+   "text": "For your exam, know which ones are peptide hormones, which are steroid hormones. Peptide hormones"
+  },
+  {
+   "start": 6639.14,
+   "end": 6644.9,
+   "text": "are receptors or cytoplasmic or membranous. The steroid hormones is nuclear receptors."
+  },
+  {
+   "start": 6645.86,
+   "end": 6651.86,
+   "text": "They might need to know that, right? They might. Not saying they do or don't."
+  },
+  {
+   "start": 6653.86,
+   "end": 6657.86,
+   "text": "I don't need to know, but it's important to know. I no longer need to know."
+  },
+  {
+   "start": 6657.86,
+   "end": 6660.82,
+   "text": "Yeah, by the how the medicines work and what is the pathway."
+  },
+  {
+   "start": 6660.82,
+   "end": 6666.1,
+   "text": "Totally was done as of noon yesterday. But I think it's just really, you know,"
+  },
+  {
+   "start": 6666.1,
+   "end": 6671.46,
+   "text": "when you're going through, when you're making these diagnoses, you know, you get the levels"
+  },
+  {
+   "start": 6671.46,
+   "end": 6677.54,
+   "text": "and you go right or left. Make sure you think about both situations and don't jump in one,"
+  },
+  {
+   "start": 6677.54,
+   "end": 6688.18,
+   "text": "I think is the key to do this. And again, about the hormones, TSH, FSH, LH, two subunits."
+  },
+  {
+   "start": 6688.18,
+   "end": 6692.34,
+   "text": "Remember that there's one subunit which gives a specificity, which is"
+  },
+  {
+   "start": 6693.38,
+   "end": 6697.78,
+   "text": "beta. Okay, so know that as well, like that's also important because again,"
+  },
+  {
+   "start": 6697.78,
+   "end": 6701.7,
+   "text": "hypothyroidism, the TSH goes up, it can artificially stimulate"
+  },
+  {
+   "start": 6702.9,
+   "end": 6708.34,
+   "text": "pubertal changes because of that similarity. So there's name for it. I'm not going to confuse you"
+  },
+  {
+   "start": 6708.34,
+   "end": 6713.38,
+   "text": "with the syndromic names for that. But this is why physiology is important as to which,"
+  },
+  {
+   "start": 6714.26,
+   "end": 6716.98,
+   "text": "why are things happening and what is the feedback."
+  },
+  {
+   "start": 6720.1,
+   "end": 6722.58,
+   "text": "Anybody have a specific question that we didn't"
+  },
+  {
+   "start": 6723.46,
+   "end": 6736.95,
+   "text": "get at? So thyroid hormone, you want to check TRH, particularly at high levels, can directly"
+  },
+  {
+   "start": 6736.95,
+   "end": 6744.87,
+   "text": "stimulate the lactotropes to produce prolactin. So you want to eliminate this high level of"
+  },
+  {
+   "start": 6744.87,
+   "end": 6753.18,
+   "text": "prolactin to be the result of a thyroid problem to do this. Correct."
+  },
+  {
+   "start": 6753.9,
+   "end": 6760.94,
+   "text": "Like other medications, lab errors, and stuff like that. I don't think my brain can"
+  },
+  {
+   "start": 6760.94,
+   "end": 6765.1,
+   "text": "take information for more than two hours. So if you want, I can continue. Otherwise,"
+  },
+  {
+   "start": 6765.1,
+   "end": 6766.62,
+   "text": "you can go relax and then"
+  }
+ ]
+}

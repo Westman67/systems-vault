@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "lecture_id": "EX.12",
+  "generated_at": "2026-11-21T22:12:12-05:00",
+  "items": [
+    {
+      "emphasis_id": "EX.12-EMPH-01",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "How leptin acts through POMC and alpha-MSH on the melanocortin receptor and through NPY/AgRP is for information and is not for the endocrine module or Step exams",
+      "source_wording": "Just FYI. Not for Endo module or STEP exams",
+      "exact_scope": "Covers only the leptin POMC, alpha-MSH, and NPY/AgRP transcription mechanism described after the hypothalamic nuclei. It does not cover leptin and ghrelin effects on the arcuate nucleus in general.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/EX.11 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite.pdf",
+      "source_location": "EX.12 Brick, hypothalamic control section",
+      "local_visible_destination": "Endo/Lecture/EX RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E23",
+  "title": "Mineral Metabolism Disorders - Clinical Case Study",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E23 Mineral Metabolism Disorders - Clinical Case Study Slides RLS.pdf",
+      "size": 539927,
+      "mtime_ns": 1796435425822847912,
+      "sha256": "640fee244dc808404387f5bb55c11e59e5cf4e985ac60a2886d39f123c3b60db",
+      "page_count": 26,
+      "note": "26-page case-session slide deck, including hypercalcemia and hypocalcemia work-up and osteoporosis assessment and therapy. Case title slides contain no patient vignette text."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E23 Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Clinical.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E23 - Mineral Metabolism Disorders - Clinical Case Study/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-04T21:15:13.256662-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E23",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E23/_extraction_index.csv",
+    "source_sha256": {
+      "E23_RLS": "640fee244dc808404387f5bb55c11e59e5cf4e985ac60a2886d39f123c3b60db"
+    },
+    "image_count": 14,
+    "reviewed_count": 14,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "PTH Calcium Homeostasis - Diagram.png",
+      "Vitamin D Calcium Homeostasis - Diagram.png",
+      "Hypercalcemia Diagnostic Approach - Algorithm.png",
+      "Hypercalcemia Diagnostic Testing - Algorithm.png",
+      "Hypercalcemia Clinical Features - Diagram.png",
+      "Hypercalcemia of Malignancy Mechanisms - Table.png",
+      "Asymptomatic PHPT Surgical Indications - Table.png",
+      "Chvostek Sign - Clinical Illustration.png",
+      "Trousseau Sign - Clinical Illustration.png",
+      "Albright Hereditary Osteodystrophy - Clinical Image.png",
+      "DXA BMD Example - Diagram.png",
+      "Osteoporosis Pharmacotherapy Thresholds - Table.png",
+      "Osteoporosis Pharmacology - Table.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E23 - Mineral Metabolism Disorders - Clinical Case Study",
+    "note": "14 full-slide study visuals, preserving all labels and edges, source page and hash checked; selected embeds are separate readable full-slide media copies."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E23 - Mineral Metabolism Disorders - Clinical Case Study",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E23 - Mineral Metabolism Disorders - Clinical Case Study/_pictures-by-lecture.json",
+    "candidates_inspected": 6,
+    "selected": 5,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No independent library figure was selected for the course-specific PHPT surgery table, hypercalcemia diagnostic algorithm, DXA thresholds, or osteoporosis drug-efficacy table; the E23 slide export covers these."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

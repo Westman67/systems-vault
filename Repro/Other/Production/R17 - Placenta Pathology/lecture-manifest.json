@@ -1,0 +1,117 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "complete",
+  "completion_basis": "RLS, annotated Lecture Slides, and transcript reconciled into the canonical note and routed study layers. The RLS map lists preeclampsia and eclampsia, which the lecture does not teach. Published study visuals reviewed and final integrity checks passed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "system": "Repro",
+  "module": "Reproductive Module",
+  "lecture_id": "R17",
+  "title": "Placenta Pathology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology RLS.pdf",
+      "size": 4667241,
+      "mtime_ns": 1794235613086098676,
+      "sha256": "0d939f409a92f2fd659c3e4d2a23741bb82f5af6660fab3e01f35cea18a0bb21",
+      "page_count": 36
+    },
+    {
+      "kind": "annotated_slides",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Lecture Slides.pdf",
+      "size": 13276921,
+      "mtime_ns": 1794426078998936909,
+      "sha256": "01b8d48b14946a63d58ed06b5365525beec0246e53b6ae25c575b5af79071e45",
+      "page_count": 37
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Repro/Lectures/R17 Placenta Pathology Tran.pdf",
+      "size": 82927,
+      "mtime_ns": 1794246618611832787,
+      "sha256": "159c3d093b53f5bbaa00b80d4dfb07e191836818f9795553da8e8029bedb4aee",
+      "page_count": 13
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Repro/Lecture/R17 Placenta Pathology - Detailed Notes.md",
+    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
+    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
+    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "topics": [
+      "Repro/Study Material/Topics/Pathology.md"
+    ],
+    "concepts": [
+      "Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "condition_comparators": [
+      "Repro/Study Material/Conditions/Gestational Trophoblastic Disease and Early Pregnancy.md"
+    ],
+    "lecturer_emphasis_ledger": "Repro/Other/Production/R17 - Placenta Pathology/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-09T15:30:44.928878-05:00",
+    "rls_reconciliation_complete": true
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R17",
+    "index": "/Users/chriselwell/Desktop/Repro Pictures/Lecture Slides/R17/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "0d939f409a92f2fd659c3e4d2a23741bb82f5af6660fab3e01f35cea18a0bb21"
+    },
+    "image_count": 105,
+    "reviewed_count": 105,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Chorioamnionitis Opaque Membranes Gross - Gross.png",
+      "Choriocarcinoma Hemorrhagic Mass Gross - Gross.png",
+      "Choriocarcinoma Histology - Histology.png",
+      "Choriocarcinoma Uterus Gross with Hemorrhage - Gross.png",
+      "Complete Mole Histology - Histology.png",
+      "Complete Mole Uterus Gross - Gross.png",
+      "Complete Mole Vesicles Gross - Gross.png",
+      "Decidual Regions in Early Pregnancy Diagram - Diagram.png",
+      "Ectopic Pregnancy Fallopian Tube Gross - Gross.png",
+      "Fallopian Tube Ectopic Pregnancy Sites Diagram - Diagram.png",
+      "Full-Term Placenta Fetal and Maternal Sides Diagram - Diagram.png",
+      "Invasive Mole Gross Two Panels - Gross.png",
+      "Invasive Mole Histology - Histology.png",
+      "Normal Membranes Gross - Gross.png",
+      "Origin of Complete and Partial Moles Diagram with Legend - Diagram.png",
+      "Partial Mole Gross - Gross.png",
+      "Partial Mole Histology Edematous and Normal Villi - Histology.png",
+      "Partial Mole Histology Hydropic Villi - Histology.png",
+      "Placenta Accreta Increta Percreta Diagram - Diagram.png",
+      "Placenta and Fetal Circulation Anatomy Diagram - Diagram.png",
+      "Routes of Placental Infection Diagram - Diagram.png",
+      "Ruptured Ectopic Pregnancy Laparoscopic Photo - Clinical Photo.png",
+      "Twin Placentation Chart - Diagram.png"
+    ],
+    "media_copy_root": "Repro/Other/Media/Lecture Slides Photos/R17",
+    "secondary_crop_source": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R17",
+    "secondary_crops_used": []
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Repro has no master picture library; lecture photos came from the study-visual export."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually curates Picture Quiz captures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Reproduction/R17"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E6",
+  "title": "Medical Treatment of Pituitary Disorders",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders RLS.pdf",
+      "size": 2188263,
+      "mtime_ns": 1795540801625413679,
+      "sha256": "94e34e2b271fb10bb47518bc4fb67d9c895fbca18e106de4d6b65f0ffaf68c63",
+      "page_count": 33
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders Lecture Slides (1).pdf",
+      "size": 5743872,
+      "mtime_ns": 1795646824970313415,
+      "sha256": "2a17ea1644e6f7db38f7b666e1f937a669e0eff296ff17c4758d3a66affc7952",
+      "page_count": 34
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders - Part 1 Tran.pdf",
+      "size": 74126,
+      "mtime_ns": 1795555082374548039,
+      "sha256": "1e84d145c97ed939a390a955208f6d0f39f242f8d087c7b1b95e4dbbd5663310",
+      "page_count": 11
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E6 Medical Treatment of Pituitary Disorders - Part 2 Tran.pdf",
+      "size": 81588,
+      "mtime_ns": 1795632913519950795,
+      "sha256": "b5ad55b5024655b0f49e5a1fe1502193c80d2a9768cca802c3dfa44aa109dc71",
+      "page_count": 12
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
+      "Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
+      "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
+      "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E6 - Medical Treatment of Pituitary Disorders/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-25T14:11:47-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E6",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E6/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "94e34e2b271fb10bb47518bc4fb67d9c895fbca18e106de4d6b65f0ffaf68c63"
+    },
+    "image_count": 43,
+    "reviewed_count": 43,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Cabergoline Trial Prolactin and Ovulation Response - Diagram.png",
+      "Controlled Ovarian Stimulation IVF Protocol Timeline - Diagram.png",
+      "Corticosteroid Anti-inflammatory and Immunosuppressive Effects - Diagram.png",
+      "Degarelix vs Leuprolide Testosterone Response - Diagram.png",
+      "Estradiol Rise During IVF Stimulation - Diagram.png",
+      "FSH Protein Structure - Diagram.png",
+      "GnRH and Leuprolide Peptide Sequence - Diagram.png",
+      "Human Growth Hormone Structure and Actions - Diagram.png",
+      "Hypothalamic and Pituitary Hormones Overview - Diagram.png",
+      "In Vitro Fertilization Steps and Embryo Transfer - Diagram.png",
+      "Leuprolide Depot Serum Testosterone Over Time - Diagram.png",
+      "Ovarian Follicles Transvaginal Ultrasound - Echo.png",
+      "Somatostatin Peptides and Octreotide full slide - Diagram.png",
+      "Transvaginal Oocyte Retrieval Illustration - Diagram.png",
+      "Vasopressin and Oxytocin Peptide Sequence Table - Diagram.png",
+      "hCG Protein Structure - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E6 - Medical Treatment of Pituitary Disorders",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E6 - Medical Treatment of Pituitary Disorders",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E6 - Medical Treatment of Pituitary Disorders/_pictures-by-lecture.json",
+    "candidates_inspected": 230,
+    "selected": 34,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the IVF protocol, oocyte retrieval, or ovarian hyperstimulation syndrome",
+      "No library image of degarelix versus leuprolide testosterone response or castration-resistant prostate cancer treatment",
+      "No library image of octreotide, pegvisomant, or mecasermin structure and action",
+      "No library image of hMG, urofollitropin, or recombinant gonadotropin preparations",
+      "No library image of cryptorchidism or hCG treatment of cryptorchidism",
+      "No library image of infantile spasms, ACTH, or cosyntropin testing"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E6",
+    "note": "13 captures in the folder and 6 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

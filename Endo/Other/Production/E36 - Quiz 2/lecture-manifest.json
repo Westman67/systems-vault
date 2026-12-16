@@ -1,0 +1,117 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_basis": "User-supplied answered quiz-review handout, with no RLS or transcript supplied.",
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E36",
+  "title": "Quiz 2",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "sources": [
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E36 Quiz 2 Source Handout.pdf",
+      "original_attachment": "/Users/chriselwell/Library/Messages/Attachments/fc/12/2576ADC6-3DAF-4286-8134-D17CBBEEF47B/Copy of Endo Quiz #2 - Review Questions.pdf",
+      "size": 19147420,
+      "mtime_ns": 1797017408403319726,
+      "sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d",
+      "page_count": 19
+    }
+  ],
+  "distribution_pdf": {
+    "path": "/Users/chriselwell/Desktop/Endo/Lectures/E36 Quiz 2.pdf",
+    "sha256": "94c77b762c852c11cabf3edf49f9a0f72136d861496d88a111941052e3ac9f16",
+    "page_count": 36,
+    "source_sha256": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d"
+  },
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E36 Quiz 2 - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "topics": [
+      "Endo/Study Material/Topics/Clinical.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md",
+      "Endo/Study Material/Topics/Physiology.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "integration": [
+      "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",
+      "Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup.md",
+      "Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy.md"
+    ],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E36 - Quiz 2/lecturer-emphasis-ledger.json",
+    "source_coverage": "Endo/Other/Production/E36 - Quiz 2/source-coverage.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-11T17:24:11-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E36",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E36/_extraction_index.csv",
+    "source_sha256": {
+      "Handout": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d"
+    },
+    "image_count": 36,
+    "reviewed_count": 36,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Calcium and PTH Pattern Graph.png",
+      "Hashimoto Alternatives.png",
+      "Thyroid Peroxidase Reactions.png",
+      "Diabetes and Endocrine Pancreas.png",
+      "Adrenal and MEN Review.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E36 - Quiz 2"
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Supplemental review overlaps the existing lecture pictures; source figures and the complete review slide set are included as the study-visual handoff."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "Supplied keyed questions transcribed directly from the handout, with teaching screenshots restricted to post-answer feedback. No automatic RLS capture."
+  },
+  "picture_quiz_import": {
+    "collection": "E36",
+    "exam_block": "quiz2",
+    "existing_questions": 27,
+    "source_question_numbers": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  }
+}

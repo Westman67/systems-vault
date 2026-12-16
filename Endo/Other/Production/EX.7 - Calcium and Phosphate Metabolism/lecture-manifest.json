@@ -1,0 +1,119 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_status": "notes-complete",
+  "completion_basis": "Guide-only practice-questions-only build for EX.7 per E0 Scholar Rx Bricks Scope (only Brick practice questions are quizzed; supplementary boxes and untested Brick prose excluded). Reconciled from the single supplied Scholar Rx Brick page capture against all 12 review questions (all 12 keyed with official explanations). Upgrade the same canonical files if an RLS arrives.",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "EX.7",
+  "title": "Calcium and Phosphate Metabolism",
+  "sources": [
+    {
+      "kind": "reading",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.7 Calcium and Phosphate Metabolism.pdf",
+      "size": 8061132,
+      "mtime_ns": 1795315565143534654,
+      "sha256": "8afb7b52453bba85eafc35ce8c5709e2e215301c1df9ae5899180704058640fb",
+      "page_count": 1
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Calcium regulation.png",
+      "size": 225258,
+      "mtime_ns": 1795314853237017412,
+      "sha256": "e649e10bb79e9c528b42e4f8e247a4097137829a7ea1140efb685a88e146f83c"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Effects of acidemia and alkalemia on free ionized calcium levels.png",
+      "size": 51528,
+      "mtime_ns": 1795314718871780055,
+      "sha256": "e264425d6e3196022e84a60ce05d5b553135be4d30d4d984827474ff7dbeea2b"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/PTH.png",
+      "size": 793649,
+      "mtime_ns": 1795314823112553594,
+      "sha256": "36ac59ab257a238925efebd115233dd0b68d8c9c108ee8734b3034aff75a52f2"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Protein bound Ca.png",
+      "size": 25140,
+      "mtime_ns": 1795314652439883356,
+      "sha256": "7bae35d5cc54b4998be500253eea55305a15ce80d5f10aabeb8828efc82134c9"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Summary table showing the effects of Parathyroid Hormone (PTH) and Calcitonin .png",
+      "size": 140222,
+      "mtime_ns": 1795315457097756935,
+      "sha256": "4b35afac10c8255873b87a99c23eb43300f9e1939211fd7ba36935707ec618eb"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Types of Rickets.png",
+      "size": 134317,
+      "mtime_ns": 1795315463571824651,
+      "sha256": "df3de5aae662a0a57603ed2a1177c7452e3a057dd684ac14a0b6788e0a0608b3"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.7 Calcium and Phosphate Metabolism/Vitamin D.png",
+      "size": 447182,
+      "mtime_ns": 1795314837928929169,
+      "sha256": "d76d01341511997908f983b61b87fd6f7dfde82386e44d58c535824534af5cf9"
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
+      "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
+      "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/EX.7 - Calcium and Phosphate Metabolism/lecturer-emphasis-ledger.json",
+    "photo_integration": "Endo/Other/Production/EX.7 - Calcium and Phosphate Metabolism/photo-integration.json",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md"
+    ]
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-21T22:12:12-05:00"
+  },
+  "study_visuals": {
+    "status": "not_applicable",
+    "reason": "No lecture slide PDF supplied for this guide-only Scholar Rx Brick page capture. The user's RXBricks picture crops were integrated through integrate-photos, with per-photo dispositions in photo-integration.json."
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Endo has no master picture library to curate yet, and no lecture slide export exists for this guide-only Brick. The user's RXBricks crops were integrated through integrate-photos."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

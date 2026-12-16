@@ -1,0 +1,106 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E21",
+  "title": "Obesity Medicine",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E21 Obesity Medicine RLS.pdf",
+      "size": 1933938,
+      "mtime_ns": 1796326674395755027,
+      "sha256": "c9b6039b1c1f8b43ca21450535d222a91846ac5c970ece73fce3abd632d35b32",
+      "page_count": 59,
+      "note": "59-slide RLS deck by Jamie A. Mullally, MD, following one patient from evaluation to treatment, with figure-only slides for the complication figure, preclinical versus clinical table, weight loss graphs, SURMOUNT-1 charts, and the medication pipeline. No transcript, Notes, or Lecture Slides were supplied."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E21 Obesity Medicine - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Obesity and Metabolic Comorbidities.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
+      "Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
+      "Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E21 - Obesity Medicine/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-03T17:25:01-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E21",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E21/_extraction_index.csv",
+    "source_sha256": {
+      "E21 RLS": "c9b6039b1c1f8b43ca21450535d222a91846ac5c970ece73fce3abd632d35b32"
+    },
+    "image_count": 45,
+    "reviewed_count": 45,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Abdominal Striae in Hypercortisolemia - Clinical Photo.png",
+      "Acanthosis Nigricans of the Neck - Clinical Photo.png",
+      "BMI-Based Definition of Obesity - Diagram.png",
+      "Expected Weight Loss by Obesity Treatment Chart - Diagram.png",
+      "Long-Term Weight Loss Non-Pharmacologic Treatment Graph - Diagram.png",
+      "Naltrexone Bupropion Action on POMC Neurons - Diagram.png",
+      "Neurohormonal Changes with Diet-Induced Weight Loss - Diagram.png",
+      "Obesity Complications by Organ System - Diagram.png",
+      "Orlistat Pancreatic Lipase Inhibition - Diagram.png",
+      "Preclinical vs Clinical Obesity Table - Diagram.png",
+      "SURMOUNT-1 Weight Reduction Targets Chart - Diagram.png",
+      "Tirzepatide Adverse Events Chart - Diagram.png",
+      "Waist Circumference Measurement - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E21 - Obesity Medicine",
+    "note": "Reused the existing RLS export whose index PDF hash matches the manifest RLS hash. The 45 indexed rows are 34 slide crops and full-slide views plus 11 reviewed clip-art rows kept under _Clip art. All PNG hashes match the index and every published image was reviewed on contact sheets, with the 13 embedded crops compared against their full slides."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E21 - Obesity Medicine",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E21 - Obesity Medicine/_pictures-by-lecture.json",
+    "candidates_inspected": 58,
+    "selected": 8,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of waist circumference measurement, BMI classes, or preclinical versus clinical obesity",
+      "No library image of acanthosis nigricans",
+      "No library image of the neurohormonal response to weight loss or the anti-obesity drug mechanisms such as orlistat and naltrexone/bupropion",
+      "No library image of weight loss outcome charts, bariatric surgery, or the weight stigma language table"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E21",
+    "note": "14 captures in the folder plus a _Not for quiz set-aside folder. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

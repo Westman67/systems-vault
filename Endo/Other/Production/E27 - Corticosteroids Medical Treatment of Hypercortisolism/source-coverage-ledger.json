@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "lecture_id": "E27",
+  "scope": "supplied source pages; visual crops separately audited in study-visual index",
+  "entries": [
+    {
+      "source_kind": "rls",
+      "pdf_page": 1,
+      "status": "noneducational",
+      "note_destination": "lecture title and provenance"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 2,
+      "status": "true_duplicate",
+      "note_destination": "objectives folded into narrative and inventory"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 3,
+      "status": "candidate",
+      "note_destination": "Classification, synthesis, and regulation"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 4,
+      "status": "candidate",
+      "note_destination": "Classification, synthesis, and regulation"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 5,
+      "status": "candidate",
+      "note_destination": "Classification, synthesis, and regulation"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 6,
+      "status": "candidate",
+      "note_destination": "Classification, synthesis, and regulation"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 7,
+      "status": "candidate",
+      "note_destination": "Classification, synthesis, and regulation"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 8,
+      "status": "candidate",
+      "note_destination": "Physiologic effects explain disease and toxicity"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 9,
+      "status": "candidate",
+      "note_destination": "Physiologic effects explain disease and toxicity"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 10,
+      "status": "candidate",
+      "note_destination": "Physiologic effects explain disease and toxicity"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 11,
+      "status": "candidate",
+      "note_destination": "Physiologic effects explain disease and toxicity"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 12,
+      "status": "candidate",
+      "note_destination": "Physiologic effects explain disease and toxicity"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 13,
+      "status": "candidate",
+      "note_destination": "Pharmacologic differences and monitoring"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 14,
+      "status": "candidate",
+      "note_destination": "Pharmacologic differences and monitoring"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 15,
+      "status": "candidate",
+      "note_destination": "Adrenal insufficiency and congenital adrenal hyperplasia"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 16,
+      "status": "candidate",
+      "note_destination": "Adrenal insufficiency and congenital adrenal hyperplasia"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 17,
+      "status": "candidate",
+      "note_destination": "Hypercortisolism and diagnostic suppression"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 18,
+      "status": "candidate",
+      "note_destination": "Hypercortisolism and diagnostic suppression"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 19,
+      "status": "candidate",
+      "note_destination": "Hypercortisolism and diagnostic suppression"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 20,
+      "status": "candidate",
+      "note_destination": "Glucocorticoid toxicity and withdrawal"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 21,
+      "status": "candidate",
+      "note_destination": "Drugs to lower cortisol effect"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 22,
+      "status": "candidate",
+      "note_destination": "Drugs to lower cortisol effect"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 23,
+      "status": "candidate",
+      "note_destination": "Drugs to lower cortisol effect"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 24,
+      "status": "candidate",
+      "note_destination": "Drugs to lower cortisol effect"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 25,
+      "status": "candidate",
+      "note_destination": "Drugs to lower cortisol effect"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 26,
+      "status": "candidate",
+      "note_destination": "Drugs to lower cortisol effect"
+    },
+    {
+      "source_kind": "rls",
+      "pdf_page": 27,
+      "status": "candidate",
+      "note_destination": "Drugs to lower cortisol effect"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 1,
+      "status": "noneducational",
+      "note_destination": "title or objectives"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 2,
+      "status": "true_duplicate",
+      "note_destination": "title or objectives"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 3,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 4,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 5,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 6,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 7,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 8,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 9,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 10,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 11,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 12,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 13,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 14,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 15,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 16,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 17,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 18,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 19,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 20,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 21,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 22,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 23,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 24,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 25,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 26,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "lecture_slides",
+      "pdf_page": 27,
+      "status": "candidate",
+      "note_destination": "Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 1,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 2,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 3,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 4,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 5,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 6,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 7,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 8,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 9,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 10,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    },
+    {
+      "source_kind": "transcript",
+      "pdf_page": 11,
+      "status": "candidate",
+      "note_destination": "chronological teaching blocks and Independent Lecture Slides annotations"
+    }
+  ],
+  "unreadable_pages": [],
+  "explicitly_unkeyed_handout": false
+}

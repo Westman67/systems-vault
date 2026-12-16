@@ -1,0 +1,104 @@
+{
+  "schema_version": 4,
+  "build_scope": "guide-only",
+  "completion_status": "notes-complete",
+  "completion_basis": "Guide-only practice-questions-only build for EX.4 per E0 Scholar Rx Bricks Scope (only Brick practice questions are quizzed; supplementary boxes and untested Brick prose excluded). Reconciled from the single supplied Scholar Rx Brick page capture against all 11 review questions (all 11 keyed with official explanations). Upgrade the same canonical files if an RLS arrives.",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "EX.4",
+  "title": "Hypothalamic-Pituitary Axis",
+  "sources": [
+    {
+      "kind": "reading",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/EX/EX.4 Hypothalamic-Pituitary Axis.pdf",
+      "size": 8710515,
+      "mtime_ns": 1795307865446301076,
+      "sha256": "b61def3b236b28331087fe1bc83c7f437e4d572a79a0af863658d1abf3047a3a",
+      "page_count": 1
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/ Endocrine function of hypothalamus and pituitary gland.png",
+      "size": 241530,
+      "mtime_ns": 1795307889926075079,
+      "sha256": "ad653fe4a0c90a6d87564b6951e0f4251e732b17f1afc464980558b5c8c0fdd0"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Endocrine function of anterior and posterior pituitary.png",
+      "size": 364295,
+      "mtime_ns": 1795308023157913593,
+      "sha256": "badcfacdde357be6caa22c37f92fa7f9795fbbd326f2aaf19f6fb0a7392f613a"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Negative feedback on hypothalamus and pituitary.png",
+      "size": 224629,
+      "mtime_ns": 1795307975847303208,
+      "sha256": "d1da9bb5cd69ad726229e9bad8ff3a600387c258295805766df8637cc07a033b"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Normal anatomy and MRI imaging.png",
+      "size": 603168,
+      "mtime_ns": 1795308003784500456,
+      "sha256": "b34cb4de00f71e520a80bc25283c79d762031a03faa5fd1ca6a0141e6520f2ca"
+    },
+    {
+      "kind": "photo",
+      "path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.4 Hypothalamic-Pituitary Axis/Prolactin.png",
+      "size": 190112,
+      "mtime_ns": 1795307965150584114,
+      "sha256": "7c663438d875a3f7a52682d2c2cbab670f6173b2682106c474580c55db6a4d0c"
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pharmacology.md",
+      "Endo/Study Material/Topics/Diagnostics.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/EX.4 - Hypothalamic-Pituitary Axis/lecturer-emphasis-ledger.json",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
+    ],
+    "photo_integration": "Endo/Other/Production/EX.4 - Hypothalamic-Pituitary Axis/photo-integration.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-11-21T20:30:51-05:00"
+  },
+  "study_visuals": {
+    "status": "not_applicable",
+    "reason": "No lecture slide PDF supplied for this guide-only Scholar Rx Brick page capture. The user's RXBricks picture crops were integrated through integrate-photos, with per-photo dispositions in photo-integration.json."
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "Endo has no master picture library to curate yet, and no lecture slide export exists for this guide-only Brick. The user's RXBricks crops were integrated through integrate-photos."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

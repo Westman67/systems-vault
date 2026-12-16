@@ -1,0 +1,85 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R20",
+  "generated_at": "2026-10-14T21:47:21-04:00",
+  "items": [
+    {
+      "emphasis_id": "R20-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize sarcoidosis as the granulomatous interstitial-nephritis comparator to remember.",
+      "source_wording": "Remember sarcoidosis.",
+      "exact_scope": "Recognize sarcoidosis as the granulomatous interstitial-nephritis comparator to remember.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R20 Renal Pathology - Interstitial Diseases (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R20-EMPH-02",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the detailed ATI ischemia/vasoconstriction mechanism diagram; understand the overall feedback.",
+      "source_wording": "Do not memorize all the molecular details.",
+      "exact_scope": "Do not memorize the detailed ATI ischemia/vasoconstriction mechanism diagram; understand the overall feedback.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R20 Renal Pathology - Interstitial Diseases (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 1",
+      "local_visible_destination": "Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R20-EMPH-03",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The long granulomatous interstitial-nephritis cause table is illustrative, not a memorization list.",
+      "source_wording": "You do not need to memorize this whole table.",
+      "exact_scope": "The long granulomatous interstitial-nephritis cause table is illustrative, not a memorization list.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R20 Renal Pathology - Interstitial Diseases (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 7",
+      "local_visible_destination": "Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R20-EMPH-04",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "Specific chemotherapy-agent renal lesions are outside the required lecture scope.",
+      "source_wording": "We are not going to test specific chemotherapy drugs.",
+      "exact_scope": "Specific chemotherapy-agent renal lesions are outside the required lecture scope.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R20 Renal Pathology - Interstitial Diseases (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 8",
+      "local_visible_destination": "Renal/Lecture/R20 - Interstitial Diseases (Pathology)/R20 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

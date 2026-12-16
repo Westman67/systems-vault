@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E13",
+  "generated_at": "2026-11-30T20:55:17-05:00",
+  "items": [
+    {
+      "emphasis_id": "E13-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the B-FLAT mnemonic, where basophils stain blue with FSH, LH, ACTH, and TSH and acidophils stain pink with GH and prolactin",
+      "source_wording": "you must know the pneumonic B flat",
+      "exact_scope": "The B-FLAT mnemonic for pituitary cell staining",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript p. 3, RLS pp. 7, 34",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E13-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For a prolactinoma question look at the prolactin level, with above 200 ng/mL making it likely, the tumor size against 1 cm, and any mass effect, because no mass effect means a dopamine agonist first",
+      "source_wording": "So pay attention to one the level of prolactin. If it is greater than 200, start thinking about prolactinoma",
+      "exact_scope": "Three clues for prolactinoma and its first-line treatment",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript p. 4, RLS p. 8",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E13-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Pay attention to the difference between Cushing disease, from a pituitary adenoma, and Cushing syndrome, from any source",
+      "source_wording": "So please pay attention to that difference",
+      "exact_scope": "Cushing disease versus Cushing syndrome",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript p. 4, RLS p. 10",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E13-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the vasopressin receptors, with V1 for vasoconstriction and V2 for antidiuresis in the collecting duct, and desmopressin as a selective V2 agonist",
+      "source_wording": "the receptors you need to know",
+      "exact_scope": "V1 and V2 receptor actions",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript pp. 2–3, RLS p. 4",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E13-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer calls it an important concept that large peptide hormones such as insulin are made as prohormones that must be cleaved in the Golgi before they are active",
+      "source_wording": "Yeah. So this is an important concept.",
+      "exact_scope": "Prohormone processing of peptide hormones",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript p. 7, RLS p. 19",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E13-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer says that potency judged by EC50 was stressed in several lectures and is important",
+      "source_wording": "So this concept was stressed in several lectures and is important",
+      "exact_scope": "Potency by EC50, with the cue following the potency explanation and preceding the hormone classification review",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript pp. 7–8, RLS p. 21",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E13-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "In any endocrine question compare the pituitary hormone with the end organ hormone, since a primary defect raises the pituitary hormone and a central defect leaves it normal or high-normal",
+      "source_wording": "So whenever you get a endocrine question this could be your clue",
+      "exact_scope": "Pituitary hormone against end organ hormone in primary and central disease",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript p. 8, RLS p. 23",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E13-EMPH-08",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "The details of the stimuli for vasopressin release are not needed, only that a change in osmolality and a fall in circulating volume trigger ADH release",
+      "source_wording": "you might not need to know the details but just know that changes in osmolality and decrease in circulating volume can trigger release of ADH",
+      "exact_scope": "Details of the stimuli for vasopressin release",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript p. 2, RLS p. 4",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E13-EMPH-09",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The receptor-level hormone resistance syndromes will mostly not be tested and may not appear on the USMLE either",
+      "source_wording": "you won't be tested on these mostly",
+      "exact_scope": "Thyroid hormone resistance, pseudohypoparathyroidism, and androgen insensitivity",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Endo/Lectures/E13 Quiz 1 Review Tran.pdf",
+      "source_location": "Transcript p. 5, RLS p. 10",
+      "local_visible_destination": "Endo/Lecture/E13 Quiz 1 Review - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

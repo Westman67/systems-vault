@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R12",
+  "generated_at": "2026-10-06T23:34:44-04:00",
+  "items": [
+    {
+      "emphasis_id": "R12-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Memorize the normal blood values and the acid–base flowchart for classifying supplied ABGs.",
+      "source_wording": "You gotta memorize them ... You gotta memorize this",
+      "exact_scope": "Normal pH, pCO2, HCO3 and directional primary/compensatory classification",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "source_location": "Transcript pp. 1, 3",
+      "local_visible_destination": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Expect multiple quiz/final questions that work from ABGs to disorder and likely patient, and backward from disorder to expected ABGs.",
+      "source_wording": "you’re gonna see more than one question ... work it forwards and backwards",
+      "exact_scope": "Introductory case classification and cause prediction, not quantitative compensation formulas",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 20",
+      "local_visible_destination": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Know the renal response to acidosis: bicarbonate reabsorption, proton secretion, more ammoniagenesis and titratable acid excretion.",
+      "source_wording": "That’s what I expect to have on the quiz for you, and the final exam",
+      "exact_scope": "Direction and mechanisms of renal acid handling in acidosis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 20",
+      "local_visible_destination": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Be familiar with Fanconi syndrome as proximal tubular dysfunction capable of causing RTA.",
+      "source_wording": "definitely be familiar with that one",
+      "exact_scope": "Syndrome-level proximal tubular defect; numbered RTA subtype deferred",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 18",
+      "local_visible_destination": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md#emphasized-exam-content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-05",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the complex star/nomogram graphic; understand and use it qualitatively.",
+      "source_wording": "you don’t have to memorize this",
+      "exact_scope": "Complex graph only, not the simpler acid–base flowchart",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-06",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Quantitative compensation formulas and formal acute/chronic determination are deferred to later teaching.",
+      "source_wording": "you don’t have to worry about that right now",
+      "exact_scope": "Current physiology case workshop only; qualitative compensation remains required",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "source_location": "Transcript pp. 2, 4, 12–13",
+      "local_visible_destination": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Physiology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-07",
+      "polarity": "negative",
+      "category": "background_only",
+      "statement": "Do not determine whether the child’s RTA is type 1 or type 2 yet.",
+      "source_wording": "You don’t have to worry about was it type 1, was it type 2",
+      "exact_scope": "Numbered subtype distinction; proximal defect and Fanconi remain relevant",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 18",
+      "local_visible_destination": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Clinical.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R12-EMPH-08",
+      "polarity": "negative",
+      "category": "not_tested",
+      "statement": "The mixed aspirin case need not be diagnosed or calculated on this physiology quiz/exam; recognize that mixed disorders exist.",
+      "source_wording": "I’m not going to ask you something like this on the physiology exam ... or quiz",
+      "exact_scope": "This physiology assessment, not later clinical/pathology teaching",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R12 Interactive Workshop - Acid-Base Case Studies Beginners (Physiology) Tran.pdf",
+      "source_location": "Transcript p. 19",
+      "local_visible_destination": "Renal/Lecture/R12 - Acid-Base Case Studies Beginners (Physiology)/R12 - Detailed Notes.md#not-required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

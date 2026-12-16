@@ -1,0 +1,122 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E35",
+  "title": "General Management of Diabetes and Diabetic Ketoacidosis",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E35 General management of Diabetes and Diabetic Ketoacidosis RLS.pdf",
+      "size": 1281740,
+      "mtime_ns": 1796948311963693266,
+      "sha256": "f1b29622e83ca8d370689959d486d41014c7f50bc8c6a0c705115a53889daa42",
+      "page_count": 18
+    },
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E35 General management of Diabetes and Diabetic Ketoacidosis Blank.pdf",
+      "size": 110733,
+      "mtime_ns": 1796928117107176294,
+      "sha256": "660c465971bd8de2ff4b0da3a4f2baf8b49bde20f9a4a6070ab3f11d5f020987",
+      "page_count": 3
+    },
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Desktop Download/E35 General management of Diabetes and Diabetic Ketoacidosis Blank Filled.pdf",
+      "size": 318716,
+      "mtime_ns": 1796946758602901296,
+      "sha256": "0f23b57d0512fc24ee6848d14b83f2df7f77ef5e872fdb331432f4b91451dd64",
+      "page_count": 9
+    }
+  ],
+  "source_notes": [
+    "No transcript or instructor answer key was supplied",
+    "The Blank handout carries typed form-field answers to case 1 parts 1, 3, and 4",
+    "The filled handout and slide deck are written answers that cite E31 and E32"
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes.md",
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E35 - General Management of Diabetes and Diabetic Ketoacidosis/lecturer-emphasis-ledger.json",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "drug_comparator": "Endo/Study Material/Drugs/Drug Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Clinical.md",
+      "Endo/Study Material/Topics/Diagnostics.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "Endo/Study Material/Concepts/Diabetic Complications and Screening.md"
+    ],
+    "drugs": [
+      "Endo/Study Material/Drugs/Insulin.md",
+      "Endo/Study Material/Drugs/Metformin.md",
+      "Endo/Study Material/Drugs/Semaglutide.md",
+      "Endo/Study Material/Drugs/Tirzepatide.md",
+      "Endo/Study Material/Drugs/Empagliflozin.md",
+      "Endo/Study Material/Drugs/Dapagliflozin.md",
+      "Endo/Study Material/Drugs/Canagliflozin.md",
+      "Endo/Study Material/Drugs/Pioglitazone.md"
+    ],
+    "integration": []
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-10T19:27:59-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E35",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E35/_extraction_index.csv",
+    "source_sha256": {
+      "RLS": "f1b29622e83ca8d370689959d486d41014c7f50bc8c6a0c705115a53889daa42"
+    },
+    "image_count": 36,
+    "reviewed_count": 36,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "ADA Glycemic Goals for Nonpregnant Adults - Diagram.png",
+      "Albuminuria Classification Table - Diagram.png",
+      "Hypoglycemia Rescue Supplies and Medical ID - Diagram.png",
+      "Insulin Preparation Time-Action Curves - Diagram.png",
+      "Insulin Versus Counter-Regulatory Hormones - Diagram.png",
+      "Metformin Dosing by eGFR and Lactic Acidosis - Diagram.png",
+      "Physiologic 24-Hour Insulin and Glucose Profile - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E35 - General Management of Diabetes and Diabetic Ketoacidosis"
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E35 - General Management of Diabetes and Diabetic Ketoacidosis",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E35 - General Management of Diabetes and Diabetic Ketoacidosis/_pictures-by-lecture.json",
+    "candidates_inspected": 16,
+    "selected": 12,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image for insulin-driven potassium entry through the Na/H exchanger, ACE inhibitor or ARB efferent dilation, or lipohypertrophy"
+    ],
+    "verified": true
+  }
+}

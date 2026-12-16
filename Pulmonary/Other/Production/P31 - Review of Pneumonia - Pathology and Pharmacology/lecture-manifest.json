@@ -1,0 +1,119 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Pulmonary",
+  "module": "Pulmonary",
+  "lecture_id": "P31",
+  "title": "Review of Pneumonia - Pathology and Pharmacology",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) RLS.pdf",
+      "size": 4202080,
+      "mtime_ns": 1788911115573671084,
+      "sha256": "fced8cd4c97baa7d74c424367372bed870a1c12b99668c73d188dacf3b82f325",
+      "page_count": 88
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) Tran.pdf",
+      "size": 81739,
+      "mtime_ns": 1788967740007993500,
+      "sha256": "9a6ceecb76f81268a80d2eafcc5e5c337e6d83248480793b30c2e44a6f52a137",
+      "page_count": 13
+    },
+    {
+      "kind": "professor-notes",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P31 Review of Pneumonia (Pathology:Pharmacology) Chart.pdf",
+      "size": 365406,
+      "mtime_ns": 1788911215853583010,
+      "sha256": "34dfe936a751e4170ff743ca6064b7502d72aaf7ec17ab92ad2d4ecb69435a94",
+      "page_count": 3
+    },
+    {
+      "kind": "lecture-slides",
+      "path": "/Users/chriselwell/Desktop/Everything Else/Pulm/Lectures/P31 Review of Pneumonia Pathology and Pharmacology.pdf",
+      "size": 24196582,
+      "mtime_ns": 1788969120794033533,
+      "sha256": "b4d27bb4d6533451637c4b73994dcce70ee25e576a678134dff23b3eeeb876ac",
+      "page_count": 44
+    }
+  ],
+  "source_slide_count": 88,
+  "outputs": {
+    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
+    "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
+    "lecture_index": "Pulmonary/Lecture/Lecture Index.md",
+    "system_hub": "Pulmonary/Pulmonary Hub.md",
+    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
+    "detailed_notes": "Pulmonary/Lecture/P31 - Review of Pneumonia - Pathology and Pharmacology/P31 - Detailed Notes.md",
+    "topics": [
+      "Pulmonary/Study Material/Topics/Pathology.md",
+      "Pulmonary/Study Material/Topics/Pharmacology.md",
+      "Pulmonary/Study Material/Topics/Diagnostics.md",
+      "Pulmonary/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Pulmonary/Study Material/Concepts/How clinical findings and imaging establish pneumonia without positive cultures.md",
+      "Pulmonary/Study Material/Concepts/How parapneumonic fluid determines whether drainage is required.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Pulmonary/Study Material/Integration/How radiology and microbiology converge on pulmonary infection.md"
+    ],
+    "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P31 - Review of Pneumonia - Pathology and Pharmacology/lecturer-emphasis-ledger.json"
+  },
+  "cache_reuse": {
+    "reused": false,
+    "basis": "No prior source-reconciled cache existed."
+  },
+  "validation": {
+    "source_hashes_verified": true,
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "raw_source_appendix_absent": true,
+    "checked_at": "2026-09-12T11:55:33-04:00",
+    "checker": {
+      "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode lecture --system Pulmonary --module Pulmonary --lecture-id P31",
+      "result": "PASS",
+      "checked_at": "2026-09-09T14:25:00-04:00"
+    }
+  },
+  "integration_candidates": [],
+  "omissions": [
+    "The prior P31 chart DOCX is no longer present; the equivalent retained chart PDF remains in the source set."
+  ],
+  "downstream_changes": {
+    "study_guide": [
+      "created/replaced marker-bounded P31 section"
+    ],
+    "topics": [
+      "Pathology",
+      "Pharmacology",
+      "Diagnostics",
+      "Clinical"
+    ],
+    "concepts": [
+      "How clinical findings and imaging establish pneumonia without positive cultures",
+      "How parapneumonic fluid determines whether drainage is required"
+    ],
+    "drugs": [],
+    "integration": [
+      "How radiology and microbiology converge on pulmonary infection"
+    ]
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "External picture-curation artifacts are not retained in the streamlined vault."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "External Picture Quiz extraction artifacts are not currently retained."
+  }
+}

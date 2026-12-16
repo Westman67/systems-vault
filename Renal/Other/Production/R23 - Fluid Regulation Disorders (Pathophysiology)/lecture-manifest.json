@@ -1,0 +1,106 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R23",
+  "title": "Fluid Regulation Disorders (Pathophysiology)",
+  "sources": [
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) - Pre-Lecture Prep Video (Fluid & Na+) Tran.pdf",
+      "size": 24712,
+      "mtime_ns": 1792078588244955611,
+      "sha256": "aeb23f8444e42eb2435f1940bc3d9ce6c4adcfcb753e72dee85dbdefb69faea8",
+      "page_count": 3
+    },
+    {
+      "kind": "supplement",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) PQ.pdf",
+      "size": 160877,
+      "mtime_ns": 1792077378318976032,
+      "sha256": "3602f9b2d0352a91b8eafbb0f5282dee28ea3722f47b088ada6cec9d60a91e0f",
+      "page_count": 4
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Pre Lecture Lecture Slides.pdf",
+      "size": 16248515,
+      "mtime_ns": 1792084134740600630,
+      "sha256": "1655ce4a8a8ee5a9639dfab33ebc4f75b6ab0404b3d128cc0b4c7029d16b7778",
+      "page_count": 36
+    },
+    {
+      "kind": "supplement",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Pre Lecture.pdf",
+      "size": 1529524,
+      "mtime_ns": 1792077376005803599,
+      "sha256": "0916815ab30c7eb4c0fffc6b2a92dabc071ffd26ff6e53277dfb1e80369e7ae3",
+      "page_count": 9
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) RLS.pdf",
+      "size": 4483233,
+      "mtime_ns": 1792077377666062890,
+      "sha256": "5fbc73a2e3005cdf9def3b32410f4bd4eb194e02f32b704486dfeded13c50e1d",
+      "page_count": 50
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R23 Fluid Regulation Disorders (Pathophysiology) Tran.pdf",
+      "size": 104701,
+      "mtime_ns": 1792082726201261179,
+      "sha256": "79ceaaed12de9a28b151fa67966a6125115dbaf8d9642ac7b60ad799cb6733b1",
+      "page_count": 18
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R23 - Fluid Regulation Disorders (Pathophysiology)/R23 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
+      "Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md",
+      "Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md",
+      "Renal/Study Material/Concepts/Free Water Clearance.md"
+    ],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md",
+      "Renal/Study Material/Integration/From Osmoles to Volume Contraction.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R23 - Fluid Regulation Disorders (Pathophysiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-15T18:11:02-04:00"
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R23 - Fluid Regulation Disorders (Pathophysiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R23 - Fluid Regulation Disorders (Pathophysiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 9,
+    "selected": 7,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

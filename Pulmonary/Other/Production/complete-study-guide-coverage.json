@@ -1,0 +1,2772 @@
+{
+  "input_path": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+  "input_sha256": "4041a961e99635d26ac2f4f8697b3cd4b39a2cce2c4990d333240c6b5095df5d",
+  "output_path": "Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide.md",
+  "output_sha256": "de9452923cedcd883fc3680a1debd375ea1d4ef8a8319cd2750e59fe1223b720",
+  "items": [
+    {
+      "id": "P1-01",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-02",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-03",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-04",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-05",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-06",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-07",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-08",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-09",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-10",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-11",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-12",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-13",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-14",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P1-15",
+      "source_marker": "P1",
+      "destination_heading": "1. Airway and alveolar structure",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-01",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-02",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-03",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-04",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-05",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-06",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-07",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-08",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-09",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P2-10",
+      "source_marker": "P2",
+      "destination_heading": "2. Lung volumes and capacities",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-01",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-02",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-03",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-04",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-05",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-06",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-07",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-08",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-09",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-10",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P3-11",
+      "source_marker": "P3",
+      "destination_heading": "3. Surfactant, interdependence, and alveolar stability",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-01",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-02",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-03",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-04",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-05",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-06",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-07",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-08",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-09",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-10",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-11",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-12",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-13",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P4-14",
+      "source_marker": "P4",
+      "destination_heading": "5. Mechanics of breathing: pressures, recoil, and compliance",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-01",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-02",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-03",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-04",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-05",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-06",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-07",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-08",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-09",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-10",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-11",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-12",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P5-13",
+      "source_marker": "P5",
+      "destination_heading": "7. Spirometry and obstructive vs. restrictive disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-01",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-02",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-03",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-04",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-05",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-06",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-07",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-08",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-09",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-10",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-11",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-12",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-13",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P6-14",
+      "source_marker": "P6",
+      "destination_heading": "8. Gas pressures, diffusion, and transport",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-01",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-02",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-03",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-04",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-05",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-06",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-07",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-08",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-09",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-10",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-11",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-12",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-13",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-14",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-15",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P7-16",
+      "source_marker": "P7",
+      "destination_heading": "9. Hypoxemia: the five causes and the A-a gradient",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-01",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-02",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-03",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-04",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-05",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-06",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-07",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-08",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-09",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-10",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-11",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-12",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-13",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-14",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P8-15",
+      "source_marker": "P8",
+      "destination_heading": "10. Control of ventilation",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-01",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-02",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-03",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-04",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-05",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-06",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-07",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-08",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-09",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-10",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P10-11",
+      "source_marker": "P10",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-01",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-02",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-03",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-04",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-05",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-06",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-07",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-08",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-09",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-10",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P11-11",
+      "source_marker": "P11",
+      "destination_heading": "11. Worked cases (cross-cutting integration)",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-01",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-02",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-03",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-04",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-05",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-06",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-07",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-08",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-09",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-10",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-11",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-12",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-13",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-14",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-15",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-16",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-17",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P12-18",
+      "source_marker": "P12",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-01",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-02",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-03",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-04",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-05",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-06",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-07",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-08",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-09",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-10",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-11",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P13-12",
+      "source_marker": "P13",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-01",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-02",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-03",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-04",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-05",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-06",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-07",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-08",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-09",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-10",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-11",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P14-12",
+      "source_marker": "P14",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-01",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-02",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-03",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-04",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-05",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-06",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-07",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-08",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-09",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-10",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-11",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P15-12",
+      "source_marker": "P15",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-01",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-02",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-03",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-04",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-05",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-06",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-07",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-08",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-09",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-10",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-11",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-12",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-13",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-14",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-15",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P16-16",
+      "source_marker": "P16",
+      "destination_heading": "13. Clinical history and bedside localization",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-01",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-02",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-03",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-04",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-05",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-06",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-07",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-08",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-09",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-10",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-11",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P17-12",
+      "source_marker": "P17",
+      "destination_heading": "14. Compartment-based pathophysiology, injury, and repair",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-01",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-02",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-03",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-04",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-05",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-06",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-07",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-08",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-09",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-10",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-11",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-12",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-13",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-14",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P18-15",
+      "source_marker": "P18",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-01",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-02",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-03",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-04",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-05",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-06",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-07",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-08",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-09",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-10",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-11",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P19-12",
+      "source_marker": "P19",
+      "destination_heading": "16. Obstructive airway diseases",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-01",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-02",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-03",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-04",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-05",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-06",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-07",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-08",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-09",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-10",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-11",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-12",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-13",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P20-14",
+      "source_marker": "P20",
+      "destination_heading": "15. Chest imaging and obstructive radiology",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-01",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-02",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-03",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-04",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-05",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-06",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-07",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-08",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-09",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-10",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-11",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-12",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P21-13",
+      "source_marker": "P21",
+      "destination_heading": "17. Sleep disorders",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-01",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-02",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-03",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-04",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-05",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-06",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-07",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-08",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-09",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-10",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P22-23-11",
+      "source_marker": "P22-23",
+      "destination_heading": "18. Asthma and COPD pharmacology",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-01",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-02",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-03",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-04",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-05",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-06",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-07",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-08",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-09",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-10",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-11",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-12",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-13",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-14",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-15",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P24-16",
+      "source_marker": "P24",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-01",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-02",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-03",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-04",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-05",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-06",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-07",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-08",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-09",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-10",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-11",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-12",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-13",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-14",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-15",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-16",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P25-17",
+      "source_marker": "P25",
+      "destination_heading": "19. Restrictive lung disease and interstitial patterns",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-01",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-02",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-03",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-04",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-05",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-06",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-07",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-08",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-09",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P26-10",
+      "source_marker": "P26",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-01",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-02",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-03",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-04",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-05",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-06",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-07",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-08",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-09",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-10",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P27-11",
+      "source_marker": "P27",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-01",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-02",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-03",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-04",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-05",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-06",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-07",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-08",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P28-09",
+      "source_marker": "P28",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-01",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-02",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-03",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-04",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-05",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-06",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-07",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-08",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-09",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P29-10",
+      "source_marker": "P29",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-01",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-02",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-03",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-04",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-05",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-06",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-07",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-08",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-09",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-10",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P30-11",
+      "source_marker": "P30",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-01",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-02",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-03",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-04",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-05",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-06",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-07",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-08",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P31-09",
+      "source_marker": "P31",
+      "destination_heading": "21. Pulmonary infection: image pattern to organism to source control",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-01",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-02",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-03",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-04",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-05",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-06",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-07",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-08",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-09",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P32-10",
+      "source_marker": "P32",
+      "destination_heading": "20. Pulmonary embolism, pulmonary hypertension, and vascular reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-01",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-02",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-03",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-04",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-05",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-06",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-07",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-08",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-09",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-10",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P33-11",
+      "source_marker": "P33",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-01",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-02",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-03",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-04",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-05",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-06",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-07",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-08",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-09",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-10",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P34-11",
+      "source_marker": "P34",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P35-01",
+      "source_marker": "P35",
+      "destination_heading": "24. Acute respiratory failure, ARDS, and ventilatory support",
+      "status": "mapped"
+    },
+    {
+      "id": "P35-02",
+      "source_marker": "P35",
+      "destination_heading": "24. Acute respiratory failure, ARDS, and ventilatory support",
+      "status": "mapped"
+    },
+    {
+      "id": "P35-03",
+      "source_marker": "P35",
+      "destination_heading": "24. Acute respiratory failure, ARDS, and ventilatory support",
+      "status": "mapped"
+    },
+    {
+      "id": "P35-04",
+      "source_marker": "P35",
+      "destination_heading": "24. Acute respiratory failure, ARDS, and ventilatory support",
+      "status": "mapped"
+    },
+    {
+      "id": "P35-05",
+      "source_marker": "P35",
+      "destination_heading": "24. Acute respiratory failure, ARDS, and ventilatory support",
+      "status": "mapped"
+    },
+    {
+      "id": "P35-06",
+      "source_marker": "P35",
+      "destination_heading": "24. Acute respiratory failure, ARDS, and ventilatory support",
+      "status": "mapped"
+    },
+    {
+      "id": "P35-07",
+      "source_marker": "P35",
+      "destination_heading": "24. Acute respiratory failure, ARDS, and ventilatory support",
+      "status": "mapped"
+    },
+    {
+      "id": "P35-08",
+      "source_marker": "P35",
+      "destination_heading": "24. Acute respiratory failure, ARDS, and ventilatory support",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-01",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-02",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-03",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-04",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-05",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-06",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-07",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-08",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-09",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-10",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-11",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-12",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-13",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P36-14",
+      "source_marker": "P36",
+      "destination_heading": "23. Upper-airway and developmental disease",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-01",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-02",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-03",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-04",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-05",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-06",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-07",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-08",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-09",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-10",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-11",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P37-12",
+      "source_marker": "P37",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P38-01",
+      "source_marker": "P38",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P38-02",
+      "source_marker": "P38",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P38-03",
+      "source_marker": "P38",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P38-04",
+      "source_marker": "P38",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P38-05",
+      "source_marker": "P38",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P38-06",
+      "source_marker": "P38",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P38-07",
+      "source_marker": "P38",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P38-08",
+      "source_marker": "P38",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P39-01",
+      "source_marker": "P39",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P39-02",
+      "source_marker": "P39",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P39-03",
+      "source_marker": "P39",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P39-04",
+      "source_marker": "P39",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P39-05",
+      "source_marker": "P39",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P39-06",
+      "source_marker": "P39",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P39-07",
+      "source_marker": "P39",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    },
+    {
+      "id": "P39-08",
+      "source_marker": "P39",
+      "destination_heading": "25. Integrated workshops: obstruction, spirometry, cystic fibrosis, and image-pathology reasoning",
+      "status": "mapped"
+    }
+  ],
+  "visuals": [
+    {
+      "source": "Existing system diagrams",
+      "destination": "Concept-adjacent embeds across sections 5, 9, and 19–25",
+      "status": "reused-or-represented"
+    },
+    {
+      "source": "Pulm Pictures recursive master-library curation",
+      "destination": "40-image comprehensive guide set; 37 existing-library assets plus 3 carried-forward licensed web assets",
+      "status": "integrated"
+    },
+    {
+      "source": "Previously verified lecture Web Sources",
+      "destination": "Sections 18, 23, and 25 with inline attribution",
+      "status": "integrated-no-new-download"
+    }
+  ],
+  "omitted": [],
+  "unresolved": [],
+  "ambiguous": [],
+  "validated": true,
+  "validated_at": "2026-12-10T18:11:11-05:00",
+  "notes": [
+    "P16 remains the explicitly approved transcript-only provisional exception.",
+    "P1–P39 schedule is complete with P22–23 represented by one combined lecture manifest.",
+    "Comprehensive-guide picture pass added 40 visually verified concept-adjacent embeds; the web phase reused three already licensed assets and identified no remaining visual gaps."
+  ],
+  "current_validation": {
+    "checked_at": "2026-12-10T18:11:11-05:00",
+    "status": "validated_after_repair",
+    "previous_recorded_output_sha256": "e47203c78176dd4b55cdb6963734d6d76109cf3229b40ec6f21073ba3c9ca43d",
+    "input_hash_matches": true,
+    "method": "Both guides were read in full and compared lecture section by lecture section. The inherited item ids carry no text, so they were kept with their destination headings and not re-derived. A token audit and a numeric comparison were then run",
+    "repairs": "The guide dated 2026-09-21 had omitted running-guide content, mainly from P1-P2, P6-P15, P16-P29, P31-P39. It was restored from running-guide wording, two broken tables and one broken link were fixed",
+    "provenance_only": [
+      {
+        "status": "provenance-only",
+        "item": "Two different COPD Group E exacerbation thresholds on the source slides",
+        "retained_in": "Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes.md"
+      },
+      {
+        "status": "provenance-only",
+        "item": "Two different blood gas readings printed for the same case",
+        "retained_in": "Pulmonary/Lecture/P34 - Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology)/P34 - Detailed Notes.md"
+      },
+      {
+        "status": "provenance-only",
+        "item": "Haller index printed with a cm unit although it is a ratio",
+        "retained_in": "Pulmonary/Lecture/P36 - Pulmonary Developmental Anomalies/P36 - Detailed Notes.md"
+      }
+    ]
+  }
+}

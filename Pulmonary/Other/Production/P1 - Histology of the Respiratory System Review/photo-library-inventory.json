@@ -1,0 +1,1866 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Pulm Vault/Pulm Vault",
+  "system": "Pulmonary",
+  "lecture_id": "P1",
+  "photo_root": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures",
+  "asset_count": 230,
+  "exact_duplicate_groups": [
+    [
+      "Final section of the bronchial tre.jpg",
+      "Final section of the bronchial tree.jpg"
+    ]
+  ],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 0,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 230
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": "23-bpg-hemoglobin-binding.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/23-bpg-hemoglobin-binding.png",
+      "sha256": "d15057ccdee5450cc80d59659b5efad7f8081a20ec381bbf7f537bea5cb1f3a4",
+      "bytes": 815722,
+      "mtime_ns": 1787172496682242713,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Acid-base balance.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Acid-base balance.jpg",
+      "sha256": "d848dfba979a6b1677ce91e6fac0af6b883450f3591dd08078ed02e648a25b2f",
+      "bytes": 94814,
+      "mtime_ns": 1787177986684334543,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Acid-base nomogram.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Acid-base nomogram.jpg",
+      "sha256": "ab405a8b61e6d369df866d0a0abdb37244f096390ae7daca13c422e060e8e598",
+      "bytes": 196037,
+      "mtime_ns": 1787177939277410046,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Airway pressure in spontaneous breathing and mechanical ventilation.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Airway pressure in spontaneous breathing and mechanical ventilation.jpg",
+      "sha256": "527661d668564974004c4372b69e8f62796928a6cbaafb384a636999ed61ab2d",
+      "bytes": 28764,
+      "mtime_ns": 1787177779546760345,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Alveolar structure .jpeg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Alveolar structure .jpeg",
+      "sha256": "a417dfc1367e89fcb39cecc353dd758035b84e7f0d1f151a045dd151ca0ae3eb",
+      "bytes": 349228,
+      "mtime_ns": 1787177436587424259,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Anatomical vs. alveolar dead space (minute ventilation).jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Anatomical vs. alveolar dead space (minute ventilation).jpg",
+      "sha256": "fc595158452f796559b1392b39771c0b26e14124463e7175a3dd1ae57615c566",
+      "bytes": 113550,
+      "mtime_ns": 1787177633313105691,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Anatomy of the intercostal muscles.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Anatomy of the intercostal muscles.jpg",
+      "sha256": "001456011a670f4cd7bf2915d68ddea4c8a00e2de30d2642fb79c6d9942c30c7",
+      "bytes": 174325,
+      "mtime_ns": 1787177772595015189,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Bohr and Haldane effects.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Bohr and Haldane effects.jpg",
+      "sha256": "b08f944d8d7d1bf4e9fbf0aa40cee0f190b4eae4df8b204a43de9dd9eab70e11",
+      "bytes": 74534,
+      "mtime_ns": 1787177906970390075,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Cells and structures of lungs and airways.jpeg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Cells and structures of lungs and airways.jpeg",
+      "sha256": "8a53b4a3e1013bab6e9b6c1c2df0eb3eae282393a0ea5996f5565ab948f8748a",
+      "bytes": 183869,
+      "mtime_ns": 1787174982255358212,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Comparison of diffusion-limited and perfusion-limited substance exchange.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Comparison of diffusion-limited and perfusion-limited substance exchange.jpg",
+      "sha256": "e6aaca71df9bdf0ed993ccd152d80d2780affc242eaa2e0cb232c785d3bfca1d",
+      "bytes": 81081,
+      "mtime_ns": 1787177720350782566,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Differential diagnoses of pulmonary function testing (PFTs).jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Differential diagnoses of pulmonary function testing (PFTs).jpg",
+      "sha256": "59286e6da8f6f4f4a3805923ecc479653b32aade08398d1e4dfe4f971fc59eaa",
+      "bytes": 337117,
+      "mtime_ns": 1787175004091749464,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Dynamic pressure-volume loop (normal respiration).jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Dynamic pressure-volume loop (normal respiration).jpg",
+      "sha256": "99e8fb9c094d1e78c3790eae1e5da2295dd510e16738b6ca2e33e14e933660d7",
+      "bytes": 53617,
+      "mtime_ns": 1787176010196395070,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Effect of positioning on V:Q mismatch- ARDS.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Effect of positioning on V:Q mismatch- ARDS.jpg",
+      "sha256": "114deb6db3c946aa4e3c5fc6c63bb0d02ce7726ff657eb896168d24ee312d0c9",
+      "bytes": 140256,
+      "mtime_ns": 1787177698509833334,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Final section of the bronchial tre.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Final section of the bronchial tre.jpg",
+      "sha256": "581c329856ef6e4044fe8d2da63376f82fef1b4c6d26211439367a762ac7e6ff",
+      "bytes": 203514,
+      "mtime_ns": 1787175755416621681,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Final section of the bronchial tree.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Final section of the bronchial tree.jpg",
+      "sha256": "581c329856ef6e4044fe8d2da63376f82fef1b4c6d26211439367a762ac7e6ff",
+      "bytes": 203514,
+      "mtime_ns": 1787177407304708359,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Flow-volume loop in obstructive and restrictive lung diseases.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Flow-volume loop in obstructive and restrictive lung diseases.jpg",
+      "sha256": "dcf8885276e0079b487a159dcbaabb86be663adc7595f4ffd0899d528469c069",
+      "bytes": 109156,
+      "mtime_ns": 1787175912117351224,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Flow-volume loop in obstructive lung diseases.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Flow-volume loop in obstructive lung diseases.jpg",
+      "sha256": "0d0402e33079b8ebec52f54d1c3107ee961e6fc3b90ede27623c468691ec25f5",
+      "bytes": 67364,
+      "mtime_ns": 1787175904020807931,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Hypoxemia workup chart.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Hypoxemia workup chart.jpg",
+      "sha256": "75642aad44d7f57221267807d0168f18505f2b75399040320569fa36a1b919ac",
+      "bytes": 131948,
+      "mtime_ns": 1787177811632474679,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Idiopathic pulmonary fibrosis 1:2.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Idiopathic pulmonary fibrosis 1:2.jpg",
+      "sha256": "ab699b8c6fb5f31e277f2d27adf528ae784172f93b3c31e82afe9bcf81b7aa15",
+      "bytes": 80089,
+      "mtime_ns": 1787176071465717081,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Intrapleural pressure.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Intrapleural pressure.jpg",
+      "sha256": "be3f395ee4422b9b6b781b37d786e7095e52d3f5b644b117d137f51ba87b5fc1",
+      "bytes": 77968,
+      "mtime_ns": 1787177326721652684,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Intrapulmonary and intrapleural pressure during respiration.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Intrapulmonary and intrapleural pressure during respiration.jpg",
+      "sha256": "baf855ca05379d7b3dcd4dd3c4d3b022e05ffa338295d550b7d0957cb8d012f3",
+      "bytes": 76107,
+      "mtime_ns": 1787177754300346185,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Lung movement during respiration.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Lung movement during respiration.jpg",
+      "sha256": "c4934387cdfb5a40d0130e0c95e94397689641326f0f1e4d02384c74673f82c0",
+      "bytes": 129891,
+      "mtime_ns": 1787177747193088217,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Normal costophrenic angles.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Normal costophrenic angles.jpg",
+      "sha256": "763f65864c0224c2283218bc1cacde57cd8bd386d2d30906f7c9af935cff9e68",
+      "bytes": 91013,
+      "mtime_ns": 1787177338913919653,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Normal flow-volume loop.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Normal flow-volume loop.jpg",
+      "sha256": "eb3cfe89f50148d9117343c7514485a132f63b2dd26dadf879eb8954e0186ad0",
+      "bytes": 45287,
+      "mtime_ns": 1787175894924908997,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Normal ventilation:perfusion ratio (normal V:Q ratio).jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Normal ventilation:perfusion ratio (normal V:Q ratio).jpg",
+      "sha256": "7ce8658ac5c2f0b803d161743a54bacfb321e78d75782907e587e982c8835bf0",
+      "bytes": 78692,
+      "mtime_ns": 1787175426271762300,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Organ fact sheet- lungs.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Organ fact sheet- lungs.jpg",
+      "sha256": "45c20b5086891e3969b5f80875f3b4813ee2f1dae3508c0be2083ba41ffbccc0",
+      "bytes": 132615,
+      "mtime_ns": 1787177396484838499,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Oxygen dissociation curve for carbon monoxide poisoning.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Oxygen dissociation curve for carbon monoxide poisoning.jpg",
+      "sha256": "ca493369df8bb2b629e1605678b725fc96748757af372afbdc5b4fdae11cbb7e",
+      "bytes": 46435,
+      "mtime_ns": 1787175418097609815,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Oxygen dissociation curves for hemoglobin and myoglobin.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Oxygen dissociation curves for hemoglobin and myoglobin.jpg",
+      "sha256": "62ef261eea493672950aeafc5e3bfc88af3cf64f4957daf6b1268db218da0b12",
+      "bytes": 75115,
+      "mtime_ns": 1787175409477963680,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Oxygen-hemoglobin dissociation curve.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Oxygen-hemoglobin dissociation curve.jpg",
+      "sha256": "eca8dc4d79912282efebd394f1cadfe9e08af514e910adae452b09e0b51c56e6",
+      "bytes": 103540,
+      "mtime_ns": 1787175400698376024,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Physiological lung volumes.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Physiological lung volumes.jpg",
+      "sha256": "2bd79a4c4c90c3bcc7b9acc4cd1606e4627afa319cb3f83e748bb4021ed17e3e",
+      "bytes": 95545,
+      "mtime_ns": 1787175463469858472,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Pleural cavity.jpeg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pleural cavity.jpeg",
+      "sha256": "eb35c4b2921fca6a5a1d67582e46c34d8bd5cd0f00276d44242a0f87cd439445",
+      "bytes": 173293,
+      "mtime_ns": 1787177348148055501,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Positional changes of the thorax and diaphragm during breathing.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Positional changes of the thorax and diaphragm during breathing.jpg",
+      "sha256": "8e79c8fae091d62c91e30ac853743c8c2d00a8ee3f9551291b777314e48bb9b0",
+      "bytes": 161466,
+      "mtime_ns": 1787177368751518226,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Pressure-flow loop.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pressure-flow loop.jpg",
+      "sha256": "202ef2238e834a3a5b79a5f25a354ac7981602562ac08ce3ef1c61e73b7ae1ee",
+      "bytes": 44309,
+      "mtime_ns": 1787176018899349031,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Pulmonary fibrosis.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary fibrosis.jpg",
+      "sha256": "caecbb60e111676bb050e17e47300631df924a9c6e2277bb305553dc8454b3b4",
+      "bytes": 203813,
+      "mtime_ns": 1787176061027684186,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Pulmonary hyperinflation (1:2).jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Pulmonary hyperinflation (1:2).jpg",
+      "sha256": "6628d48ba7182ac9caa3783f707bd2d701fbcf1b736ce5f8742be11cc0377e3c",
+      "bytes": 166267,
+      "mtime_ns": 1787176088021641740,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Respirographic patterns.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Respirographic patterns.png",
+      "sha256": "550e8557f923352bfae590cd5604fc116e6272a9c64e2b6c56e597f893f73332",
+      "bytes": 599443,
+      "mtime_ns": 1787177850740894276,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Static pressure-volume curve.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Static pressure-volume curve.jpg",
+      "sha256": "e7338542b754d8f32353e19fea69022927510ee72e20cea734c15f414c7e1eb5",
+      "bytes": 76330,
+      "mtime_ns": 1787176002266317551,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Trachea (transverse section).jpeg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Trachea (transverse section).jpeg",
+      "sha256": "9d2ac4ca443fbfd4cba8507a9d79a3f01e3cc3ccbf9e81695fd2541610ab1219",
+      "bytes": 231995,
+      "mtime_ns": 1787177461048567543,
+      "status": "unreviewed"
+    },
+    {
+      "source": "V:Q mismatch effect positioning.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/V:Q mismatch effect positioning.jpg",
+      "sha256": "e6a6898e768954d359dd9b37b1aaa20d1c7cfe559ea76ed31ce0fdffc0d95f72",
+      "bytes": 172902,
+      "mtime_ns": 1787177682471088534,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Ventilation:perfusion mismatch (V:Q mismatch).jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/Ventilation:perfusion mismatch (V:Q mismatch).jpg",
+      "sha256": "6a9fc55b2c94f2b88d0a13731975739e00de391acaff420ab81d1421841e9f7c",
+      "bytes": 124673,
+      "mtime_ns": 1787177674854629009,
+      "status": "unreviewed"
+    },
+    {
+      "source": "aa-gradient-calculation-worked-example.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/aa-gradient-calculation-worked-example.png",
+      "sha256": "fd262f9c484e961f177eac18b363c682640f27cb4ca8d2ba62103fadc1e205f3",
+      "bytes": 262459,
+      "mtime_ns": 1787172403303520938,
+      "status": "unreviewed"
+    },
+    {
+      "source": "aa-gradient-causes-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/aa-gradient-causes-table.png",
+      "sha256": "6da6b78a036bb8408339b347aa88a2ca102f87ca5dad71083ee6ad96930f49da",
+      "bytes": 139965,
+      "mtime_ns": 1787176970453328798,
+      "status": "unreviewed"
+    },
+    {
+      "source": "aa-gradient-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/aa-gradient-diagram.png",
+      "sha256": "f15a62aa048c7d83189d66d154e192dec75bd890947fa7c8c3ae2b8b563d8b09",
+      "bytes": 303178,
+      "mtime_ns": 1787176906442941167,
+      "status": "unreviewed"
+    },
+    {
+      "source": "abg-interpretation-acid-base-disorders.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/abg-interpretation-acid-base-disorders.png",
+      "sha256": "72a1eaf0f0fdf4f342eeea109ef734ef852faaaf03d4f90f587b3cbba5b1fca8",
+      "bytes": 190298,
+      "mtime_ns": 1787172740206905699,
+      "status": "unreviewed"
+    },
+    {
+      "source": "abnormal-oxygen-levels-hypoxia-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/abnormal-oxygen-levels-hypoxia-notes.png",
+      "sha256": "f090eeeb26b842163a9cf1e519630064e0c4035a631ae91fb42d991fa25a0d60",
+      "bytes": 428194,
+      "mtime_ns": 1787175670784947373,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alpha-thalassemia-genotypes-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alpha-thalassemia-genotypes-table.png",
+      "sha256": "42c0507d4d88d1d6fc851ec0e2770c02094d7b9c1b1eab045be2313dac57e6b2",
+      "bytes": 113653,
+      "mtime_ns": 1787172545677919117,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alpha1-antitrypsin-deficiency-emphysema.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alpha1-antitrypsin-deficiency-emphysema.png",
+      "sha256": "e1b1a59c198a5ee911817c35316631f201ead0385d30307a9d1543972416d7b3",
+      "bytes": 346571,
+      "mtime_ns": 1787176772231850351,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alveolar-and-pleural-pressures-tidal-breathing.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveolar-and-pleural-pressures-tidal-breathing.png",
+      "sha256": "ca1795d4d92e979eaf1555127d83bf6851f9caabe41582d130747907aad4a553",
+      "bytes": 226883,
+      "mtime_ns": 1787176487295586758,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alveolar-capillary-gas-exchange-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveolar-capillary-gas-exchange-diagram.png",
+      "sha256": "cadeb23e71cc003af362709498e3bd9aba09f7cf9c2a0d1fe4deda7098ba5fa2",
+      "bytes": 807620,
+      "mtime_ns": 1787176614241972788,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alveolar-gas-equation-formula.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveolar-gas-equation-formula.png",
+      "sha256": "45fd34ba2a88539eaad5b83447ba157df3d012d81aa05ef9dfff8b460bf0ba61",
+      "bytes": 82750,
+      "mtime_ns": 1787176920427765825,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alveolar-hypoventilation-aa-gradient.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveolar-hypoventilation-aa-gradient.png",
+      "sha256": "6b512083ed429d1900f1662b93d1670799a30ab4c9ff43c31975fe1875c8660c",
+      "bytes": 313016,
+      "mtime_ns": 1787172292234458027,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alveoli-toluidine-blue-pneumocytes-histology.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveoli-toluidine-blue-pneumocytes-histology.png",
+      "sha256": "c350e9a6be3906fce1ff4c8a3fba33aea9d716f812c44815ff688d970b8e805f",
+      "bytes": 2830600,
+      "mtime_ns": 1787177570592502849,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alveolus-and-respiratory-bronchiole-histology.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveolus-and-respiratory-bronchiole-histology.png",
+      "sha256": "70b604643094efed54ca0241b500d7fbdc746fde45e198bc2ea83cdc5f33fe7c",
+      "bytes": 3039993,
+      "mtime_ns": 1787177581221520303,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alveolus-gas-exchange-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveolus-gas-exchange-diagram.png",
+      "sha256": "5ec487433f77aed730fbdb5605d24b7353ea92c6d844173dee145f8f28eaa18c",
+      "bytes": 481297,
+      "mtime_ns": 1787176276015427846,
+      "status": "unreviewed"
+    },
+    {
+      "source": "alveolus-size-surfactant-collapsing-pressure.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/alveolus-size-surfactant-collapsing-pressure.png",
+      "sha256": "a4eb814f025c01a9be06ddda7f106775d11fd5f4cc6f001e1564b79c983bf863",
+      "bytes": 128363,
+      "mtime_ns": 1787176318502660890,
+      "status": "unreviewed"
+    },
+    {
+      "source": "anatomic-and-alveolar-dead-space.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/anatomic-and-alveolar-dead-space.png",
+      "sha256": "98849af2bc8274d59b9c544e0c7dce48df3d16fb677af6e5c2fc39fba167ba45",
+      "bytes": 710371,
+      "mtime_ns": 1787172228577523005,
+      "status": "unreviewed"
+    },
+    {
+      "source": "anatomic-physiological-dead-space-shunt-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/anatomic-physiological-dead-space-shunt-diagram.png",
+      "sha256": "f97085a64906328ed15c161a31b210b984ab611395e95abe522598b9c2c59b66",
+      "bytes": 176534,
+      "mtime_ns": 1787177085841586825,
+      "status": "unreviewed"
+    },
+    {
+      "source": "approach-to-hypoxemia-algorithm.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/approach-to-hypoxemia-algorithm.png",
+      "sha256": "35427b31d472b83f4fa35693beccf7260345ec5fa03592d1123de6b771c5eeaf",
+      "bytes": 191797,
+      "mtime_ns": 1787172343133639569,
+      "status": "unreviewed"
+    },
+    {
+      "source": "asbestos-exposure-and-mesothelioma.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/asbestos-exposure-and-mesothelioma.png",
+      "sha256": "7ec48c72c5ea0767278ad99df8a7e4a2e275780b38fd4d3a45ca2f8250d105cf",
+      "bytes": 546256,
+      "mtime_ns": 1787176877722979321,
+      "status": "unreviewed"
+    },
+    {
+      "source": "asthma-pathophysiology-and-pharmacology-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/asthma-pathophysiology-and-pharmacology-diagram.png",
+      "sha256": "f219faaff2cb8bec500531fefa56c27721e80049a959e6f31421b01df601055d",
+      "bytes": 194880,
+      "mtime_ns": 1787178560086403192,
+      "status": "unreviewed"
+    },
+    {
+      "source": "baroreceptors-and-peripheral-chemoreceptors.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/baroreceptors-and-peripheral-chemoreceptors.png",
+      "sha256": "e979bf55ecc0bec24efea208ec372e91033e47d496ce485a994819254030ffb1",
+      "bytes": 267835,
+      "mtime_ns": 1787172655404252106,
+      "status": "unreviewed"
+    },
+    {
+      "source": "blood-and-respiration-basics.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/blood-and-respiration-basics.png",
+      "sha256": "30a0841ccf29ae9e0115e4761655f91d0c9d7cee2a8cc59dc7108e828144d957",
+      "bytes": 730235,
+      "mtime_ns": 1787175607154988169,
+      "status": "unreviewed"
+    },
+    {
+      "source": "bohrs-method-physiologic-dead-space-formula.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/bohrs-method-physiologic-dead-space-formula.png",
+      "sha256": "e028b5391ad19ca74f82f847e2e5f1606b2dd32dfe105645ed99fbc45345cc33",
+      "bytes": 112246,
+      "mtime_ns": 1787177101553811950,
+      "status": "unreviewed"
+    },
+    {
+      "source": "bronchi-and-bronchioles-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/bronchi-and-bronchioles-notes.png",
+      "sha256": "2a511e53f143f7636256a5cbace6c0db81e658e0291172b413f3ff2f9ce3dc39",
+      "bytes": 175525,
+      "mtime_ns": 1787176217141282610,
+      "status": "unreviewed"
+    },
+    {
+      "source": "bronchoconstriction-vs-bronchodilation.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/bronchoconstriction-vs-bronchodilation.png",
+      "sha256": "c0692378f9ff0d25fc853c1a8c3fa75500dfe51225879e85ac0bc34b421fc27c",
+      "bytes": 239973,
+      "mtime_ns": 1787175739210879588,
+      "status": "unreviewed"
+    },
+    {
+      "source": "carbonic-anhydrase-reaction-capillary.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/carbonic-anhydrase-reaction-capillary.png",
+      "sha256": "a53abf791d79d35181b100b12d7092450bf28698357105d6b7e85571c82e5e1b",
+      "bytes": 318210,
+      "mtime_ns": 1787175648713013228,
+      "status": "unreviewed"
+    },
+    {
+      "source": "causes-of-hypoxemia-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/causes-of-hypoxemia-table.png",
+      "sha256": "e8632448fe6bbc6d31bf06cdf8c451b391186e5f956c3769336d7fadd657920f",
+      "bytes": 96485,
+      "mtime_ns": 1787175712866214357,
+      "status": "unreviewed"
+    },
+    {
+      "source": "causes-of-oxygen-deprivation-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/causes-of-oxygen-deprivation-table.png",
+      "sha256": "a460bae2a90167254529dbc30346e6bd2824dbab1668d1fffc0b61b9bfb771c7",
+      "bytes": 303801,
+      "mtime_ns": 1787177806039879200,
+      "status": "unreviewed"
+    },
+    {
+      "source": "causes-of-pleural-effusion.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/causes-of-pleural-effusion.png",
+      "sha256": "dbf9410ba667865207110b795b460892fe0c33a5c82328464d658f74a5a81092",
+      "bytes": 782233,
+      "mtime_ns": 1787172833677266857,
+      "status": "unreviewed"
+    },
+    {
+      "source": "central-respiratory-control.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/central-respiratory-control.png",
+      "sha256": "dcdbac33bce158062ca36ed910faf8ef337c4bb661dcff95d4d678151fb97e97",
+      "bytes": 672453,
+      "mtime_ns": 1787172647868284269,
+      "status": "unreviewed"
+    },
+    {
+      "source": "characteristics-of-pulmonary-blood-flow-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/characteristics-of-pulmonary-blood-flow-table.png",
+      "sha256": "716c5a3e865ee6dfb6b439daefc67ef8ae09421c98ff618fe4db2e491a14a948",
+      "bytes": 89827,
+      "mtime_ns": 1787177664581613422,
+      "status": "unreviewed"
+    },
+    {
+      "source": "chemoreceptor-activity-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/chemoreceptor-activity-table.png",
+      "sha256": "fb7a0b02e72fada579c9d5f28cb14a80c46b2787afa7aa28b9c0754a66cf1ed9",
+      "bytes": 145178,
+      "mtime_ns": 1787172661470808841,
+      "status": "unreviewed"
+    },
+    {
+      "source": "chest-wall-and-lung-curve-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/chest-wall-and-lung-curve-notes.png",
+      "sha256": "95775b769e1dd79057beef00d48ba8b8db5611b28eb9e968bacc01749fa5a832",
+      "bytes": 241680,
+      "mtime_ns": 1787175563357026848,
+      "status": "unreviewed"
+    },
+    {
+      "source": "chest-wall-lung-combined-compliance-curves.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/chest-wall-lung-combined-compliance-curves.png",
+      "sha256": "a5bfa65b25724d706fd25d0a058f0a6c0521919eb106e63db335e92e22ea5a9a",
+      "bytes": 199245,
+      "mtime_ns": 1787172606632870780,
+      "status": "unreviewed"
+    },
+    {
+      "source": "cigarette-smoke-inflammatory-pathway-copd.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/cigarette-smoke-inflammatory-pathway-copd.png",
+      "sha256": "ee71031f474e88c9e31a82ad5ca102855c79ebe5f8f839ee54b3018ae394d197",
+      "bytes": 716905,
+      "mtime_ns": 1787176737121389276,
+      "status": "unreviewed"
+    },
+    {
+      "source": "co-poisoning-hemoglobin-dissociation-curve.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/co-poisoning-hemoglobin-dissociation-curve.png",
+      "sha256": "8c46040b995f704f7016a97480ed24113574d677ab4e5777cc7fdfa27688240e",
+      "bytes": 337441,
+      "mtime_ns": 1787177038478762073,
+      "status": "unreviewed"
+    },
+    {
+      "source": "co2-equilibrium-alveolus-capillary.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/co2-equilibrium-alveolus-capillary.png",
+      "sha256": "6c17a1606ab750431b56d05cc021ace83a3fab1c2d2f741b25f51aa901920ea7",
+      "bytes": 173761,
+      "mtime_ns": 1787177112764836813,
+      "status": "unreviewed"
+    },
+    {
+      "source": "co2-transfer-bloodstream-to-lungs.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/co2-transfer-bloodstream-to-lungs.png",
+      "sha256": "501bc3b22276bdb63482dc3119320861a6f7494e122e9a7c5d23fd5c06da0a69",
+      "bytes": 1028473,
+      "mtime_ns": 1787172480141750718,
+      "status": "unreviewed"
+    },
+    {
+      "source": "co2-transfer-tissues-to-bloodstream.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/co2-transfer-tissues-to-bloodstream.png",
+      "sha256": "9b0320c19b3cfd2e2e64dd2312117a526c342c9ea464f4a1b4f14f6c39cf489d",
+      "bytes": 1084484,
+      "mtime_ns": 1787172472190424544,
+      "status": "unreviewed"
+    },
+    {
+      "source": "co2-transport-rbc-tissue-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/co2-transport-rbc-tissue-diagram.png",
+      "sha256": "6386956075ffed446b6b08d9ea4bf95dd6b324d59f9b965c765827c46e28529e",
+      "bytes": 265306,
+      "mtime_ns": 1787178449756648302,
+      "status": "unreviewed"
+    },
+    {
+      "source": "common-hypoxia-causes-list.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/common-hypoxia-causes-list.png",
+      "sha256": "22922f1dc04da2e1f36678de96f3249987d0091592cda815854ca542c838da63",
+      "bytes": 57536,
+      "mtime_ns": 1787177018555522018,
+      "status": "unreviewed"
+    },
+    {
+      "source": "common-pathologies-breath-sounds-percussion.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/common-pathologies-breath-sounds-percussion.png",
+      "sha256": "4bf72a1907a7ca01ecbe09c224651e27995e9eab184bc87dcaa80f3dd09d317d",
+      "bytes": 241891,
+      "mtime_ns": 1787175725932783223,
+      "status": "unreviewed"
+    },
+    {
+      "source": "compliance-notes-emphysema-fibrosis.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/compliance-notes-emphysema-fibrosis.png",
+      "sha256": "2f14ef40ba3971f44174d0bac5f6f7191acfb5047ad43fdb08dd63df57406f0e",
+      "bytes": 305919,
+      "mtime_ns": 1787175574751282521,
+      "status": "unreviewed"
+    },
+    {
+      "source": "conducting-and-respiratory-zone-histology-overview.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/conducting-and-respiratory-zone-histology-overview.png",
+      "sha256": "e6cadd7a8efc3e8211fcdc9d6182f8966af16832e4c0d49a47adff8624fee199",
+      "bytes": 309411,
+      "mtime_ns": 1787178405912586374,
+      "status": "unreviewed"
+    },
+    {
+      "source": "conducting-vs-respiratory-zones-chart.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/conducting-vs-respiratory-zones-chart.png",
+      "sha256": "a81c5496fcbf2f69a8fafd4aa1bd6d75c6462ac4181e9c77664d535f998f6176",
+      "bytes": 540705,
+      "mtime_ns": 1787176249178212834,
+      "status": "unreviewed"
+    },
+    {
+      "source": "copd-acid-base-changes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/copd-acid-base-changes.png",
+      "sha256": "152b5c270740293f5de1396df7cbefd51fc181cea3922163d5685e586bf0f88d",
+      "bytes": 1130870,
+      "mtime_ns": 1787176762590301184,
+      "status": "unreviewed"
+    },
+    {
+      "source": "copd-normal-vs-narrowed-bronchus.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/copd-normal-vs-narrowed-bronchus.png",
+      "sha256": "e851183d3364f884830ac18b71b309ef3a2f844b50e78dd42328f7de269dec98",
+      "bytes": 402085,
+      "mtime_ns": 1787176705086997953,
+      "status": "unreviewed"
+    },
+    {
+      "source": "copd-vs-healthy-alveoli-and-airway.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/copd-vs-healthy-alveoli-and-airway.png",
+      "sha256": "7f4927043163f29b6936306712a07e189235bd9a3c550ffb1a2fc0a9d0fcc0cb",
+      "bytes": 582848,
+      "mtime_ns": 1787176728163775326,
+      "status": "unreviewed"
+    },
+    {
+      "source": "dead-space-hypercapnia-response.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/dead-space-hypercapnia-response.png",
+      "sha256": "9d0b1b5c963e9ad7d5b0cd0d23abe22b0342431d8225be32e2ddcd2311e5a1ce",
+      "bytes": 235571,
+      "mtime_ns": 1787177129490109521,
+      "status": "unreviewed"
+    },
+    {
+      "source": "dead-space-types-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/dead-space-types-diagram.png",
+      "sha256": "25e43c543c7bedb1dcc6780b207162dbfd4f11c504c00f9e93b5f73e7bc28334",
+      "bytes": 936866,
+      "mtime_ns": 1787177093267454359,
+      "status": "unreviewed"
+    },
+    {
+      "source": "diaphragm-muscle-anatomy.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/diaphragm-muscle-anatomy.png",
+      "sha256": "d3a0b92fecb72b0605f20636aaa2624f80d62a348a0665708a1c0b3e4f7e8d5d",
+      "bytes": 862583,
+      "mtime_ns": 1787176372576548723,
+      "status": "unreviewed"
+    },
+    {
+      "source": "diffusion-impairment-aa-gradient.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/diffusion-impairment-aa-gradient.png",
+      "sha256": "ab9d8b39816a8468b5cb6e6101d115590a157bbbd2fb5c88f442ddd8ecbf4169",
+      "bytes": 290258,
+      "mtime_ns": 1787172325140004574,
+      "status": "unreviewed"
+    },
+    {
+      "source": "eisenmenger-syndrome.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/eisenmenger-syndrome.png",
+      "sha256": "1a5a551f6fb858d6d596798c3f8005fe3381d1a4a055bad6379701a9edd2c8b5",
+      "bytes": 949983,
+      "mtime_ns": 1787172333440685110,
+      "status": "unreviewed"
+    },
+    {
+      "source": "exercise-altitude-panic-attack-vq-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/exercise-altitude-panic-attack-vq-table.png",
+      "sha256": "82a397e2dca138ffe45ce4c6286791db18d33561cc890a0c46732d6a5228ba60",
+      "bytes": 77445,
+      "mtime_ns": 1787175704870812445,
+      "status": "unreviewed"
+    },
+    {
+      "source": "exhalation-pressure-changes-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/exhalation-pressure-changes-diagram.png",
+      "sha256": "65f5957b431b564e627b84ae254c876df77a31d49536f82fd371ad083ceb1520",
+      "bytes": 199395,
+      "mtime_ns": 1787176501391916370,
+      "status": "unreviewed"
+    },
+    {
+      "source": "exudative-vs-transudative-pleural-effusions.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/exudative-vs-transudative-pleural-effusions.png",
+      "sha256": "70d9c22a563e798250c1718d0baf79c753849c0f7e5b5718d3a7aa2dc9a89a74",
+      "bytes": 196717,
+      "mtime_ns": 1787172811454202625,
+      "status": "unreviewed"
+    },
+    {
+      "source": "factors-affecting-oxygenation-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/factors-affecting-oxygenation-table.png",
+      "sha256": "5642f57aa8109dbe4a8ad2a068abfaa0f4ff0c84ff6a365ad518c11c3631c5c5",
+      "bytes": 136939,
+      "mtime_ns": 1787177923925554195,
+      "status": "unreviewed"
+    },
+    {
+      "source": "fetal-vs-adult-hemoglobin-dissociation-curve.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/fetal-vs-adult-hemoglobin-dissociation-curve.png",
+      "sha256": "61870e4f847088ad3245a8af9b0520e8cc8c016cd5214a5d6762846b06c1dcbd",
+      "bytes": 131519,
+      "mtime_ns": 1787172503075965194,
+      "status": "unreviewed"
+    },
+    {
+      "source": "fick-law-of-diffusion.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/fick-law-of-diffusion.png",
+      "sha256": "5d79f8118a461f18fa363d3d5bceab8dda05346fa298e3135d38bc39a859316d",
+      "bytes": 316082,
+      "mtime_ns": 1787172196624834283,
+      "status": "unreviewed"
+    },
+    {
+      "source": "flail-chest-mechanics.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/flail-chest-mechanics.png",
+      "sha256": "c8f686882a479ca8bbf3665ace7f935aee166d9af01089a723c879e770a94e44",
+      "bytes": 660151,
+      "mtime_ns": 1787172990928381416,
+      "status": "unreviewed"
+    },
+    {
+      "source": "flow-volume-loops-by-pathology-af.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/flow-volume-loops-by-pathology-af.png",
+      "sha256": "ff24f38a36905ad84ecbef7de37985c1aadefe11820056145e6ed305789ef171",
+      "bytes": 851492,
+      "mtime_ns": 1787175891940315952,
+      "status": "unreviewed"
+    },
+    {
+      "source": "flow-volume-loops-normal-obstructive-restrictive-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/flow-volume-loops-normal-obstructive-restrictive-table.png",
+      "sha256": "9fd9e34f4aa794c8376988062092db4751b523964459ccd3ee68fc4f3b060833",
+      "bytes": 138324,
+      "mtime_ns": 1787178469502700880,
+      "status": "unreviewed"
+    },
+    {
+      "source": "flow-volume-loops-obstructive-vs-restrictive.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/flow-volume-loops-obstructive-vs-restrictive.png",
+      "sha256": "ebbc8f28a5b38dccbfbecbb97e585cd5e6636c5711924097fceeab640e12315d",
+      "bytes": 252275,
+      "mtime_ns": 1787175587587980085,
+      "status": "unreviewed"
+    },
+    {
+      "source": "foreign-body-aspiration-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/foreign-body-aspiration-notes.png",
+      "sha256": "1b95629a496c1316268c7c37f337cb094d2889b03fb49a8cfb4cc409e2a5dc32",
+      "bytes": 115162,
+      "mtime_ns": 1787176181181918116,
+      "status": "unreviewed"
+    },
+    {
+      "source": "gas-exchange-lungs-and-tissue-cycle.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/gas-exchange-lungs-and-tissue-cycle.png",
+      "sha256": "3d5c10024d8e34a036864f9a709d37751366927e9aad69444b22944b10a87f53",
+      "bytes": 903827,
+      "mtime_ns": 1787176996676819697,
+      "status": "unreviewed"
+    },
+    {
+      "source": "gas-exchange-pressures-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/gas-exchange-pressures-diagram.png",
+      "sha256": "018cfad3e8801af3a8983ba10c0c7c8671c61e81a2e594f339589bd4bafe69f0",
+      "bytes": 280491,
+      "mtime_ns": 1787176585423787887,
+      "status": "unreviewed"
+    },
+    {
+      "source": "globin-chain-structure-hemoglobin-types.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/globin-chain-structure-hemoglobin-types.png",
+      "sha256": "fcf1b04ffd0dfc84f41826c4763894129eaac2542fceb9595f8f251e54e94bd8",
+      "bytes": 78418,
+      "mtime_ns": 1787172539995859624,
+      "status": "unreviewed"
+    },
+    {
+      "source": "glycolysis-pathway.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/glycolysis-pathway.png",
+      "sha256": "d0694ad26d1e74681fa3ca67e5633e63176dd2b7262b6dee5d5424087f5c2775",
+      "bytes": 151985,
+      "mtime_ns": 1787172487048494142,
+      "status": "unreviewed"
+    },
+    {
+      "source": "haldane-and-bohr-effects.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/haldane-and-bohr-effects.png",
+      "sha256": "48db7106b6f425b8d7e7b6ad97dd6bfb737abc36fd763d3fa6415a195e66fba8",
+      "bytes": 786671,
+      "mtime_ns": 1787172138137981718,
+      "status": "unreviewed"
+    },
+    {
+      "source": "haldane-bohr-chloride-shift-rbc-cycle.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/haldane-bohr-chloride-shift-rbc-cycle.png",
+      "sha256": "40779a8cd9b19383c595d021a83cc8a054ec1d75a2801f91824dc93ed1f83494",
+      "bytes": 446987,
+      "mtime_ns": 1787175662453996680,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hemoglobin-oxygen-affinity-curve.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hemoglobin-oxygen-affinity-curve.png",
+      "sha256": "a84595c9ef497fdc1f7724366805fa78d661ed4da2c794795e205dd40eef5959",
+      "bytes": 350591,
+      "mtime_ns": 1787172437093521321,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hemoglobin-tetramer-structure.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hemoglobin-tetramer-structure.png",
+      "sha256": "da5301551feb97e5ccbe0cf689921d6a02535f182ee385e7f538e664a55f8f86",
+      "bytes": 575237,
+      "mtime_ns": 1787172412931937904,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hemoglobin-vs-myoglobin-dissociation-curves.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hemoglobin-vs-myoglobin-dissociation-curves.png",
+      "sha256": "ec331861f1c46f0172b9a66f1e4e3332c646b64f1613f9ba45a50b0596f4bef5",
+      "bytes": 210752,
+      "mtime_ns": 1787172520641800248,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hif1alpha-hypoxic-adaptation.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hif1alpha-hypoxic-adaptation.png",
+      "sha256": "da245d3c85f117e61616d428865ab77f614aa4ea3da86968eb858cdde8c4459b",
+      "bytes": 184683,
+      "mtime_ns": 1787172356396620956,
+      "status": "unreviewed"
+    },
+    {
+      "source": "high-aa-gradient-etiology-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/high-aa-gradient-etiology-table.png",
+      "sha256": "8f582d03efab3ab585a301f45cd670f035ddba1313a80880cfc21f5bc74cb931",
+      "bytes": 130346,
+      "mtime_ns": 1787176976807749866,
+      "status": "unreviewed"
+    },
+    {
+      "source": "histology-of-bronchial-mucosa.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/histology-of-bronchial-mucosa.png",
+      "sha256": "e7674c1425d24bedd8a6efa6c25219d490bf29b93774a266d82dffcbae245328",
+      "bytes": 492204,
+      "mtime_ns": 1787175340870267065,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hyperventilation-effect-on-o2-co2-exchange.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hyperventilation-effect-on-o2-co2-exchange.png",
+      "sha256": "4dbac042ca9e4c045fb49c45680fdb6940b704ebaa3dfb190eb7c2d8441e0176",
+      "bytes": 246535,
+      "mtime_ns": 1787172383155745579,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hyperventilation-effect-on-vq-mismatch.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hyperventilation-effect-on-vq-mismatch.png",
+      "sha256": "359b02ed29b04d7466fc172d69e9d24725d336857ecf740ae33d4b0a9b304882",
+      "bytes": 310159,
+      "mtime_ns": 1787172391588744855,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hypoxemia-anemia-co-comparison-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hypoxemia-anemia-co-comparison-table.png",
+      "sha256": "993f34fcb0e013a1720b58a802f77bb7f0910fcc457007969cd3ed7c9e10ed2c",
+      "bytes": 111477,
+      "mtime_ns": 1787177045274050586,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hypoxemia-workup-key.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hypoxemia-workup-key.png",
+      "sha256": "ce1bcb96afb0ba85f0824de31196b61bf65fea6aec2efdf1e75059ce44da2871",
+      "bytes": 166848,
+      "mtime_ns": 1787177825683985609,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hypoxia-causes-overview-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hypoxia-causes-overview-diagram.png",
+      "sha256": "e969b9a5e5ce72e052fdb4853b0f4431f939d75105d2cdf037bfb3c980c4d0b5",
+      "bytes": 285705,
+      "mtime_ns": 1787178457004828110,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hypoxic-induction-of-erythropoiesis.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hypoxic-induction-of-erythropoiesis.png",
+      "sha256": "b0b0e111ae39c58c5f4a5b576bab590857fd828647a1b1694147518b7abf778e",
+      "bytes": 174646,
+      "mtime_ns": 1787172364417518232,
+      "status": "unreviewed"
+    },
+    {
+      "source": "hypoxic-vasoconstriction-effect.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/hypoxic-vasoconstriction-effect.png",
+      "sha256": "bf768679ee2094537d50a44189cf0c7766eeee05a9b4414a5e07161f56c8b809",
+      "bytes": 508831,
+      "mtime_ns": 1787172374680749045,
+      "status": "unreviewed"
+    },
+    {
+      "source": "inhalation-pressure-changes-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/inhalation-pressure-changes-diagram.png",
+      "sha256": "cb53342e8029de9ebc18f587fc12a7b556558d5f11f0749f5250493ea91ae4da",
+      "bytes": 209836,
+      "mtime_ns": 1787176494789081403,
+      "status": "unreviewed"
+    },
+    {
+      "source": "intercostal-muscles-and-pleura-anatomy.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/intercostal-muscles-and-pleura-anatomy.png",
+      "sha256": "8d741d8d500ef4721965126b41ad1aae801e94d8b15dbc581e47782ac0ed8049",
+      "bytes": 705577,
+      "mtime_ns": 1787172939446629581,
+      "status": "unreviewed"
+    },
+    {
+      "source": "interstitial-lung-disease-ct-and-cxr.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/interstitial-lung-disease-ct-and-cxr.png",
+      "sha256": "c1ec431105691d44488d01ed12b23af247279c95211bf904c0b8e79af93349d4",
+      "bytes": 1012292,
+      "mtime_ns": 1787176852984492212,
+      "status": "unreviewed"
+    },
+    {
+      "source": "interstitial-lung-disease-gas-exchange.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/interstitial-lung-disease-gas-exchange.png",
+      "sha256": "f344553e6393d5411fa4c8abbe9f07ffcdd212d9befb3c0888820f179001fc75",
+      "bytes": 1158676,
+      "mtime_ns": 1787176836640536429,
+      "status": "unreviewed"
+    },
+    {
+      "source": "intrapulmonary-shunting-vq-mismatch.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/intrapulmonary-shunting-vq-mismatch.png",
+      "sha256": "e07ccf32dfba48e7985b653ffd1f25eec21756336a2b1ac880ee5f577c4241c1",
+      "bytes": 289073,
+      "mtime_ns": 1787172313256263846,
+      "status": "unreviewed"
+    },
+    {
+      "source": "laplace-law-collapsing-pressure-formula.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/laplace-law-collapsing-pressure-formula.png",
+      "sha256": "bea6f8e4b2328e0db8bbf2fb62e1da698236945c85f528abf15df61efbe8ef6a",
+      "bytes": 42391,
+      "mtime_ns": 1787176303249590099,
+      "status": "unreviewed"
+    },
+    {
+      "source": "low-tidal-volume-dead-space-ventilation.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/low-tidal-volume-dead-space-ventilation.png",
+      "sha256": "f73214a3d70fcbf3efa1d3b2ba7e6791624b9a0799c33dd34ff622339e8a20a7",
+      "bytes": 355667,
+      "mtime_ns": 1787172238816063984,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-anatomy-lobes-overview.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-anatomy-lobes-overview.png",
+      "sha256": "ad8a3a7a6dfb3372117748b4a77c23d366c09cf6f2f53e5a89ec51c979a532ed",
+      "bytes": 986221,
+      "mtime_ns": 1787176166086856526,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-cells-and-functions-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-cells-and-functions-table.png",
+      "sha256": "331d0d106dbcffa4078c728b4703f6d08637582c2b9f2373606fa88bccd007e1",
+      "bytes": 194022,
+      "mtime_ns": 1787175367565209685,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-compliance-emphysema-vs-fibrosis.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-compliance-emphysema-vs-fibrosis.png",
+      "sha256": "fedc426d4c175f2de4cee72846a7050bf2338f57ad5cc655b2cb9ac10be7635b",
+      "bytes": 159659,
+      "mtime_ns": 1787172611706962944,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-compliance-hysteresis.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-compliance-hysteresis.png",
+      "sha256": "8c1ecb60811f4a514507f951ca10421cd217867c049646c164352a76de5b0126",
+      "bytes": 107641,
+      "mtime_ns": 1787172617714527746,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-volume-alveolar-intrapleural-pressure-2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-volume-alveolar-intrapleural-pressure-2.png",
+      "sha256": "de0ad99040502002870d32dd9d25a8f92a5316fbd1f3f7c5a07be55a2e48c5c8",
+      "bytes": 37747,
+      "mtime_ns": 1787178426605735669,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-volume-pressure-changes-during-breathing.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-volume-pressure-changes-during-breathing.png",
+      "sha256": "8289e292fa7af14111990f3a5009c05a5aad5eafe170cd3155ee6486ec25c898",
+      "bytes": 158439,
+      "mtime_ns": 1787172623555527376,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-volumes-and-capacities-diagram-2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-volumes-and-capacities-diagram-2.png",
+      "sha256": "9e7d1d45129b5555447497282ce83b84bd595c8894a5c76231ee0dcdd42c9887",
+      "bytes": 56138,
+      "mtime_ns": 1787178416873652283,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-volumes-and-capacities-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-volumes-and-capacities-diagram.png",
+      "sha256": "3f6988701999423963f6bc68ebc9583b53fdab4a55973f3cff8a6ddc0ab7246d",
+      "bytes": 574359,
+      "mtime_ns": 1787176395490353347,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-volumes-and-pulmonary-vascular-resistance.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-volumes-and-pulmonary-vascular-resistance.png",
+      "sha256": "4fb5f3bcf4abef35717fea08f35c4727fcd382241554c550b1db91205c8dce7a",
+      "bytes": 142440,
+      "mtime_ns": 1787172597281277276,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-volumes-notes-and-graph.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-volumes-notes-and-graph.png",
+      "sha256": "b4d0153dff79dbc7f4d1d5da27480f13c3ca7b25f785410143b7ee3d83c75e3d",
+      "bytes": 272043,
+      "mtime_ns": 1787175549923785347,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lung-volumes-restrictive-disease-comparison.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lung-volumes-restrictive-disease-comparison.png",
+      "sha256": "111d16e2ac3cbfd89c91c2dba68e3825aa0873e42b0e886c1a82d17fd3d0e2e8",
+      "bytes": 445764,
+      "mtime_ns": 1787176799787624379,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lungs-lateral-view-anatomy.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lungs-lateral-view-anatomy.png",
+      "sha256": "8ebafbd371bc64dae4876b2120a72512936ca72e173e13af75b2c5a3ca8fa17b",
+      "bytes": 746870,
+      "mtime_ns": 1787175356361954141,
+      "status": "unreviewed"
+    },
+    {
+      "source": "lymphocytic-infiltrate-of-airways-histology.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/lymphocytic-infiltrate-of-airways-histology.png",
+      "sha256": "0a437b30621a774e6ef751c354d4edb567bdc322f74c5dbc8bb2dad7b1e9ee37",
+      "bytes": 1389653,
+      "mtime_ns": 1787176889959070489,
+      "status": "unreviewed"
+    },
+    {
+      "source": "mechanics-of-expiration.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/mechanics-of-expiration.png",
+      "sha256": "e0b738e0df0a45d3b151e0e947c2637a23900107153ffc6c120b793c25fe917b",
+      "bytes": 286898,
+      "mtime_ns": 1787172952337366208,
+      "status": "unreviewed"
+    },
+    {
+      "source": "mechanics-of-inspiration.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/mechanics-of-inspiration.png",
+      "sha256": "f59652a9d1f1f0bf01a48c8040f27420370bbfa963373bc41599013e24109958",
+      "bytes": 248831,
+      "mtime_ns": 1787172946651170138,
+      "status": "unreviewed"
+    },
+    {
+      "source": "myocardial-perfusion-during-cardiac-cycle.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/myocardial-perfusion-during-cardiac-cycle.png",
+      "sha256": "8552d6da8e243546b51ff84fdcddc77052ece6d340982e25679445b73719a7e6",
+      "bytes": 208689,
+      "mtime_ns": 1787172581581753128,
+      "status": "unreviewed"
+    },
+    {
+      "source": "normal-and-pathologic-ventilation-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/normal-and-pathologic-ventilation-table.png",
+      "sha256": "16b0f62fb582da73567c854a73c139ce3b78e581f053aad3d91cd963642a0479",
+      "bytes": 113753,
+      "mtime_ns": 1787177648483451742,
+      "status": "unreviewed"
+    },
+    {
+      "source": "normal-bronchial-histology.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/normal-bronchial-histology.png",
+      "sha256": "78bb3ed07d8200c7cd572a8babb7676ffe3fe7a8bf1d6492a6384bb74eabb3cc",
+      "bytes": 5279936,
+      "mtime_ns": 1787177551650844108,
+      "status": "unreviewed"
+    },
+    {
+      "source": "normal-pleural-fluid-flow.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/normal-pleural-fluid-flow.png",
+      "sha256": "5bf17cf57bd0654341ef6b9adb780a9d80cad51d8e23b60deaa1a14f82a3bc18",
+      "bytes": 1063195,
+      "mtime_ns": 1787172774964862397,
+      "status": "unreviewed"
+    },
+    {
+      "source": "nuclear-vq-scan-ventilation-perfusion.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/nuclear-vq-scan-ventilation-perfusion.png",
+      "sha256": "1a26330b120f83ec3bd2c5debb4820946792bb5c7840c5ac417b207f46fef2bb",
+      "bytes": 284251,
+      "mtime_ns": 1787177172809590965,
+      "status": "unreviewed"
+    },
+    {
+      "source": "o2-co2-curve-across-lung-zones.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/o2-co2-curve-across-lung-zones.png",
+      "sha256": "7535edf014e114384bbab5e338cb3f56fc53575946b7dba7deb9ec3ab76ba857",
+      "bytes": 110983,
+      "mtime_ns": 1787177262266059880,
+      "status": "unreviewed"
+    },
+    {
+      "source": "o2-co2-partial-pressure-blood-air-barrier-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/o2-co2-partial-pressure-blood-air-barrier-table.png",
+      "sha256": "df11285b9de951d8d817f0ef608fd549c77195da1543bc7453f77c2910472cad",
+      "bytes": 58906,
+      "mtime_ns": 1787177716999896986,
+      "status": "unreviewed"
+    },
+    {
+      "source": "o2-content-formula.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/o2-content-formula.png",
+      "sha256": "b1da21a21f3b8ca8320445a698c4b04485fb03ec38e9503fb0e7423c0035c3dc",
+      "bytes": 158741,
+      "mtime_ns": 1787177011732312228,
+      "status": "unreviewed"
+    },
+    {
+      "source": "obstructive-lung-diseases-asthma-bronchiectasis-notes-2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/obstructive-lung-diseases-asthma-bronchiectasis-notes-2.png",
+      "sha256": "f8e4f34a90f9336926f0fe59280df79a3db09117cc5271b779b62446a88e5c28",
+      "bytes": 1163979,
+      "mtime_ns": 1787178506028421557,
+      "status": "unreviewed"
+    },
+    {
+      "source": "obstructive-lung-diseases-copd-notes-1.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/obstructive-lung-diseases-copd-notes-1.png",
+      "sha256": "3955a5f25e6c5e2cbbcb0366b665e5963043d386c90e2d428407ae85909b7289",
+      "bytes": 222239,
+      "mtime_ns": 1787178500068309903,
+      "status": "unreviewed"
+    },
+    {
+      "source": "obstructive-lung-diseases-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/obstructive-lung-diseases-notes.png",
+      "sha256": "4a45851073c11ef24c5ce749d8e0873d706b33317ff123de33314fb815b2684e",
+      "bytes": 376068,
+      "mtime_ns": 1787176699634566931,
+      "status": "unreviewed"
+    },
+    {
+      "source": "overview-of-flow-volume-loops-text.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/overview-of-flow-volume-loops-text.png",
+      "sha256": "c5582e363de1b6e5588f38bb1cfd51241623a64b9370e67319ba7b0b2cc351c7",
+      "bytes": 209467,
+      "mtime_ns": 1787175884186940561,
+      "status": "unreviewed"
+    },
+    {
+      "source": "oxygen-carboxyhemoglobin-dissociation-curve.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/oxygen-carboxyhemoglobin-dissociation-curve.png",
+      "sha256": "26fcfeb8d01abb49bac8dda2d6fc3e892ec456b12313e4c0ddaaf72f3ff0a28a",
+      "bytes": 148290,
+      "mtime_ns": 1787172513815026386,
+      "status": "unreviewed"
+    },
+    {
+      "source": "oxygen-hemoglobin-dissociation-curve.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/oxygen-hemoglobin-dissociation-curve.png",
+      "sha256": "e8343acf0c54ff3190e82aeef0b5dc56e1c09c0e4ac9d7f2f3b1237a2ecc4842",
+      "bytes": 209365,
+      "mtime_ns": 1787172349062408045,
+      "status": "unreviewed"
+    },
+    {
+      "source": "oxygen-induced-hypercapnia.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/oxygen-induced-hypercapnia.png",
+      "sha256": "7eedb5f7c0d2699f5b0d377834b1444847c27d4a3fe234b406353599f2420b9e",
+      "bytes": 355857,
+      "mtime_ns": 1787172262883120134,
+      "status": "unreviewed"
+    },
+    {
+      "source": "oxygen-levels-at-altitude.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/oxygen-levels-at-altitude.png",
+      "sha256": "e2065d09f235349a5efb222782269442db45baeaa1929cc2e2a2b62ce8fafddc",
+      "bytes": 162371,
+      "mtime_ns": 1787172282524271936,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pathogenesis-of-pulmonary-arterial-hypertension.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pathogenesis-of-pulmonary-arterial-hypertension.png",
+      "sha256": "fd4dc9f8d65de5076ba9341d9e16d532ae3e00e4c003039403556d66f56bc70e",
+      "bytes": 724463,
+      "mtime_ns": 1787172558611796488,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pathological-breathing-patterns-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pathological-breathing-patterns-table.png",
+      "sha256": "944799f8eda59906be55c48a26e3ce1c4f6726e9877025f0b9dff813a1507c1e",
+      "bytes": 261832,
+      "mtime_ns": 1787177852956751685,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pathological-vq-mismatch-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pathological-vq-mismatch-notes.png",
+      "sha256": "f4fa0d79b22e1993e11731b0f3415eded0a75e48eb4d8a6ee821038f5f66d0db",
+      "bytes": 816752,
+      "mtime_ns": 1787175633159450315,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pathophysiology-of-massive-pulmonary-embolism.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pathophysiology-of-massive-pulmonary-embolism.png",
+      "sha256": "4c1f181b17a7ff4a6b65a8b0f8d73a86ee8fbfb089c9289a8b95a78cb13dced3",
+      "bytes": 205055,
+      "mtime_ns": 1787175220163711528,
+      "status": "unreviewed"
+    },
+    {
+      "source": "perfusion-vs-diffusion-limited-gas-exchange-curve.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/perfusion-vs-diffusion-limited-gas-exchange-curve.png",
+      "sha256": "d68d74c806f65eae6ddf0aa9285aad9e548051ba00e598c681b9b69ac1fa9dec",
+      "bytes": 49947,
+      "mtime_ns": 1787178437056993022,
+      "status": "unreviewed"
+    },
+    {
+      "source": "perfusion-vs-diffusion-limited-gas-uptake.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/perfusion-vs-diffusion-limited-gas-uptake.png",
+      "sha256": "b870305050dcb1ee6e969dc1d6e63af14ad887b9c17ccb423e944aeb24ecba88",
+      "bytes": 1026989,
+      "mtime_ns": 1787175695538063168,
+      "status": "unreviewed"
+    },
+    {
+      "source": "perfusion-vs-diffusion-limited-o2-transfer.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/perfusion-vs-diffusion-limited-o2-transfer.png",
+      "sha256": "6191a9adf704cb3e471de720d096a6eabefe6f0024ad78883f55a23bf79f7c87",
+      "bytes": 210132,
+      "mtime_ns": 1787172212804454135,
+      "status": "unreviewed"
+    },
+    {
+      "source": "physical-findings-select-lung-diseases-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/physical-findings-select-lung-diseases-table.png",
+      "sha256": "b296e4c74cfdf70872c958b1f03c6b643086f082cc24214ab5b473d63d1f9216",
+      "bytes": 98797,
+      "mtime_ns": 1787178517352615984,
+      "status": "unreviewed"
+    },
+    {
+      "source": "physiological-lung-volumes-key.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/physiological-lung-volumes-key.png",
+      "sha256": "cf495b258240db4d391632f3f5f7840dcc12207cf1ecd8b31083a8181718d07e",
+      "bytes": 67084,
+      "mtime_ns": 1787175478081322477,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pleura-and-pleural-cavity-anatomy.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pleura-and-pleural-cavity-anatomy.png",
+      "sha256": "bef3b763f71d78720fe30221978f80b7e4ae97f7f137398dc924722ce98a9542",
+      "bytes": 839611,
+      "mtime_ns": 1787176476135620984,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pleural-effusions-exudate-vs-transudate-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pleural-effusions-exudate-vs-transudate-notes.png",
+      "sha256": "e9b9472fb5b52d6fca25b082141c894b4f76320f065dc0156c927bd2dfc0644e",
+      "bytes": 504789,
+      "mtime_ns": 1787178528788778353,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pleural-membranes-anatomy.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pleural-membranes-anatomy.png",
+      "sha256": "c26e2f0086625437664d2eb61e6aeff75703f1447e3852f93cbb9cf1b7b63107",
+      "bytes": 883316,
+      "mtime_ns": 1787172959994904744,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pneumocytes-and-alveolar-macrophage-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pneumocytes-and-alveolar-macrophage-diagram.png",
+      "sha256": "10976f7cbbe32a6dc7962de0dd5a96534decfc7103b6e73d47785412f158b4e4",
+      "bytes": 164432,
+      "mtime_ns": 1787178400077184468,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pneumothorax-tpp-lung-collapse.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pneumothorax-tpp-lung-collapse.png",
+      "sha256": "9b1b6a748dd231acfd507caa1012eee7e6daf4476519135101508857e5b686d5",
+      "bytes": 131195,
+      "mtime_ns": 1787176446115834303,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pneumothorax-types-notes-and-imaging.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pneumothorax-types-notes-and-imaging.png",
+      "sha256": "5b33fe6a8d0f746106a916dad316b12aceb63498fd04b521f2677113f0dbc33b",
+      "bytes": 382826,
+      "mtime_ns": 1787178535457625704,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pressure-volume-loop-hysteresis-2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pressure-volume-loop-hysteresis-2.png",
+      "sha256": "af566217c76a4da00362a28aea25e6cc44b05105f25d39471149a1334254e97e",
+      "bytes": 244276,
+      "mtime_ns": 1787176530458941626,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-alveolus-alveolar-macrophages-histology.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-alveolus-alveolar-macrophages-histology.png",
+      "sha256": "1efef95360328e9aa260bb92d9acadf4ea25b5eb5a60f5d4bdea393cf8ca1477",
+      "bytes": 3984979,
+      "mtime_ns": 1787177591088446292,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-alveolus-electron-micrograph.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-alveolus-electron-micrograph.png",
+      "sha256": "0ceb3953f2cd614b406e880ec46841d417a93ded76bda46f1ce1733e666d0632",
+      "bytes": 4500354,
+      "mtime_ns": 1787177562200435638,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-artery-pressure-equation-phtn.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-artery-pressure-equation-phtn.png",
+      "sha256": "f10d288d04dca37bd7f02fa9ba85a331ecbd3dec3c230bc399ce205c0bda3a94",
+      "bytes": 131550,
+      "mtime_ns": 1787176632144829046,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-blood-flow-zones.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-blood-flow-zones.png",
+      "sha256": "0b958eb29086d5537911cfd7d1a82cb4ad126490501f0412c70dc64d2e9f09e1",
+      "bytes": 169978,
+      "mtime_ns": 1787172155493166325,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-capillary-pressures-diagram.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-capillary-pressures-diagram.png",
+      "sha256": "fce9f931b54bc7e4df5f77945af06b329739744b49c70a4365c27a18d21282c9",
+      "bytes": 138168,
+      "mtime_ns": 1787177215813068461,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-embolism-vq-mismatch.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-embolism-vq-mismatch.png",
+      "sha256": "85b06c925b6365e44ab0184717d72d3ffde9ea83036d3c0ab071e545b9803b87",
+      "bytes": 299478,
+      "mtime_ns": 1787172319548079606,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-fibrosis-vs-obesity-pft-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-fibrosis-vs-obesity-pft-table.png",
+      "sha256": "462a1d4b3fbb1b64440982a575ffba1c2696b856c300e879cae9d09033c3dab1",
+      "bytes": 93627,
+      "mtime_ns": 1787176828780200790,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-function-testing-fev1-fvc.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-function-testing-fev1-fvc.png",
+      "sha256": "7c273ba22d44009ef970677b8de0a6fcf88e628a1a17e328af323e604b7b849e",
+      "bytes": 393899,
+      "mtime_ns": 1787175595258897105,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-vascular-resistance-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-vascular-resistance-notes.png",
+      "sha256": "d879c6bfb71bc2bde3fa30cd2b93f02309de3f6f3fa4fb8974464197a684f7ae",
+      "bytes": 296812,
+      "mtime_ns": 1787176541133964696,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-vasculature-endothelin-no-prostacyclin-pathways.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-vasculature-endothelin-no-prostacyclin-pathways.png",
+      "sha256": "1f06395728dc9ac5022a1a90c0b6278088075e86e2bfedbfbbae72098dd93758",
+      "bytes": 159673,
+      "mtime_ns": 1787178548931518715,
+      "status": "unreviewed"
+    },
+    {
+      "source": "pulmonary-vs-systemic-blood-flow-vs-pao2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/pulmonary-vs-systemic-blood-flow-vs-pao2.png",
+      "sha256": "0bfb671a5ee02619193ec01a1a51189540ca65be394d884f0bbe89e16d7db56b",
+      "bytes": 83618,
+      "mtime_ns": 1787176575597679084,
+      "status": "unreviewed"
+    },
+    {
+      "source": "respiratory-epithelium-cell-types.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/respiratory-epithelium-cell-types.png",
+      "sha256": "0fa9f61de3fb7a0db10d36747747eae3071c21ffcf97e7aa7d90737ad8044e3a",
+      "bytes": 388174,
+      "mtime_ns": 1787176228960910558,
+      "status": "unreviewed"
+    },
+    {
+      "source": "respiratory-epithelium-mucosal-cells-histology.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/respiratory-epithelium-mucosal-cells-histology.png",
+      "sha256": "ee80935cea46aaedaa1ee01d2738de1ca914048ac2072cfafd786cf0211b4077",
+      "bytes": 3281432,
+      "mtime_ns": 1787177520035249868,
+      "status": "unreviewed"
+    },
+    {
+      "source": "respiratory-epithelium-trachea-goblet-cells.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/respiratory-epithelium-trachea-goblet-cells.png",
+      "sha256": "0289b8b26cbe3d587f16cfdf1387636b6c272f1969e7987f4ee21b8edeacdf34",
+      "bytes": 3279306,
+      "mtime_ns": 1787177506096175461,
+      "status": "unreviewed"
+    },
+    {
+      "source": "respiratory-histology-overview-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/respiratory-histology-overview-notes.png",
+      "sha256": "4b32af876a7890c4468cd0ed06bea2cf234adb3f8f97020449c07f380542b33f",
+      "bytes": 1190381,
+      "mtime_ns": 1787175527806337064,
+      "status": "unreviewed"
+    },
+    {
+      "source": "respiratory-system-function-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/respiratory-system-function-notes.png",
+      "sha256": "23d4b66047b9e7a24b361077c0994d188301b1b4ba456f8da59dd92cb1576d1a",
+      "bytes": 864940,
+      "mtime_ns": 1787175512180647967,
+      "status": "unreviewed"
+    },
+    {
+      "source": "respiratory-tract-zones-notes.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/respiratory-tract-zones-notes.png",
+      "sha256": "8f2adaa796d3a60b77a7402024b40e71ca98943b632f33711ebfe685b028f2ed",
+      "bytes": 160058,
+      "mtime_ns": 1787176205165063160,
+      "status": "unreviewed"
+    },
+    {
+      "source": "restrictive-vs-obstructive-work-rr-tv-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/restrictive-vs-obstructive-work-rr-tv-table.png",
+      "sha256": "5ce9b49023ac15ae45cd9f6e350ec1eb807e841b06ab01e1f24fe5aa6e112384",
+      "bytes": 37311,
+      "mtime_ns": 1787176550439951096,
+      "status": "unreviewed"
+    },
+    {
+      "source": "sarcoidosis-notes-and-imaging.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/sarcoidosis-notes-and-imaging.png",
+      "sha256": "e4458224010de9142d5c4cf2d4f2e61dcfb0402a62844de4fb9d908a28d41bb1",
+      "bytes": 579764,
+      "mtime_ns": 1787178485586214132,
+      "status": "unreviewed"
+    },
+    {
+      "source": "scoliosis-and-chest-wall-mechanics.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/scoliosis-and-chest-wall-mechanics.png",
+      "sha256": "086ac785fe648e3c95188beab1275837ffaae57f7953affe3171bebd1dbcf4ef",
+      "bytes": 431783,
+      "mtime_ns": 1787176810014322781,
+      "status": "unreviewed"
+    },
+    {
+      "source": "shunt-worked-example-severe-hypoxemia-2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/shunt-worked-example-severe-hypoxemia-2.png",
+      "sha256": "1e3324a92061787742d34f143bba3603b34272a49f71fb5adc0d41bc6cab8c24",
+      "bytes": 355496,
+      "mtime_ns": 1787177276371619743,
+      "status": "unreviewed"
+    },
+    {
+      "source": "shunt-worked-example-severe-hypoxemia.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/shunt-worked-example-severe-hypoxemia.png",
+      "sha256": "3e04e87019b969cb9e0554721e20fee28f09c42d684dcbab1c9c21efcc37cbd5",
+      "bytes": 429360,
+      "mtime_ns": 1787176960619440242,
+      "status": "unreviewed"
+    },
+    {
+      "source": "shunting-vq-zero-hypoxemia.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/shunting-vq-zero-hypoxemia.png",
+      "sha256": "736c4e18e78876092ed4be29028219cd488832132e84faeec6fea0b5d716fc79",
+      "bytes": 197064,
+      "mtime_ns": 1787176952048463099,
+      "status": "unreviewed"
+    },
+    {
+      "source": "spirometry-normal-vs-restrictive-fev1-fvc.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/spirometry-normal-vs-restrictive-fev1-fvc.png",
+      "sha256": "c1719d59da7830d9f1a0b91776fb657a531f3d2420e81068d683d0cc1a5156c5",
+      "bytes": 123011,
+      "mtime_ns": 1787176788767405910,
+      "status": "unreviewed"
+    },
+    {
+      "source": "stages-of-lung-development.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/stages-of-lung-development.png",
+      "sha256": "6a25cf3ce3432f0b04957f1ebbd881b3fde206e0ee771c2e6d21d699d28b95e2",
+      "bytes": 829572,
+      "mtime_ns": 1787175322725617210,
+      "status": "unreviewed"
+    },
+    {
+      "source": "stratified-squamous-vs-pseudostratified-histology.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/stratified-squamous-vs-pseudostratified-histology.png",
+      "sha256": "02253c4b76676824afcb6d56307b494bce3b8fdf1bf954ab217dd4831c9d5dea",
+      "bytes": 1277310,
+      "mtime_ns": 1787176716903084940,
+      "status": "unreviewed"
+    },
+    {
+      "source": "structure-of-small-airways-secondary-lobule.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/structure-of-small-airways-secondary-lobule.png",
+      "sha256": "8a7cdc5cb4def502da5f6c574af02d3fd68cfae50af7ad133af94f7fac0bcd58",
+      "bytes": 1160316,
+      "mtime_ns": 1787176260311876560,
+      "status": "unreviewed"
+    },
+    {
+      "source": "surface-anatomy-of-the-lungs.jpg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/surface-anatomy-of-the-lungs.jpg",
+      "sha256": "1ec4b6aef31b927bb0c1daa416ee9ffa9dc41e55dd1d129fdcff2e4ef0610bae",
+      "bytes": 109805,
+      "mtime_ns": 1787174924069341113,
+      "status": "unreviewed"
+    },
+    {
+      "source": "tension-pneumothorax-anatomy.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/tension-pneumothorax-anatomy.png",
+      "sha256": "3e1705b065c4197652bfbc8327581a4cd5dcb6a5dc8296351daba53163d859fb",
+      "bytes": 758340,
+      "mtime_ns": 1787172985716169579,
+      "status": "unreviewed"
+    },
+    {
+      "source": "tension-pneumothorax-cxr.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/tension-pneumothorax-cxr.png",
+      "sha256": "a1d1c91c134ef2b8b89f5e579cf1d61b2a29984aae8d0abb29e94d04e31fb036",
+      "bytes": 627277,
+      "mtime_ns": 1787172921125990087,
+      "status": "unreviewed"
+    },
+    {
+      "source": "three-major-causes-of-elevated-co2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/three-major-causes-of-elevated-co2.png",
+      "sha256": "c30e72e95541ac3ebe659ff610212cd3da4c9e4c71c1b34b5976d96c2499ab41",
+      "bytes": 66416,
+      "mtime_ns": 1787177136539925480,
+      "status": "unreviewed"
+    },
+    {
+      "source": "trachea-anatomy.jpeg",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/trachea-anatomy.jpeg",
+      "sha256": "a34ef038801c4c7d07fd473e5239386972de3bceb13d59d8ffdd9f4e2e2379fd",
+      "bytes": 274326,
+      "mtime_ns": 1787174957550102073,
+      "status": "unreviewed"
+    },
+    {
+      "source": "trachea-histology-hae-stain-1.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/trachea-histology-hae-stain-1.png",
+      "sha256": "267103b9d093796335a6e2e8ee9bd150512b1ff20842abb710d1af875b9039ba",
+      "bytes": 4749395,
+      "mtime_ns": 1787177479310460695,
+      "status": "unreviewed"
+    },
+    {
+      "source": "trachea-histology-hae-stain-2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/trachea-histology-hae-stain-2.png",
+      "sha256": "e2208dc672cb364d4ca0e49e78e0aacd2157962955b719b27442aba614b625a6",
+      "bytes": 3895970,
+      "mtime_ns": 1787177499954482714,
+      "status": "unreviewed"
+    },
+    {
+      "source": "transpulmonary-pressure-alveolus-chest-wall.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/transpulmonary-pressure-alveolus-chest-wall.png",
+      "sha256": "a2382ae9f8c2624be3113c33c736d19abc44e8cefcfb710a793ed377c280e425",
+      "bytes": 60747,
+      "mtime_ns": 1787176408176132833,
+      "status": "unreviewed"
+    },
+    {
+      "source": "transpulmonary-pressure-worked-example.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/transpulmonary-pressure-worked-example.png",
+      "sha256": "4bb4bde10dce2576f416a73f751b51f9e8ca6c699f0d92ec8eae2b33e3341c79",
+      "bytes": 225122,
+      "mtime_ns": 1787176420847255409,
+      "status": "unreviewed"
+    },
+    {
+      "source": "transpulmonary-static-pressure-emphysema-fibrosis.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/transpulmonary-static-pressure-emphysema-fibrosis.png",
+      "sha256": "27da9a69da2d28c0b4d84c85f7141a55b044765b46e0e954833a3fd6984052d8",
+      "bytes": 53422,
+      "mtime_ns": 1787178432022516127,
+      "status": "unreviewed"
+    },
+    {
+      "source": "types-of-epithelial-tissue.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/types-of-epithelial-tissue.png",
+      "sha256": "4dc2e43cd87bf07fdc89e0780896247052cf6f8f36a5578f7a0ec572b9beeaf0",
+      "bytes": 644203,
+      "mtime_ns": 1787175112256089989,
+      "status": "unreviewed"
+    },
+    {
+      "source": "types-of-esophageal-atresia-and-tef.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/types-of-esophageal-atresia-and-tef.png",
+      "sha256": "3c9b227166e7d98f4b3023838c1fd3ca254862f705322f72b9525269ce109aec",
+      "bytes": 436462,
+      "mtime_ns": 1787175330812383685,
+      "status": "unreviewed"
+    },
+    {
+      "source": "upper-and-lower-respiratory-tract-anatomy.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/upper-and-lower-respiratory-tract-anatomy.png",
+      "sha256": "92baa8711cb3c614b5b7c646dba082bbe9cdd9f99b6ad3c940e4bdb24922ec84",
+      "bytes": 554134,
+      "mtime_ns": 1787176196034879937,
+      "status": "unreviewed"
+    },
+    {
+      "source": "ventilation-and-perfusion-basics.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/ventilation-and-perfusion-basics.png",
+      "sha256": "cbdfd40a4b40edfb8ca97a6e0b443603403c0e76ad943aa4d41883f6c67eed2e",
+      "bytes": 748000,
+      "mtime_ns": 1787175621409158401,
+      "status": "unreviewed"
+    },
+    {
+      "source": "ventilation-perfusion-ratio-apex-vs-base.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/ventilation-perfusion-ratio-apex-vs-base.png",
+      "sha256": "f5695469ef3c498401f605c5e4d362a2160f1e6f96127eba9f46b4817f56d0b1",
+      "bytes": 1255198,
+      "mtime_ns": 1787177181020749707,
+      "status": "unreviewed"
+    },
+    {
+      "source": "vq-mismatch-spectrum-2.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/vq-mismatch-spectrum-2.png",
+      "sha256": "41c2705712277b0ae1c1f44d1caa2c5d7f722b99b7203d509035055fac5833f8",
+      "bytes": 435562,
+      "mtime_ns": 1787172300832692949,
+      "status": "unreviewed"
+    },
+    {
+      "source": "vq-mismatch-spectrum.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/vq-mismatch-spectrum.png",
+      "sha256": "65ce330cf215d7b0013b8847a5637e9e600039c5f0c25225ed3b1f555a42e1e6",
+      "bytes": 441992,
+      "mtime_ns": 1787172188336470519,
+      "status": "unreviewed"
+    },
+    {
+      "source": "vq-ratio-base-to-apex.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/vq-ratio-base-to-apex.png",
+      "sha256": "8575f0b9b7e78e4dd06c7d88a73f5a7848f36b57e44f29b449fb19be5df19a30",
+      "bytes": 181173,
+      "mtime_ns": 1787172147182098911,
+      "status": "unreviewed"
+    },
+    {
+      "source": "vq-ratio-blood-flow-ventilation-apex-to-base.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/vq-ratio-blood-flow-ventilation-apex-to-base.png",
+      "sha256": "897a1df6435b5e3fdc771068cea5614b39af3a4de029d731b8c9c9b5c6ed6b9c",
+      "bytes": 344317,
+      "mtime_ns": 1787177264463470952,
+      "status": "unreviewed"
+    },
+    {
+      "source": "vq-ratio-by-zone-table.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/vq-ratio-by-zone-table.png",
+      "sha256": "d1d597f92f24cc49ae4174348c4127dfc7378670d69beabf6d69fead69848603",
+      "bytes": 1004819,
+      "mtime_ns": 1787177204032842453,
+      "status": "unreviewed"
+    },
+    {
+      "source": "west-lung-zones-1-2-3.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/west-lung-zones-1-2-3.png",
+      "sha256": "cb16f86b6b8bf4a1df6898f7a7afe4e5c308e24cfa80f1f2a7d79bff3745b929",
+      "bytes": 1097375,
+      "mtime_ns": 1787177155764899358,
+      "status": "unreviewed"
+    },
+    {
+      "source": "west-zone-1-pressure-relationships.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/west-zone-1-pressure-relationships.png",
+      "sha256": "a36b51563de191f57818db77be0f587cf67730c2776a5b7f69c89e3c091c5220",
+      "bytes": 802845,
+      "mtime_ns": 1787177252624921895,
+      "status": "unreviewed"
+    },
+    {
+      "source": "west-zone-2-pressure-relationships.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/west-zone-2-pressure-relationships.png",
+      "sha256": "c8c0f1b2fa4131ef826a434e025bb47c6856ead13adefeccf29d8a046b7b97eb",
+      "bytes": 766964,
+      "mtime_ns": 1787177246831566071,
+      "status": "unreviewed"
+    },
+    {
+      "source": "west-zone-3-pressure-relationships.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/west-zone-3-pressure-relationships.png",
+      "sha256": "171542ef08180a050bf52748d652a17c6c0bd951543de19faf11e0097749ef2c",
+      "bytes": 790297,
+      "mtime_ns": 1787177257055854631,
+      "status": "unreviewed"
+    },
+    {
+      "source": "west-zones-1-2-3-pressure-summary.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/west-zones-1-2-3-pressure-summary.png",
+      "sha256": "cedc8a7f5f974e43dd74864a74b007177fa09f834bcaf0245e7c0bd7f80b457c",
+      "bytes": 80679,
+      "mtime_ns": 1787178444379042057,
+      "status": "unreviewed"
+    },
+    {
+      "source": "work-of-breathing-restrictive-vs-obstructive.png",
+      "source_path": "/Users/chriselwell/Desktop/Pulm/Pulm Pictures/work-of-breathing-restrictive-vs-obstructive.png",
+      "sha256": "40fdb4af2ed57307eaeefde29ba6c25920941166a09ea5fe32ed7156a3e2d35c",
+      "bytes": 386456,
+      "mtime_ns": 1787172631462680693,
+      "status": "unreviewed"
+    }
+  ]
+}

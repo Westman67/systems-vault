@@ -1,0 +1,59 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "completion_status": "user-accepted-handout-only-complete",
+  "completion_basis": "User explicitly authorized the handout as the sole R40 source and accepted the resulting Vault Complete work as finished. No authentic R40 RLS was supplied or represented as reviewed.",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R40",
+  "title": "Renal Diseases Review Notes",
+  "sources": [
+    {
+      "kind": "handout",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R40 Dr Lento's Review Notes.pdf",
+      "size": 358605,
+      "mtime_ns": 1792534922634647746,
+      "sha256": "fec500c2cb165a0103e06cde3c4f858b731ee27589945573ffdba25189307d23",
+      "page_count": 17
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R40 - Renal Diseases Review Notes/R40 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md",
+      "Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md",
+      "Renal/Study Material/Concepts/Urinalysis Pattern Localization.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R40 - Renal Diseases Review Notes/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-20T19:32:46-04:00",
+    "rls_reconciliation_complete": false
+  },
+  "pictures_by_lecture": {
+    "excluded": true,
+    "reason": "User accepted handout-only R40 scope as finished; no authentic R40 RLS or lecture-specific visual source was supplied for picture curation."
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "No R40 RLS or user-made RLS captures were supplied; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null
+  }
+}

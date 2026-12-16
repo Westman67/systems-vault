@@ -1,0 +1,99 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R22",
+  "title": "Cystic Diseases & Congenital Anomalies (Pathology)",
+  "sources": [
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) - Congenital Anomalies Tran.pdf",
+      "size": 55197,
+      "mtime_ns": 1792024742828106804,
+      "sha256": "089fa9c6793809a37e8c0d1b4f1d2d0f8fbfaa171b4153df6b93e0be22bd9ca6",
+      "page_count": 8
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) - Cystic Kidney Diseases Tran.pdf",
+      "size": 47695,
+      "mtime_ns": 1792021987747522832,
+      "sha256": "9f130731d725aecb09ed63ccc86d253731ab433e2d7e2b499d290bf3b73e3865",
+      "page_count": 7
+    },
+    {
+      "kind": "atlas",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) Atlas.pdf",
+      "size": 2625392,
+      "mtime_ns": 1792015290028850161,
+      "sha256": "016a1a945151b84ceabfdf2c180f895bf085037a69d1d470552324e77d06266d",
+      "page_count": 19
+    },
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases & Congenital Anomalies (Pathology) RLS.pdf",
+      "size": 1054105,
+      "mtime_ns": 1792015288755260905,
+      "sha256": "7575eabeec4115adae37a099a984714dda60f8774ed52caea1fb47e3418c1ded",
+      "page_count": 40
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R22 Renal Pathology - Cystic Diseases _ Congenital Anomalies (Pathology) Lecture Slides.pdf",
+      "size": 8688501,
+      "mtime_ns": 1792024670908312371,
+      "sha256": "16789aeb0052ee0bae91ada9101cc7a4d2bcc70775cf5368ca90dc0eee577e2b",
+      "page_count": 28
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/R22 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": null,
+    "topics": [
+      "Renal/Study Material/Topics/Pathology.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Clinical.md"
+    ],
+    "concepts": [],
+    "drugs": [],
+    "integration": [
+      "Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring.md"
+    ],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-15T11:22:29-04:00",
+    "source_cautions": [
+      "R22.2 kidney embryology is supplemental review material, not a primary lecture, and was not folded into R22.",
+      "Source-specific treatment thresholds are not externally verified current guidelines.",
+      "RLS VUR urethra/intravascular wording was corrected from its own mechanism and transcript."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R22 - Cystic Diseases & Congenital Anomalies (Pathology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R22 - Cystic Diseases & Congenital Anomalies (Pathology)/_pictures-by-lecture.json",
+    "candidates_inspected": 79,
+    "selected": 8,
+    "exact_duplicates_skipped": 0,
+    "near_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Renal/Manual/R22",
+    "handoff_note": "15 user-supplied image captures present; quiz audit/import is a separate requested workflow."
+  }
+}

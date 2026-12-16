@@ -1,0 +1,275 @@
+{
+  "schema_version": 2,
+  "lecture_id": "E18",
+  "generated_at": "2026-12-02T13:06:18-05:00",
+  "items": [
+    {
+      "emphasis_id": "E18-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Focus on four questions for every tumor, where it comes from, what it looks like, how it spreads, and what that means for diagnosis and treatment",
+      "source_wording": "just focus on four major simple questions",
+      "exact_scope": "Study focus for thyroid neoplasms",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 1, Lecture Slides p. 1, RLS pp. 1–2",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Radiation exposure, especially in childhood to the head and neck, is one of the most important risk factors for papillary carcinoma",
+      "source_wording": "one of the most important factors for papillary thyroid cancer is exposure to ionizing radiations",
+      "exact_scope": "Radiation as a papillary carcinoma risk factor",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 2, Lecture Slides p. 3, RLS p. 6",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Recognize the characteristic gene associations, BRAF and RET or NTRK fusions in papillary, RAS and PAX8::PPARG in follicular, RET in medullary, and TP53 and TERT in anaplastic carcinoma",
+      "source_wording": "remember that a few useful examples",
+      "exact_scope": "Gene associations of thyroid cancers",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 3, Lecture Slides p. 5, RLS p. 8",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For papillary carcinoma the exam emphasis is the characteristic nuclear morphology and the lymphatic route of metastasis",
+      "source_wording": "The exam points is… the main point is here to connect characteristic nuclei with papillary carcinoma and the lymphatic spread",
+      "exact_scope": "Papillary carcinoma nuclei and lymphatic spread",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 3, Lecture Slides p. 6, RLS p. 9",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-05",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The comparison to remember is that papillary carcinoma is recognized by its nuclei while follicular carcinoma requires evidence of invasion",
+      "source_wording": "If you remember one comparison, it is this",
+      "exact_scope": "Papillary versus follicular carcinoma diagnosis",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran pp. 3–4, Lecture Slides p. 7, RLS pp. 9–10",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-06",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For oncocytic carcinoma remember the cell appearance, the follicular origin, and the need to show invasion, as in follicular carcinoma",
+      "source_wording": "Remember the appearance of the cells, their follicle origin, and the importance of demonstrating the invasiveness",
+      "exact_scope": "Oncocytic carcinoma recognition",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 4, Lecture Slides p. 8, RLS p. 11",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-07",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For anaplastic carcinoma recognize that loss of differentiation goes with rapid growth, difficult treatment, and poor prognosis, and recognize the emergency with the airway assessed first",
+      "source_wording": "The clinical message is to recognize the emergency",
+      "exact_scope": "Anaplastic carcinoma behavior and airway priority",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran pp. 4–5, Lecture Slides pp. 8–9, RLS pp. 12–13",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-08",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "For medullary carcinoma the main points are C cells, calcitonin, amyloid, and RET mutation, with germline RET testing in every patient",
+      "source_wording": "Whole major thing here is C cells, calcitonin, amyloid, and RET mutations",
+      "exact_scope": "Medullary carcinoma key features",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 5, Lecture Slides p. 10, RLS p. 14",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-09",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "TSH is the first test in a nodule, calcitonin and CEA help in medullary carcinoma, RET testing is recommended in all medullary patients, and thyroglobulin is a follow-up marker and not a test for a new nodule",
+      "source_wording": "remember, thyroid is the first test, calcitonin CEA helps in medullary thyroid cancer, and RET testing is recommended in all MTC patients",
+      "exact_scope": "Laboratory tests in thyroid nodules and thyroglobulin",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran pp. 7–8, Lecture Slides pp. 16–17, RLS pp. 22–23",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-10",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The faculty emphasized linking punctate microcalcifications on ultrasound with psammoma bodies in papillary carcinoma",
+      "source_wording": "connecting punctate microcalcifications on ultrasound with the concentrically laminated psammoma bodies",
+      "exact_scope": "Ultrasound microcalcification and psammoma bodies",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 11, Lecture Slides p. 28, RLS pp. 20, 24",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-11",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "AJCC staging predicts mortality while ATA recurrence risk predicts persistent or recurrent disease, and both are needed",
+      "source_wording": "So the key message here is",
+      "exact_scope": "AJCC staging versus ATA recurrence risk",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 8, Lecture Slides p. 19, RLS p. 26",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-12",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "The lecturer emphasized integrating cellular origin, histology, metastatic pattern, and molecular alterations to establish the diagnosis and guide treatment",
+      "source_wording": "you have to club everything to go for correct diagnosis",
+      "exact_scope": "Integrating origin, histology, spread, and molecular markers",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 10, Lecture Slides p. 24, RLS p. 32",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-13",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "The complicated signaling pathways and every arrow of the RAS, BRAF, MEK, ERK, PI3K, AKT, and mTOR diagrams do not need to be memorized, and only persistent growth signaling and its inhibition need to be understood",
+      "source_wording": "you do not need to really memorize all these arrows",
+      "exact_scope": "Targeted therapy signaling pathways",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran pp. 3, 9, Lecture Slides pp. 5, 22, RLS pp. 8, 29",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "E18-EMPH-14",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Every microscopic pattern of anaplastic carcinoma does not need to be memorized, only the link between dedifferentiation and aggressive behavior",
+      "source_wording": "not to memorize every microscopic pattern",
+      "exact_scope": "Anaplastic carcinoma microscopic patterns",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Desktop Download/E18 Thyroid Neoplasms - Histopath Molecular Genetics Tran.pdf",
+      "source_location": "Tran p. 4, Lecture Slides pp. 8–9, RLS p. 12",
+      "local_visible_destination": "Endo/Lecture/E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes.md#Not Required",
+      "topic_routes": [
+        {
+          "topic_path": "Endo/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

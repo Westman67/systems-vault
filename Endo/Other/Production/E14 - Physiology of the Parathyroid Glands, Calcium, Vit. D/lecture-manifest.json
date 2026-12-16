@@ -1,0 +1,147 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "study_visuals_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Endo",
+  "module": "Endo",
+  "lecture_id": "E14",
+  "title": "Physiology of the Parathyroid Glands, Calcium, Vit. D",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D RLS.pdf",
+      "size": 2536650,
+      "mtime_ns": 1796138825284550892,
+      "sha256": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2",
+      "page_count": 52,
+      "note": "52-slide deck on the physiology of the parathyroid glands, calcium, and vitamin D, taught by Carl Thompson, PhD, with a text layer and slide figures."
+    },
+    {
+      "kind": "notes",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Notes.pdf",
+      "size": 1944361,
+      "mtime_ns": 1796138825796976480,
+      "sha256": "e9ff42859f609ebe81f8c94016aecb9459122f169ae85eddbd62386a3d9e36ff",
+      "page_count": 21,
+      "note": "21-page lecture notes handout with the lecture objectives and a written summary."
+    },
+    {
+      "kind": "lecture_slides",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Lecture Slides.pdf",
+      "size": 7185686,
+      "mtime_ns": 1796171466511892365,
+      "sha256": "e37b7416d3c01faa0a7e35412e0245985bc5afb540fc8f58e093a3fe592f74b9",
+      "page_count": 32,
+      "note": "32-page user-annotated slide set with typed notes and bold lecturer emphasis on the slides."
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Endo/Lectures/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D Tran.pdf",
+      "size": 83578,
+      "mtime_ns": 1796166920893655749,
+      "sha256": "53f030b38a5f7cb0491b44100c4cfed4c652f036e1732cf7fa0096e2db10cb96",
+      "page_count": 13,
+      "note": "Machine-generated transcript of the recorded lecture with speech-recognition errors preserved, such as pre-albumin and PTAs."
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Endo/Lecture/E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes.md",
+    "study_guide": "Endo/Study Material/Study Guide/Running Study Guide.md",
+    "lectures_one_minute": "Endo/Study Material/Study Guide/Lectures in One Minute.md",
+    "hormone_comparator": "Endo/Study Material/Drugs/Hormone Comparator.md",
+    "condition_comparators": [
+      "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md"
+    ],
+    "conditions_index": "Endo/Study Material/Conditions/Conditions Index.md",
+    "conditions_review": "Endo/Study Material/Conditions/Conditions Study Review.md",
+    "topics": [
+      "Endo/Study Material/Topics/Physiology.md",
+      "Endo/Study Material/Topics/Pathology.md",
+      "Endo/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
+      "Endo/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
+      "Endo/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
+      "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
+      "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md",
+      "Endo/Study Material/Concepts/Hypocalcemia Causes and Management.md"
+    ],
+    "drugs": [],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Endo/Other/Production/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-12-01T20:04:57-05:00"
+  },
+  "study_visuals": {
+    "status": "complete",
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E14",
+    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E14/_extraction_index.csv",
+    "source_sha256": {
+      "E14 RLS": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2"
+    },
+    "image_count": 57,
+    "reviewed_count": 57,
+    "verified": true,
+    "embedded_in_detailed_note": [
+      "Bone Remodeling Cycle - Diagram.png",
+      "Bone Resorption RANK RANKL OPG Pathway - Diagram.png",
+      "Bone Structure - Diagram.png",
+      "Calcium Balance Resorption and Synthesis - Diagram.png",
+      "Calcium Decreases PTH Secretion Pathway - Diagram.png",
+      "Calcium Regulation From PTH Multi-Organ Effects - Diagram.png",
+      "Calcium and Phosphate Regulation A - Diagram.png",
+      "Calcium and Phosphate Regulation B (Low Phosphate) - Diagram.png",
+      "Calcium and Phosphate Regulation C (Low Vitamin D) - Diagram.png",
+      "FGF-23 Mediated Secondary Hyperparathyroidism - Diagram.png",
+      "GI Calcium Uptake Versus Ca Load and Vit D - Diagram.png",
+      "Gastrointestinal Calcium and Phosphorus Absorption Pathways - Diagram.png",
+      "Hormones and Organs of Calcium and Phosphate Regulation - Diagram.png",
+      "Intermittent Low-Dose PTH Increases Bone Formation - Diagram.png",
+      "Low Phosphate Activates Vit D in the Absence of PTH - Diagram.png",
+      "PTH Distal Tubule Calcium Reabsorption - Diagram.png",
+      "PTH Once Daily Versus Continuous Exposure - Diagram.png",
+      "PTH Promotes Active Vitamin D Formation - Diagram.png",
+      "PTH Proximal Tubule Phosphate Excretion - Diagram.png",
+      "PTH Secretion Versus Free Calcium Curve - Diagram.png",
+      "PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.png",
+      "PTHrP Released by Cancer Cells - Diagram.png",
+      "Pathogenesis of Secondary Hyperparathyroidism in CKD - Diagram.png",
+      "Vitamin D Actions in Target Tissues - Diagram.png",
+      "Vitamin D Synthesis Pathway - Diagram.png",
+      "WHI Hormone Replacement Outcomes Table - Diagram.png"
+    ],
+    "media_copy_root": "Endo/Other/Media/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D",
+    "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Endo Pictures/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D",
+    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/_pictures-by-lecture.json",
+    "candidates_inspected": 120,
+    "selected": 30,
+    "exact_duplicates_skipped": 0,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No library image of the PTH once-daily versus continuous exposure pathways or the intermittent PTH anabolic effect",
+      "No library image of the PTHrP tumor feedback loop or the Berne and Levy integrated calcium and phosphate response panels",
+      "No library image of the Women's Health Initiative outcomes table",
+      "No library image of the intestinal calcium absorption pathways or calcium uptake against load curve"
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "supplied",
+    "image_root": "/Users/chriselwell/Desktop/Picture Quiz/Endocrine/E14",
+    "note": "48 captures in the folder and 1 set aside in _Not for quiz. Supplied only, not reviewed or approved for quiz use here, and no quiz questions generated."
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R18",
+  "generated_at": "2026-10-14T13:26:50-04:00",
+  "items": [
+    {
+      "emphasis_id": "R18-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the taught nephritic differential, including infectious, IgA, C3, anti-GBM, ANCA, inherited GBM, and lupus causes.",
+      "source_wording": "What diseases can present as nephritic syndrome (that you need to know)?",
+      "exact_scope": "Know the taught nephritic differential, including infectious, IgA, C3, anti-GBM, ANCA, inherited GBM, and lupus causes.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) RLS.pdf",
+      "source_location": "RLS p. 44",
+      "local_visible_destination": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The classic infection-related GN test pattern is post-streptococcal GN, although infection-related disease is broader.",
+      "source_wording": "Typically, test questions will focus on post-strep.",
+      "exact_scope": "The classic infection-related GN test pattern is post-streptococcal GN, although infection-related disease is broader.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Linear GBM IF is the anti-GBM test discriminator.",
+      "source_wording": "For any kind of test purposes ... linear staining ... only one disease, anti-GBM.",
+      "exact_scope": "Linear GBM IF is the anti-GBM test discriminator.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 14",
+      "local_visible_destination": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-04",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Full-house IF is the classic lupus nephritis test clue, not a universal finding.",
+      "source_wording": "For test purposes ... full house pattern is lupus nephritis. In real life ... not always.",
+      "exact_scope": "Full-house IF is the classic lupus nephritis test clue, not a universal finding.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 17",
+      "local_visible_destination": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Emphasized Exam Content"
+        },
+        {
+          "topic_path": "Renal/Study Material/Topics/Diagnostics.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-05",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize the PAS stain name; recognize the crescent.",
+      "source_wording": "You do not need to know [PAS stain name].",
+      "exact_scope": "Do not memorize the PAS stain name; recognize the crescent.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 3",
+      "local_visible_destination": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-06",
+      "polarity": "negative",
+      "category": "understand_not_memorize",
+      "statement": "Understand alternative complement dysregulation without memorizing the detailed pathway diagram.",
+      "source_wording": "Not going to expect you to memorize [alternative complement diagram].",
+      "exact_scope": "Understand alternative complement dysregulation without memorizing the detailed pathway diagram.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 12; prep-video transcript p. 2",
+      "local_visible_destination": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-07",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Use the vasculitis chart as reference rather than memorizing every category here.",
+      "source_wording": "This is a reference ... not [to] dig into and memorize.",
+      "exact_scope": "Use the vasculitis chart as reference rather than memorizing every category here.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 15",
+      "local_visible_destination": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R18-EMPH-08",
+      "polarity": "negative",
+      "category": "do_not_memorize",
+      "statement": "Do not memorize historical MPGN types as etiologic diagnoses.",
+      "source_wording": "No one tests upon [old MPGN types] anymore.",
+      "exact_scope": "Do not memorize historical MPGN types as etiologic diagnoses.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Renal/Lectures/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) Tran.pdf",
+      "source_location": "Transcript p. 10",
+      "local_visible_destination": "Renal/Lecture/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/R18 - Detailed Notes.md#Not%20Required",
+      "topic_routes": [
+        {
+          "topic_path": "Renal/Study Material/Topics/Pathology.md",
+          "section": "Not Required"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

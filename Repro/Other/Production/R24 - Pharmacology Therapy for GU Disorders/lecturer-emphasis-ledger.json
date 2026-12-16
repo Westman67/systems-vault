@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R24",
+  "generated_at": "2026-11-09T23:24:06-05:00",
+  "items": [
+    {
+      "emphasis_id": "R24-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The alpha-1 receptor signaling mechanism for smooth muscle contraction is increased intracellular calcium through Gq, phospholipase C, and IP3",
+      "source_wording": "What is the signaling mechanism for alpha-1 adrenergic effects to stimulate smooth muscle contraction? ... increases in intracellular calcium",
+      "exact_scope": "Alpha-1 signaling",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders Tran.pdf",
+      "source_location": "Transcript p. 1; Lecture Slides p. 2",
+      "local_visible_destination": "Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R24-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "Ceftriaxone inhibits microbial cell wall synthesis and a fluoroquinolone such as ciprofloxacin inhibits DNA gyrase",
+      "source_wording": "What is the mechanism of action of ceftriaxone in inhibiting microbial infections? ... inhibition of cell wall synthesis",
+      "exact_scope": "Ceftriaxone and fluoroquinolone mechanisms",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders Tran.pdf",
+      "source_location": "Transcript p. 3; Lecture Slides p. 6",
+      "local_visible_destination": "Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R24-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_testable",
+      "statement": "The normal physiological agonist for beta-3 receptors released from sympathetic nerve endings is norepinephrine",
+      "source_wording": "What is a normal physiological agonist for beta-3 receptors released from sympathetic nerve endings? ... norepinephrine",
+      "exact_scope": "Beta-3 agonist",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R24 Pharmacology Therapy for GU Disorders Tran.pdf",
+      "source_location": "Transcript p. 7; Lecture Slides p. 10",
+      "local_visible_destination": "Repro/Lecture/R24 Pharmacology Therapy for GU Disorders - Detailed Notes.md ## Emphasized Exam Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Pharmacology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "vault": "/Users/chriselwell/Desktop/Systems Vault/Systems Vault",
+  "system": "Endo",
+  "lecture_id": "EX.3",
+  "photo_root": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action",
+  "asset_count": 9,
+  "exact_duplicate_groups": [],
+  "status_counts": {
+    "deferred": 0,
+    "duplicate": 0,
+    "integrated": 0,
+    "irrelevant": 0,
+    "unreadable": 0,
+    "unreviewed": 9
+  },
+  "errors": [],
+  "warnings": [],
+  "assets": [
+    {
+      "source": "Distinct reasons of growth hormone deficiency .png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Distinct reasons of growth hormone deficiency .png",
+      "sha256": "21111414c2611e65854678e29b412c5d56fefac7bac0997a2db73c4c3bfab7d0",
+      "bytes": 1079891,
+      "mtime_ns": 1795187531137163623,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Hormonal and Chemical Transmitter Actions in Homeostatic Regulation.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hormonal and Chemical Transmitter Actions in Homeostatic Regulation.png",
+      "sha256": "a3eec08be0a22cb29568cf24d70634108f56368491083c57a177a0cc5a4be47e",
+      "bytes": 69247,
+      "mtime_ns": 1795187382227692560,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Hormone Level Factors.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hormone Level Factors.png",
+      "sha256": "6ce29373ac11ee11eeda24930a234aadfbb8cabbc72bc326ff5a8caff04fecbe",
+      "bytes": 227724,
+      "mtime_ns": 1795187492352584345,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Hormone Transport.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hormone Transport.png",
+      "sha256": "9903e90826cf15b90437eea25ca48d543cb0d3864c31f12532c1dbdf024d855b",
+      "bytes": 121479,
+      "mtime_ns": 1795187400099593456,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Hormone transport and receptor binding.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hormone transport and receptor binding.png",
+      "sha256": "ddae93c90771cbdf13bdba4af34b59a3f7ca1594807a10e7663885576394694a",
+      "bytes": 257993,
+      "mtime_ns": 1795187408653151806,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Hydorphillic Hormone Gene Activation.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Hydorphillic Hormone Gene Activation.png",
+      "sha256": "f3b68adea040183ce6d3393603d92d5053e8231c5940837799fdcc45f1c3632c",
+      "bytes": 281808,
+      "mtime_ns": 1795187427893456031,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Peptide Hormones Receptors.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Peptide Hormones Receptors.png",
+      "sha256": "590406951ed8ffc6a744e5b399500f6b18f84a705ee6b4edcd275b8e5b6d84b5",
+      "bytes": 251347,
+      "mtime_ns": 1795187515609562867,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Receptor Classification.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Receptor Classification.png",
+      "sha256": "95d00f6a249fb28c81e8f8c8386b881106e34f0fbbb425e3bd126536662165ab",
+      "bytes": 240509,
+      "mtime_ns": 1795187418124819782,
+      "status": "unreviewed"
+    },
+    {
+      "source": "Steroid and thyroid hormone signaling.png",
+      "source_path": "/Users/chriselwell/Desktop/Endo Pictures/RXBricks/EX.3 General Principles of Endocrinology, Receptors & Hormone Action/Steroid and thyroid hormone signaling.png",
+      "sha256": "e9ce3ce9cb7c65b818d903b650658f67ad50ff289d8aa8d9ea54c955563f4ee7",
+      "bytes": 252540,
+      "mtime_ns": 1795187474624134459,
+      "status": "unreviewed"
+    }
+  ]
+}

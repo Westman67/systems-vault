@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "lecture_id": "R2",
+  "generated_at": "2026-10-28T15:02:47-04:00",
+  "items": [
+    {
+      "emphasis_id": "R2-EMPH-01",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish spermiogenesis from spermatogenesis.",
+      "source_wording": "The professor specifically emphasizes distinguishing spermiogenesis from spermatogenesis.",
+      "exact_scope": "Distinguish spermiogenesis from spermatogenesis.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 8",
+      "local_visible_destination": "Repro/Lecture/R2 Male Physiology - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R2-EMPH-02",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Know the three DHT functions highlighted by the professor.",
+      "source_wording": "The professor specifically emphasizes three major functions of DHT.",
+      "exact_scope": "Know the three DHT functions highlighted by the professor.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 22",
+      "local_visible_destination": "Repro/Lecture/R2 Male Physiology - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "emphasis_id": "R2-EMPH-03",
+      "polarity": "positive",
+      "category": "explicitly_emphasized",
+      "statement": "Distinguish pulsatile from continuous GnRH stimulation of gonadotropins.",
+      "source_wording": "The professor emphasizes that pulsatile rather than continuous GnRH stimulation is essential for gonadotropin secretion.",
+      "exact_scope": "Distinguish pulsatile from continuous GnRH stimulation of gonadotropins.",
+      "qualifiers": [],
+      "source_file": "/Users/chriselwell/Desktop/Repro/Lectures/R2 Male Physiology Lecture Slides.pdf",
+      "source_location": "Lecture Slides p. 26",
+      "local_visible_destination": "Repro/Lecture/R2 Male Physiology - Detailed Notes.md#Emphasized%20Exam%20Content",
+      "topic_routes": [
+        {
+          "topic_path": "Repro/Study Material/Topics/Physiology.md",
+          "section": "Emphasized Exam Content"
+        }
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "unresolved": [],
+  "verified": true
+}

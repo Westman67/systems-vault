@@ -1,0 +1,102 @@
+{
+  "schema_version": 4,
+  "build_scope": "notes",
+  "topic_exam_guidance_schema_version": 1,
+  "pictures_by_lecture_schema_version": 1,
+  "picture_quiz_extraction_schema_version": 1,
+  "system": "Renal",
+  "module": "Renal",
+  "lecture_id": "R13",
+  "title": "Physiologist and Physician Mini-Case Study Review (Physiology)",
+  "sources": [
+    {
+      "kind": "rls",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R13 Physiologist and Physician Mini-Case Study Review (Physiology) RLS.pdf",
+      "size": 1640945,
+      "mtime_ns": 1791324895085096087,
+      "sha256": "68d0b5918ebcb6e7e55b1f566ff332503fbd67f1f724c4529aa73e317a09a763",
+      "page_count": 40
+    },
+    {
+      "kind": "annotated-slides",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R13 Physiologist and Physician Mini-Case Study Review (Physiology) Lecture Slides.pdf",
+      "size": 10182544,
+      "mtime_ns": 1791337608743473971,
+      "sha256": "2dde6bd0db347ab8d6ad40d39d5c59f80eaaa41b064402bc5c5a35ad09c8ca1d",
+      "page_count": 28
+    },
+    {
+      "kind": "transcript",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R13 Interactive Workshop - Physiologist and Physician Mini-Case Study Review (Physiology) Tran.pdf",
+      "size": 172558,
+      "mtime_ns": 1791336745524682358,
+      "sha256": "77bcefb4badbf0de62c632b71f51f43782388567c6c21b81350b8df126516031",
+      "page_count": 31
+    },
+    {
+      "kind": "quiz",
+      "path": "/Users/chriselwell/Desktop/Renal/Lectures/R13 Physiologist and Physician Mini-Case Study Review (Physiology) Quiz.pdf",
+      "size": 127156,
+      "mtime_ns": 1791324895580597581,
+      "sha256": "1ac4263b3f82763c2a305ee9eb0f1717cc54f1b7181ad206d234ea58bfd012d7",
+      "page_count": 5
+    }
+  ],
+  "outputs": {
+    "detailed_notes": "Renal/Lecture/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/R13 - Detailed Notes.md",
+    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "topics": [
+      "Renal/Study Material/Topics/Physiology.md",
+      "Renal/Study Material/Topics/Clinical.md",
+      "Renal/Study Material/Topics/Diagnostics.md",
+      "Renal/Study Material/Topics/Pharmacology.md"
+    ],
+    "concepts": [
+      "Renal/Study Material/Concepts/CKD Endocrine Consequences.md",
+      "Renal/Study Material/Concepts/Micturition and Bladder Control.md"
+    ],
+    "drugs": [
+      "Renal/Study Material/Drugs/Amiloride.md",
+      "Renal/Study Material/Drugs/Spironolactone.md"
+    ],
+    "integration": [],
+    "lecturer_emphasis_ledger": "Renal/Other/Production/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/lecturer-emphasis-ledger.json"
+  },
+  "validation": {
+    "source_review_complete": true,
+    "topic_exam_guidance_complete": true,
+    "unresolved_educational_units": 0,
+    "checked_at": "2026-10-06T22:35:00-04:00",
+    "source_cautions": [
+      "The RLS finerenone slide gives LVEF ≥40%, whereas the lecturer verbally says the sign is wrong and states <40%; the exact indication threshold is not treated as settled or examinable.",
+      "The RLS water-budget graphic contains crossed-out old urine/output values; corrected values are 2,000 mL urine, 3,000 mL total output, and 2,700 mL ingested after 300 mL metabolic water.",
+      "The RLS hematocrit graphic contains an imprecise plasma-volume definition; the user slide correctly defines RBC volume divided by total blood volume. Rick's unchanged hematocrit depends on proportional RBC shrinkage.",
+      "Transplant and xenotransplant dates, status, and counts are retained only as dated source statements and were not externally current-verified; the RLS aggregate durability summary is not fully reconcilable with the transcript's individual durations."
+    ]
+  },
+  "pictures_by_lecture": {
+    "root": "/Users/chriselwell/Desktop/Renal Pictures/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)",
+    "manifest": "/Users/chriselwell/Desktop/Renal Pictures/R13 - Physiologist and Physician Mini-Case Study Review (Physiology)/_pictures-by-lecture.json",
+    "candidates_inspected": 48,
+    "selected": 12,
+    "exact_duplicates_skipped": 0,
+    "near_duplicates_skipped": 3,
+    "needs_review": 0,
+    "coverage_gaps": [
+      "No matching cystatin C versus creatinine graph in the existing library.",
+      "No matching renal O₂ consumption versus GFR graph.",
+      "No matching corrected 3.0-L output/2.7-L ingestion water-budget graphic.",
+      "No matching proportional RBC shrinkage versus hematocrit illustration."
+    ],
+    "verified": true
+  },
+  "picture_quiz_extraction": {
+    "excluded": true,
+    "reason": "User manually extracts RLS pictures; automatic extraction is disabled.",
+    "acquisition": "manual",
+    "status": "awaiting_user_images",
+    "image_root": null,
+    "handoff_note": "No R13-specific manual RLS captures were found in the Renal Picture Quiz Manual folder. The supplied text-based Micturition Quiz PDF is a source, not manual picture captures; no quiz-bank questions were generated."
+  }
+}
