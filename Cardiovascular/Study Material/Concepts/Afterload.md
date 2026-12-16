@@ -51,8 +51,8 @@ after contraction begins.
 | Isolated increase in afterload | Effect |
 |---|---|
 | LV end-systolic volume | **Increased** |
-| [[Stroke Volume|Stroke volume]] | **Decreased** |
-| [[Stroke Work|Stroke work]] | **Unchanged** |
+| [[Stroke Volume\|Stroke volume]] | **Decreased** |
+| [[Stroke Work\|Stroke work]] | **Unchanged** |
 
 The lecture's clinical example is **hypertension**. Note the qualifier *isolated*: in **exercise**, afterload
 rises alongside preload and contractility, and stroke volume rises anyway.

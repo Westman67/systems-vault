@@ -35,10 +35,10 @@ $$\text{Angiotensinogen} \xrightarrow{\text{renin}} \text{Ang I}
 
 | Class | Primary target | Renin activity / protein | Ang I | Ang II action | Bradykinin | Aldosterone effect | Distinguishing adverse effects / limits |
 |---|---|---|---|---|---|---|---|
-| **[[Renin Inhibitors|Aliskiren]]** | Renin enzymatic activity | **Activity ↓** despite reactive ↑renin protein | ↓ | Formation ↓ | No ACE blockade | ↓ | Hyperkalemia; fetal toxicity; avoid ACEI/ARB combination, especially contraindicated in diabetes; very low oral bioavailability |
+| **[[Renin Inhibitors\|Aliskiren]]** | Renin enzymatic activity | **Activity ↓** despite reactive ↑renin protein | ↓ | Formation ↓ | No ACE blockade | ↓ | Hyperkalemia; fetal toxicity; avoid ACEI/ARB combination, especially contraindicated in diabetes; very low oral bioavailability |
 | **[[ACE Inhibitors]]** (`-pril`) | ACE: Ang I → Ang II and bradykinin degradation | Reactive ↑ from loss of Ang II feedback | May ↑ | Formation ↓ initially; “ACE escape” may restore levels | **↑** | ↓ | **Dry cough, angioedema**, hyperkalemia, fetal toxicity; proteinuria/renoprotection indication |
-| **[[Angiotensin Receptor Blockers|ARBs]]** (`-sartan`) | AT₁ receptor | Reactive ↑ | ↔/↑ | Ang II remains present but AT₁ action blocked; AT₂ spared | Much less effect than ACEI | ↓ | Hyperkalemia, fetal toxicity; less cough/angioedema than ACEI; lecture treats prior ACEI angioedema as a contraindication |
-| **[[Aldosterone Receptor Antagonists|MR antagonists]]** | Intracellular mineralocorticoid receptor | Upstream RAAS can remain active | ↔ | Upstream Ang II persists | No direct ACE effect | **Blocked at receptor** | Hyperkalemia; spironolactone gynecomastia/off-target steroid receptors; eplerenone more selective and often costlier |
+| **[[Angiotensin Receptor Blockers\|ARBs]]** (`-sartan`) | AT₁ receptor | Reactive ↑ | ↔/↑ | Ang II remains present but AT₁ action blocked; AT₂ spared | Much less effect than ACEI | ↓ | Hyperkalemia, fetal toxicity; less cough/angioedema than ACEI; lecture treats prior ACEI angioedema as a contraindication |
+| **[[Aldosterone Receptor Antagonists\|MR antagonists]]** | Intracellular mineralocorticoid receptor | Upstream RAAS can remain active | ↔ | Upstream Ang II persists | No direct ACE effect | **Blocked at receptor** | Hyperkalemia; spironolactone gynecomastia/off-target steroid receptors; eplerenone more selective and often costlier |
 
 **Legend:** `↔` = not directly reduced at that step; upstream feedback may alter the measured level.
 
@@ -113,7 +113,7 @@ potency, is eplerenone's advantage.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Renin-angiotensin-aldosterone system flowchart.jpg|900]]
+![[Renin-angiotensin-aldosterone system flowchart.webp|900]]
 *Course-aligned supplemental visual — Renin-angiotensin-aldosterone system flowchart.*
 
 

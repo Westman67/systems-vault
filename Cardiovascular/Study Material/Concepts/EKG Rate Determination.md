@@ -30,7 +30,7 @@ over a fixed strip and multiply. RR interval sets the rate; anything acting on t
 ![[ekg-rate-method.webp]]
 *The big-box rate method: 300-150-100-75-60-50 per large square between R waves.*
 
-![[Estimating Ventricular Rate on EKG 1.jpg]]
+![[Estimating Ventricular Rate on EKG 1.webp]]
 *A second rate method — count QRS complexes across a 10-second strip and multiply by 6; only the big-box method above requires a regular rhythm.*
 
 ## Cardio Pictures visual atlas

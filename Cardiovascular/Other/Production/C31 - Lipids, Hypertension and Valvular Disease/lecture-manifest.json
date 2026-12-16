@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C31",
+  "title": "Lipids, Hypertension and Valvular Disease",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C31-1 - Clinical Cardiology - Lipids Hypertension and Valvular Disease.md"
+  ],
+  "sources": [
+    {
+      "filename": "C31 Clinical Cardiology 5 (HTN; Valvular Disease) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C31 Clinical Cardiology 5 (HTN; Valvular Disease) Lecture Slides.pdf",
+      "size_bytes": 9008,
+      "sha256": "ff0816b29911dc27167fd91f84626fcfb500415c21b42619cd4c8e06eca2c218"
+    },
+    {
+      "filename": "C31 Clinical Cardiology 5 (HTN; Valvular Disease) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C31 Clinical Cardiology 5 (HTN; Valvular Disease) RLS.pdf",
+      "size_bytes": 4855524,
+      "sha256": "6897ced34e8624a5e773f9559e9f6a83818545809f7296295a2c683c8c61b822"
+    },
+    {
+      "filename": "C31 Clinical Cardiology 5 (HTN; Valvular Disease) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C31 Clinical Cardiology 5 (HTN; Valvular Disease) Tran.pdf",
+      "size_bytes": 76894,
+      "sha256": "c27825772eb34d6a5ff2aeae0d41637be4d278afb186c2193b4e66183e01db51"
+    },
+    {
+      "filename": "CC31 Clinical Cardiology 5 (HTN; Valvular Disease).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC31 Clinical Cardiology 5 (HTN; Valvular Disease).pdf",
+      "size_bytes": 13634932,
+      "sha256": "0308736345efe1a39c5f4aec6cad35d6278f2ba3f6aa32fa20026dad74efc3bd"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C31 Lipids, Hypertension and Valvular Disease - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

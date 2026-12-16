@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C2",
+  "title": "Cardiac Electrical Activity",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiac Electrical Activity/Lectures/C2-1 - Introduction and Excitability of Cardiac Cells.md",
+    "Med School Vault 7:24/Modules/Cardiac Electrical Activity/Lectures/C2-2 - Properties of the Action Potential.md",
+    "Med School Vault 7:24/Modules/Cardiac Electrical Activity/Lectures/C2-3 - Automaticity.md",
+    "Med School Vault 7:24/Modules/Cardiac Electrical Activity/Lectures/C2-4 - Conduction of the Electrical Impulse and Basis of the ECG.md"
+  ],
+  "sources": [
+    {
+      "filename": "C2 Automaticity Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C2 Automaticity Tran.pdf",
+      "size_bytes": 18445,
+      "sha256": "4b26d73bc7bff983c25d4c09a4d5db8eae02d2c186cfa1791e521fa46fdf1e76"
+    },
+    {
+      "filename": "C2 Cardiac Electrical Activity (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C2 Cardiac Electrical Activity (Physiology) Lecture Slides.pdf",
+      "size_bytes": 1994790,
+      "sha256": "475b2f1fc85d6dc3ebde53beac2508748d6bfcd26efc005b108478a354e45ae9"
+    },
+    {
+      "filename": "C2 Cardiac Electrical Activity (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C2 Cardiac Electrical Activity (Physiology) RLS.pdf",
+      "size_bytes": 29546471,
+      "sha256": "62bbee09908132e94fbad4500fe9baaaa157ab5154bb4b37cd2d8baf69a36869"
+    },
+    {
+      "filename": "C2 Cardiac Electrical Activity - Practice Questions (with answers).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C2 Cardiac Electrical Activity - Practice Questions (with answers).pdf",
+      "size_bytes": 199917,
+      "sha256": "0a6d0d11445b8776605cd5c5b5e8d1c7a50fe699868702b367184e8bf920e8ff"
+    },
+    {
+      "filename": "C2 Cardiac electrical activity (Excitability) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C2 Cardiac electrical activity (Excitability) Tran.pdf",
+      "size_bytes": 30989,
+      "sha256": "3282a2efcc76fc27b5333e3a7e5addde1c187c5b60ab03b282f7b50825d65a02"
+    },
+    {
+      "filename": "C2 Conduction Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C2 Conduction Tran.pdf",
+      "size_bytes": 24397,
+      "sha256": "345a1a3c72ed9d91217f3ae8c609790f4cee57e28270b470af3d3b0f4da4c884"
+    },
+    {
+      "filename": "C2 Properties Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C2 Properties Tran.pdf",
+      "size_bytes": 17980,
+      "sha256": "24367c13106e3f4a2fcebdc328d64e6585f56717cd5adf91622efed1bc8bc251"
+    },
+    {
+      "filename": "CC2 Cardiac Electrical Activity.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC2 Cardiac Electrical Activity.pdf",
+      "size_bytes": 33739924,
+      "sha256": "b2e17f677e9a80516333afa57cbd188e8e6440313c792a04cd055fe10d84612f"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

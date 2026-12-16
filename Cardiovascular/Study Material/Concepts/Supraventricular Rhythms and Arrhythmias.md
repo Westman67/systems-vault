@@ -102,13 +102,13 @@ paroxysmal tachycardia rather than gradual sinus tachycardia.*
 ![[ECG findings in AVRT.webp|900]]
 *Course-aligned supplemental visual — ECG findings in AVRT.*
 
-![[Orthodromic and antidromic AVRT EKG.jpg|900]]
+![[Orthodromic and antidromic AVRT EKG.webp|900]]
 *Course-aligned supplemental visual — Orthodromic and antidromic AVRT.*
 
 ![[Types of SVT EGK.webp|900]]
 *Supplemental reference — Types of SVT.*
 
-![[Wolff-Parkinson-White (WPW) syndrome and pattern EKG 1.jpg|900]]
+![[Wolff-Parkinson-White (WPW) syndrome and pattern EKG 1.webp|900]]
 *Course-aligned supplemental visual — Wolff-Parkinson-White (WPW) syndrome and pattern.*
 
 ![[Wolff-Parkinson-White (WPW) Delta Waves EKG.webp|900]]

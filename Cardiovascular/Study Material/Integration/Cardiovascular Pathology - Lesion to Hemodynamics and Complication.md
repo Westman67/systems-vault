@@ -159,7 +159,7 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 ![[Cardiac tumors.webp|900]]
 *Atrial myxoma as an obstructive structural lesion.*
 
-![[Cardiac tamponade.jpg|900]]
+![[Cardiac tamponade.webp|900]]
 *Course-aligned supplemental visual — Cardiac tamponade.*
 
 ![[Endocarditis classified by location of valves involved.webp|900]]
@@ -171,7 +171,7 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 ![[Etiology of valvular heart conditions .webp|900]]
 *Course-aligned supplemental visual — Etiology of valvular heart conditions.*
 
-![[Infective endocarditis.jpg|900]]
+![[Infective endocarditis.webp|900]]
 *Course-aligned supplemental visual — Infective endocarditis.*
 
 ![[Overview of ANCA-associated small-vessel vasculitides.webp|900]]
@@ -183,13 +183,13 @@ thrombus → ischemia → necrosis → inflammation/cleanup → granulation tiss
 ![[Overview of medium-vessel vasculitides.webp|900]]
 *Course-aligned supplemental visual — Overview of medium-vessel vasculitides.*
 
-![[Timeline of most common post myocardial infarction complications.jpg|900]]
+![[Timeline of most common post myocardial infarction complications.webp|900]]
 *Course-aligned supplemental visual — Timeline of most common post myocardial infarction complications.*
 
-![[Types of aneurysms.jpg|900]]
+![[Types of aneurysms.webp|900]]
 *Course-aligned supplemental visual — Types of aneurysms.*
 
-![[Types of vasculitis.jpg|900]]
+![[Types of vasculitis.webp|900]]
 *Course-aligned supplemental visual — Types of vasculitis.*
 
 ## Retrieval prompts

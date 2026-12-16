@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C11.1",
+  "title": "Introduction to Echocardiography",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Echocardiography/Lectures/Echo-1 - Echocardiography - Physics and Instrumentation.md",
+    "Med School Vault 7:24/Modules/Echocardiography/Lectures/Echo-2 - Echocardiography - Imaging, Doppler and Clinical Cases.md"
+  ],
+  "sources": [
+    {
+      "filename": "C11.1 Introduction to Echocardiography RLS copy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C11.1 Introduction to Echocardiography RLS copy.pdf",
+      "size_bytes": 182851674,
+      "sha256": "8a514a85c377367d7003e39dee58af0c444dc70fffb1b2d40cab1d32419c371c"
+    },
+    {
+      "filename": "C11.1 Introduction to Echocardiography Tran copy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C11.1 Introduction to Echocardiography Tran copy.pdf",
+      "size_bytes": 76570,
+      "sha256": "3f531a2f3515f456d0e0cae2683671a69ff141b4728da7c4aa3f9b6dc25bef3f"
+    },
+    {
+      "filename": "C11.1.1 Introduction to Echocardiography Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C11.1.1 Introduction to Echocardiography Lecture Slides.pdf",
+      "size_bytes": 29157855,
+      "sha256": "3befdd37d7bb3cb448807e7ad866976db64ec91875abb0e118372ce54b5261d0"
+    },
+    {
+      "filename": "CC11.1 Introduction to Echocardiography.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC11.1 Introduction to Echocardiography.pdf",
+      "size_bytes": 107765031,
+      "sha256": "959aa987e6998acb8037e130e579e0632bbaedfc553622dd92e121aeec9403a5"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C11.1 Introduction to Echocardiography - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

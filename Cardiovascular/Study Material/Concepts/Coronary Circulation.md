@@ -49,12 +49,12 @@ aorta**, and run over the **epicardium** before penetrating the wall **subepicar
 *Coronary arteries, anterior view — SA nodal branch, left main, circumflex, anterior descending
 (LAD), right coronary artery (RCA), right marginal branch, interventricular septal branches.*
 
-![[Coronary blood flow.jpg]]
+![[Coronary blood flow.webp]]
 *Coronary arterial tree — left main → LAD (+ diagonals) → anterior septum/anterior LV; left
 circumflex → lateral LV; right coronary → AV nodal artery → AV node, SA nodal artery → SA node,
 and the right ventricle.*
 
-![[Coronary Blood Supply.jpg]]
+![[Coronary Blood Supply Overview.webp]]
 *Simplified coronary territories: right coronary artery (right atrium, right ventricle), left
 anterior descending (right ventricle, left ventricle, interventricular septum), left circumflex
 (left atrium, left ventricle), right marginal artery (right ventricle, apex).*

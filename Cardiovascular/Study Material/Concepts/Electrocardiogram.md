@@ -89,9 +89,9 @@ timing for each mechanical event:
 
 | Deflection | Precedes |
 |---|---|
-| **P** — atrial depolarisation | Atrial systole, the last increment of [[Ventricular Filling|filling]] |
-| **QRS** — ventricular depolarisation | [[Isovolumic Contraction|Isovolumic contraction]] |
-| **T** — ventricular repolarisation | Relaxation, and hence [[Isovolumic Relaxation|isovolumic relaxation]] |
+| **P** — atrial depolarisation | Atrial systole, the last increment of [[Ventricular Filling\|filling]] |
+| **QRS** — ventricular depolarisation | [[Isovolumic Contraction\|Isovolumic contraction]] |
+| **T** — ventricular repolarisation | Relaxation, and hence [[Isovolumic Relaxation\|isovolumic relaxation]] |
 
 Depolarisation always **precedes** the mechanical event it triggers — the gap is the electromechanical delay.
 
@@ -129,10 +129,10 @@ ionic current phase labeled.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-![[Normal Sinus Rhythm EKG.jpg|900]]
+![[Normal Sinus Rhythm EKG.webp|900]]
 *Normal Sinus Rhythm.*
 
-![[EKG Cheat Sheet.jpg|900]]
+![[EKG Cheat Sheet.webp|900]]
 *EKG Cheat Sheet.*
 
 ![[Electrocardiogram.webp|900]]
@@ -144,7 +144,7 @@ ionic current phase labeled.*
 ![[EKG All.webp|900]]
 *Supplemental reference — EKG All.*
 
-![[Tachycardia differential.jpg|900]]
+![[Tachycardia differential.webp|900]]
 *Course-aligned supplemental visual — Tachycardia differential.*
 
 ## Supplemental normal-EKG description card

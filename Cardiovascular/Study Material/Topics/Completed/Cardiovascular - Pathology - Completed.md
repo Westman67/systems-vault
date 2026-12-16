@@ -104,7 +104,7 @@ even when a tighter stable plaque caused the prior exertional symptoms.
 
 | HFrEF pressure–volume phenotype | HFpEF pressure–volume phenotype |
 |---|---|
-| ![[Cardiovascular/Other/Media/path-hf-systolic-pvloop.webp|470]] | ![[Cardiovascular/Other/Media/path-hf-diastolic-pvloop.webp|470]] |
+| ![[Cardiovascular/Other/Media/path-hf-systolic-pvloop.webp\|470]] | ![[Cardiovascular/Other/Media/path-hf-diastolic-pvloop.webp\|470]] |
 
 *Professor-derived C12 comparison: depressed contractile function shifts the systolic relation,
 whereas reduced compliance shifts the diastolic relation upward/left.*
@@ -145,7 +145,7 @@ phenotypes unaided.*
 
 | Calcific aortic stenosis | Chronic rheumatic mitral stenosis |
 |---|---|
-| ![[Cardiovascular/Other/Media/path-c28-as-calcification-histology.jpg|470]] | ![[Cardiovascular/Other/Media/path-c28-ms-fish-mouth-gross.jpg|470]] |
+| ![[Cardiovascular/Other/Media/path-c28-as-calcification-histology.webp\|470]] | ![[Cardiovascular/Other/Media/path-c28-ms-fish-mouth-gross.webp\|470]] |
 
 *Professor-derived C28 morphology: nodular calcification of the aortic valve versus commissural
 fusion and the classic fish-mouth mitral orifice.*
@@ -197,12 +197,12 @@ chronic deforming valve disease, especially mitral involvement.
 
 | Fibrinous “bread-and-butter” surface | Hemorrhagic effusion/hemopericardium |
 |---|---|
-| ![[Cardiovascular/Other/Media/clinical-c38-slide-14.jpg|500]] | ![[Cardiovascular/Other/Media/clinical-c38-slide-21.jpg|500]] |
+| ![[Cardiovascular/Other/Media/clinical-c38-slide-14.webp\|500]] | ![[Cardiovascular/Other/Media/clinical-c38-slide-21.webp\|500]] |
 
 *Professor-derived C38 morphology: inflammation creates rough opposing surfaces; blood or fluid in a
 relatively inelastic space can convert a lesion into a filling emergency.*
 
-![[clinical-c38-slide-23.jpg|1050]]
+![[clinical-c38-slide-23.webp|1050]]
 *Professor-derived C38 constriction specimen: chronic scarring/calcification turns the pericardium
 into an external restraint.*
 

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C29",
+  "title": "Pharmacologic Treatment of Hyperlipidemia",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C29-1 - Pharmacologic Treatment of Hyperlipidemia.md"
+  ],
+  "sources": [
+    {
+      "filename": "C29 Pharmacologic Treatment of Hyperlipidemias Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C29 Pharmacologic Treatment of Hyperlipidemias Lecture Slides.pdf",
+      "size_bytes": 7416889,
+      "sha256": "5b05f63fd2b555ead60c60e4882e695efe48780c501916991adf615d0a21e01f"
+    },
+    {
+      "filename": "C29 Pharmacologic Treatment of Hyperlipidemias RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C29 Pharmacologic Treatment of Hyperlipidemias RLS.pdf",
+      "size_bytes": 3705220,
+      "sha256": "2dabeb7fa93b72ab93bddb2e8e83c69871acb1403d3d9ea7dd51a9286a8d1949"
+    },
+    {
+      "filename": "C29 Pharmacologic Treatment of Hyperlipidemias Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C29 Pharmacologic Treatment of Hyperlipidemias Tran.pdf",
+      "size_bytes": 66507,
+      "sha256": "485731c2348e90b1eb5a9296e49e785b6a9b4bc8f9c84e1da501d87e56a42a19"
+    },
+    {
+      "filename": "CC29 Pharmacologic Treatment of Hyperlipidemias.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC29 Pharmacologic Treatment of Hyperlipidemias.pdf",
+      "size_bytes": 11316111,
+      "sha256": "7a0b4181085b534ed7ff5d9a7b44bceff86f7d5f3bf89e25f0c528f375011d31"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C29 Pharmacologic Treatment of Hyperlipidemia - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

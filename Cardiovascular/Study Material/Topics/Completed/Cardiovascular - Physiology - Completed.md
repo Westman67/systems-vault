@@ -84,7 +84,7 @@ convert a fast response toward slow-response behavior.
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Action potential and ion flux in myocardial contractile cells.jpg|900]]
+![[Action potential and ion flux in myocardial contractile cells.webp|900]]
 *Supplemental Cardio Pictures — Contractile-cell action-potential phases and dominant ion fluxes.*
 
 ### Nodal automaticity

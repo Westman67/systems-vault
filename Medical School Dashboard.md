@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-16T17:22:49-05:00
+generated_at: 2026-12-16T17:39:59-05:00
 cssclasses:
   - study-guide
 ---
@@ -16,11 +16,11 @@ cssclasses:
 
 ## Vault overview
 
-5 systems · 163 lecture manifests · 0 blocking items · 1 provisional/actionable items
+5 systems · 208 lecture manifests · 0 blocking items · 1 provisional/actionable items
 
 | System | Lectures | Source-ready | Blocking | Concepts | Drugs | Integration | Comprehensive guide |
 |---|---:|---:|---:|---:|---:|---|---|
-| [[Cardiovascular/Cardiovascular Hub\|Cardiovascular]] | 0 | 0 | 0 | 248 | 26 | imported (18 notes) | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide\|imported]] |
+| [[Cardiovascular/Cardiovascular Hub\|Cardiovascular]] | 45 | 45 | 0 | 250 | 26 | 17 notes | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide\|validated]] |
 | [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 39 | 39 | 0 | 72 | 40 | 14 notes | [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide\|validated]] |
 | [[Renal/Renal Hub\|Renal]] | 41 | 41 | 0 | 31 | 24 | 11 notes | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|validated]] |
 | [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | 6 notes | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
@@ -28,7 +28,7 @@ cssclasses:
 
 ## Actionable attention
 
-> [!success] Zero blocking manifest or source-validation issues across all 163 processed lectures.
+> [!success] Zero blocking manifest or source-validation issues across all 208 processed lectures.
 
 | System | Lecture | Note |
 |---|---|---|
@@ -40,6 +40,7 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 
 | System | PQ supplied | PQ pending (RLS lectures) | PQ N/A (guide-only / Bricks) | PQ not recorded | Optional visual gaps |
 |---|---:|---:|---:|---:|---:|
+| [[Cardiovascular/Cardiovascular Hub\|Cardiovascular]] | 0 | 0 | 0 | 45 | 0 |
 | [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 0 | 0 | 0 | 39 | 0 |
 | [[Renal/Renal Hub\|Renal]] | 19 | 21 | 0 | 1 | 60 |
 | [[Repro/Repro Hub\|Repro]] | 30 | 4 | 2 | 0 | 0 |
@@ -47,7 +48,56 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 
 ## Per-system manifest ledgers
 
-Open [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] *(imported review library — 250 concepts, 26 drug references, 17 integration notes; no prospective lecture manifests)*.
+### Cardiovascular (45 lectures)
+
+> [!note]- View all 45 lecture manifests · Open [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]]
+> | Lecture | Scope | Source review | Library curation | Picture Quiz |
+> |---|---|---|---|---|
+> | [[Cardiovascular/Lecture/C0 M1 Cardiovascular Foundations Bridge Review - Detailed Notes\|C0 · M1 Cardiovascular Foundations Bridge Review]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes\|C1 · Cardiac and Vascular Muscle]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C2 Cardiac Electrical Activity - Detailed Notes\|C2 · Cardiac Electrical Activity]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C3 Events of the Cardiac Cycle - Detailed Notes\|C3 · Events of the Cardiac Cycle]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes\|C4 · Cardiac Output and Venous Return]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes\|C5 · Hemodynamics]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C6 Microcirculation and Local Flow Control - Detailed Notes\|C6 · Microcirculation and Local Flow Control]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C7 Lymphatics and Edema - Detailed Notes\|C7 · Lymphatics and Edema]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C8 Venous System - Detailed Notes\|C8 · Venous System]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C9 Blood Pressure Control and Integrated Reflexes - Detailed Notes\|C9 · Blood Pressure Control and Integrated Reflexes]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System - Detailed Notes\|C10 · Autonomic Pharmacology of the Cardiovascular System]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C11.1 Introduction to Echocardiography - Detailed Notes\|C11.1 · Introduction to Echocardiography]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C11.2 Introduction to EKG - Detailed Notes\|C11.2 · Introduction to EKG]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C12 Cardiovascular Pathology 1 - Heart Failure, Atherosclerosis and MI - Detailed Notes\|C12 · Cardiovascular Pathology 1 - Heart Failure, Atherosclerosis and MI]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C13 Bedside Cardiac and Peripheral Vascular Examination - Detailed Notes\|C13 · Bedside Cardiac and Peripheral Vascular Examination]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C14 Vascular Pathology - Detailed Notes\|C14 · Vascular Pathology]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C15 Heart Failure Introduction and Pathophysiology - Detailed Notes\|C15 · Heart Failure Introduction and Pathophysiology]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C16 Nutrition and Cardiovascular Disease - Detailed Notes\|C16 · Nutrition and Cardiovascular Disease]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C17 Ischemia and Coronary Artery Disease - Detailed Notes\|C17 · Ischemia and Coronary Artery Disease]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C18 Calcium Channel Blockers, Nitrates and Antianginal Drugs - Detailed Notes\|C18 · Calcium Channel Blockers, Nitrates and Antianginal Drugs]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C19 Renin-Angiotensin Pharmacology - Detailed Notes\|C19 · Renin-Angiotensin Pharmacology]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C20 EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia - Detailed Notes\|C20 · EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C21 Cardiomyopathies - Detailed Notes\|C21 · Cardiomyopathies]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C22 Pharmacologic Treatment of Heart Failure - Detailed Notes\|C22 · Pharmacologic Treatment of Heart Failure]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C23 Anticoagulants, Thrombolytics and Antiplatelet Drugs - Detailed Notes\|C23 · Anticoagulants, Thrombolytics and Antiplatelet Drugs]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C24 Heart Failure Management - Detailed Notes\|C24 · Heart Failure Management]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C25 Antihypertensive Drugs 1 - Foundations, Diuretics and RAAS - Detailed Notes\|C25 · Antihypertensive Drugs 1 - Foundations, Diuretics and RAAS]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C26 Antihypertensive Drugs 2 - Combination Therapy and Safety - Detailed Notes\|C26 · Antihypertensive Drugs 2 - Combination Therapy and Safety]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C27 Cardiology Case Discussion 1 - Detailed Notes\|C27 · Cardiology Case Discussion 1]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C28 Native Valvular Disease Pathology - Detailed Notes\|C28 · Native Valvular Disease Pathology]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C29 Pharmacologic Treatment of Hyperlipidemia - Detailed Notes\|C29 · Pharmacologic Treatment of Hyperlipidemia]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C30 Clinical Arrhythmias - Detailed Notes\|C30 · Clinical Arrhythmias]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C31 Lipids, Hypertension and Valvular Disease - Detailed Notes\|C31 · Lipids, Hypertension and Valvular Disease]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C32 Pharmacologic Treatment of Arrhythmias - Detailed Notes\|C32 · Pharmacologic Treatment of Arrhythmias]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C33 Hypertension, Aneurysm, Dissection and Vasculitis Pathology - Detailed Notes\|C33 · Hypertension, Aneurysm, Dissection and Vasculitis Pathology]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C34 Cardiovascular Pathology Case-Based Correlation Exercise - Detailed Notes\|C34 · Cardiovascular Pathology Case-Based Correlation Exercise]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C35 Practical Management of Hypertension - Detailed Notes\|C35 · Practical Management of Hypertension]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C36 Cardiology Case Discussion 2 - Detailed Notes\|C36 · Cardiology Case Discussion 2]] | source-limited | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C37 Aortic Disease and Clinical Decision Making - Detailed Notes\|C37 · Aortic Disease and Clinical Decision Making]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C38 Diseases of the Pericardium - Detailed Notes\|C38 · Diseases of the Pericardium]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C39 Congenital Heart Disease - Detailed Notes\|C39 · Congenital Heart Disease]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C40 EKG Practice Interactive Review - Detailed Notes\|C40 · EKG Practice Interactive Review]] | notes | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C41 Hypertension Problem-Solving Exercise - Detailed Notes\|C41 · Hypertension Problem-Solving Exercise]] | rls-primary | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C42 Cardiology Case Discussion 3 - Detailed Notes\|C42 · Cardiology Case Discussion 3]] | source-limited | complete | excluded | not_recorded |
+> | [[Cardiovascular/Lecture/C43 Mystery Patient Case Discussion - Detailed Notes\|C43 · Mystery Patient Case Discussion]] | rls-primary | complete | excluded | not_recorded |
 
 ### Pulmonary (39 lectures)
 

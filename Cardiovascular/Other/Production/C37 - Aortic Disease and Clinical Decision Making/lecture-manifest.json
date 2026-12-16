@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C37",
+  "title": "Aortic Disease and Clinical Decision Making",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C37-1 - Clinical Cardiology - Aortic Disease and Clinical Decision Making.md"
+  ],
+  "sources": [
+    {
+      "filename": "C37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making) Lecture Slides.pdf",
+      "size_bytes": 29391350,
+      "sha256": "12d8bd1c62dd065710d842d7cbc466f963ec34527d87e7b14094348e83ec6384"
+    },
+    {
+      "filename": "C37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making) RLS.pdf",
+      "size_bytes": 7510260,
+      "sha256": "a11eef1727fe2c750c3b229314daf261b560d55dffe02deb2435b842a537dfae"
+    },
+    {
+      "filename": "C37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making) Tran.pdf",
+      "size_bytes": 153723,
+      "sha256": "43587db752f9e37095b7abce461c1a6398f11e1dcc049ab1567816f11307f697"
+    },
+    {
+      "filename": "CC37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making) 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making) 2.pdf",
+      "size_bytes": 31358601,
+      "sha256": "c8d73edb2d82bb8f80976167cf8daf3087bb0091b81b13b1d8c0f57235d4092b"
+    },
+    {
+      "filename": "CC37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC37 Clinical Cardiology 6 (Aortic Disease; Clinical Decision Making).pdf",
+      "size_bytes": 57618336,
+      "sha256": "57094b7b02a303d8b5c76e6484f7e85e722631743a026cc116985782e50aee30"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C37 Aortic Disease and Clinical Decision Making - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

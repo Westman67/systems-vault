@@ -30,7 +30,7 @@ pressure.** This is objective **C 116**.
 | Relation to aortic pressure | **Correlated** — follows it directly | **Dependent, but greatly modified by ventricular compression** |
 | During systole | Reduced modestly | **Can be stopped or even REVERSED during isovolumic contraction** |
 | Bulk of flow | Throughout | **During DIASTOLE** |
-| Peak | — | **Highest during [[Isovolumic Relaxation|isovolumic relaxation]]** |
+| Peak | — | **Highest during [[Isovolumic Relaxation\|isovolumic relaxation]]** |
 | Magnitude | Receives **less** | **~5-fold higher** than the right |
 
 ## Why the two sides differ

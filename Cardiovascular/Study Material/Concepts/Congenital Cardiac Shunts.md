@@ -37,7 +37,7 @@ acyanotic but can cause pulmonary overcirculation and eventually [[Eisenmenger S
 reversal]]. Right-to-left or parallel lesions cause systemic desaturation when pulmonary flow or mixing is
 inadequate.
 
-![[clinical-c39-slide-020.jpg|1400]]
+![[clinical-c39-slide-020.webp|1400]]
 *C39 professor classification of congenital lesions.*
 
 <!-- cardio-pictures-2026-08-12:start -->

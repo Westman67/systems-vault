@@ -101,7 +101,7 @@ than concave-down ("unhappy face"), often younger patients with severe positiona
 ![[Anterolateral ST-elevation myocardial infarction EKG.webp]]
 *Anterolateral STEMI — ST elevation in I, aVL, V1–V5 (LAD), reciprocal depression in II, III, aVF.*
 
-![[NSTEMI EKG.jpg]]
+![[NSTEMI EKG.webp]]
 *NSTEMI — a partially occluding thrombus produces subendocardial, non-transmural ischemia (ST depression, no Q wave), distinct from STEMI's fully-occlusive transmural picture.*
 
 
@@ -112,7 +112,7 @@ correlate with a single vascular territory.*
 ![[Subendocardial (NSTEMI) vs transmural (STEMI) infarct.webp]]
 *Anatomic basis of the EKG distinction — partial thrombotic obstruction confines injury to the vulnerable subendocardium (NSTEMI); total obstruction produces a full-thickness transmural infarct (STEMI).*
 
-![[ST Elevations EKG.jpeg]]
+![[ST Elevations EKG.webp]]
 *Distinguishing ischemic ST elevation (convex or straight) from benign non-ischemic elevation (concave) — relevant to the pericarditis-vs-STEMI distinction above.*
 
 ![[Comparison of left ventricular & right ventricular myocardial infarction.webp]]
@@ -123,7 +123,7 @@ correlate with a single vascular territory.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Subendocardial and transmural myocardial infarction.jpg|900]]
+![[Subendocardial and transmural myocardial infarction.webp|900]]
 *Course-aligned supplemental visual — Subendocardial and transmural myocardial infarction.*
 
 

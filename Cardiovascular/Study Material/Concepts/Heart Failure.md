@@ -212,7 +212,7 @@ Source visual: [[Classification of acute heart failure.webp]]
 ![[NYHA functional classification.webp|900]]
 *Course-aligned supplemental visual — NYHA functional classification.*
 
-![[Pathophysiology of heart failure.jpg|900]]
+![[Pathophysiology of heart failure.webp|900]]
 *Course-aligned supplemental visual — Pathophysiology of heart failure.*
 
 <!-- cardio-pictures-2026-08-12:start -->

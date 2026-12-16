@@ -48,7 +48,7 @@ NE acting on α receptors:
 |---|---|
 | **Heart** | ↑heart rate (**chronotropic**) and ↑contractility (**inotropic**) |
 | **Resistance arteries and arterioles** | **Vasoconstriction → ↑TPR** |
-| **Venous vessels** | **Venoconstriction**, reducing venous compliance and capacitance → **↑[[Venous Return|venous return]]** |
+| **Venous vessels** | **Venoconstriction**, reducing venous compliance and capacitance → **↑[[Venous Return\|venous return]]** |
 | **Net** | **↑blood pressure** — the *"fight or flight"* response |
 
 *(Compare [[Venoconstriction and Venodilation]] from C4, which analysed exactly this venous limb on a

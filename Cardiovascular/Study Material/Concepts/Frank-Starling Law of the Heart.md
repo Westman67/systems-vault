@@ -66,7 +66,7 @@ relationship. The axes swap accordingly:
 | Muscle preparation | Ventricle |
 |---|---|
 | Muscle length | **Ventricular end-diastolic volume**, or right atrial pressure |
-| Developed tension | **Developed pressure** — or [[Stroke Volume|stroke volume]] / [[Cardiac Output|cardiac output]] |
+| Developed tension | **Developed pressure** — or [[Stroke Volume\|stroke volume]] / [[Cardiac Output\|cardiac output]] |
 
 As in the muscle version, two curves are plotted: a **diastolic (passive)** curve — the pressure increment
 produced by each volume increment during diastole — and a **systolic** curve of peak developed pressure

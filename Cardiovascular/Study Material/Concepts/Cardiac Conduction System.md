@@ -38,7 +38,7 @@ Specialized cardiac cells that form the conduction system, in order:
 
 | Structure | Notes from the lecture |
 |---|---|
-| **Sinoatrial (SA) node** | **Dominant pacemaker**, 100–120 bpm intrinsic. [[Slow Response Action Potential|Slow AP]], no I<sub>Na</sub>, MDP ~ −65 mV, small cells, sparse Cx45 gap junctions, conduction 0.05 m/s |
+| **Sinoatrial (SA) node** | **Dominant pacemaker**, 100–120 bpm intrinsic. [[Slow Response Action Potential\|Slow AP]], no I<sub>Na</sub>, MDP ~ −65 mV, small cells, sparse Cx45 gap junctions, conduction 0.05 m/s |
 | **Atrioventricular (AV) node** | **The only normal electrical route from atria to ventricles** — the valve plane is otherwise electrically inert. Slow AP; slow conduction (0.05 m/s) creates the **PR-interval delay**; long refractory period lets it act as a **frequency filter** |
 | **Bundle of His** | Where the **first ventricular AP** occurs — the start of the QRS |
 | **Left and right bundle branches** | Carry the impulse into the ventricular myocardium |

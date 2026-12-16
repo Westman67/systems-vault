@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C27",
+  "title": "Cardiology Case Discussion 1",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C27-1 - Clinical Cardiology - Cardiology Case Discussion 1.md"
+  ],
+  "sources": [
+    {
+      "filename": "C27 Cardiology Case Discussion 1 RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C27 Cardiology Case Discussion 1 RLS.pdf",
+      "size_bytes": 3073863,
+      "sha256": "adf9bf208c87ae9bdd731f74bc9e829132d30a79afbe1b053350a1112ee9b8e1"
+    },
+    {
+      "filename": "C27 Cardiology Case Discussion 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C27 Cardiology Case Discussion 1 Tran.pdf",
+      "size_bytes": 1046175,
+      "sha256": "1231ff7a8f8d5289064741dd7f9a91e66e7db74072295162ec879a0fc5abc16f"
+    },
+    {
+      "filename": "CC27 Cardiology Case Discussion 1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC27 Cardiology Case Discussion 1.pdf",
+      "size_bytes": 5862449,
+      "sha256": "c828debfad059c32cbbe53a528b2c128b4762fa14e68e002295ff52f87a0a953"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C27 Cardiology Case Discussion 1 - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

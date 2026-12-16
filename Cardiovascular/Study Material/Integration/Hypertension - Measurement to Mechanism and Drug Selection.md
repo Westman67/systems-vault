@@ -140,7 +140,7 @@ treat demographic labeling as a mechanism by itself.
 ![[Second-line antihypertensive medications .webp|900]]
 *Course-aligned supplemental visual — Second-line antihypertensive medications.*
 
-![[String of beads sign in fibromuscular dysplasia.jpg|900]]
+![[String of beads sign in fibromuscular dysplasia.webp|900]]
 *Course-aligned supplemental visual — String of beads sign in fibromuscular dysplasia.*
 
 ## Retrieval prompts

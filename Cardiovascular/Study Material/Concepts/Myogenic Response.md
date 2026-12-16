@@ -77,7 +77,7 @@ from the raised hydrostatic load, limiting filtration and [[Edema|oedema]].
 
 ### The clean contrast with flow-induced dilation
 
-| | **Myogenic response** | **[[Flow-Induced Dilation|Flow-induced dilation]]** |
+| | **Myogenic response** | **[[Flow-Induced Dilation\|Flow-induced dilation]]** |
 |---|---|---|
 | **Stimulus** | **Transmural pressure** | **Shear stress (flow)** |
 | **Endothelium** | **INdependent** | **DEPENDENT** |

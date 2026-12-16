@@ -35,7 +35,7 @@ routine long-term use.
 
 ## Cardio Pictures visual atlas
 
-![[Mechanism of action- inotropic drugs.jpg|900]]
+![[Mechanism of action- inotropic drugs.webp|900]]
 *Supplemental receptor-to-calcium map for positive and negative inotropic drug targets.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.

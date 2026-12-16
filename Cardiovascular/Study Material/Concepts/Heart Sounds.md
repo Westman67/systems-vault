@@ -27,9 +27,9 @@ the [[Wiggers Diagram|Wiggers diagram]].
 
 | Sound | Cause | Normally audible? | Best heard |
 |---|---|---|---|
-| **S1** — "lub" | Closure of the **AV valves** (mitral + tricuspid), starting [[Isovolumic Contraction|isovolumic contraction]] | **Yes** | At the **apex** |
-| **S2** — "dub" | Closure of the **semilunar valves** (aortic + pulmonary), starting [[Isovolumic Relaxation|isovolumic relaxation]] | **Yes** | **Along the aortic arch, above the base** |
-| **S3** | **Rapid flow of blood from atria to ventricles** — sudden elastic stretch of the chamber during rapid [[Ventricular Filling|filling]] | In **children**; **not** in normal adults | — |
+| **S1** — "lub" | Closure of the **AV valves** (mitral + tricuspid), starting [[Isovolumic Contraction\|isovolumic contraction]] | **Yes** | At the **apex** |
+| **S2** — "dub" | Closure of the **semilunar valves** (aortic + pulmonary), starting [[Isovolumic Relaxation\|isovolumic relaxation]] | **Yes** | **Along the aortic arch, above the base** |
+| **S3** | **Rapid flow of blood from atria to ventricles** — sudden elastic stretch of the chamber during rapid [[Ventricular Filling\|filling]] | In **children**; **not** in normal adults | — |
 | **S4** | **Atrial contraction** against a **stiffened ventricle** (e.g. hypertrophy) | **Not** in normal adults | — |
 
 **Only S1 and S2** have enough frequency and intensity to be heard through a stethoscope; S3 and S4 need a

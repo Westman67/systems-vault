@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C9",
+  "title": "Blood Pressure Control and Integrated Reflexes",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Blood Pressure Control/Lectures/C9-1 - Blood Pressure Control - Baroreceptor Reflex and Autonomic Control.md",
+    "Med School Vault 7:24/Modules/Blood Pressure Control/Lectures/C9-2 - Blood Pressure Control - Chemoreceptor and Bainbridge Reflexes and Integrative Heart-Rate Control.md",
+    "Med School Vault 7:24/Modules/Blood Pressure Control/Lectures/C9-3 - Blood Pressure Control - Vasovagal Syncope, Cerebral Circulation, and Long-Term Regulation.md",
+    "Med School Vault 7:24/Modules/Blood Pressure Control/Lectures/C9-4 - Blood Pressure Control - Skeletal Muscle Circulation and Exercise.md"
+  ],
+  "sources": [
+    {
+      "filename": "C9 Blood Pressure Control (Physiology) Lecture Slides 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C9 Blood Pressure Control (Physiology) Lecture Slides 2.pdf",
+      "size_bytes": 3249937,
+      "sha256": "f3893d0e15767ae1f5137e5de180d428d5669ef371e80e37521b79debfe139bc"
+    },
+    {
+      "filename": "C9 Blood Pressure Control (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C9 Blood Pressure Control (Physiology) Lecture Slides.pdf",
+      "size_bytes": 4185016,
+      "sha256": "6bd83b8fcf8a7a799bacb1416def751fe6d8a87b5c6882bbc3f4157e8bc96015"
+    },
+    {
+      "filename": "C9 Blood Pressure Control Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C9 Blood Pressure Control Tran.pdf",
+      "size_bytes": 841456,
+      "sha256": "8a53673a45016533ace0e414cf1ee2dcec552b56c6880d66abef4dd8d2e010fc"
+    },
+    {
+      "filename": "CC9 Blood Pressure Control.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC9 Blood Pressure Control.pdf",
+      "size_bytes": 9274810,
+      "sha256": "df0273f8127ac0905c6abd13abb8d3423d2b1a1c6b88d81a6adbbf1b7f79feb0"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C9 Blood Pressure Control and Integrated Reflexes - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

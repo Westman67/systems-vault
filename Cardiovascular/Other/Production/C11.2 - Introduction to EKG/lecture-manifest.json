@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C11.2",
+  "title": "Introduction to EKG",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Electrocardiography/Lectures/C11-1 - Introduction to EKG - Fundamentals, Leads and Intervals.md",
+    "Med School Vault 7:24/Modules/Electrocardiography/Lectures/C11-2 - Introduction to EKG - Rhythms, Ectopy and AV Block.md"
+  ],
+  "sources": [
+    {
+      "filename": "C11.2 Introduction to EKG Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C11.2 Introduction to EKG Lecture Slides.pdf",
+      "size_bytes": 10826895,
+      "sha256": "81d0fb7b15c0c8cb2127d045b9687c419c5f546a196a156a0ae4cefe5790a792"
+    },
+    {
+      "filename": "C11.2 Introduction to EKG RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C11.2 Introduction to EKG RLS.pdf",
+      "size_bytes": 6550441,
+      "sha256": "ff4fddc3fcebf4bc67c75ef1fdfd336796d17eef3750b5937b4f6efbe3e26243"
+    },
+    {
+      "filename": "C11.2 Introduction to EKG Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C11.2 Introduction to EKG Tran.pdf",
+      "size_bytes": 597145,
+      "sha256": "a937c44b50b91a61591991521842da672403b3211124a06bc90bc812454770ff"
+    },
+    {
+      "filename": "CC11.2  Introduction to EKG.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC11.2  Introduction to EKG.pdf",
+      "size_bytes": 8266082,
+      "sha256": "692a087092bd6e36a0b5b384e3e9e89e986e76174bd0978e503c794aa9ffa092"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C11.2 Introduction to EKG - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

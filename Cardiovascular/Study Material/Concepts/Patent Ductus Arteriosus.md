@@ -39,7 +39,7 @@ the first postnatal days. Premature lungs oxygenate and clear circulating prosta
 so persistent patency becomes more likely. The RLS estimates PDA in about **45% of infants below 1,750 g**
 and **80% below 1,200 g**.
 
-![[clinical-c39-slide-044.jpg|1400]]
+![[clinical-c39-slide-044.webp|1400]]
 *C39 professor clinical PDA slide.*
 
 <!-- cardio-pictures-2026-08-12:start -->

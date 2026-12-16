@@ -26,7 +26,7 @@ $$ABI = \frac{\text{Ankle systolic pressure}}{\text{Brachial systolic pressure}}
 |---|---|
 | **> 1.30** | Uncompressible (vessel too calcified to compress — falsely elevated) |
 | **0.91–1.29** | Normal |
-| **0.41–0.90** | Mild-to-moderate [[Peripheral Arterial Disease|peripheral arterial disease]] |
+| **0.41–0.90** | Mild-to-moderate [[Peripheral Arterial Disease\|peripheral arterial disease]] |
 | **< 0.41** | Severe peripheral arterial disease |
 
 Measured from **brachial systolic pressure** (both arms) and **ankle systolic pressure** at the

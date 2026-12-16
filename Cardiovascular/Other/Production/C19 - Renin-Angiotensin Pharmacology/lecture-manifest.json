@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C19",
+  "title": "Renin-Angiotensin Pharmacology",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C19-1 - RAAS Pharmacology.md"
+  ],
+  "sources": [
+    {
+      "filename": "C19 Renin-Angiotensin Drugs Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C19 Renin-Angiotensin Drugs Lecture Slides.pdf",
+      "size_bytes": 9480994,
+      "sha256": "c686aea3795d04dc22570f58249b917a823b64a201cd033ef43357d58595b1c8"
+    },
+    {
+      "filename": "C19 Renin-Angiotensin Drugs RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C19 Renin-Angiotensin Drugs RLS.pdf",
+      "size_bytes": 2734275,
+      "sha256": "68128b627e2cc81c49b066c1082368de124d1804dd8c1ab1f2768ac38b7edd91"
+    },
+    {
+      "filename": "C19 Renin-Angiotensin Drugs Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C19 Renin-Angiotensin Drugs Tran.pdf",
+      "size_bytes": 170658,
+      "sha256": "396f61e5f4de4a1e983410a1dd5f589f2e3a9f6c63ae27d8143fecb0d208ed36"
+    },
+    {
+      "filename": "CC19 Renin-Angiotensin Drugs Tran 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC19 Renin-Angiotensin Drugs Tran 2.pdf",
+      "size_bytes": 13330428,
+      "sha256": "00044611f545da33241203939b9af77195a072c70286200d2e8fcce5c8a526ec"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C19 Renin-Angiotensin Pharmacology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

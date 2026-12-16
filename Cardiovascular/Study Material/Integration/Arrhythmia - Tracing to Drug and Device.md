@@ -139,7 +139,7 @@ At the course standard of **25 mm/s** and **10 mm/mV**:
 - The palpable peripheral pulse corresponds to ventricular output and therefore to conducted **QRS**
   complexes, not every atrial deflection.
 
-![[Estimating Ventricular Rate on EKG 1.jpg|850]]
+![[Estimating Ventricular Rate on EKG 1.webp|850]]
 
 ---
 
@@ -607,7 +607,7 @@ hypothyroidism, cardiomyopathy, and pericardial effusion can lower it.
 | CRT / biventricular pacing | Dyssynchronous ventricular activation worsening selected HFrEF | LBBB/wide QRS context; coronary-sinus LV lead plus RV pacing can narrow QRS and improve efficiency |
 | LAA occlusion | Stroke prevention in selected AF patients unable to remain on long-term anticoagulation | Does not treat the electrical rhythm itself |
 
-![[clinical-c30-slide-45.jpg|1000]]
+![[clinical-c30-slide-45.webp|1000]]
 *Professor device slide remains first-line.*
 
 > [!info] Cardio Pictures supplement

@@ -57,7 +57,7 @@ the full worked mechanism/use detail.
 
 ## Cardio Pictures visual atlas
 
-![[Examples of direct sympathomimetic drugs .jpg|900]]
+![[Examples of direct sympathomimetic drugs .webp|900]]
 *Supplemental hemodynamic comparison of norepinephrine, epinephrine and isoproterenol.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.

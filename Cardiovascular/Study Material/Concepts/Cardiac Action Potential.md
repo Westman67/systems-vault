@@ -51,7 +51,7 @@ Their **duration** is not fixed either — see [[Action Potential Duration and R
 
 ## Cardio Pictures visual atlas
 
-![[Action potential and ion flux in myocardial contractile cells.jpg|900]]
+![[Action potential and ion flux in myocardial contractile cells.webp|900]]
 *Supplemental Cardio Pictures visual — ventricular-myocyte action-potential phases and major ion fluxes.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.

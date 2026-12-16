@@ -80,7 +80,7 @@ cause of a fixed regular bradycardia indistinguishable at the bedside from sinus
 
 **Supplemental symptomatic-bradycardia pathway:** stabilize and monitor → identify unstable features → atropine 1 mg IV every 3–5 minutes (3 mg maximum) when unstable → if ineffective, pace or use dopamine/epinephrine infusion → identify reversible causes and obtain cardiology guidance for long-term pacing decisions.
 
-Source visual: [[Management of bradycardia.jpg]]
+Source visual: [[Management of bradycardia.webp]]
 
 ## Supplemental EKG description cards
 

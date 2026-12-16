@@ -31,7 +31,7 @@ C39 connects a proximal thoracic/juxtaductal narrowing to upper-extremity hypert
 pulses with lower-extremity hypotension, weak/delayed femoral pulses, and brachial–femoral delay.
 Turner syndrome and bicuspid aortic valve are highlighted associations.
 
-![[clinical-c39-slide-055.jpg|1400]]
+![[clinical-c39-slide-055.webp|1400]]
 *C39 professor examination and management sequence.*
 
 A critical newborn can enter shock as the ductus closes: give PGE₁/Prostin to restore ductal systemic

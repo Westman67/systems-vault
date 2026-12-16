@@ -26,9 +26,9 @@ cssclasses:
 
 | Feature | Value / cause |
 |---|---|
-| Maximum diastolic potential | **~ −65 mV**, unstable — because these cells **lack significant [[Inward Rectifier Potassium Current (IK1)|I<sub>K1</sub>]]** |
+| Maximum diastolic potential | **~ −65 mV**, unstable — because these cells **lack significant [[Inward Rectifier Potassium Current (IK1)\|I<sub>K1</sub>]]** |
 | Phase 4 | **Diastolic depolarization**, driven by pacemaker currents, especially [[Funny Current (If)]] → gives [[Automaticity]] |
-| Phase 0 | **Low amplitude, slow depolarization**, due to [[L-type Calcium Current (ICa)]]; **no [[Fast Sodium Current (INa)|I<sub>Na</sub>]]** |
+| Phase 0 | **Low amplitude, slow depolarization**, due to [[L-type Calcium Current (ICa)]]; **no [[Fast Sodium Current (INa)\|I<sub>Na</sub>]]** |
 | Refractory period | Can **persist beyond the duration of the AP** — attributed on the slide to prolonged Ca²⁺ channel inactivation |
 | Duration | The **shortest** of the cardiac APs |
 

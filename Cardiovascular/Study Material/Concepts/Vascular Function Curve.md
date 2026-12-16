@@ -60,7 +60,7 @@ The curve through **P<sub>mc</sub>, B and A** is the vascular function curve.
 |---|---|---|---|
 | **↑ Blood volume** (transfusion) | **↑** 7 → 9 | Unchanged | **Parallel shift** toward higher CVP |
 | **↓ Blood volume** (hemorrhage) | **↓** 7 → 5 | Unchanged | **Parallel shift** toward lower CVP |
-| **[[Venoconstriction and Venodilation|Venoconstriction]]** | **↑** | Unchanged | Same as transfusion |
+| **[[Venoconstriction and Venodilation\|Venoconstriction]]** | **↑** | Unchanged | Same as transfusion |
 | **Venodilation** | **↓** | Unchanged | Same as hemorrhage |
 | **↓ TPR** (arteriolar vasodilation) | **Unchanged** | **Steeper** | **Rotates** — more CO for a given ΔP |
 | **↑ TPR** (arteriolar vasoconstriction) | **Unchanged** | **Shallower** | Rotates the other way |

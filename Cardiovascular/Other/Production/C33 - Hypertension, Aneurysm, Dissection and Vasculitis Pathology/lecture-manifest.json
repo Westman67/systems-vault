@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C33",
+  "title": "Hypertension, Aneurysm, Dissection and Vasculitis Pathology",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C33-1 - Cardiovascular Pathology - Hypertension Aneurysm Dissection and Vasculitis.md"
+  ],
+  "sources": [
+    {
+      "filename": "C33 Cardiovascular Pathology 4 (HTN, Vascular) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C33 Cardiovascular Pathology 4 (HTN, Vascular) Lecture Slides.pdf",
+      "size_bytes": 24605909,
+      "sha256": "8b30957f0cfb24545d6b3b6ab3229bef78a17633cb3b2d9613df30c4cc2040a9"
+    },
+    {
+      "filename": "C33 Cardiovascular Pathology 4 (HTN, Vascular) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C33 Cardiovascular Pathology 4 (HTN, Vascular) RLS.pdf",
+      "size_bytes": 3335001,
+      "sha256": "302f9697eeeedd7ced86336f4706973610d509fbc4fc87e225e48e8ff8003c97"
+    },
+    {
+      "filename": "C33 Cardiovascular Pathology 4 (HTN, Vascular) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C33 Cardiovascular Pathology 4 (HTN, Vascular) Tran.pdf",
+      "size_bytes": 147415,
+      "sha256": "3a4607457e9ede12ad93cbc253001fa30f86de0f9a8b4a9ebb282a32e4c8f631"
+    },
+    {
+      "filename": "CC33 Cardiovascular Pathology 4 (HTN, Vascular).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC33 Cardiovascular Pathology 4 (HTN, Vascular).pdf",
+      "size_bytes": 42470712,
+      "sha256": "a3332638f31ad76381a6e4bc9c21b51e704dc05e419f94c5b632c419d737d207"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C33 Hypertension, Aneurysm, Dissection and Vasculitis Pathology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -47,8 +47,8 @@ Vagal release of **acetylcholine (ACh)** acts on **muscarinic (G-protein-coupled
 
 | Action | Consequence |
 |---|---|
-| **↓ [[Funny Current (If)|I<sub>f</sub>]]** | Reduces the slope of DD *(1)* |
-| **↓ [[L-type Calcium Current (ICa)|I<sub>Ca</sub>]]** | Reduces DD slope *(1)* **and** shifts the upstroke threshold to **less negative** potentials *(3)* |
+| **↓ [[Funny Current (If)\|I<sub>f</sub>]]** | Reduces the slope of DD *(1)* |
+| **↓ [[L-type Calcium Current (ICa)\|I<sub>Ca</sub>]]** | Reduces DD slope *(1)* **and** shifts the upstroke threshold to **less negative** potentials *(3)* |
 | **Activates ACh-gated K⁺ channels, I<sub>K(ACh)</sub>** | Outward current → **more negative MDP** *(2)* |
 
 ## Catecholamines increase heart rate

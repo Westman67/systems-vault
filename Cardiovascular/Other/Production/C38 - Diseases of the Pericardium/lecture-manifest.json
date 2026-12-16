@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C38",
+  "title": "Diseases of the Pericardium",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 4 - Pericardial, Congenital, EKG Workshop and Final Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C38-1 - Clinical Cardiology - Diseases of the Pericardium.md"
+  ],
+  "sources": [
+    {
+      "filename": "C38 Diseases of the Pericardium Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C38 Diseases of the Pericardium Lecture Slides.pdf",
+      "size_bytes": 11381201,
+      "sha256": "5ba646a27b5d164686dc619d6c558a183020b18f024be0abb7d37d08a3d1410b"
+    },
+    {
+      "filename": "C38 Diseases of the Pericardium RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C38 Diseases of the Pericardium RLS.pdf",
+      "size_bytes": 2970896,
+      "sha256": "5b1f8e368bec780c887ceb367315de78ccaea5870cdd20daab18eaa64391b376"
+    },
+    {
+      "filename": "C38 Diseases of the Pericardium Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C38 Diseases of the Pericardium Tran.pdf",
+      "size_bytes": 77761,
+      "sha256": "acee14b9f1a5dbdf3d1bfb9b4c338bab8b9341e672560fc12fe531f4a9454b6d"
+    },
+    {
+      "filename": "CC38 Diseases of the Pericardium.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC38 Diseases of the Pericardium.pdf",
+      "size_bytes": 18082882,
+      "sha256": "fc3e5fb117311f2f9f48b7ae77975ec2e12e2751dc04d0447ffdfe6744bb577e"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C38 Diseases of the Pericardium - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

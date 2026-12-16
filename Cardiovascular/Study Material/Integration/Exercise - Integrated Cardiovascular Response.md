@@ -52,7 +52,7 @@ The integrated chain is:
 | **Heart rate** | **↑** | Initial vagal withdrawal, then sympathetic activation; central command and metaboreflex drive the autonomic pattern |
 | **Contractility** | **↑** | Sympathetic/β₁ stimulation increases inotropy and empties the ventricle more completely |
 | **ESV** | **↓** | Increased inotropic state uses systolic reserve |
-| **Venous return** | **↑** | Venoconstriction, [[Skeletal Muscle Pump|muscle pump]], and [[Respiratory Effects on Venous Return|respiratory pump]] return blood centrally |
+| **Venous return** | **↑** | Venoconstriction, [[Skeletal Muscle Pump\|muscle pump]], and [[Respiratory Effects on Venous Return\|respiratory pump]] return blood centrally |
 | **Mean circulatory pressure** | **↑** | Venoconstriction reduces venous capacity; the C4 exercise Guyton example shifts P<sub>mc</sub> from **7 to 20 mmHg** |
 | **EDV / preload** | **↑ at strenuous exercise** | Auxiliary pumps and central blood-volume shift support filling despite tachycardia; the supplied moderate-exercise data show little initial EDV change |
 | **Stroke volume** | **↑ overall** | ↑Preload + ↑contractility outweigh ↑afterload; higher-intensity increases may plateau as filling time shortens |

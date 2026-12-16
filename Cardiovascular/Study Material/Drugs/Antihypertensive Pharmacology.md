@@ -29,7 +29,7 @@ C25–C26 organize first-tier therapy around **thiazide-type diuretics, RAAS inh
 calcium-channel blockade**. Diuretics require prediction of potassium and sodium changes; ACE
 inhibitors/ARBs require potassium, renal-function, pregnancy, and renal-artery-stenosis screening.
 
-![[cvpharm-c25-26-slide-15.jpg|1400]]
+![[cvpharm-c25-26-slide-15.webp|1400]]
 *The professor's first-tier class framework.*
 
 ## In Clinical Cardiology

@@ -32,10 +32,10 @@ The timing tells you which valve and which defect:
 
 | Murmur timing | Defect | Why |
 |---|---|---|
-| **Systolic** | **[[Aortic Stenosis|Aortic stenosis]]** | Turbulent ejection through a narrowed aortic orifice |
-| **Systolic** | **[[Mitral Regurgitation|Mitral regurgitation]]** | Retrograde LV → LA flow while the mitral valve should be shut |
-| **Diastolic** | **[[Aortic Regurgitation|Aortic regurgitation]]** | Retrograde aorta → LV flow in early diastole (decrescendo) |
-| **Diastolic** | **[[Mitral Stenosis|Mitral stenosis]]** | Turbulent filling through a narrowed mitral orifice |
+| **Systolic** | **[[Aortic Stenosis\|Aortic stenosis]]** | Turbulent ejection through a narrowed aortic orifice |
+| **Systolic** | **[[Mitral Regurgitation\|Mitral regurgitation]]** | Retrograde LV → LA flow while the mitral valve should be shut |
+| **Diastolic** | **[[Aortic Regurgitation\|Aortic regurgitation]]** | Retrograde aorta → LV flow in early diastole (decrescendo) |
+| **Diastolic** | **[[Mitral Stenosis\|Mitral stenosis]]** | Turbulent filling through a narrowed mitral orifice |
 
 > [!tip] The rule that generates the table
 > A **[[Valve Stenosis|stenotic]]** valve murmurs **when it should be open**; an
@@ -79,7 +79,7 @@ The bedside exam formalizes murmur description into **three necessary descriptor
 |---|---|---|
 | **Handgrip** | ↑peripheral resistance (afterload) — impedes forward flow, enhances backward flow | **Dampens** forward-flow murmurs (aortic stenosis, mitral stenosis, HOCM); **increases** backward-flow murmurs (aortic regurg., mitral regurg., VSD) |
 | **Squatting** | Initially ↑venous return (preload), then acts like handgrip by ↑afterload | Similar late effect to handgrip |
-| **[[Valsalva Maneuver|Valsalva]]** | ↑intrathoracic pressure → ↓preload | **Increases** HOCM and mitral valve prolapse (chamber-size-dependent); **decreases** most other murmurs |
+| **[[Valsalva Maneuver\|Valsalva]]** | ↑intrathoracic pressure → ↓preload | **Increases** HOCM and mitral valve prolapse (chamber-size-dependent); **decreases** most other murmurs |
 
 
 ![[Variation in intensity of cardiac murmurs.webp]]

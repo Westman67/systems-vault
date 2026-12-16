@@ -80,7 +80,7 @@ subsequent increase in local blood flow."*
 
 ### Contrast with the other two specific reactions
 
-| | **Functional** | **[[Reactive Hyperemia|Reactive]]** | **[[Autoregulation]]** |
+| | **Functional** | **[[Reactive Hyperemia\|Reactive]]** | **[[Autoregulation]]** |
 |---|---|---|---|
 | **Trigger** | ↑tissue **activity** | Preceding **occlusion** | Change in **perfusion pressure** |
 | **Flow** | **↑** | **Transient ↑** | **~unchanged** |

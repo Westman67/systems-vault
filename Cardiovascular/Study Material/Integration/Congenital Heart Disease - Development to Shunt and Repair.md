@@ -14,7 +14,7 @@ cssclasses:
 **Developmental interruption → altered connection/obstruction → pressure or volume load → pulmonary-flow
 pattern → postnatal transition → bedside clue → mixing/ductal decision → repair endpoint**
 
-![[clinical-c39-slide-017.jpg|1200]]
+![[clinical-c39-slide-017.webp|1200]]
 *C39 professor comparison: fetal shunts can sustain normal circulation and selected congenital lesions before birth.*
 
 ## Birth is the stress test
@@ -64,7 +64,7 @@ prostaglandin less effectively, so persistent ductal patency is more likely.
 - **TOF repair:** close the VSD and relieve RVOT obstruction.
 - **Arterial switch:** restore serial D-TGA connections and reimplant coronary arteries.
 
-![[clinical-c39-slide-100.jpg|1200]]
+![[clinical-c39-slide-100.webp|1200]]
 *C39 professor arterial-switch endpoint: restore a serial circulation.*
 
 > [!info] Cardio Pictures supplement

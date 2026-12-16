@@ -50,7 +50,7 @@ length-**output** relationship in an intact heart."*
 
 | Intervention | Shift | Mechanism |
 |---|---|---|
-| **Sympathetic stimulation** | **Up** | ↑[[Contractility|contractility]] *and* ↑heart rate together |
+| **Sympathetic stimulation** | **Up** | ↑[[Contractility\|contractility]] *and* ↑heart rate together |
 | **Negative inotropy** (myocardial infarction) | **Down** | Weaker contraction at the same preload |
 | **↑ Afterload** (e.g. ↑TPR) | **Down** | *"You are focused more on generating pressure and not on ejecting blood"* |
 | **↑ Heart rate** | **Either way** | Raises CO up to ~100 bpm, then filling time limits SV — see [[Autonomic Control of Heart Rate]] |

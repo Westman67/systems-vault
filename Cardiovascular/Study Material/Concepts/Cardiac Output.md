@@ -57,7 +57,7 @@ $$CO = \frac{MAP - RAP}{TPR}$$
 
 | | Factor | Why it belongs there |
 |---|---|---|
-| **Cardiac** | Heart rate; [[Contractility|myocardial contractility]] | Intrinsic to the heart; set by the autonomic nervous system |
+| **Cardiac** | Heart rate; [[Contractility\|myocardial contractility]] | Intrinsic to the heart; set by the autonomic nervous system |
 | **Coupling** | [[Preload]]; [[Afterload]] | Depend on a **functional coupling between the heart and the peripheral vasculature** |
 
 This cardiac/coupling split is objective 2 and is examinable as such.

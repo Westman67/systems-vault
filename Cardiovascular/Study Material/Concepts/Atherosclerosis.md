@@ -64,7 +64,7 @@ calcification, ulceration).
 ![[path-atherogenesis-injury-to-plaque.webp]]
 *The full response-to-injury sequence in one diagram — endothelial injury through fibrofatty plaque.*
 
-![[path-macrophage-foam-cell-invasion.jpg]]
+![[path-macrophage-foam-cell-invasion.webp]]
 *Macrophage invasion in an arterial injury model — the cellular step that builds the foam-cell population.*
 
 **Risk factors, organized:** major non-modifiable (age, male sex, family history, genetic
@@ -85,10 +85,10 @@ mechanism that converts rupture into sudden coronary thrombosis.
 ![[Atheroschlerosis mechanism.webp|900]]
 *Progression from endothelial dysfunction through fatty streak to fibrous plaque formation.*
 
-![[Foam cells.jpg|900]]
+![[Foam cells.webp|900]]
 *Course-aligned supplemental visual — Foam cells.*
 
-![[Pathogenesis of atherosclerosis.jpg|900]]
+![[Pathogenesis of atherosclerosis.webp|900]]
 *Course-aligned supplemental visual — Pathogenesis of atherosclerosis.*
 
 ## Retrieval prompts

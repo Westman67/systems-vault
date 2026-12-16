@@ -30,11 +30,11 @@ The pathway by which sympathetic stimulation raises [[Contractility|contractilit
 ## PKA substrates and consequences
 | Phosphorylated protein | Consequence |
 |---|---|
-| [[L-Type Calcium Channel|L-type Ca²⁺ channels]] | Greater open-time, larger I<sub>Ca</sub> → bigger **trigger** pool |
-| [[Ryanodine Receptor|RyR2]] | Greater SR release → bigger **activator** pool and [[Calcium Transient]] |
+| [[L-Type Calcium Channel\|L-type Ca²⁺ channels]] | Greater open-time, larger I<sub>Ca</sub> → bigger **trigger** pool |
+| [[Ryanodine Receptor\|RyR2]] | Greater SR release → bigger **activator** pool and [[Calcium Transient]] |
 | [[Phospholamban]] | Removes inhibition of [[SERCA]] → faster, greater sequestration; higher SR load; faster relaxation |
-| [[Troponin Complex|Troponin I]] | Lowers TnC's Ca²⁺ affinity → faster Ca²⁺ dissociation → faster relaxation |
-| **CMyBP-C** | Faster [[Cross-Bridge Cycle|cross-bridge cycling]] → faster contraction velocity |
+| [[Troponin Complex\|Troponin I]] | Lowers TnC's Ca²⁺ affinity → faster Ca²⁺ dissociation → faster relaxation |
+| **CMyBP-C** | Faster [[Cross-Bridge Cycle\|cross-bridge cycling]] → faster contraction velocity |
 
 ## The three effects
 - **Greater force** — more Ca²⁺ released per excitation.

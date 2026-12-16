@@ -31,7 +31,7 @@ $$I_x = \frac{V_m - E_x}{R}$$
 | **I** | Current — the flux of ions |
 | **ΔV = V<sub>m</sub> − E<sub>x</sub>** | The **driving force**: factors promoting ion flux |
 | **V<sub>m</sub>** | Transmembrane potential — the **electrical gradient** |
-| **E<sub>x</sub>** | [[Equilibrium Potential|Equilibrium potential]] for the ion — the **chemical gradient** |
+| **E<sub>x</sub>** | [[Equilibrium Potential\|Equilibrium potential]] for the ion — the **chemical gradient** |
 | **R** | Resistance — i.e. **the opening of the channel**. Channels open → low R. Channels closed → R infinite → **no current** |
 
 **Conductance** is the reciprocal of resistance; on a current–voltage plot it is the **slope** of the

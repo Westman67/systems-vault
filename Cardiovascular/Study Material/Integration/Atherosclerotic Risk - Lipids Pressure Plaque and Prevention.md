@@ -100,10 +100,10 @@ mechanism of the chosen drug.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Foam cells.jpg|900]]
+![[Foam cells.webp|900]]
 *Course-aligned supplemental visual — Foam cells.*
 
-![[Pathogenesis of atherosclerosis.jpg|900]]
+![[Pathogenesis of atherosclerosis.webp|900]]
 *Course-aligned supplemental visual — Pathogenesis of atherosclerosis.*
 
 ![[Secondary causes of dyslipidemia.webp|900]]

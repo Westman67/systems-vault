@@ -29,7 +29,7 @@ right atrium**, the trace mirrors right atrial events — making it a **timing s
 |---|---|
 | **a** | Rise in pressure caused by **atrial contraction** (atrial systole) |
 | **c** | **Impact of ventricular systole on the atria** |
-| **v** | Rise in pressure associated with **atrial filling** during [[Ventricular Ejection|ventricular ejection]] |
+| **v** | Rise in pressure associated with **atrial filling** during [[Ventricular Ejection\|ventricular ejection]] |
 
 Two contributors to the **c wave**: rising ventricular pressure impinging on the adjacent thin-walled
 atrium, and the **interventricular septum contracting first**, tugging down on the basal portions of the
@@ -93,10 +93,10 @@ it apart from a carotid pulsation**, and **what abnormal wave patterns imply**.
 
 | Finding | Mechanism | Causes |
 |---|---|---|
-| **Large "A" wave** | Resistance to right atrial emptying | Pulmonary hypertension, [[Tricuspid Stenosis|tricuspid stenosis]] |
+| **Large "A" wave** | Resistance to right atrial emptying | Pulmonary hypertension, [[Tricuspid Stenosis\|tricuspid stenosis]] |
 | **Cannon "A" wave** | Atrium contracts against a closed tricuspid valve | AV dissociation, complete heart block |
 | **Absent "A" wave** | No atrial contraction | Atrial fibrillation |
-| **Large "V" wave** (or fused "CV" wave) | [[Tricuspid Regurgitation|Tricuspid regurgitation]] | Accompanied by a TR murmur and a pulsatile liver |
+| **Large "V" wave** (or fused "CV" wave) | [[Tricuspid Regurgitation\|Tricuspid regurgitation]] | Accompanied by a TR murmur and a pulsatile liver |
 
 **Jugular venous distention (JVD):** the veins need not be enlarged to be visible; in a normal
 person sitting upright they collapse, so persistent distention while upright (up to the jaw) is the

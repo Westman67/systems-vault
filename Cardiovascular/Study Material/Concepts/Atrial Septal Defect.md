@@ -44,7 +44,7 @@ C39 identifies secundum ASD as the most common type. The auscultatory murmur is 
 ejection **flow murmur across the pulmonic valve**, not turbulent flow through the low-pressure ASD.
 Chronically increased RV volume delays pulmonic closure, producing the classic **wide fixed split S₂**.
 
-![[clinical-c39-slide-037.jpg|1400]]
+![[clinical-c39-slide-037.webp|1400]]
 *C39 professor explanation of ASD flow murmur and fixed S₂ splitting.*
 
 The atrial septum develops from the **septum primum, septum secundum, and an inferior

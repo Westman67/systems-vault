@@ -27,8 +27,8 @@ $$Q_f = K_{fc} \cdot NFP$$
 
 | Route | Mechanism | Examples |
 |---|---|---|
-| **↑ [[Net Filtration Pressure|NFP]]** | More driving pressure across a normal wall | ↑venous pressure, ↓plasma oncotic pressure |
-| **↑ [[Filtration Coefficient|K_fc]]** | Same pressure across a **leakier** wall | **Inflammation, burns** |
+| **↑ [[Net Filtration Pressure\|NFP]]** | More driving pressure across a normal wall | ↑venous pressure, ↓plasma oncotic pressure |
+| **↑ [[Filtration Coefficient\|K_fc]]** | Same pressure across a **leakier** wall | **Inflammation, burns** |
 
 ## In Microcirculation
 

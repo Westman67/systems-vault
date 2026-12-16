@@ -34,8 +34,8 @@ $$\text{Angiotensin II} \rightarrow \textbf{AT1 receptor} \rightarrow \textbf{va
 >
 > | Effect | Consequence |
 > |---|---|
-> | **Vasoconstriction** (AT1) | ↑[[Total Peripheral Resistance|TPR]] |
-> | **↑ [[Antidiuretic Hormone|ADH]] secretion** | ↑water retention |
+> | **Vasoconstriction** (AT1) | ↑[[Total Peripheral Resistance\|TPR]] |
+> | **↑ [[Antidiuretic Hormone\|ADH]] secretion** | ↑water retention |
 > | **↑ renal water absorption** | ↑blood volume |
 > | **↑ aldosterone secretion** | ↑Na⁺ retention |
 > | **↑ renal Na⁺ absorption** | ↑blood volume |
@@ -136,7 +136,7 @@ evidence and worked practice questions.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Renin-angiotensin-aldosterone system flowchart.jpg|900]]
+![[Renin-angiotensin-aldosterone system flowchart.webp|900]]
 *Course-aligned supplemental visual — Renin-angiotensin-aldosterone system flowchart.*
 
 

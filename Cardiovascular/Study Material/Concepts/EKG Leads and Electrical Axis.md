@@ -54,7 +54,7 @@ axis, QRS morphology, ST/T changes, and the clinical setting.
 
 | Normal transition | Supplemental right-shift example |
 |---|---|
-| ![[Cardiovascular/Other/Media/QRS Normal Transition Zone.JPG|440]] | ![[Cardiovascular/Other/Media/QRS Right Shift Transition zone.JPG|440]] |
+| ![[Cardiovascular/Other/Media/QRS Normal Transition Zone.webp\|440]] | ![[Cardiovascular/Other/Media/QRS Right Shift Transition zone.webp\|440]] |
 
 *[SUPPLEMENTAL] Cardio Pictures orientation pair; it reinforces the professor-derived R-wave
 progression teaching but does not independently establish a diagnosis.*

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C20",
+  "title": "EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Electrocardiography/Lectures/C20-1 - EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia.md"
+  ],
+  "sources": [
+    {
+      "filename": "C20 EKG 2 Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C20 EKG 2 Lecture Slides.pdf",
+      "size_bytes": 9886322,
+      "sha256": "af3df79a94b96c062b40fa26807c6ad24f2119488a597811220c6b07c04cfc90"
+    },
+    {
+      "filename": "C20 EKG 2 RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C20 EKG 2 RLS.pdf",
+      "size_bytes": 6550441,
+      "sha256": "ff4fddc3fcebf4bc67c75ef1fdfd336796d17eef3750b5937b4f6efbe3e26243"
+    },
+    {
+      "filename": "C20 EKG 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C20 EKG 2 Tran.pdf",
+      "size_bytes": 78665,
+      "sha256": "50f93593dece487a08b65058c4f3fdde6a24f7e34358d7fa331afff9e353ba24"
+    },
+    {
+      "filename": "CC20 EKG 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC20 EKG 2.pdf",
+      "size_bytes": 7357927,
+      "sha256": "38d178290944f70e2a66fc98b1f032118795324d781a141444be77dc18a9e586"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C20 EKG 2 - Chamber Enlargement, Conduction Blocks and Ischemia - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

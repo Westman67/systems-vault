@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C18",
+  "title": "Calcium Channel Blockers, Nitrates and Antianginal Drugs",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C18-1 - Calcium Channel Blockers, Nitrates and Antianginal Drugs.md"
+  ],
+  "sources": [
+    {
+      "filename": "C18 Calcium Channel Blockers, Nitrates & Antianginal Drugs I RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C18 Calcium Channel Blockers, Nitrates & Antianginal Drugs I RLS.pdf",
+      "size_bytes": 2604446,
+      "sha256": "d42cb61af33d21a026892269157b19b13ce55f3e9d04aa879913488775d8fbbc"
+    },
+    {
+      "filename": "C18 Calcium Channel Blockers, Nitrates & Antianginal Drugs I Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C18 Calcium Channel Blockers, Nitrates & Antianginal Drugs I Tran.pdf",
+      "size_bytes": 87396,
+      "sha256": "f04c1a269e399d06d5c0324b1bd6083e9d83fa2421824511d78b41e393c5af0d"
+    },
+    {
+      "filename": "C18 Calcium Channel Blockers, Nitrates _ Antianginal Drugs I Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C18 Calcium Channel Blockers, Nitrates _ Antianginal Drugs I Lecture Slides.pdf",
+      "size_bytes": 6443482,
+      "sha256": "9146460eb6638511320bd782b0b62efc5f54ea3298be7531ee8f324a9f83e5e4"
+    },
+    {
+      "filename": "CC18 Calcium Channel Blockers, Nitrates & Antianginal Drugs I.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC18 Calcium Channel Blockers, Nitrates & Antianginal Drugs I.pdf",
+      "size_bytes": 9253984,
+      "sha256": "3d468cb30866d5ead2b689d5cc430eb3de1c2a3fbc9bed55fd448ece2b9d7454"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C18 Calcium Channel Blockers, Nitrates and Antianginal Drugs - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

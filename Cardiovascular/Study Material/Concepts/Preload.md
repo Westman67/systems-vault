@@ -56,9 +56,9 @@ input: *the heart pumps out what returns to it.*
 
 | Isolated increase in preload | Effect |
 |---|---|
-| [[Stroke Volume|Stroke volume]] | **Increased** |
-| [[Stroke Work|Stroke work]] | **Increased** |
-| [[End-Systolic Pressure-Volume Relationship|ESPVR]] | **Unchanged** — which is what makes the ESPVR a load-independent index of [[Contractility|contractility]] |
+| [[Stroke Volume\|Stroke volume]] | **Increased** |
+| [[Stroke Work\|Stroke work]] | **Increased** |
+| [[End-Systolic Pressure-Volume Relationship\|ESPVR]] | **Unchanged** — which is what makes the ESPVR a load-independent index of [[Contractility\|contractility]] |
 
 **Changing it experimentally:** progressive **partial occlusion of the inferior vena cava** reduces venous
 return and generates a family of shrinking loops. **Changing it in life:** moving from **standing to supine**
@@ -98,7 +98,7 @@ is finite — which is why the cardiac function curve **plateaus** rather than r
 |---|---|
 | Increased VR **on inspiration** ([[Respiratory Effects on Venous Return]]) | Reduced VR **standing up from supine** |
 | **Reduced heart rate** — more filling time | **Increased heart rate**, atrial tachycardia |
-| Venoconstriction, [[Skeletal Muscle Pump|skeletal muscle pump]], transfusion | Hemorrhage, venodilation |
+| Venoconstriction, [[Skeletal Muscle Pump\|skeletal muscle pump]], transfusion | Hemorrhage, venodilation |
 | Pathological volume-loading states | **Mitral or tricuspid stenosis** — *"over time; it cannot happen from one beat to the next"* |
 
 ### The compensation signature

@@ -39,16 +39,16 @@ rupture-prone. **Shape:** fusiform, saccular, or cylindroid.
 | **Syphilitic** | Ascending aorta/arch | See [[Syphilitic Aortitis]] — tertiary syphilis, "tree-barking," can extend to the valve annulus causing AR |
 | **Mycotic** | Variable (e.g. splanchnic vessels) | Not fungal — means **infected**; most often from septic emboli (classically infected valvular vegetations) seeding the vessel wall |
 | **Congenital (berry)** | Circle of Willis | Weakness in the media; prone to rupture → **subarachnoid hemorrhage**, especially in young women |
-| **Coronary artery** | Coronary arteries | Usually fusiform; congenital or from **[[Vasculitis|Kawasaki disease]]** |
+| **Coronary artery** | Coronary arteries | Usually fusiform; congenital or from **[[Vasculitis\|Kawasaki disease]]** |
 
 **Dissecting aneurysms** are a distinct mechanism — see [[Aortic Dissection]].
 
-![[path-atherosclerotic-aaa-gross.jpg]]
+![[path-atherosclerotic-aaa-gross.webp]]
 
-![[path-berry-aneurysm-circle-of-willis.jpg]]
+![[path-berry-aneurysm-circle-of-willis.webp]]
 *Multiple congenital berry aneurysms on the circle of Willis — the exception to "true aneurysms rarely rupture."*
 
-![[path-mycotic-aneurysm-gross.jpg]]
+![[path-mycotic-aneurysm-gross.webp]]
 *A mycotic (infected, not fungal) aneurysm of the splanchnic vasculature — most often seeded by septic emboli from infective endocarditis.*
 *A fusiform atherosclerotic abdominal aortic aneurysm.*
 
@@ -62,7 +62,7 @@ this source), and consideration when the aorta is >4 cm and aortic-valve replace
 needed. At-risk patients undergo serial TTE, CTA or MRA. Beta blockade and possibly losartan are
 presented as ways to limit progressive aortic-matrix deterioration in Marfan/bicuspid disease.
 
-![[clinical-c37-slide-11.jpg|1400]]
+![[clinical-c37-slide-11.webp|1400]]
 *C37 professor slide — surveillance and elective-repair decision path in Marfan syndrome and bicuspid aortic valve.*
 
 ## Cardio Pictures visual atlas
@@ -72,7 +72,7 @@ presented as ways to limit progressive aortic-matrix deterioration in Marfan/bic
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Types of aneurysms.jpg|900]]
+![[Types of aneurysms.webp|900]]
 *Course-aligned supplemental visual — Types of aneurysms.*
 
 ## Retrieval prompts

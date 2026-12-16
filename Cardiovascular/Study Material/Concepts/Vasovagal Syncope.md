@@ -50,7 +50,7 @@ brief nauseated recovery. Situational triggers include defecation, pain and emot
 events without a benign prodrome, or presentations with structural/electrical clues require broader
 evaluation for orthostatic, arrhythmic, structural cardiopulmonary and noncardiovascular causes.
 
-![[clinical-c37-slide-14.jpg|1400]]
+![[clinical-c37-slide-14.webp|1400]]
 *C37 professor slide — the five-category syncope differential and vasovagal predominance.*
 
 ## Cardio Pictures visual atlas

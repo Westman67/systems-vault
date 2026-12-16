@@ -51,7 +51,7 @@ $$\boxed{J = -PS\,(C_o - C_i)}$$
 | Factor | Determined by |
 |---|---|
 | **Permeability (P)** | Size of endothelial clefts and pores ([[Capillary Types]]) · **diffusion distance** · substance **size, shape, charge and solubility** |
-| **Surface area (S)** | **Capillary density** (histological, normally constant) · **[[Capillary Recruitment|capillary recruitment]]** (physiological, set by terminal arterioles) |
+| **Surface area (S)** | **Capillary density** (histological, normally constant) · **[[Capillary Recruitment\|capillary recruitment]]** (physiological, set by terminal arterioles) |
 | **Gradient (C<sub>o</sub> − C<sub>i</sub>)** | **Capillary flow rate** · **tissue metabolism** |
 
 > [!tip] The lecturer's study method

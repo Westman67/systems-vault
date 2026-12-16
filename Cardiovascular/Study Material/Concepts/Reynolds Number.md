@@ -37,7 +37,7 @@ Turbulence appears when a term is pushed:
 | Change | Effect on Re |
 |---|---|
 | **Exercise (↑CO → ↑velocity)** | ↑ → aorta may exceed 2000 |
-| **Anemia (↓hematocrit → ↓[[Blood Viscosity|viscosity]])** | ↑ → flow murmurs |
+| **Anemia (↓hematocrit → ↓[[Blood Viscosity\|viscosity]])** | ↑ → flow murmurs |
 | **Curvature / bifurcation** | Disturbed flow → local turbulence |
 
 > [!note] The anemia link is worth holding

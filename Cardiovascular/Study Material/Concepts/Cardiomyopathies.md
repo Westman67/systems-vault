@@ -29,7 +29,7 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
   blocker or non-DHP calcium-channel blocker, then disopyramide/mavacamten, then septal reduction if
   symptoms persist. Avoid dehydration and high-dose diuresis that aggravate obstruction.
 
-![[clinical-c37-slide-40.jpg|1400]]
+![[clinical-c37-slide-40.webp|1400]]
 *C37 professor slide — stepwise management of symptomatic obstructive HCM with a 70-mm Hg gradient.*
 
 ## Cardio Pictures visual atlas
@@ -103,7 +103,7 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
 ![[Differential diagnosis of major cardiomyopathies.webp|900]]
 *Supplemental reference — Differential diagnosis of major cardiomyopathies.*
 
-![[Overview of cardiomyopathies.jpg|900]]
+![[Overview of cardiomyopathies.webp|900]]
 *Course-aligned supplemental visual — Overview of cardiomyopathies.*
 
 ## Supplemental EKG description card

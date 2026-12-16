@@ -27,7 +27,7 @@ all times.
 |---|---|
 | **Resting sympathetic discharge** | **1–2 Hz** |
 | **Transmitter → receptor** | **NE → α₁-adrenergic** on vascular smooth muscle |
-| **Result** | **Basal vasoconstriction**, the **major component of [[Total Peripheral Resistance|TPR]]** |
+| **Result** | **Basal vasoconstriction**, the **major component of [[Total Peripheral Resistance\|TPR]]** |
 
 > [!abstract] From the slide's annotation
 > *"Neurogenic tone is the baseline level of sympathetic nervous system activity that maintains partial

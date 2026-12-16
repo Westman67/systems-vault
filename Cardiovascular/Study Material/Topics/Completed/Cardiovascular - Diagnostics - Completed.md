@@ -59,7 +59,7 @@ negative QRS in V1 toward a predominantly positive QRS in V6.*
 
 | Normal transition | Supplemental right-shift example |
 |---|---|
-| ![[Cardiovascular/Other/Media/QRS Normal Transition Zone.JPG|440]] | ![[Cardiovascular/Other/Media/QRS Right Shift Transition zone.JPG|440]] |
+| ![[Cardiovascular/Other/Media/QRS Normal Transition Zone.webp\|440]] | ![[Cardiovascular/Other/Media/QRS Right Shift Transition zone.webp\|440]] |
 
 *[SUPPLEMENTAL] Cardio Pictures transition-zone pair. Use it to orient the direction of precordial
 progression; do not diagnose infarction or hypertrophy from transition position alone—apply the full
@@ -111,7 +111,7 @@ and the likely escape-QRS pattern/site.*
 
 | Mobitz I | Mobitz II | Complete block |
 |---|---|---|
-| ![[Cardiovascular/Other/Media/Mobitz type I second degree AV block (Wenckebach) EKG.webp|300]] | ![[Cardiovascular/Other/Media/Mobitz type II second-degree AV block EKG.webp|300]] | ![[Cardiovascular/Other/Media/Third-degree (complete) atrioventricular block EKG.webp|300]] |
+| ![[Cardiovascular/Other/Media/Mobitz type I second degree AV block (Wenckebach) EKG.webp\|300]] | ![[Cardiovascular/Other/Media/Mobitz type II second-degree AV block EKG.webp\|300]] | ![[Cardiovascular/Other/Media/Third-degree (complete) atrioventricular block EKG.webp\|300]] |
 | Progressive PR change → drop | Fixed PR → intermittent drop | P and QRS march independently |
 
 *[SUPPLEMENTAL] Use these stripped-down tracings as a recognition drill; the table above supplies the
@@ -125,12 +125,12 @@ course-aligned discriminator and implication.*
 
 | Professor-derived C20 RBBB morphology | Professor-derived C20 LBBB morphology |
 |---|---|
-| ![[Cardiovascular/Other/Media/ekg-rbbb.webp|450]] | ![[Cardiovascular/Other/Media/ekg-lbbb.webp|450]] |
+| ![[Cardiovascular/Other/Media/ekg-rbbb.webp\|450]] | ![[Cardiovascular/Other/Media/ekg-lbbb.webp\|450]] |
 
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[LBBB vs RBBB EKG comp.jpeg|900]]
+![[LBBB vs RBBB EKG comp.webp|900]]
 *Supplemental Cardio Pictures — Side-by-side bundle-branch-block morphology.*
 
 ![[Left Bundle Branch Block EKG vs. Normal EKG.webp|900]]
@@ -162,7 +162,7 @@ patient enters an immediate STEMI pathway.
 *[SUPPLEMENTAL] Cardio Pictures lead-to-territory retrieval map. Reconstruct the territorial and
 reciprocal pattern before revealing the labels.*
 
-![[clinical-c38-slide-26.jpg|1050]]
+![[clinical-c38-slide-26.webp|1050]]
 *Professor-derived C38 comparison: diffuse pericarditis ST/PR changes versus territorial MI. Use the
 pain pattern and ECG distribution together rather than treating concavity alone as diagnostic.*
 
@@ -172,7 +172,7 @@ pain pattern and ECG distribution together rather than treating concavity alone 
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[ST Elevations EKG.jpeg|900]]
+![[ST Elevations EKG.webp|900]]
 *Supplemental Cardio Pictures — Visual differential for ST-segment elevation.*
 
 ## JVP and invasive waveforms
@@ -233,7 +233,7 @@ For suspected pericardial fluid, C38 uses **echocardiography as the modality of 
 an effusion and assess hemodynamic effect. A water-bottle cardiac silhouette is nonspecific; low
 voltage and electrical alternans may suggest a large effusion but do not replace echo.
 
-![[clinical-c38-slide-29.jpg|1050]]
+![[clinical-c38-slide-29.webp|1050]]
 *Professor-derived C38 imaging comparison: chest radiography can suggest enlargement, while echo
 shows the pericardial fluid directly.*
 

@@ -47,7 +47,7 @@ Every local mechanism acting at once, and which dominates when:
 
 | Period | State | Control factors |
 |---|---|---|
-| **(1)** | **Control** | **Balance** of [[Flow-Induced Dilation|flow-induced dilation]], metabolite-induced dilation, and [[Myogenic Response|myogenic constriction]] |
+| **(1)** | **Control** | **Balance** of [[Flow-Induced Dilation\|flow-induced dilation]], metabolite-induced dilation, and [[Myogenic Response\|myogenic constriction]] |
 | **(2)** | **Occlusion** | **No flow → no FID**; no flow → **accumulation of metabolites**; **no TMP → inhibited myogenic response** |
 | **(3)** | **Peak** | Passive extension by TMP; **FID and metabolite-induced dilation**; **reduced myogenic response** |
 | **(4)** | **Decay** | **Wash out metabolites**, and **restored myogenic response** |

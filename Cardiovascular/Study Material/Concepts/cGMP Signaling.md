@@ -49,7 +49,7 @@ C6 makes cGMP the **common final messenger** of three separate dilator routes �
 | Stimulus | Pathway | Messenger |
 |---|---|---|
 | **Acetylcholine** | Muscarinic → eNOS → NO → sGC | **cGMP** |
-| **Shear stress** ([[Flow-Induced Dilation|FID]]) | eNOS → NO → sGC | **cGMP** |
+| **Shear stress** ([[Flow-Induced Dilation\|FID]]) | eNOS → NO → sGC | **cGMP** |
 | **Nitroprusside** | Exogenous NO → sGC directly | **cGMP** |
 | **Lactate → H₂O₂** | Activates guanylate cyclase | **cGMP** |
 | **Prostacyclin (PGI₂)** | — | **cAMP** |

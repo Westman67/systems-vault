@@ -31,10 +31,10 @@ Constructible for either ventricle: an LV loop spans **0–120 mmHg**, an RV loo
 
 | Corner (slide labels) | Event | Following segment |
 |---|---|---|
-| **A** | Mitral valve opens | A→C [[Ventricular Filling|filling]] |
-| **C** | Mitral valve closes | C→D [[Isovolumic Contraction|isovolumic contraction]] (vertical) |
-| **D** | Aortic valve opens | D→F [[Ventricular Ejection|ejection]] |
-| **F** | Aortic valve closes | F→A [[Isovolumic Relaxation|isovolumic relaxation]] (vertical) |
+| **A** | Mitral valve opens | A→C [[Ventricular Filling\|filling]] |
+| **C** | Mitral valve closes | C→D [[Isovolumic Contraction\|isovolumic contraction]] (vertical) |
+| **D** | Aortic valve opens | D→F [[Ventricular Ejection\|ejection]] |
+| **F** | Aortic valve closes | F→A [[Isovolumic Relaxation\|isovolumic relaxation]] (vertical) |
 
 **E** marks peak systolic LV pressure.
 
@@ -50,7 +50,7 @@ without aortic stenosis* · **[[Stroke Volume]]** (loop width) · **[[Ejection F
 
 **First Aid:** p. 292
 
-![[PV Loop Normal.jpeg]]
+![[PV Loop Normal.webp]]
 
 ![[Cardiac chamber pressures.webp]]
 *Normal systolic/diastolic pressures in every chamber and great vessel at once — the numeric baseline every PV loop and pressure tracing in this module is read against.*
@@ -70,7 +70,7 @@ without aortic stenosis* · **[[Stroke Volume]]** (loop width) · **[[Ejection F
 ![[Pressure-volume loops and valvular disease.webp|900]]
 *Pressure-volume changes in aortic stenosis/regurgitation and mitral stenosis/regurgitation.*
 
-![[Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.jpg|900]]
+![[Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.webp|900]]
 *Course-aligned supplemental visual — Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.*
 
 ## Retrieval prompts

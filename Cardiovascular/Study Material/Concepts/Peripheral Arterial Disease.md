@@ -56,7 +56,7 @@ and gangrene.*
 ![[Peripheral artery disease.webp|900]]
 *Peripheral artery disease.*
 
-![[Features of arterial, venous, and neuropathic ulcers.jpg|900]]
+![[Features of arterial, venous, and neuropathic ulcers.webp|900]]
 *Course-aligned supplemental visual — Features of arterial, venous, and neuropathic ulcers.*
 
 ![[Palpation of the arterial pulse.webp|900]]

@@ -98,7 +98,7 @@ calcification with intact commissures; **rheumatic AS adds commissural fusion**;
 single leaflet with a teardrop orifice; bicuspid AS typically shows unequal cusp sizes and a **raphe**
 (a ridge from a failure of apoptosis during leaflet separation).
 
-![[path-c28-as-etiology-comparison-gross.jpg]]
+![[path-c28-as-etiology-comparison-gross.webp]]
 *Senile calcific vs. unicuspid vs. rheumatic vs. bicuspid AS — distinguishing gross features.*
 
 **Pathophysiology:** pressure overload drives **concentric LV hypertrophy** (parallel sarcomere
@@ -108,7 +108,7 @@ cause angina. Insidious, typically decades-long progression; cardiac output even
 **“fixed”** — unable to rise with physiologic demand — and the hypertrophied ventricle eventually dilates
 into systolic failure.
 
-![[path-c28-as-concentric-lvh-histology.jpg]]
+![[path-c28-as-concentric-lvh-histology.webp]]
 *Concentric LVH — expanded myocyte cytoplasm and enlarged, boxcar-shaped nuclei vs. normal at left.*
 
 **Natural history:** symptoms (angina, exertional syncope, heart failure — in roughly that order) only

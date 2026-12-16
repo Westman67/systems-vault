@@ -64,10 +64,10 @@ blood track between the medial layers, forming a false lumen.
   followed by a vasodilator if needed. Vasodilator monotherapy may produce reflex tachycardia and
   increase shear on the tear.
 
-![[clinical-c37-slide-07.jpg|1400]]
+![[clinical-c37-slide-07.webp|1400]]
 *C37 professor slide — Stanford and DeBakey anatomy; the lecture prioritizes A = ascending.*
 
-![[path-aortic-dissection-double-barrel.jpg]]
+![[path-aortic-dissection-double-barrel.webp]]
 
 ![[Effects of anti-impulse therapy for aortic dissection.webp]]
 *Anti-impulse (beta-blocker) therapy's rationale — reducing both the magnitude and frequency of arterial shear stress on the weakened wall.*

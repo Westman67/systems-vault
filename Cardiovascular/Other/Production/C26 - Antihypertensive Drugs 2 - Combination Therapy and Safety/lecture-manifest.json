@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C26",
+  "title": "Antihypertensive Drugs 2 - Combination Therapy and Safety",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C26-1 - Antihypertensive Drugs 2 - Combination Therapy and Safety.md"
+  ],
+  "sources": [
+    {
+      "filename": "C26 Antihypertensive Drugs 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C26 Antihypertensive Drugs 2 Tran.pdf",
+      "size_bytes": 57498,
+      "sha256": "7de3027c05241e7f0e6ecee23e8d626572fa4e6bc0480fb425c60fa7b582f5a2"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C26 Antihypertensive Drugs 2 - Combination Therapy and Safety - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

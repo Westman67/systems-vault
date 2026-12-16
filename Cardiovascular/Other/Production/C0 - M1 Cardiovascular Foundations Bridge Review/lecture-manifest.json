@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C0",
+  "title": "M1 Cardiovascular Foundations Bridge Review",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/M1 Cardio Review/Lectures/C0 - M1 Cardiovascular Foundations Bridge Review.md"
+  ],
+  "sources": [
+    {
+      "filename": "C0 CARDIAC DISEASE MASTER KEY - Google Sheets.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C0 CARDIAC DISEASE MASTER KEY - Google Sheets.pdf",
+      "size_bytes": 109778,
+      "sha256": "dc5cd4a9cb457d7d7a5ac5bfd82c42e549298910b2dd8fcaec99734898fc7769"
+    },
+    {
+      "filename": "C0 Independent Review - Relevant M1 Cardiovascular-Related Material.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C0 Independent Review - Relevant M1 Cardiovascular-Related Material.pdf",
+      "size_bytes": 158553,
+      "sha256": "e78a518c4d5e8cdef1ab2a90812a2f491abd9a05136aa428479919bffc582b6b"
+    },
+    {
+      "filename": "C0 M1 Cardiovascular Foundations Bridge Review - Study Deck.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C0 M1 Cardiovascular Foundations Bridge Review - Study Deck.pdf",
+      "size_bytes": 23823932,
+      "sha256": "9e0c91bfd6292ae2a486f1df4e7bb45cbd0d165df4c8c426631f17f242d3b878"
+    },
+    {
+      "filename": "C0 M1 Cardiovascular Foundations.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C0 M1 Cardiovascular Foundations.pdf",
+      "size_bytes": 3124592,
+      "sha256": "99420e828f6f65509f7fb2091fb42c936071bb89d54c1f357cc1e6e7fb0be467"
+    },
+    {
+      "filename": "C0 Practice Questions - Cardiovascular Diseases.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C0 Practice Questions - Cardiovascular Diseases.pdf",
+      "size_bytes": 1008026,
+      "sha256": "49e89795eda302f22be23c3e4f11b9f1db12879d306dead09b9285a00f85c511"
+    },
+    {
+      "filename": "C0 Syllabus.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C0 Syllabus.pdf",
+      "size_bytes": 1201903,
+      "sha256": "1fb680e74d2c5e635779ba1f51662b2a80a8c8d0bfb098765bcc39e720b1fe41"
+    },
+    {
+      "filename": "C0 Valvular Heart Disease Stenosis and Regurgitation.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C0 Valvular Heart Disease Stenosis and Regurgitation.pdf",
+      "size_bytes": 95333,
+      "sha256": "dcc40988d174fa53cf6379010ed1d04588cfb32c27bb8206f6cb35c96411725e"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C0 M1 Cardiovascular Foundations Bridge Review - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

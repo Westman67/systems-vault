@@ -90,7 +90,7 @@ highlighted for its demonstrated benefit in African American patients with HF.
 
 ## Cardio Pictures visual atlas
 
-![[Mechanism of action- nitrates and phosphodiesterase-5 inhibitors.jpg|900]]
+![[Mechanism of action- nitrates and phosphodiesterase-5 inhibitors.webp|900]]
 *Supplemental cGMP pathway comparison for nitrates and PDE-5 inhibitors.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.

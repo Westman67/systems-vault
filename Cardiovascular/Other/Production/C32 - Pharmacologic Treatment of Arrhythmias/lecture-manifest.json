@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C32",
+  "title": "Pharmacologic Treatment of Arrhythmias",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C32-1 - Pharmacologic Treatment of Arrhythmias.md"
+  ],
+  "sources": [
+    {
+      "filename": "C32 Pharmacologic Treatment of Arrhythmias Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C32 Pharmacologic Treatment of Arrhythmias Lecture Slides.pdf",
+      "size_bytes": 6931553,
+      "sha256": "e63ca0f424af02cff33ddf1ec6f1b89d65fb94c5dd10a13f5eb8976b42558f34"
+    },
+    {
+      "filename": "C32 Pharmacologic Treatment of Arrhythmias RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C32 Pharmacologic Treatment of Arrhythmias RLS.pdf",
+      "size_bytes": 3941046,
+      "sha256": "47bce8bcf77ab35c9755c7041290ca3875b6eee229210d445dbd7ce864d13322"
+    },
+    {
+      "filename": "C32 Pharmacologic Treatment of Arrhythmias Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C32 Pharmacologic Treatment of Arrhythmias Tran.pdf",
+      "size_bytes": 65710,
+      "sha256": "b5a84d0768d4105531cb2a5c9a66774ac63aa2563733cd7db43cc6a4ec588a3f"
+    },
+    {
+      "filename": "CC32 Pharmacologic Treatment of Arrhythmias.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC32 Pharmacologic Treatment of Arrhythmias.pdf",
+      "size_bytes": 11379161,
+      "sha256": "63984db86c5394deedb1483ca4863c21c4d8dd90eb5829fdbe788001c3668e03"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C32 Pharmacologic Treatment of Arrhythmias - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

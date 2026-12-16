@@ -68,13 +68,13 @@ risk of ventricular fibrillation.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[Cardiac reentry mechanism.jpg|900]]
+![[Cardiac reentry mechanism.webp|900]]
 *Course-aligned supplemental visual — Cardiac reentry mechanism.*
 
-![[Pathophysiology of typical atrioventricular nodal reentrant tachycardia (AVNRT).jpg|900]]
+![[Pathophysiology of typical atrioventricular nodal reentrant tachycardia (AVNRT).webp|900]]
 *Course-aligned supplemental visual — Pathophysiology of typical atrioventricular nodal reentrant tachycardia (AVNRT).*
 
-![[WPW Acessory PAthway.jpg|900]]
+![[WPW Acessory PAthway.webp|900]]
 *Course-aligned supplemental visual — WPW Acessory PAthway.*
 
 

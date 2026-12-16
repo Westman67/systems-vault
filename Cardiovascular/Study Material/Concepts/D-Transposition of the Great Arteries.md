@@ -15,7 +15,7 @@ Ventriculoarterial discordance connects the RV to the aorta and the LV to the pu
 creating **parallel** rather than serial circuits. Survival requires mixing through an ASD/PFO, PDA,
 and/or VSD.
 
-![[clinical-c39-slide-088.jpg|1400]]
+![[clinical-c39-slide-088.webp|1400]]
 *C39 professor figure: parallel D-TGA circulations.*
 
 High-yield newborn pattern: severe first-day cyanosis, little/no murmur, poor hyperoxia response,
@@ -23,7 +23,7 @@ normal-sized heart with a narrow mediastinal “egg-on-a-string” appearance. M
 PGE₁; perform balloon atrial septostomy if atrial mixing is inadequate; definitive treatment is an
 arterial switch with coronary reimplantation.
 
-![[clinical-c39-slide-100.jpg|1400]]
+![[clinical-c39-slide-100.webp|1400]]
 *C39 professor arterial-switch reconstruction.*
 
 <!-- cardio-pictures-2026-08-12:start -->

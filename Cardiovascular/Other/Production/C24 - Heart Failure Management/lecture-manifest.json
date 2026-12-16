@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C24",
+  "title": "Heart Failure Management",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C24-1 - Clinical Cardiology - Heart Failure Management.md"
+  ],
+  "sources": [
+    {
+      "filename": "C24 Clinical Cardiology 3 (Heart Failure Management) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C24 Clinical Cardiology 3 (Heart Failure Management) Lecture Slides.pdf",
+      "size_bytes": 25071431,
+      "sha256": "23e962465c7da5f9770e1ec4af7d5e69a48c09499c6f0e40574debf42735ec5c"
+    },
+    {
+      "filename": "C24 Clinical Cardiology 3 (Heart Failure Management) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C24 Clinical Cardiology 3 (Heart Failure Management) RLS.pdf",
+      "size_bytes": 5852388,
+      "sha256": "e120a99b82ebe14ff88414b67e8dac2c0dac629c7d3fe2dfd70bedc81843da8f"
+    },
+    {
+      "filename": "C24 Clinical Cardiology 3 (Heart Failure Management) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C24 Clinical Cardiology 3 (Heart Failure Management) Tran.pdf",
+      "size_bytes": 97126,
+      "sha256": "c84fad5461a7d0b6bb96b07bd3c5eee93994044a5a6a2a8c9fcc92ed66f8fab1"
+    },
+    {
+      "filename": "CC24 Clinical Cardiology 3 (Heart Failure Management).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC24 Clinical Cardiology 3 (Heart Failure Management).pdf",
+      "size_bytes": 39650887,
+      "sha256": "3578315e26267d2ab07c7c3e8c6a3feb93174b19c43a531ed33b8176ab0a0059"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C24 Heart Failure Management - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

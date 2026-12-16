@@ -48,7 +48,7 @@ $$\text{L-arginine} + \text{O}_2 \xrightarrow{\textbf{eNOS}} \textbf{NO} + \text
 | Trigger | Route to eNOS | Note |
 |---|---|---|
 | **Acetylcholine** | Endothelial **muscarinic receptors** | **Endothelium-DEPENDENT** — the basis of the clinical test |
-| **Shear stress** | Direct mechanotransduction | **[[Flow-Induced Dilation|Flow-induced dilation]]** — abolished by **L-NAME** |
+| **Shear stress** | Direct mechanotransduction | **[[Flow-Induced Dilation\|Flow-induced dilation]]** — abolished by **L-NAME** |
 | **Metabolic demand (coronary)** | One of four metabolic mediators | With **K<sub>ATP</sub>**, **H₂O₂**, **adenosine** |
 
 > [!important] Because NO is lipid-soluble it crosses freely

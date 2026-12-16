@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C16",
+  "title": "Nutrition and Cardiovascular Disease",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Nutrition and Cardiovascular Disease/Lectures/C16-1 - Nutrition and Cardiovascular Disease.md"
+  ],
+  "sources": [
+    {
+      "filename": "C16 Nutrition Cardiovascular Disease Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C16 Nutrition Cardiovascular Disease Lecture Slides.pdf",
+      "size_bytes": 86524383,
+      "sha256": "7a0704c37f18b2249bbc4b6feb467e79f44500beb59d6a56afcc293c0728dff7"
+    },
+    {
+      "filename": "C16 Nutrition Cardiovascular Disease RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C16 Nutrition Cardiovascular Disease RLS.pdf",
+      "size_bytes": 11036075,
+      "sha256": "186a55eec51a162e7b2f1c7a0b2c4932f7f7138682f41db25de31ddf6df0537f"
+    },
+    {
+      "filename": "C16 Nutrition Cardiovascular Disease Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C16 Nutrition Cardiovascular Disease Tran.pdf",
+      "size_bytes": 568071,
+      "sha256": "a248d894a33a81ba6c4da59bdcf94903f0dd55a86f76c2f3656819b055acf618"
+    },
+    {
+      "filename": "CC16 Nutrition Cardiovascular Disease 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC16 Nutrition Cardiovascular Disease 2.pdf",
+      "size_bytes": 102288212,
+      "sha256": "7db314cf7098558f89b376e0b9108111848c9bb7818f8da366cf1f4ca122e153"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C16 Nutrition and Cardiovascular Disease - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

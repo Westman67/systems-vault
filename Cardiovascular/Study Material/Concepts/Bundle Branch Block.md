@@ -69,7 +69,7 @@ Extends the [[Cardiac Conduction System]] below the His bundle.
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-![[LBBB vs RBBB EKG comp.jpeg|900]]
+![[LBBB vs RBBB EKG comp.webp|900]]
 *Supplemental reference — LBBB vs RBBB.*
 
 ![[Left Bundle Branch Block EKG vs. Normal EKG.webp|900]]

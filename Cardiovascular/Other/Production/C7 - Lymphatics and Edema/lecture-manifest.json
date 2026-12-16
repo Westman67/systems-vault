@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C7",
+  "title": "Lymphatics and Edema",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Lymphatic System/Lectures/C7-1 - Lymphatic System - Anatomy, Lymph Formation and Flow.md",
+    "Med School Vault 7:24/Modules/Lymphatic System/Lectures/C7-2 - Lymphatic System - Edema and Capillary Filtration.md"
+  ],
+  "sources": [
+    {
+      "filename": "C7 Lymphatics (Physiology) Lecture Slides 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C7 Lymphatics (Physiology) Lecture Slides 2.pdf",
+      "size_bytes": 4337530,
+      "sha256": "5dcd8de13a233ba7d9fd0c8059b6c65e3d9557c92375b2e70352dfeb688c2b45"
+    },
+    {
+      "filename": "C7 Lymphatics (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C7 Lymphatics (Physiology) Lecture Slides.pdf",
+      "size_bytes": 1075470,
+      "sha256": "ccca65219a89f690b7ad466269d6c1cb687edb9a6abde979c1b50ccae881722f"
+    },
+    {
+      "filename": "C7 Lymphatics (Physiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C7 Lymphatics (Physiology) Tran.pdf",
+      "size_bytes": 22121,
+      "sha256": "44f110fd822677c1a49d26925052adcd8b22c07418b65134bf98756475f8fcdd"
+    },
+    {
+      "filename": "CC7 C7 Lymphatics (Physiology).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC7 C7 Lymphatics (Physiology).pdf",
+      "size_bytes": 5582652,
+      "sha256": "6c154a9c4a4188dd42f8257674f142612149d46d4bad9043a71c13ae1d70d9ab"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C7 Lymphatics and Edema - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

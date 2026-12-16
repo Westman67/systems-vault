@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C43",
+  "title": "Mystery Patient Case Discussion",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 4 - Pericardial, Congenital, EKG Workshop and Final Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": true,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C43-1 - Clinical Cardiology - Mystery Patient Case Discussion.md"
+  ],
+  "sources": [
+    {
+      "filename": "C43 Mystery Patient Discussion Questions.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Clinical Cardiology/Attachments/C43 Mystery Patient Discussion Questions.pdf",
+      "size_bytes": 455210,
+      "sha256": "97abf786ff7ca3cbb5916aea0c0d9698900c5a86c94a1663dde0f4f9a9a893d0"
+    },
+    {
+      "filename": "C43 Mystery Patient RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Clinical Cardiology/Attachments/C43 Mystery Patient RLS.pdf",
+      "size_bytes": 6376303,
+      "sha256": "a26c2d42fa3c41f774d6fcdf2dd671d68776c4f3a01741eacfd0e73013cc4478"
+    },
+    {
+      "filename": "C43 Mystery Patient Sample Written Note.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Clinical Cardiology/Attachments/C43 Mystery Patient Sample Written Note.pdf",
+      "size_bytes": 110214,
+      "sha256": "3c9780687883d22406013decd25846e46725782289999179e7af4ad9caeddf4c"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C43 Mystery Patient Case Discussion - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Source-limited session preserved faithfully from legacy Vault Complete ledger (no spoken transcript supplied)."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

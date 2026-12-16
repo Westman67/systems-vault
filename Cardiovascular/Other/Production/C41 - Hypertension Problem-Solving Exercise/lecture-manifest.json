@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C41",
+  "title": "Hypertension Problem-Solving Exercise",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 4 - Pericardial, Congenital, EKG Workshop and Final Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": true,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C41-1 - Hypertension Problem-Solving Exercise.md"
+  ],
+  "sources": [
+    {
+      "filename": "C41 Hypertension Lecture Slides - Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Attachments/C41 Hypertension Lecture Slides - Tran.pdf",
+      "size_bytes": 303034,
+      "sha256": "c32c14a593e63444cd40cd1cd6d2f87cd1ae6f29aff55c0b620e02dcbebc92e2"
+    },
+    {
+      "filename": "C41 Hypertension RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Attachments/C41 Hypertension RLS.pdf",
+      "size_bytes": 2663427,
+      "sha256": "10aad8cf46a19d306a064f037213310026fbfc4de6d0d7c876b81cbfb515fd8c"
+    },
+    {
+      "filename": "CC41 Hypertension.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC41 Hypertension.pdf",
+      "size_bytes": 3149640,
+      "sha256": "1d19e671873b8fa30bfb72eae427ec2c29367e92a93b93654ca44848dfb2841c"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C41 Hypertension Problem-Solving Exercise - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Source-limited session preserved faithfully from legacy Vault Complete ledger (no spoken transcript supplied)."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

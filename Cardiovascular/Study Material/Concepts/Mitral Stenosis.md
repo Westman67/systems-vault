@@ -79,7 +79,7 @@ calcification, plus **commissural fusion** (not just leaflet thickening) — pro
 shortened, sometimes fused. Isolated mitral involvement in ~75% of rheumatic valve disease; combined
 mitral+aortic in ~25%; pulmonic involvement is essentially never seen.
 
-![[path-c28-ms-fish-mouth-gross.jpg]]
+![[path-c28-ms-fish-mouth-gross.webp]]
 *Chronic rheumatic mitral stenosis — the classic “fish-mouth” orifice, viewed from the left atrium.*
 
 **Pathophysiology, in pathology terms:** pure MS is a **diastolic filling problem with a structurally

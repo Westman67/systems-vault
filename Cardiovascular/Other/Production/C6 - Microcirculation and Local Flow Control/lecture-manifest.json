@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C6",
+  "title": "Microcirculation and Local Flow Control",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Microcirculation/Lectures/C6-1 - Microcirculation - Structure and Transcapillary Exchange.md",
+    "Med School Vault 7:24/Modules/Microcirculation/Lectures/C6-2 - Microcirculation - Control of Local Blood Flow.md",
+    "Med School Vault 7:24/Modules/Microcirculation/Lectures/C6-3 - Microcirculation - Coronary Circulation.md"
+  ],
+  "sources": [
+    {
+      "filename": "C6 Microcirculation (Physiology) Lecture Slides 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C6 Microcirculation (Physiology) Lecture Slides 2.pdf",
+      "size_bytes": 6289370,
+      "sha256": "84b3903e27a4bcc3be50f8e30ca15b8917db0f88ca184c466633c8f73988fda2"
+    },
+    {
+      "filename": "C6 Microcirculation (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C6 Microcirculation (Physiology) Lecture Slides.pdf",
+      "size_bytes": 3433120,
+      "sha256": "2e08b3770d3da9cbd587209a37d48ca84f16750ab33bb9565c7ef47a1add5c04"
+    },
+    {
+      "filename": "C6 Microcirculation Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C6 Microcirculation Tran.pdf",
+      "size_bytes": 40269,
+      "sha256": "e26af9078d3b9ad7dc8a5558776b1c30d160e4810fb8ad4bb6585f3a2ffce072"
+    },
+    {
+      "filename": "CC6 Microcirculation.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC6 Microcirculation.pdf",
+      "size_bytes": 11023760,
+      "sha256": "f6df0345491cbd033c281f16956a12732c7ad858b0afd81f1d162b2e14be8509"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C6 Microcirculation and Local Flow Control - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

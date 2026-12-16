@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C34",
+  "title": "Cardiovascular Pathology Case-Based Correlation Exercise",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C34-1 - Cardiovascular Pathology - Case-Based Correlation Exercise.md"
+  ],
+  "sources": [
+    {
+      "filename": "C34 Cardiovascular Pathology Extracted Study Guide.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C34 Cardiovascular Pathology Extracted Study Guide.pdf",
+      "size_bytes": 204571,
+      "sha256": "2269165da8c84421e172d5e9d2f90034f4cc8b736151eca81b3531dc1acc6a23"
+    },
+    {
+      "filename": "C34 Cardiovascular Pathology Module Exercise (Case-Based Discussions) Bacteriology Review.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C34 Cardiovascular Pathology Module Exercise (Case-Based Discussions) Bacteriology Review.pdf",
+      "size_bytes": 797773,
+      "sha256": "75afcb0b27aa58c06348428f47425830c7f8445a648b578b11772fa596298659"
+    },
+    {
+      "filename": "C34 Cardiovascular Pathology Module Exercise (Case-Based Discussions) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C34 Cardiovascular Pathology Module Exercise (Case-Based Discussions) RLS.pdf",
+      "size_bytes": 6318208,
+      "sha256": "295bad2033b0458e636375cb11902c521704dde54170a5d520b9ceb9c33308ec"
+    },
+    {
+      "filename": "C34 Cardiovascular Pathology Module Exercise (Case-Based Discussions) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C34 Cardiovascular Pathology Module Exercise (Case-Based Discussions) Tran.pdf",
+      "size_bytes": 53071,
+      "sha256": "dc0c438d339cf3d29a9d966edccca6b4357070016c2a8e44c231e872c64749c0"
+    },
+    {
+      "filename": "C34 Cardiovascular Pathology Module Exercise (Case-Based Discussions).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C34 Cardiovascular Pathology Module Exercise (Case-Based Discussions).pdf",
+      "size_bytes": 8932984,
+      "sha256": "ddaa1e896abdb40716262e52796627d7e151212764c3cb9294c6421d56878738"
+    },
+    {
+      "filename": "CC34 Cardiovascular Pathology Module Exercise (Case-Based Discussions).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC34 Cardiovascular Pathology Module Exercise (Case-Based Discussions).pdf",
+      "size_bytes": 60231973,
+      "sha256": "2f05babea0580a542cf51a66f3c204e4891d7efd5f0fe21b3eb8ddaddda252e5"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C34 Cardiovascular Pathology Case-Based Correlation Exercise - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

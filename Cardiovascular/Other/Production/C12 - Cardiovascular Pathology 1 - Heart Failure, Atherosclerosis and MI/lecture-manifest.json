@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C12",
+  "title": "Cardiovascular Pathology 1 - Heart Failure, Atherosclerosis and MI",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C12-1 - Cardiovascular Pathology - Heart Failure.md",
+    "Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C12-2 - Cardiovascular Pathology - Atherosclerosis and Ischemic Syndromes.md",
+    "Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C12-3 - Cardiovascular Pathology - Myocardial Infarction Pathology and Complications.md"
+  ],
+  "sources": [
+    {
+      "filename": "C12 Cardiovascular Pathology 1 (Overview and Ischemic Disease) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C12 Cardiovascular Pathology 1 (Overview and Ischemic Disease) Lecture Slides.pdf",
+      "size_bytes": 19683189,
+      "sha256": "b94ae5bb8e60cb65c08a2c5124d52e94f4fbff162e70845bce87e9a05e4ce4d9"
+    },
+    {
+      "filename": "C12 Cardiovascular Pathology 1 (Overview and Ischemic Disease) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C12 Cardiovascular Pathology 1 (Overview and Ischemic Disease) Tran.pdf",
+      "size_bytes": 373011,
+      "sha256": "970a802ebc840ee87bacac89753404872b8075be6a4f422c23bc0c32cc946e9b"
+    },
+    {
+      "filename": "C12 - Cardiovascular Pathology 1 (slides).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Attachments/C12 - Cardiovascular Pathology 1 (slides).pdf",
+      "size_bytes": 4214726,
+      "sha256": "32cfec9da2142f4ff38420c5bead7f041e8ef6ab551cc1b1097e67d6a05444ea"
+    },
+    {
+      "filename": "C12 - Cardiovascular Pathology 1 (transcript).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Cardiovascular Pathology/Attachments/C12 - Cardiovascular Pathology 1 (transcript).pdf",
+      "size_bytes": 952666,
+      "sha256": "71de6aaaa0db99af58306bac9ad6872ff2520bf18b97f3974816454f37054f6a"
+    },
+    {
+      "filename": "CC12 Cardiovascular Pathology 1 (Overview and Ischemic Disease).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC12 Cardiovascular Pathology 1 (Overview and Ischemic Disease).pdf",
+      "size_bytes": 21055329,
+      "sha256": "385997633782478b98dc04d3a25d2ed710cadb26c46bc3264ae8c3a572a38c59"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C12 Cardiovascular Pathology 1 - Heart Failure, Atherosclerosis and MI - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

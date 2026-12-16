@@ -78,7 +78,7 @@ Echo is the routine bedside tool for **EF (SV/EDV)**, computed from chamber volu
 [[Echocardiographic Views|standard views]]; **3D imaging** improves volumetric accuracy over geometric 2D
 estimates. EF is the standard measure of systolic function and the HFrEF/HFpEF divide (see [[Heart Failure]]).
 
-![[PV Loop Normal.jpeg]]
+![[PV Loop Normal.webp]]
 *The normal LV pressure-volume loop — EF = SV/EDV read directly off it.*
 
 ## In Clinical Cardiology (C15)

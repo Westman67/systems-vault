@@ -60,7 +60,7 @@ C39 identifies VSD as the **most common congenital heart defect** and perimembra
 common anatomic type. A small restrictive defect can be loud because jet velocity is high; a large defect
 may be quieter but causes pulmonary overcirculation, LV volume load, failure to thrive, and CHF as PVR falls.
 
-![[clinical-c39-slide-030.jpg|1400]]
+![[clinical-c39-slide-030.webp|1400]]
 *C39 professor clinical pattern of a hemodynamically important VSD.*
 
 Management ranges from observation of a small defect to anticongestive/growth support and selected

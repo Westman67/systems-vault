@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C8",
+  "title": "Venous System",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Venous System/Lectures/C8-1 - Venous System - Features of the Venous System.md",
+    "Med School Vault 7:24/Modules/Venous System/Lectures/C8-2 - Venous System - Physiological Factors Regulating Venous Return.md"
+  ],
+  "sources": [
+    {
+      "filename": "C8 Venous System (Physiology) Lecture Slides 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C8 Venous System (Physiology) Lecture Slides 2.pdf",
+      "size_bytes": 1395012,
+      "sha256": "d18f21d4df9f248ab26948d1227a17a0ddcb99849d8912043c0ec771c43ed885"
+    },
+    {
+      "filename": "C8 Venous System (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C8 Venous System (Physiology) Lecture Slides.pdf",
+      "size_bytes": 2550310,
+      "sha256": "dfc6704f72fb7ce6d563aea0bc90db7103e8aa73095a47f8163654883232c58a"
+    },
+    {
+      "filename": "C8 Venous System Tran copy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C8 Venous System Tran copy.pdf",
+      "size_bytes": 26472,
+      "sha256": "8f2320a22d744b7f3a546ac87020f90ca9dcbb9f763f93fc88bcfeb152dbe4e3"
+    },
+    {
+      "filename": "CC8 Venous System.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC8 Venous System.pdf",
+      "size_bytes": 4171711,
+      "sha256": "9bdeede61a3e3b5b2456edaef39f2dc683405f4d44bc648c3bc387428c0cd63b"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C8 Venous System - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

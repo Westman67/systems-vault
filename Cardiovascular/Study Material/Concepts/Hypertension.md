@@ -61,12 +61,12 @@ alcohol, end-organ damage — visualized directly and non-invasively via **fundo
 
 **First Aid:** p. 304 (treatment p. 321; hypertensive emergency p. 323). Arteriolosclerosis p. 306.
 
-![[path-hyaline-arteriolosclerosis.jpg]]
+![[path-hyaline-arteriolosclerosis.webp]]
 *Hyaline arteriolosclerosis — homogeneous pink hyaline thickening of renal arterioles.*
 
-![[path-hyperplastic-arteriolosclerosis.jpg]]
+![[path-hyperplastic-arteriolosclerosis.webp]]
 
-![[path-malignant-hypertension-fibrinoid.jpg]]
+![[path-malignant-hypertension-fibrinoid.webp]]
 *Malignant hypertension — labeled fibrinoid necrosis of a small renal vessel.*
 
 ![[path-bp-regulation-schematic.webp]]
@@ -105,7 +105,7 @@ alcohol, end-organ damage — visualized directly and non-invasively via **fundo
 ![[Classification of hypertension in adults.webp|900]]
 *Supplemental reference — Classification of hypertension in adults.*
 
-![[Hypertension fact sheet.jpeg|900]]
+![[Hypertension fact sheet.webp|900]]
 *Supplemental reference — Hypertension fact sheet.*
 
 | Pattern | In-office BP | Out-of-office BP |
@@ -119,10 +119,10 @@ Source visual: [[Interpretation of blood pressure readings.webp]]
 ![[Lifestyle changes for managing hypertension.webp|900]]
 *Course-aligned supplemental visual — Lifestyle changes for managing hypertension.*
 
-![[Managment of hypertensive crisis.jpg|900]]
+![[Managment of hypertensive crisis.webp|900]]
 *Supplemental reference — Managment of hypertensive crisis.*
 
-![[String of beads sign in fibromuscular dysplasia.jpg|900]]
+![[String of beads sign in fibromuscular dysplasia.webp|900]]
 *Course-aligned supplemental visual — String of beads sign in fibromuscular dysplasia.*
 
 

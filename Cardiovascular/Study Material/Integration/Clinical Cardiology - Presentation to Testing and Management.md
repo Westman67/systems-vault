@@ -108,19 +108,19 @@ constraint → lower stroke volume/output → compensatory venous pressure rise*
 effusion can therefore cause tamponade while a much larger slowly accumulating effusion may initially
 remain tolerated.
 
-![[clinical-c38-slide-26.jpg|1400]]
+![[clinical-c38-slide-26.webp|1400]]
 *C38 professor RLS figure — diffuse pericarditis ECG changes compared with regional infarction.*
 
-![[clinical-c38-slide-22.jpg|1400]]
+![[clinical-c38-slide-22.webp|1400]]
 *C38 professor RLS figure — pressure-volume behavior explains why accumulation rate dominates tamponade risk.*
 
-![[clinical-c38-slide-33.jpg|1400]]
+![[clinical-c38-slide-33.webp|1400]]
 *C38 professor RLS figure — JVP waveform distinctions across normal, tamponade and constriction.*
 
-![[clinical-c38-slide-35.jpg|1400]]
+![[clinical-c38-slide-35.webp|1400]]
 *C38 professor RLS figure — ventricular interdependence during inspiration produces pulsus paradoxus.*
 
-![[Cardiac tamponade.jpg|900]]
+![[Cardiac tamponade.webp|900]]
 *Supplemental Cardio Pictures summary; the C38 professor figures above remain first-line.*
 
 > [!info] Cardio Pictures supplement
@@ -144,10 +144,10 @@ structural intervention in one decision path:
 | What should be controlled first? | Both heart rate and pressure drive propagation | IV beta blocker **before** vasodilator to avoid reflex tachycardia |
 | Is this chronic aneurysm rather than acute dissection? | Size, growth rate, inherited/bicuspid substrate and need for concurrent AVR | Serial TTE/CTA/MRA or elective repair at the C37 course thresholds |
 
-![[clinical-c37-slide-07.jpg|1400]]
+![[clinical-c37-slide-07.webp|1400]]
 *C37 professor slide — Stanford and DeBakey anatomy; the lecture's retrieval rule is A = ascending.*
 
-![[clinical-c37-slide-10.jpg|1400]]
+![[clinical-c37-slide-10.webp|1400]]
 *C37 professor slide — the acute management split and the source-specific aneurysm thresholds.*
 
 The first C37 case then tests a critical distinction: severe abdominal pain after catheterization
@@ -266,16 +266,16 @@ repair/replacement/TAVR decision**
 ![[Classification of acute heart failure.webp|900]]
 *Course-aligned supplemental visual — Classification of acute heart failure.*
 
-![[Classification of shock.jpg|900]]
+![[Classification of shock.webp|900]]
 *Course-aligned supplemental visual — Classification of shock.*
 
-![[Clinical features of infective endocarditis.jpg|900]]
+![[Clinical features of infective endocarditis.webp|900]]
 *Course-aligned supplemental visual — Clinical features of infective endocarditis.*
 
 ![[Clinical features of shock.webp|900]]
 *Course-aligned supplemental visual — Clinical features of shock.*
 
-![[Features of arterial, venous, and neuropathic ulcers.jpg|900]]
+![[Features of arterial, venous, and neuropathic ulcers.webp|900]]
 *Course-aligned supplemental visual — Features of arterial, venous, and neuropathic ulcers.*
 
 ![[Management of cardiogenic shock.webp|900]]

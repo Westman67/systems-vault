@@ -11,7 +11,7 @@ cssclasses:
 # Cardiovascular Drugs
 
 > [!note]
-> This first-pass migration uses high-yield **drug and drug-class references** from C10, C18–19, C22–23, C25–26, C29, and C32. Class notes retain the generic examples, mechanisms, selection rules, toxicities, monitoring, and reversal logic taught in the course.
+> This index catalogs all **26 standalone Cardiovascular drug & drug-class notes** (`C10`, `C18–19`, `C22–23`, `C25–26`, `C29`, `C32`, `C41`). For the side-by-side **F / A / C Drug–Condition Matrix**, reversal/monitoring tables, and Mermaid treatment trees, open **[[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Cardiovascular - Drug Comparator]]**.
 
 ## Autonomic and rate control
 

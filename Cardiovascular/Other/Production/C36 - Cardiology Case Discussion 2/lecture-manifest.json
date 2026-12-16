@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C36",
+  "title": "Cardiology Case Discussion 2",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": true,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C36-1 - Clinical Cardiology - Cardiology Case Discussion 2.md"
+  ],
+  "sources": [
+    {
+      "filename": "C36 Cardiology Case Discussion 2 Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C36 Cardiology Case Discussion 2 Notes.pdf",
+      "size_bytes": 3497215,
+      "sha256": "e88ed02423af4934b0be3ea7be6cded6081c8ff794dda05484dd6aa1b93d8e0e"
+    },
+    {
+      "filename": "C36 Cardiology Case Discussion 2 Prep.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C36 Cardiology Case Discussion 2 Prep.pdf",
+      "size_bytes": 684397,
+      "sha256": "bd1ef08499c1aeed4f7f5ff4e9f5cbfdc291cecdd5504246aa3215128f1f9955"
+    },
+    {
+      "filename": "C36 Cardiology Case Discussion 2 RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C36 Cardiology Case Discussion 2 RLS.pdf",
+      "size_bytes": 4001545,
+      "sha256": "3a7fd36fb58349fc80814ff0a3b60ae0958b32cada7f5d43fac4f5c5ce734d1a"
+    },
+    {
+      "filename": "CC36 Cardiovascular Pathology Module Exercise (Case-Based Discussions).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC36 Cardiovascular Pathology Module Exercise (Case-Based Discussions).pdf",
+      "size_bytes": 60033349,
+      "sha256": "1aab3cc65ca330d2f3450fe60fc363d7e7008e802a39e57fbe9e77a14ac8fd21"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C36 Cardiology Case Discussion 2 - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Source-limited session preserved faithfully from legacy Vault Complete ledger (no spoken transcript supplied)."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

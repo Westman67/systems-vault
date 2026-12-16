@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C4",
+  "title": "Cardiac Output and Venous Return",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiac Output and Venous Return/Lectures/C4-1 - Cardiac Output and Venous Return - Basic Concepts and Measurements.md",
+    "Med School Vault 7:24/Modules/Cardiac Output and Venous Return/Lectures/C4-2 - Cardiac Output and Venous Return - Factors Affecting Cardiac Output.md",
+    "Med School Vault 7:24/Modules/Cardiac Output and Venous Return/Lectures/C4-3 - Cardiac Output and Venous Return - Vascular and Cardiac Function Curves.md",
+    "Med School Vault 7:24/Modules/Cardiac Output and Venous Return/Lectures/C4-4 - Cardiac Output and Venous Return - Integrated Examples.md"
+  ],
+  "sources": [
+    {
+      "filename": "C4 Cardiac Output and Venous Return - Practice Questions (with answers).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C4 Cardiac Output and Venous Return - Practice Questions (with answers).pdf",
+      "size_bytes": 225726,
+      "sha256": "22e5106a63d69249726614bbb016469403c49c81d4162309602dfedf105bff46"
+    },
+    {
+      "filename": "C4 Cardiac Output and Venous return (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C4 Cardiac Output and Venous return (Physiology) Lecture Slides.pdf",
+      "size_bytes": 2350713,
+      "sha256": "6e7a6fe82ec0f560f7faeab82d0178de2f2bd4115632dcce8780c0732b28d0d0"
+    },
+    {
+      "filename": "C4 Cardiac Output and Venous return (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C4 Cardiac Output and Venous return (Physiology) RLS.pdf",
+      "size_bytes": 19097099,
+      "sha256": "dca863cab010a634d700f6c6203f2058853fa100062d2de2cc6718fbcaae25a4"
+    },
+    {
+      "filename": "C4 Cardiac Output and Venous return (Physiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C4 Cardiac Output and Venous return (Physiology) Tran.pdf",
+      "size_bytes": 115560,
+      "sha256": "8d41b0595690a3c50f456bc0a1aa13d0b9a7bd9598d90618a2cbb86ccefcba1b"
+    },
+    {
+      "filename": "CC4 Cardiac Output and Venous Return.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC4 Cardiac Output and Venous Return.pdf",
+      "size_bytes": 2783778,
+      "sha256": "a92447829c1ddf722700021a67161f4d907b8654b46bdf873a00b7cdd90ee6da"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C4 Cardiac Output and Venous Return - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

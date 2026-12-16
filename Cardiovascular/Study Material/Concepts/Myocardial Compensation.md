@@ -36,7 +36,7 @@ wall thickness *h***.
 | | **Concentric hypertrophy** | **Eccentric hypertrophy** |
 |---|---|---|
 | **Trigger** | Chronic **pressure** overload | Chronic **volume** overload |
-| **Examples** | [[Aortic Stenosis|Aortic stenosis]], hypertension | Transfusion / volume loading, regurgitant valve |
+| **Examples** | [[Aortic Stenosis\|Aortic stenosis]], hypertension | Transfusion / volume loading, regurgitant valve |
 | **Geometry** | **↑ wall thickness**, little change in chamber volume | **↑ chamber volume**, with wall thickening to match |
 | **Laplace term corrected** | ↑P offset by **↑h** (radius may fall slightly) | ↑R offset by **↑h** |
 | **Functional consequence** | Limits the wall strain of the greater developed pressure | Allows **greater preloads and larger SV** |
@@ -83,7 +83,7 @@ chamber dilation) vs. **concentric** (pressure overload) hypertrophy, both norma
 [[Law of Laplace]] until fibrosis and diastolic dysfunction make it maladaptive — which is why HF therapy
 blocks the neurohormonal drivers of remodeling.
 
-![[Athlete Heart Adaptation.jpeg]]
+![[Athlete Heart Adaptation.webp]]
 *Physiologic vs. pathologic cardiac remodeling*
 
 ## Cardio Pictures visual atlas

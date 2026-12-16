@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C14",
+  "title": "Vascular Pathology",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C14-1 - Cardiovascular Pathology - Vascular Pathology.md"
+  ],
+  "sources": [
+    {
+      "filename": "C14 Vascular Pathology Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C14 Vascular Pathology Lecture Slides.pdf",
+      "size_bytes": 40660726,
+      "sha256": "f97b0bde2f94e4310a5046820a5f2e4e3962c00978d1c60c1acf6cacbd3656a9"
+    },
+    {
+      "filename": "C14 Vascular Pathology RLS Extra Slides Text.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C14 Vascular Pathology RLS Extra Slides Text.pdf",
+      "size_bytes": 228250,
+      "sha256": "2792ed178d037d267a144f31911e5937e03f982a372c321ee38ae337e9fc10b7"
+    },
+    {
+      "filename": "C14 Vascular Pathology RLS Extra Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C14 Vascular Pathology RLS Extra Slides.pdf",
+      "size_bytes": 16387558,
+      "sha256": "83e33f27a3545bbaffd80b3c793b731830c7f233838f65ac6399df19c772144c"
+    },
+    {
+      "filename": "C14 Vascular Pathology RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C14 Vascular Pathology RLS.pdf",
+      "size_bytes": 49519327,
+      "sha256": "cd44690db7091e073b7a87d77a8b5683abacc47511e613e574d7493b1a985f31"
+    },
+    {
+      "filename": "C14 Vascular Pathology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C14 Vascular Pathology Tran.pdf",
+      "size_bytes": 278901,
+      "sha256": "64131349331b21a8364282fc1489260513eef3e38df50b9b96e7189697cd5b9e"
+    },
+    {
+      "filename": "CC14 Vascular Pathology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC14 Vascular Pathology.pdf",
+      "size_bytes": 199779993,
+      "sha256": "8a0093e7d4de2d6d269d7996df37503a58614107dadabe8caa7260f59f44b6ea"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C14 Vascular Pathology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

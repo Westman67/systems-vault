@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C3",
+  "title": "Events of the Cardiac Cycle",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiac Cycle/Lectures/C3-1 - Events of the Cardiac Cycle - Wiggers Diagram.md",
+    "Med School Vault 7:24/Modules/Cardiac Cycle/Lectures/C3-2 - Events of the Cardiac Cycle - Pressure-Volume Loop.md"
+  ],
+  "sources": [
+    {
+      "filename": "C3 Cardiac Cycle (PV Loop) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C3 Cardiac Cycle (PV Loop) Tran.pdf",
+      "size_bytes": 18773,
+      "sha256": "2b7b02a282b316861f20f476433ac861290dc2f82574196db6c423f4c6c637cf"
+    },
+    {
+      "filename": "C3 Cardiac Cycle (Physiology) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C3 Cardiac Cycle (Physiology) Lecture Slides.pdf",
+      "size_bytes": 848670,
+      "sha256": "375e89405033f30556286e0e505e33aa62ffb883e7bd5a3be440a43870ade13e"
+    },
+    {
+      "filename": "C3 Cardiac Cycle (Physiology) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C3 Cardiac Cycle (Physiology) RLS.pdf",
+      "size_bytes": 10989267,
+      "sha256": "046f2aa967aff97eeddf165825ea53d02fd97c0980af8185980a3d5f194a8be8"
+    },
+    {
+      "filename": "C3 Cardiac Cycle (Wiggers Diagram) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C3 Cardiac Cycle (Wiggers Diagram) Tran.pdf",
+      "size_bytes": 23306,
+      "sha256": "6ca1148c49cc808d73233bf58198a3d7ab950c6a07a21cb5564c7289b2497e12"
+    },
+    {
+      "filename": "C3 Cardiac Cycle - Practice Questions (with answers).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C3 Cardiac Cycle - Practice Questions (with answers).pdf",
+      "size_bytes": 1272052,
+      "sha256": "16f1ca2365f8b8d640b1f346756e6ae4319ccf6f7d0051d5acf9ce20edd43bfa"
+    },
+    {
+      "filename": "CC3 Cardiac Cycle.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC3 Cardiac Cycle.pdf",
+      "size_bytes": 13564640,
+      "sha256": "58c663f5a627bfcb4142f9c9c5ddff21d849896ded2537121a20c063925f8114"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C3 Events of the Cardiac Cycle - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

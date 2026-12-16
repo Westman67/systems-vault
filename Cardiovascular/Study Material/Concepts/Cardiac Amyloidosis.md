@@ -61,7 +61,7 @@ failure/conduction block**. The supplied sequence is:
 5. treat congestion and conduction disease (permanent pacemaker in this case);
 6. consider the named TTR stabilizers tafamidis/acoramidis or silencer vutrisiran.
 
-![[clinical-c37-slide-49.jpg|1400]]
+![[clinical-c37-slide-49.webp|1400]]
 *C37 professor slide — light-chain exclusion, positive PYP scan, genotype and ATTR-specific treatment categories.*
 
 **First Aid:** p. 315 (restrictive/infiltrative cardiomyopathy category; no direct ATTR workflow entry).

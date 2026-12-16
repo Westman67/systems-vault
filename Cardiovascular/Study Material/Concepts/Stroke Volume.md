@@ -87,7 +87,7 @@ rate plus equal SV means equal [[Cardiac Output|CO]]. Enforced by
 [[Frank-Starling Law of the Heart|Starling's Law]]. The exception: with an **incompetent valve**, total
 ejected volume exceeds *forward* output by the regurgitant fraction.
 
-![[PV Loop Normal.jpeg]]
+![[PV Loop Normal.webp]]
 *SV = EDV − ESV, read directly off the normal pressure-volume loop.*
 
 ![[SV and cO Determinants.webp]]

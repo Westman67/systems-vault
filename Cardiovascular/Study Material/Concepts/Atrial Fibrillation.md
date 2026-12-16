@@ -33,7 +33,7 @@ C30 separates three decisions: acute stability/cardioversion, rate versus rhythm
 prevention using CHA₂DS₂-VASc and patient context. Pulmonary-vein isolation and left-atrial-appendage
 occlusion target different problems and are not interchangeable.
 
-![[clinical-c30-slide-29.jpg|1400]]
+![[clinical-c30-slide-29.webp|1400]]
 *The professor's AF summary: recognition, risks, evaluation, and treatment domains.*
 
 ## C36 case application
@@ -42,7 +42,7 @@ C36 applies the framework to a 73-year-old with symptomatic irregularly irregula
 case separates echocardiographic/thyroid and selected ischemic workup, rate-versus-rhythm strategy,
 and a second thromboembolic-risk pathway rather than treating “normal rate” as complete management.
 
-![[clinical-c36-slide-17.jpg|1400]]
+![[clinical-c36-slide-17.webp|1400]]
 *The C36 RLS stroke-risk table used in the AF case; see the source-limited lecture for its supplied framework.*
 
 ## Cardio Pictures visual atlas

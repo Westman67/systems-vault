@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C23",
+  "title": "Anticoagulants, Thrombolytics and Antiplatelet Drugs",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C23-1 - Anticoagulants Thrombolytics and Antiplatelet Drugs.md"
+  ],
+  "sources": [
+    {
+      "filename": "C23 Anticoagulants, Thrombolytics & Anti-Platelet Drugs RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C23 Anticoagulants, Thrombolytics & Anti-Platelet Drugs RLS.pdf",
+      "size_bytes": 1642065,
+      "sha256": "5b01c090052d78e9dcfd9d05673e987099113b7cd57477a0d958a0cc03e3da8a"
+    },
+    {
+      "filename": "C23 Anticoagulants, Thrombolytics & Anti-Platelet Drugs Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C23 Anticoagulants, Thrombolytics & Anti-Platelet Drugs Tran.pdf",
+      "size_bytes": 81274,
+      "sha256": "8d153af0bcf0de4aecd1773071459bb7661e405cd3f56887dcae8660711295ad"
+    },
+    {
+      "filename": "CC23 Anticoagulants, Thrombolytics & Anti-Platelet Drugs.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC23 Anticoagulants, Thrombolytics & Anti-Platelet Drugs.pdf",
+      "size_bytes": 4139158,
+      "sha256": "b0f4ed4a068049462977cf4cd8a9373d93f155b0daec94fe702e5a2662535375"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C23 Anticoagulants, Thrombolytics and Antiplatelet Drugs - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

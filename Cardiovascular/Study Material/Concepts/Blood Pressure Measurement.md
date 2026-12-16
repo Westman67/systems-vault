@@ -47,8 +47,8 @@ pressure.** The five BP categories on the slide are the **American Heart Associa
 |---|---|
 | **Systolic (SP)** | Highest aortic pressure in systole |
 | **Diastolic (DP)** | Lowest aortic pressure in diastole |
-| **[[Pulse Pressure|Pulse pressure (PP)]]** | **SP − DP** |
-| **[[Mean Arterial Pressure|MABP]]** | **DP + ⅓ PP** — *not* the SP/DP average |
+| **[[Pulse Pressure\|Pulse pressure (PP)]]** | **SP − DP** |
+| **[[Mean Arterial Pressure\|MABP]]** | **DP + ⅓ PP** — *not* the SP/DP average |
 
 **Worked: 120/90** → **PP = 30, MABP = 100.**
 

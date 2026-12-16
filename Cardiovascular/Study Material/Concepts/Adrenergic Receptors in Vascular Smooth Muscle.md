@@ -23,7 +23,7 @@ cssclasses:
 
 | Receptor          | Agonist potency | Effect                                                                                                                                                                                                                      |
 | ----------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **α₁-adrenergic** | NE >> Epi       | Generally **contraction**, via [[Receptor-Dependent Calcium Release|receptor-operated release of Ca²⁺]]                                                                                                                    |
+| **α₁-adrenergic** | NE >> Epi       | Generally **contraction**, via [[Receptor-Dependent Calcium Release\|receptor-operated release of Ca²⁺]]                                                                                                                    |
 | **α₂-adrenergic** | NE >> Epi       | **Pre-synaptic**: may inhibit adrenergic nerve function. **Post-synaptic** α₂ receptors have also been detected on VSM and mediate contraction (possibly by releasing Ca²⁺ via lowering cAMP — the handout marks this "??") |
 | **β₂-adrenergic** | Epi >> NE       | **Relaxation**, by increasing cyclic AMP                                                                                                                                                                                    |
 

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C21",
+  "title": "Cardiomyopathies",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C21-1 - Cardiovascular Pathology - Cardiomyopathies.md"
+  ],
+  "sources": [
+    {
+      "filename": "C21 Cardiovascular Pathology 2 (Cardiomyopathy) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C21 Cardiovascular Pathology 2 (Cardiomyopathy) Lecture Slides.pdf",
+      "size_bytes": 3570039,
+      "sha256": "d9795e70a039f56ba402dd436e2d997fc437e183ab5ef1b457787ab11c960419"
+    },
+    {
+      "filename": "C21 Cardiovascular Pathology 2 (Cardiomyopathy) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C21 Cardiovascular Pathology 2 (Cardiomyopathy) RLS.pdf",
+      "size_bytes": 18085706,
+      "sha256": "ec666b29ffef93f99103acb8424553674df947eacb00dd2bfdca0944d69d4bd5"
+    },
+    {
+      "filename": "C21 Cardiovascular Pathology 2 (Cardiomyopathy) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C21 Cardiovascular Pathology 2 (Cardiomyopathy) Tran.pdf",
+      "size_bytes": 112053,
+      "sha256": "66bca681758fad97c9d3771829c42ac67e8ba87176b9d9f133435aac00b19772"
+    },
+    {
+      "filename": "C21 Extra Slide - Amyloid.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C21 Extra Slide - Amyloid.pdf",
+      "size_bytes": 81606,
+      "sha256": "8603dfb1987e5971f4882f30cd3d7aa6a47dbf7c04851b05924ef80539f6ba48"
+    },
+    {
+      "filename": "CC21 Cardiovascular Pathology 2 (Cardiomyopathy).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC21 Cardiovascular Pathology 2 (Cardiomyopathy).pdf",
+      "size_bytes": 34954355,
+      "sha256": "ee26e445f99c6caae99c8655fa72c0190063e0d579a9fb3b410e71afdb2fcaae"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C21 Cardiomyopathies - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

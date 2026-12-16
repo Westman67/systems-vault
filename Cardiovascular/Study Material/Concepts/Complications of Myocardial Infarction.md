@@ -85,7 +85,7 @@ strength — though it can occur anywhere from **day 1 to day 7**. Rupture withi
 is unusual. **Most patients who die soon after an MI die of ventricular fibrillation instead of
 rupture** — rupture with pericardial tamponade is the less common terminal event.
 
-![[path-c34-mi-gross-rupture.jpg]]
+![[path-c34-mi-gross-rupture.webp]]
 *A lateral-wall MI with full-thickness rupture and hemorrhage dissecting to the epicardium — this
 particular case ruptured unusually early, ~24 hours post-infarct.*
 
@@ -119,10 +119,10 @@ correlated against this gross image.
 ![[Myocardial infarction complications.webp|900]]
 *Post-infarction complications organized by timing, presentation, and pathology.*
 
-![[ECG findings in complications of acute myocardial infarction.jpg|900]]
+![[ECG findings in complications of acute myocardial infarction.webp|900]]
 *Course-aligned supplemental visual — ECG findings in complications of acute myocardial infarction.*
 
-![[Timeline of most common post myocardial infarction complications.jpg|900]]
+![[Timeline of most common post myocardial infarction complications.webp|900]]
 *Course-aligned supplemental visual — Timeline of most common post myocardial infarction complications.*
 
 <!-- cardio-pictures-2026-08-12:start -->

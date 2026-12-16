@@ -17,7 +17,7 @@ blood passes through the ductus venosus to the IVC/right atrium. Preferential st
 foramen ovale supplies the left heart, coronary arteries, and brain. Because fetal PVR is high, most
 RV output bypasses the lungs through the ductus arteriosus.
 
-![[clinical-c39-slide-015.jpg|1400]]
+![[clinical-c39-slide-015.webp|1400]]
 *C39 professor figure: parallel fetal circulation and the three bypass pathways.*
 
 At birth, placental separation raises SVR and lung expansion lowers PVR. LA pressure then exceeds RA

@@ -91,8 +91,8 @@ the combined effects of vasodilator and vasoconstrictor responses."*
 
 | **Vasoconstriction (↑ tone)** | **Vasodilation (↓ tone)** |
 |---|---|
-| **[[Neurogenic Tone|Sympathetic nerve activity, 1–2 Hz]]** | **Metabolites** |
-| **[[Myogenic Response|Myogenic constriction]]** | **[[Flow-Induced Dilation|Endothelium-dependent vasodilator responses]]** — *"Very important"* |
+| **[[Neurogenic Tone\|Sympathetic nerve activity, 1–2 Hz]]** | **Metabolites** |
+| **[[Myogenic Response\|Myogenic constriction]]** | **[[Flow-Induced Dilation\|Endothelium-dependent vasodilator responses]]** — *"Very important"* |
 | Humoral factors | Humoral factors |
 
 Annotated: *"The basal tone of arterioles forms the major component of TPR."*

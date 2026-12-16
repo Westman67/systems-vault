@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C5",
+  "title": "Hemodynamics",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Hemodynamics/Lectures/C5-1 - Hemodynamics - General Information and Flow-Velocity.md",
+    "Med School Vault 7:24/Modules/Hemodynamics/Lectures/C5-2 - Hemodynamics - Ohms Law, Blood Flow and Blood Pressure.md",
+    "Med School Vault 7:24/Modules/Hemodynamics/Lectures/C5-3 - Hemodynamics - Flow Resistance and Vessel Arrangement.md",
+    "Med School Vault 7:24/Modules/Hemodynamics/Lectures/C5-4 - Hemodynamics - Compliance and Pulse Pressure.md"
+  ],
+  "sources": [
+    {
+      "filename": "C5 Hemodynamics (Physiology) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C5 Hemodynamics (Physiology) Tran.pdf",
+      "size_bytes": 92302,
+      "sha256": "fe8d1a4cfe0f3965c4361ea66d8c014ce4e9a2de32f958e2b6e77c421bdc5a50"
+    },
+    {
+      "filename": "C5 Hemodynamics Lecture Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C5 Hemodynamics Lecture Notes.pdf",
+      "size_bytes": 3580372,
+      "sha256": "bc9bc70bf0fcb8536671367d8fe759a3abef938357546c50d7b40a1bc7c0d3f1"
+    },
+    {
+      "filename": "C5 Hemodynamics Lecture Slides (3).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C5 Hemodynamics Lecture Slides (3).pdf",
+      "size_bytes": 6329644,
+      "sha256": "3bf34b5701bcb6fa7c3c0490f0ce31eb0db44e10419d243c841bc9d1793af363"
+    },
+    {
+      "filename": "CC5 Hemodynamics.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC5 Hemodynamics.pdf",
+      "size_bytes": 13070507,
+      "sha256": "0e5e08bdd6567879574bb624d0f4e908ec790a4bf6195ef75504ec5f83e80416"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C5 Hemodynamics - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

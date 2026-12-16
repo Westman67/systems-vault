@@ -34,11 +34,11 @@ earlier blocks did not use. They are what let you say *why* preload and contract
 
 | Volume | Definition |
 |---|---|
-| **End-diastolic volume (EDV)** | Volume in the ventricle at the end of diastole, when the mitral (L) or tricuspid (R) valve closes. **This determines [[Preload|preload]]** — it represents the maximal wall stress at end-diastole |
+| **End-diastolic volume (EDV)** | Volume in the ventricle at the end of diastole, when the mitral (L) or tricuspid (R) valve closes. **This determines [[Preload\|preload]]** — it represents the maximal wall stress at end-diastole |
 | **EDV_max** | The **maximum** volume that can enter the ventricle — reached when the diastolic reserve is zero. Set by ventricular pressure and compliance. **Not rigidly fixed**: more of a *virtual* volume, since further pressure can always add a little more |
-| **End-systolic volume (ESV)** | Volume remaining at the end of systole. **Smaller with low [[Afterload|afterload]] or high [[Contractility|contractility]]** |
-| **Residual volume (RV)** | The **minimum** attainable end-systolic volume. The walls cannot collapse on themselves, so some blood always remains. Generally fixed for a given heart — but **can change with [[Myocardial Compensation|hypertrophy or remodeling]]** |
-| **[[Stroke Volume|Stroke volume]] (SV)** | **EDV − ESV** |
+| **End-systolic volume (ESV)** | Volume remaining at the end of systole. **Smaller with low [[Afterload\|afterload]] or high [[Contractility\|contractility]]** |
+| **Residual volume (RV)** | The **minimum** attainable end-systolic volume. The walls cannot collapse on themselves, so some blood always remains. Generally fixed for a given heart — but **can change with [[Myocardial Compensation\|hypertrophy or remodeling]]** |
+| **[[Stroke Volume\|Stroke volume]] (SV)** | **EDV − ESV** |
 
 ## The two reserves
 
@@ -91,7 +91,7 @@ C8 uses RV volumes to explain how **cardiac activity changes RAP** and thus veno
 - **Right heart failure** → **↑RVESV → ↑RVEDV → ↑RVDP → ↑RAP** → gradient falls → **↓VR**.
 
 
-![[PV Loop Normal.jpeg]]
+![[PV Loop Normal.webp]]
 *EDV, ESV and the reserves read directly off the normal pressure-volume loop.*
 
 ## Appears in

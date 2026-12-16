@@ -79,7 +79,7 @@ together, with reflex ↑SVR.*
 ![[Shock Flowchart.webp|900]]
 *Supplemental bedside organizer using temperature and jugular venous pressure to narrow shock physiology. These findings are not perfectly specific; confirm with the hemodynamic pattern and clinical context.*
 
-![[Classification of shock.jpg|900]]
+![[Classification of shock.webp|900]]
 *Course-aligned supplemental visual — Classification of shock.*
 
 ![[Clinical features of shock.webp|900]]

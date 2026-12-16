@@ -27,7 +27,7 @@ Four methods appear in the C4 materials.
 | **Doppler echocardiography** | Doppler shift of sound returning from blood crossing the aortic valve gives velocity (cm/s); integrated over one cycle → **VTI** (velocity-time integral, cm, also called *stroke distance*); × **aortic cross-sectional area** (cm²) → **SV** (cm³); × HR → CO | The common method. Transcutaneous, trans-oesophageal, or — most often — **2-D echocardiography** |
 | **Indicator dilution** | Bolus of **indocyanine green** into the RA; a probe in the aorta records concentration over time. $A = CO \times \int_{t_1}^{t_2} C\,dt$ | The **C(t) curve must be extrapolated** to exclude dye **recirculating** past the probe a second time |
 | **Thermodilution** | Same mathematics, **cold saline** instead of dye | Basis of CO measurement with a **Swan-Ganz** (pulmonary artery) catheter |
-| **[[Fick Principle|Fick principle]]** | Conservation of mass for oxygen | Traditionally the **"gold standard"** |
+| **[[Fick Principle\|Fick principle]]** | Conservation of mass for oxygen | Traditionally the **"gold standard"** |
 
 ## In Cardiac Output and Venous Return
 

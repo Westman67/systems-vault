@@ -28,7 +28,7 @@ cssclasses:
 |---|---|
 | **Independent of** | **Neural and humoral controls** |
 | **Endothelium** | **INdependent** |
-| **Mediated primarily by** | **The [[Myogenic Response|myogenic response]]** |
+| **Mediated primarily by** | **The [[Myogenic Response\|myogenic response]]** |
 
 ## The logic
 

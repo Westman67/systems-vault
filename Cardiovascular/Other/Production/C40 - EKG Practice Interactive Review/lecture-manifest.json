@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C40",
+  "title": "EKG Practice Interactive Review",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 4 - Pericardial, Congenital, EKG Workshop and Final Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Electrocardiography/Lectures/C40-1 - EKG Practice Interactive Review.md"
+  ],
+  "sources": [
+    {
+      "filename": "C40-1 - EKG Practice Interactive Review (slides).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Electrocardiography/Attachments/C40-1 - EKG Practice Interactive Review (slides).pdf",
+      "size_bytes": 6189231,
+      "sha256": "2d5b14ccdfb7c7c32c4106fd1efeb59e9399d08cdd5c2261f3f741048c697326"
+    },
+    {
+      "filename": "C40-1 - EKG Practice Interactive Review (transcript).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Med School Vault 7:24/Modules/Electrocardiography/Attachments/C40-1 - EKG Practice Interactive Review (transcript).pdf",
+      "size_bytes": 72509,
+      "sha256": "28c0401d6a91ff67816026f5ec6a678ff9b69fa853aeb8d4dec95268551e3782"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C40 EKG Practice Interactive Review - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

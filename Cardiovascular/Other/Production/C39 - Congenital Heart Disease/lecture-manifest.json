@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C39",
+  "title": "Congenital Heart Disease",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 4 - Pericardial, Congenital, EKG Workshop and Final Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C39-1 - Clinical Cardiology - Congenital Heart Disease.md"
+  ],
+  "sources": [
+    {
+      "filename": "C39 Congenital Heart Disease - Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C39 Congenital Heart Disease - Part 1 Tran.pdf",
+      "size_bytes": 89714,
+      "sha256": "0a936b301384809f7c32fc76d18bebd2a12b34df37366da3db9e53c3c687b2e4"
+    },
+    {
+      "filename": "C39 Congenital Heart Disease - Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C39 Congenital Heart Disease - Part 2 Tran.pdf",
+      "size_bytes": 69198,
+      "sha256": "1b153842fb0191e8c23457588186f41f935926d26e31e5578716de53c0bc6e87"
+    },
+    {
+      "filename": "C39 Congenital Heart Disease Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C39 Congenital Heart Disease Lecture Slides.pdf",
+      "size_bytes": 31855219,
+      "sha256": "6dfe6c5aeea74eb7afaecd25994607cc737be13252b5fc2600f6e94c0dd366b6"
+    },
+    {
+      "filename": "C39 Congenital Heart Disease Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C39 Congenital Heart Disease Notes.pdf",
+      "size_bytes": 424607,
+      "sha256": "f6bced3bf3c90ab130fe61159c58291d49a63cdf7f08f37e0d242ea3c480153e"
+    },
+    {
+      "filename": "C39 Congenital Heart Disease RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C39 Congenital Heart Disease RLS.pdf",
+      "size_bytes": 13482729,
+      "sha256": "6a333c9539f3057911131d3e870257de73934236231e1099873f1a90165d286a"
+    },
+    {
+      "filename": "CC39 Congenital Heart Disease.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC39 Congenital Heart Disease.pdf",
+      "size_bytes": 65377678,
+      "sha256": "3180b952081fdb3a75c44dd5d92a512658476610fa80c32f94dadaf506634125"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C39 Congenital Heart Disease - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

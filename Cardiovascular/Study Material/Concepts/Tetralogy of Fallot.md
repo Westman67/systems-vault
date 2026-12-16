@@ -51,7 +51,7 @@ C39 derives all four features from anterior conal-septal malalignment: RV outflo
 overriding aorta, and secondary RVH. Cyanosis severity is driven mainly by the degree of RV outflow
 obstruction. Associated 22q11.2 deletion/DiGeorge syndrome and right aortic arch are emphasized.
 
-![[clinical-c39-slide-078.jpg|1400]]
+![[clinical-c39-slide-078.webp|1400]]
 *C39 professor anatomy and conal-septal mechanism.*
 
 A hypercyanotic spell is treated by raising SVR and/or lowering PVR/reducing dynamic RVOT obstruction:

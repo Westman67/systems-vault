@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C1",
+  "title": "Cardiac and Vascular Muscle",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 1 - Physiology and Foundations",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiac and Vascular Muscle/Lectures/C1-CM1 - Cardiac Muscle Structure and EC Coupling.md",
+    "Med School Vault 7:24/Modules/Cardiac and Vascular Muscle/Lectures/C1-CM2 - Regulation of Contractile Force - Preload.md",
+    "Med School Vault 7:24/Modules/Cardiac and Vascular Muscle/Lectures/C1-CM3 - Regulation of Contractile Force - Contractility.md",
+    "Med School Vault 7:24/Modules/Cardiac and Vascular Muscle/Lectures/C1-VSM1 - VSM Excitation-Contraction Coupling.md",
+    "Med School Vault 7:24/Modules/Cardiac and Vascular Muscle/Lectures/C1-VSM2 - Regulation of VSM Tone.md"
+  ],
+  "sources": [
+    {
+      "filename": "C1  Cardiac Muscle - RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1  Cardiac Muscle - RLS.pdf",
+      "size_bytes": 15689222,
+      "sha256": "750e96c4a653190bda4d14e287c0cfede94215617d464251310c7f9864a5aa42"
+    },
+    {
+      "filename": "C1  Vascular Smooth Muscle - Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1  Vascular Smooth Muscle - Lecture Slides.pdf",
+      "size_bytes": 269397,
+      "sha256": "d2c1b7ce244671282f467d3f598179a8186c83167a45a65237e91c04310b99e7"
+    },
+    {
+      "filename": "C1  Vascular Smooth Muscle - RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1  Vascular Smooth Muscle - RLS.pdf",
+      "size_bytes": 1221222,
+      "sha256": "a22cf8165accd6a5a664089bdbdfc12e5adac1406990e4ebf04a1ae20255241f"
+    },
+    {
+      "filename": "C1 Cardiac Muscle - Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Cardiac Muscle - Lecture Slides.pdf",
+      "size_bytes": 2774957,
+      "sha256": "924b89c9a4c177543f55ebefb3a31eef4a6cf26f7acdadd2afe21ebe9b844d8b"
+    },
+    {
+      "filename": "C1 Cardiac Muscle - Practice Questions (with answers).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Cardiac Muscle - Practice Questions (with answers).pdf",
+      "size_bytes": 133876,
+      "sha256": "fd86ce4739cff28f050b6794ccf875555a7d430d828f2812967bfc15a33eda0e"
+    },
+    {
+      "filename": "C1 Cardiac Muscle Contractility Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Cardiac Muscle Contractility Tran.pdf",
+      "size_bytes": 14017,
+      "sha256": "1206998d77c40c881010c50d34365c6c6602005a1ac99ab2d9b18c5d301bb3fa"
+    },
+    {
+      "filename": "C1 Cardiac Muscle Preload Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Cardiac Muscle Preload Tran.pdf",
+      "size_bytes": 15232,
+      "sha256": "1a0fe3764c550b2eca0b899c0c294f8ee5048ce1c9583ca41707f517558dd287"
+    },
+    {
+      "filename": "C1 Cardiac Muscle-Structure and EC Coupling Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Cardiac Muscle-Structure and EC Coupling Tran.pdf",
+      "size_bytes": 14351,
+      "sha256": "cee9fee4becbecc7f12f9977e110e34e114122b03b1df466149ccff7fd5e23bd"
+    },
+    {
+      "filename": "C1 Cardiac and Vascular Muscle - (Physiology) Obj.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Cardiac and Vascular Muscle - (Physiology) Obj.pdf",
+      "size_bytes": 89271,
+      "sha256": "e9a0fd5e2b327d4f8e69fd54e029b835503c426eb846000a1131b5a06349fd21"
+    },
+    {
+      "filename": "C1 Vascular Smooth Muscle - Practice Questions (with answer key).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Vascular Smooth Muscle - Practice Questions (with answer key).pdf",
+      "size_bytes": 34618,
+      "sha256": "b680d0480f65b20c3363c35588e4a13461ff2400585711109aa5bfac542128e4"
+    },
+    {
+      "filename": "C1 Vascular Smooth Muscle--Regulation of VSM Tone Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Vascular Smooth Muscle--Regulation of VSM Tone Tran.pdf",
+      "size_bytes": 19276,
+      "sha256": "a5e6ba502df17f19d3ddf23274fc662cec637ccd012764fd8790b53c832a283a"
+    },
+    {
+      "filename": "C1 Vascular Smooth Muscle-VSM EC Coupling Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C1 Vascular Smooth Muscle-VSM EC Coupling Tran.pdf",
+      "size_bytes": 15758,
+      "sha256": "be327b0b6167faae1ec8973601ceda72d3c81b38f439e211cd45cb274a4e69e9"
+    },
+    {
+      "filename": "CC1 Cardiac and Vascular Muscle.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC1 Cardiac and Vascular Muscle.pdf",
+      "size_bytes": 21809709,
+      "sha256": "4440a8af29e00593d1ea456d41df6f76104975ee242c7a03b672a523947bbde4"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C1 Cardiac and Vascular Muscle - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

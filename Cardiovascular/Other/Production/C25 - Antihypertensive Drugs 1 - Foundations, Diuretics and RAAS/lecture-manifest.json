@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C25",
+  "title": "Antihypertensive Drugs 1 - Foundations, Diuretics and RAAS",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C25-1 - Antihypertensive Drugs 1 - Foundations Diuretics and RAAS.md"
+  ],
+  "sources": [
+    {
+      "filename": "C25 AntiHypertensive Drugs 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C25 AntiHypertensive Drugs 1 Tran.pdf",
+      "size_bytes": 74387,
+      "sha256": "3da668d4e62c3ed5f1d85479335d5af888eff9f65a091c0a659d275bdf33daef"
+    },
+    {
+      "filename": "C25 and C26 AntiHypertensive Drugs RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C25 and C26 AntiHypertensive Drugs RLS.pdf",
+      "size_bytes": 1624266,
+      "sha256": "7252161d4c43bac3e5f468c954f5905863873b9021b447dd43b60a66389d9a87"
+    },
+    {
+      "filename": "CC25 and CC26 AntiHypertensive Drugs.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC25 and CC26 AntiHypertensive Drugs.pdf",
+      "size_bytes": 1999235,
+      "sha256": "4aed1d6b2f8626cbfdbe56346ebc94b9e71db20f2cf141865cdd0c60d8b663ca"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C25 Antihypertensive Drugs 1 - Foundations, Diuretics and RAAS - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

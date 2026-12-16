@@ -30,7 +30,7 @@ promote this reaction at an existing clot.
 - Tranexamic acid and ε-aminocaproic acid oppose fibrinolysis by preventing plasminogen activation;
   aprotinin directly inhibits plasmin and other proteases.
 
-![[c23-professor-slide-24.jpg|1400]]
+![[c23-professor-slide-24.webp|1400]]
 
 ![[Fibrinolytic pathway.webp]]
 *The full pathway in one diagram — streptokinase/tPA/urokinase activate plasminogen to plasmin, which digests both fibrinogen and fibrin clot; aminocaproic acid blocks the same activation step.*

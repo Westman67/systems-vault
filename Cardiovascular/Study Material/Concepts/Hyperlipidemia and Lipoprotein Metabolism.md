@@ -27,7 +27,7 @@ determines which pharmacologic mechanism is most useful.
 C29 maps the Fredrickson phenotypes to LDL- versus triglyceride-directed therapy and uses the LDL
 receptor as the common endpoint linking statins, ezetimibe, bile-acid sequestrants, and PCSK9 blockade.
 
-![[cvpharm-c29-slide-03.jpg|1400]]
+![[cvpharm-c29-slide-03.webp|1400]]
 *Lipoprotein origin, processing, and receptor-mediated clearance.*
 
 ## In Clinical Cardiology

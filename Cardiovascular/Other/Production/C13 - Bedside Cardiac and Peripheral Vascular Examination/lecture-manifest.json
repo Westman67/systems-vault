@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C13",
+  "title": "Bedside Cardiac and Peripheral Vascular Examination",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C13-1 - Clinical Cardiology - Bedside Cardiac and Peripheral Vascular Exam.md"
+  ],
+  "sources": [
+    {
+      "filename": "C13 Clinical Cardiology - Principles of Bedside Examination RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C13 Clinical Cardiology - Principles of Bedside Examination RLS.pdf",
+      "size_bytes": 3666598,
+      "sha256": "433e53a4bcab47ead5be33e03d2a74f96135d27a3b929bb66f8739e691ea5963"
+    },
+    {
+      "filename": "C13 Clinical Cardiology - Principles of Bedside Examination Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C13 Clinical Cardiology - Principles of Bedside Examination Tran.pdf",
+      "size_bytes": 1074837,
+      "sha256": "b4839cb1ee6015318cc52c43de033be788ec76256c03983d701619fc22927d27"
+    },
+    {
+      "filename": "CC13 Clinical Cardiology - Principles of Bedside Examination.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC13 Clinical Cardiology - Principles of Bedside Examination.pdf",
+      "size_bytes": 6150698,
+      "sha256": "028802f78699f164f59b14f1761799d905addaa7a741c822104a8f1467bb6634"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C13 Bedside Cardiac and Peripheral Vascular Examination - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

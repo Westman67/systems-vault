@@ -43,10 +43,10 @@ Tests the [[Baroreceptor Reflex]]; compare the tilt-table test for [[Orthostatic
 ![[Valsalva 2.webp]]
 *The four phases of the Valsalva maneuver and their physiological effects.*
 
-![[Valsalva Actual.jpg]]
+![[Valsalva Actual.webp]]
 *The Valsalva maneuver technique — breath-hold and strain against a closed glottis.*
 
-![[Valsalva Key.jpeg]]
+![[Valsalva Key.webp]]
 *MAP and HR across the maneuver — the overshoot and reflex bradycardia on release.*
 
 ![[Valsalva Manuever Hemodynamic.webp]]

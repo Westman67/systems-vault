@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C22",
+  "title": "Pharmacologic Treatment of Heart Failure",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pharmacology/Lectures/C22-1 - Pharmacologic Treatment of Heart Failure.md"
+  ],
+  "sources": [
+    {
+      "filename": "C22 Pharmacologic Treatment of Heart Failure Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C22 Pharmacologic Treatment of Heart Failure Lecture Slides.pdf",
+      "size_bytes": 10124505,
+      "sha256": "4a4356fbdd8e744d5f70a4d1f166a455dc05c0d277caadc31797fc6b7f0ca41e"
+    },
+    {
+      "filename": "C22 Pharmacologic Treatment of Heart Failure RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C22 Pharmacologic Treatment of Heart Failure RLS.pdf",
+      "size_bytes": 2569542,
+      "sha256": "d9d63a8db209e5e38c5b662d005c1e43cb64da198bc726d2b941eb3ae2935d36"
+    },
+    {
+      "filename": "C22 Pharmacologic Treatment of Heart Failure Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C22 Pharmacologic Treatment of Heart Failure Tran.pdf",
+      "size_bytes": 136954,
+      "sha256": "9ee28f22943588de03cac92000092e34b30be0849f77b067e8767813d155f14c"
+    },
+    {
+      "filename": "CC22 Pharmacologic Treatment of Heart Failure.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC22 Pharmacologic Treatment of Heart Failure.pdf",
+      "size_bytes": 13920469,
+      "sha256": "6c9aa5b0bbcf3cc3f8fb210a731847e5af06a8484922a4286cbd67705ae5566a"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C22 Pharmacologic Treatment of Heart Failure - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

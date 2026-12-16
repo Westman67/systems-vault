@@ -57,7 +57,7 @@ central, irregular, wavy bar with fine radiating wisps, resembling a caterpillar
 section (a different appearance in cross-section). Aschoff bodies are classically **perivascular** and
 can occur anywhere in the heart; finding one is diagnostic (pathognomonic) for acute rheumatic fever.
 
-![[path-c28-rf-aschoff-body-anitschkow-cell.jpg]]
+![[path-c28-rf-aschoff-body-anitschkow-cell.webp]]
 *Aschoff body with Anitschkow ("caterpillar") cells, longitudinal and cross-section.*
 
 **Acute valve lesions:** small, verrucous (wart-like), sterile **non-infectious thrombotic

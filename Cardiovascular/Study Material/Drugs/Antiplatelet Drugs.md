@@ -31,7 +31,7 @@ making them especially relevant to platelet-rich arterial thrombosis.
 The shared toxicity is hemorrhage. Clopidogrel/prasugrel require metabolic activation and act
 irreversibly; ticagrelor acts reversibly without prodrug activation.
 
-![[c23-professor-slide-28.jpg|1400]]
+![[c23-professor-slide-28.webp|1400]]
 *C23 — platelet signaling pathways and antiplatelet targets.*
 
 ![[Antiplatelet medications.webp]]
@@ -51,7 +51,7 @@ irreversibly; ticagrelor acts reversibly without prodrug activation.
 
 ## Cardio Pictures supplement
 
-![[Mechanism of action- drugs acting against primary hemostasis.jpg|900]]
+![[Mechanism of action- drugs acting against primary hemostasis.webp|900]]
 ![[Overview of antiplatelet agents.webp|900]]
 *Supplemental platelet-pathway mechanism and class comparison.*
 

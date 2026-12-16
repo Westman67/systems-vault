@@ -48,7 +48,7 @@ cssclasses:
 ![[ECG effects of common electrolyte abnormalities.webp]]
 *Electrolyte-driven ST/T and interval changes — hyperkalemia's peaked T waves, hypokalemia's ST depression/U waves, and the magnesium/calcium interval effects.*
 
-![[EKG Depression.jpeg]]
+![[EKG Depression.webp]]
 *Where the ST segment comes from (the AP plateau) and how deviation is actually measured — the J point and J-60 point, referenced to the PR-segment baseline.*
 
 ## Cardio Pictures visual atlas

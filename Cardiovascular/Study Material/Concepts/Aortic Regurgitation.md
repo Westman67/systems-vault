@@ -109,7 +109,7 @@ histologically often **myxoid/myxomatous degeneration** (glycosaminoglycan/prote
 the spongiosa, sometimes the fibrosa). Endocarditis-driven AR instead shows direct infectious tissue
 destruction, not myxomatous change.
 
-![[path-c28-ar-dilated-root-gross.jpg]]
+![[path-c28-ar-dilated-root-gross.webp]]
 *A dilated aortic root — leaflets pulled apart, unable to coapt centrally.*
 
 **Acute vs. chronic timing is the key pathophysiologic split:** acute AR (e.g. sudden endocarditis-
@@ -117,7 +117,7 @@ driven leaflet destruction) gives the non-compliant LV no time to adapt — imme
 medical/surgical emergency. Chronic AR allows **eccentric LV hypertrophy** to compensate for the
 rising volume load.
 
-![[path-c28-ar-pathophysiology-eccentric-lvh.jpg]]
+![[path-c28-ar-pathophysiology-eccentric-lvh.webp]]
 *Chronic AR — eccentric LV hypertrophy and dilation compensating for chronic volume overload.*
 
 **Why wide pulse pressure threatens the coronaries specifically:** since coronary perfusion occurs

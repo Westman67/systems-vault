@@ -100,7 +100,7 @@ because adequate filling requires abnormally high pressure.
 ![[Differential diagnosis of major cardiomyopathies.webp|900]]
 *Supplemental reference — Differential diagnosis of major cardiomyopathies.*
 
-![[Overview of cardiomyopathies.jpg|900]]
+![[Overview of cardiomyopathies.webp|900]]
 *Course-aligned supplemental visual — Overview of cardiomyopathies.*
 
 

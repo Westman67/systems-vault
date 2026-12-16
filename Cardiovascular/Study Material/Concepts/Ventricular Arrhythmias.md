@@ -72,7 +72,7 @@ C36 works a regular wide-complex tachycardia in a patient with prior MI, scar, r
 syncope and low pressure as VT until clarified. The long-term question then separates scar-channel
 ablation from ICD/CRT assessment.
 
-![[clinical-c36-slide-43.jpg|1400]]
+![[clinical-c36-slide-43.webp|1400]]
 *The supplied C36 scar/re-entry substrate figure linking prior infarct morphology to monomorphic VT.*
 
 ## Cardio Pictures visual atlas

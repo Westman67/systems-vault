@@ -52,7 +52,7 @@ severely stenotic beforehand.
 ![[path-vulnerable-vs-stable-plaque.webp]]
 *Vulnerable plaque (thin cap, large lipid core) vs stable plaque (thick fibrous cap).*
 
-![[path-plaque-rupture-thrombosis-gross.jpg]]
+![[path-plaque-rupture-thrombosis-gross.webp]]
 *Acute coronary thrombosis superimposed on a ruptured plaque with focal cap disruption — tissue factor exposure in action.*
 
 ## In Clinical Cardiology (C17)

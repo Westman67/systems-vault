@@ -28,7 +28,7 @@ cycles.
 
 | **Right side — inspiration** | **Left side — inspiration** |
 |---|---|
-| Intrathoracic pressure falls, so pressure inside the RA and intrathoracic venae cavae falls → **RAP falls** (visible as transient dips in RAP and [[Jugular Venous Pulse|JVP]]) | The pulmonary veins **and** the LA are **both** intrathoracic, so the ΔP driving flow into the LA is **unchanged** |
+| Intrathoracic pressure falls, so pressure inside the RA and intrathoracic venae cavae falls → **RAP falls** (visible as transient dips in RAP and [[Jugular Venous Pulse\|JVP]]) | The pulmonary veins **and** the LA are **both** intrathoracic, so the ΔP driving flow into the LA is **unchanged** |
 | ΔP between the **extra**-thoracic veins and the RA therefore **rises** | Instead, the fall in intrathoracic pressure **raises transmural pressure** across the pulmonary vessels — they expand |
 | → **VR to the RA rises** (seen as increased SVC flow) | → blood **pools in the expanded pulmonary vessels** rather than continuing to the LA |
 | → **RV stroke volume and CO rise** (Frank-Starling) | → **VR to the LA falls → LV SV and CO fall** |

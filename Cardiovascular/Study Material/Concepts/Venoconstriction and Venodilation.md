@@ -27,8 +27,8 @@ vaso-constriction and vaso-dilation, which alter arteriolar **resistance**.
 >
 > | Prefix | Vessel | Changes | Moves |
 > |---|---|---|---|
-> | **Vaso**- | **Arterioles** | [[Total Peripheral Resistance|TPR]] | the **slope** of the [[Vascular Function Curve|vascular function curve]] |
-> | **Veno**- | **Veins** | container **capacity** | the **height** — [[Mean Circulatory Pressure|P_mc]] |
+> | **Vaso**- | **Arterioles** | [[Total Peripheral Resistance\|TPR]] | the **slope** of the [[Vascular Function Curve\|vascular function curve]] |
+> | **Veno**- | **Veins** | container **capacity** | the **height** — [[Mean Circulatory Pressure\|P_mc]] |
 >
 > *"In general, vasoconstriction or vasodilation refers to arterioles… venoconstriction or venodilation
 > refers to the veins, and this will change just the size of the container. Our basement."*

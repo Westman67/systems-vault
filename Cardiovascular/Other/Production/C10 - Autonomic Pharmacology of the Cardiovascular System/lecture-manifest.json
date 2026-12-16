@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C10",
+  "title": "Autonomic Pharmacology of the Cardiovascular System",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Autonomic Pharmacology/Lectures/C10-1 - Autonomic Pharmacology of the Cardiovascular System.md"
+  ],
+  "sources": [
+    {
+      "filename": "C10 Autonomic Pharmacology of the Cardiovascular System Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System Lecture Slides.pdf",
+      "size_bytes": 6138151,
+      "sha256": "3626202c5ee552068224d9e2dac0fd03a92c4184798a175bb0dc2b0b87b45a43"
+    },
+    {
+      "filename": "C10 Autonomic Pharmacology of the Cardiovascular System RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System RLS.pdf",
+      "size_bytes": 1604676,
+      "sha256": "e22b457045740111d479e6d0627056024e38677fbceb83fbb71baa1faa96d290"
+    },
+    {
+      "filename": "C10 Autonomic Pharmacology of the Cardiovascular System Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System Tran.pdf",
+      "size_bytes": 385741,
+      "sha256": "0d20ee359484142c480a53226bf0e9e95db68bd582bf579e1d7e64f18dfb5c2d"
+    },
+    {
+      "filename": "CC10 Autonomic Pharmacology of the Cardiovascular System.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC10 Autonomic Pharmacology of the Cardiovascular System.pdf",
+      "size_bytes": 9075645,
+      "sha256": "3b327ef141b29ccc1b69847c3a367f4f1efb4c3bcaf672957e00ed8245706453"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C10 Autonomic Pharmacology of the Cardiovascular System - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

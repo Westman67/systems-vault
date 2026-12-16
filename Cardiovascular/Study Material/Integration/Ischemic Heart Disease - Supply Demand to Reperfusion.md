@@ -192,7 +192,7 @@ flow follows different logic.
 ![[Antianginal therapy.webp|900]]
 *Antianginal effects on myocardial oxygen demand.*
 
-![[ECG findings in complications of acute myocardial infarction.jpg|900]]
+![[ECG findings in complications of acute myocardial infarction.webp|900]]
 *Course-aligned supplemental visual — ECG findings in complications of acute myocardial infarction.*
 
 ![[Heart dominance.webp|900]]
@@ -204,7 +204,7 @@ flow follows different logic.
 ![[Overview of acute coronary syndrome (ACS).webp|900]]
 *Course-aligned supplemental visual — Overview of acute coronary syndrome (ACS).*
 
-![[Subendocardial and transmural myocardial infarction.jpg|900]]
+![[Subendocardial and transmural myocardial infarction.webp|900]]
 *Course-aligned supplemental visual — Subendocardial and transmural myocardial infarction.*
 
 ## Retrieval prompts

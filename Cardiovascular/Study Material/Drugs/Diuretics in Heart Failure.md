@@ -39,7 +39,7 @@ fluid volume, venous return, filling pressure, and congestion.
 ![[Diuretic effect overview.webp|900]]
 ![[Overview of diuretic agents.webp|900]]
 ![[Overview of diuretics diagram.webp|900]]
-![[Mechanism of action- potassium-sparing diuretics.jpg|900]]
+![[Mechanism of action- potassium-sparing diuretics.webp|900]]
 *Supplemental comparison set — electrolyte effects, nephron sites and potassium-sparing mechanisms.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.

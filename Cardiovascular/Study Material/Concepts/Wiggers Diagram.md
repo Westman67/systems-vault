@@ -28,8 +28,8 @@ The panels, top to bottom in the course's version:
 | **Pressures** | LV pressure (solid), **aortic** pressure (dashed, ~80–120 mmHg), **left atrial** pressure (dashed, ~0–10 mmHg) |
 | **Aortic blood flow** | Rises during ejection, briefly **reverses** at the transition to isovolumic relaxation |
 | **Ventricular volume** | The easiest trace for identifying the four phases |
-| **Heart sounds** | [[Heart Sounds|S1–S4]] on a phonocardiogram |
-| **Venous pulse** | [[Jugular Venous Pulse|A, c and v waves]] |
+| **Heart sounds** | [[Heart Sounds\|S1–S4]] on a phonocardiogram |
+| **Venous pulse** | [[Jugular Venous Pulse\|A, c and v waves]] |
 | **Electrocardiogram** | P (atrial depolarisation) · QRS (ventricular depolarisation) · T (ventricular repolarisation) |
 
 Time runs left to right and then **wraps around** to the left edge for the next cycle.

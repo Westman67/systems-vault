@@ -42,7 +42,7 @@ The canonical transients:
 |---|---|---|
 | **Standing up from supine** | **↓** — blood pools in dependent leg veins | ↓ preload → weaker contraction → ↓CO; may cause syncope without reflex adjustment |
 | **Venoconstriction** | **↑** — see [[Venoconstriction and Venodilation]] | ↑ preload → ↑CO |
-| **[[Skeletal Muscle Pump|Skeletal muscle pump]]** | **↑** | ↑ preload → ↑CO |
+| **[[Skeletal Muscle Pump\|Skeletal muscle pump]]** | **↑** | ↑ preload → ↑CO |
 | **Inspiration** | **↑ to the RA, ↓ to the LA** | See [[Respiratory Effects on Venous Return]] |
 
 ### The circular logic worth learning

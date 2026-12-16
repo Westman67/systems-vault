@@ -176,16 +176,16 @@ dose, timing, or patient state.
 ![[Initial pharmacotherapy for HErEF.webp|900]]
 *Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
-![[Mechanism of action- drugs used in heart failure .jpg|900]]
+![[Mechanism of action- drugs used in heart failure .webp|900]]
 *Course-aligned supplemental visual — Mechanism of action- drugs used in heart failure.*
 
 ![[NYHA functional classification.webp|900]]
 *Course-aligned supplemental visual — NYHA functional classification.*
 
-![[Pathophysiology of heart failure.jpg|900]]
+![[Pathophysiology of heart failure.webp|900]]
 *Course-aligned supplemental visual — Pathophysiology of heart failure.*
 
-![[Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.jpg|900]]
+![[Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.webp|900]]
 *Course-aligned supplemental visual — Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.*
 
 ## Retrieval prompts

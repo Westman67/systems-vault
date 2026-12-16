@@ -43,7 +43,7 @@ cssclasses:
 
 ## Cardio Pictures visual atlas
 
-![[ECG rhythm strip with frequent premature ventricular complexes (PVCs).jpg|900]]
+![[ECG rhythm strip with frequent premature ventricular complexes (PVCs).webp|900]]
 *Supplemental rhythm-strip set showing frequent ventricular ectopy.*
 > [!info]
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C15",
+  "title": "Heart Failure Introduction and Pathophysiology",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 2 - Autonomics, Diagnostics, Pathology and Ischemia",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Clinical Cardiology/Lectures/C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure.md"
+  ],
+  "sources": [
+    {
+      "filename": "C15 Clinical Cardiology 1 (Introduction and Pathophysiologhy of Heart Failure) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C15 Clinical Cardiology 1 (Introduction and Pathophysiologhy of Heart Failure) Lecture Slides.pdf",
+      "size_bytes": 26405922,
+      "sha256": "33228f8d54294bd9dd700cf0ab940cf35f5291145fb8cf4331411f812e8b5ec7"
+    },
+    {
+      "filename": "C15 Clinical Cardiology 1 (Introduction and Pathophysiologhy of Heart Failure) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C15 Clinical Cardiology 1 (Introduction and Pathophysiologhy of Heart Failure) RLS.pdf",
+      "size_bytes": 6818776,
+      "sha256": "3ed1937175c0e0b75d07cceb4af76b72df59e05af5ff76b8438ac4dfd28f99d9"
+    },
+    {
+      "filename": "C15 Clinical Cardiology 1 (Introduction and Pathophysiologhy of Heart Failure) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C15 Clinical Cardiology 1 (Introduction and Pathophysiologhy of Heart Failure) Tran.pdf",
+      "size_bytes": 589768,
+      "sha256": "9b7a83d851c016d7f3bc5ff55f010694e3023c752636754cd8e9a3d88bbb22d7"
+    },
+    {
+      "filename": "CC15 Clinical Cardiology 1 (Introduction and Pathophysiologhy of Heart Failure).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC15 Clinical Cardiology 1 (Introduction and Pathophysiologhy of Heart Failure).pdf",
+      "size_bytes": 29596023,
+      "sha256": "be3b44d0002b8e05c9812cd83723dcaacbf8254629cef3cf5d913d758ae9f067"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C15 Heart Failure Introduction and Pathophysiology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

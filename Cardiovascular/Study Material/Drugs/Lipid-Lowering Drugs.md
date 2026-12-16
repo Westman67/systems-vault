@@ -31,7 +31,7 @@ phenotype: reduce atherogenic LDL burden, severe triglyceride burden, or both.
 - Fibrates activate PPAR-α and promote triglyceride clearance.
 - Niacin reduces VLDL secretion.
 
-![[cvpharm-c29-slide-13.jpg|1400]]
+![[cvpharm-c29-slide-13.webp|1400]]
 *The LDL receptor is a convergence point for several different drug classes.*
 
 ## In Clinical Cardiology
@@ -41,7 +41,7 @@ the lecture's risk-based goals.
 
 ## Cardio Pictures visual atlas
 
-![[Overview of lipid metabolism and lipid-lowering agents .jpg|900]]
+![[Overview of lipid metabolism and lipid-lowering agents .webp|900]]
 ![[Overview of lipid-lowering agents.webp|900]]
 ![[Lipid-lowering agents (continued).webp|900]]
 *Supplemental comparison set — lipid transport, drug targets and major class effects.*

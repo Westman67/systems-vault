@@ -17,7 +17,7 @@ cssclasses:
 > [!summary]
 > For every drug, answer four questions: **which physiologic variable or molecular target changes,
 > why that helps this patient, which toxicity follows from the same mechanism, and what must be
-> monitored or reversed**.
+> monitored or reversed**. For the side-by-side **F / A / C Drug–Condition Matrix** and decision trees across all 26 drug classes, see **[[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Cardiovascular - Drug Comparator]]**.
 
 ## C10 — autonomic cardiovascular pharmacology
 
@@ -156,7 +156,7 @@ with potassium and creatinine monitoring.
 - HIT: immune PF4 complex activates/consumes platelets → thrombocytopenia **and thrombosis**. Stop heparin
   and use the lecture-specified nonheparin anticoagulant; do not begin warfarin during active HIT.
 
-![[c23-professor-slide-06.jpg|1050]]
+![[c23-professor-slide-06.webp|1050]]
 *Professor slide C23-06: anticoagulant targets placed on the coagulation cascade. Retrieve each drug's
 monitoring and reversal from the course table above.*
 
@@ -181,7 +181,7 @@ monitoring and reversal from the course table above.*
 **[LECTURER]** C29 identifies the early HMG-CoA-reductase/LDL-receptor pathway slide as very important.
 C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 
-![[clinical-c31-slide-10.jpg|1050]]
+![[clinical-c31-slide-10.webp|1050]]
 *Professor slide C31-10: the course's high-intensity statin examples and dose ranges.*
 
 > [!info] Cardio Pictures supplement
@@ -204,14 +204,14 @@ C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 **[LECTURER]** C32 says PR/QRS/QT effects can be exam questions. Before choosing a drug, predict which
 interval and which tissue the mechanism changes.
 
-![[cvpharm-c32-slide-02.jpg|1050]]
+![[cvpharm-c32-slide-02.webp|1050]]
 *Professor slide C32-02: Vaughan Williams classes as a visual scaffold; the table above supplies the
 electrophysiologic and surface-ECG consequences.*
 
 > [!info] Cardio Pictures supplement
 > High-yield visual reinforcement; professor material above remains first-line.
 
-![[Overview of antiarrhythmic drug classes.jpg|900]]
+![[Overview of antiarrhythmic drug classes.webp|900]]
 *Supplemental Cardio Pictures — Vaughan Williams antiarrhythmic class overview.*
 
 ![[Beta Blockers Pacemaker Graph Effect.webp|900]]

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lecture_id": "C28",
+  "title": "Native Valvular Disease Pathology",
+  "module": "Cardiovascular",
+  "system": "Cardiovascular",
+  "exam_unit": "Unit 3 - Pharmacology, Valvular, Vascular Pathology and Cases",
+  "build_scope": "hybrid-consolidated-option-a",
+  "source_limited": false,
+  "legacy_notes_consolidated": [
+    "Med School Vault 7:24/Modules/Cardiovascular Pathology/Lectures/C28-1 - Cardiovascular Pathology - Native Valve Disease.md"
+  ],
+  "sources": [
+    {
+      "filename": "C28 Cardiovascular Pathology 3 (Valvular Disease) Lecture Slides.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C28 Cardiovascular Pathology 3 (Valvular Disease) Lecture Slides.pdf",
+      "size_bytes": 28308037,
+      "sha256": "cdab2a5d6c219685849f21318bb42da15f65298e648654dcb84381d21d6505b5"
+    },
+    {
+      "filename": "C28 Cardiovascular Pathology 3 (Valvular Disease) RLS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C28 Cardiovascular Pathology 3 (Valvular Disease) RLS.pdf",
+      "size_bytes": 18816032,
+      "sha256": "e046f1966a4f3ecffed3c981deac6b56f7b0f8a467ef85b2f0352b8cdc5f79ef"
+    },
+    {
+      "filename": "C28 Cardiovascular Pathology 3 (Valvular Disease) Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/Lecture/C28 Cardiovascular Pathology 3 (Valvular Disease) Tran.pdf",
+      "size_bytes": 136556,
+      "sha256": "28f18de4782de5bc2ed23e6e433ecab260eff8ac7df384ec5a1d31a573012511"
+    },
+    {
+      "filename": "CC28 Cardiovascular Pathology 3 (Valvular Disease).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Cardio/CL/CC28 Cardiovascular Pathology 3 (Valvular Disease).pdf",
+      "size_bytes": 36946427,
+      "sha256": "2661491899a2cd26bd1940f0e59e2107550338a9fd696aef63c69d256e578722"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Cardiovascular/Lecture/C28 Native Valvular Disease Pathology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete",
+    "notes": "Consolidated from legacy Med School Vault 7:24 module note(s) and cross-linked to external Year 2/Cardio PDFs."
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

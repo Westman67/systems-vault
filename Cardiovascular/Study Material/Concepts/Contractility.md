@@ -63,8 +63,8 @@ leaves that line untouched, the ESPVR is a **load-independent measure of ventric
 | Increased contractility | Effect |
 |---|---|
 | LV end-systolic volume | **Decreased** (the transcript's example: ~50 → ~30 mL) |
-| [[Stroke Volume|Stroke volume]] | **Increased** |
-| [[Stroke Work|Stroke work]] | **Increased** |
+| [[Stroke Volume\|Stroke volume]] | **Increased** |
+| [[Stroke Work\|Stroke work]] | **Increased** |
 | ESPVR slope | **Steeper** |
 
 The loop as a whole shifts **up and to the left**. Plotted as stroke volume against LVEDP, the whole curve

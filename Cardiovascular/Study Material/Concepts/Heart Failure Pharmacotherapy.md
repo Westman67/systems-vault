@@ -74,7 +74,7 @@ C27-1 - Clinical Cardiology - Cardiology Case Discussion 1 for the worked Stage-
 ![[Initial pharmacotherapy for HErEF.webp|900]]
 *Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
-![[Mechanism of action- drugs used in heart failure .jpg|900]]
+![[Mechanism of action- drugs used in heart failure .webp|900]]
 *Course-aligned supplemental visual — Mechanism of action- drugs used in heart failure.*
 
 ## Appears in

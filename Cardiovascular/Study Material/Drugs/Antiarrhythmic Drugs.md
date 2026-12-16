@@ -28,7 +28,7 @@ C32 teaches Vaughan Williams classes I–IV from the tissue action potential and
 Na⁺-channel block slows fast-tissue conduction; β blockade suppresses sympathetic nodal activity;
 K⁺-channel block prolongs repolarization; non-dihydropyridine Ca²⁺-channel block slows nodal conduction.
 
-![[cvpharm-c32-slide-02.jpg|1400]]
+![[cvpharm-c32-slide-02.webp|1400]]
 *Vaughan Williams classification in the professor source.*
 
 ## In Clinical Cardiology
@@ -39,7 +39,7 @@ a curable circuit dominates.
 
 ## Cardio Pictures visual atlas
 
-![[Overview of antiarrhythmic drug classes.jpg|900]]
+![[Overview of antiarrhythmic drug classes.webp|900]]
 *Supplemental overview — Vaughan Williams classes aligned to ventricular and pacemaker action potentials.*
 
 ![[Antiarrhythmics— sodium channel blockers (class I).webp|900]]
