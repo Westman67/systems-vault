@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-16T18:05:28-05:00
+generated_at: 2026-12-17T18:52:38-05:00
 cssclasses:
   - study-guide
 ---
@@ -16,7 +16,7 @@ cssclasses:
 
 ## Vault overview
 
-6 systems · 234 lecture manifests · 0 blocking items · 1 provisional/actionable items
+7 systems · 277 lecture manifests · 0 blocking items · 1 provisional/actionable items
 
 | System | Lectures | Source-ready | Blocking | Concepts | Drugs | Integration | Comprehensive guide |
 |---|---:|---:|---:|---:|---:|---|---|
@@ -26,6 +26,7 @@ cssclasses:
 | [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | 6 notes | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
 | [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|validated]] |
 | [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | 26 | 26 | 0 | 0 | 5 | 6 notes | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide\|validated]] |
+| [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | 43 | 43 | 0 | 0 | 7 | 8 notes | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide\|validated]] |
 
 ## Endo+ study surfaces
 
@@ -37,10 +38,11 @@ cssclasses:
 | [[Repro/Repro Hub\|Repro]] | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|Comprehensive Guide]] | [[Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators\|Condition Comparators]] | [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review\|Quick HY Review]] | [[Repro/Study Material/Drugs/Repro - Drug Comparator\|Drug Comparator]] | [[Repro/Study Material/Study Guide/Repro - Lectures in One Minute\|One-Minute Review]] | [[Repro/Study Material/Study Guide/Repro - Emphasized Exam Content\|Emphasized Content]] |
 | [[Endo/Endo Hub\|Endo]] | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|Comprehensive Guide]] | [[Endo/Study Material/Conditions/Comparator/Endo - Condition Comparators\|Condition Comparators]] | [[Endo/Study Material/Conditions/Endo - Conditions Quick HY Review\|Quick HY Review]] | [[Endo/Study Material/Drugs/Endo - Drug Comparator\|Drug Comparator]] | [[Endo/Study Material/Study Guide/Endo - Lectures in One Minute\|One-Minute Review]] | [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content\|Emphasized Content]] |
 | [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide\|Comprehensive Guide]] | [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators\|Condition Comparators]] | [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review\|Quick HY Review]] | [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator\|Drug Comparator]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute\|One-Minute Review]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Emphasized Exam Content\|Emphasized Content]] |
+| [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide\|Comprehensive Guide]] | [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators\|Condition Comparators]] | [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review\|Quick HY Review]] | [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator\|Drug Comparator]] | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute\|One-Minute Review]] | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Emphasized Exam Content\|Emphasized Content]] |
 
 ## Actionable attention
 
-> [!success] Zero blocking manifest or source-validation issues across all 234 processed lectures.
+> [!success] Zero blocking manifest or source-validation issues across all 277 processed lectures.
 
 | System | Lecture | Note |
 |---|---|---|
@@ -58,6 +60,7 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 | [[Repro/Repro Hub\|Repro]] | 30 | 4 | 2 | 0 | 0 |
 | [[Endo/Endo Hub\|Endo]] | 29 | 4 | 13 | 1 | 119 |
 | [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | 0 | 0 | 0 | 26 | 0 |
+| [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | 0 | 0 | 0 | 43 | 0 |
 
 ## Per-system manifest ledgers
 
@@ -327,3 +330,52 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 > | [[Heme-Onc/Lecture/H24 Inherited Cancer Predisposition Syndromes - Detailed Notes\|H24 · Inherited Cancer Predisposition Syndromes]] | notes | complete | excluded | not_recorded |
 > | [[Heme-Onc/Lecture/H25 Cancer Chemotherapy and Pharmacology of Malignancy - Detailed Notes\|H25 · Cancer Chemotherapy and Pharmacology of Malignancy]] | notes | complete | excluded | not_recorded |
 > | [[Heme-Onc/Lecture/H26 Hematology and Oncology NBME Review and Neoplasia TBL - Detailed Notes\|H26 · Hematology and Oncology NBME Review and Neoplasia TBL]] | notes | complete | excluded | not_recorded |
+
+### Neuro-Psych (43 lectures)
+
+> [!note]- View all 43 lecture manifests · Open [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
+> | Lecture | Scope | Source review | Library curation | Picture Quiz |
+> |---|---|---|---|---|
+> | [[Neuro-Psych/Lecture/NP1.1 Neurologic Exam, Neuroanatomy, and Spinal Cord Pathways - Detailed Notes\|NP1.1 · Neurologic Exam, Neuroanatomy, and Spinal Cord Pathways]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.2 Spinal Cord Syndromes and Adult-Pediatric PNS Disorders - Detailed Notes\|NP1.2 · Spinal Cord Syndromes and Adult-Pediatric PNS Disorders]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies - Detailed Notes\|NP1.3 · Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes\|NP1.4 · Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.5 Brainstem Syndromes, Visual-Motor Pathways, Coma, and Neuro-Ophthalmology - Detailed Notes\|NP1.5 · Brainstem Syndromes, Visual-Motor Pathways, Coma, and Neuro-Ophthalmology]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.6 Cerebral Cortex Functions, Aphasias, Agnosias, and Apraxias - Detailed Notes\|NP1.6 · Cerebral Cortex Functions, Aphasias, Agnosias, and Apraxias]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.7 CNS Infections, Autoimmune Demyelination, and Encephalitis - Detailed Notes\|NP1.7 · CNS Infections, Autoimmune Demyelination, and Encephalitis]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.8 Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage - Detailed Notes\|NP1.8 · Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.9 Psychiatric Interview, Mental Status Exam, Development, ASD, and ADHD - Detailed Notes\|NP1.9 · Psychiatric Interview, Mental Status Exam, Development, ASD, and ADHD]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP1.10 Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics - Detailed Notes\|NP1.10 · Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.1 Neuropsychological Testing - Detailed Notes\|NP2.1 · Neuropsychological Testing]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.2 Substance Use Disorders - Detailed Notes\|NP2.2 · Substance Use Disorders]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.3 Substance Use Disorder Treatments - Detailed Notes\|NP2.3 · Substance Use Disorder Treatments]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.4 Medical and Legal Aspects of Psychiatry - Detailed Notes\|NP2.4 · Medical and Legal Aspects of Psychiatry]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.5 Neurodegenerative Disorders and Dementias I - Detailed Notes\|NP2.5 · Neurodegenerative Disorders and Dementias I]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.6 Neurodegenerative Diseases and Proteinopathies II - Detailed Notes\|NP2.6 · Neurodegenerative Diseases and Proteinopathies II]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.7 Corticospinal Motor Systems - Detailed Notes\|NP2.7 · Corticospinal Motor Systems]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.8 Synaptic Plasticity, Learning, and Memory - Detailed Notes\|NP2.8 · Synaptic Plasticity, Learning, and Memory]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.9 Extrapyramidal Motor Function and Basal Ganglia - Detailed Notes\|NP2.9 · Extrapyramidal Motor Function and Basal Ganglia]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.10 Parkinson Disease and Huntington Disease - Detailed Notes\|NP2.10 · Parkinson Disease and Huntington Disease]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.11 Parkinson and Neurodegenerative Pharmacology - Detailed Notes\|NP2.11 · Parkinson and Neurodegenerative Pharmacology]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.12 Epilepsy and EEG Principles - Detailed Notes\|NP2.12 · Epilepsy and EEG Principles]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.13 Antiseizure Medications - Detailed Notes\|NP2.13 · Antiseizure Medications]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.14 Pediatric Epilepsy Syndromes - Detailed Notes\|NP2.14 · Pediatric Epilepsy Syndromes]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.15 Auditory Transduction and Pathways - Detailed Notes\|NP2.15 · Auditory Transduction and Pathways]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.16 Functional Neurologic Disorders I - Detailed Notes\|NP2.16 · Functional Neurologic Disorders I]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.17 Vestibular System and Vertigo - Detailed Notes\|NP2.17 · Vestibular System and Vertigo]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.18 Suicide Risk Assessment and Prevention - Detailed Notes\|NP2.18 · Suicide Risk Assessment and Prevention]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.19 Violence Assessment and Behavioral Emergencies - Detailed Notes\|NP2.19 · Violence Assessment and Behavioral Emergencies]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.20 Sleep Physiology and Sleep Disorders - Detailed Notes\|NP2.20 · Sleep Physiology and Sleep Disorders]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.21 Bladder Control and Sexual Dysfunction - Detailed Notes\|NP2.21 · Bladder Control and Sexual Dysfunction]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.22 Antipsychotic Medications - Detailed Notes\|NP2.22 · Antipsychotic Medications]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.23 Schizophrenia and Psychotic Disorders - Detailed Notes\|NP2.23 · Schizophrenia and Psychotic Disorders]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.24 Trigeminal and Occipital Neuralgia - Detailed Notes\|NP2.24 · Trigeminal and Occipital Neuralgia]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.25 Pain Physiology and Pain in Context - Detailed Notes\|NP2.25 · Pain Physiology and Pain in Context]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.26 Primary and Secondary Headaches - Detailed Notes\|NP2.26 · Primary and Secondary Headaches]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.27 Trauma, Stressor-Related Disorders, and PTSD - Detailed Notes\|NP2.27 · Trauma, Stressor-Related Disorders, and PTSD]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.28 Functional Neurologic Disorders II - Detailed Notes\|NP2.28 · Functional Neurologic Disorders II]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.29 Abnormal Neurologic Exam and Exam 1 Review - Detailed Notes\|NP2.29 · Abnormal Neurologic Exam and Exam 1 Review]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.30 Neuropathology of Nervous System Tumors - Detailed Notes\|NP2.30 · Neuropathology of Nervous System Tumors]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.31 Neuroradiology of Nervous System Tumors - Detailed Notes\|NP2.31 · Neuroradiology of Nervous System Tumors]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.32 Core Tenets of Neurocritical Care - Detailed Notes\|NP2.32 · Core Tenets of Neurocritical Care]] | notes | complete | excluded | not_recorded |
+> | [[Neuro-Psych/Lecture/NP2.33 Opioid Pharmacology and Analgesics - Detailed Notes\|NP2.33 · Opioid Pharmacology and Analgesics]] | notes | complete | excluded | not_recorded |

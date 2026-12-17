@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.4",
+  "title": "Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 2 - Brainstem, Cortex, Vascular, Infectious, and Autoimmune Neuro",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB15 Receptor Theory Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB15 Receptor Theory Notes.pdf",
+      "size_bytes": 4919857,
+      "sha256": "0fa79783b9b6f91ea0d09e8298f6ac92bd4fc8e7cec7fe30df5aaba45bdb6b14"
+    },
+    {
+      "filename": "LBB15 Receptor Theory Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB15 Receptor Theory Tran.pdf",
+      "size_bytes": 51242,
+      "sha256": "e62e8d73afc48a510a159bd3dfe7ecdbc7731b9189a271bfb3a3b85a427acbbc"
+    },
+    {
+      "filename": "Here LBB16 Neurotransmitters Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/Here LBB16 Neurotransmitters Notes.pdf",
+      "size_bytes": 10000689,
+      "sha256": "5a14f9967b8c41eaaa7b4e3903cf48d04fbe2d4693795816d2db13e6a7bc24d4"
+    },
+    {
+      "filename": "LBB16 Neurotransmitters LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB16 Neurotransmitters LO.pdf",
+      "size_bytes": 22614,
+      "sha256": "a814bd3b39ae9cf439015383f5fe4852c6341273009c61147f438665ea745efa"
+    },
+    {
+      "filename": "LBB16 Neurotransmitters Lecture Notes?.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB16 Neurotransmitters Lecture Notes?.pdf",
+      "size_bytes": 2707132,
+      "sha256": "b5ed66e400c244801f9a960eb9f0e4e680724484baed2bbbb0d805e74c687acc"
+    },
+    {
+      "filename": "LBB16 Neurotransmitters PQ.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB16 Neurotransmitters PQ.pdf",
+      "size_bytes": 70131,
+      "sha256": "0a74e5d5d6089d7f247927a994f314874276781641994bc85c2bfd5c366e5496"
+    },
+    {
+      "filename": "LBB16 Neurotransmitters Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB16 Neurotransmitters Tran.pdf",
+      "size_bytes": 45428,
+      "sha256": "3263f4191d4c1078cdda9ac06b81edddc8abf2234b7308f93a2e4462d78cd5db"
+    },
+    {
+      "filename": "LBB17 Reticular Formation LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB17 Reticular Formation LO.pdf",
+      "size_bytes": 32707,
+      "sha256": "52ade6658e32ed336db6c94c3c9ef9ea9dab442db15c312b8f88815c34ad2a1c"
+    },
+    {
+      "filename": "LBB17 Reticular Formation Lecture Notes?.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB17 Reticular Formation Lecture Notes?.pdf",
+      "size_bytes": 6897227,
+      "sha256": "dcf525681c9d652902bed2acbb08d8b1fa38b54fb5d434d22a864d1aca30e585"
+    },
+    {
+      "filename": "LBB17 Reticular Formation Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB17 Reticular Formation Notes.pdf",
+      "size_bytes": 9452609,
+      "sha256": "fe0f83ccec00ba1dbc27e465c9d160f4638b8bc0d37e4837111451b0675f101f"
+    },
+    {
+      "filename": "LBB17 Reticular Formation PQ.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB17 Reticular Formation PQ.pdf",
+      "size_bytes": 47310,
+      "sha256": "d047c846cd0b70702d3bb4bcf4664e62913abcfabdbfb27c5d9a6fe7aa8469b3"
+    },
+    {
+      "filename": "LBB17 Reticular Formation Sleeping Wife.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB17 Reticular Formation Sleeping Wife.pdf",
+      "size_bytes": 44197,
+      "sha256": "e9f8902d21a51e587f979f007780f79613fe9d407d7e3b29ce695ca8c4c9b7b0"
+    },
+    {
+      "filename": "LBB17 Reticular Formation Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB17 Reticular Formation Tran.pdf",
+      "size_bytes": 35369,
+      "sha256": "8917dcc4c320224ebd9c3474a2b5d01b8327ed01be52b33e27fe2dc4dec413dc"
+    },
+    {
+      "filename": "Leonard_Notes_for_RF_26.V1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/Leonard_Notes_for_RF_26.V1.pdf",
+      "size_bytes": 6897227,
+      "sha256": "dcf525681c9d652902bed2acbb08d8b1fa38b54fb5d434d22a864d1aca30e585"
+    },
+    {
+      "filename": "LBB28 Anesthetics Inhalatory.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB28 Anesthetics Inhalatory.pdf",
+      "size_bytes": 44383,
+      "sha256": "9cd54f317d15c698f5a031ef900c8412881ea548f4d48126fd431c5e92c0ee82"
+    },
+    {
+      "filename": "LBB29 Anesthetics Intravenous.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB29 Anesthetics Intravenous.pdf",
+      "size_bytes": 41722,
+      "sha256": "12fe88c6e490e393b1c49c704fcff856f6db02d308cfa502ed9ff293ee919f63"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.4 Receptor Theory, Neurotransmitters, Reticular Formation, and Anesthetics - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

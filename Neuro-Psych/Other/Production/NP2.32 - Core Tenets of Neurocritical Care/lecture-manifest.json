@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.32",
+  "title": "Core Tenets of Neurocritical Care",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB32_Neurocritical_Care_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB32_Neurocritical_Care_study_guide.md",
+      "size_bytes": 38323,
+      "sha256": "4c8de9a6b98d7947cd5cbe8ea76c032bd475b24605e2dfb61c7971c918db1bfe"
+    },
+    {
+      "filename": "LBB32 Core Tenants of Neurocritical Care Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB32 Core Tenants of Neurocritical Care Tran.pdf",
+      "size_bytes": 52452,
+      "sha256": "415f1877f973347497d7f97529985e2c266e2332c0a7e13b22a43b24806827a8"
+    },
+    {
+      "filename": "LBB32 Core Tenants of Neurocritical Care.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB32 Core Tenants of Neurocritical Care.pdf",
+      "size_bytes": 11170525,
+      "sha256": "d94e11225deaaa55c85f040f315620b5fd5f674ce367e672c8758d1031b881de"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.32 Core Tenets of Neurocritical Care - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

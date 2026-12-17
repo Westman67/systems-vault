@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.2",
+  "title": "Spinal Cord Syndromes and Adult-Pediatric PNS Disorders",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 1 - Neuroanatomy, Tracts, PNS, and Neurodevelopment",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB8 LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB8 LO.pdf",
+      "size_bytes": 12229,
+      "sha256": "fd08a27132ca1fbb9d81bbd6ff6c81b60abb7133b1a6caf2c37bedace50538d9"
+    },
+    {
+      "filename": "LBB8 Spinal Cord Syndromes Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB8 Spinal Cord Syndromes Notes.pdf",
+      "size_bytes": 5294065,
+      "sha256": "b392796e3a53482ec1fa6e58ff1da9a1f628f400fbd6b0c888820a134f2ab0eb"
+    },
+    {
+      "filename": "LBB8 Spinal Cord Syndromes Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB8 Spinal Cord Syndromes Tran.pdf",
+      "size_bytes": 57887,
+      "sha256": "47cbd103519fac20502577b70b2094b9b3347e0ef012332061ca623ad9c27dee"
+    },
+    {
+      "filename": "LBB9 PNS Disease Adults LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB9 PNS Disease Adults LO.pdf",
+      "size_bytes": 10625,
+      "sha256": "399841703402bfd1b0967b66dcf59b8ebd60757a058478ca954064a3788875e3"
+    },
+    {
+      "filename": "LBB9 PNS Disease Adults Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB9 PNS Disease Adults Notes.pdf",
+      "size_bytes": 17788630,
+      "sha256": "9bb5a7c165ee8f06e11611359cfe02388e410e0b305245fc4f08396831fa6f6c"
+    },
+    {
+      "filename": "LBB9 PNS Disease Adults Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB9 PNS Disease Adults Tran.pdf",
+      "size_bytes": 42539,
+      "sha256": "9be7b6750276a37437f981e2f4091661000d9b21945f985fa2f9cb16ee414c0d"
+    },
+    {
+      "filename": "LBB10 PNS Disease Children LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB10 PNS Disease Children LO.pdf",
+      "size_bytes": 10551,
+      "sha256": "452e207b11590d35965b704600e48d87c1ec8d473cc7a2e9ac62fb2018f29222"
+    },
+    {
+      "filename": "LBB10 PNS Disease Children Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB10 PNS Disease Children Notes.pdf",
+      "size_bytes": 8777284,
+      "sha256": "1cd2c52bcb067b31724cc7d666ddc4135e0c5bba44fc9ad2bfb7c16dc5b8cf7c"
+    },
+    {
+      "filename": "LBB10 PNS Disease Children Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB10 PNS Disease Children Tran.pdf",
+      "size_bytes": 55614,
+      "sha256": "74b7fccf0c07fbf1696428217f547df7384684cb6a55091252740029da651967"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.2 Spinal Cord Syndromes and Adult-Pediatric PNS Disorders - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

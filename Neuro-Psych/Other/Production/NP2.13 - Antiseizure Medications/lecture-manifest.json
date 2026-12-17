@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.13",
+  "title": "Antiseizure Medications",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB13_Antiseizure_Medications_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB13_Antiseizure_Medications_Study_Guide.md",
+      "size_bytes": 58714,
+      "sha256": "2314e56a32dbf1c097810038bea81764f2c9289e0007ea9c6c7a738ab1983965"
+    },
+    {
+      "filename": "LBB13 Antiseizure Medications LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB13 Antiseizure Medications LO.pdf",
+      "size_bytes": 8806,
+      "sha256": "190c9f11c0e9b21a4908415052546eaf93e48faa019e1489853c8cb0e8b9c7f9"
+    },
+    {
+      "filename": "LBB13 Antiseizure Medications Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB13 Antiseizure Medications Tran.pdf",
+      "size_bytes": 121596,
+      "sha256": "90d003f1e6d62f28b5674422367b071c314ffe61a7845851a3faad410c77999e"
+    },
+    {
+      "filename": "LBB13 Antiseizure Medications.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB13 Antiseizure Medications.pdf",
+      "size_bytes": 20735996,
+      "sha256": "a52b2a86d96c37d1e58fea33e6382ee347cea7ea970cc2ed65256f4d9d43579b"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.13 Antiseizure Medications - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

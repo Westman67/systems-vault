@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.21",
+  "title": "Bladder Control and Sexual Dysfunction",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB21_Bladder_Control_Sexual_Dysfunction_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB21_Bladder_Control_Sexual_Dysfunction_Study_Guide.md",
+      "size_bytes": 49648,
+      "sha256": "e9b2652d6632ce85d4602d9ae2cc1189a7c6d762159996b3b0199012689a3ff8"
+    },
+    {
+      "filename": "LBB21 Bladder Control and Sexual Dysfunction Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB21 Bladder Control and Sexual Dysfunction Tran.pdf",
+      "size_bytes": 46763,
+      "sha256": "343a2e686eaf64a12196ddec487f121b7bad5cea2ace665777dafb61e471bd29"
+    },
+    {
+      "filename": "LBB21 Bladder Control and Sexual Dysfunction.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB21 Bladder Control and Sexual Dysfunction.pdf",
+      "size_bytes": 5849708,
+      "sha256": "a2e431cdf4b76b7b221588647ac968804fcd25f546bd796d62cea5e5b59bdcb4"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.21 Bladder Control and Sexual Dysfunction - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

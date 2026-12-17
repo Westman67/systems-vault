@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.12",
+  "title": "Epilepsy and EEG Principles",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB12_Epilepsy_EEG_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB12_Epilepsy_EEG_study_guide.md",
+      "size_bytes": 55549,
+      "sha256": "a448e7d5519a137ae1132fb44651a3ae4070dc0f1545133b6156238081407a3d"
+    },
+    {
+      "filename": "LBB12 Epilepsy and EEG LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB12 Epilepsy and EEG LO.pdf",
+      "size_bytes": 15331,
+      "sha256": "d38dfc9694bbaa939f6ca65322c293f45d174e75e2c760235f00089c5c295e14"
+    },
+    {
+      "filename": "LBB12 Epilepsy and EEG Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB12 Epilepsy and EEG Tran.pdf",
+      "size_bytes": 172057,
+      "sha256": "33dcfc77c4a5d53880356df2925a532748c95add8a5f72ab0da4dd7ce1a2d506"
+    },
+    {
+      "filename": "LBB12 Epilepsy and EEG.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB12 Epilepsy and EEG.pdf",
+      "size_bytes": 8734682,
+      "sha256": "8d4e09d38af5f60b5d7c88db469fabf4884c39c8c4171dfe15774203f635fd52"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.12 Epilepsy and EEG Principles - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.20",
+  "title": "Sleep Physiology and Sleep Disorders",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB20_Sleep_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB20_Sleep_study_guide.md",
+      "size_bytes": 43371,
+      "sha256": "e43e44282e65112e533aae87f35b0c2558129e401b073e340bba14dfc8c9070f"
+    },
+    {
+      "filename": "LBB20 Sleep +.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB20 Sleep +.pdf",
+      "size_bytes": 1154863,
+      "sha256": "27bed2d3b16bccb4012ae832bc13bc844862d30ed9c85f672a306014f9d3a8b0"
+    },
+    {
+      "filename": "LBB20 Sleep Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB20 Sleep Tran.pdf",
+      "size_bytes": 71224,
+      "sha256": "2b387b9b89263b666f47b545c2fc1b6dee70ca094eb65103d7293a7316a7f387"
+    },
+    {
+      "filename": "LBB20 Sleep.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB20 Sleep.pdf",
+      "size_bytes": 5284034,
+      "sha256": "d5187a126961fc89d9d2199bd72279a576dada42e39edd9550dac9dfdd6dd092"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.20 Sleep Physiology and Sleep Disorders - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

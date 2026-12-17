@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.4",
+  "title": "Medical and Legal Aspects of Psychiatry",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 6 - Psychosis, Substance Use, Trauma, FND, Forensics, and Behavioral Emergencies",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB4_Medical_Legal_Psychiatry_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB4_Medical_Legal_Psychiatry_Study_Guide.md",
+      "size_bytes": 41093,
+      "sha256": "513b1f590ffe0282d5328677e33f9f704039bfd88ae3f29a48d5f55268ec9945"
+    },
+    {
+      "filename": "LBB4 Medical and Legal Aspects in Psychiatry Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB4 Medical and Legal Aspects in Psychiatry Tran.pdf",
+      "size_bytes": 43772,
+      "sha256": "26f8afa28f8550bdc4f68ada586a50cd9ca92a7b5174cdf8086ce87139739967"
+    },
+    {
+      "filename": "LBB4 Medical and Legal Aspects in Psychiatry.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB4 Medical and Legal Aspects in Psychiatry.pdf",
+      "size_bytes": 13750674,
+      "sha256": "032f12b6ad79f433a887738a8bd59e0a42d1a2e415a1b69fc168ed90449f817e"
+    },
+    {
+      "filename": "LBB4 Medical and Legal Pysch LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB4 Medical and Legal Pysch LO.pdf",
+      "size_bytes": 11071,
+      "sha256": "e416cb145d30b2225cfc5a50ca500dac68ad03101416dba5ae59214a70844af8"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.4 Medical and Legal Aspects of Psychiatry - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

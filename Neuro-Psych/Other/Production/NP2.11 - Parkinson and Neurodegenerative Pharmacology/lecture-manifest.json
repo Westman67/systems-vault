@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.11",
+  "title": "Parkinson and Neurodegenerative Pharmacology",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB11_Parkinsons_HD_Pharmacology_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB11_Parkinsons_HD_Pharmacology_Study_Guide.md",
+      "size_bytes": 43925,
+      "sha256": "d41b879f5f59e26a157e527296df5bbcfb86e9c94221ac8b8b1453af3aef6c36"
+    },
+    {
+      "filename": "LBB11 Parkinson's and Neurodegenerative Pharmacology .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB11 Parkinson's and Neurodegenerative Pharmacology .pdf",
+      "size_bytes": 9738737,
+      "sha256": "b01b92e73b4b708bade630094b6be87b3ac82d8a6eeb39e3872329fc861743f6"
+    },
+    {
+      "filename": "LBB11 Parkinson's and Neurodegenerative Pharmacology Tran 1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB11 Parkinson's and Neurodegenerative Pharmacology Tran 1.pdf",
+      "size_bytes": 75414,
+      "sha256": "409bdab8a5a6cfefa25e48c7de045076b8fa6a2a5b9dd55933e8883cdfbf4295"
+    },
+    {
+      "filename": "LBB11 Parkinson's and Neurodegenerative Pharmacology Tran 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB11 Parkinson's and Neurodegenerative Pharmacology Tran 2.pdf",
+      "size_bytes": 48684,
+      "sha256": "ff4ac5d315550d5310f03df3d6ddab4b5908b5d931388f151cd23bd9632abb6c"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.11 Parkinson and Neurodegenerative Pharmacology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

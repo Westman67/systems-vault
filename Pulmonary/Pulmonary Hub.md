@@ -119,3 +119,4 @@ Source *P0 Pulm Syllabus pp. 12–13*
 - [[Renal/Renal Hub|Renal Hub]] — respiratory acidosis/alkalosis compensation vs. metabolic disorders, carbonic anhydrase physiology, and pulmonary–renal syndromes (GPA `PR3-ANCA` vs. Goodpasture linear `IgG` anti-GBM).
 - [[Endo/Endo Hub|Endo Hub]] — lung cancer paraneoplastic endocrinopathies (small-cell `SIADH`/`ACTH`, squamous `PTHrP`), carcinoid serotonin syndrome, and sarcoidosis calcitriol-mediated hypercalcemia.
 - [[Repro/Repro Hub|Repro Hub]] — pregnancy-associated VTE/PE procoagulant risk, physiologic respiratory alkalosis of pregnancy, and fetal pulmonary maturation (lecithin/sphingomyelin, glucocorticoids, neonatal RDS).
+- [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] — shared sleep physiology, OSA vs. central sleep apnea (`P21` ↔ `NP2.20`), brainstem ventilatory drive, and opioid-induced respiratory depression (`NP2.33`).

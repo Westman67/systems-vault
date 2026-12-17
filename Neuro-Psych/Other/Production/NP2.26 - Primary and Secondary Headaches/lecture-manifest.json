@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.26",
+  "title": "Primary and Secondary Headaches",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB26_Headaches_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Clinical Neuro/LBB26_Headaches_study_guide.md",
+      "size_bytes": 55163,
+      "sha256": "e56c78727a5941ede1528ce204f2d84cb2cfc8a503041b78c6d39b92a869ceb5"
+    },
+    {
+      "filename": "LBB26 Headache 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB26 Headache 2.pdf",
+      "size_bytes": 9342912,
+      "sha256": "0bcd670d2d01dcdfe26664ed50acc9e0561e2f4944ce7f41fd7f4e9ee67e84de"
+    },
+    {
+      "filename": "LBB26 Headache Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB26 Headache Tran.pdf",
+      "size_bytes": 97326,
+      "sha256": "cdaae79631074bc93924842dfd4f4691a09e9e0fcd44b93e17db3066a1a1a73f"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.26 Primary and Secondary Headaches - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

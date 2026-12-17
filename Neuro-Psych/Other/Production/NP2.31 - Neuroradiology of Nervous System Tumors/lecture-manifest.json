@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.31",
+  "title": "Neuroradiology of Nervous System Tumors",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB31_Radiology_of_NS_Tumors.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB31_Radiology_of_NS_Tumors.md",
+      "size_bytes": 41329,
+      "sha256": "d4bd06c2b79782926d6fced5f09686baa7b0f59e097f9622e00465cce8bb9cb0"
+    },
+    {
+      "filename": "LBB31 Radiology of NS Tumors LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB31 Radiology of NS Tumors LO.pdf",
+      "size_bytes": 8861,
+      "sha256": "b0abc81df7a417c628dcd6d46aa94e6e3365d57999adde5f19791994a2b19b36"
+    },
+    {
+      "filename": "LBB31 Radiology of NS Tumors.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB31 Radiology of NS Tumors.pdf",
+      "size_bytes": 17649017,
+      "sha256": "16d42fca18fe508f327cd6cf8c2f2e99c6de9ee7233b4381770688be87c6eb98"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.31 Neuroradiology of Nervous System Tumors - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

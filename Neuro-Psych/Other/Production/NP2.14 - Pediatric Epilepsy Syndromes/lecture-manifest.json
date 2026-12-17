@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.14",
+  "title": "Pediatric Epilepsy Syndromes",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB14 Pediatric Epilepsy Study Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB14 Pediatric Epilepsy Study Guide.md",
+      "size_bytes": 58934,
+      "sha256": "23fa49c301921b0e955856c29401eaabae2a060a1eb70ad670b33f576e66e354"
+    },
+    {
+      "filename": "LBB14 Pediatric Epilepsy LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB14 Pediatric Epilepsy LO.pdf",
+      "size_bytes": 10636,
+      "sha256": "30a8055f9dc6196b2bc4c4464c3c1afbf0dc6371c6194005c4ca66f9945daeeb"
+    },
+    {
+      "filename": "LBB14 Pediatric Epilepsy Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB14 Pediatric Epilepsy Tran.pdf",
+      "size_bytes": 51624,
+      "sha256": "341341c196a198b0c047376018ca89bdf8ecae6d1295248b634183b72b60d350"
+    },
+    {
+      "filename": "LBB14 Pediatric Epilepsy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB14 Pediatric Epilepsy.pdf",
+      "size_bytes": 21870768,
+      "sha256": "6fdd56714b9e19a8f60344e70630c18ec60f1054fa1f10b6d6beb692a7d314cd"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.14 Pediatric Epilepsy Syndromes - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

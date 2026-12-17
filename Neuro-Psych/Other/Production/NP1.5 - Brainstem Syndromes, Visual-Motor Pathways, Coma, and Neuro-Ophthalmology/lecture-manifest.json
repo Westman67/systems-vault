@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.5",
+  "title": "Brainstem Syndromes, Visual-Motor Pathways, Coma, and Neuro-Ophthalmology",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 2 - Brainstem, Cortex, Vascular, Infectious, and Autoimmune Neuro",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB30 Brain Stem Syndromes Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB30 Brain Stem Syndromes Tran.pdf",
+      "size_bytes": 65516,
+      "sha256": "26862b8628cdb9b6ae17187b9342196c8843f1d109a7dc6797ed468afb088dc4"
+    },
+    {
+      "filename": "LBB30 Brain Stem Syndromes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB30 Brain Stem Syndromes.pdf",
+      "size_bytes": 16559186,
+      "sha256": "fdc2a2761adec433bfbeb7233987b706a0fb11079ac82b29afcc03c3503a3884"
+    },
+    {
+      "filename": "LBB31 Visual Motor Pathways LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB31 Visual Motor Pathways LO.pdf",
+      "size_bytes": 10965,
+      "sha256": "e23f8ee17c87aa5f09f22b7e25b3a378b59e2996fec29ada625fa9d18ee8ad81"
+    },
+    {
+      "filename": "LBB31 Visual Motor Pathways Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB31 Visual Motor Pathways Lecture.pdf",
+      "size_bytes": 6530661,
+      "sha256": "34d641786cfcceedac8436e979fd7a690c56143e107fffae68135f91247d57e3"
+    },
+    {
+      "filename": "LBB31 Visual Motor Pathways Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB31 Visual Motor Pathways Tran.pdf",
+      "size_bytes": 45244,
+      "sha256": "f627b332f5b8cc787a4111f9012d4f26566f3493d377cabef7e8603ec39729f5"
+    },
+    {
+      "filename": "LBB32 Coma Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB32 Coma Tran.pdf",
+      "size_bytes": 44984,
+      "sha256": "717023bbb5a9aff89c21c53ab467096e505063f63242d7f40fee8e9da5319136"
+    },
+    {
+      "filename": "LBB32 Coma.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB32 Coma.pdf",
+      "size_bytes": 4865565,
+      "sha256": "9209d18f4afdd4ae7da2f8bf62d755d489bcc0ce9f6492c78cccd40d33844f0b"
+    },
+    {
+      "filename": "LBB35 Neuro-Ophthalmology Companion Cases?.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB35 Neuro-Ophthalmology Companion Cases?.pdf",
+      "size_bytes": 1356157,
+      "sha256": "c05148e17a2fbb9a100e54160102c8a92cb0a836b64af469e80b9581b8c83704"
+    },
+    {
+      "filename": "LBB35 Neuro-Ophthalmology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB35 Neuro-Ophthalmology Tran.pdf",
+      "size_bytes": 66297,
+      "sha256": "cd4774ecc94fa6612ec7c942453c7e78760cedfd2020be10ad71f1e8412c2447"
+    },
+    {
+      "filename": "LBB35 Neuro-Ophthalmology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB35 Neuro-Ophthalmology.pdf",
+      "size_bytes": 47365258,
+      "sha256": "c223a781f3fb3fad098f4bee945ea7978690050b70bba3e660a94c4199d5185e"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.5 Brainstem Syndromes, Visual-Motor Pathways, Coma, and Neuro-Ophthalmology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

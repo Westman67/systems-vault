@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.8",
+  "title": "Synaptic Plasticity, Learning, and Memory",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB8_Plasticity_Learning_Memory_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB8_Plasticity_Learning_Memory_Study_Guide.md",
+      "size_bytes": 54525,
+      "sha256": "b16de514b192563a7cf8d62801eec5e9ad4515cb1593497a365d836d4d6499ae"
+    },
+    {
+      "filename": "LBB8 Plasticity Learning and Memory .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB8 Plasticity Learning and Memory .pdf",
+      "size_bytes": 5149561,
+      "sha256": "228ea4093988672cb364ea35065a65bf4410033c8bb5644b9dec33d71c97b906"
+    },
+    {
+      "filename": "LBB8 Plasticity Learning and Memory LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB8 Plasticity Learning and Memory LO.pdf",
+      "size_bytes": 10407,
+      "sha256": "0f3d99dd7320b5a41091d61329d47ec114ca5bcebf456d2b7002ea30f60124c4"
+    },
+    {
+      "filename": "LBB8 Plasticity Learning and Memory Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB8 Plasticity Learning and Memory Tran.pdf",
+      "size_bytes": 106110,
+      "sha256": "b1aef656a9caf7a0cfde3a397e947b7011c0874c94608fb1264215d4f790a3d3"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.8 Synaptic Plasticity, Learning, and Memory - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

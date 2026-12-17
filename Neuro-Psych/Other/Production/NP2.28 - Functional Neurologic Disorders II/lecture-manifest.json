@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.28",
+  "title": "Functional Neurologic Disorders II",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 6 - Psychosis, Substance Use, Trauma, FND, Forensics, and Behavioral Emergencies",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB28 Functional Neurologic Disorders II Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB28 Functional Neurologic Disorders II Tran.pdf",
+      "size_bytes": 52787,
+      "sha256": "3dbd944ac3297852bfe1b1852b8508926afc7d49153b32115cbebcc2ffb2e500"
+    },
+    {
+      "filename": "LBB28 Functional Neurologic Disorders II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB28 Functional Neurologic Disorders II.pdf",
+      "size_bytes": 5722036,
+      "sha256": "fde703741ef8e6427c0a4d439185df36f627d86a2fb7b806e4b0906722d226ce"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.28 Functional Neurologic Disorders II - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

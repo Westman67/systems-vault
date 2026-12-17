@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.9",
+  "title": "Psychiatric Interview, Mental Status Exam, Development, ASD, and ADHD",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 3 - Foundations of Psychiatry, Development, Personality, and Mood",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB2 Psychiatry Interview Adults Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB2 Psychiatry Interview Adults Tran.pdf",
+      "size_bytes": 36679,
+      "sha256": "4ef4ff969719f1751c7483190988ec9dfef73782eb1acbf7a7c4572cba04c4ac"
+    },
+    {
+      "filename": "LBB2 Psychiatry Interview Adults.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB2 Psychiatry Interview Adults.pdf",
+      "size_bytes": 313609,
+      "sha256": "a3cb9153ecc8346567d7ea3e6257409ee5e64318176d71d6906d1320a437828e"
+    },
+    {
+      "filename": "LBB3 Psychiatry Interview Children Adolescents Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB3 Psychiatry Interview Children Adolescents Tran.pdf",
+      "size_bytes": 47193,
+      "sha256": "b556b3ab6bed32216c0bec796b3260b5674f99005da72c0268255dabd4cb43ef"
+    },
+    {
+      "filename": "LBB3 Psychiatry Interview Children Adolescents.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB3 Psychiatry Interview Children Adolescents.pdf",
+      "size_bytes": 656866,
+      "sha256": "d49a9cde0455739a73285bb078222899b805a99aa8b1e3f1523fc0a74e4f289b"
+    },
+    {
+      "filename": "LBB14 Adolescent Development and Interview Notes (No LO).pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB14 Adolescent Development and Interview Notes (No LO).pdf",
+      "size_bytes": 10801681,
+      "sha256": "9ae25644c9692999521c0d881631d5a12621e951ee92824c4784f8b0cea8c379"
+    },
+    {
+      "filename": "LBB14 Adolescent Development and Interview Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB14 Adolescent Development and Interview Tran.pdf",
+      "size_bytes": 56531,
+      "sha256": "3d97795ff45f4aa36eb8b7e0001399e7886ae809e856010d46ac326c86a70a1d"
+    },
+    {
+      "filename": "LBB18 Mental Exam Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB18 Mental Exam Notes.pdf",
+      "size_bytes": 10214099,
+      "sha256": "0f60485f2e3949dfe3d8231baa9e85d833d9e6175436b0d7fe8f194c3dec3b2f"
+    },
+    {
+      "filename": "LBB18 Mental Exam Summary.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB18 Mental Exam Summary.pdf",
+      "size_bytes": 404525,
+      "sha256": "03128cffea7aa36ec704de89bf7fe5ca04aa67faf872f5109b2c845cedcb0da7"
+    },
+    {
+      "filename": "LBB18 Mental Exam Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB18 Mental Exam Tran.pdf",
+      "size_bytes": 37073,
+      "sha256": "4c28d602ba02fcac6cca5f3aea3e341e4479fc35eeb59f8e91683d5739b4f69e"
+    },
+    {
+      "filename": "LBB19 Behavioral and Developmental Theories Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB19 Behavioral and Developmental Theories Notes.pdf",
+      "size_bytes": 12142059,
+      "sha256": "bb2ccf5251ed62f58d927a8d85220df1c44a8af5f1e1c2b3cd00dbea1389d27a"
+    },
+    {
+      "filename": "LBB19 Behavioral and Developmental Theories Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB19 Behavioral and Developmental Theories Tran.pdf",
+      "size_bytes": 43919,
+      "sha256": "6a0cd9ffd6341e546b219fbf224f61fc2b0b2334687a7d0716febe883042f20a"
+    },
+    {
+      "filename": "LBB20 Introduction to the Disease Model Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB20 Introduction to the Disease Model Notes.pdf",
+      "size_bytes": 9527402,
+      "sha256": "6e049a0192e7fb50e81b9eabcb3e8a16d9c0351cfef291bcb4f402f22a257a65"
+    },
+    {
+      "filename": "LBB20 Introduction to the Disease Model Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB20 Introduction to the Disease Model Tran.pdf",
+      "size_bytes": 43470,
+      "sha256": "f0ac9cb7b52574ce4df03528b454bcac18dd176ecda9bae035845e736c1e07a3"
+    },
+    {
+      "filename": "LBB21 ASD and Intellectual Disability Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB21 ASD and Intellectual Disability Notes.pdf",
+      "size_bytes": 7004447,
+      "sha256": "bfbb2c15e007ab5d52e775240c117c058eb0249595f663eb8334dd68d564eb0e"
+    },
+    {
+      "filename": "LBB21 ASD and Intellectual Disability Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB21 ASD and Intellectual Disability Tran.pdf",
+      "size_bytes": 45765,
+      "sha256": "c0dd431be3dce55b740950487a1636bc5fba327b8baf90d3d3e2dfed7480d55a"
+    },
+    {
+      "filename": "LBB22 ADHD Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB22 ADHD Tran.pdf",
+      "size_bytes": 57130,
+      "sha256": "c534497896309460d18ef279b017e77f4cfef3c8b4e64df45601492c346cb2c7"
+    },
+    {
+      "filename": "LBB22 ADHD.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB22 ADHD.pdf",
+      "size_bytes": 9507197,
+      "sha256": "aa306db14fd190fa05239e3d3ac4db49709825c16f2b319087cc42927457cd20"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.9 Psychiatric Interview, Mental Status Exam, Development, ASD, and ADHD - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

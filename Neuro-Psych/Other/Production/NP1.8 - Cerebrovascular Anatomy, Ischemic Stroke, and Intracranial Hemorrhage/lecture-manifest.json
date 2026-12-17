@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.8",
+  "title": "Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 2 - Brainstem, Cortex, Vascular, Infectious, and Autoimmune Neuro",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB39 Cerebrovascular Anatomy : Pathology .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB39 Cerebrovascular Anatomy : Pathology .pdf",
+      "size_bytes": 42879193,
+      "sha256": "fb5ecba05c29c74f489a02a858ff10e1e8ce811a93f8efe9723fcb53db1fcc9a"
+    },
+    {
+      "filename": "LBB39 Cerebrovascular Anatomy : Pathology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB39 Cerebrovascular Anatomy : Pathology Tran.pdf",
+      "size_bytes": 41132,
+      "sha256": "6a596d004dc9042d73cad422fc8d1de70c1e961c1b06fd78c905a876da801575"
+    },
+    {
+      "filename": "LBB40 Ischemic Stoke Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB40 Ischemic Stoke Tran.pdf",
+      "size_bytes": 49431,
+      "sha256": "346fff6975afc0069f74b5e1bffd2485a9b4e51a1d7f6a7485fe196a527ce308"
+    },
+    {
+      "filename": "LBB40 Ischemic Stoke.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB40 Ischemic Stoke.pdf",
+      "size_bytes": 22810390,
+      "sha256": "2b7489b93b590eba636fb38ec433be47dc4b44d89eaf2a0c30c79f84b71872e8"
+    },
+    {
+      "filename": "LBB41 Intracranial Hemorrhage Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB41 Intracranial Hemorrhage Tran.pdf",
+      "size_bytes": 53865,
+      "sha256": "73c166fd2e740aa456878fa36100f037d7647947bbb10b0419e4ab9e3a8910bb"
+    },
+    {
+      "filename": "LBB41 Intracranial Hemorrhage.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB41 Intracranial Hemorrhage.pdf",
+      "size_bytes": 21510085,
+      "sha256": "058ea9e52879870369f7193262b7767a9056a7f6fa383d183b8b9205ac5ee711"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.8 Cerebrovascular Anatomy, Ischemic Stroke, and Intracranial Hemorrhage - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

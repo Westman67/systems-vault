@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.6",
+  "title": "Cerebral Cortex Functions, Aphasias, Agnosias, and Apraxias",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 2 - Brainstem, Cortex, Vascular, Infectious, and Autoimmune Neuro",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB33 Functions of the Cerebral Cortex LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB33 Functions of the Cerebral Cortex LO.pdf",
+      "size_bytes": 10212,
+      "sha256": "804b63bad0b54c355238a6bf433e4697c3dda12bc7ba7e8136b284a3321467aa"
+    },
+    {
+      "filename": "LBB33 Functions of the Cerebral Cortex Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB33 Functions of the Cerebral Cortex Tran.pdf",
+      "size_bytes": 49115,
+      "sha256": "29333e8a34ab210e0a26c078c0e50932b13cb56ec560c139816d29ed4a304b61"
+    },
+    {
+      "filename": "LBB33 Functions of the Cerebral Cortex Vocab.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB33 Functions of the Cerebral Cortex Vocab.pdf",
+      "size_bytes": 23758,
+      "sha256": "d48eb06ab5546163839bcdbcc19610fc8e167a4b74ad108607bfe87ae33f0f72"
+    },
+    {
+      "filename": "LBB33 Functions of the Cerebral Cortex.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB33 Functions of the Cerebral Cortex.pdf",
+      "size_bytes": 8210605,
+      "sha256": "8a3cd53794bf88bae40e9d8c8d7ff57536e139cde76ae45ebf76cdf83b41c2b5"
+    },
+    {
+      "filename": "LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia LO.pdf",
+      "size_bytes": 46333,
+      "sha256": "a9a35867f75b1ea67964b45cbe38c5a50de1d3d151698d6743168de7d081a59c"
+    },
+    {
+      "filename": "LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia Tran.pdf",
+      "size_bytes": 60333,
+      "sha256": "271129bdcd50eab464053bab515d58b3e6d264a3c9e4dc6802e3c377a95e8514"
+    },
+    {
+      "filename": "LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB34 Cortical Signs - Aphasia, Agnosia, Apraxia.pdf",
+      "size_bytes": 28286756,
+      "sha256": "52de5a42249e2abb6bab5b3b66fdd5c3f6c1a7da3d4645a340c59d728e36192f"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.6 Cerebral Cortex Functions, Aphasias, Agnosias, and Apraxias - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

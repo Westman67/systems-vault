@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.1",
+  "title": "Neuropsychological Testing",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 6 - Psychosis, Substance Use, Trauma, FND, Forensics, and Behavioral Emergencies",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB1_Neuropsychological_Testing_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB1_Neuropsychological_Testing_Study_Guide.md",
+      "size_bytes": 55773,
+      "sha256": "ab658450e66adf7494abafd845e94ed985e32bbbd790a5582dee7bba77758d8e"
+    },
+    {
+      "filename": "LBB1 Neuropsychological Testing LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB1 Neuropsychological Testing LO.pdf",
+      "size_bytes": 8851,
+      "sha256": "6b4dbfc83918d15f5a5ff6f3d07e1c4e5d48c7a0d5c6bcecc23a9453788c6b11"
+    },
+    {
+      "filename": "LBB1 Neuropsychological Testing Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB1 Neuropsychological Testing Tran.pdf",
+      "size_bytes": 47265,
+      "sha256": "205deae24a8c19c63a3d5825fd9003b0023a36c2dca0c3056e5fe154721bbf47"
+    },
+    {
+      "filename": "LBB1 Neuropsychological Testing.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB1 Neuropsychological Testing.pdf",
+      "size_bytes": 11098345,
+      "sha256": "e37bcdc398b8ce7fa2b6ec9f19385d5a9237a7ba7fefb2522c44394af98b5ee8"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.1 Neuropsychological Testing - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

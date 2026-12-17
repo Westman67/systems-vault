@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.3",
+  "title": "Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 1 - Neuroanatomy, Tracts, PNS, and Neurodevelopment",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB11 Critical Periods in Development and Plasticity LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB11 Critical Periods in Development and Plasticity LO.pdf",
+      "size_bytes": 9905,
+      "sha256": "387f08e3b53da7ec17f0793972a12e8df4b43a23796e33dcbf65ce12b4c162c0"
+    },
+    {
+      "filename": "LBB11 Critical Periods in Development and Plasticity Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB11 Critical Periods in Development and Plasticity Notes.pdf",
+      "size_bytes": 10324374,
+      "sha256": "4532a749f2e7436eb39b8aa68d8e2adf92d16e47ac98cc2c832b4788d36bf294"
+    },
+    {
+      "filename": "LBB11 Critical Periods in Development and Plasticity Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB11 Critical Periods in Development and Plasticity Tran.pdf",
+      "size_bytes": 59617,
+      "sha256": "6818716129cbfe769aeae07c376aa06a6e73d6b159b61fb0aeffa6ed5e30268b"
+    },
+    {
+      "filename": "LBB12 Prenatal and Postnatal Brain Abnormalities LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB12 Prenatal and Postnatal Brain Abnormalities LO.pdf",
+      "size_bytes": 9766,
+      "sha256": "07077186d04f53724361c0359d6c7275d420c791d221fd3a73b3089d12ab5944"
+    },
+    {
+      "filename": "LBB12 Prenatal and Postnatal Brain Abnormalities Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB12 Prenatal and Postnatal Brain Abnormalities Tran.pdf",
+      "size_bytes": 52501,
+      "sha256": "8e7b83796fc7f61055e2556c7b5c52f19bed53b81d9cbe2919df620095e64817"
+    },
+    {
+      "filename": "LBB12 Prenatal and Postnatal Brain Abnormalities and Insults .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB12 Prenatal and Postnatal Brain Abnormalities and Insults .pdf",
+      "size_bytes": 4463703,
+      "sha256": "4bcec66bd7be445a541b343422faa6cbd43e4df828619571cdcb976d4a8a70f3"
+    },
+    {
+      "filename": "LBB13 Neurosurgical Emergencies LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB13 Neurosurgical Emergencies LO.pdf",
+      "size_bytes": 11827,
+      "sha256": "b3c389b63a0c1fd50707b7c483034e232da5779c6a748203b0fd5c993f80c3ec"
+    },
+    {
+      "filename": "LBB13 Neurosurgical Emergencies Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB13 Neurosurgical Emergencies Notes.pdf",
+      "size_bytes": 15122113,
+      "sha256": "db6b0918fbd49add590deae0df8bab14906c1122a4fb4bd814eed90099df5c5e"
+    },
+    {
+      "filename": "LBB13 Neurosurgical Emergencies Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB13 Neurosurgical Emergencies Tran.pdf",
+      "size_bytes": 112388,
+      "sha256": "d6bf88a2fe20e3cda76ffd8a0bb16b1cda6b7b50d806747a1c8b6678bd8b78f3"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.3 Neurodevelopment, Critical Periods, Malformations, and Neurosurgical Emergencies - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

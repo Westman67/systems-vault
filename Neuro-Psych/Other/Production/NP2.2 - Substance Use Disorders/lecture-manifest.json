@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.2",
+  "title": "Substance Use Disorders",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 6 - Psychosis, Substance Use, Trauma, FND, Forensics, and Behavioral Emergencies",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB2_Substance_Use_Disorders_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB2_Substance_Use_Disorders_Study_Guide.md",
+      "size_bytes": 31255,
+      "sha256": "2ca697db0bc6ddfb1e47e43d33bff1ad7b41642b1357b585bbb344f5cd687a0b"
+    },
+    {
+      "filename": "LBB2 Substance Use Disorders Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB2 Substance Use Disorders Tran.pdf",
+      "size_bytes": 40433,
+      "sha256": "50b6c83a9077b20baa92cfa926579211e95b0e85d6385f203f0589730f34b4d7"
+    },
+    {
+      "filename": "LBB2 Substance Use Disorders.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB2 Substance Use Disorders.pdf",
+      "size_bytes": 8426006,
+      "sha256": "26b186136c769782db3d630ac79b80c706dcfba5e712413e2a077f1634dfaf0d"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.2 Substance Use Disorders - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

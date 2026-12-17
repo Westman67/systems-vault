@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.10",
+  "title": "Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 3 - Foundations of Psychiatry, Development, Personality, and Mood",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB23:24 Defense Mechanisms.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB23:24 Defense Mechanisms.pdf",
+      "size_bytes": 2983008,
+      "sha256": "e2c279d63613df2f61b0d68986e3d3fe234a2facdba6e24006b81a2c08223959"
+    },
+    {
+      "filename": "LBB23:24 Personality Disorders and Defense Mechanisms Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB23:24 Personality Disorders and Defense Mechanisms Tran.pdf",
+      "size_bytes": 45816,
+      "sha256": "4a0081f7ac09f14bd3fca950e885335690aa538ef3ccdd0d3e01950d5a298134"
+    },
+    {
+      "filename": "LBB23:24 Personality Disorders.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB23:24 Personality Disorders.pdf",
+      "size_bytes": 2734488,
+      "sha256": "b41d708dd9fc0b09c479b844f6c03608a46e91f2586a6cf752f857ee700ea3e8"
+    },
+    {
+      "filename": "LBB25 MDD and Mood Disorders .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB25 MDD and Mood Disorders .pdf",
+      "size_bytes": 15025987,
+      "sha256": "8a133ee9e995b04e3af954c9ac9879895ccc4326934d2a049bd05d4cf62cfe5d"
+    },
+    {
+      "filename": "LBB25 MDD and Mood Disorders.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB25 MDD and Mood Disorders.pdf",
+      "size_bytes": 45176,
+      "sha256": "eb3670cd16f0473158c5885c07aaa15988c37820ed3567176da72332ba35a42c"
+    },
+    {
+      "filename": "LBB26 Bipolar Mania .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB26 Bipolar Mania .pdf",
+      "size_bytes": 4128267,
+      "sha256": "feaa8212bb17c49d1752c6f6ff76b6363b6776a71445b5387717923ac9ead23e"
+    },
+    {
+      "filename": "LBB26 Bipolar Mania.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB26 Bipolar Mania.pdf",
+      "size_bytes": 40508,
+      "sha256": "b2e9be136cc5f3136b984e05f30dc9b86f2c31a1dca0da460e30339b850efc73"
+    },
+    {
+      "filename": "LBB27 Antidepressants : Antianxiety .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB27 Antidepressants : Antianxiety .pdf",
+      "size_bytes": 5946800,
+      "sha256": "8d4096240f3396ff3b6a1aba2c450561ae39584bf34bf35f0f28c2c870dcda45"
+    },
+    {
+      "filename": "LBB27 Antidepressants : Antianxiety Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB27 Antidepressants : Antianxiety Tran.pdf",
+      "size_bytes": 54199,
+      "sha256": "f8206517f8dbd027b62490e58465845902267a38e2e357cb5385dea4845fdb41"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.10 Personality Disorders, Defense Mechanisms, Mood Disorders, and Antidepressants-Anxiolytics - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

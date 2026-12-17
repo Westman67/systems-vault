@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.33",
+  "title": "Opioid Pharmacology and Analgesics",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB33_Opioids_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB33_Opioids_study_guide.md",
+      "size_bytes": 47348,
+      "sha256": "69ba3258db5838fc3f485c985aff0dfd935fdd8bfa300afbdb6e24b7df091d45"
+    },
+    {
+      "filename": "LBB33 Opioids Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB33 Opioids Tran.pdf",
+      "size_bytes": 86609,
+      "sha256": "f8c8283a356848ed5b9c705f0bd923c328e9444784385144aa46e48dfc46d2cc"
+    },
+    {
+      "filename": "LBB33 Opioids.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB33 Opioids.pdf",
+      "size_bytes": 4616273,
+      "sha256": "1e011131d7536d311b195ea13c3a2c97f5f97e8dee45db5c845e0b4b28c9dd87"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.33 Opioid Pharmacology and Analgesics - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

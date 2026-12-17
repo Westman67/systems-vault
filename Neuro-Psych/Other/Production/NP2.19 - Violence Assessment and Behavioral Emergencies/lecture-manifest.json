@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.19",
+  "title": "Violence Assessment and Behavioral Emergencies",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 6 - Psychosis, Substance Use, Trauma, FND, Forensics, and Behavioral Emergencies",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB19_Violence_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB19_Violence_study_guide.md",
+      "size_bytes": 54589,
+      "sha256": "569e8a11312f67865669274e9ce1abda5c74255bd7c2b251c3a206973957fb4d"
+    },
+    {
+      "filename": "LBB19 Violence Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB19 Violence Tran.pdf",
+      "size_bytes": 70758,
+      "sha256": "9e9527fe249d85d0cfbb09112348c222dfcf3b0e2207915a95f91d0ad82dfb2f"
+    },
+    {
+      "filename": "LBB19 Violence.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB19 Violence.pdf",
+      "size_bytes": 4675175,
+      "sha256": "0ba73a563432e71e6e26700e94a68abc709f7906de901e16dae51b24100be6d6"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.19 Violence Assessment and Behavioral Emergencies - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

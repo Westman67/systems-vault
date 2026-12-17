@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.5",
+  "title": "Neurodegenerative Disorders and Dementias I",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB5_Neurodegenerative_Disorders_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB5_Neurodegenerative_Disorders_Study_Guide.md",
+      "size_bytes": 50844,
+      "sha256": "72cb5158a81b41ea8e069aaf3e826b343a4ce96bf8b8f279c030c806f5847e10"
+    },
+    {
+      "filename": "LBB5 Neurodegenerative Disorders Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB5 Neurodegenerative Disorders Tran.pdf",
+      "size_bytes": 51785,
+      "sha256": "6428aa4f4a719a0d1422d524a159d8ad0f170c49f42a8d16b45ed48e6769fe46"
+    },
+    {
+      "filename": "LBB5 Neurodegenerative Disorders.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB5 Neurodegenerative Disorders.pdf",
+      "size_bytes": 9720624,
+      "sha256": "54a48570c91c6cd8c0ab730d2164cbe064c152a91775f8fff49ed7078fe426ef"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.5 Neurodegenerative Disorders and Dementias I - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

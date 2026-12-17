@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.17",
+  "title": "Vestibular System and Vertigo",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB17_Vestibular_System_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB17_Vestibular_System_study_guide.md",
+      "size_bytes": 42407,
+      "sha256": "20ed6df7b195b4cf78483db4e5ff783cdd063da40b75956a172bb5d5d4fd071e"
+    },
+    {
+      "filename": "LBB17 Vestibular System .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB17 Vestibular System .pdf",
+      "size_bytes": 11951335,
+      "sha256": "77a6f085f56bcf1555350571d4ddfb12298505547dd75000126bd893c493ba45"
+    },
+    {
+      "filename": "LBB17 Vestibular System Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB17 Vestibular System Notes.pdf",
+      "size_bytes": 3064133,
+      "sha256": "7c5fca715cae169bd68bd2f552b9fc09ce2f1d7bceed5c8b65693207ac9c964e"
+    },
+    {
+      "filename": "LBB17 Vestibular System PC.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB17 Vestibular System PC.pdf",
+      "size_bytes": 64261,
+      "sha256": "a25cff69835dc398b707bd5d222eed339c17d001199c144be9b4404635149acb"
+    },
+    {
+      "filename": "LBB17 Vestibular System Tran 1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB17 Vestibular System Tran 1.pdf",
+      "size_bytes": 43162,
+      "sha256": "82cd20d872c98a729f79f7dde248b6b1f669f204b2d03e46e162a976e8500924"
+    },
+    {
+      "filename": "LBB17 Vestibular System Tran 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB17 Vestibular System Tran 2.pdf",
+      "size_bytes": 39315,
+      "sha256": "2c98f7d7eacee0a168b82077d44c7f6ca4f55a13962f4b439448cdd27177cd07"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.17 Vestibular System and Vertigo - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

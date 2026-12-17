@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.30",
+  "title": "Neuropathology of Nervous System Tumors",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB30_Neuropathology_NS_Tumors_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB30_Neuropathology_NS_Tumors_study_guide.md",
+      "size_bytes": 61608,
+      "sha256": "27fd8b965b48edd7885fe9b2d9988b4d2e40899efbd87f7dc3bad24acfdf04af"
+    },
+    {
+      "filename": "LBB30 Neuropathology of NS Tumors I.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB30 Neuropathology of NS Tumors I.pdf",
+      "size_bytes": 82422756,
+      "sha256": "19d60bd4c05474d3bc38a9111d819dda8d1ce8d4ffa860ec41af9306f781fa61"
+    },
+    {
+      "filename": "LBB30 Neuropathology of NS Tumors II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB30 Neuropathology of NS Tumors II.pdf",
+      "size_bytes": 110076712,
+      "sha256": "c573bd6f209d6f2eae5a93468051175c98debd27c962bc12a30154e55901c6e3"
+    },
+    {
+      "filename": "LBB30 Neuropathology of NS Tumors.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB30 Neuropathology of NS Tumors.pdf",
+      "size_bytes": 80736,
+      "sha256": "7dcade7eafe4a2a7b28aeafe1fee2243894823d2ef6240615650201542af8f1e"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.30 Neuropathology of Nervous System Tumors - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

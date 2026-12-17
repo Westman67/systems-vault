@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.10",
+  "title": "Parkinson Disease and Huntington Disease",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB10_Parkinsons_Huntingtons_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB10_Parkinsons_Huntingtons_Study_Guide.md",
+      "size_bytes": 43617,
+      "sha256": "310074b1568267d19d6f9e552bcedacebd49c18ead47236a22d1d0ccf91d163f"
+    },
+    {
+      "filename": "LBB10 Parkinson's : Huntington's .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB10 Parkinson's : Huntington's .pdf",
+      "size_bytes": 7784565,
+      "sha256": "8aa160ebc2a7046974a4704b1303f3bba7489080db9ec7d26cc5cd44139de377"
+    },
+    {
+      "filename": "LBB10 Parkinson's : Huntington's LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB10 Parkinson's : Huntington's LO.pdf",
+      "size_bytes": 31794,
+      "sha256": "dd08a5d16c0f4c8fac8b2a66d097a6993c947dd6d03b88cb0a5483c6710c2518"
+    },
+    {
+      "filename": "LBB10 Parkinson's : Huntington's Part 1 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB10 Parkinson's : Huntington's Part 1 Tran.pdf",
+      "size_bytes": 29180,
+      "sha256": "7e2224166adf5964054243d314a00151c2d1eda69e9cdd6ad054104afe312631"
+    },
+    {
+      "filename": "LBB10 Parkinson's : Huntington's Part 2 Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB10 Parkinson's : Huntington's Part 2 Tran.pdf",
+      "size_bytes": 19616,
+      "sha256": "475e3e913719186cc96c2b84465c3884028c639f239d428cc5bb0143574e83d0"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.10 Parkinson Disease and Huntington Disease - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

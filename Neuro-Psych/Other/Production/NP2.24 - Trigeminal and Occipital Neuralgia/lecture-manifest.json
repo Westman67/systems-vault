@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.24",
+  "title": "Trigeminal and Occipital Neuralgia",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB24_Trigeminal_Occipital_Neuralgia_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Clinical Neuro/LBB24_Trigeminal_Occipital_Neuralgia_study_guide.md",
+      "size_bytes": 30505,
+      "sha256": "2f52ec5661ab71f9454bb415fc9b8e8b5f3e875b09b6e3e3c89ee75cf1e23674"
+    },
+    {
+      "filename": "LBB24 Trigeminal and Occipital Neuralgia L.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB24 Trigeminal and Occipital Neuralgia L.pdf",
+      "size_bytes": 18327646,
+      "sha256": "f84f0255426a59c577cbc815fdc5612d4dbfedaa2d98312eb6f270dd2d8e1d62"
+    },
+    {
+      "filename": "LBB24 Trigeminal and Occipital Neuralgia LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB24 Trigeminal and Occipital Neuralgia LO.pdf",
+      "size_bytes": 15476,
+      "sha256": "b470da653b895e51ecfe2de11227480a8d23f9289ebaba6f1de244a36cd02212"
+    },
+    {
+      "filename": "LBB24 Trigeminal and Occipital Neuralgia.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB24 Trigeminal and Occipital Neuralgia.pdf",
+      "size_bytes": 34270,
+      "sha256": "8504ad57c6d442bb9c9f76379d7591073d59f7375f3265ad6bb2385159440397"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.24 Trigeminal and Occipital Neuralgia - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

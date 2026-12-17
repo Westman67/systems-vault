@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.29",
+  "title": "Abnormal Neurologic Exam and Exam 1 Review",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 5 - Clinical Neurology, Pain, Headaches, Neuro-Oncology, and Neurocritical Care",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB29_Abnormal_Neuro_Exam_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Clinical Neuro/LBB29_Abnormal_Neuro_Exam_study_guide.md",
+      "size_bytes": 53718,
+      "sha256": "65ab10e0f0387f327fa82f5facc8d01d11a9ba2bf39bdd5599dcdea8e9951ca6"
+    },
+    {
+      "filename": "LBB29 Exam 1 \"Review\" ANE Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB29 Exam 1 \"Review\" ANE Tran.pdf",
+      "size_bytes": 83996,
+      "sha256": "c3d457ebff5a0b4271d981007f51acc85995ba29394fb232250569ae3512436a"
+    },
+    {
+      "filename": "LBB29 Exam 1 \"Review\" ANE.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB29 Exam 1 \"Review\" ANE.pdf",
+      "size_bytes": 24465065,
+      "sha256": "88cfe8938f6d90971e5fffd0436ae74aa4fe13ac6c0387d8af9867ae56a159ef"
+    },
+    {
+      "filename": "Karp Review.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/Karp Review.pdf",
+      "size_bytes": 115063,
+      "sha256": "d987007e41253af55e035b9aacf18f052edc7503eaacaea8bf9b74f45a2a45e2"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.29 Abnormal Neurologic Exam and Exam 1 Review - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

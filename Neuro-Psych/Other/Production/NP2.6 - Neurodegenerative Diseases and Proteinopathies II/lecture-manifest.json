@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.6",
+  "title": "Neurodegenerative Diseases and Proteinopathies II",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB6_Neurodegenerative_Diseases_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB6_Neurodegenerative_Diseases_Study_Guide.md",
+      "size_bytes": 53753,
+      "sha256": "91c4e953dc7e0c26d642cad0841d34588c83a9e136cbfb022c219595de90f8a1"
+    },
+    {
+      "filename": "LBB6 Neurodegenerative Diseases LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB6 Neurodegenerative Diseases LO.pdf",
+      "size_bytes": 9809,
+      "sha256": "b0f8f1ce7365049e9f1730c8e055b6a0e622de23f9d631fd6f9bca7f6f1a4abf"
+    },
+    {
+      "filename": "LBB6 Neurodegenerative Diseases Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB6 Neurodegenerative Diseases Tran.pdf",
+      "size_bytes": 80854,
+      "sha256": "d38a6f8bf71e5f77ebde267b1d62bfc80c18d94d0984e20b944edc7c15891a49"
+    },
+    {
+      "filename": "LBB6 Neurodegenerative Diseases.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB6 Neurodegenerative Diseases.pdf",
+      "size_bytes": 13031483,
+      "sha256": "938381a0b23ede8324a95ef41399b87e41396cb74bcd2806bad4bbce2145f183"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.6 Neurodegenerative Diseases and Proteinopathies II - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

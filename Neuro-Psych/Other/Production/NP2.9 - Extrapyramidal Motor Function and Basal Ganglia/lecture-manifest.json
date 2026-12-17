@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.9",
+  "title": "Extrapyramidal Motor Function and Basal Ganglia",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB9_Extrapyramidal_Motor_Function_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB9_Extrapyramidal_Motor_Function_Study_Guide.md",
+      "size_bytes": 40894,
+      "sha256": "ee5105c9102a2be1d1c39ab7d404819963e6d561ef5275b55d9d97a82ead321e"
+    },
+    {
+      "filename": "LBB9 Extrapyramidal Motor Function Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB9 Extrapyramidal Motor Function Tran.pdf",
+      "size_bytes": 39518,
+      "sha256": "412b6eae05f0f38069883c368bb2c834d874990676a4f99ecb39c9aa18daa8e7"
+    },
+    {
+      "filename": "LBB9 Extrapyramidal Motor Function.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB9 Extrapyramidal Motor Function.pdf",
+      "size_bytes": 5023255,
+      "sha256": "12ccf4034b92277253e3e045c4772ab64330cbd6e0766dc3d63035b81735d2e9"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.9 Extrapyramidal Motor Function and Basal Ganglia - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

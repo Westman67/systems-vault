@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.7",
+  "title": "Corticospinal Motor Systems",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB7_Motor_Systems_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB7_Motor_Systems_Study_Guide.md",
+      "size_bytes": 37882,
+      "sha256": "d5c464b45078c5ff18cc2d36c20dd7109f2806132aaca51e76da2b8f22191e01"
+    },
+    {
+      "filename": "LBB7 Motor Systems - Corticospinal Motor LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB7 Motor Systems - Corticospinal Motor LO.pdf",
+      "size_bytes": 9796,
+      "sha256": "dd421a8595992280df5f84f8eb7f1c06b3992856ded5b6e09962afc584b5b049"
+    },
+    {
+      "filename": "LBB7 Motor Systems - Corticospinal Motor Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB7 Motor Systems - Corticospinal Motor Tran.pdf",
+      "size_bytes": 39518,
+      "sha256": "412b6eae05f0f38069883c368bb2c834d874990676a4f99ecb39c9aa18daa8e7"
+    },
+    {
+      "filename": "LBB7 Motor Systems - Corticospinal Motor.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB7 Motor Systems - Corticospinal Motor.pdf",
+      "size_bytes": 31456015,
+      "sha256": "6935f481f16cc18ad3da5a726a024ec4106de1e1359e9d5ddf3d15776b976ad6"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.7 Corticospinal Motor Systems - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.3",
+  "title": "Substance Use Disorder Treatments",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 6 - Psychosis, Substance Use, Trauma, FND, Forensics, and Behavioral Emergencies",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB3_Substance_Use_Disorder_Treatments_Study_Guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Psychiatry/LBB3_Substance_Use_Disorder_Treatments_Study_Guide.md",
+      "size_bytes": 34835,
+      "sha256": "0d7f81c73f40dfeb59a18625dfa5fb1356f6cf75cd644647530e84bee893055d"
+    },
+    {
+      "filename": "LBB3 Substance Use Disorder Treatments Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB3 Substance Use Disorder Treatments Tran.pdf",
+      "size_bytes": 48899,
+      "sha256": "673d9cce1cebe6cec57e06272e306788a14c93958253eeb71b810564d239afd2"
+    },
+    {
+      "filename": "LBB3 Substance Use Disorder Treatments.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB3 Substance Use Disorder Treatments.pdf",
+      "size_bytes": 8258178,
+      "sha256": "486481a4ccf03d23f33e255de3726d5c695232c0c7c29cf2e0cded6498dae3de"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.3 Substance Use Disorder Treatments - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP2.15",
+  "title": "Auditory Transduction and Pathways",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 2 Unit 4 - Motor Systems, Neurodegeneration, Epilepsy, and Special Senses",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam2-full",
+  "sources": [
+    {
+      "filename": "LBB15_Auditory_Transduction_study_guide.md",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/MD LBB Exam 2/Neuro Systems/LBB15_Auditory_Transduction_study_guide.md",
+      "size_bytes": 38515,
+      "sha256": "7a4336ae22fa3a6b79e65fa4d5e1e2d845990193cbd55f068ac278642ceda1b4"
+    },
+    {
+      "filename": "LBB15 Auditory Transduction & Pathways .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB15 Auditory Transduction & Pathways .pdf",
+      "size_bytes": 7359692,
+      "sha256": "fc0622a18cfc3f4d43b3debb6ab75b664630afb0d96dc2a0f946300704142e7e"
+    },
+    {
+      "filename": "LBB15 Auditory Transduction & Pathways LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB15 Auditory Transduction & Pathways LO.pdf",
+      "size_bytes": 32816,
+      "sha256": "78fba03bb6a17ad576992b2f19ae09d2a3c517d71b241fd963fe923a9c8a1bda"
+    },
+    {
+      "filename": "LBB15 Auditory Transduction & Pathways Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 2/LBB15 Auditory Transduction & Pathways Tran.pdf",
+      "size_bytes": 36608,
+      "sha256": "4e615ff6854201e43469c5f7807afb37c227890c4bc313b5cc7210663d1cff34"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP2.15 Auditory Transduction and Pathways - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

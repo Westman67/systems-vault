@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.7",
+  "title": "CNS Infections, Autoimmune Demyelination, and Encephalitis",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 2 - Brainstem, Cortex, Vascular, Infectious, and Autoimmune Neuro",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB36 CNS Infections LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB36 CNS Infections LO.pdf",
+      "size_bytes": 9480,
+      "sha256": "8bce79e0e6ae99a7a8ff0b22d5a19fcb4b70b5e5ef7ac5578b125b806304519f"
+    },
+    {
+      "filename": "LBB36 CNS Infections Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB36 CNS Infections Tran.pdf",
+      "size_bytes": 46013,
+      "sha256": "e9855d1afa1f44352db80a4bc928eb91fa5c2d65aab5c66aa78d7756ef8572b5"
+    },
+    {
+      "filename": "LBB36 CNS Infections.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB36 CNS Infections.pdf",
+      "size_bytes": 11787694,
+      "sha256": "b64a5ba3599a20a63619e28a6541135c4d50861e693f47cdb763836a6b642f44"
+    },
+    {
+      "filename": "LBB37 Autoimmune 1 - Demyelination LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB37 Autoimmune 1 - Demyelination LO.pdf",
+      "size_bytes": 9595,
+      "sha256": "74d9728ba55f5b499502fe388acce373d550cb8df6c25041cd2cf81ed61d6abe"
+    },
+    {
+      "filename": "LBB37 Autoimmune 1 - Demyelination Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB37 Autoimmune 1 - Demyelination Tran.pdf",
+      "size_bytes": 46192,
+      "sha256": "63c98c78d2644da21443deff2cf87909034c4b5e580d51e4c73d23ef782fdc64"
+    },
+    {
+      "filename": "LBB37 Autoimmune 1 - Demyelination.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB37 Autoimmune 1 - Demyelination.pdf",
+      "size_bytes": 3507558,
+      "sha256": "5bb1b96b26932aec7c52b2b3406d0dadf1f94ae314ff5b8f7a267aff02ea23a9"
+    },
+    {
+      "filename": "LBB38 Autoimmune 2 - Encephalitis .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB38 Autoimmune 2 - Encephalitis .pdf",
+      "size_bytes": 15117896,
+      "sha256": "a066c9b5c2a1314a732305e367da54be9c35e72765c9b3430d5131b286073594"
+    },
+    {
+      "filename": "LBB38 Autoimmune 2 - Encephalitis LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB38 Autoimmune 2 - Encephalitis LO.pdf",
+      "size_bytes": 9555,
+      "sha256": "0c0a475d3a421fd2763ed9831e7d752fb1aed5eeadb450639190c742f0e9b488"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.7 CNS Infections, Autoimmune Demyelination, and Encephalitis - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

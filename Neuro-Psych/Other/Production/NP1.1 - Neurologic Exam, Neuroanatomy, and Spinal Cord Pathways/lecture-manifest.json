@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lecture_id": "NP1.1",
+  "title": "Neurologic Exam, Neuroanatomy, and Spinal Cord Pathways",
+  "module": "Neuro-Psych",
+  "system": "Neuro-Psych",
+  "exam_unit": "Exam 1 Unit 1 - Neuroanatomy, Tracts, PNS, and Neurodevelopment",
+  "build_scope": "year1-sem2-endo-plus-hybrid-exam1-thematic",
+  "sources": [
+    {
+      "filename": "LBB1 Neuro Exam Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB1 Neuro Exam Tran.pdf",
+      "size_bytes": 41704,
+      "sha256": "2a71c001b4d2bdfd6c290bb6328951c1f2a341ee89fdc5c011ffe3089b6d185c"
+    },
+    {
+      "filename": "LBB1 Neuro Exam.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB1 Neuro Exam.pdf",
+      "size_bytes": 1576722,
+      "sha256": "17dba6b82f2b41789b564757a86cc52866b18fca0f8d00025b352183dfdbdccc"
+    },
+    {
+      "filename": "LBB4 Neuroanatomy LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB4 Neuroanatomy LO.pdf",
+      "size_bytes": 48504,
+      "sha256": "7ec1a8942f2bab17f7affd9c877c81140d673814a7d92c687d7df7719c05004c"
+    },
+    {
+      "filename": "LBB4 Neuroanatomy Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB4 Neuroanatomy Tran.pdf",
+      "size_bytes": 61427,
+      "sha256": "9426a8e96ddd36bd064b8dcf6ba830d8bd236c667d07a6317b182b24b44af5e8"
+    },
+    {
+      "filename": "LBB4 Neuroanatomy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB4 Neuroanatomy.pdf",
+      "size_bytes": 5992055,
+      "sha256": "0dac9a38d827a227dae27dbdf520ee30b4c5ef81c2d5e345358e9344a6145cd2"
+    },
+    {
+      "filename": "LBB5 Spinal Cord LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB5 Spinal Cord LO.pdf",
+      "size_bytes": 8969,
+      "sha256": "6ce5ab0d12f9c0a17656d7e1b8262a9a65b4a0ff2382faf505eea1d6af128f79"
+    },
+    {
+      "filename": "LBB5 Spinal Cord Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB5 Spinal Cord Notes.pdf",
+      "size_bytes": 8943714,
+      "sha256": "205f6898e7ebb781f8dab93ac9b3baa6a07cb9972c0468ef3c86863271687b9d"
+    },
+    {
+      "filename": "LBB5 Spinal Cord Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB5 Spinal Cord Tran.pdf",
+      "size_bytes": 50068,
+      "sha256": "9128b1f14c829aacfc6bde0795f8097888b8e5814ecf760c43f07a1a27450679"
+    },
+    {
+      "filename": "LBB5 Spinal Cord.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB5 Spinal Cord.pdf",
+      "size_bytes": 12251461,
+      "sha256": "f439bff25bf8de3e1077e0e4e5407a30e802dc03637c328bd27e251a4e1e8641"
+    },
+    {
+      "filename": "LBB6 Proprioception and Spinal Reflexes LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB6 Proprioception and Spinal Reflexes LO.pdf",
+      "size_bytes": 9550,
+      "sha256": "a7b4495d75db87d4a732d02b19e60f3d85b5bfaa454f991d45ddc0ae8a2b0b63"
+    },
+    {
+      "filename": "LBB6 Proprioception and Spinal Reflexes Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB6 Proprioception and Spinal Reflexes Tran.pdf",
+      "size_bytes": 29068,
+      "sha256": "94dc055889a7d4e638ed53da73bf1451b6b49546175c2f5f8489d886730a7345"
+    },
+    {
+      "filename": "LBB6 Proprioception and Spinal Reflexes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB6 Proprioception and Spinal Reflexes.pdf",
+      "size_bytes": 5393706,
+      "sha256": "474be12b02ce8dcde6c216e0bc3782231ef739d417e57d7144d3a27315d629c8"
+    },
+    {
+      "filename": "LBB6 Proprioceptors and Spinal Reflexes Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB6 Proprioceptors and Spinal Reflexes Notes.pdf",
+      "size_bytes": 4876870,
+      "sha256": "bfa55f30ca52b417dfa99fa7df9e7c608d0ff0b8030a995e43e0771d9ea3d5b2"
+    },
+    {
+      "filename": "LBB7 Sensory Receptors LO.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB7 Sensory Receptors LO.pdf",
+      "size_bytes": 48504,
+      "sha256": "7ec1a8942f2bab17f7affd9c877c81140d673814a7d92c687d7df7719c05004c"
+    },
+    {
+      "filename": "LBB7 Sensory Receptors Notes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB7 Sensory Receptors Notes.pdf",
+      "size_bytes": 9838525,
+      "sha256": "3bf43fe793ece55bb8647ce79cff4bd671df1fd7914a07c0e740fa28d691c0cb"
+    },
+    {
+      "filename": "LBB7 Sensory Receptors Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB7 Sensory Receptors Tran.pdf",
+      "size_bytes": 41904,
+      "sha256": "f285ed22ff1770fd638f3f229e5e98b1cab785b8452300c6f906d6a4ae87da45"
+    },
+    {
+      "filename": "LBB7 Sensory Receptors.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/LBB/LBB Exam 1/LBB7 Sensory Receptors.pdf",
+      "size_bytes": 8220124,
+      "sha256": "3663488ad7cfdbd0f3f514d249a44ac5f71f5c8e53dc7c2135bbd72f320ead36"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Neuro-Psych/Lecture/NP1.1 Neurologic Exam, Neuroanatomy, and Spinal Cord Pathways - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}
