@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB9",
+  "title": "Clostridioides difficile Infection",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 53 - Clostridium Difficile Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 53 - Clostridium Difficile Tran.pdf",
+      "size_bytes": 53156,
+      "sha256": "b9e0b3ae300025b07a364b86fe69e524bb942f5cfb13f9f82841d77a0ad492ae"
+    },
+    {
+      "filename": "ID&HD 53 - Clostridium Difficile.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 53 - Clostridium Difficile.pdf",
+      "size_bytes": 12360694,
+      "sha256": "2ac99b5f99cd51843775b047cc15c0ff2bef8a8842d66cfba06a6c234b7b3b3f"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB9 Clostridioides difficile Infection - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

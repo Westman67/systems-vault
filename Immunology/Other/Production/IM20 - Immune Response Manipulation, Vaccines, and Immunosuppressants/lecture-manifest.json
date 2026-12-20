@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM20",
+  "title": "Immune Response Manipulation, Vaccines, and Immunosuppressants",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 3 - Immunodeficiency, Hypersensitivity, Autoimmunity, Transplant, and EBM",
+  "build_scope": "Exam 1 Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 24 - Immune Response Manipulation transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 24 - Immune Response Manipulation transcript.pdf",
+      "size_bytes": 59227,
+      "sha256": "333d4d4b5b3e7a31a74104143e2436a7b03508eab009ea441c5282aa3c984612"
+    },
+    {
+      "filename": "ID&HD 24 - Immune Response Manipulation.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 24 - Immune Response Manipulation.pdf",
+      "size_bytes": 10635170,
+      "sha256": "122192906b03481bd4bf86eeb170137f494fde334db2c861595bb0f6dc26408d"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM20 Immune Response Manipulation, Vaccines, and Immunosuppressants - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB22",
+  "title": "Mycology and Mycoses III - Antifungals and Mycology Lab",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Unit 3 - Mycology and Parasitology",
+  "build_scope": "Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 37 - Mycology & Mycoses III transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 37 - Mycology & Mycoses III transcript.pdf",
+      "size_bytes": 33106,
+      "sha256": "1ff5c4f94b2eb91569a27bd82b79f822f0675d8575ad33367bcf2acaa24680e3"
+    },
+    {
+      "filename": "ID&HD 37 - Mycology & Mycoses III.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 37 - Mycology & Mycoses III.pdf",
+      "size_bytes": 8712425,
+      "sha256": "402daa977d2b3041cac0af659648247a2b813e904628685ab17a5aa441af22ea"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB22 Mycology and Mycoses III - Antifungals and Mycology Lab - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

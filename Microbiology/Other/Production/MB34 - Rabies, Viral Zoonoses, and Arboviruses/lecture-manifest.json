@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB34",
+  "title": "Rabies, Viral Zoonoses, and Arboviruses",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 89 - Rabies and Viral Zoonotic Infections I.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 89 - Rabies and Viral Zoonotic Infections I.pdf",
+      "size_bytes": 53294,
+      "sha256": "8d9d81fbf1b951b60c8333fdfe6934425642d6b83ea73f39a173c676685007f9"
+    },
+    {
+      "filename": "ID&HD 89 - Rabies and Viral Zoonotic Infections I .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 89 - Rabies and Viral Zoonotic Infections I .pdf",
+      "size_bytes": 15878074,
+      "sha256": "7fe75475b17a28994e3597e2f20f35a7f194192af75f392583533342895721b6"
+    },
+    {
+      "filename": "ID&HD 90 - Rabies and Viral Zoonotic Infections II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 90 - Rabies and Viral Zoonotic Infections II.pdf",
+      "size_bytes": 50925,
+      "sha256": "9c9df2f872e8ed48d023f32aea1d2f2432d522097827a23bcff15a6074024275"
+    },
+    {
+      "filename": "ID&HD 90 - Rabies and Viral Zoonotic Infections II .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 90 - Rabies and Viral Zoonotic Infections II .pdf",
+      "size_bytes": 8860620,
+      "sha256": "056dc12ada2128c50797399ef166972732b874dce842ca6e577d8c866731b9f3"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB34 Rabies, Viral Zoonoses, and Arboviruses - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

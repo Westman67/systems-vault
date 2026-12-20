@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB31",
+  "title": "Influenza Viruses",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 86 - Influenza Viruses Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 86 - Influenza Viruses Transcript.pdf",
+      "size_bytes": 43495,
+      "sha256": "d5b156f152dc3f5844dd1b2424f36d9c57d2e378d2b9a58e818ec80c4f399f3d"
+    },
+    {
+      "filename": "ID&HD 86 - Influenza Viruses .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 86 - Influenza Viruses .pdf",
+      "size_bytes": 17304255,
+      "sha256": "10b64d59f08f8c863418a301342e291a27d3eae139e8d3859f886a8e3bc7a46f"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB31 Influenza Viruses - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB10",
+  "title": "Mycobacteria, Nocardia, Actinomycetes, and Tuberculosis",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 54 - Mycobacteria : Nocardia : Actinomycetes Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 54 - Mycobacteria : Nocardia : Actinomycetes Transcript.pdf",
+      "size_bytes": 50133,
+      "sha256": "f074080942c393cdbcecadfdc0a141146cf27301c0612432069ef7f1742457aa"
+    },
+    {
+      "filename": "ID&HD 54 - Mycobacteria : Nocardia : Actinomycetes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 54 - Mycobacteria : Nocardia : Actinomycetes.pdf",
+      "size_bytes": 22069181,
+      "sha256": "479855862338cfe4649777eb7a77d669a540b3b6cce1feae368d4a44f3283ec7"
+    },
+    {
+      "filename": "ID&HD 56 - Tuberculosis Clinical Discussion Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 56 - Tuberculosis Clinical Discussion Tran.pdf",
+      "size_bytes": 46896,
+      "sha256": "e715540d8f809a5ee6bc8bfc3c13c47e8d413584e7365f8a620b03109776bc37"
+    },
+    {
+      "filename": "ID&HD 56 - Tuberculosis Clinical Discussion.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 56 - Tuberculosis Clinical Discussion.pdf",
+      "size_bytes": 24369302,
+      "sha256": "31ea2d41c6193a211450f54f044fe0f3eb79d68be5350599aa7aa94a42f384c3"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB10 Mycobacteria, Nocardia, Actinomycetes, and Tuberculosis - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

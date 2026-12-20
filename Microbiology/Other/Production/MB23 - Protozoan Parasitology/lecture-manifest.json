@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB23",
+  "title": "Protozoan Parasitology",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Unit 3 - Mycology and Parasitology",
+  "build_scope": "Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 70 - Introduction to Protozoan Parasitology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 70 - Introduction to Protozoan Parasitology Tran.pdf",
+      "size_bytes": 60862,
+      "sha256": "552a52c8f4eba099fca4ab843d2bd1d39257daffb460ee1eddd06015257df6c4"
+    },
+    {
+      "filename": "ID&HD 70 - Introduction to Protozoan Parasitology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 70 - Introduction to Protozoan Parasitology.pdf",
+      "size_bytes": 26803742,
+      "sha256": "508f6f284c4656f60fc78027d36c39e974b7ae43218c250cc0e93f4410dcc0e2"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB23 Protozoan Parasitology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

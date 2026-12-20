@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB13",
+  "title": "Gram-Negative Rods I, II, and III - Enterics and Respiratory",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 2 - Gram-Negative Bacteria, Spirochetes, Zoonoses, Atypicals, and Infectious Pathology",
+  "build_scope": "Exam 2 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 59 - Gram Negative Rods I Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 59 - Gram Negative Rods I Tran.pdf",
+      "size_bytes": 50461,
+      "sha256": "379de302e2ac62f40981441fdf0616729a23a5a39681883cea41c6988a7a308c"
+    },
+    {
+      "filename": "ID&HD 59 - Gram Negative Rods I.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 59 - Gram Negative Rods I.pdf",
+      "size_bytes": 29970843,
+      "sha256": "b29406f5374f5884738b3cbd24cacee629c46d1e58a98cd011c1a75332a70d86"
+    },
+    {
+      "filename": "ID&HD 59:60:61 Gram-negative_rods_I-III_PETZKE_2026.V1 (1).docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 59:60:61 Gram-negative_rods_I-III_PETZKE_2026.V1 (1).docx",
+      "size_bytes": 88942,
+      "sha256": "1623b0a174ff938592d036dfd06f924c0e6102d93e0797993310522773130e5a"
+    },
+    {
+      "filename": "ID&HD 60 - Gram Negative Rods II Case Based CB.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 60 - Gram Negative Rods II Case Based CB.pdf",
+      "size_bytes": 2668611,
+      "sha256": "3467e79e52335f672a36d7ee09dc00f9e8b69ba54761ca024de85bf65239ed82"
+    },
+    {
+      "filename": "ID&HD 61 - Gram Negative Rods III Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 61 - Gram Negative Rods III Tran.pdf",
+      "size_bytes": 37763,
+      "sha256": "2ed66e33ae6fc979cb51bdf64210d784269807ef8dc41fb799aa4ab7b6928b60"
+    },
+    {
+      "filename": "ID&HD 61 - Gram Negative Rods III 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 61 - Gram Negative Rods III 2.pdf",
+      "size_bytes": 1247092,
+      "sha256": "2e5a3da66aa98ed0565c0317ac0951b61fcfd598d73224bdd8838e469cc84efe"
+    },
+    {
+      "filename": "ID&HD 61 - Gram Negative Rods III.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 61 - Gram Negative Rods III.pdf",
+      "size_bytes": 15088386,
+      "sha256": "c935137b870eefe30c7604a0d6dfaff90cdeb122ce3b882c7c7a8783bb25eb76"
+    },
+    {
+      "filename": "ID_and_HD_Lab_Manual_2026.V2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/ID_and_HD_Lab_Manual_2026.V2.pdf",
+      "size_bytes": 2826649,
+      "sha256": "fdbc8f20d8e986abc61a8633f7772d4f4bbd6f7b24c8d1e98330eea2dab90c00"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB13 Gram-Negative Rods I, II, and III - Enterics and Respiratory - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

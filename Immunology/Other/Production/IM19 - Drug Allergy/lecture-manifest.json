@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM19",
+  "title": "Drug Allergy",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 3 - Immunodeficiency, Hypersensitivity, Autoimmunity, Transplant, and EBM",
+  "build_scope": "Exam 1 Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 23 - Drug Allergy Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 23 - Drug Allergy Transcript.pdf",
+      "size_bytes": 44472,
+      "sha256": "c783e2edaecc262e855ced94be75b4a71d7feb5e584f98883edf0fefbf800cc1"
+    },
+    {
+      "filename": "ID&HD 23 - Drug Allergy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 23 - Drug Allergy.pdf",
+      "size_bytes": 3108004,
+      "sha256": "0aba203d56a135997624033051581aae6bd9701f3d03da5487630657e600215b"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM19 Drug Allergy - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

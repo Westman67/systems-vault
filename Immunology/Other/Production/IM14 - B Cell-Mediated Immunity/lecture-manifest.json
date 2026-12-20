@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM14",
+  "title": "B Cell-Mediated Immunity",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 2 - Adaptive Immunity, MHC, Mucosal Immunity, and Immune Regulation",
+  "build_scope": "Exam 1 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 18 - B Cell-Mediated Immunity transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 18 - B Cell-Mediated Immunity transcript.pdf",
+      "size_bytes": 32041,
+      "sha256": "4deeffe15c9e252c4aacf87d19159eb9b404e46219e0208607faa898a73038dd"
+    },
+    {
+      "filename": "ID&HD 18 - B Cell-Mediated Immunity.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 18 - B Cell-Mediated Immunity.pdf",
+      "size_bytes": 6035787,
+      "sha256": "6832ffd9649970fcbfcba3d298f32b4d192fb768e09bcdf7e9d34fa234ebb1b8"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM14 B Cell-Mediated Immunity - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

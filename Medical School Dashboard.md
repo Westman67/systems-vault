@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-17T18:52:38-05:00
+generated_at: 2026-12-20T12:28:16-05:00
 cssclasses:
   - study-guide
 ---
@@ -16,7 +16,7 @@ cssclasses:
 
 ## Vault overview
 
-7 systems · 277 lecture manifests · 0 blocking items · 1 provisional/actionable items
+9 systems · 339 lecture manifests · 0 blocking items · 1 provisional/actionable items
 
 | System | Lectures | Source-ready | Blocking | Concepts | Drugs | Integration | Comprehensive guide |
 |---|---:|---:|---:|---:|---:|---|---|
@@ -27,6 +27,8 @@ cssclasses:
 | [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|validated]] |
 | [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | 26 | 26 | 0 | 0 | 5 | 6 notes | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide\|validated]] |
 | [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | 43 | 43 | 0 | 0 | 7 | 8 notes | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide\|validated]] |
+| [[Immunology/Immunology Hub\|Immunology]] | 24 | 24 | 0 | 0 | 4 | 6 notes | [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide\|validated]] |
+| [[Microbiology/Microbiology Hub\|Microbiology]] | 38 | 38 | 0 | 0 | 6 | 8 notes | [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide\|validated]] |
 
 ## Endo+ study surfaces
 
@@ -39,10 +41,12 @@ cssclasses:
 | [[Endo/Endo Hub\|Endo]] | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|Comprehensive Guide]] | [[Endo/Study Material/Conditions/Comparator/Endo - Condition Comparators\|Condition Comparators]] | [[Endo/Study Material/Conditions/Endo - Conditions Quick HY Review\|Quick HY Review]] | [[Endo/Study Material/Drugs/Endo - Drug Comparator\|Drug Comparator]] | [[Endo/Study Material/Study Guide/Endo - Lectures in One Minute\|One-Minute Review]] | [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content\|Emphasized Content]] |
 | [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide\|Comprehensive Guide]] | [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators\|Condition Comparators]] | [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review\|Quick HY Review]] | [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator\|Drug Comparator]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute\|One-Minute Review]] | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Emphasized Exam Content\|Emphasized Content]] |
 | [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide\|Comprehensive Guide]] | [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators\|Condition Comparators]] | [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review\|Quick HY Review]] | [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator\|Drug Comparator]] | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute\|One-Minute Review]] | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Emphasized Exam Content\|Emphasized Content]] |
+| [[Immunology/Immunology Hub\|Immunology]] | [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide\|Comprehensive Guide]] | [[Immunology/Study Material/Conditions/Comparator/Immunology - Condition Comparators\|Condition Comparators]] | [[Immunology/Study Material/Conditions/Immunology - Conditions Quick HY Review\|Quick HY Review]] | [[Immunology/Study Material/Drugs/Immunology - Drug Comparator\|Drug Comparator]] | [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute\|One-Minute Review]] | [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content\|Emphasized Content]] |
+| [[Microbiology/Microbiology Hub\|Microbiology]] | [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide\|Comprehensive Guide]] | [[Microbiology/Study Material/Conditions/Comparator/Microbiology - Condition Comparators\|Condition Comparators]] | [[Microbiology/Study Material/Conditions/Microbiology - Conditions Quick HY Review\|Quick HY Review]] | [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator\|Drug Comparator]] | [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute\|One-Minute Review]] | [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content\|Emphasized Content]] |
 
 ## Actionable attention
 
-> [!success] Zero blocking manifest or source-validation issues across all 277 processed lectures.
+> [!success] Zero blocking manifest or source-validation issues across all 339 processed lectures.
 
 | System | Lecture | Note |
 |---|---|---|
@@ -61,6 +65,8 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 | [[Endo/Endo Hub\|Endo]] | 29 | 4 | 13 | 1 | 119 |
 | [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | 0 | 0 | 0 | 26 | 0 |
 | [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | 0 | 0 | 0 | 43 | 0 |
+| [[Immunology/Immunology Hub\|Immunology]] | 0 | 0 | 0 | 24 | 0 |
+| [[Microbiology/Microbiology Hub\|Microbiology]] | 0 | 0 | 0 | 38 | 0 |
 
 ## Per-system manifest ledgers
 
@@ -379,3 +385,77 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 > | [[Neuro-Psych/Lecture/NP2.31 Neuroradiology of Nervous System Tumors - Detailed Notes\|NP2.31 · Neuroradiology of Nervous System Tumors]] | notes | complete | excluded | not_recorded |
 > | [[Neuro-Psych/Lecture/NP2.32 Core Tenets of Neurocritical Care - Detailed Notes\|NP2.32 · Core Tenets of Neurocritical Care]] | notes | complete | excluded | not_recorded |
 > | [[Neuro-Psych/Lecture/NP2.33 Opioid Pharmacology and Analgesics - Detailed Notes\|NP2.33 · Opioid Pharmacology and Analgesics]] | notes | complete | excluded | not_recorded |
+
+### Immunology (24 lectures)
+
+> [!note]- View all 24 lecture manifests · Open [[Immunology/Immunology Hub|Immunology Hub]]
+> | Lecture | Scope | Source review | Library curation | Picture Quiz |
+> |---|---|---|---|---|
+> | [[Immunology/Lecture/IM1 Elements of the Immune System - Detailed Notes\|IM1 · Elements of the Immune System]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM2 Innate Immunity - Detailed Notes\|IM2 · Innate Immunity]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM3 Complement System - Detailed Notes\|IM3 · Complement System]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM4 Histology of Lymphoid Tissue - Lymph Node and Spleen - Detailed Notes\|IM4 · Histology of Lymphoid Tissue - Lymph Node and Spleen]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM5 Histology of Lymphoid Tissue - Thymus and Mucosal Tissue - Detailed Notes\|IM5 · Histology of Lymphoid Tissue - Thymus and Mucosal Tissue]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM6 Acute Inflammation and Chemical Mediators - Detailed Notes\|IM6 · Acute Inflammation and Chemical Mediators]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM7 Systemic Effects, Chronic Inflammation, and Tissue Repair - Detailed Notes\|IM7 · Systemic Effects, Chronic Inflammation, and Tissue Repair]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM8 Inflammation and Repair Interactive Pathology Cases - Detailed Notes\|IM8 · Inflammation and Repair Interactive Pathology Cases]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM9 Physical and Radiation Tissue Injury - Detailed Notes\|IM9 · Physical and Radiation Tissue Injury]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM10 Antigen Recognition and B Cell Development - Detailed Notes\|IM10 · Antigen Recognition and B Cell Development]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM11 Antigen Presentation and MHC - Detailed Notes\|IM11 · Antigen Presentation and MHC]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM12 T Cell Development - Detailed Notes\|IM12 · T Cell Development]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM13 T Cell-Mediated Immunity - Detailed Notes\|IM13 · T Cell-Mediated Immunity]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM14 B Cell-Mediated Immunity - Detailed Notes\|IM14 · B Cell-Mediated Immunity]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM15 Immune Regulation and Cancer Immunotherapy - Detailed Notes\|IM15 · Immune Regulation and Cancer Immunotherapy]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM16 Mucosal Immunity - Detailed Notes\|IM16 · Mucosal Immunity]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM17 Failure of the Immune Response and Primary Immunodeficiencies - Detailed Notes\|IM17 · Failure of the Immune Response and Primary Immunodeficiencies]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM18 Hypersensitivity Reactions - Detailed Notes\|IM18 · Hypersensitivity Reactions]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM19 Drug Allergy - Detailed Notes\|IM19 · Drug Allergy]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM20 Immune Response Manipulation, Vaccines, and Immunosuppressants - Detailed Notes\|IM20 · Immune Response Manipulation, Vaccines, and Immunosuppressants]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM21 Autoimmunity I and II - Detailed Notes\|IM21 · Autoimmunity I and II]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM22 Skin as an Immunologic Organ and Autoimmune Cases - Detailed Notes\|IM22 · Skin as an Immunologic Organ and Autoimmune Cases]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM23 Transplantation Immunology - Detailed Notes\|IM23 · Transplantation Immunology]] | notes | complete | verified | not_recorded |
+> | [[Immunology/Lecture/IM24 Serology, Immunodiagnosis Lab, and EBM Diagnostic Accuracy - Detailed Notes\|IM24 · Serology, Immunodiagnosis Lab, and EBM Diagnostic Accuracy]] | notes | complete | verified | not_recorded |
+
+### Microbiology (38 lectures)
+
+> [!note]- View all 38 lecture manifests · Open [[Microbiology/Microbiology Hub|Microbiology Hub]]
+> | Lecture | Scope | Source review | Library curation | Picture Quiz |
+> |---|---|---|---|---|
+> | [[Microbiology/Lecture/MB1 Introduction to Bacteriology, Microbiome, and Bacterial Metabolism - Detailed Notes\|MB1 · Introduction to Bacteriology, Microbiome, and Bacterial Metabolism]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB2 Bacterial Gene Exchange and Horizontal Transfer - Detailed Notes\|MB2 · Bacterial Gene Exchange and Horizontal Transfer]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB3 Antimicrobials - Mechanisms and Pharmacology I - Detailed Notes\|MB3 · Antimicrobials - Mechanisms and Pharmacology I]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB4 Antimicrobials - Mechanisms and Pharmacology II - Detailed Notes\|MB4 · Antimicrobials - Mechanisms and Pharmacology II]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB5 Mechanisms of Antimicrobial Resistance - Detailed Notes\|MB5 · Mechanisms of Antimicrobial Resistance]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB6 Gram-Positive Cocci I and II - Detailed Notes\|MB6 · Gram-Positive Cocci I and II]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB7 Gram-Positive Rods, Bacterial Toxins, and Case-Based Review - Detailed Notes\|MB7 · Gram-Positive Rods, Bacterial Toxins, and Case-Based Review]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB8 Group B Streptococcus Vaccine Clinical Discussion - Detailed Notes\|MB8 · Group B Streptococcus Vaccine Clinical Discussion]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB9 Clostridioides difficile Infection - Detailed Notes\|MB9 · Clostridioides difficile Infection]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB10 Mycobacteria, Nocardia, Actinomycetes, and Tuberculosis - Detailed Notes\|MB10 · Mycobacteria, Nocardia, Actinomycetes, and Tuberculosis]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB11 Antimycobacterial Chemotherapy - Detailed Notes\|MB11 · Antimycobacterial Chemotherapy]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB12 Neisseria Species - Detailed Notes\|MB12 · Neisseria Species]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB13 Gram-Negative Rods I, II, and III - Enterics and Respiratory - Detailed Notes\|MB13 · Gram-Negative Rods I, II, and III - Enterics and Respiratory]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB14 Gram-Negative Rods IV - Non-Fermenters and Fastidious Pathogens - Detailed Notes\|MB14 · Gram-Negative Rods IV - Non-Fermenters and Fastidious Pathogens]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB15 Spirochetes - Detailed Notes\|MB15 · Spirochetes]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB16 Vector-Borne and Zoonotic Bacterial Infections - Detailed Notes\|MB16 · Vector-Borne and Zoonotic Bacterial Infections]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB17 Mycoplasma and Chlamydia - Detailed Notes\|MB17 · Mycoplasma and Chlamydia]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB18 Pathology of Infectious Diseases - Detailed Notes\|MB18 · Pathology of Infectious Diseases]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB19 Final Bacteriology Review and Clinical Microbiology Lab Synthesis - Detailed Notes\|MB19 · Final Bacteriology Review and Clinical Microbiology Lab Synthesis]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB20 Mycology and Mycoses I - Superficial, Cutaneous, and Subcutaneous - Detailed Notes\|MB20 · Mycology and Mycoses I - Superficial, Cutaneous, and Subcutaneous]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB21 Mycology and Mycoses II - Dimorphic and Opportunistic Mycoses - Detailed Notes\|MB21 · Mycology and Mycoses II - Dimorphic and Opportunistic Mycoses]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB22 Mycology and Mycoses III - Antifungals and Mycology Lab - Detailed Notes\|MB22 · Mycology and Mycoses III - Antifungals and Mycology Lab]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB23 Protozoan Parasitology - Detailed Notes\|MB23 · Protozoan Parasitology]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB24 Helminths and Parasitology Case-Based Review - Detailed Notes\|MB24 · Helminths and Parasitology Case-Based Review]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB25 Sexually Transmitted Infections Clinical Discussion - Detailed Notes\|MB25 · Sexually Transmitted Infections Clinical Discussion]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB26 Introduction to Virology and Viral Replication - Detailed Notes\|MB26 · Introduction to Virology and Viral Replication]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB27 Papovaviruses and Adenoviruses - Detailed Notes\|MB27 · Papovaviruses and Adenoviruses]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB28 Herpesviruses - Detailed Notes\|MB28 · Herpesviruses]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB29 Poxviruses, Parvoviruses, and Slow Viruses - Detailed Notes\|MB29 · Poxviruses, Parvoviruses, and Slow Viruses]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB30 Picornaviruses and Viral Gastroenteritis - Detailed Notes\|MB30 · Picornaviruses and Viral Gastroenteritis]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB31 Influenza Viruses - Detailed Notes\|MB31 · Influenza Viruses]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB32 Pediatric Viral Infections - Detailed Notes\|MB32 · Pediatric Viral Infections]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB33 Viral Congenital Infections - Detailed Notes\|MB33 · Viral Congenital Infections]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB34 Rabies, Viral Zoonoses, and Arboviruses - Detailed Notes\|MB34 · Rabies, Viral Zoonoses, and Arboviruses]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB35 Hepatitis Viruses - Detailed Notes\|MB35 · Hepatitis Viruses]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB36 Retroviruses and HIV-AIDS - Detailed Notes\|MB36 · Retroviruses and HIV-AIDS]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB37 Antiviral Agents - Detailed Notes\|MB37 · Antiviral Agents]] | notes | complete | verified | not_recorded |
+> | [[Microbiology/Lecture/MB38 Integrated Infectious Diseases Cases, Head-Neck, Tropical Neuro, and Step 1 Review - Detailed Notes\|MB38 · Integrated Infectious Diseases Cases, Head-Neck, Tropical Neuro, and Step 1 Review]] | notes | complete | verified | not_recorded |

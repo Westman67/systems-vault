@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM7",
+  "title": "Systemic Effects, Chronic Inflammation, and Tissue Repair",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 8 - Inflammation & Repair 2 Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 8 - Inflammation & Repair 2 Transcript.pdf",
+      "size_bytes": 49079,
+      "sha256": "05f3876f6fd4ce1eafb05141d9fe37904afc198a11cf48cbe396215d46139012"
+    },
+    {
+      "filename": "ID&HD 8 - Inflammation & Repair 2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 8 - Inflammation & Repair 2.pdf",
+      "size_bytes": 17920716,
+      "sha256": "976fba89d6600f427e39aeec12f7ee9c21d14b11ddcce529e29e96742b32336a"
+    },
+    {
+      "filename": "ID&HD 8 - Inflammation & Repair 2 Chronic Doc.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 8 - Inflammation & Repair 2 Chronic Doc.pdf",
+      "size_bytes": 508809,
+      "sha256": "a48876da157ca44d1d0af16682420e5e0c18124924e578134226949fed17eb5b"
+    },
+    {
+      "filename": "ID&HD 25 - Inflammation & Repair 3 Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 25 - Inflammation & Repair 3 Transcript.pdf",
+      "size_bytes": 50285,
+      "sha256": "9e80584e84e6a89a47b9a8579da4a3de6e559748a06e3f7b0cb034d70dea2a77"
+    },
+    {
+      "filename": "ID&HD 25 - Inflammation & Repair 3.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 25 - Inflammation & Repair 3.pdf",
+      "size_bytes": 12952727,
+      "sha256": "bc3d4f9bed8ced5e74472e01dc5c2d87de24559f0846438c9dc2108077b7b794"
+    },
+    {
+      "filename": "ID&HD 25 - Inflammation & Repair 3 TR.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 25 - Inflammation & Repair 3 TR.pdf",
+      "size_bytes": 454513,
+      "sha256": "25d990316600a383829436c2aef6ac265c49e77212d0c9f79102fc3f0e4e368e"
+    },
+    {
+      "filename": "ID&HD 25 - Inflammation & Repair 3 Chronic PC.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 25 - Inflammation & Repair 3 Chronic PC.pdf",
+      "size_bytes": 119916,
+      "sha256": "4cd62f87426b2431ae6665a6ed18ab70debde06ba7da09b45185ef3d02c7fdd3"
+    },
+    {
+      "filename": "ID&HD 25 - Inflammation & Repair 3 Tissue PC.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 25 - Inflammation & Repair 3 Tissue PC.pdf",
+      "size_bytes": 102218,
+      "sha256": "ea646bce941609ba07175728233c05567fe1e64a39fb6f0895bc412ce73a6288"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM7 Systemic Effects, Chronic Inflammation, and Tissue Repair - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

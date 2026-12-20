@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB29",
+  "title": "Poxviruses, Parvoviruses, and Slow Viruses",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 83 - Pox, Parvo & Slow Viruses Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 83 - Pox, Parvo & Slow Viruses Transcript.pdf",
+      "size_bytes": 47905,
+      "sha256": "2db69af661bb29620cd8dc7373c2a2e31ac53f8e27b0a81273da790bf92f9f9d"
+    },
+    {
+      "filename": "ID&HD 83 - Pox, Parvo & Slow Viruses .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 83 - Pox, Parvo & Slow Viruses .pdf",
+      "size_bytes": 7540066,
+      "sha256": "9e6b14bf810f1d387e23ddedf4a1a575ee6bf19c6b9002be80b8fac08a62f53e"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB29 Poxviruses, Parvoviruses, and Slow Viruses - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

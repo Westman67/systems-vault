@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM24",
+  "title": "Serology, Immunodiagnosis Lab, and EBM Diagnostic Accuracy",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 3 - Immunodeficiency, Hypersensitivity, Autoimmunity, Transplant, and EBM",
+  "build_scope": "Exam 1 Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 39 - Laboratory #1 - Serology & Immunodiagnosis.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 39 - Laboratory #1 - Serology & Immunodiagnosis.pdf",
+      "size_bytes": 1505529,
+      "sha256": "1a354fcba652449bd1e3dbaf2e71cbaf6a4412ec1e820206339bb5dd3d187289"
+    },
+    {
+      "filename": "Laboratory_1-Immunodiagnosis_2026_MP.pptx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/Micro Lab/Laboratory_1-Immunodiagnosis_2026_MP.pptx",
+      "size_bytes": 7111382,
+      "sha256": "8945f7db87afaf323d98e33d358a63f2b516f93153eed35668d31f2715efa7b4"
+    },
+    {
+      "filename": "ID_and_HD_Lab_Manual_2026.V2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/ID_and_HD_Lab_Manual_2026.V2.pdf",
+      "size_bytes": 2826649,
+      "sha256": "fdbc8f20d8e986abc61a8633f7772d4f4bbd6f7b24c8d1e98330eea2dab90c00"
+    },
+    {
+      "filename": "ID&HD 16 - EBM Bridge - Applying Epidemiology & Biostatistics to Clinical Contexts PP.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 16 - EBM Bridge - Applying Epidemiology & Biostatistics to Clinical Contexts PP.pdf",
+      "size_bytes": 1597159,
+      "sha256": "41f89c1d7730b6d48a6d6820457379fc20076f66b9eab32235ef909e7cc81fd5"
+    },
+    {
+      "filename": "ID&HD 16 - EBM Bridge - Applying Epidemiology & Biostatistics to Clinical Contexts Terminology.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 16 - EBM Bridge - Applying Epidemiology & Biostatistics to Clinical Contexts Terminology.docx",
+      "size_bytes": 19815,
+      "sha256": "3c439e67b6c76d9a449f5854bb3b5416be227274fb8c201999deaaf4a85f5a87"
+    },
+    {
+      "filename": "ID&HD 16 - EBM Bridge - Applying Epidemiology & Biostatistics to Clinical Contexts Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 16 - EBM Bridge - Applying Epidemiology & Biostatistics to Clinical Contexts Transcript.pdf",
+      "size_bytes": 35834,
+      "sha256": "f2f71c44691535b69f7b1de0b6af967df1e891e5519ea01b21864912064f7a32"
+    },
+    {
+      "filename": "ID&HD Other 7 GIS_9._EBM_Exam_3_Review_-_Diagnostic_Accuracy.V1.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD Other 7 GIS_9._EBM_Exam_3_Review_-_Diagnostic_Accuracy.V1.docx",
+      "size_bytes": 2238741,
+      "sha256": "43a60293c677d092e7a19df24f3490b6e6df0e7326ac08abcd7c9dbe2e10db9a"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM24 Serology, Immunodiagnosis Lab, and EBM Diagnostic Accuracy - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

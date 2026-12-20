@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM3",
+  "title": "Complement System",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 4 - Complement Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 4 - Complement Transcript.pdf",
+      "size_bytes": 37847,
+      "sha256": "b686d10eb1ca7e5d504caec2df85185b7ac67c3d54d54d3412c20fd7fada1342"
+    },
+    {
+      "filename": "ID&HD 4 - Complement.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 4 - Complement.pdf",
+      "size_bytes": 3986073,
+      "sha256": "0716018cf3c6324edbee1fd2d089ee6c245f1ffd53f99831dc8b7e754b482566"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM3 Complement System - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

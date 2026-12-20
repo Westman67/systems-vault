@@ -138,3 +138,4 @@ All 7 Week 2–4 integration candidates now have standalone pathways in `Endo/St
 - Sex steroids, puberty, and the pituitary-gonadal axis link to [[Repro/Repro Hub|Repro]]
 - Pituitary/suprasellar mass bitemporal hemianopsia (`E5` ↔ `NP1.5`/`NP2.30`), antipsychotic tuberoinfundibular hyperprolactinemia (`NP2.22`), lithium hypothyroidism/NDI, and etomidate adrenal suppression link to [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
 - Link to the sibling system instead of duplicating its notes
+- Autoimmune endocrinopathies (Graves `TSHR`, T1DM `HLA-DQ2/8`, `APECED`/`AIRE`, `IPEX`/`FOXP3`) and glucocorticoid anti-inflammatory signaling link to [[Immunology/Immunology Hub|Immunology Hub]] and [[Microbiology/Microbiology Hub|Microbiology Hub]]

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM4",
+  "title": "Histology of Lymphoid Tissue - Lymph Node and Spleen",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen Transcript.pdf",
+      "size_bytes": 45533,
+      "sha256": "a85b82d25c85f956fdcdf9bec2e4f52cea558ed0ec828fd1ebd3733aaee176b7"
+    },
+    {
+      "filename": "ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 5 - Histology of the Lymphoid Tissue - Lymph Node and Spleen.pdf",
+      "size_bytes": 15964410,
+      "sha256": "e0e2eac1aa24a8d555639047ba4e113cf450a9f978d72e25ba278c537d0471f5"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM4 Histology of Lymphoid Tissue - Lymph Node and Spleen - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

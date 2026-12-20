@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB38",
+  "title": "Integrated Infectious Diseases Cases, Head-Neck, Tropical Neuro, and Step 1 Review",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 91 - Microbiology & Step 1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 91 - Microbiology & Step 1.pdf",
+      "size_bytes": 49153,
+      "sha256": "82be33463d6e60e621d0294cbd2dbd47a9657fb7a724f34ef37b5e6a7988f611"
+    },
+    {
+      "filename": "ID&HD 91 - Microbiology & Step 1 .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 91 - Microbiology & Step 1 .pdf",
+      "size_bytes": 7221727,
+      "sha256": "4bfcba05deba931875fd48b52f6322e0318cccfb6a62e081c3b5c82c73bf537b"
+    },
+    {
+      "filename": "ID&HD 95.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 95.pdf",
+      "size_bytes": 100348,
+      "sha256": "4044ad0acaaf56fd48e56177b008300d00c31aa81fbd8584c7a65cfc9215a372"
+    },
+    {
+      "filename": "ID&HD 95 Matt.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 95 Matt.pdf",
+      "size_bytes": 97467,
+      "sha256": "12dca71f35fe4834ac599a35b520642f90d2d13c0c248b272c60716dc7789d1e"
+    },
+    {
+      "filename": "ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 95 - Integrated Case-Based Discussion Infectious Diseases Lecture.pdf",
+      "size_bytes": 38939808,
+      "sha256": "04bff76621728aee52a681286c21bbf79f7308b39e84f42c427276198b09280d"
+    },
+    {
+      "filename": "ID&HD 96 Tropical Neurological Infections of India.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 96 Tropical Neurological Infections of India.pdf",
+      "size_bytes": 66869,
+      "sha256": "8ba2839cb5eff9d55405931c7e87a792ee53ae1cd292f490ff33261c7e2db2e2"
+    },
+    {
+      "filename": "ID&HD 100 Microbiology_in_Head_and_Neck.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 100 Microbiology_in_Head_and_Neck.pdf",
+      "size_bytes": 2268999,
+      "sha256": "c88432200388291061d4b302b26f5bf34d5196473fc19555e2535092ff2d02e2"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB38 Integrated Infectious Diseases Cases, Head-Neck, Tropical Neuro, and Step 1 Review - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

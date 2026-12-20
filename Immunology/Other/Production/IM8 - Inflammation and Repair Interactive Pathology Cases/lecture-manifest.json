@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM8",
+  "title": "Inflammation and Repair Interactive Pathology Cases",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 30 - Inflammation & Repair CS Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 30 - Inflammation & Repair CS Transcript.pdf",
+      "size_bytes": 112819,
+      "sha256": "70fb7317211ed9877b9a3a690332cc3d521e1f61ba2805a7cb455c51c8803875"
+    },
+    {
+      "filename": "ID&HD 30 - Inflammation & Repair CS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 30 - Inflammation & Repair CS.pdf",
+      "size_bytes": 9211237,
+      "sha256": "8ae3c52bfbfc285bef423132826a6cc55d0543d0cc966d738c57ec0248d5630a"
+    },
+    {
+      "filename": "ID&HD 30 - Inflammation & Repair CS2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 30 - Inflammation & Repair CS2.pdf",
+      "size_bytes": 4059248,
+      "sha256": "de0f48980bcea14aab3895ca799d060856a3fe386e2d9d7ede19a21c6e64357c"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM8 Inflammation and Repair Interactive Pathology Cases - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

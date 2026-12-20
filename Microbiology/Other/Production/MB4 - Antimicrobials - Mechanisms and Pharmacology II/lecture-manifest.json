@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB4",
+  "title": "Antimicrobials - Mechanisms and Pharmacology II",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II Transcript.pdf",
+      "size_bytes": 53288,
+      "sha256": "cfa2177f25f247cfc198ec752d331486123d536bf5b980b4e3f254e62a8b071d"
+    },
+    {
+      "filename": "ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 45 - Antimicrobials - Mechanisms & Pharmacology II.pdf",
+      "size_bytes": 28761082,
+      "sha256": "bd4ca2bacdc6b2327475436e6c5e0fea02ddc31b7faa796074cd15028c752515"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB4 Antimicrobials - Mechanisms and Pharmacology II - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

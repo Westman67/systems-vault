@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB1",
+  "title": "Introduction to Bacteriology, Microbiome, and Bacterial Metabolism",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 40 - Introduction to Bacteriology and the Microbiome Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 40 - Introduction to Bacteriology and the Microbiome Transcript.pdf",
+      "size_bytes": 47668,
+      "sha256": "944de1a5dfe7664ec9dff9f68a4b424c338836f3c29ea86ce817eb1fd0f99bee"
+    },
+    {
+      "filename": "ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 40 - Introduction to Bacteriology and the Microbiome.pdf",
+      "size_bytes": 15141955,
+      "sha256": "552dbcd98a3c7d81d627ec325aace3cddb4414cfdb80e9086ae4b431b15f7af7"
+    },
+    {
+      "filename": "ID&HD 41 - Bacterial Metabolism Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 41 - Bacterial Metabolism Transcript.pdf",
+      "size_bytes": 47209,
+      "sha256": "6501c4c66a8567eb056cca1007dc2454362f23f76d3febc4fc5a76b132797e32"
+    },
+    {
+      "filename": "ID&HD 41 - Bacterial Metabolism.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 41 - Bacterial Metabolism.pdf",
+      "size_bytes": 3639315,
+      "sha256": "d40b978b745b43fa83fa0e65041a53f1a63ccea4b2feab6708f3dee2a767b64e"
+    },
+    {
+      "filename": "ID&HD 43 - Basics In Bacteriology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 43 - Basics In Bacteriology.pdf",
+      "size_bytes": 1121465,
+      "sha256": "9e2e1643484a22f5812edb452f3b5963d6d9e3b618a31dd1d20d4eaef0782d99"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB1 Introduction to Bacteriology, Microbiome, and Bacterial Metabolism - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

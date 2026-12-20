@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM2",
+  "title": "Innate Immunity",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 3 - Innate Immunity Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 3 - Innate Immunity Transcript.pdf",
+      "size_bytes": 56422,
+      "sha256": "5b8e80a272848b87073522db623c73dac0069362d21d2f676b4f0cfd70f5cde0"
+    },
+    {
+      "filename": "ID&HD 3 - Innate Immunity.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 3 - Innate Immunity.pdf",
+      "size_bytes": 11110972,
+      "sha256": "2b595e9c9513d6d07517c0b7abb2daaa7ad92c42d8e56603e8bb93153307caf1"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM2 Innate Immunity - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

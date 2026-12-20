@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB5",
+  "title": "Mechanisms of Antimicrobial Resistance",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 48 - Mechanisms of Antimicrobial Resistance Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 48 - Mechanisms of Antimicrobial Resistance Tran.pdf",
+      "size_bytes": 42230,
+      "sha256": "aa0d192f2a2051399365d3ba076cf6572d0dd68b1575a899b8e82af800be4141"
+    },
+    {
+      "filename": "ID&HD 48 - Mechanisms of Antimicrobial Resistance.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 48 - Mechanisms of Antimicrobial Resistance.pdf",
+      "size_bytes": 13354772,
+      "sha256": "2655d4fdd9c8c20304b1393cdaf0dbaebca9ef0618d3dad57f89b31a531f9bff"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB5 Mechanisms of Antimicrobial Resistance - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

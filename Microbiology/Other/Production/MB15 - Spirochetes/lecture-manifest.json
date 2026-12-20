@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB15",
+  "title": "Spirochetes",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 2 - Gram-Negative Bacteria, Spirochetes, Zoonoses, Atypicals, and Infectious Pathology",
+  "build_scope": "Exam 2 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 64 - Spirochetes Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 64 - Spirochetes Tran.pdf",
+      "size_bytes": 55301,
+      "sha256": "7319f51023d236d50c691ef15569fafc7d81f0924b638735f90d3c55f389af99"
+    },
+    {
+      "filename": "ID&HD 64 - Spirochetes.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 64 - Spirochetes.pdf",
+      "size_bytes": 24735940,
+      "sha256": "a7fd55f1ee6b26b9b33919d1c39028ea78ffa100cdfba2b527fe35a25bcfd954"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB15 Spirochetes - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

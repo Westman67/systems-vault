@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB7",
+  "title": "Gram-Positive Rods, Bacterial Toxins, and Case-Based Review",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 49 - Gram Positive Rods Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 49 - Gram Positive Rods Tran.pdf",
+      "size_bytes": 36693,
+      "sha256": "0447d2a5e111c48eabd1224201ef6fa2809deeeca0b815337aa4da4682e89d4c"
+    },
+    {
+      "filename": "ID&HD 49 - Gram Positive Rods Tran Toxins.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 49 - Gram Positive Rods Tran Toxins.pdf",
+      "size_bytes": 1058804,
+      "sha256": "b1b644be4e452350baff15a3fc0ee7b262adae38f22d2aa159d85990c85c0786"
+    },
+    {
+      "filename": "ID&HD 49 - Gram Positive Rods.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 49 - Gram Positive Rods.pdf",
+      "size_bytes": 10690968,
+      "sha256": "db9deb4905023ee58bd8050c648afa197b2513b8352a0bcb81dedb519a2368b6"
+    },
+    {
+      "filename": "ID&HD 50 - Gram Positive Bacteria Case Based Q.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 50 - Gram Positive Bacteria Case Based Q.pdf",
+      "size_bytes": 484137,
+      "sha256": "b2f724c2bff9ec50b41c54a82399243bdd546a628f13635c9d5acde860550c17"
+    },
+    {
+      "filename": "ID&HD 50 - Gram Positive Bacteria Case Based A.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 50 - Gram Positive Bacteria Case Based A.pdf",
+      "size_bytes": 563216,
+      "sha256": "a4ee9a4db558b096cfcdd84593b87471ee040a8cc4ee24717e1c7b90359b51b1"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB7 Gram-Positive Rods, Bacterial Toxins, and Case-Based Review - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

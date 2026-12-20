@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB36",
+  "title": "Retroviruses and HIV-AIDS",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 93 - Retroviruses Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 93 - Retroviruses Transcript.pdf",
+      "size_bytes": 47362,
+      "sha256": "61f9c66ca456d6c22f99f89e07fe94907b2c02e7cb6683770bb33f0fccb3f4f6"
+    },
+    {
+      "filename": "ID&HD 93 - Retroviruses Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 93 - Retroviruses Lecture.pdf",
+      "size_bytes": 6833476,
+      "sha256": "d7416d54b1f0e0bd0a3d635290a24d6514d8a168361cdbe405fdf723c98a84bf"
+    },
+    {
+      "filename": "ID&HD 101_ History of AIDS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 101_ History of AIDS.pdf",
+      "size_bytes": 58323,
+      "sha256": "f6763a1d9a086e3679be2d8a322cfad6bfd3f3db5e2304a498216309cc0b493a"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB36 Retroviruses and HIV-AIDS - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

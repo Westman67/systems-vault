@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB37",
+  "title": "Antiviral Agents",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 94 - Antivirals Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 94 - Antivirals Transcript.pdf",
+      "size_bytes": 50526,
+      "sha256": "fec8efa3779d434a814b11d5a6f1fd76cc7eb15ab1479b4ae828d9c861c3aa5e"
+    },
+    {
+      "filename": "ID&HD 94 - Antivirals.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 94 - Antivirals.pdf",
+      "size_bytes": 14898306,
+      "sha256": "9b78a3f34e5745a677aac4c2a4a5e70139f4be1bc6a2f0e346b6d836774cdbf7"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB37 Antiviral Agents - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

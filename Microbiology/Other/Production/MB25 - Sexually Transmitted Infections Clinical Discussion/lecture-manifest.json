@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB25",
+  "title": "Sexually Transmitted Infections Clinical Discussion",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion Transcript.pdf",
+      "size_bytes": 46277,
+      "sha256": "35a3888e473c2a8e6676fb552b5a9eefe2422c1a9f61e7ad8b8b5aec4dce74ed"
+    },
+    {
+      "filename": "ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion .pdf",
+      "size_bytes": 11256509,
+      "sha256": "4717c8a6be7691fcf1c9a41e8609b239d4c493790ef42c290fb4184aabfd08bc"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB25 Sexually Transmitted Infections Clinical Discussion - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

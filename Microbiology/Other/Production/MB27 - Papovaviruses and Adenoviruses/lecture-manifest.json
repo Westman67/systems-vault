@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB27",
+  "title": "Papovaviruses and Adenoviruses",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 81 - Papovavirus & Adenovirus Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 81 - Papovavirus & Adenovirus Transcript.pdf",
+      "size_bytes": 44734,
+      "sha256": "577e90a78bd6d8558b5d5fbf593a49d1ee14de41a5e84011c1ff33a4e66b4ea7"
+    },
+    {
+      "filename": "ID&HD 81 - Papovavirus & Adenovirus .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 81 - Papovavirus & Adenovirus .pdf",
+      "size_bytes": 5162742,
+      "sha256": "9979b7c93e2090f78e8ddebf1ccda40639edca03c30c92047a37384bbdeaa238"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB27 Papovaviruses and Adenoviruses - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

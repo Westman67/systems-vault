@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB19",
+  "title": "Final Bacteriology Review and Clinical Microbiology Lab Synthesis",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 2 - Gram-Negative Bacteria, Spirochetes, Zoonoses, Atypicals, and Infectious Pathology",
+  "build_scope": "Exam 2 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD Other 5 final bacteriology review Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD Other 5 final bacteriology review Tran.pdf",
+      "size_bytes": 67830,
+      "sha256": "de7572d3f7ee5337c3ea58bfc9677f8c21cd170174805cfd4745148068c2c910"
+    },
+    {
+      "filename": "ID&HD Other 5 final bacteriology review Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD Other 5 final bacteriology review Lecture.pdf",
+      "size_bytes": 978395,
+      "sha256": "62b798c9bc5d6f7bbe64840c6102b7a9502f0475941f8d0a9cb8f9f7a1390419"
+    },
+    {
+      "filename": "ID&HD 74 - Laboratory # 6 - Bacteria and Parasites Lecture.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 74 - Laboratory # 6 - Bacteria and Parasites Lecture.pdf",
+      "size_bytes": 852946,
+      "sha256": "ed767b4836e399fd87f9a678c6fa2df419976c7abdfb943991dec0453cc270c6"
+    },
+    {
+      "filename": "ID_and_HD_Lab_Manual_2026.V2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/ID_and_HD_Lab_Manual_2026.V2.pdf",
+      "size_bytes": 2826649,
+      "sha256": "fdbc8f20d8e986abc61a8633f7772d4f4bbd6f7b24c8d1e98330eea2dab90c00"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB19 Final Bacteriology Review and Clinical Microbiology Lab Synthesis - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

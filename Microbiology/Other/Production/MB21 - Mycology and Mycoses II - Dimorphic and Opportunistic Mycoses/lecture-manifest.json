@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB21",
+  "title": "Mycology and Mycoses II - Dimorphic and Opportunistic Mycoses",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Unit 3 - Mycology and Parasitology",
+  "build_scope": "Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 32 - Mycology & Mycoses II Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 32 - Mycology & Mycoses II Transcript.pdf",
+      "size_bytes": 39188,
+      "sha256": "cbeb332dfff6fe315439ebf76b317ed0033e92178010829027fb5776669fba58"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB21 Mycology and Mycoses II - Dimorphic and Opportunistic Mycoses - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

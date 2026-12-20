@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM9",
+  "title": "Physical and Radiation Tissue Injury",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 11 - Physical Injury Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 11 - Physical Injury Transcript.pdf",
+      "size_bytes": 19380,
+      "sha256": "40a7001a3cfca6cc02d5b1df3c1b5799923e9beb112503a56ffecc6a555ae7cf"
+    },
+    {
+      "filename": "ID&HD 11 - Physical Injury.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 11 - Physical Injury.pdf",
+      "size_bytes": 1362237,
+      "sha256": "5f3c8b4edb253342e92f018e491bf14dc60bc76210923136795bb5a941a20bbb"
+    },
+    {
+      "filename": "ID&HD 11 - Physical Injury SG.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 11 - Physical Injury SG.pdf",
+      "size_bytes": 206695,
+      "sha256": "960ad59aae11de8a1b403064fe671b0b6619313b0a54c4b5d880297b5cdc0905"
+    },
+    {
+      "filename": "ID&HD 12 - Radiation Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 12 - Radiation Transcript.pdf",
+      "size_bytes": 14689,
+      "sha256": "038fc99e8a737d4b097938d73c0d6c80fbfce465dac3882ca71bcf72bda40b9b"
+    },
+    {
+      "filename": "ID&HD 12 - Radiation.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 12 - Radiation.pdf",
+      "size_bytes": 1286210,
+      "sha256": "7e641ba466c4677c40b4988c24f4848b395ae2e74a2406b8990aa5b011bc2328"
+    },
+    {
+      "filename": "ID&HD 12 - Radiation SG.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 12 - Radiation SG.pdf",
+      "size_bytes": 171358,
+      "sha256": "7c8bd967648d52de6851537280dcfe52df4a6809119068698de6a4b45a006f1a"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM9 Physical and Radiation Tissue Injury - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

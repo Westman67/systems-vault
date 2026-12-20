@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB11",
+  "title": "Antimycobacterial Chemotherapy",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion Tran.pdf",
+      "size_bytes": 60375,
+      "sha256": "53b8421abb06cc1a4f58969ebb8c730cfd006c8190cca688bb97677077a64757"
+    },
+    {
+      "filename": "ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 57 - Chemotherapy of Mycobacterial Diseases Discussion.pdf",
+      "size_bytes": 9942471,
+      "sha256": "b5c0052012fc109b8f91d1556ff45a3092a448644a93884b95d11d9e59b8eff7"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB11 Antimycobacterial Chemotherapy - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

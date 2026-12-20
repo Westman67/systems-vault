@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM10",
+  "title": "Antigen Recognition and B Cell Development",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 2 - Adaptive Immunity, MHC, Mucosal Immunity, and Immune Regulation",
+  "build_scope": "Exam 1 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 6 - Antigen Recognition & B Cell Development Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 6 - Antigen Recognition & B Cell Development Transcript.pdf",
+      "size_bytes": 41137,
+      "sha256": "bc1e75e1f98fad5306f883a07f421abc39d821b306f2cc155e5bdc27f745ccb3"
+    },
+    {
+      "filename": "ID&HD 6 - Antigen Recognition & B Cell Development.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 6 - Antigen Recognition & B Cell Development.pdf",
+      "size_bytes": 5222823,
+      "sha256": "8e666e0e1e1b0ee2c5bba621e779c71aad6361b243c475237ab8f3075de70089"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM10 Antigen Recognition and B Cell Development - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

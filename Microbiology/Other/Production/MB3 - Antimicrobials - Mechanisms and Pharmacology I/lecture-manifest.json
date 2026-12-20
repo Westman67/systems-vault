@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB3",
+  "title": "Antimicrobials - Mechanisms and Pharmacology I",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Transcript.pdf",
+      "size_bytes": 47102,
+      "sha256": "c176a4bec67fe64db69c19f3befc51b09d1b96aff0cf4d8485ffff9a26d0fa22"
+    },
+    {
+      "filename": "ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 1 Cut.pdf",
+      "size_bytes": 15538519,
+      "sha256": "4df882bd132f4a6556e2a178f99b4bee440535ab544a0f95bcde006f52f23aaf"
+    },
+    {
+      "filename": "ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 44 - Antimicrobials - Mechanisms & Pharmacology I Part 2 Cut.pdf",
+      "size_bytes": 14459232,
+      "sha256": "377f5ea239bddfd3c1ca239d144b9d05b7652497fd8b3a228590cd9155868845"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB3 Antimicrobials - Mechanisms and Pharmacology I - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -120,3 +120,4 @@ Source *P0 Pulm Syllabus pp. 12–13*
 - [[Endo/Endo Hub|Endo Hub]] — lung cancer paraneoplastic endocrinopathies (small-cell `SIADH`/`ACTH`, squamous `PTHrP`), carcinoid serotonin syndrome, and sarcoidosis calcitriol-mediated hypercalcemia.
 - [[Repro/Repro Hub|Repro Hub]] — pregnancy-associated VTE/PE procoagulant risk, physiologic respiratory alkalosis of pregnancy, and fetal pulmonary maturation (lecithin/sphingomyelin, glucocorticoids, neonatal RDS).
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] — shared sleep physiology, OSA vs. central sleep apnea (`P21` ↔ `NP2.20`), brainstem ventilatory drive, and opioid-induced respiratory depression (`NP2.33`).
+- [[Immunology/Immunology Hub|Immunology Hub]] & [[Microbiology/Microbiology Hub|Microbiology Hub]] — bacterial/atypical/viral/fungal pneumonia (`P27`–`P31` ↔ `MB10`, `MB13`, `MB14`, `MB21`, `MB31`), *Pneumocystis* (`MB21`), allergic asthma / hypersensitivity pneumonitis (`IM18`), and granulomatosis (`IM7`).

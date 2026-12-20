@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB16",
+  "title": "Vector-Borne and Zoonotic Bacterial Infections",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 2 - Gram-Negative Bacteria, Spirochetes, Zoonoses, Atypicals, and Infectious Pathology",
+  "build_scope": "Exam 2 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 65 - Vector Borne Bacterial Infections Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 65 - Vector Borne Bacterial Infections Tran.pdf",
+      "size_bytes": 48982,
+      "sha256": "47fef46c0446d0e7bd0e580e938a96dbc68cc22cabb6aaa784b7f05ecc8aa6a2"
+    },
+    {
+      "filename": "ID&HD 65 - Vector Borne Bacterial Infections.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 65 - Vector Borne Bacterial Infections.pdf",
+      "size_bytes": 33937802,
+      "sha256": "fc1d84716833c37be657e78c8229c28098ece3a6ff9ade678ef05ba37b69236e"
+    },
+    {
+      "filename": "ID&HD 66 - Zoonotic Bacterial Infections Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 66 - Zoonotic Bacterial Infections Tran.pdf",
+      "size_bytes": 37668,
+      "sha256": "21fe29252dffb784d173616d1a28cafa55d827acdc3aeecb83ffb295d1b60e86"
+    },
+    {
+      "filename": "ID&HD 66 - Zoonotic Bacterial Infections.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 66 - Zoonotic Bacterial Infections.pdf",
+      "size_bytes": 11174468,
+      "sha256": "d1f9c54f8e8950522987e9854b8f474fa65ce518187f52cd4fdd82d2189baf45"
+    },
+    {
+      "filename": "ID&HD 67 - Zoonotic Tick Borne Infections.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 67 - Zoonotic Tick Borne Infections.pdf",
+      "size_bytes": 234955,
+      "sha256": "1546f8c9f01782fb45633a65a75c1e742c5d13e1c6843d2069979e12324a4d79"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB16 Vector-Borne and Zoonotic Bacterial Infections - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB14",
+  "title": "Gram-Negative Rods IV - Non-Fermenters and Fastidious Pathogens",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 2 - Gram-Negative Bacteria, Spirochetes, Zoonoses, Atypicals, and Infectious Pathology",
+  "build_scope": "Exam 2 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 63 - Gram Negative Rods IV tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 63 - Gram Negative Rods IV tran.pdf",
+      "size_bytes": 43289,
+      "sha256": "62568deb8f0e1a7f3fea53dea2c5d04e1881f9d7502907dbaf3b70d06dff2fe7"
+    },
+    {
+      "filename": "ID&HD 63 - Gram Negative Rods IV.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 63 - Gram Negative Rods IV.pdf",
+      "size_bytes": 15210189,
+      "sha256": "e407d532b5b097edcfa63bd1cd1b696fea88fb92d8ec809d4dd9d0b94e5a1f70"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB14 Gram-Negative Rods IV - Non-Fermenters and Fastidious Pathogens - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

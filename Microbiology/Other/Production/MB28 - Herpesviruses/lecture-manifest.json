@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB28",
+  "title": "Herpesviruses",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 82 - Herpesviruses Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 82 - Herpesviruses Transcript.pdf",
+      "size_bytes": 44224,
+      "sha256": "ccc5732d679c9f2ba733a60edd929a4e31ead2fd28bff9dfd116d0f9c6e3645d"
+    },
+    {
+      "filename": "ID&HD 82 - Herpesviruses .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 82 - Herpesviruses .pdf",
+      "size_bytes": 10760607,
+      "sha256": "fa8b8ec675d056c5ea8f1050458705d171503c03921b7f5013ba6257c7575bb7"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB28 Herpesviruses - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

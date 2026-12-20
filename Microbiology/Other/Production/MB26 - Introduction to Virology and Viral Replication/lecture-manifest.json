@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB26",
+  "title": "Introduction to Virology and Viral Replication",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 77 - Introduction to Virology Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 77 - Introduction to Virology Tran.pdf",
+      "size_bytes": 43988,
+      "sha256": "ebf54adcbfe860f3804deac1243e6398b7e723f82b63dae96a34f88b89e58d62"
+    },
+    {
+      "filename": "ID&HD 77 - Introduction to Virology .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 77 - Introduction to Virology .pdf",
+      "size_bytes": 8411429,
+      "sha256": "96340fb27d3c540c07b7d4ffcf24616cc86d3ab17e9d731a7ac60a07a758490d"
+    },
+    {
+      "filename": "ID&HD 80 - Viral Structure & Replication.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 80 - Viral Structure & Replication.pdf",
+      "size_bytes": 193460,
+      "sha256": "451b9372fba2368418d4f91934edcee29b1e5865f151fef62c2ab0f9731a45ca"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB26 Introduction to Virology and Viral Replication - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

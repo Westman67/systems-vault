@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM15",
+  "title": "Immune Regulation and Cancer Immunotherapy",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 2 - Adaptive Immunity, MHC, Mucosal Immunity, and Immune Regulation",
+  "build_scope": "Exam 1 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy Transcript.pdf",
+      "size_bytes": 39719,
+      "sha256": "0b5fd022d9dabbdb85f24dd13c02889c014459929d5b20e07ba4c7332e6cb3d2"
+    },
+    {
+      "filename": "ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy Doc.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy Doc.docx",
+      "size_bytes": 90919,
+      "sha256": "ebe649113ebf3e2ab840999a988451651726476f3aadff424b1de4a6bc51a198"
+    },
+    {
+      "filename": "ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 19 - Regulation of the Immune Response and Cancer Immunotherapy.pdf",
+      "size_bytes": 8939449,
+      "sha256": "a196b4f6474739645873edd74124d89c69d9fc1865f2d704a7f237a79ec8d79e"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM15 Immune Regulation and Cancer Immunotherapy - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

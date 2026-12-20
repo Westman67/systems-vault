@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM17",
+  "title": "Failure of the Immune Response and Primary Immunodeficiencies",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 3 - Immunodeficiency, Hypersensitivity, Autoimmunity, Transplant, and EBM",
+  "build_scope": "Exam 1 Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 21 - Failure of the Immune Response Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 21 - Failure of the Immune Response Transcript.pdf",
+      "size_bytes": 37577,
+      "sha256": "4e78a30eea7c28bf00a20119d51867debbae8b1186e07461c34786e870a0b570"
+    },
+    {
+      "filename": "ID&HD 21 - Failure of the Immune Response Doc.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 21 - Failure of the Immune Response Doc.docx",
+      "size_bytes": 29104,
+      "sha256": "6cd72b87dd65cf9133ddb915d1c9b6b8d4fca098dd54a040d6f9503d50ebd7b5"
+    },
+    {
+      "filename": "ID&HD 21 - Failure of the Immune Response.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 21 - Failure of the Immune Response.pdf",
+      "size_bytes": 3150947,
+      "sha256": "9bfb25912f4e1e9ddcbda0f559e71a37e1a38e1288ae097f9281c4a8fabf587c"
+    },
+    {
+      "filename": "ID&HD 36 - Clinical Correlates in Cellular Immunology Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 36 - Clinical Correlates in Cellular Immunology Transcript.pdf",
+      "size_bytes": 40831,
+      "sha256": "573fe1cf938370b53f67285419007281597e2e72054991083ecb7bae7c093b90"
+    },
+    {
+      "filename": "ID&HD 36 - Clinical Correlates in Cellular Immunology.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 36 - Clinical Correlates in Cellular Immunology.pdf",
+      "size_bytes": 6496535,
+      "sha256": "7e2278657a66bb4a78c76162406f353b1cab6ab4372319a10ab164cb0b579419"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM17 Failure of the Immune Response and Primary Immunodeficiencies - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

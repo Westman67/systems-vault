@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB8",
+  "title": "Group B Streptococcus Vaccine Clinical Discussion",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion Transcript.pdf",
+      "size_bytes": 52218,
+      "sha256": "38fc40a1b0d34e774e819361e52527189710168c9df0960ac6ef1e1341704044"
+    },
+    {
+      "filename": "ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 52 - Development of a Group B Strep Vaccine - Clinical Discussion.pdf",
+      "size_bytes": 7448877,
+      "sha256": "f56da0927625e843b9cc0f329499055f0e5f11d7b2af461dc58bcb31693233bc"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB8 Group B Streptococcus Vaccine Clinical Discussion - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

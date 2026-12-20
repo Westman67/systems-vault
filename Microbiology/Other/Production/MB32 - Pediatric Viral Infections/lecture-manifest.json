@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB32",
+  "title": "Pediatric Viral Infections",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 87 - Pediatric Viral Infections Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 87 - Pediatric Viral Infections Transcript.pdf",
+      "size_bytes": 40317,
+      "sha256": "13b76c8a40107b4703c75121537e9bde3f7fa57d594b51e4535a481207022dfe"
+    },
+    {
+      "filename": "ID&HD 87 - Pediatric Viral Infections .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 87 - Pediatric Viral Infections .pdf",
+      "size_bytes": 21768708,
+      "sha256": "b96e0b5b360a3cf8d145f0bcfbbb59c0186986c1afa1c24cbef93cba162364c3"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB32 Pediatric Viral Infections - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

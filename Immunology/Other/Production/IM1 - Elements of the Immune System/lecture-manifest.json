@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM1",
+  "title": "Elements of the Immune System",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 2 - Elements of the Immune System Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 2 - Elements of the Immune System Transcript.pdf",
+      "size_bytes": 49391,
+      "sha256": "b7c4a1bd30854f86d9ac46926ea4502280f72955e4d2b8710d7c869ad4d6076c"
+    },
+    {
+      "filename": "ID&HD 2 - Elements of the Immune System.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 2 - Elements of the Immune System.pdf",
+      "size_bytes": 6161053,
+      "sha256": "9775061879620b79350cb93062001803c1f4f07557959c5f6990334cc0ed4ddb"
+    },
+    {
+      "filename": "ID&HD Other 1 All Relevant Factors.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD Other 1 All Relevant Factors.pdf",
+      "size_bytes": 4749612,
+      "sha256": "6a73556e3febe4ed19f6288d5cf0fa92553344eb39d26e8f86524989ccaa1979"
+    },
+    {
+      "filename": "ID&HD Other 2 Sex_Differences_in_Immunity.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD Other 2 Sex_Differences_in_Immunity.pdf",
+      "size_bytes": 1406035,
+      "sha256": "87098dd6e9695d183a62563598ba861e5507bbdb9c6cce2386dfd94dab30754c"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM1 Elements of the Immune System - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

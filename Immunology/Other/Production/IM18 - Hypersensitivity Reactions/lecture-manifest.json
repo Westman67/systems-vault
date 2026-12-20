@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM18",
+  "title": "Hypersensitivity Reactions",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 3 - Immunodeficiency, Hypersensitivity, Autoimmunity, Transplant, and EBM",
+  "build_scope": "Exam 1 Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 22 - Hypersensitivity Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 22 - Hypersensitivity Transcript.pdf",
+      "size_bytes": 32971,
+      "sha256": "88ed1ad7a104a1c8a6e6f18a636923f94f07ef373080fc6f0b6627c1d974150e"
+    },
+    {
+      "filename": "ID&HD 22 - Hypersensitivity Doc.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 22 - Hypersensitivity Doc.docx",
+      "size_bytes": 27577,
+      "sha256": "4f40f3f29d02d5538415299936b6312380259e33fce6a7ba9248ba061d24559b"
+    },
+    {
+      "filename": "ID&HD 22 - Hypersensitivity.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 22 - Hypersensitivity.pdf",
+      "size_bytes": 6979673,
+      "sha256": "8802598e5fe58ea0cbecbaa496d8c4171bdac57ae2643ff9c86e3fe12b173783"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM18 Hypersensitivity Reactions - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

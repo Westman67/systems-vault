@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM13",
+  "title": "T Cell-Mediated Immunity",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 2 - Adaptive Immunity, MHC, Mucosal Immunity, and Immune Regulation",
+  "build_scope": "Exam 1 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 17 - T Cell-Mediated Immunity Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 17 - T Cell-Mediated Immunity Transcript.pdf",
+      "size_bytes": 38486,
+      "sha256": "5e8abaae1a06724085e508d1a4a81868407cb0807eb69f917bcc1241a653b482"
+    },
+    {
+      "filename": "ID&HD 17 - T Cell-Mediated Immunity Doc.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 17 - T Cell-Mediated Immunity Doc.docx",
+      "size_bytes": 23016,
+      "sha256": "c88ea2f6c09741ffdf4bac110d195cb201c5fbc97c3850279d0017ea61835257"
+    },
+    {
+      "filename": "ID&HD 17 - T Cell-Mediated Immunity.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 17 - T Cell-Mediated Immunity.pdf",
+      "size_bytes": 6568682,
+      "sha256": "55dfaeb1650fd0071501766255bed974464706212ba26cdf1c0a8510c9031cbb"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM13 T Cell-Mediated Immunity - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

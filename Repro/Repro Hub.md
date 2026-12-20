@@ -108,3 +108,4 @@ Source *R0 Weekly Schedule* (`Weeks 1–4`).
 - Fetal-to-neonatal circulatory shunts, maternal hemodynamics, VTE risk, and pregnancy antihypertensives link to [[Cardiovascular/Cardiovascular Hub|Cardiovascular]]
 - Maternal respiratory alkalosis of pregnancy, neonatal RDS/surfactant, and choriocarcinoma/GCT lung metastases link to [[Pulmonary/Pulmonary Hub|Pulmonary]]
 - Link to the sibling system instead of duplicating its notes
+- **`TORCHeS` congenital infections (`MB33`), Group B *Streptococcus* maternal prophylaxis (`MB8`), `STI` differential (`MB25`), and RhD alloimmunization (`RhIG`, `IM18`/`IM24`) link to [[Immunology/Immunology Hub|Immunology]] and [[Microbiology/Microbiology Hub|Microbiology]]**

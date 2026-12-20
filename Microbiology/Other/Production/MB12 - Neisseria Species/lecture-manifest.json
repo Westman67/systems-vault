@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB12",
+  "title": "Neisseria Species",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 2 - Gram-Negative Bacteria, Spirochetes, Zoonoses, Atypicals, and Infectious Pathology",
+  "build_scope": "Exam 2 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 58 - Neisseria Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 58 - Neisseria Tran.pdf",
+      "size_bytes": 58803,
+      "sha256": "1382a443c83f16e1befe40641a571772fc6eb9008c7f7fd7ddd90da9dd0d37eb"
+    },
+    {
+      "filename": "ID&HD 58 - Neisseria.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 58 - Neisseria.pdf",
+      "size_bytes": 25135818,
+      "sha256": "69ffa4a5431878928b580503f346ff19645459660aa83dba8f9af39dac6b6ee2"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB12 Neisseria Species - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

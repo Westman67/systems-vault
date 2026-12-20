@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM12",
+  "title": "T Cell Development",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 2 - Adaptive Immunity, MHC, Mucosal Immunity, and Immune Regulation",
+  "build_scope": "Exam 1 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 15 - T Cell Development Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 15 - T Cell Development Transcript.pdf",
+      "size_bytes": 41141,
+      "sha256": "bb062cab97066c2c89d5ae946b490a2c178d4c4b62cb8c4eab54f08a75349a75"
+    },
+    {
+      "filename": "ID&HD 15 - T Cell Development Doc.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 15 - T Cell Development Doc.docx",
+      "size_bytes": 22503,
+      "sha256": "1bb2ee91fc8764be69e6e60d94e118794a678c29090a6124b770c83518c5eaeb"
+    },
+    {
+      "filename": "ID&HD 15 - T Cell Development.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 15 - T Cell Development.pdf",
+      "size_bytes": 5531424,
+      "sha256": "4759e891f80623cd8742fc618204f883f33218666eb1678b8bfed907268b59fd"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM12 T Cell Development - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB35",
+  "title": "Hepatitis Viruses",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 92 - Hepatitis Viruses.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 92 - Hepatitis Viruses.pdf",
+      "size_bytes": 39619,
+      "sha256": "d49b0e6fbb9483a851b403c26db40fe1b5449905f54cce9a8e48d99c71df06c8"
+    },
+    {
+      "filename": "ID&HD 92 - Edited Gmail Hepatitis Viruses .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 92 - Edited Gmail Hepatitis Viruses .pdf",
+      "size_bytes": 10975562,
+      "sha256": "b1f7022f271df83c52dbe4e3dfc6be0864feaf52762dc5322bdbf63aaca480c9"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB35 Hepatitis Viruses - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

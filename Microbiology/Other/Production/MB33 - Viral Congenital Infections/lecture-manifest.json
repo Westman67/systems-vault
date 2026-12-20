@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB33",
+  "title": "Viral Congenital Infections",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 88 - Viral Congenital Infections Transcripts.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 88 - Viral Congenital Infections Transcripts.pdf",
+      "size_bytes": 38096,
+      "sha256": "8e46410621c417beeb67381ba192f7f26ce7cfeb9734a7dbaf40a75eb949577f"
+    },
+    {
+      "filename": "ID&HD 88 - Viral Congenital Infections .pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 88 - Viral Congenital Infections .pdf",
+      "size_bytes": 17151640,
+      "sha256": "29b5a28ac1a02624e3f25fbb92c3e995618b06f4abd4e97dffd4f7192af93564"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB33 Viral Congenital Infections - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

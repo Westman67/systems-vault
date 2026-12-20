@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM23",
+  "title": "Transplantation Immunology",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 3 - Immunodeficiency, Hypersensitivity, Autoimmunity, Transplant, and EBM",
+  "build_scope": "Exam 1 Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 35 - Transplantation Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 35 - Transplantation Transcript.pdf",
+      "size_bytes": 49288,
+      "sha256": "25c215a643f82c05b2dafe970ef890377b399bbaf32a4e76b0a7862245822e63"
+    },
+    {
+      "filename": "ID&HD 35 - Transplantation.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 35 - Transplantation.pdf",
+      "size_bytes": 9052338,
+      "sha256": "b153639131baca361edbce62c7a88708c842c7b56534127dce9563d9b306fc2f"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM23 Transplantation Immunology - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

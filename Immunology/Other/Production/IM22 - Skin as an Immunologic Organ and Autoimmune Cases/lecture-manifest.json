@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM22",
+  "title": "Skin as an Immunologic Organ and Autoimmune Cases",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 3 - Immunodeficiency, Hypersensitivity, Autoimmunity, Transplant, and EBM",
+  "build_scope": "Exam 1 Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 33 - Discussion - Skin as Immunologic Organ Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 33 - Discussion - Skin as Immunologic Organ Transcript.pdf",
+      "size_bytes": 53375,
+      "sha256": "f10aca3f1e06312c7741d8a1867e47cd366f30ee6ccd3c90f561880cd7eafea4"
+    },
+    {
+      "filename": "ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 33 - Discussion - Skin as Immunologic Organ.pdf",
+      "size_bytes": 12719225,
+      "sha256": "4086c3abb556009f9eb1b336d2dbd81ff6d446ec84bd591e87ed963e1bc8fe4b"
+    },
+    {
+      "filename": "ID&HD 33:34_-_SAFAI_and_STAFF-_Immunology_Case_Discussion_2026.V1.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 33:34_-_SAFAI_and_STAFF-_Immunology_Case_Discussion_2026.V1.docx",
+      "size_bytes": 24060,
+      "sha256": "3d6787e3b18099bde88c37a144f1fffdf16c4586289b6b9f661b445888b308db"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM22 Skin as an Immunologic Organ and Autoimmune Cases - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

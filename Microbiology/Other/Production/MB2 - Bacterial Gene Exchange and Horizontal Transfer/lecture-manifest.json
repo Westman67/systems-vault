@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB2",
+  "title": "Bacterial Gene Exchange and Horizontal Transfer",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 42 - Bacterial Gene Exchange Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 42 - Bacterial Gene Exchange Transcript.pdf",
+      "size_bytes": 46632,
+      "sha256": "b85ce26661194114e58c3ebe2c85a518a3c27d18a2a70b7a523b4a9548754954"
+    },
+    {
+      "filename": "ID&HD 42 - Bacterial Gene Exchange.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 42 - Bacterial Gene Exchange.pdf",
+      "size_bytes": 6115059,
+      "sha256": "b2059b29c6a2f6ac43ee78746a4708f84f4a6a4c60f2163bf09f457642dc6984"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB2 Bacterial Gene Exchange and Horizontal Transfer - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

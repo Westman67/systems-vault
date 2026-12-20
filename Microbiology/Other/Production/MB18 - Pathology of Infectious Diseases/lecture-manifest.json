@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB18",
+  "title": "Pathology of Infectious Diseases",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 2 - Gram-Negative Bacteria, Spirochetes, Zoonoses, Atypicals, and Infectious Pathology",
+  "build_scope": "Exam 2 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 62 - Pathology of Infectious Diseases I Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 62 - Pathology of Infectious Diseases I Tran.pdf",
+      "size_bytes": 82306,
+      "sha256": "87692d7870ab8c00cca6f1439feb4c139fc49550d2bc3559640100840e5eee14"
+    },
+    {
+      "filename": "ID&HD 62 - Pathology of Infectious Diseases I Extra.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 62 - Pathology of Infectious Diseases I Extra.pdf",
+      "size_bytes": 219570,
+      "sha256": "9ee5ae5edef90db8c4e91db695a17917c8c1cc85061d10171f41bb5a89b7bd41"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB18 Pathology of Infectious Diseases - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

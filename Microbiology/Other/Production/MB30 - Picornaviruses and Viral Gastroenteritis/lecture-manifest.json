@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB30",
+  "title": "Picornaviruses and Viral Gastroenteritis",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 3 Unit 4 - Virology, Antivirals, STIs, and Integrated Infectious Diseases",
+  "build_scope": "Exam 3 Unit 4",
+  "sources": [
+    {
+      "filename": "ID&HD 84_-_PICORNAVIRUSES.docx",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 84_-_PICORNAVIRUSES.docx",
+      "size_bytes": 29082,
+      "sha256": "4738a9c66c86aceade4fdfd7e9bbdca9215c745041d78c620c5643aeee349010"
+    },
+    {
+      "filename": "ID&HD 99_Geliebter-_Banerjee_-_Viral_Gastroenteritis.V1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 3/ID&HD 99_Geliebter-_Banerjee_-_Viral_Gastroenteritis.V1.pdf",
+      "size_bytes": 147340,
+      "sha256": "aecf16e5e2548e93780dd4697d9d03c940b522d59789fcc9ee6beb5b735803ee"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB30 Picornaviruses and Viral Gastroenteritis - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM16",
+  "title": "Mucosal Immunity",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 2 - Adaptive Immunity, MHC, Mucosal Immunity, and Immune Regulation",
+  "build_scope": "Exam 1 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 20 - Mucosal Immunity Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 20 - Mucosal Immunity Transcript.pdf",
+      "size_bytes": 47329,
+      "sha256": "33dbd7de34e29f49c48b9326b3e745b7523171332923ab32f268a7f04accabeb"
+    },
+    {
+      "filename": "ID&HD 20 - Mucosal Immunity.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 20 - Mucosal Immunity.pdf",
+      "size_bytes": 7309198,
+      "sha256": "9953a2e08f76bc6d85899187038ce63244a31fcec62f9f1b3ca7f199b19a1a36"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM16 Mucosal Immunity - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

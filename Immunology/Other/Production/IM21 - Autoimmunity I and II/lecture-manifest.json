@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM21",
+  "title": "Autoimmunity I and II",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 3 - Immunodeficiency, Hypersensitivity, Autoimmunity, Transplant, and EBM",
+  "build_scope": "Exam 1 Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 26 - Autoimmunity I Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 26 - Autoimmunity I Transcript.pdf",
+      "size_bytes": 50931,
+      "sha256": "c6cee60eba2a7b1369cef486f3ab7cae8c354f58984d33703af1c9600dbb2a42"
+    },
+    {
+      "filename": "ID&HD 26 - Autoimmunity I.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 26 - Autoimmunity I.pdf",
+      "size_bytes": 10961503,
+      "sha256": "e50d422dfa472ca2278cbc61f7e124d1f9d3914d03f12babc806f1fc3cc83aa3"
+    },
+    {
+      "filename": "ID&HD 27 - Autoimmunity II Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 27 - Autoimmunity II Transcript.pdf",
+      "size_bytes": 45448,
+      "sha256": "9333dff3c701f8533aa2c58c0c6fb2adcc5a7e4d7f668fd45a5cb796d834b246"
+    },
+    {
+      "filename": "ID&HD 27 - Autoimmunity II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 27 - Autoimmunity II.pdf",
+      "size_bytes": 9762105,
+      "sha256": "8eb6207a111234cda0b1d596dca0507c97bf11cc05e5cf501412b3742db527d1"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM21 Autoimmunity I and II - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

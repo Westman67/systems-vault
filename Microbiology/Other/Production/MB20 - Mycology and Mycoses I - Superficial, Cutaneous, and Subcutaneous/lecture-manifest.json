@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB20",
+  "title": "Mycology and Mycoses I - Superficial, Cutaneous, and Subcutaneous",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Unit 3 - Mycology and Parasitology",
+  "build_scope": "Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 31 - Mycology & Mycoses I Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 31 - Mycology & Mycoses I Transcript.pdf",
+      "size_bytes": 38929,
+      "sha256": "f8bcbce8951c4c0817d85b3427806953c1cbbe807f84dcb4b1fc24049614b4f4"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB20 Mycology and Mycoses I - Superficial, Cutaneous, and Subcutaneous - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

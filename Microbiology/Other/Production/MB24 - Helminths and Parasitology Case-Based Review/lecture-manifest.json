@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB24",
+  "title": "Helminths and Parasitology Case-Based Review",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Unit 3 - Mycology and Parasitology",
+  "build_scope": "Unit 3",
+  "sources": [
+    {
+      "filename": "ID&HD 71 - Introduction to Helminths Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 71 - Introduction to Helminths Tran.pdf",
+      "size_bytes": 51184,
+      "sha256": "d39243174ba23a0cf65fac2aeaa60d97542838facc8b5b96c0d99895783247b5"
+    },
+    {
+      "filename": "ID&HD 71 - Introduction to Helminths.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 71 - Introduction to Helminths.pdf",
+      "size_bytes": 24447447,
+      "sha256": "b2e95cf0885eff47b5db35f3850dfe88db51f746e660a98b27b348d654b31478"
+    },
+    {
+      "filename": "ID&HD 73 - Protozoa & Helminths Case Based Review Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 73 - Protozoa & Helminths Case Based Review Tran.pdf",
+      "size_bytes": 54444,
+      "sha256": "1b18ca2d63d379c6d458ee73b3790ea248975e40bbeb52aa30e63cdc5353dcba"
+    },
+    {
+      "filename": "ID&HD 73 - Protozoa & Helminths Case Based Review.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 73 - Protozoa & Helminths Case Based Review.pdf",
+      "size_bytes": 12844721,
+      "sha256": "15b8b798393b581ef3d707573e73bd648eb5e268185bf90158e55adcf0dd971c"
+    },
+    {
+      "filename": "ID&HD 73 - Protozoa & Helminths Case Based Review Extra.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 73 - Protozoa & Helminths Case Based Review Extra.pdf",
+      "size_bytes": 3689097,
+      "sha256": "652800c50a06d11ba3bbda11b92b29b1547f528c0de6737d0d13b915fb1cf1aa"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB24 Helminths and Parasitology Case-Based Review - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

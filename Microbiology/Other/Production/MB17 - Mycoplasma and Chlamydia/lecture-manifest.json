@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB17",
+  "title": "Mycoplasma and Chlamydia",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 2 - Gram-Negative Bacteria, Spirochetes, Zoonoses, Atypicals, and Infectious Pathology",
+  "build_scope": "Exam 2 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 68 - Mycoplasma & Chlamydia Tran.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 68 - Mycoplasma & Chlamydia Tran.pdf",
+      "size_bytes": 51968,
+      "sha256": "1475c7a5ea369575235b3e06693110b08a891cdf81b8ff2032134f755806e9cf"
+    },
+    {
+      "filename": "ID&HD 68 - Mycoplasma & Chlamydia.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 68 - Mycoplasma & Chlamydia.pdf",
+      "size_bytes": 19287836,
+      "sha256": "14e27b9f7243adc8b66d24de7f544dd564fc90cf60deb7a538bd8a073e131594"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB17 Mycoplasma and Chlamydia - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

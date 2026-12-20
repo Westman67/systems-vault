@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM6",
+  "title": "Acute Inflammation and Chemical Mediators",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 7 - Inflammation & Repair 1 Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 7 - Inflammation & Repair 1 Transcript.pdf",
+      "size_bytes": 51846,
+      "sha256": "e1770bf5552d36092e3eaf148f889805b768eec227fd93a3381c36dbfa113d16"
+    },
+    {
+      "filename": "ID&HD 7 - Inflammation & Repair 1.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 7 - Inflammation & Repair 1.pdf",
+      "size_bytes": 18865119,
+      "sha256": "22e95ae4f99c03222dd9fb4d2e3e434b2633971070a818e292a2a3a958368a8b"
+    },
+    {
+      "filename": "ID&HD 7 - Inflammation & Repair 1 Acute PC.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 7 - Inflammation & Repair 1 Acute PC.pdf",
+      "size_bytes": 188529,
+      "sha256": "39223709418e58e03cdc5c9f4621bf97043c786cc4f202f2af12a7c4bdfe7d69"
+    },
+    {
+      "filename": "ID&HD 9:10 - Inflammation & Repair ASS.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 9:10 - Inflammation & Repair ASS.pdf",
+      "size_bytes": 257922,
+      "sha256": "6064f20a5190d857c432be34e1c1239ce091fef00634ccd1918b841b1a1ad8ec"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM6 Acute Inflammation and Chemical Mediators - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

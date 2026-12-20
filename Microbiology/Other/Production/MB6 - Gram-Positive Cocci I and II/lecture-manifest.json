@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MB6",
+  "title": "Gram-Positive Cocci I and II",
+  "module": "Microbiology",
+  "system": "Microbiology",
+  "exam_unit": "Exam 2 Unit 1 - Bacteriology Foundations, Antimicrobials, Resistance, and Gram-Positive Pathogens",
+  "build_scope": "Exam 2 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 46 - Gram Positive Cocci I Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 46 - Gram Positive Cocci I Transcript.pdf",
+      "size_bytes": 36937,
+      "sha256": "c456fe9832d9a7ba1667e7ba8299c5e4aa00024ab319b19b16d77babf1b11ebb"
+    },
+    {
+      "filename": "ID&HD 46 - Gram Positive Cocci I Part 1 Cut.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 46 - Gram Positive Cocci I Part 1 Cut.pdf",
+      "size_bytes": 19794727,
+      "sha256": "28f48acb235173b91f7f17fc3d2580d8ca5bd44b34031e56d1cf21da9b834675"
+    },
+    {
+      "filename": "ID&HD 47 - Gram Positive Cocci II Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 47 - Gram Positive Cocci II Transcript.pdf",
+      "size_bytes": 40805,
+      "sha256": "8f1df81ac6ab610bbe41e68a03957699a5ac9eee2e6d576f191b52c22ec6a6b0"
+    },
+    {
+      "filename": "ID&HD 47 - Gram Positive Cocci II.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 47 - Gram Positive Cocci II.pdf",
+      "size_bytes": 20552314,
+      "sha256": "62e1b9b9d3aed87b599b2e593423e88a3a70ba89a85c55ba9e5c41bd2d2af774"
+    },
+    {
+      "filename": "ID&HD 51 - Laboratory #2 - Gram Positive Cocci Read.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 51 - Laboratory #2 - Gram Positive Cocci Read.pdf",
+      "size_bytes": 2725496,
+      "sha256": "9c8bd9e45963488aa9d3ee87573052dd29276323050fd91ca5bbb7280dbe7897"
+    },
+    {
+      "filename": "ID&HD 55 - Laboratory #3 - Gram Positive Cocci Manual.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Immuno:Micro Exam 2/ID&HD 55 - Laboratory #3 - Gram Positive Cocci Manual.pdf",
+      "size_bytes": 1551137,
+      "sha256": "322dae8d8ed47713f13a872161b2a1850ae2b672f62cd9d733f0d088b4d032ce"
+    },
+    {
+      "filename": "ID_and_HD_Lab_Manual_2026.V2.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/ID_and_HD_Lab_Manual_2026.V2.pdf",
+      "size_bytes": 2826649,
+      "sha256": "fdbc8f20d8e986abc61a8633f7772d4f4bbd6f7b24c8d1e98330eea2dab90c00"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Microbiology/Lecture/MB6 Gram-Positive Cocci I and II - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

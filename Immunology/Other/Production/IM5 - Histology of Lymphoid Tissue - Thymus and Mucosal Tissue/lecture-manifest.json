@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM5",
+  "title": "Histology of Lymphoid Tissue - Thymus and Mucosal Tissue",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 1 - Innate Immunity, Lymphoid Histology, and Inflammation-Repair",
+  "build_scope": "Exam 1 Unit 1",
+  "sources": [
+    {
+      "filename": "ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue Transcript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue Transcript.pdf",
+      "size_bytes": 46770,
+      "sha256": "22ef3f5ac0efea339ebab508ef4b7dbbe8c5a5d51f9fe1d43bdca283b0b2ceb9"
+    },
+    {
+      "filename": "ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue.pdf",
+      "size_bytes": 19045067,
+      "sha256": "be14d05f699a688cbd0b6e74a708f22050f3453352b0f371beda6a12aca8b998"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM5 Histology of Lymphoid Tissue - Thymus and Mucosal Tissue - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

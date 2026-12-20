@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "lecture_id": "IM11",
+  "title": "Antigen Presentation and MHC",
+  "module": "Immunology",
+  "system": "Immunology",
+  "exam_unit": "Exam 1 Unit 2 - Adaptive Immunity, MHC, Mucosal Immunity, and Immune Regulation",
+  "build_scope": "Exam 1 Unit 2",
+  "sources": [
+    {
+      "filename": "ID&HD 13 - Antigen Presentation & MHC Trasncript.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 13 - Antigen Presentation & MHC Trasncript.pdf",
+      "size_bytes": 53762,
+      "sha256": "f0611b196fba65199daf447ad0241c347410bc9b64d88b396c1a98b1cd22e47b"
+    },
+    {
+      "filename": "ID&HD 13 - Antigen Presentation & MHC.pdf",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 1 Semester 2/IM:MB/Exam 1/ID&HD 13 - Antigen Presentation & MHC.pdf",
+      "size_bytes": 10066340,
+      "sha256": "f74659efead345adbc8c1974329acfd212bdae1dac8675d3fcfbc65c89b0e022"
+    }
+  ],
+  "outputs": {
+    "detailed_note": "Immunology/Lecture/IM11 Antigen Presentation and MHC - Detailed Notes.md"
+  },
+  "validation": {
+    "status": "complete"
+  },
+  "picture_quiz_extraction": {
+    "status": "not_recorded"
+  }
+}

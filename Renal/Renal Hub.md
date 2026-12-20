@@ -104,3 +104,4 @@ cssclasses:
 - ADH/SIADH/DI water balance, hyperparathyroidism/FHH/CaSR, aldosterone/adrenal excess, and diabetic nephropathy link to [[Endo/Endo Hub|Endo]]
 - Renal–pelvic UTI risk, nephrolithiasis, RCC left varicocele, and pregnancy GFR/HTN adaptations link to [[Repro/Repro Hub|Repro]]
 - Link to the sibling system instead of duplicating its notes
+- Type II/III glomerulonephritis (Goodpasture, PSGN, lupus nephritis), kidney transplant rejection (`IM23`), UTI microbiology (*E. coli, Klebsiella, Proteus, S. saprophyticus*), and antimicrobial/calcineurin nephrotoxicity link to [[Immunology/Immunology Hub|Immunology]] and [[Microbiology/Microbiology Hub|Microbiology]]
