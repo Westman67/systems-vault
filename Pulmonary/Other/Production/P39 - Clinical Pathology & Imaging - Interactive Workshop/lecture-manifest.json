@@ -28,18 +28,18 @@
   ],
   "source_slide_count": 79,
   "outputs": {
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "detailed_notes": "Pulmonary/Lecture/P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How pathology and imaging converge across five pulmonary syndromes.md"
@@ -48,7 +48,7 @@
     "integration": [
       "Pulmonary/Study Material/Integration/How clinicopathologic cases connect mechanism imaging and confirmation.md"
     ],
-    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
+    "organisms": "Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P39 - Clinical Pathology & Imaging - Interactive Workshop/lecturer-emphasis-ledger.json",
     "lecture_extraction": "Pulmonary/Other/Production/P39 - Clinical Pathology & Imaging - Interactive Workshop/lecture-extraction.json",
     "lecture_synthesis": "Pulmonary/Other/Production/P39 - Clinical Pathology & Imaging - Interactive Workshop/lecture-synthesis.json"

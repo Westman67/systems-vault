@@ -25,14 +25,14 @@ cssclasses:
   - [[Endo/Study Material/Integration/Cushing Syndrome and Adrenal Insufficiency Workup|Cushing Syndrome and Adrenal Insufficiency Workup]]
   - [[Endo/Study Material/Integration/DKA, HHS, and Diabetes Therapy Escalation|DKA, HHS, and Diabetes Therapy Escalation]]
   - [[Endo/Study Material/Integration/MEN Syndromes and Neuroendocrine Tumor Pathways|MEN Syndromes and Neuroendocrine Tumor Pathways]]
-  - *Note:* Use [[Endo - Drug Comparator|Drug Comparator]] and [[Endo - Hormone Comparator|Hormone Comparator]] for cross-class drug lookups (19 standalone drug notes live in `Drugs/`).
+  - *Note:* Use [[Endo - Drug Comparator|Drug Comparator]] and [[Endo - Hormone Comparator|Hormone Comparator]] for cross-class drug lookups (19 standalone drug notes live in `Endo/Other/Study Material/Drugs/`).
 
 > [!note]- Reference, earlier quiz maps & archive layers
-> - [[Endo - Lecture Index|Lecture Index]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Study Material/Topics/Endo Topics Index|Topics Index]]
-> - [[Endo - Quiz 1 Study Map|Quiz 1 Study Map]] · [[Endo - Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo - Running Study Guide|Running Study Guide]]
+> - [[Endo - Lecture Index|Lecture Index]] · [[Endo/Other/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo/Other/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Other/Study Material/Topics/Endo Topics Index|Topics Index]]
+> - [[Endo - Quiz 1 Study Map|Quiz 1 Study Map]] · [[Endo - Quiz 2 Study Map|Quiz 2 Study Map]] · [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Running Study Guide]]
 > - [[Endo/Study Material/Integration/Completed/Endo Integration - Completed|Completed Integration]]
-> - [[Endo - Conditions Index|Conditions Index]] · [[Endo - Conditions Study Review|Conditions Study Review]]
-> - [[Endo - Organisms Mentioned|Organism Review]]
+> - [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Conditions Index]] · [[Endo - Conditions Study Review|Conditions Study Review]]
+> - [[Endo/Other/Study Material/Organisms/Endo - Organisms Mentioned|Organism Review]]
 > - `Endo/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures
@@ -137,5 +137,5 @@ All 7 Week 2–4 integration candidates now have standalone pathways in `Endo/St
 - Paraneoplastic lung cancer endocrinopathies (small-cell SIADH/ACTH, squamous PTHrP), carcinoid syndrome, and sarcoidosis calcitriol hypercalcemia link to [[Pulmonary/Pulmonary Hub|Pulmonary]]
 - Sex steroids, puberty, and the pituitary-gonadal axis link to [[Repro/Repro Hub|Repro]]
 - Pituitary/suprasellar mass bitemporal hemianopsia (`E5` ↔ `NP1.5`/`NP2.30`), antipsychotic tuberoinfundibular hyperprolactinemia (`NP2.22`), lithium hypothyroidism/NDI, and etomidate adrenal suppression link to [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]
-- Link to the sibling system instead of duplicating its notes
 - Autoimmune endocrinopathies (Graves `TSHR`, T1DM `HLA-DQ2/8`, `APECED`/`AIRE`, `IPEX`/`FOXP3`) and glucocorticoid anti-inflammatory signaling link to [[Immunology/Immunology Hub|Immunology Hub]] and [[Microbiology/Microbiology Hub|Microbiology Hub]]
+- Link to the sibling system instead of duplicating its notes

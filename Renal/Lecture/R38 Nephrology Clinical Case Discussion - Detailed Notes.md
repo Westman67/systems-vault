@@ -221,6 +221,6 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Physiology|Renal - Physiology]]
-- [[Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md|From Hypoperfusion to Acute Tubular Injury]] · [[Renal/Study Material/Concepts/Urinalysis Pattern Localization.md|Urinalysis Pattern Localization]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md|Fluid Compartment and EABV Reasoning]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md|Acid-Base and Potassium Reasoning]]
-- [[Furosemide|Furosemide]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]]
+- [[Renal/Other/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury|From Hypoperfusion to Acute Tubular Injury]] · [[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] · [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md|Acid-Base and Potassium Reasoning]]
+- [[Renal/Other/Study Material/Drugs/Furosemide|Furosemide]] · [[Renal - Lecture Index|Renal - Lecture Index]]

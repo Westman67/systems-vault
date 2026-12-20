@@ -234,4 +234,4 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Lecture Index|Renal - Lecture Index]]

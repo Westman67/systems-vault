@@ -52,7 +52,7 @@ This map explains why a preserved or reduced DLCO helps characterize obstruction
 
 **Lectures:** [[P19 Obstructive Diseases and Airway Diseases - Detailed Notes|P19]] · [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23]]
 
-**Detailed notes:** [[How asthma and COPD drug strategies differ|Asthma versus COPD strategy]] · [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+**Detailed notes:** [[How asthma and COPD drug strategies differ|Asthma versus COPD strategy]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 
 <!-- lecture:P34:start -->
 ## P34 clinical application

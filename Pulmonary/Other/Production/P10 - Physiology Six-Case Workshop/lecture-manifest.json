@@ -40,11 +40,11 @@
     "note": "No lecture-scoped P10 or P11 photo folder was present. Generic upstream filenames were not treated as scoped inputs."
   },
   "outputs": {
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia.md",

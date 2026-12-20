@@ -45,13 +45,13 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R30 Acid-Base Balance - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Other/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Diagnostics.md",
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [],
     "drugs": [],

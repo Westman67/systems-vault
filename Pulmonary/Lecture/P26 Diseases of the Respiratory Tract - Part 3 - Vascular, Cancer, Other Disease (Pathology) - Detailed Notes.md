@@ -243,10 +243,10 @@ Explicitly framed by the lecturer as self-study/supplemental material meshing wi
 - No other explicit negative study guidance (e.g., "not tested," "do not memorize") was identified in the P26.1 sources. The P26.2 supplementary "Lung Infections" review is explicitly framed by the lecturer as self-study/supplemental material provided to mesh with other curricular coverage, rather than graded content of this specific session.
 
 ## Related
-- Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 - [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25 — imaging correlate for PE and CTEPH]]
 - [[How smoking status location and IHC markers distinguish the major lung cancer histologies|Lung cancer histology discriminators]]
 - [[How Goodpasture syndrome differs from granulomatosis with polyangiitis|Goodpasture syndrome versus GPA]]
 - [[How diffuse alveolar damage produces the phases and outcome of ARDS|Diffuse alveolar damage and ARDS]]
 - [[How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension|Integrated PE/PHTN approach]]
-- [[Pulmonary - Running Study Guide#P26 — Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)|Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P26 — Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)|Running Study Guide]]

@@ -756,14 +756,14 @@ flowchart TD
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Physiology|Physiology Topic]]
-- [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]]
-- [[Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection|Lactation Hormonal Control and Milk Ejection]]
-- [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]]
-- [[Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary Control by Hypothalamic Factors and Feedback]]
-- [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]]
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
+- [[Endo/Other/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]]
+- [[Endo/Other/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection|Lactation Hormonal Control and Milk Ejection]]
+- [[Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]]
+- [[Endo/Other/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary Control by Hypothalamic Factors and Feedback]]
+- [[Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback Loops and Hormone Secretion Patterns]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Pituitary and Water Balance Disorders|Pituitary and Water Balance Condition Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]

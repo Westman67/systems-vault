@@ -26,6 +26,6 @@ cssclasses:
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P4 — Mechanics, Compliance and Ventilation|Running Study Guide — P4]]
-- [[Pulmonary - Physiology#P4 — Mechanics, Compliance and Ventilation|Physiology — P4]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P4 — Mechanics, Compliance and Ventilation|Running Study Guide — P4]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P4 — Mechanics, Compliance and Ventilation|Physiology — P4]]
 - [[P4 Mechanics, Compliance and Ventilation - Detailed Notes|Lecture note]]

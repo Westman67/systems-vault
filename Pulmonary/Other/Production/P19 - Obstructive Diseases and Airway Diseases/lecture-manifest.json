@@ -32,12 +32,12 @@
   ],
   "source_slide_count": 81,
   "outputs": {
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How pathology separates asthma emphysema chronic bronchitis and bronchiectasis.md"
@@ -45,13 +45,13 @@
     "integration": [
       "Pulmonary/Study Material/Integration/How pathology explains obstructive pulmonary function patterns.md"
     ],
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P19 - Obstructive Diseases and Airway Diseases/lecturer-emphasis-ledger.json",
     "detailed_notes": "Pulmonary/Lecture/P19 Obstructive Diseases and Airway Diseases - Detailed Notes.md",
-    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+    "organisms": "Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
   },
   "cache_reuse": {
     "reused": false

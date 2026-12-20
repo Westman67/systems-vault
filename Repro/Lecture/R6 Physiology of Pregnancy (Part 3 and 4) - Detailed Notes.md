@@ -567,13 +567,13 @@ flowchart TD
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro - Physiology|Physiology Topic]]
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback|Parturition and Lactation Positive Feedback]]
-- [[Repro/Study Material/Concepts/Phases of Parturition and Stages of Labor|Phases of Parturition and Stages of Labor]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Concepts/Parturition and Lactation Positive Feedback|Parturition and Lactation Positive Feedback]]
+- [[Repro/Other/Study Material/Concepts/Phases of Parturition and Stages of Labor|Phases of Parturition and Stages of Labor]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 Physiology of Pregnancy (Part 1 and 2)]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

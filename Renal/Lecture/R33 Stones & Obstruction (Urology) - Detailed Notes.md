@@ -168,7 +168,7 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Renal Running Study Guide]]
-- [[Renal - Clinical|Renal Clinical]]
-- [[Renal - Diagnostics|Renal Diagnostics]]
-- [[Renal - Pharmacology|Renal Pharmacology]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
+- [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal Clinical]]
+- [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal Diagnostics]]
+- [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal Pharmacology]]

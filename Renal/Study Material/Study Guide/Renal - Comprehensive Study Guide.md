@@ -3,7 +3,7 @@ title: Renal - Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Renal
 status: complete
-source: Renal/Study Material/Study Guide/Renal - Running Study Guide.md
+source: Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md
 scope: full-renal-system
 cssclasses:
   - study-guide
@@ -121,7 +121,7 @@ $$
 |:--:|:--:|
 | *Lecture Slides Photos, R1 · Hypertonic, hypotonic, and isotonic effects on a cell* | *R1 · Tonicity diagram* |
 
-*Further reading:* [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|filtration selectivity]] · [[Renal/Study Material/Concepts/Renal Histology Recognition|histology recognition]] · [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|osmoles, tonicity, and milliequivalents]] · [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Glomerular Filtration Selectivity|filtration selectivity]] · [[Renal/Other/Study Material/Concepts/Renal Histology Recognition|histology recognition]] · [[Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|osmoles, tonicity, and milliequivalents]] · [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]]
 
 ## 2. Compartments, losses, and effective arterial filling
 
@@ -189,7 +189,7 @@ $$
 - In the plotted dietary example, sodium excretion lags a change in intake by about three days, transiently changing water retention and pressure
 - The arterial fraction in the quiz is 15% of blood
 
-*Further reading:* [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|fluid compartments and EABV]] · [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|osmoles to volume contraction]] · [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2 detailed notes]] · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|fluid compartments and EABV]] · [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|osmoles to volume contraction]] · [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2 detailed notes]] · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]]
 
 ## 3. Filtration, clearance, flow, and resistance
 
@@ -447,7 +447,7 @@ flowchart LR
 > - RAAS/ADH/SNS retention may worsen congestion
 > - Aldosterone/ENaC can increase K⁺ secretion
 
-*Further reading:* [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|filtration forces and solvent drag]] · [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|clearance and solute handling]] · [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|RPF and PAH]] · [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|arteriolar resistance and FF]] · [[Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|TGF and JGA]] · [[Renal/Study Material/Concepts/Vasoactive Control of Renal Filtration|vasoactive control]] · [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]] · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]] · [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Filtration Forces and Solvent Drag|filtration forces and solvent drag]] · [[Renal/Other/Study Material/Concepts/Renal Clearance and Solute Handling|clearance and solute handling]] · [[Renal/Other/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|RPF and PAH]] · [[Renal/Other/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|arteriolar resistance and FF]] · [[Renal/Other/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|TGF and JGA]] · [[Renal/Other/Study Material/Concepts/Vasoactive Control of Renal Filtration|vasoactive control]] · [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]] · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]] · [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]]
 
 ## 4. Proximal tubule and transporter limits
 
@@ -558,7 +558,7 @@ $$
 - **TF/P >1 alone does not prove secretion**
     - Compare its change with inulin
 
-*Further reading:* [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|proximal transport]] · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|proximal transport]] · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]]
 
 ## 5. Medullary gradient, distal delivery, K⁺, and water
 
@@ -751,7 +751,7 @@ flowchart TD
 - Increased ECF pressure, ANP, and lower renal sympathetic tone eventually restore Na⁺ output toward intake (“mineralocorticoid escape”), but BP/ECF and K⁺/H⁺ abnormalities persist
 - This explains why serum K⁺ 2.9, urine K⁺ 46 mEq/day, bicarbonate 36, and low-renin/high-aldosterone hormones fit the taught case without identifying its exact adrenal lesion
 
-*Further reading:* [[Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|countercurrent gradient]] · [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|distal Na⁺ delivery and alkalosis]] · [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion|aldosterone and K⁺ secretion]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]] · [[Renal/Study Material/Concepts/Free Water Clearance|free-water clearance]] · [[Renal/Study Material/Concepts/Mineralocorticoid Escape.md|mineralocorticoid escape]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]] · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 detailed notes]] · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]] · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|countercurrent gradient]] · [[Renal/Other/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|distal Na⁺ delivery and alkalosis]] · [[Renal/Other/Study Material/Concepts/Aldosterone and Potassium Secretion|aldosterone and K⁺ secretion]] · [[Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]] · [[Renal/Other/Study Material/Concepts/Free Water Clearance|free-water clearance]] · [[Renal/Other/Study Material/Concepts/Mineralocorticoid Escape|mineralocorticoid escape]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]] · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 detailed notes]] · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]] · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39 detailed notes]]
 
 ## 6. Disorders of water, sodium, potassium, calcium, and magnesium
 
@@ -915,7 +915,7 @@ flowchart LR
 - **Parathyroid adenoma** appears in the FHH differential and in the thiazide-unmasking case
 - **Familial hypomagnesemia with hypercalciuria and nephrocalcinosis** reflects CLDN16/19 loss in the TAL
 
-*Further reading:* [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport.md|Calcium and magnesium transport]] · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23 detailed notes]] · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24 detailed notes]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 detailed notes]] · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27 detailed notes]] · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Renal Calcium and Magnesium Transport|Calcium and magnesium transport]] · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23 detailed notes]] · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24 detailed notes]] · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 detailed notes]] · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27 detailed notes]] · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32 detailed notes]]
 
 ## 7. Acid–base reasoning and disorders
 
@@ -1102,7 +1102,7 @@ $$
 P_{\mathrm{aCO_2,\,expected}}=1.5(14)+8\pm2=27\text{–}31\ \mathrm{mm\,Hg}
 $$
 
-*Further reading:* [[Renal/Study Material/Concepts/Renal Acid-Base Handling|renal acid–base handling]] · [[Renal/Study Material/Concepts/Anion Gap Interpretation|anion gap]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9 detailed notes]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]] · [[R30 Acid-Base Balance - Detailed Notes|R30 detailed notes]] · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35 detailed notes]] · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Renal Acid-Base Handling|renal acid–base handling]] · [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|anion gap]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9 detailed notes]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]] · [[R30 Acid-Base Balance - Detailed Notes|R30 detailed notes]] · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35 detailed notes]] · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]]
 
 ## 8. Bladder storage, voiding, and lesion localization
 
@@ -1195,7 +1195,7 @@ flowchart LR
 - **Never classify every cord injury as urge**
     - Ask whether the sacral reflex survives and whether the sphincter opens during detrusor contraction
 
-*Further reading:* [[Renal/Study Material/Concepts/Micturition and Bladder Control|micturition and bladder control]] · [[R11 Micturition (Self-Study) - Detailed Notes|R11 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|micturition and bladder control]] · [[R11 Micturition (Self-Study) - Detailed Notes|R11 detailed notes]]
 
 ## 9. Localize renal injury before assigning etiology
 
@@ -1521,7 +1521,7 @@ flowchart LR
     - Active lupus lesions merit attention in a patient with rash, serositis and Libman–Sacks valve lesions
     - Post-ATI diuresis can lose several liters per day for weeks
 
-*Further reading:* [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md|Biopsy pattern logic]] · [[Renal/Study Material/Concepts/Urinalysis Pattern Localization.md|Urinalysis localization]] · [[Renal/Study Material/Organisms/Renal - Organisms Mentioned.md|Organism review]] · [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] · [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 detailed notes]] · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 detailed notes]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 detailed notes]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 detailed notes]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 detailed notes]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Biopsy pattern logic]] · [[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis localization]] · [[Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned|Organism review]] · [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] · [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 detailed notes]] · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 detailed notes]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 detailed notes]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 detailed notes]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 detailed notes]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]]
 
 ## 10. Anatomy, imaging, obstruction, stones, and masses
 
@@ -1668,7 +1668,7 @@ flowchart LR
         - Obstruction can foster infection, although ascending or hematogenous routes also exist
 - Gross shape does not identify the organism without culture
 
-*Further reading:* [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone Type and Urine Chemistry]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 detailed notes]] · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25 detailed notes]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]] · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29 detailed notes]] · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33 detailed notes]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]]
+*Further reading:* [[Renal/Other/Study Material/Concepts/Stone Type and Urine Chemistry|Stone Type and Urine Chemistry]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 detailed notes]] · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25 detailed notes]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]] · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29 detailed notes]] · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33 detailed notes]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]]
 
 ## 11. Diuretics, medication toxicity, and treatment traps
 
@@ -2273,7 +2273,7 @@ $$
 
 - Albumin 2 g/dL with Ca 7 mg/dL corrects to 8.6 mg/dL
 
-*Sources:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4]] · [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling.md|Clearance concept]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
+*Sources:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3]] · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4]] · [[Renal/Other/Study Material/Concepts/Renal Clearance and Solute Handling|Clearance concept]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]] · [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10]] · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35]] · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]]
 
 ## Final retrieval checklist
 
@@ -2321,4 +2321,4 @@ $$
 - Long genetic channel lists on magnesium-loss slides
 - Full SIADH and DI etiology lists (familiarity only)
 
-*Course indexes:* [[Renal/Study Material/Drugs/Renal Drug Index|drug index]] · [[Renal/Study Material/Conditions/Renal - Conditions Index|conditions index]] · [[Renal/Study Material/Conditions/Renal - Conditions Study Review|conditions study review]] · [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD endocrine consequences]] · [[Renal/Study Material/Concepts/Renal Concept Index|concept index]]
+*Course indexes:* [[Renal/Other/Study Material/Drugs/Renal Drug Index|drug index]] · [[Renal/Other/Study Material/Conditions/Renal - Conditions Index|conditions index]] · [[Renal/Study Material/Conditions/Renal - Conditions Study Review|conditions study review]] · [[Renal/Other/Study Material/Concepts/CKD Endocrine Consequences|CKD endocrine consequences]] · [[Renal/Other/Study Material/Concepts/Renal Concept Index|concept index]]

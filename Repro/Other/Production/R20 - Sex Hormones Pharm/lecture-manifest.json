@@ -39,34 +39,34 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R20 Sex Hormones Pharm - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
     "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Pharmacology.md"
+      "Repro/Other/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs.md",
-      "Repro/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden.md",
-      "Repro/Study Material/Concepts/Hormonal Contraceptive Methods Compared.md"
+      "Repro/Other/Study Material/Concepts/Sex Steroid Receptors and SERMs.md",
+      "Repro/Other/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden.md",
+      "Repro/Other/Study Material/Concepts/Hormonal Contraceptive Methods Compared.md"
     ],
     "drugs": [
-      "Repro/Study Material/Drugs/Estradiol.md",
-      "Repro/Study Material/Drugs/Conjugated Estrogens.md",
-      "Repro/Study Material/Drugs/Ethinyl Estradiol.md",
-      "Repro/Study Material/Drugs/Diethylstilbestrol.md",
-      "Repro/Study Material/Drugs/Medroxyprogesterone Acetate.md",
-      "Repro/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
-      "Repro/Study Material/Drugs/Norethindrone.md",
-      "Repro/Study Material/Drugs/Drospirenone.md",
-      "Repro/Study Material/Drugs/Ulipristal Acetate.md",
-      "Repro/Study Material/Drugs/Danazol.md",
-      "Repro/Study Material/Drugs/Clomiphene.md",
-      "Repro/Study Material/Drugs/Testosterone.md",
-      "Repro/Study Material/Drugs/Levonorgestrel.md",
-      "Repro/Study Material/Drugs/Norgestrel.md",
-      "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md"
+      "Repro/Other/Study Material/Drugs/Estradiol.md",
+      "Repro/Other/Study Material/Drugs/Conjugated Estrogens.md",
+      "Repro/Other/Study Material/Drugs/Ethinyl Estradiol.md",
+      "Repro/Other/Study Material/Drugs/Diethylstilbestrol.md",
+      "Repro/Other/Study Material/Drugs/Medroxyprogesterone Acetate.md",
+      "Repro/Other/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
+      "Repro/Other/Study Material/Drugs/Norethindrone.md",
+      "Repro/Other/Study Material/Drugs/Drospirenone.md",
+      "Repro/Other/Study Material/Drugs/Ulipristal Acetate.md",
+      "Repro/Other/Study Material/Drugs/Danazol.md",
+      "Repro/Other/Study Material/Drugs/Clomiphene.md",
+      "Repro/Other/Study Material/Drugs/Testosterone.md",
+      "Repro/Other/Study Material/Drugs/Levonorgestrel.md",
+      "Repro/Other/Study Material/Drugs/Norgestrel.md",
+      "Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy.md"
     ],
     "integration": [],
     "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",

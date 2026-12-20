@@ -44,21 +44,21 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R16 Diuretics I (Pharmacology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": null,
     "topics": [
-      "Renal/Study Material/Topics/Renal - Pharmacology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Physiology.md"
+      "Renal/Other/Study Material/Topics/Renal - Pharmacology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic.md"
+      "Renal/Other/Study Material/Concepts/Diuretic Segment and Electrolyte Logic.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Acetazolamide.md",
-      "Renal/Study Material/Drugs/Mannitol.md",
-      "Renal/Study Material/Drugs/Furosemide.md",
-      "Renal/Study Material/Drugs/Ethacrynic Acid.md"
+      "Renal/Other/Study Material/Drugs/Acetazolamide.md",
+      "Renal/Other/Study Material/Drugs/Mannitol.md",
+      "Renal/Other/Study Material/Drugs/Furosemide.md",
+      "Renal/Other/Study Material/Drugs/Ethacrynic Acid.md"
     ],
     "integration": [
       "Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs.md"

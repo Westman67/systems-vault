@@ -37,25 +37,25 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R33 Stones & Obstruction (Urology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Other/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md",
-      "Renal/Study Material/Topics/Renal - Pharmacology.md"
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Other/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md"
+      "Renal/Other/Study Material/Concepts/Stone Type and Urine Chemistry.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Potassium Citrate.md",
-      "Renal/Study Material/Drugs/Renal - Tamsulosin.md",
-      "Renal/Study Material/Drugs/Chlorthalidone.md"
+      "Renal/Other/Study Material/Drugs/Potassium Citrate.md",
+      "Renal/Other/Study Material/Drugs/Renal - Tamsulosin.md",
+      "Renal/Other/Study Material/Drugs/Chlorthalidone.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Renal/Other/Production/R33 - Stones & Obstruction (Urology)/lecturer-emphasis-ledger.json",
-    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md"
+    "organisms": "Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned.md"
   },
   "validation": {
     "source_review_complete": true,

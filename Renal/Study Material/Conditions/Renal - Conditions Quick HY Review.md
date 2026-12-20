@@ -14,7 +14,7 @@ cssclasses:
 > - Group tables and flowcharts are kept in full, and every condition links to its full entry
 > - Side-by-side matrices, differential flowcharts, and Step 1 discriminators live in [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Renal - Condition Comparators]]
 > - Comparator and incidental conditions, citations, and background detail live in [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Renal - Conditions Study Review]]
-> - [[Renal/Study Material/Conditions/Renal - Conditions Index|Alphabetical Conditions Index]]
+> - [[Renal/Other/Study Material/Conditions/Renal - Conditions Index|Alphabetical Conditions Index]]
 
 ## Groups
 

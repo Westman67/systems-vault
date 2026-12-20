@@ -303,8 +303,8 @@ Causes include post-surgical or post-traumatic malunion, congenital premature fu
 - Last validation: 2026-09-11
 
 ## Related
-- [[Pulmonary - Running Study Guide|Running Study Guide]]
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[How developmental timing shapes congenital lung disease|Developmental timing]]
 - [[How CPAM sequestration and congenital lobar emphysema differ|Congenital lung lesion comparison]]
 - [[How congenital diaphragmatic hernia causes pulmonary hypertension and changes initial management|CDH physiology and management]]

@@ -52,5 +52,5 @@ P33 uses topical budesonide in sinonasal irrigations and as a selected topical a
 
 ## Related links
 - [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
-- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 - [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33 lecture note]]

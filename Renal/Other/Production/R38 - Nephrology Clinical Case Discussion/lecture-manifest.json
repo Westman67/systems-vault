@@ -36,20 +36,20 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R38 Nephrology Clinical Case Discussion - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md",
-      "Renal/Study Material/Topics/Renal - Pathology.md",
-      "Renal/Study Material/Topics/Renal - Physiology.md"
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Other/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md",
-      "Renal/Study Material/Concepts/Urinalysis Pattern Localization.md",
-      "Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md"
+      "Renal/Other/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md",
+      "Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization.md",
+      "Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Furosemide.md"
+      "Renal/Other/Study Material/Drugs/Furosemide.md"
     ],
     "integration": [
       "Renal/Study Material/Integration/Acid-Base and Potassium Reasoning.md"

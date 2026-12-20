@@ -47,7 +47,7 @@ Compared with albuterol it is longer acting and not a rescue drug. Compared with
 
 ## Related links
 - [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
-- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 lists salmeterol among LABAs and preserves the principle that asthma LABA treatment belongs in an ICS-containing regimen.

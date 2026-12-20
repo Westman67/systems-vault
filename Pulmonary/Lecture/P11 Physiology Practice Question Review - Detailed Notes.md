@@ -98,15 +98,15 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P11|Running Study Guide — P11]]
-- Topic contributions: [[Pulmonary - Physiology#P11|Physiology — P11]] · [[Pulmonary - Diagnostics#P11|Diagnostics — P11]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P11|Running Study Guide — P11]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P11|Physiology — P11]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P11|Diagnostics — P11]]
 - Concepts: [[How spirometry separates obstructive from restrictive disease|How spirometry separates obstructive from restrictive disease]] · [[Why the oxygen-hemoglobin dissociation curve shifts right or left|Why the oxygen-hemoglobin dissociation curve shifts right or left]] · [[How gravity creates three ventilation-perfusion zones in the lung|How gravity creates three ventilation-perfusion zones in the lung]] · [[Why central and peripheral chemoreceptors detect different things|Why central and peripheral chemoreceptors detect different things]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]]
-- [[Pulmonary - Running Study Guide#P11 Physiology Practice Question Review|Running Study Guide P11]]
-- [[Pulmonary - Physiology#P11 Physiology Practice Question Review|Physiology]]
-- [[Pulmonary - Diagnostics#P11 Physiology Practice Question Review|Diagnostics]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P11 Physiology Practice Question Review|Running Study Guide P11]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P11 Physiology Practice Question Review|Physiology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P11 Physiology Practice Question Review|Diagnostics]]

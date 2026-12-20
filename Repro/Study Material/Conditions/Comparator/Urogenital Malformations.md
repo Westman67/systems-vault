@@ -487,6 +487,6 @@ flowchart TD
 ## Related
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
-- [[Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Mullerian Duct Anomalies and Their Clinical Consequences]]
-- [[Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
+- [[Repro/Other/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Mullerian Duct Anomalies and Their Clinical Consequences]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]

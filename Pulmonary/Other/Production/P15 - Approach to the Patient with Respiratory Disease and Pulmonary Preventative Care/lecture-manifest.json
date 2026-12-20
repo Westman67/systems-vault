@@ -34,16 +34,16 @@
   ],
   "source_slide_count": 125,
   "outputs": {
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How Light criteria distinguish exudative from transudative pleural effusions.md",
@@ -58,7 +58,7 @@
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P15 - Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care/lecturer-emphasis-ledger.json",
     "detailed_notes": "Pulmonary/Lecture/P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes.md",
-    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+    "organisms": "Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
   },
   "cache_reuse": {
     "reused": false,

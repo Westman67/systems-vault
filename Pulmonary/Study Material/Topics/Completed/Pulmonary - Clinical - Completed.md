@@ -4,17 +4,17 @@ type: completed-topic
 system: Pulmonary
 bucket: Clinical
 status: complete
-source: Pulmonary/Study Material/Topics/Pulmonary - Clinical.md
+source: Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md
 cssclasses:
   - study-guide
 ---
 
 # Pulmonary Clinical — Completed
 
-Presentation-, differential-, and management-organized review from the running [[Pulmonary - Clinical|Clinical Topic]].
+Presentation-, differential-, and management-organized review from the running [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Clinical Topic]].
 
 > [!important] Lecturer guidance remains separate
-> Use [[Pulmonary - Clinical#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary - Clinical#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Clinical approach to respiratory symptoms
 

@@ -84,15 +84,15 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R8 ADH and Aldosterone (Physiology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
-      "Renal/Study Material/Concepts/Free Water Clearance.md",
-      "Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md"
+      "Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
+      "Renal/Other/Study Material/Concepts/Free Water Clearance.md",
+      "Renal/Other/Study Material/Concepts/Aldosterone and Potassium Secretion.md"
     ],
     "integration": [
       "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md"

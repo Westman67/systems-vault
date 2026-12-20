@@ -757,12 +757,12 @@ The R0 orientation names further Step 1 and clerkship targets. R12 has taught ce
 ## Related
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|Urothelial Carcinoma Grade Pathway and Invasion]]
-- [[Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary Gynecologic Cancer BRCA and Lynch]]
-- [[Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Ovarian Tumor Markers and Eponymous Histology]]
-- [[Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical Cancer Staging and Treatment by Extent]]
-- [[Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|Gestational Trophoblastic Neoplasia Clues and Molar Management]]
+- [[Repro/Other/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|Urothelial Carcinoma Grade Pathway and Invasion]]
+- [[Repro/Other/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary Gynecologic Cancer BRCA and Lynch]]
+- [[Repro/Other/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Ovarian Tumor Markers and Eponymous Histology]]
+- [[Repro/Other/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical Cancer Staging and Treatment by Extent]]
+- [[Repro/Other/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|Gestational Trophoblastic Neoplasia Clues and Molar Management]]
 - [[Vulvovaginal Infections and Lesions|Vulvovaginal Infections and Lesions]]
 - [[Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy]]
-- [[Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
 - [[Skin and Breast Development|Skin and Breast Development]]

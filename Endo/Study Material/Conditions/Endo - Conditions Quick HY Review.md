@@ -13,7 +13,7 @@ cssclasses:
 > - Core conditions only, with the **bold high-yield** teaching and the photos that show each condition, for fast passes before an exam
 > - Group tables and flowcharts are kept in full, and every condition links to its full entry
 > - Comparator and incidental conditions, citations, and background detail live in [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
-> - [[Endo - Conditions Index|Alphabetical Conditions Index]]
+> - [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Alphabetical Conditions Index]]
 
 ## Groups
 

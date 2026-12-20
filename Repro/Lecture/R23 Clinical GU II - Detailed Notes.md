@@ -406,11 +406,11 @@ cssclasses:
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R22 Clinical GU I - Detailed Notes|R22 Clinical GU I]]
 - [[R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]

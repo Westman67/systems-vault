@@ -55,18 +55,18 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R13 Puberty and Transgender Health - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
     "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Physiology.md",
-      "Repro/Study Material/Topics/Repro - Clinical.md"
+      "Repro/Other/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche.md",
-      "Repro/Study Material/Concepts/Delayed Versus Precocious Puberty.md",
-      "Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence.md"
+      "Repro/Other/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche.md",
+      "Repro/Other/Study Material/Concepts/Delayed Versus Precocious Puberty.md",
+      "Repro/Other/Study Material/Concepts/Tanner Staging and Pubertal Sequence.md"
     ],
     "drugs": [],
     "integration": [],

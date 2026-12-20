@@ -38,4 +38,4 @@ Do not confuse this with tension pneumothorax. Foreign-body obstruction traps ai
 ## Connected notes
 - [[P20 Radiology of Obstructive Lung Disease - Detailed Notes|P20 lecture note]]
 - [[How mediastinal shift distinguishes collapse effusion and tension pneumothorax|Mediastinal shift]]
-- [[Pulmonary - Diagnostics#P20 Radiology of Obstructive Lung Disease|Diagnostics P20]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P20 Radiology of Obstructive Lung Disease|Diagnostics P20]]

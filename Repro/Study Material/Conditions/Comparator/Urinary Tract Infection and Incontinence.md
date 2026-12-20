@@ -257,7 +257,7 @@ flowchart TD
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
 - [[Scrotal and Testicular Conditions|Scrotal and Testicular Conditions]]
-- [[Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]]
-- [[Repro/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]]
+- [[Repro/Other/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]]
+- [[Repro/Other/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
-- [[Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]

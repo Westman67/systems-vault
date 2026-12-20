@@ -64,7 +64,7 @@ flowchart TD
 ## Connected notes
 
 * [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5 lecture note]]
-* [[Pulmonary - Diagnostics#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Diagnostics]]
+* [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Diagnostics]]
 * [[Which lung volumes cannot spirometry measure|Which lung volumes cannot spirometry measure]]
 
 <!-- lecture:P37:start -->

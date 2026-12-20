@@ -91,6 +91,6 @@ Pleural effusion is excess pleural fluid; bilateral effusions most commonly acco
 ## Related
 - [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24 pathology]]
 - [[How physiology pathology and imaging localize restrictive lung disease|Integrated restrictive-disease approach]]
-- [[Pulmonary - Running Study Guide#P25 — Radiology of Restrictive Lung Disease and Extras|Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P25 — Radiology of Restrictive Lung Disease and Extras|Running Study Guide]]
 - [[How intrinsic and extrinsic restrictive lung disease differ|Intrinsic versus extrinsic restriction]]
 - [[How radiographic patterns localize pulmonary pathology|Radiographic localization]]

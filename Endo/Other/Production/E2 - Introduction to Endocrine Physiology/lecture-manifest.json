@@ -45,26 +45,26 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E2 Introduction to Endocrine Physiology - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md",
-      "Endo/Study Material/Topics/Endo - Diagnostics.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Other/Study Material/Topics/Endo - Diagnostics.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
-      "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
-      "Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
-      "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
-      "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
-      "Endo/Study Material/Concepts/Hormone Resistance Mechanisms.md"
+      "Endo/Other/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
+      "Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
+      "Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
+      "Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms.md"
     ],
     "drugs": [],
     "integration": [],

@@ -65,19 +65,19 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/EX RXBricks/EX.6 All About the Thyroid - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md",
-      "Endo/Study Material/Topics/Endo - Diagnostics.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Other/Study Material/Topics/Endo - Diagnostics.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
-      "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
-      "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md"
+      "Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md"
     ],
     "drugs": [],
     "integration": [],

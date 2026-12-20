@@ -29,7 +29,7 @@ cssclasses:
 | Relatively more water than Na⁺ lost, as in Rick’s hypotonic sweat loss | Remaining ECF becomes hyperosmotic | Water moves ICF→ECF, partly replacing plasma and buffering EABV. |
 | Relatively more Na⁺ than water lost, or combined loss followed by partial water replacement | Remaining ECF becomes hypoosmotic | Water moves ECF→ICF, potentially further reducing EABV. |
 
-The key reversal is that the *tonicity of fluid lost* and the *tonicity of the remaining ECF* may be opposite. Rick loses hypotonic fluid but becomes hyperosmotic. His elevated serum Na⁺ is evidence for the direction of the remaining ECF gradient, although the lecturer cautions that sodium is usually, not invariably, a proxy for overall serum osmolarity. Do not use total osmoles without considering membrane permeability when predicting cell volume; see [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]].
+The key reversal is that the *tonicity of fluid lost* and the *tonicity of the remaining ECF* may be opposite. Rick loses hypotonic fluid but becomes hyperosmotic. His elevated serum Na⁺ is evidence for the direction of the remaining ECF gradient, although the lecturer cautions that sodium is usually, not invariably, a proxy for overall serum osmolarity. Do not use total osmoles without considering membrane permeability when predicting cell volume; see [[Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]].
 
 R2 RLS pp. 23–26 and 34–49, R2 transcript Part 6 pp. 3–7, and R1 RLS/biochemistry sources as cited in the R1 note support the mechanism. The case terms and treatment examples are lecture conventions and should not be generalized into patient-specific guidance.
 
@@ -38,6 +38,6 @@ R23 gives the one-liter compartment arithmetic, and R27 case 6 asks the same dis
 
 ## Related
 
-[[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]]
+[[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]]
 
 R24 applies this cross-domain map to hyponatremia: identical serum [Na⁺] can follow sodium-containing ECF loss with low EABV, low-solute water retention with near-normal examination, or CHF with high total-body sodium and low effective perfusion. The initial osmotic branch must still exclude glucose-related hypertonicity and protein/lipid pseudohyponatremia. [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (RLS pp. 12–19, 40–48)

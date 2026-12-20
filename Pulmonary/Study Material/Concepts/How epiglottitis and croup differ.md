@@ -30,6 +30,6 @@ cssclasses:
 3. Which treatment belongs to croup?
 
 ## Related
-- [[Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 - [[Epinephrine]]
 - [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]

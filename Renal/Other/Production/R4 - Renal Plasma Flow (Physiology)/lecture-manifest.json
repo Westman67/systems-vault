@@ -76,15 +76,15 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R4 Renal Plasma Flow (Physiology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance.md",
-      "Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction.md"
+      "Renal/Other/Study Material/Concepts/Renal Plasma Flow and PAH Clearance.md",
+      "Renal/Other/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction.md"
     ],
     "drugs": [],
     "integration": [

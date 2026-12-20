@@ -651,14 +651,14 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Pathology|Pathology Topic]]
-- [[Endo - Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid Tumors and Familial Hyperparathyroidism]]
-- [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]]
-- [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]]
-- [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]]
+- [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid Tumors and Familial Hyperparathyroidism]]
+- [[Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes and Neuroendocrine Tumors Compared]]
+- [[Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]]
+- [[Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors Comparator]]
 - [[Calcium and Bone Disorders|Calcium and Bone Disorders Comparator]]

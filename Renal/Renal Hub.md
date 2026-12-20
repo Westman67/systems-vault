@@ -15,7 +15,7 @@ cssclasses:
 ## Start here (Step 1 & Cumulative Review)
 
 - **High-yield review:** [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Renal/Study Material/Study Guide/Renal - Emphasized Exam Content|Emphasized Exam Content]] · [[Renal/Study Material/Study Guide/Renal - Lectures in One Minute|Lectures in One Minute]]
-- **Side-by-side comparators:** [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Drugs/Renal - Drug Comparator|Drug Comparator]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Concepts/Nephron Solute Handling Map|Nephron Solute Handling Map]]
+- **Side-by-side comparators:** [[Renal/Study Material/Conditions/Comparator/Renal - Condition Comparators|Condition Comparators]] · [[Renal/Study Material/Drugs/Renal - Drug Comparator|Drug Comparator]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Other/Study Material/Concepts/Nephron Solute Handling Map|Nephron Solute Handling Map]]
 - **Completed topic & concept roll-ups:** [[Renal/Study Material/Topics/Completed/Renal - Physiology - Completed|Physiology]] · [[Renal/Study Material/Topics/Completed/Renal - Pathology - Completed|Pathology]] · [[Renal/Study Material/Topics/Completed/Renal - Pharmacology - Completed|Pharmacology]] · [[Renal/Study Material/Topics/Completed/Renal - Diagnostics - Completed|Diagnostics]] · [[Renal/Study Material/Topics/Completed/Renal - Clinical - Completed|Clinical]] · [[Renal/Study Material/Concepts/Completed/Renal Concepts - Completed|Completed Concepts]] · [[Renal/Study Material/Drugs/Completed/Renal Drugs - Completed|Completed Drugs]]
 - **Integration pathways (11 cross-lecture chains):**
   - [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]]
@@ -31,9 +31,9 @@ cssclasses:
   - [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|From Vesicoureteral Reflux to Renal Scarring]]
 
 > [!note]- Reference & archive layers
-> - [[Renal/Lecture/Renal - Lecture Index|Lecture Index]] · [[Renal/Study Material/Topics/Renal Topics Index|Topics Index]] · [[Renal/Study Material/Concepts/Renal Concept Index|Concept Index]] · [[Renal/Study Material/Drugs/Renal Drug Index|Drug Index]]
-> - [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Study Material/Integration/Completed/Renal Integration - Completed|Completed Integration]]
-> - [[Renal/Study Material/Conditions/Renal - Conditions Index|Conditions Index]] · [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Conditions Study Review]] · [[Renal/Study Material/Organisms/Renal - Organisms Mentioned|Organisms Mentioned]]
+> - [[Renal/Lecture/Renal - Lecture Index|Lecture Index]] · [[Renal/Other/Study Material/Topics/Renal Topics Index|Topics Index]] · [[Renal/Other/Study Material/Concepts/Renal Concept Index|Concept Index]] · [[Renal/Other/Study Material/Drugs/Renal Drug Index|Drug Index]]
+> - [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Study Material/Integration/Completed/Renal Integration - Completed|Completed Integration]]
+> - [[Renal/Other/Study Material/Conditions/Renal - Conditions Index|Conditions Index]] · [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Conditions Study Review]] · [[Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned|Organisms Mentioned]]
 > - `Renal/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures
@@ -103,5 +103,5 @@ cssclasses:
 - Respiratory acid–base compensation and pulmonary–renal syndromes (Goodpasture, ANCA) link to [[Pulmonary/Pulmonary Hub|Pulmonary]]
 - ADH/SIADH/DI water balance, hyperparathyroidism/FHH/CaSR, aldosterone/adrenal excess, and diabetic nephropathy link to [[Endo/Endo Hub|Endo]]
 - Renal–pelvic UTI risk, nephrolithiasis, RCC left varicocele, and pregnancy GFR/HTN adaptations link to [[Repro/Repro Hub|Repro]]
-- Link to the sibling system instead of duplicating its notes
 - Type II/III glomerulonephritis (Goodpasture, PSGN, lupus nephritis), kidney transplant rejection (`IM23`), UTI microbiology (*E. coli, Klebsiella, Proteus, S. saprophyticus*), and antimicrobial/calcineurin nephrotoxicity link to [[Immunology/Immunology Hub|Immunology]] and [[Microbiology/Microbiology Hub|Microbiology]]
+- Link to the sibling system instead of duplicating its notes

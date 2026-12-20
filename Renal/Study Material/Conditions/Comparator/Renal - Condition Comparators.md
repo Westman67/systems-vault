@@ -9,11 +9,11 @@ cssclasses:
 
 # Renal Condition Comparators
 
-[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Conditions Study Review]] · [[Renal/Study Material/Conditions/Renal - Conditions Index|Conditions Index]] · [[Renal/Study Material/Drugs/Renal - Drug Comparator|Drug Comparator]]
+[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Conditions Study Review]] · [[Renal/Other/Study Material/Conditions/Renal - Conditions Index|Conditions Index]] · [[Renal/Study Material/Drugs/Renal - Drug Comparator|Drug Comparator]]
 
 > [!info] How to use these notes
 > - Each page puts the conditions the Renal lectures teach side by side, with a master matrix, a clue-to-condition flowchart, and Step 1 exam discriminators
-> - The [[Renal/Study Material/Conditions/Renal - Conditions Index|Conditions Index]] and [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Conditions Study Review]] remain the complete inventory of every named condition, while these sheets sharpen differential diagnosis across the most-tested disease pairs
+> - The [[Renal/Other/Study Material/Conditions/Renal - Conditions Index|Conditions Index]] and [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Conditions Study Review]] remain the complete inventory of every named condition, while these sheets sharpen differential diagnosis across the most-tested disease pairs
 > - **Solid boxes and arrows were taught in the lectures**, and a dashed arrow or a *not taught* label marks brief Step 1 connective backfill
 > - These are source-backed course comparisons, not clinical guidance
 
@@ -58,8 +58,8 @@ flowchart LR
 
 ## 3. Coverage
 
-These seven pages compare conditions with taught features across the 41 Renal lectures (`R1`–`R41`). Use the [[Renal/Study Material/Conditions/Renal - Conditions Index|Renal - Conditions Index]] for the full alphabetical inventory and [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Renal - Conditions Quick HY Review]] for rapid high-yield photos and numbers to know.
+These seven pages compare conditions with taught features across the 41 Renal lectures (`R1`–`R41`). Use the [[Renal/Other/Study Material/Conditions/Renal - Conditions Index|Renal - Conditions Index]] for the full alphabetical inventory and [[Renal/Study Material/Conditions/Renal - Conditions Quick HY Review|Renal - Conditions Quick HY Review]] for rapid high-yield photos and numbers to know.
 
 ## Related
 
-[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Drugs/Renal - Drug Comparator|Drug Comparator]] · [[Renal/Study Material/Concepts/Renal Concept Index|Concept Index]] · [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide|Comprehensive Study Guide]]
+[[Renal/Renal Hub|Renal Hub]] · [[Renal/Study Material/Drugs/Renal - Drug Comparator|Drug Comparator]] · [[Renal/Other/Study Material/Concepts/Renal Concept Index|Concept Index]] · [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide|Comprehensive Study Guide]]

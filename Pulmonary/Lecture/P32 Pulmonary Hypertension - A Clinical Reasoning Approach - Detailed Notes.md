@@ -157,10 +157,10 @@ BMPR2 mutation was taught as the most common known genetic cause; the spoken pre
 - Last validation: 2026-09-09.
 
 ## Related
-- [[Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
 - [[How hemodynamics distinguish PH PAH and pre-capillary from post-capillary disease|PH hemodynamics]]
 - [[How the five pulmonary hypertension groups organize the differential|Five-group classification]]
 - [[How multidimensional risk assessment guides PAH treatment|Risk-guided PAH therapy]]
 - [[How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension|Pulmonary vascular integration]]
 - [[Sotatercept]]
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]

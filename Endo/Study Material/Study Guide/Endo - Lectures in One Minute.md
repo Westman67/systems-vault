@@ -9,7 +9,7 @@ cssclasses:
 
 # Endo Lectures in One Minute
 
-[[Endo/Endo Hub|Endo Hub]] · [[Endo - Lecture Index|Endo - Lecture Index]] · [[Endo - Running Study Guide|Endo - Running Study Guide]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo - Lecture Index|Endo - Lecture Index]] · [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 
 > [!info] How this is organized
 > This review is grouped by subject, not by lecture. Each bullet starts with a link to its detailed lecture note.

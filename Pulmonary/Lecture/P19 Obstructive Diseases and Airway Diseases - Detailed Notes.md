@@ -89,7 +89,7 @@ A valid forced expiratory maneuver lasts at least 6 seconds. Reduced DLCO with o
 > [!warning] Common trap
 > Do not assume every obstructive disease destroys alveoli. Asthma and chronic bronchitis usually preserve DLCO because the gas-exchange surface remains intact. Wheeze is not specific for asthma, eosinophils are typical but not absolutely required, and a near-normal chest radiograph does not exclude small-airway disease.
 
-**Review:** [[Pulmonary - Running Study Guide#P19|Running Study Guide — P19]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|comparison]] · [[How pathology explains obstructive pulmonary function patterns|PFT integration]]
+**Review:** [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P19|Running Study Guide — P19]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|comparison]] · [[How pathology explains obstructive pulmonary function patterns|PFT integration]]
 
 ## Physiology lens
 
@@ -163,14 +163,14 @@ Severe asthma traps air dynamically and can progress to respiratory failure. Chr
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 
-- [[Pulmonary - Running Study Guide#P19|Running Study Guide — P19]]
-- Topic contributions: [[Pulmonary - Pathology#P19|Pathology — P19]] · [[Pulmonary - Physiology#P19|Physiology — P19]] · [[Pulmonary - Diagnostics#P19|Diagnostics — P19]] · [[Pulmonary - Clinical#P19|Clinical — P19]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P19|Running Study Guide — P19]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P19|Pathology — P19]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P19|Physiology — P19]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P19|Diagnostics — P19]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P19|Clinical — P19]]
 - Concepts: [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|How pathology separates asthma emphysema chronic bronchitis and bronchiectasis]]
 - Integration: [[How pathology explains obstructive pulmonary function patterns|How pathology explains obstructive pulmonary function patterns]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]

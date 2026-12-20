@@ -167,7 +167,7 @@ cssclasses:
 - Last validation: 2026-10-16
 
 ## Related
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
-- [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal - Diagnostics|Renal - Diagnostics]]
-- [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]] · [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+- [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]]
+- [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]] · [[Renal/Other/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]]
 - [[Renal - Lecture Index|Renal - Lecture Index]]

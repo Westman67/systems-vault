@@ -38,30 +38,30 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E32 Interactive Case-Based Diabetes Review - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "drug_comparator": "Endo/Study Material/Drugs/Endo - Drug Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Diabetes Mellitus.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Clinical.md",
-      "Endo/Study Material/Topics/Endo - Diagnostics.md",
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md",
-      "Endo/Study Material/Topics/Endo - Pharmacology.md"
+      "Endo/Other/Study Material/Topics/Endo - Clinical.md",
+      "Endo/Other/Study Material/Topics/Endo - Diagnostics.md",
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pharmacology.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
-      "Endo/Study Material/Concepts/Diabetic Complications and Screening.md"
+      "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md"
     ],
     "drugs": [
-      "Endo/Study Material/Drugs/Metformin.md",
-      "Endo/Study Material/Drugs/Exenatide.md",
-      "Endo/Study Material/Drugs/Insulin.md"
+      "Endo/Other/Study Material/Drugs/Metformin.md",
+      "Endo/Other/Study Material/Drugs/Exenatide.md",
+      "Endo/Other/Study Material/Drugs/Insulin.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Endo/Other/Production/E32 - Interactive Case-Based Diabetes Review/lecturer-emphasis-ledger.json"

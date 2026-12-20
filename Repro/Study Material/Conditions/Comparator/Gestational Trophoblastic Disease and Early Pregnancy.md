@@ -280,7 +280,7 @@ flowchart TD
 ## Related
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Complete Versus Partial Hydatidiform Mole]]
-- [[Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift|hCG Rescue and the Luteal-Placental Shift]]
+- [[Repro/Other/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Complete Versus Partial Hydatidiform Mole]]
+- [[Repro/Other/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift|hCG Rescue and the Luteal-Placental Shift]]
 - [[Urogenital Malformations|Urogenital Malformations]] for the septate uterus
-- [[Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]

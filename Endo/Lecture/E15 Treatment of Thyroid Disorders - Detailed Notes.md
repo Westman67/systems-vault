@@ -734,15 +734,15 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Physiology|Physiology Topic]]
-- [[Endo - Pathology|Pathology Topic]]
-- [[Endo - Pharmacology|Pharmacology Topic]]
-- [[Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]]
-- [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]]
-- [[Endo/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid Hormone Transport and Action]]
-- [[Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and Goiter Pathology Compared]]
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
+- [[Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]]
+- [[Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]]
+- [[Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid Hormone Transport and Action]]
+- [[Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and Goiter Pathology Compared]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Thyroid Disorders|Thyroid Disorders Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]

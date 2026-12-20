@@ -109,13 +109,13 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md"
+      "Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md"
     ],
     "drugs": [],
     "integration": [

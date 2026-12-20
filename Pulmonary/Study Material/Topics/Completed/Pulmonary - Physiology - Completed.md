@@ -4,17 +4,17 @@ type: completed-topic
 system: Pulmonary
 bucket: Physiology
 status: complete
-source: Pulmonary/Study Material/Topics/Pulmonary - Physiology.md
+source: Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md
 cssclasses:
   - study-guide
 ---
 
 # Pulmonary Physiology — Completed
 
-Subject-organized deep review from the running [[Pulmonary - Physiology|Physiology Topic]]. Use the [[Pulmonary - Comprehensive Study Guide|Comprehensive Study Guide]] for the integrated system pass and the detailed lecture notes for source chronology.
+Subject-organized deep review from the running [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Physiology Topic]]. Use the [[Pulmonary - Comprehensive Study Guide|Comprehensive Study Guide]] for the integrated system pass and the detailed lecture notes for source chronology.
 
 > [!important] Lecturer guidance remains separate
-> Use [[Pulmonary - Physiology#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary - Physiology#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Structural gradient and alveolar function
 

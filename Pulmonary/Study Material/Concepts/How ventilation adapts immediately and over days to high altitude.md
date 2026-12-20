@@ -28,7 +28,7 @@ cssclasses:
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
-- [[Pulmonary - Clinical#P8 — Control of Ventilation|Clinical — P8]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P8 — Control of Ventilation|Clinical — P8]]
 - [[Why the oxygen-hemoglobin dissociation curve shifts right or left|Why the oxygen-hemoglobin dissociation curve shifts right or left]]
 - [[P8 Control of Ventilation - Detailed Notes|Lecture note]]

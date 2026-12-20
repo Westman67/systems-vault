@@ -47,4 +47,4 @@ flowchart TD
 - [[How morphology geography and host status distinguish pulmonary mycoses|Pulmonary mycoses]]
 - [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30]]
 - [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]
-- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]

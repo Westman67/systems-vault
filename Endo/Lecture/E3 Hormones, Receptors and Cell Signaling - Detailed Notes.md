@@ -462,14 +462,14 @@ flowchart TD
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Physiology|Physiology Topic]]
-- [[Endo - Pharmacology|Pharmacology Topic]]
-- [[Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]]
-- [[Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback|Receptor Signaling Integration Amplification and Feedback]]
-- [[Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy|Receptor Signaling Dysregulation and Targeted Therapy]]
-- [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]]
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
+- [[Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone Classes and Receptor Signaling Pathways]]
+- [[Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback|Receptor Signaling Integration Amplification and Feedback]]
+- [[Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy|Receptor Signaling Dysregulation and Targeted Therapy]]
+- [[Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone Resistance Mechanisms]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 General Principles Brick]]

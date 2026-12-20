@@ -480,10 +480,10 @@ cssclasses:
 
 - [[Repro/Lecture/R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 Physiology of Pregnancy (Part 3 and 4)]] for the lactation physiology
 - [[Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 Clinical Obstetrics Hypertension in Pregnancy]]
-- [[Repro/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester|Pregnancy Nutrient Requirements by Trimester]]
-- [[Repro/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management|Hyperemesis Gravidarum Stepwise Nutrition and Drug Management]]
-- [[Repro/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy|Foods and Exposures to Avoid in Pregnancy]]
-- [[Repro/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]]
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro - Clinical|Repro Clinical topic]], [[Repro - Physiology|Repro Physiology topic]], and [[Repro - Pharmacology|Repro Pharmacology topic]]
+- [[Repro/Other/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester|Pregnancy Nutrient Requirements by Trimester]]
+- [[Repro/Other/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management|Hyperemesis Gravidarum Stepwise Nutrition and Drug Management]]
+- [[Repro/Other/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy|Foods and Exposures to Avoid in Pregnancy]]
+- [[Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Repro Clinical topic]], [[Repro/Other/Study Material/Topics/Repro - Physiology|Repro Physiology topic]], and [[Repro/Other/Study Material/Topics/Repro - Pharmacology|Repro Pharmacology topic]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]

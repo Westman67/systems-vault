@@ -591,11 +591,11 @@ flowchart TD
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro - Physiology|Physiology Topic]]
-- [[Repro - Pharmacology|Pharmacology Topic]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
-- [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pharmacology|Pharmacology Topic]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

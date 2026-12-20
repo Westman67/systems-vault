@@ -46,4 +46,4 @@ Montelukast blocks a leukotriene receptor; zileuton blocks leukotriene synthesis
 
 ## Related links
 - [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
-- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]

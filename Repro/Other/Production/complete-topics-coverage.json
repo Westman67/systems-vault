@@ -4,7 +4,7 @@
   "buckets": [
     {
       "bucket": "Physiology",
-      "input_path": "Repro/Study Material/Topics/Repro - Physiology.md",
+      "input_path": "Repro/Other/Study Material/Topics/Repro - Physiology.md",
       "input_sha256": "336d17bea5833a9382c3f725a17ee622c81186c366abc6a277a3f13f89066966",
       "output_path": "Repro/Study Material/Topics/Completed/Repro - Physiology - Completed.md",
       "output_sha256": "b1f0080c31c9af156c5265627dd20424b88b11a181a61a6729da71f707b96e34",
@@ -922,7 +922,7 @@
     },
     {
       "bucket": "Pathology",
-      "input_path": "Repro/Study Material/Topics/Repro - Pathology.md",
+      "input_path": "Repro/Other/Study Material/Topics/Repro - Pathology.md",
       "input_sha256": "b78ce046813c62a51399db1c0bf43123f867310bddcfba0fbb93dbed0363d23a",
       "output_path": "Repro/Study Material/Topics/Completed/Repro - Pathology - Completed.md",
       "output_sha256": "6eca85d47cb8972c21b335e6a2244c6f1a13aea1d65ac915c92f99108bfea1f9",
@@ -2213,7 +2213,7 @@
     },
     {
       "bucket": "Clinical",
-      "input_path": "Repro/Study Material/Topics/Repro - Clinical.md",
+      "input_path": "Repro/Other/Study Material/Topics/Repro - Clinical.md",
       "input_sha256": "a2507ccf634eb39d16e83e2721d9e9f2a517d2d6e2239125fe1d4c0eeba5cc0b",
       "output_path": "Repro/Study Material/Topics/Completed/Repro - Clinical - Completed.md",
       "output_sha256": "fbd62ee72146a29434f84292ea778e9cb2b63951d0ad9052ff4d9df42c24fb33",
@@ -3577,7 +3577,7 @@
     },
     {
       "bucket": "Pharmacology",
-      "input_path": "Repro/Study Material/Topics/Repro - Pharmacology.md",
+      "input_path": "Repro/Other/Study Material/Topics/Repro - Pharmacology.md",
       "input_sha256": "80db02af0152e9dc27abc150375e4134102dbc3684736e70c7274dd64435da87",
       "output_path": "Repro/Study Material/Topics/Completed/Repro - Pharmacology - Completed.md",
       "output_sha256": "125b3c378dd1ced9ac60d0b45bfded27fb10db82829d70716ae5eab0bb3b1731",

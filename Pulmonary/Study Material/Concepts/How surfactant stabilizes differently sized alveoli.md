@@ -27,6 +27,6 @@ cssclasses:
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P3 — Airway and Vascular Flow|Running Study Guide — P3]]
-- [[Pulmonary - Physiology#P3 — Airway and Vascular Flow|Physiology — P3]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P3 — Airway and Vascular Flow|Running Study Guide — P3]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P3 — Airway and Vascular Flow|Physiology — P3]]
 - [[P3 Airway and Vascular Flow - Detailed Notes|Lecture note]]

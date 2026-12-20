@@ -28,7 +28,7 @@ cssclasses:
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Pulmonary - Diagnostics#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Diagnostics — P7]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Diagnostics — P7]]
 - [[How the alveolar gas equation predicts alveolar oxygen|How the alveolar gas equation predicts alveolar oxygen]]
 - [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|Lecture note]]

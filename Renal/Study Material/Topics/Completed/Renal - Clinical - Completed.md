@@ -4,14 +4,14 @@ type: completed-topic
 system: Renal
 bucket: Clinical
 status: complete
-source: Renal/Study Material/Topics/Renal - Clinical.md
+source: Renal/Other/Study Material/Topics/Renal - Clinical.md
 cssclasses:
   - study-guide
 ---
 
 # Renal Clinical
 
-*Move from the presentation to the mechanism, then to severity, management, and escalation. The review is organized by reasoning task and is linked to the [[Renal - Clinical|running Clinical Topic]] and the [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]].*
+*Move from the presentation to the mechanism, then to severity, management, and escalation. The review is organized by reasoning task and is linked to the [[Renal/Other/Study Material/Topics/Renal - Clinical|running Clinical Topic]] and the [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]].*
 
 ## 1. Volume status, sodium, and effective arterial volume
 
@@ -135,7 +135,7 @@ flowchart LR
 
 *Lecture Slides Photos, R24 · Pseudohyponatremia diagram with elevated plasma solids*
 
-*Further reading:* [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2 detailed notes]] (RLS pp. 29–47 · transcript Part 6 pp. 1–7) · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]] (RLS p. 3 · Lecture Slides p. 2 · Notes pp. 9–10) · [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]] (RLS pp. 32–41 · transcript Part 4 pp. 1–3 · Lecture Slides pp. 26–27) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 detailed notes]] (RLS pp. 20, 23–29 · transcript Parts 5–6 · Notes pp. 4, 10–11 · transcript Part 2 pp. 2–5) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23 detailed notes]] (RLS pp. 13–17 · Pre Lecture Lecture Slides pp. 3–6) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24 detailed notes]] (RLS pp. 3–4, 12–19, 45–48 · transcript pp. 14–18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27 detailed notes]] (RLS pp. 2–40 · Hyponatremia Guide pp. 2–17) · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] · [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and Aquaporins]]
+*Further reading:* [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2 detailed notes]] (RLS pp. 29–47 · transcript Part 6 pp. 1–7) · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]] (RLS p. 3 · Lecture Slides p. 2 · Notes pp. 9–10) · [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]] (RLS pp. 32–41 · transcript Part 4 pp. 1–3 · Lecture Slides pp. 26–27) · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 detailed notes]] (RLS pp. 20, 23–29 · transcript Parts 5–6 · Notes pp. 4, 10–11 · transcript Part 2 pp. 2–5) · [[R23 Fluid Regulation Disorders (Pathophysiology) - Detailed Notes|R23 detailed notes]] (RLS pp. 13–17 · Pre Lecture Lecture Slides pp. 3–6) · [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24 detailed notes]] (RLS pp. 3–4, 12–19, 45–48 · transcript pp. 14–18) · [[R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes|R27 detailed notes]] (RLS pp. 2–40 · Hyponatremia Guide pp. 2–17) · [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] · [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume Contraction and Glomerular Filtration]] · [[Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and Aquaporins]]
 
 ## 2. Potassium, calcium, and magnesium cases
 
@@ -181,7 +181,7 @@ flowchart LR
 - The Crohn case links **fat malabsorption, oxalate, sodium, citrate, and vitamin C** to recurrent calcium-oxalate stones
 - **Magnesium loss may underlie refractory hypokalemia and hypocalcemia**
 
-*Further reading:* [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32 detailed notes]] (RLS pp. 8–9, 26–29 · transcript pp. 2–3, 8–14) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 detailed notes]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]] (RLS pp. 3, 12, 14, 19 · Notes pp. 12–14 · transcript Part 1) · [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]]
+*Further reading:* [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32 detailed notes]] (RLS pp. 8–9, 26–29 · transcript pp. 2–3, 8–14) · [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 detailed notes]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]] (RLS pp. 3, 12, 14, 19 · Notes pp. 12–14 · transcript Part 1) · [[Renal/Other/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]]
 
 ## 3. Acid–base presentations and escalation
 
@@ -269,7 +269,7 @@ flowchart LR
 
 *Lecture Slides Photos, R30 · Course categories of renal tubular acidosis*
 
-*Further reading:* [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9 detailed notes]] (RLS pp. 28–41 · Notes pp. 11–12 · Lecture Slides p. 28) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]] · [[R30 Acid-Base Balance - Detailed Notes|R30 detailed notes]] (RLS pp. 36–49) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35 detailed notes]] (RLS pp. 2–18 · transcript pp. 2–8 · continued Lecture Slides pp. 6–27) · [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
+*Further reading:* [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9 detailed notes]] (RLS pp. 28–41 · Notes pp. 11–12 · Lecture Slides p. 28) · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 detailed notes]] · [[R30 Acid-Base Balance - Detailed Notes|R30 detailed notes]] (RLS pp. 36–49) · [[R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes|R35 detailed notes]] (RLS pp. 2–18 · transcript pp. 2–8 · continued Lecture Slides pp. 6–27) · [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]] · [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]]
 
 ## 4. Renal presentations, syndromes, and filtration cases
 
@@ -359,7 +359,7 @@ flowchart LR
     - An **obstructing staghorn calculus** may promote pyelonephritis and later scars
 - These are course cases and group-level statements, not patient-specific predictions
 
-*Further reading:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]] (RLS pp. 28–39 · transcript Part 5) · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]] (RLS pp. 3, 17, 26, 28–30 · Notes pp. 12–14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] (RLS pp. 5–26, 32–34 · transcript pp. 3–23, 25–27) · [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 21–32 · transcript pp. 3–5) · [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] (RLS pp. 9, 17, 29, 40–45) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 detailed notes]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 detailed notes]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 detailed notes]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] (RLS pp. 9–105 · transcript pp. 11–14) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 detailed notes]] (RLS pp. 2–37) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]] · [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]] · [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]] · [[Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria|Why Low GFR Can Coexist with Proteinuria]]
+*Further reading:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]] (RLS pp. 28–39 · transcript Part 5) · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]] (RLS pp. 3, 17, 26, 28–30 · Notes pp. 12–14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] (RLS pp. 5–26, 32–34 · transcript pp. 3–23, 25–27) · [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 21–32 · transcript pp. 3–5) · [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] (RLS pp. 9, 17, 29, 40–45) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 detailed notes]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 detailed notes]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 detailed notes]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] (RLS pp. 9–105 · transcript pp. 11–14) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 detailed notes]] (RLS pp. 2–37) · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]] · [[Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]] · [[Renal/Other/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]] · [[Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria|Why Low GFR Can Coexist with Proteinuria]]
 
 ## 5. Voiding, congenital anatomy, imaging, masses, and stones
 
@@ -468,7 +468,7 @@ flowchart LR
 
 *Lecture Slides Photos, R29 · Staghorn calculus slide with CT examples*
 
-*Further reading:* [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]] (RLS pp. 9–10, 40–42 · Lecture Slides pp. 6–7, 29–30) · [[R11 Micturition (Self-Study) - Detailed Notes|R11 detailed notes]] (Self-Study Guide pp. 7–8) · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 detailed notes]] · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25 detailed notes]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]] (RLS pp. 36–58 · transcript pp. 10–14) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29 detailed notes]] (RLS pp. 7–10, 31–43) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33 detailed notes]] (RLS pp. 6–17, 28–47 · transcript pp. 2–12) · [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]] · [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone Type and Urine Chemistry]]
+*Further reading:* [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]] (RLS pp. 9–10, 40–42 · Lecture Slides pp. 6–7, 29–30) · [[R11 Micturition (Self-Study) - Detailed Notes|R11 detailed notes]] (Self-Study Guide pp. 7–8) · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 detailed notes]] · [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25 detailed notes]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]] (RLS pp. 36–58 · transcript pp. 10–14) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29 detailed notes]] (RLS pp. 7–10, 31–43) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33 detailed notes]] (RLS pp. 6–17, 28–47 · transcript pp. 2–12) · [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]] · [[Renal/Other/Study Material/Concepts/Stone Type and Urine Chemistry|Stone Type and Urine Chemistry]]
 
 ## 6. Treatment, shock, and medication pitfalls
 
@@ -532,7 +532,7 @@ flowchart LR
 
 *Lecture Slides Photos, R20 · Neutrophil-rich tubular cast in acute pyelonephritis*
 
-*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 detailed notes]] (RLS pp. 10–25) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]] (RLS pp. 3–24 · Lecture Slides p. 20) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31 detailed notes]] (RLS pp. 5–37) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36 detailed notes]] (RLS pp. 9–38 · Lecture Slides pp. 8–28) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]] · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39 detailed notes]] · [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md|ADH and water balance]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 detailed notes]] (RLS pp. 10–25) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]] (RLS pp. 3–24 · Lecture Slides p. 20) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31 detailed notes]] (RLS pp. 5–37) · [[R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes|R36 detailed notes]] (RLS pp. 9–38 · Lecture Slides pp. 8–28) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]] · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39 detailed notes]] · [[Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and water balance]]
 
 ## 7. Scope boundaries
 
@@ -579,4 +579,4 @@ flowchart LR
 
 ## Related
 
-[[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Study Material/Topics/Renal Topics Index.md|Topics Index]]
+[[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Other/Study Material/Topics/Renal Topics Index|Topics Index]]

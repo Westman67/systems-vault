@@ -13,7 +13,7 @@ cssclasses:
 > - Start with the group that matches the presentation, then read each condition as a short study description
 > - **Bold** marks high-yield distinctions, recognition findings, and numbers worth remembering
 > - Each condition carries a kind and a role badge, then the lecture teaching, photos with their source captions, and the lectures and pages it came from
-> - Every condition named in the course appears here once, and alternate names are searchable in the [[Renal/Study Material/Conditions/Renal - Conditions Index|Alphabetical Conditions Index]]
+> - Every condition named in the course appears here once, and alternate names are searchable in the [[Renal/Other/Study Material/Conditions/Renal - Conditions Index|Alphabetical Conditions Index]]
 >
 > **Roles** describe how the course used each condition
 >

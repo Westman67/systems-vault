@@ -61,4 +61,4 @@ TTF-1 alone does not separate adenocarcinoma from small cell carcinoma, since bo
 
 ## Related
 - [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]]
-- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]]

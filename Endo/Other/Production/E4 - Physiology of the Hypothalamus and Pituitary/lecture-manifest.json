@@ -45,23 +45,23 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
-      "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
-      "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
-      "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
-      "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md"
+      "Endo/Other/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
+      "Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
+      "Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md"
     ],
     "drugs": [],
     "integration": [],

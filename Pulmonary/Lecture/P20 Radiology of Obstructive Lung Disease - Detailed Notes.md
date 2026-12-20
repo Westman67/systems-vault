@@ -130,14 +130,14 @@ A child with choking followed by unilateral hyperinflation needs evaluation for 
   *Source cue:* These are terms you don't need to know; even reticular, nodular, and reticulonodular are probably above your pay grade at this point. (Transcript page 7)
 
 ## Related
-- Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 
-- [[Pulmonary - Running Study Guide#P20|Running Study Guide — P20]]
-- Topic contributions: [[Pulmonary - Diagnostics#P20|Diagnostics — P20]] · [[Pulmonary - Pathology#P20|Pathology — P20]] · [[Pulmonary - Clinical#P20|Clinical — P20]] · [[Pulmonary - Physiology#P20|Physiology — P20]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P20|Running Study Guide — P20]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P20|Diagnostics — P20]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P20|Pathology — P20]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P20|Clinical — P20]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P20|Physiology — P20]]
 - Concepts: [[How inspiratory and expiratory imaging reveals air trapping|How inspiratory and expiratory imaging reveals air trapping]] · [[How pathology separates asthma emphysema chronic bronchitis and bronchiectasis|How pathology separates asthma emphysema chronic bronchitis and bronchiectasis]] · [[How radiographic patterns localize pulmonary pathology|How radiographic patterns localize pulmonary pathology]]
 - Integration: [[How pathology explains obstructive pulmonary function patterns|How pathology explains obstructive pulmonary function patterns]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]] · [[Pulmonary - Physiology - Completed|Physiology — Completed]]

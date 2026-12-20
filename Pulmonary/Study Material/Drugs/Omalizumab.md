@@ -48,7 +48,7 @@ It targets IgE, unlike the IL-5-axis drugs used for eosinophilic asthma or dupil
 
 ## Related links
 - [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
-- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 <!-- lecture:P34:start -->
 ## P34 case-study update
 - P34 identifies omalizumab/Xolair as anti-IgE therapy for moderate-to-severe allergic asthma with evidence of perennial aeroallergen sensitization.

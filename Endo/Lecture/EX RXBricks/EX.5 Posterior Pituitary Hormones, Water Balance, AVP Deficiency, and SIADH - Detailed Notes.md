@@ -116,11 +116,11 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Physiology|Physiology Topic]], [[Endo - Pathology|Pathology Topic]], and [[Endo - Pharmacology|Pharmacology Topic]]
-- [[Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin Actions and Water Balance Regulation]]
-- [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]]
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]], [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]], and [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
+- [[Endo/Other/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin Actions and Water Balance Regulation]]
+- [[Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]]
 - [[Endo/Lecture/E0 Scholar Rx Bricks Scope|Scholar Rx Bricks Scope]]
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]

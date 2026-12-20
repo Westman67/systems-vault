@@ -39,4 +39,4 @@ GP is an anti-glomerular-basement-membrane (anti-GBM) disease: antibodies agains
 
 ## Related
 - [[P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes|P26]]
-- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]

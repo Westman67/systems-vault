@@ -33,15 +33,15 @@
   ],
   "source_slide_count": 59,
   "outputs": {
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How type II pneumocytes repair alveolar injury.md",
@@ -52,7 +52,7 @@
     ],
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P17 - Introduction to Respiratory Pathophysiology/lecturer-emphasis-ledger.json",
     "detailed_notes": "Pulmonary/Lecture/P17 Introduction to Respiratory Pathophysiology - Detailed Notes.md",
-    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+    "organisms": "Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
   },
   "cache_reuse": {
     "reused": false,

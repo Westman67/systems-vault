@@ -113,16 +113,16 @@ Opioid overdose requires restoration of ventilation and monitoring after naloxon
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P10|Running Study Guide — P10]]
-- Topic contributions: [[Pulmonary - Physiology#P10|Physiology — P10]] · [[Pulmonary - Diagnostics#P10|Diagnostics — P10]] · [[Pulmonary - Clinical#P10|Clinical — P10]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P10|Running Study Guide — P10]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P10|Physiology — P10]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P10|Diagnostics — P10]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P10|Clinical — P10]]
 - Concepts: [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia]] · [[Why shunt causes hypoxemia that supplemental oxygen cannot fully correct|Why shunt causes hypoxemia that supplemental oxygen cannot fully correct]] · [[How perfusion-limited and diffusion-limited gas transport differ|How perfusion-limited and diffusion-limited gas transport differ]] · [[How ventilation adapts immediately and over days to high altitude|How ventilation adapts immediately and over days to high altitude]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]
-- [[Pulmonary - Running Study Guide#P10 Physiology Six-Case Workshop|Running Study Guide P10]]
-- [[Pulmonary - Physiology#P10 Physiology Six-Case Workshop|Physiology]]
-- [[Pulmonary - Diagnostics#P10 Physiology Six-Case Workshop|Diagnostics]]
-- [[Pulmonary - Clinical#P10 Physiology Six-Case Workshop|Clinical]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P10 Physiology Six-Case Workshop|Running Study Guide P10]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P10 Physiology Six-Case Workshop|Physiology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P10 Physiology Six-Case Workshop|Diagnostics]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P10 Physiology Six-Case Workshop|Clinical]]

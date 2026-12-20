@@ -9,7 +9,7 @@ cssclasses:
 
 # Repro Conditions Study Review
 
-This review groups every condition named in the Repro lectures by clinical and pathologic reasoning, with each entry preserving its taught aliases, role, and source links. Use the [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] to find a name, the [[Repro - Condition Comparators|Condition Comparators]] for look-alike contrasts, and the [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide|Comprehensive Study Guide]] for the integrated review. The canonical detailed lecture notes remain the source audit layer
+This review groups every condition named in the Repro lectures by clinical and pathologic reasoning, with each entry preserving its taught aliases, role, and source links. Use the [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] to find a name, the [[Repro - Condition Comparators|Condition Comparators]] for look-alike contrasts, and the [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide|Comprehensive Study Guide]] for the integrated review. The canonical detailed lecture notes remain the source audit layer
 
 | Group | Entries | Core | Comparator | Limited mentions |
 | --- | ---: | ---: | ---: | ---: |
@@ -3877,7 +3877,7 @@ Adverse effect risk of oral and transdermal estrogen. [R4 RLS p. 16]
 - Lactiferous ducts open into the original epithelial pit that failed to evert
 *Sources [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8 note]] [R8 Integumentary p. 379]*
 
-[[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Repro Hub|Repro Hub]]
+[[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Repro Hub|Repro Hub]]
 
 ### Lactational mastitis
 <span class="cond-kind">infectious disease</span><span class="cond-role core">Core</span><span class="cond-lects">Lectures R26</span>

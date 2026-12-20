@@ -160,7 +160,7 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Renal Running Study Guide]]
-- [[Renal/Study Material/Concepts/Nephron Solute Handling Map.md|Nephron Solute Handling Map]]
-- [[Renal - Physiology|Renal Physiology]]
-- [[Renal - Clinical|Renal Clinical]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
+- [[Renal/Other/Study Material/Concepts/Nephron Solute Handling Map|Nephron Solute Handling Map]]
+- [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal Physiology]]
+- [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal Clinical]]

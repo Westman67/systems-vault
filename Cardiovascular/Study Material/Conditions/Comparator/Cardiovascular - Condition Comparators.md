@@ -58,4 +58,4 @@ flowchart LR
 
 ## 3. Related
 
-[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Drug Comparator]] · [[Cardiovascular/Study Material/Organisms/Cardiovascular - Organisms Mentioned|Organisms Mentioned]] · [[Cardiovascular/Study Material/Concepts/Cardiovascular Concept Index|Concept Index]]
+[[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Drug Comparator]] · [[Cardiovascular/Other/Study Material/Organisms/Cardiovascular - Organisms Mentioned|Organisms Mentioned]] · [[Cardiovascular/Study Material/Concepts/Cardiovascular Concept Index|Concept Index]]

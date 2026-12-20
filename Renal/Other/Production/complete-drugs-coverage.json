@@ -4,99 +4,99 @@
   "layer": "Drugs",
   "input_notes": [
     {
-      "path": "Renal/Study Material/Drugs/Acetazolamide.md",
+      "path": "Renal/Other/Study Material/Drugs/Acetazolamide.md",
       "sha256": "0006af44a631e473f9d315652329376702082d511ab7e91c0064d8a70313201b"
     },
     {
-      "path": "Renal/Study Material/Drugs/Amiloride.md",
+      "path": "Renal/Other/Study Material/Drugs/Amiloride.md",
       "sha256": "5a52b00abd56838fed6fb0805476ac599064f4b8bb9743ca8e7c5484b6441b8c"
     },
     {
-      "path": "Renal/Study Material/Drugs/Bevacizumab.md",
+      "path": "Renal/Other/Study Material/Drugs/Bevacizumab.md",
       "sha256": "fb01bdeb3ebc9c1330cc49d1c4d4c19a382e29ad39e79501aad79b9dabec6562"
     },
     {
-      "path": "Renal/Study Material/Drugs/Calcitriol.md",
+      "path": "Renal/Other/Study Material/Drugs/Calcitriol.md",
       "sha256": "25c42ac4d7d7d23b1fd790ebca0f0bfe529155d9571fd68cc665304987537433"
     },
     {
-      "path": "Renal/Study Material/Drugs/Calcium Gluconate.md",
+      "path": "Renal/Other/Study Material/Drugs/Calcium Gluconate.md",
       "sha256": "6850a7348ca5862c60e7cbcdd6bc375a3a8ea97283684752140b4e562963e96e"
     },
     {
-      "path": "Renal/Study Material/Drugs/Chlorthalidone.md",
+      "path": "Renal/Other/Study Material/Drugs/Chlorthalidone.md",
       "sha256": "cc4f8344fe56c7973dd4d25511ca7e03cd9bce9fa71e9e782107ebc8eb35c005"
     },
     {
-      "path": "Renal/Study Material/Drugs/Cinacalcet.md",
+      "path": "Renal/Other/Study Material/Drugs/Cinacalcet.md",
       "sha256": "8ad9493e1ebca4d8588bfad1862d8ad1415cb66c8ffcad1ec394c51fcf5ddc60"
     },
     {
-      "path": "Renal/Study Material/Drugs/Conivaptan.md",
+      "path": "Renal/Other/Study Material/Drugs/Conivaptan.md",
       "sha256": "a53f8113d20b9b934327e3ccb9134e60b5f5e25bea4f39f2dbe878edcdbed4d2"
     },
     {
-      "path": "Renal/Study Material/Drugs/Daprodustat.md",
+      "path": "Renal/Other/Study Material/Drugs/Daprodustat.md",
       "sha256": "283567f91ccdcc98c9ff95e2bdcb3852b9524f29039459bd2eac08ecce2ad794"
     },
     {
-      "path": "Renal/Study Material/Drugs/Ethacrynic Acid.md",
+      "path": "Renal/Other/Study Material/Drugs/Ethacrynic Acid.md",
       "sha256": "772c6af295f36bbe6b3a9d7561c61ac7f8690eca8c6bd94da9ce0e1df26a9886"
     },
     {
-      "path": "Renal/Study Material/Drugs/Finerenone.md",
+      "path": "Renal/Other/Study Material/Drugs/Finerenone.md",
       "sha256": "bda90bcb94d5fd90cbcbdb14f9d5ca0188bce06d5fa4e86e40470183bec3e0db"
     },
     {
-      "path": "Renal/Study Material/Drugs/Furosemide.md",
+      "path": "Renal/Other/Study Material/Drugs/Furosemide.md",
       "sha256": "7adf2d36dc374fd242fb40ba2faf8f02bac09d86ac5d5db85ef378d302e494f9"
     },
     {
-      "path": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "path": "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "sha256": "58b2c8c0187c38b499c3aba10bf4bb3cd41c9108d15686c42e7c8778baa1e974"
     },
     {
-      "path": "Renal/Study Material/Drugs/Ibuprofen.md",
+      "path": "Renal/Other/Study Material/Drugs/Ibuprofen.md",
       "sha256": "6dd602f3036a861869bd28da1e36449fba947fed89acf9ac1336cf99032e0795"
     },
     {
-      "path": "Renal/Study Material/Drugs/Lithium.md",
+      "path": "Renal/Other/Study Material/Drugs/Lithium.md",
       "sha256": "1c06c504ac676f455a47d3ad2399b56c710b2fb761bc437110d02641d72c81ad"
     },
     {
-      "path": "Renal/Study Material/Drugs/Losartan.md",
+      "path": "Renal/Other/Study Material/Drugs/Losartan.md",
       "sha256": "a600f66aa5c1e705dc2c4fc0dc0b15e414c4ca6b3f80325db8778baa4238a680"
     },
     {
-      "path": "Renal/Study Material/Drugs/Mannitol.md",
+      "path": "Renal/Other/Study Material/Drugs/Mannitol.md",
       "sha256": "dc14acbc7cd69f9b41562d9f73d30ced2b9e3d09544a7111e55a42d6da446e75"
     },
     {
-      "path": "Renal/Study Material/Drugs/Pantoprazole.md",
+      "path": "Renal/Other/Study Material/Drugs/Pantoprazole.md",
       "sha256": "ce1a78efa815b4648882a8a4cd7566f6164ceb1dd6a8a7fd5bc502ea709fe1bf"
     },
     {
-      "path": "Renal/Study Material/Drugs/Potassium Citrate.md",
+      "path": "Renal/Other/Study Material/Drugs/Potassium Citrate.md",
       "sha256": "3e9219c4851b7e059f0db2caf42631d985eaf379a76b1b5170746ee7c3a6b160"
     },
     {
-      "path": "Renal/Study Material/Drugs/Sodium Bicarbonate.md",
+      "path": "Renal/Other/Study Material/Drugs/Sodium Bicarbonate.md",
       "sha256": "4f9f18a48004152643ec57ba27838ba0a6c9325d7566dbe0f244f150c172bd86"
     },
     {
-      "path": "Renal/Study Material/Drugs/Sparsentan.md",
+      "path": "Renal/Other/Study Material/Drugs/Sparsentan.md",
       "sha256": "37ce9c6f8800c31f9ae62f813d963a40e7af5d976da888a7b841c9362f9fb440"
     },
     {
-      "path": "Renal/Study Material/Drugs/Spironolactone.md",
+      "path": "Renal/Other/Study Material/Drugs/Spironolactone.md",
       "sha256": "0091111ba679ae017ee4ed8da167eb98cb5596dd6bfabff5185bd509bd86b1f6"
     },
     {
-      "path": "Renal/Study Material/Drugs/Renal - Tamsulosin.md",
+      "path": "Renal/Other/Study Material/Drugs/Renal - Tamsulosin.md",
       "sha256": "dc9ed5a35a4dde84f0ef79e741ae1efbdb34fb80fc9fcef63bbad32543963dec"
     },
     {
-      "path": "Renal/Study Material/Drugs/Tolvaptan.md",
+      "path": "Renal/Other/Study Material/Drugs/Tolvaptan.md",
       "sha256": "f24614b0184289c4b536ca32ccec12b31e0139127ca194212e2bab9a73338e2e"
     }
   ],
@@ -112,602 +112,602 @@
   "items": [
     {
       "id": "Drugs-acetazolamide-01",
-      "source_note": "Renal/Study Material/Drugs/Acetazolamide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Acetazolamide.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-acetazolamide-02",
-      "source_note": "Renal/Study Material/Drugs/Acetazolamide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Acetazolamide.md",
       "source_excerpt": "Mechanism and effects",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-acetazolamide-03",
-      "source_note": "Renal/Study Material/Drugs/Acetazolamide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Acetazolamide.md",
       "source_excerpt": "Uses taught",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-acetazolamide-04",
-      "source_note": "Renal/Study Material/Drugs/Acetazolamide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Acetazolamide.md",
       "source_excerpt": "Cautions",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-acetazolamide-05",
-      "source_note": "Renal/Study Material/Drugs/Acetazolamide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Acetazolamide.md",
       "source_excerpt": "Exam clues",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-amiloride-01",
-      "source_note": "Renal/Study Material/Drugs/Amiloride.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Amiloride.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-amiloride-02",
-      "source_note": "Renal/Study Material/Drugs/Amiloride.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Amiloride.md",
       "source_excerpt": "Mechanism and site",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-amiloride-03",
-      "source_note": "Renal/Study Material/Drugs/Amiloride.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Amiloride.md",
       "source_excerpt": "Uses taught",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-amiloride-04",
-      "source_note": "Renal/Study Material/Drugs/Amiloride.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Amiloride.md",
       "source_excerpt": "Cautions",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-amiloride-05",
-      "source_note": "Renal/Study Material/Drugs/Amiloride.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Amiloride.md",
       "source_excerpt": "Case applications",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-bevacizumab-01",
-      "source_note": "Renal/Study Material/Drugs/Bevacizumab.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Bevacizumab.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Drug-related renal injury",
       "status": "mapped"
     },
     {
       "id": "Drugs-bevacizumab-02",
-      "source_note": "Renal/Study Material/Drugs/Bevacizumab.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Bevacizumab.md",
       "source_excerpt": "Renal lesion",
       "destination_heading": "5. Drug-related renal injury",
       "status": "mapped"
     },
     {
       "id": "Drugs-calcitriol-01",
-      "source_note": "Renal/Study Material/Drugs/Calcitriol.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Calcitriol.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-calcitriol-02",
-      "source_note": "Renal/Study Material/Drugs/Calcitriol.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Calcitriol.md",
       "source_excerpt": "Use and distinction",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-calcitriol-03",
-      "source_note": "Renal/Study Material/Drugs/Calcitriol.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Calcitriol.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-calcium-gluconate-01",
-      "source_note": "Renal/Study Material/Drugs/Calcium Gluconate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Calcium Gluconate.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-calcium-gluconate-02",
-      "source_note": "Renal/Study Material/Drugs/Calcium Gluconate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Calcium Gluconate.md",
       "source_excerpt": "Mechanism and context",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-chlorthalidone-01",
-      "source_note": "Renal/Study Material/Drugs/Chlorthalidone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Chlorthalidone.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-chlorthalidone-02",
-      "source_note": "Renal/Study Material/Drugs/Chlorthalidone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Chlorthalidone.md",
       "source_excerpt": "Mechanism and pharmacology",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-chlorthalidone-03",
-      "source_note": "Renal/Study Material/Drugs/Chlorthalidone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Chlorthalidone.md",
       "source_excerpt": "Class effects and cautions",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-chlorthalidone-04",
-      "source_note": "Renal/Study Material/Drugs/Chlorthalidone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Chlorthalidone.md",
       "source_excerpt": "Case applications",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-cinacalcet-01",
-      "source_note": "Renal/Study Material/Drugs/Cinacalcet.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Cinacalcet.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-cinacalcet-02",
-      "source_note": "Renal/Study Material/Drugs/Cinacalcet.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Cinacalcet.md",
       "source_excerpt": "Mechanism",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-cinacalcet-03",
-      "source_note": "Renal/Study Material/Drugs/Cinacalcet.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Cinacalcet.md",
       "source_excerpt": "Uses and cautions",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-conivaptan-01",
-      "source_note": "Renal/Study Material/Drugs/Conivaptan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Conivaptan.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-conivaptan-02",
-      "source_note": "Renal/Study Material/Drugs/Conivaptan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Conivaptan.md",
       "source_excerpt": "Mechanism and use",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-conivaptan-03",
-      "source_note": "Renal/Study Material/Drugs/Conivaptan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Conivaptan.md",
       "source_excerpt": "Compare",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-daprodustat-01",
-      "source_note": "Renal/Study Material/Drugs/Daprodustat.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Daprodustat.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-daprodustat-02",
-      "source_note": "Renal/Study Material/Drugs/Daprodustat.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Daprodustat.md",
       "source_excerpt": "Place in CKD anemia care",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-ethacrynic-acid-01",
-      "source_note": "Renal/Study Material/Drugs/Ethacrynic Acid.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Ethacrynic Acid.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-ethacrynic-acid-02",
-      "source_note": "Renal/Study Material/Drugs/Ethacrynic Acid.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Ethacrynic Acid.md",
       "source_excerpt": "Mechanism and distinction",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-ethacrynic-acid-03",
-      "source_note": "Renal/Study Material/Drugs/Ethacrynic Acid.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Ethacrynic Acid.md",
       "source_excerpt": "Use and caution",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-finerenone-01",
-      "source_note": "Renal/Study Material/Drugs/Finerenone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Finerenone.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-finerenone-02",
-      "source_note": "Renal/Study Material/Drugs/Finerenone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Finerenone.md",
       "source_excerpt": "Mechanism and framing",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-finerenone-03",
-      "source_note": "Renal/Study Material/Drugs/Finerenone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Finerenone.md",
       "source_excerpt": "Use and caution",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-furosemide-01",
-      "source_note": "Renal/Study Material/Drugs/Furosemide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Furosemide.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-furosemide-02",
-      "source_note": "Renal/Study Material/Drugs/Furosemide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Furosemide.md",
       "source_excerpt": "Mechanism and site",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-furosemide-03",
-      "source_note": "Renal/Study Material/Drugs/Furosemide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Furosemide.md",
       "source_excerpt": "Effects to expect",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-furosemide-04",
-      "source_note": "Renal/Study Material/Drugs/Furosemide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Furosemide.md",
       "source_excerpt": "Adverse effects and cautions",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-furosemide-05",
-      "source_note": "Renal/Study Material/Drugs/Furosemide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Furosemide.md",
       "source_excerpt": "Case applications",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-furosemide-06",
-      "source_note": "Renal/Study Material/Drugs/Furosemide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Furosemide.md",
       "source_excerpt": "Compare",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-01",
-      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-02",
-      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Mechanism and site",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-03",
-      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Uses taught",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-04",
-      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Adverse effects and cautions",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-05",
-      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Case applications",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-06",
-      "source_note": "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
       "source_excerpt": "Compare",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-ibuprofen-01",
-      "source_note": "Renal/Study Material/Drugs/Ibuprofen.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Ibuprofen.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Drug-related renal injury",
       "status": "mapped"
     },
     {
       "id": "Drugs-ibuprofen-02",
-      "source_note": "Renal/Study Material/Drugs/Ibuprofen.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Ibuprofen.md",
       "source_excerpt": "Mechanism and distinction",
       "destination_heading": "5. Drug-related renal injury",
       "status": "mapped"
     },
     {
       "id": "Drugs-ibuprofen-03",
-      "source_note": "Renal/Study Material/Drugs/Ibuprofen.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Ibuprofen.md",
       "source_excerpt": "Case teaching",
       "destination_heading": "5. Drug-related renal injury",
       "status": "mapped"
     },
     {
       "id": "Drugs-lithium-01",
-      "source_note": "Renal/Study Material/Drugs/Lithium.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Lithium.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-lithium-02",
-      "source_note": "Renal/Study Material/Drugs/Lithium.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Lithium.md",
       "source_excerpt": "Mechanism",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-lithium-03",
-      "source_note": "Renal/Study Material/Drugs/Lithium.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Lithium.md",
       "source_excerpt": "Associations",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-lithium-04",
-      "source_note": "Renal/Study Material/Drugs/Lithium.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Lithium.md",
       "source_excerpt": "Nephrogenic DI case",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-lithium-05",
-      "source_note": "Renal/Study Material/Drugs/Lithium.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Lithium.md",
       "source_excerpt": "Cautions",
       "destination_heading": "2. Electrolyte and calcium drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-losartan-01",
-      "source_note": "Renal/Study Material/Drugs/Losartan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Losartan.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-losartan-02",
-      "source_note": "Renal/Study Material/Drugs/Losartan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Losartan.md",
       "source_excerpt": "Use and caution",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-losartan-03",
-      "source_note": "Renal/Study Material/Drugs/Losartan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Losartan.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-mannitol-01",
-      "source_note": "Renal/Study Material/Drugs/Mannitol.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Mannitol.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-mannitol-02",
-      "source_note": "Renal/Study Material/Drugs/Mannitol.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Mannitol.md",
       "source_excerpt": "Mechanism",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-mannitol-03",
-      "source_note": "Renal/Study Material/Drugs/Mannitol.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Mannitol.md",
       "source_excerpt": "Uses and cautions",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-mannitol-04",
-      "source_note": "Renal/Study Material/Drugs/Mannitol.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Mannitol.md",
       "source_excerpt": "Tonicity application",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-pantoprazole-01",
-      "source_note": "Renal/Study Material/Drugs/Pantoprazole.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Pantoprazole.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Drug-related renal injury",
       "status": "mapped"
     },
     {
       "id": "Drugs-pantoprazole-02",
-      "source_note": "Renal/Study Material/Drugs/Pantoprazole.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Pantoprazole.md",
       "source_excerpt": "Pattern",
       "destination_heading": "5. Drug-related renal injury",
       "status": "mapped"
     },
     {
       "id": "Drugs-potassium-citrate-01",
-      "source_note": "Renal/Study Material/Drugs/Potassium Citrate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Potassium Citrate.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Stone and urology drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-potassium-citrate-02",
-      "source_note": "Renal/Study Material/Drugs/Potassium Citrate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Potassium Citrate.md",
       "source_excerpt": "Mechanism",
       "destination_heading": "4. Stone and urology drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-potassium-citrate-03",
-      "source_note": "Renal/Study Material/Drugs/Potassium Citrate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Potassium Citrate.md",
       "source_excerpt": "Course use",
       "destination_heading": "4. Stone and urology drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-sodium-bicarbonate-01",
-      "source_note": "Renal/Study Material/Drugs/Sodium Bicarbonate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Sodium Bicarbonate.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-sodium-bicarbonate-02",
-      "source_note": "Renal/Study Material/Drugs/Sodium Bicarbonate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Sodium Bicarbonate.md",
       "source_excerpt": "Use and caution",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-sodium-bicarbonate-03",
-      "source_note": "Renal/Study Material/Drugs/Sodium Bicarbonate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Sodium Bicarbonate.md",
       "source_excerpt": "Bicarbonate space",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-sodium-bicarbonate-04",
-      "source_note": "Renal/Study Material/Drugs/Sodium Bicarbonate.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Sodium Bicarbonate.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-sparsentan-01",
-      "source_note": "Renal/Study Material/Drugs/Sparsentan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Sparsentan.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-sparsentan-02",
-      "source_note": "Renal/Study Material/Drugs/Sparsentan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Sparsentan.md",
       "source_excerpt": "Use and caution",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-sparsentan-03",
-      "source_note": "Renal/Study Material/Drugs/Sparsentan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Sparsentan.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. CKD and mineral-bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-spironolactone-01",
-      "source_note": "Renal/Study Material/Drugs/Spironolactone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Spironolactone.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-spironolactone-02",
-      "source_note": "Renal/Study Material/Drugs/Spironolactone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Spironolactone.md",
       "source_excerpt": "Mechanism and distinction",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-spironolactone-03",
-      "source_note": "Renal/Study Material/Drugs/Spironolactone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Spironolactone.md",
       "source_excerpt": "Uses taught",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-spironolactone-04",
-      "source_note": "Renal/Study Material/Drugs/Spironolactone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Spironolactone.md",
       "source_excerpt": "Adverse effects and cautions",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-spironolactone-05",
-      "source_note": "Renal/Study Material/Drugs/Spironolactone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Spironolactone.md",
       "source_excerpt": "Case applications",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-spironolactone-06",
-      "source_note": "Renal/Study Material/Drugs/Spironolactone.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Spironolactone.md",
       "source_excerpt": "Compare",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-tamsulosin-01",
-      "source_note": "Renal/Study Material/Drugs/Renal - Tamsulosin.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Renal - Tamsulosin.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Stone and urology drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-tamsulosin-02",
-      "source_note": "Renal/Study Material/Drugs/Renal - Tamsulosin.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Renal - Tamsulosin.md",
       "source_excerpt": "Use and limits",
       "destination_heading": "4. Stone and urology drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-tolvaptan-01",
-      "source_note": "Renal/Study Material/Drugs/Tolvaptan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Tolvaptan.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-tolvaptan-02",
-      "source_note": "Renal/Study Material/Drugs/Tolvaptan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Tolvaptan.md",
       "source_excerpt": "Mechanism",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-tolvaptan-03",
-      "source_note": "Renal/Study Material/Drugs/Tolvaptan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Tolvaptan.md",
       "source_excerpt": "Use and exam clues",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"
     },
     {
       "id": "Drugs-tolvaptan-04",
-      "source_note": "Renal/Study Material/Drugs/Tolvaptan.md",
+      "source_note": "Renal/Other/Study Material/Drugs/Tolvaptan.md",
       "source_excerpt": "Compare",
       "destination_heading": "1. Diuretics by nephron site",
       "status": "mapped"

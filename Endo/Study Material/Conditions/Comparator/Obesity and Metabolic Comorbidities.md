@@ -203,4 +203,4 @@ flowchart LR
 
 ## Related
 
-[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]] · [[Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo/Study Material/Concepts/BMI Limits and Body Composition|BMI Limits and Body Composition]] · [[Endo - Pathology|Pathology Topic]] · [[Diabetes Mellitus|Diabetes Mellitus comparator]] · [[Adrenal Disorders|Adrenal Disorders comparator]]
+[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]] · [[Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]] · [[Endo/Other/Study Material/Concepts/BMI Limits and Body Composition|BMI Limits and Body Composition]] · [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]] · [[Diabetes Mellitus|Diabetes Mellitus comparator]] · [[Adrenal Disorders|Adrenal Disorders comparator]]

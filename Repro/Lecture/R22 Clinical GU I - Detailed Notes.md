@@ -516,13 +516,13 @@ cssclasses:
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
 - [[Scrotal and Testicular Conditions|Scrotal and Testicular Conditions Comparator]]
-- [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]

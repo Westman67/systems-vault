@@ -27,6 +27,6 @@ cssclasses:
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
-- [[Pulmonary - Physiology#P8 — Control of Ventilation|Physiology — P8]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P8 — Control of Ventilation|Running Study Guide — P8]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P8 — Control of Ventilation|Physiology — P8]]
 - [[P8 Control of Ventilation - Detailed Notes|Lecture note]]

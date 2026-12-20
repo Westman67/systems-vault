@@ -529,14 +529,14 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Physiology|Physiology Topic]]
-- [[Endo - Pathology|Pathology Topic]]
-- [[Endo - Pharmacology|Pharmacology Topic]]
-- [[Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]]
-- [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]]
-- [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]]
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
+- [[Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]]
+- [[Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]]
+- [[Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Calcium and Bone Disorders|Calcium and Bone Disorders Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]

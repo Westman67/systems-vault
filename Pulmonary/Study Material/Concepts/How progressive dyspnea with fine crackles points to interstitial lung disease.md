@@ -36,4 +36,4 @@ P13 deliberately preserves diagnostic uncertainty. An earlier clear radiograph a
 
 ## Connected notes
 - [[P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes|P13 lecture note]]
-- [[Pulmonary - Clinical#P13 Pulmonary Problem Solving Exercise Part 1|Clinical P13]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P13 Pulmonary Problem Solving Exercise Part 1|Clinical P13]]

@@ -13,7 +13,7 @@ cssclasses:
 > - Core conditions only (389 conditions), distilled for fast pre-exam and Step 1 passes across all 36 Repro units
 > - Comparator tables and clue-to-condition flowcharts live in [[Repro/Study Material/Conditions/Comparator/Repro - Condition Comparators|Condition Comparators]] and [[Repro/Study Material/Conditions/Repro - All Flowcharts|All Flowcharts]]
 > - Incidental mentions, full lecture citations, and extended detail live in [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
-> - [[Repro/Study Material/Conditions/Repro - Conditions Index|Alphabetical Conditions Index]]
+> - [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Alphabetical Conditions Index]]
 
 ## Groups
 
@@ -1521,7 +1521,7 @@ cssclasses:
 
 ### Inverted nipple
 - **Lactiferous ducts open into the original epithelial pit that failed to evert**
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Repro Hub|Repro Hub]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Repro Hub|Repro Hub]]
 
 [[Repro/Study Material/Conditions/Repro - Conditions Study Review#Inverted nipple|Full entry]]
 

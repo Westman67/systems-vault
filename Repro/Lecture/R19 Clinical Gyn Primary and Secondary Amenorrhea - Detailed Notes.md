@@ -955,14 +955,14 @@ cssclasses:
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Menstrual and Endocrine Disorders|Menstrual and Endocrine Disorders Condition Comparator]]
 - [[Disorders of Sex Development|Disorders of Sex Development Condition Comparator]]
-- [[Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea Algorithm, Progestin Challenge, and FSH]]
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro - Pathology|Pathology Topic]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea Algorithm, Progestin Challenge, and FSH]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 Physiology of the Menstrual Cycle]]
 - [[R13 Puberty and Transgender Health - Detailed Notes|R13 Puberty and Transgender Health]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]

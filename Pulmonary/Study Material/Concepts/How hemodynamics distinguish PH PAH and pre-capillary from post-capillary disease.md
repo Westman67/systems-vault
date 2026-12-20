@@ -33,6 +33,6 @@ mPAP 34, PAWP 9, CO 4 → PVR = 25/4 = **6.25 WU**: pre-capillary PH, not automa
 3. Why does pre-capillary physiology not automatically mean Group 1?
 
 ## Related
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[How the five pulmonary hypertension groups organize the differential|Five PH groups]]
 - [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]

@@ -37,7 +37,7 @@ Shunt, V/Q mismatch, and diffusion impairment can all raise PaCO2 as they worsen
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Pulmonary - Clinical#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Clinical — P7]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Clinical — P7]]
 - [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia]]
 - [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|Lecture note]]

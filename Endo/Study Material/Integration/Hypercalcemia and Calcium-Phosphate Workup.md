@@ -60,7 +60,7 @@ flowchart TD
 
 - **Why phosphate splits PHPT/PTHrP from sarcoidosis:** Both PTH and PTHrP act on renal proximal tubules to waste phosphate (↓ PO<sub>4</sub>), whereas calcitriol (1,25-(OH)<sub>2</sub>D) in sarcoidosis increases gut absorption of *both* Ca<sup>2+</sup> and PO<sub>4</sub> while suppressing PTH (↑ PO<sub>4</sub>).
 - **Why FHH mimics PHPT in blood but diverges in urine:** Inactivating CaSR mutations shift the calcium set-point upward in *both* the parathyroid (PTH stays nonsuppressed) and the renal thick ascending limb (Ca<sup>2+</sup> is aggressively reabsorbed → hypocalciuria).
-- **Why continuous PTH destroys bone while intermittent PTH builds it:** Sustained PTH elevation drives osteoblast RANKL expression and osteoclast resorption (ribs, clavicles, pelvis, mandible), whereas intermittent low-dose PTH analogs (teriparatide, abaloparatide) are anabolic — see [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]].
+- **Why continuous PTH destroys bone while intermittent PTH builds it:** Sustained PTH elevation drives osteoblast RANKL expression and osteoclast resorption (ribs, clavicles, pelvis, mandible), whereas intermittent low-dose PTH analogs (teriparatide, abaloparatide) are anabolic — see [[Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]].
 
 ## What changes when...
 
@@ -69,7 +69,7 @@ flowchart TD
   2. **Subcutaneous calcitonin** (rapid bridge for **24–48 hours** before tachyphylaxis).
   3. **IV zoledronic acid** (durable osteoclast inhibition taking **3–4 days** to peak).
   4. **Prednisone 20–40 mg/day** if granulomatous disease/lymphoma; **dialysis** as last resort.
-- **Alkalosis or hypoalbuminemia:** Low albumin lowers *total* Ca<sup>2+</sup> without changing *ionized* Ca<sup>2+</sup>; acute alkalosis lowers *ionized* Ca<sup>2+</sup> (H<sup>+</sup> leaves albumin, freeing binding sites for Ca<sup>2+</sup>) — see [[Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum Calcium Fractions and pH Effects]].
+- **Alkalosis or hypoalbuminemia:** Low albumin lowers *total* Ca<sup>2+</sup> without changing *ionized* Ca<sup>2+</sup>; acute alkalosis lowers *ionized* Ca<sup>2+</sup> (H<sup>+</sup> leaves albumin, freeing binding sites for Ca<sup>2+</sup>) — see [[Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum Calcium Fractions and pH Effects]].
 - **Thiazide diuretics:** Increase distal renal Ca<sup>2+</sup> reabsorption and can unmask underlying primary hyperparathyroidism.
 - **Refractory hypocalcemia:** Always check **Mg<sup>2+</sup>** — severe hypomagnesemia impairs both PTH secretion and target-organ PTH response.
 
@@ -94,6 +94,6 @@ flowchart TD
 - [[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19]] — bisphosphonates, RANKL/OPG, intermittent vs. continuous PTH
 - [[Endo/Lecture/E23 Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes|E23]] — clinical case application
 - [[Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7]] (review questions 2, 3, 5–12) & [[Endo/Lecture/EX RXBricks/EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9]] (review questions 1, 8) — Ca<sup>2+</sup>/pH/FHH/PHPT/sarcoidosis/PTHrP & MEN1/MEN2A vs. MEN2B parathyroid calcium
-- Concepts: [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]], [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]], [[Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum Calcium Fractions and pH Effects]], [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]]
+- Concepts: [[Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]], [[Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]], [[Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum Calcium Fractions and pH Effects]], [[Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]]
 
 - [[Endo/Lecture/E36 Quiz 2 - Detailed Notes#Question routes by topic|E36 Quiz 2 review]] · Q4–Q5, Q7–Q8, Q10 and Q14 rehearse the pathway from calcium and PTH to phosphate, urinary calcium and calcitriol

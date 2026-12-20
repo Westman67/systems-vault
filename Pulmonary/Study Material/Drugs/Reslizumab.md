@@ -42,5 +42,5 @@ Shares the IL-5 ligand target with mepolizumab and depemokimab; benralizumab ins
 
 ## Related links
 - [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
-- [[Mepolizumab]] · [[Benralizumab]] · [[Depemokimab]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Mepolizumab]] · [[Benralizumab]] · [[Depemokimab]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 

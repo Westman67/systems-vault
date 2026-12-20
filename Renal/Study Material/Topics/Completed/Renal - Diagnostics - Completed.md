@@ -4,14 +4,14 @@ type: completed-topic
 system: Renal
 bucket: Diagnostics
 status: complete
-source: Renal/Study Material/Topics/Renal - Diagnostics.md
+source: Renal/Other/Study Material/Topics/Renal - Diagnostics.md
 cssclasses:
   - study-guide
 ---
 
 # Renal Diagnostics
 
-*Ask the diagnostic question first, choose the test that answers it, read the pattern, and apply the threshold. This review is organized by reasoning task and is linked to the [[Renal - Diagnostics|running Diagnostics Topic]] and the [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]].*
+*Ask the diagnostic question first, choose the test that answers it, read the pattern, and apply the threshold. This review is organized by reasoning task and is linked to the [[Renal/Other/Study Material/Topics/Renal - Diagnostics|running Diagnostics Topic]] and the [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]].*
 
 ## 1. Measuring kidney function
 
@@ -102,7 +102,7 @@ $$
 - **Slide-attributed thresholds** list a creatinine rise of 0.3 mg/dL or more within 48 hours, 1.5 times baseline within seven days, or urine output under 0.5 mL/kg/hour for 6 hours or more
     - They cannot be applied to a case without measurements
 
-*Further reading:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]] (RLS pp. 23–25 · Notes p. 12 · Lecture Slides p. 16) · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]] (RLS pp. 6–12 · Quiz pp. 1–3) · [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]] (RLS p. 41 · Lecture Slides p. 27) · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]] (RLS pp. 7–9, 28 · Notes pp. 3, 12, 14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] (RLS pp. 2–4, 29, 32–37 · transcript pp. 1–3, 24–26 · Lecture Slides pp. 2–3, 23) · [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]] · [[Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria|Why Low GFR Can Coexist with Proteinuria]]
+*Further reading:* [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]] (RLS pp. 23–25 · Notes p. 12 · Lecture Slides p. 16) · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]] (RLS pp. 6–12 · Quiz pp. 1–3) · [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]] (RLS p. 41 · Lecture Slides p. 27) · [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]] (RLS pp. 7–9, 28 · Notes pp. 3, 12, 14) · [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] (RLS pp. 2–4, 29, 32–37 · transcript pp. 1–3, 24–26 · Lecture Slides pp. 2–3, 23) · [[Renal/Other/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]] · [[Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria|Why Low GFR Can Coexist with Proteinuria]]
 
 ## 2. Urinalysis and sediment
 
@@ -152,7 +152,7 @@ $$
 |:--:|:--:|
 | *Lecture Slides Photos, R15 · Drug crystals (indinavir and acyclovir)* | *Lecture Slides Photos, R15 · Sulfa crystals (needle sheaves)* |
 
-*Further reading:* [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] (RLS pp. 7–8, 11, 19–28, 34–35) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 detailed notes]] (RLS pp. 3–37) · [[Renal/Study Material/Concepts/Urinalysis Pattern Localization.md|Urinalysis Pattern Localization]]
+*Further reading:* [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] (RLS pp. 7–8, 11, 19–28, 34–35) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 detailed notes]] (RLS pp. 3–37) · [[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]]
 
 ## 3. Acid–base tests and case calculations
 
@@ -337,7 +337,7 @@ flowchart TD
 - Osmometers measure osmolality in serum, urine, and stool, whereas IV fluid osmolarity is calculated
     - Particle concentration alone does not predict cell volume without membrane permeability and effective solutes
     - No new reference intervals or treatment thresholds were supplied
-    - See [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]] for unit interpretation
+    - See [[Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]] for unit interpretation
 
 ### Biopsy handling and stains
 
@@ -481,7 +481,7 @@ flowchart LR
 
 *Lecture Slides Photos, R21 · Atheroembolic disease with cholesterol clefts*
 
-*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]] · [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 7–16, 21–28 · transcript pp. 1–5) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 detailed notes]] (RLS pp. 41–87 · Lecture Slides pp. 5–6) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 detailed notes]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 detailed notes]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 detailed notes]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] (transcript pp. 5–7, 14–16 · Lecture Slides pp. 68–69) · [[Renal/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]] · [[Renal/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]]
+*Further reading:* [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]] · [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 7–16, 21–28 · transcript pp. 1–5) · [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 detailed notes]] (RLS pp. 41–87 · Lecture Slides pp. 5–6) · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 detailed notes]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 detailed notes]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 detailed notes]] · [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] (transcript pp. 5–7, 14–16 · Lecture Slides pp. 68–69) · [[Renal/Other/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]] · [[Renal/Other/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]]
 
 ## 6. Imaging, obstruction, and solid masses
 
@@ -553,7 +553,7 @@ flowchart LR
 
 *Lecture Slides Photos, R29 · Staghorn calculus slide with CT examples*
 
-*Further reading:* [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25 detailed notes]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 detailed notes]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]] (RLS pp. 6–9, 25–26, 36–45 · annotated slides pp. 20–21, 29–35) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29 detailed notes]] (RLS pp. 12–18, 33) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33 detailed notes]] (RLS pp. 7, 11, 48 · transcript pp. 2–3, 13) · [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]]
+*Further reading:* [[R25 Renal Imaging - Part 1 (Radiology) - Detailed Notes|R25 detailed notes]] · [[R22 Cystic Diseases & Congenital Anomalies (Pathology) - Detailed Notes|R22 detailed notes]] · [[R28 Renal & Urinary Tract Malignancies (Urology - Part 1) - Detailed Notes|R28 detailed notes]] (RLS pp. 6–9, 25–26, 36–45 · annotated slides pp. 20–21, 29–35) · [[R29 Renal Imaging - Part 2 (Radiology) - Detailed Notes|R29 detailed notes]] (RLS pp. 12–18, 33) · [[R33 Stones & Obstruction (Urology) - Detailed Notes|R33 detailed notes]] (RLS pp. 7, 11, 48 · transcript pp. 2–3, 13) · [[Renal/Other/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]]
 
 ## 7. CKD assessment and drug-event discrimination
 
@@ -637,4 +637,4 @@ flowchart LR
 
 ## Related
 
-[[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Study Material/Topics/Renal Topics Index.md|Topics Index]]
+[[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Other/Study Material/Topics/Renal Topics Index|Topics Index]]

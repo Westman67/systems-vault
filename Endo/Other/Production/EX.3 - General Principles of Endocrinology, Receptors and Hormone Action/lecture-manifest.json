@@ -86,17 +86,17 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/EX RXBricks/EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
-      "Endo/Study Material/Concepts/Hormone Resistance Mechanisms.md"
+      "Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms.md"
     ],
     "drugs": [],
     "integration": [],

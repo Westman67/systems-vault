@@ -155,4 +155,4 @@ cssclasses:
 
 ## Related
 
-- [[R15 Urinalysis - Detailed Notes|R15 urinalysis]] · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 glomerular disease]] · [[Renal/Study Material/Organisms/Renal - Organisms Mentioned|Renal organism review]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|Integration]]
+- [[R15 Urinalysis - Detailed Notes|R15 urinalysis]] · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 glomerular disease]] · [[Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned|Renal organism review]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|Integration]]

@@ -4,227 +4,227 @@
   "layer": "Drugs",
   "input_notes": [
     {
-      "path": "Repro/Study Material/Drugs/Abiraterone.md",
+      "path": "Repro/Other/Study Material/Drugs/Abiraterone.md",
       "sha256": "7197292d45dcbdc93019c5e84441b2942ebde232197f99d0b5207497a85bc9b1"
     },
     {
-      "path": "Repro/Study Material/Drugs/Allopurinol.md",
+      "path": "Repro/Other/Study Material/Drugs/Allopurinol.md",
       "sha256": "2f77f6dc8fcc7cb319480ebdc362890b95c4e2f58f8c60f2586f68cd8c4b28ae"
     },
     {
-      "path": "Repro/Study Material/Drugs/Androgen Receptor Antagonists.md",
+      "path": "Repro/Other/Study Material/Drugs/Androgen Receptor Antagonists.md",
       "sha256": "486afb047cc1697ad6b00ccd046f5a65e5113de51b8c37a252628e74f29049ee"
     },
     {
-      "path": "Repro/Study Material/Drugs/Aromatase Inhibitors.md",
+      "path": "Repro/Other/Study Material/Drugs/Aromatase Inhibitors.md",
       "sha256": "cd12ba3c49b020a187910e9195f4f6b7aff8897e3e5bc845b007021756c9fe40"
     },
     {
-      "path": "Repro/Study Material/Drugs/Bisphosphonates.md",
+      "path": "Repro/Other/Study Material/Drugs/Bisphosphonates.md",
       "sha256": "7b7c0e3410050ddacc6fc455e3c37bc5ee09fcdf06d7393f021bf00368c35452"
     },
     {
-      "path": "Repro/Study Material/Drugs/Botulinum Toxin A.md",
+      "path": "Repro/Other/Study Material/Drugs/Botulinum Toxin A.md",
       "sha256": "e6b1dc3509e930cf9b34b103c366adae3ba0810b5b381b3949763558745b23b6"
     },
     {
-      "path": "Repro/Study Material/Drugs/Ceftriaxone.md",
+      "path": "Repro/Other/Study Material/Drugs/Ceftriaxone.md",
       "sha256": "3eca883d8c68cd7bbc1b2944928b42cdf710e1afe53b7b7aca1a4d69fe0b4cbf"
     },
     {
-      "path": "Repro/Study Material/Drugs/Ciprofloxacin.md",
+      "path": "Repro/Other/Study Material/Drugs/Ciprofloxacin.md",
       "sha256": "960cba1d01057d5b8160222e97a7867e4b318235be2fb45c60ca67f366adaebe"
     },
     {
-      "path": "Repro/Study Material/Drugs/Clomiphene.md",
+      "path": "Repro/Other/Study Material/Drugs/Clomiphene.md",
       "sha256": "da5c33d4c2b82ed5701bfb98cc23d935ad17ca923d164f3870b512237640ab82"
     },
     {
-      "path": "Repro/Study Material/Drugs/Conjugated Estrogens.md",
+      "path": "Repro/Other/Study Material/Drugs/Conjugated Estrogens.md",
       "sha256": "d463a0dd9a4b8e33efd589f301482ec533dcb3af547e97ead85462a76a563ee8"
     },
     {
-      "path": "Repro/Study Material/Drugs/Danazol.md",
+      "path": "Repro/Other/Study Material/Drugs/Danazol.md",
       "sha256": "03675c5874d0b680aed9c2dc90af1054cb4ce3f072b2114f3e8fcfcd04a35fc1"
     },
     {
-      "path": "Repro/Study Material/Drugs/Denosumab.md",
+      "path": "Repro/Other/Study Material/Drugs/Denosumab.md",
       "sha256": "083505045c6065db6461c493fa707ba0904909b939730c0b7a93a55939c75f76"
     },
     {
-      "path": "Repro/Study Material/Drugs/Diethylstilbestrol.md",
+      "path": "Repro/Other/Study Material/Drugs/Diethylstilbestrol.md",
       "sha256": "ea5da9f945ae0aa84ac4e0cc284339f3ca23f69c1986ff7dcf1ae5085113a7f9"
     },
     {
-      "path": "Repro/Study Material/Drugs/Doxylamine and Pyridoxine.md",
+      "path": "Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine.md",
       "sha256": "37f54a8868f79a399c70934cf583f513dce2e9366faf6f852ca17c962dfe2b84"
     },
     {
-      "path": "Repro/Study Material/Drugs/Drospirenone.md",
+      "path": "Repro/Other/Study Material/Drugs/Drospirenone.md",
       "sha256": "3131f9bbecf6c50a0470c8ed67a5f2f15651c819ac8a4f1ca6de0264609669d3"
     },
     {
-      "path": "Repro/Study Material/Drugs/Duloxetine.md",
+      "path": "Repro/Other/Study Material/Drugs/Duloxetine.md",
       "sha256": "f3b98c4dc9b760e712199d33ebf9aa2498072533932662e4c103b307704e8350"
     },
     {
-      "path": "Repro/Study Material/Drugs/Dutasteride.md",
+      "path": "Repro/Other/Study Material/Drugs/Dutasteride.md",
       "sha256": "a220a4db79c40660ac8f0b85f33f9a561981d7b7c8d510cb5be94e9627903da3"
     },
     {
-      "path": "Repro/Study Material/Drugs/Elinzanetant.md",
+      "path": "Repro/Other/Study Material/Drugs/Elinzanetant.md",
       "sha256": "4aadbdff88a17994c79802e1d91d6ff6c41bb484b0b180ce418d174c6fcc9baf"
     },
     {
-      "path": "Repro/Study Material/Drugs/Estradiol.md",
+      "path": "Repro/Other/Study Material/Drugs/Estradiol.md",
       "sha256": "127f56bbf1fddecf082f9742ef0eee81a627689f859d1e870fcc300e6b17f17c"
     },
     {
-      "path": "Repro/Study Material/Drugs/Ethinyl Estradiol.md",
+      "path": "Repro/Other/Study Material/Drugs/Ethinyl Estradiol.md",
       "sha256": "33bb9eadc6d17187e4ae90f64fddee7b7d74ea6cd652e6b73b21b2a1d308885c"
     },
     {
-      "path": "Repro/Study Material/Drugs/Finasteride.md",
+      "path": "Repro/Other/Study Material/Drugs/Finasteride.md",
       "sha256": "14639353b3d8124a5fc92bfe8eb37540384356d81caf1c079309589733269a8c"
     },
     {
-      "path": "Repro/Study Material/Drugs/Fosfomycin.md",
+      "path": "Repro/Other/Study Material/Drugs/Fosfomycin.md",
       "sha256": "4e2591c35a7e012afa371d67057ac0dea44b5ecf22f36c784624b9bca6a22e3d"
     },
     {
-      "path": "Repro/Study Material/Drugs/Fulvestrant.md",
+      "path": "Repro/Other/Study Material/Drugs/Fulvestrant.md",
       "sha256": "8b36c1e5d1b15e0cdd3472523c38e1450126e061247a293c83ab50b88d37a8dc"
     },
     {
-      "path": "Repro/Study Material/Drugs/Goserelin.md",
+      "path": "Repro/Other/Study Material/Drugs/Goserelin.md",
       "sha256": "bfd4b05395cbd2fa13a662f707dd1705217e954b35add4b3d8e9bf580cc7e238"
     },
     {
-      "path": "Repro/Study Material/Drugs/Hydralazine.md",
+      "path": "Repro/Other/Study Material/Drugs/Hydralazine.md",
       "sha256": "8226c12e8abfedee20ea189628ac177f934a1b0b1226693c2240f65ce8c7cc26"
     },
     {
-      "path": "Repro/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
+      "path": "Repro/Other/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
       "sha256": "8bef6684a6b91d514749f5b7bc532584819009b40835efe62d5aa868f0726790"
     },
     {
-      "path": "Repro/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
+      "path": "Repro/Other/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
       "sha256": "3e1e0f1be4d58b31adfecca6466596d20f29649c42754cccfc503e23dd3b8163"
     },
     {
-      "path": "Repro/Study Material/Drugs/Labetalol.md",
+      "path": "Repro/Other/Study Material/Drugs/Labetalol.md",
       "sha256": "45d5168dba6184ca201466e43401a4b909373dbb153e39c5950517c652d7be6f"
     },
     {
-      "path": "Repro/Study Material/Drugs/Leuprolide.md",
+      "path": "Repro/Other/Study Material/Drugs/Leuprolide.md",
       "sha256": "ef1aa37070e4cda83eb143e05340bb1eda299273163276ef1dcce72b7e7dfc83"
     },
     {
-      "path": "Repro/Study Material/Drugs/Levonorgestrel.md",
+      "path": "Repro/Other/Study Material/Drugs/Levonorgestrel.md",
       "sha256": "7d834111584628ced71393a1b9f84c48fb21907da532c454051bc5f4665ca319"
     },
     {
-      "path": "Repro/Study Material/Drugs/Magnesium Sulfate.md",
+      "path": "Repro/Other/Study Material/Drugs/Magnesium Sulfate.md",
       "sha256": "99a91acab01824a3def240c1d42fea6d73bf0ec109e7e287e10adbd4605ca91a"
     },
     {
-      "path": "Repro/Study Material/Drugs/Medroxyprogesterone Acetate.md",
+      "path": "Repro/Other/Study Material/Drugs/Medroxyprogesterone Acetate.md",
       "sha256": "2190fad3d7623655300f0bc7b10c841282dfb0f574dd64316780fe23ad998267"
     },
     {
-      "path": "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md",
+      "path": "Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy.md",
       "sha256": "3006782cdc36324ae4a233fc59d57dc811271a9e4522b33f548581af58899bfc"
     },
     {
-      "path": "Repro/Study Material/Drugs/Methyldopa.md",
+      "path": "Repro/Other/Study Material/Drugs/Methyldopa.md",
       "sha256": "77fef51594b29a61bfb688e21b7b143e40ed67fc3e01760306e44a06379c4110"
     },
     {
-      "path": "Repro/Study Material/Drugs/Repro - Mifepristone.md",
+      "path": "Repro/Other/Study Material/Drugs/Repro - Mifepristone.md",
       "sha256": "22510d169ab4d3f77e60d159f152fe63757407385a3e2fdf06ebf0997101cfab"
     },
     {
-      "path": "Repro/Study Material/Drugs/Mirabegron.md",
+      "path": "Repro/Other/Study Material/Drugs/Mirabegron.md",
       "sha256": "54d8998dda8b87b3cc1344806e357b452cc351f825ba9445234e6cee0b239d9a"
     },
     {
-      "path": "Repro/Study Material/Drugs/Misoprostol.md",
+      "path": "Repro/Other/Study Material/Drugs/Misoprostol.md",
       "sha256": "159ecdbb442a4724d051743f551d5d72187a3319011e54ef7985b00704f266ce"
     },
     {
-      "path": "Repro/Study Material/Drugs/Nifedipine.md",
+      "path": "Repro/Other/Study Material/Drugs/Nifedipine.md",
       "sha256": "cdcb1892489f95139399b917f45dd73c96ebd389e4996f33e8ae8880b7e30ef8"
     },
     {
-      "path": "Repro/Study Material/Drugs/Nitrofurantoin.md",
+      "path": "Repro/Other/Study Material/Drugs/Nitrofurantoin.md",
       "sha256": "86ded9a281581d610eaab8f8ebb7d72ae06b723a555c162c8f13ebfe8d433867"
     },
     {
-      "path": "Repro/Study Material/Drugs/Norethindrone.md",
+      "path": "Repro/Other/Study Material/Drugs/Norethindrone.md",
       "sha256": "d62bde5d81d60c6b229715d9dd5fd730f4a833c7ec10f239a220d2d6da7d2c1d"
     },
     {
-      "path": "Repro/Study Material/Drugs/Norgestrel.md",
+      "path": "Repro/Other/Study Material/Drugs/Norgestrel.md",
       "sha256": "89b4c01c52f0d0aba3fb0759d45b9eabb3cb0c647f782bc0fccddf853e080407"
     },
     {
-      "path": "Repro/Study Material/Drugs/Oxybutynin.md",
+      "path": "Repro/Other/Study Material/Drugs/Oxybutynin.md",
       "sha256": "f1ebed4586d8c65f768a413ab8d45e1710be10f32db439dd7fed1d476f2308d6"
     },
     {
-      "path": "Repro/Study Material/Drugs/Paroxetine.md",
+      "path": "Repro/Other/Study Material/Drugs/Paroxetine.md",
       "sha256": "83444393153e389000f80fa81c0f82287c04634c3a4167ae6cf16ab6ef54b13d"
     },
     {
-      "path": "Repro/Study Material/Drugs/Pembrolizumab.md",
+      "path": "Repro/Other/Study Material/Drugs/Pembrolizumab.md",
       "sha256": "16b3e3553200ccb57d3990be6c511f0bb36b8d698b2b5b2509b7b7cd1d837cb6"
     },
     {
-      "path": "Repro/Study Material/Drugs/Phenazopyridine.md",
+      "path": "Repro/Other/Study Material/Drugs/Phenazopyridine.md",
       "sha256": "55eddd2177301c3c12a8fd17a293910b832eeea285b163563f41acb97a38e48b"
     },
     {
-      "path": "Repro/Study Material/Drugs/Phenylephrine.md",
+      "path": "Repro/Other/Study Material/Drugs/Phenylephrine.md",
       "sha256": "cdaa167a28d2271c043bd0925c35d97e116446bb95016425fb41ec2128e88f4b"
     },
     {
-      "path": "Repro/Study Material/Drugs/Pseudoephedrine.md",
+      "path": "Repro/Other/Study Material/Drugs/Pseudoephedrine.md",
       "sha256": "7b724417a012f3fff8eeef6f94a0952cf4736f12a7e82506257d8599ccb0c5a5"
     },
     {
-      "path": "Repro/Study Material/Drugs/Raloxifene.md",
+      "path": "Repro/Other/Study Material/Drugs/Raloxifene.md",
       "sha256": "cc66e633f05596842d00da5dc6bc043dc509a5724287a0fcbb4b0f68473830cc"
     },
     {
-      "path": "Repro/Study Material/Drugs/Tamoxifen.md",
+      "path": "Repro/Other/Study Material/Drugs/Tamoxifen.md",
       "sha256": "a46c05d545e419dc1edbdee9d58d1ec235f9686aa2a4f3da5ac059527d4de685"
     },
     {
-      "path": "Repro/Study Material/Drugs/Repro - Tamsulosin.md",
+      "path": "Repro/Other/Study Material/Drugs/Repro - Tamsulosin.md",
       "sha256": "b9abf39d2edc143ae42287e3f394e93d8f1b7a2cfb3c623448398558043e3951"
     },
     {
-      "path": "Repro/Study Material/Drugs/Testosterone.md",
+      "path": "Repro/Other/Study Material/Drugs/Testosterone.md",
       "sha256": "5107e42520db1012335e87a002cbefa319211551f045b0af97f86809b825c109"
     },
     {
-      "path": "Repro/Study Material/Drugs/Trastuzumab.md",
+      "path": "Repro/Other/Study Material/Drugs/Trastuzumab.md",
       "sha256": "eca332813df77cd1f836224e045a4101658be43e3e170c8db9f64312d3b5affb"
     },
     {
-      "path": "Repro/Study Material/Drugs/Trimethoprim-Sulfamethoxazole.md",
+      "path": "Repro/Other/Study Material/Drugs/Trimethoprim-Sulfamethoxazole.md",
       "sha256": "66bb6fe7fd1340c22d3b5e5a51ee1803283e4e70606de58741950f7f110ed371"
     },
     {
-      "path": "Repro/Study Material/Drugs/Trospium.md",
+      "path": "Repro/Other/Study Material/Drugs/Trospium.md",
       "sha256": "522461b7d4f9dba4473991a8397711c396da946d3160ee934469f5258f28d174"
     },
     {
-      "path": "Repro/Study Material/Drugs/Ulipristal Acetate.md",
+      "path": "Repro/Other/Study Material/Drugs/Ulipristal Acetate.md",
       "sha256": "ac8ec6a11099fd7eb56a13ccef3ddc8950c46c3d3697698d2f32ee812eee4824"
     },
     {
-      "path": "Repro/Study Material/Drugs/Veozah.md",
+      "path": "Repro/Other/Study Material/Drugs/Veozah.md",
       "sha256": "e9e5a1ff377bbcca6372db6dc320a1010f7df1445feb142ff15f0ba2a19139c9"
     }
   ],
@@ -262,798 +262,798 @@
   "items": [
     {
       "id": "Drugs-abiraterone-01",
-      "source_note": "Repro/Study Material/Drugs/Abiraterone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Abiraterone.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-abiraterone-02",
-      "source_note": "Repro/Study Material/Drugs/Abiraterone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Abiraterone.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-allopurinol-01",
-      "source_note": "Repro/Study Material/Drugs/Allopurinol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Allopurinol.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-allopurinol-02",
-      "source_note": "Repro/Study Material/Drugs/Allopurinol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Allopurinol.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-androgen-receptor-antagonists-01",
-      "source_note": "Repro/Study Material/Drugs/Androgen Receptor Antagonists.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Androgen Receptor Antagonists.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-androgen-receptor-antagonists-02",
-      "source_note": "Repro/Study Material/Drugs/Androgen Receptor Antagonists.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Androgen Receptor Antagonists.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-aromatase-inhibitors-01",
-      "source_note": "Repro/Study Material/Drugs/Aromatase Inhibitors.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Aromatase Inhibitors.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-aromatase-inhibitors-02",
-      "source_note": "Repro/Study Material/Drugs/Aromatase Inhibitors.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Aromatase Inhibitors.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-bisphosphonates-01",
-      "source_note": "Repro/Study Material/Drugs/Bisphosphonates.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Bisphosphonates.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-bisphosphonates-02",
-      "source_note": "Repro/Study Material/Drugs/Bisphosphonates.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Bisphosphonates.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-botulinum-toxin-a-01",
-      "source_note": "Repro/Study Material/Drugs/Botulinum Toxin A.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Botulinum Toxin A.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-botulinum-toxin-a-02",
-      "source_note": "Repro/Study Material/Drugs/Botulinum Toxin A.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Botulinum Toxin A.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-ceftriaxone-01",
-      "source_note": "Repro/Study Material/Drugs/Ceftriaxone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Ceftriaxone.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-ceftriaxone-02",
-      "source_note": "Repro/Study Material/Drugs/Ceftriaxone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Ceftriaxone.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-ciprofloxacin-01",
-      "source_note": "Repro/Study Material/Drugs/Ciprofloxacin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Ciprofloxacin.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-ciprofloxacin-02",
-      "source_note": "Repro/Study Material/Drugs/Ciprofloxacin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Ciprofloxacin.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-clomiphene-01",
-      "source_note": "Repro/Study Material/Drugs/Clomiphene.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Clomiphene.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-clomiphene-02",
-      "source_note": "Repro/Study Material/Drugs/Clomiphene.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Clomiphene.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-conjugated-estrogens-01",
-      "source_note": "Repro/Study Material/Drugs/Conjugated Estrogens.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Conjugated Estrogens.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-conjugated-estrogens-02",
-      "source_note": "Repro/Study Material/Drugs/Conjugated Estrogens.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Conjugated Estrogens.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-danazol-01",
-      "source_note": "Repro/Study Material/Drugs/Danazol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Danazol.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-danazol-02",
-      "source_note": "Repro/Study Material/Drugs/Danazol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Danazol.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-denosumab-01",
-      "source_note": "Repro/Study Material/Drugs/Denosumab.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Denosumab.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-denosumab-02",
-      "source_note": "Repro/Study Material/Drugs/Denosumab.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Denosumab.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-diethylstilbestrol-01",
-      "source_note": "Repro/Study Material/Drugs/Diethylstilbestrol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Diethylstilbestrol.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-diethylstilbestrol-02",
-      "source_note": "Repro/Study Material/Drugs/Diethylstilbestrol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Diethylstilbestrol.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-doxylamine-and-pyridoxine-01",
-      "source_note": "Repro/Study Material/Drugs/Doxylamine and Pyridoxine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-doxylamine-and-pyridoxine-02",
-      "source_note": "Repro/Study Material/Drugs/Doxylamine and Pyridoxine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-doxylamine-and-pyridoxine-03",
-      "source_note": "Repro/Study Material/Drugs/Doxylamine and Pyridoxine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine.md",
       "source_excerpt": "Distinguishing features",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-drospirenone-01",
-      "source_note": "Repro/Study Material/Drugs/Drospirenone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Drospirenone.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-drospirenone-02",
-      "source_note": "Repro/Study Material/Drugs/Drospirenone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Drospirenone.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-duloxetine-01",
-      "source_note": "Repro/Study Material/Drugs/Duloxetine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Duloxetine.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-duloxetine-02",
-      "source_note": "Repro/Study Material/Drugs/Duloxetine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Duloxetine.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-dutasteride-01",
-      "source_note": "Repro/Study Material/Drugs/Dutasteride.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Dutasteride.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-dutasteride-02",
-      "source_note": "Repro/Study Material/Drugs/Dutasteride.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Dutasteride.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-elinzanetant-01",
-      "source_note": "Repro/Study Material/Drugs/Elinzanetant.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Elinzanetant.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-elinzanetant-02",
-      "source_note": "Repro/Study Material/Drugs/Elinzanetant.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Elinzanetant.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-estradiol-01",
-      "source_note": "Repro/Study Material/Drugs/Estradiol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Estradiol.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-estradiol-02",
-      "source_note": "Repro/Study Material/Drugs/Estradiol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Estradiol.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-ethinyl-estradiol-01",
-      "source_note": "Repro/Study Material/Drugs/Ethinyl Estradiol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Ethinyl Estradiol.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-ethinyl-estradiol-02",
-      "source_note": "Repro/Study Material/Drugs/Ethinyl Estradiol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Ethinyl Estradiol.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-finasteride-01",
-      "source_note": "Repro/Study Material/Drugs/Finasteride.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Finasteride.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-finasteride-02",
-      "source_note": "Repro/Study Material/Drugs/Finasteride.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Finasteride.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-fosfomycin-01",
-      "source_note": "Repro/Study Material/Drugs/Fosfomycin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Fosfomycin.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-fosfomycin-02",
-      "source_note": "Repro/Study Material/Drugs/Fosfomycin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Fosfomycin.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-fulvestrant-01",
-      "source_note": "Repro/Study Material/Drugs/Fulvestrant.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Fulvestrant.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-fulvestrant-02",
-      "source_note": "Repro/Study Material/Drugs/Fulvestrant.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Fulvestrant.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-goserelin-01",
-      "source_note": "Repro/Study Material/Drugs/Goserelin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Goserelin.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-goserelin-02",
-      "source_note": "Repro/Study Material/Drugs/Goserelin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Goserelin.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydralazine-01",
-      "source_note": "Repro/Study Material/Drugs/Hydralazine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Hydralazine.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydralazine-02",
-      "source_note": "Repro/Study Material/Drugs/Hydralazine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Hydralazine.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-01",
-      "source_note": "Repro/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydrochlorothiazide-02",
-      "source_note": "Repro/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Repro - Hydrochlorothiazide.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydroxyprogesterone-caproate-01",
-      "source_note": "Repro/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-hydroxyprogesterone-caproate-02",
-      "source_note": "Repro/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Hydroxyprogesterone Caproate.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-labetalol-01",
-      "source_note": "Repro/Study Material/Drugs/Labetalol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Labetalol.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-labetalol-02",
-      "source_note": "Repro/Study Material/Drugs/Labetalol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Labetalol.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-leuprolide-01",
-      "source_note": "Repro/Study Material/Drugs/Leuprolide.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Leuprolide.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-leuprolide-02",
-      "source_note": "Repro/Study Material/Drugs/Leuprolide.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Leuprolide.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-levonorgestrel-01",
-      "source_note": "Repro/Study Material/Drugs/Levonorgestrel.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Levonorgestrel.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-levonorgestrel-02",
-      "source_note": "Repro/Study Material/Drugs/Levonorgestrel.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Levonorgestrel.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-magnesium-sulfate-01",
-      "source_note": "Repro/Study Material/Drugs/Magnesium Sulfate.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Magnesium Sulfate.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-magnesium-sulfate-02",
-      "source_note": "Repro/Study Material/Drugs/Magnesium Sulfate.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Magnesium Sulfate.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-medroxyprogesterone-acetate-01",
-      "source_note": "Repro/Study Material/Drugs/Medroxyprogesterone Acetate.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Medroxyprogesterone Acetate.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-medroxyprogesterone-acetate-02",
-      "source_note": "Repro/Study Material/Drugs/Medroxyprogesterone Acetate.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Medroxyprogesterone Acetate.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-menopausal-hormone-therapy-01",
-      "source_note": "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-menopausal-hormone-therapy-02",
-      "source_note": "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-menopausal-hormone-therapy-03",
-      "source_note": "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy.md",
       "source_excerpt": "R30 adds on indication, timing, and contraindications",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-methyldopa-01",
-      "source_note": "Repro/Study Material/Drugs/Methyldopa.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Methyldopa.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-methyldopa-02",
-      "source_note": "Repro/Study Material/Drugs/Methyldopa.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Methyldopa.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-mifepristone-01",
-      "source_note": "Repro/Study Material/Drugs/Repro - Mifepristone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Repro - Mifepristone.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-mifepristone-02",
-      "source_note": "Repro/Study Material/Drugs/Repro - Mifepristone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Repro - Mifepristone.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-mirabegron-01",
-      "source_note": "Repro/Study Material/Drugs/Mirabegron.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Mirabegron.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-mirabegron-02",
-      "source_note": "Repro/Study Material/Drugs/Mirabegron.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Mirabegron.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-misoprostol-01",
-      "source_note": "Repro/Study Material/Drugs/Misoprostol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Misoprostol.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-misoprostol-02",
-      "source_note": "Repro/Study Material/Drugs/Misoprostol.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Misoprostol.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-nifedipine-01",
-      "source_note": "Repro/Study Material/Drugs/Nifedipine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Nifedipine.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-nifedipine-02",
-      "source_note": "Repro/Study Material/Drugs/Nifedipine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Nifedipine.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "6. Drugs for pregnancy hypertension and nausea",
       "status": "mapped"
     },
     {
       "id": "Drugs-nitrofurantoin-01",
-      "source_note": "Repro/Study Material/Drugs/Nitrofurantoin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Nitrofurantoin.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-nitrofurantoin-02",
-      "source_note": "Repro/Study Material/Drugs/Nitrofurantoin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Nitrofurantoin.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-norethindrone-01",
-      "source_note": "Repro/Study Material/Drugs/Norethindrone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Norethindrone.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-norethindrone-02",
-      "source_note": "Repro/Study Material/Drugs/Norethindrone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Norethindrone.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-norgestrel-01",
-      "source_note": "Repro/Study Material/Drugs/Norgestrel.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Norgestrel.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-norgestrel-02",
-      "source_note": "Repro/Study Material/Drugs/Norgestrel.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Norgestrel.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-oxybutynin-01",
-      "source_note": "Repro/Study Material/Drugs/Oxybutynin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Oxybutynin.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-oxybutynin-02",
-      "source_note": "Repro/Study Material/Drugs/Oxybutynin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Oxybutynin.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-paroxetine-01",
-      "source_note": "Repro/Study Material/Drugs/Paroxetine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Paroxetine.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-paroxetine-02",
-      "source_note": "Repro/Study Material/Drugs/Paroxetine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Paroxetine.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-pembrolizumab-01",
-      "source_note": "Repro/Study Material/Drugs/Pembrolizumab.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Pembrolizumab.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-pembrolizumab-02",
-      "source_note": "Repro/Study Material/Drugs/Pembrolizumab.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Pembrolizumab.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-phenazopyridine-01",
-      "source_note": "Repro/Study Material/Drugs/Phenazopyridine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Phenazopyridine.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-phenazopyridine-02",
-      "source_note": "Repro/Study Material/Drugs/Phenazopyridine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Phenazopyridine.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-phenylephrine-01",
-      "source_note": "Repro/Study Material/Drugs/Phenylephrine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Phenylephrine.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-phenylephrine-02",
-      "source_note": "Repro/Study Material/Drugs/Phenylephrine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Phenylephrine.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-pseudoephedrine-01",
-      "source_note": "Repro/Study Material/Drugs/Pseudoephedrine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Pseudoephedrine.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-pseudoephedrine-02",
-      "source_note": "Repro/Study Material/Drugs/Pseudoephedrine.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Pseudoephedrine.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-raloxifene-01",
-      "source_note": "Repro/Study Material/Drugs/Raloxifene.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Raloxifene.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-raloxifene-02",
-      "source_note": "Repro/Study Material/Drugs/Raloxifene.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Raloxifene.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-tamoxifen-01",
-      "source_note": "Repro/Study Material/Drugs/Tamoxifen.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Tamoxifen.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-tamoxifen-02",
-      "source_note": "Repro/Study Material/Drugs/Tamoxifen.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Tamoxifen.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "3. SERMs, antiestrogens, and aromatase inhibitors",
       "status": "mapped"
     },
     {
       "id": "Drugs-tamsulosin-01",
-      "source_note": "Repro/Study Material/Drugs/Repro - Tamsulosin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Repro - Tamsulosin.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-tamsulosin-02",
-      "source_note": "Repro/Study Material/Drugs/Repro - Tamsulosin.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Repro - Tamsulosin.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-testosterone-01",
-      "source_note": "Repro/Study Material/Drugs/Testosterone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Testosterone.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-testosterone-02",
-      "source_note": "Repro/Study Material/Drugs/Testosterone.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Testosterone.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-trastuzumab-01",
-      "source_note": "Repro/Study Material/Drugs/Trastuzumab.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Trastuzumab.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-trastuzumab-02",
-      "source_note": "Repro/Study Material/Drugs/Trastuzumab.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Trastuzumab.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "4. Androgen axis, GnRH agonists, and targeted cancer therapy",
       "status": "mapped"
     },
     {
       "id": "Drugs-trimethoprim-sulfamethoxazole-01",
-      "source_note": "Repro/Study Material/Drugs/Trimethoprim-Sulfamethoxazole.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Trimethoprim-Sulfamethoxazole.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Urinary infection, stones, and symptom relief",
       "status": "mapped"
     },
     {
       "id": "Drugs-trimethoprim-sulfamethoxazole-02",
-      "source_note": "Repro/Study Material/Drugs/Trimethoprim-Sulfamethoxazole.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Trimethoprim-Sulfamethoxazole.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "1. Estrogens, progestins, and androgens",
       "status": "mapped"
     },
     {
       "id": "Drugs-trospium-01",
-      "source_note": "Repro/Study Material/Drugs/Trospium.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Trospium.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-trospium-02",
-      "source_note": "Repro/Study Material/Drugs/Trospium.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Trospium.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "8. Bladder storage and outlet drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-ulipristal-acetate-01",
-      "source_note": "Repro/Study Material/Drugs/Ulipristal Acetate.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Ulipristal Acetate.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-ulipristal-acetate-02",
-      "source_note": "Repro/Study Material/Drugs/Ulipristal Acetate.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Ulipristal Acetate.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "2. Emergency contraception and progesterone receptor drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-veozah-01",
-      "source_note": "Repro/Study Material/Drugs/Veozah.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Veozah.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"
     },
     {
       "id": "Drugs-veozah-02",
-      "source_note": "Repro/Study Material/Drugs/Veozah.md",
+      "source_note": "Repro/Other/Study Material/Drugs/Veozah.md",
       "source_excerpt": "Mechanism and use as taught",
       "destination_heading": "5. Menopause therapy and bone drugs",
       "status": "mapped"

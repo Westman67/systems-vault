@@ -26,10 +26,10 @@ cssclasses:
   - [[Repro/Study Material/Integration/Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology|Male GU Pathology, Testicular-Prostate Neoplasia, and Lower Urinary Tract Pharmacology]]
 
 > [!note]- Reference & archive layers
-> - [[Repro/Lecture/Repro - Lecture Index|Lecture Index]] · [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
-> - [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]] · [[Repro/Study Material/Integration/Completed/Repro Integration - Completed|Completed Integration]]
-> - [[Repro/Study Material/Conditions/Comparator/Repro - Cancer Molecular Markers Chart|Cancer Molecular Markers Chart]] · [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
-> - [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+> - [[Repro/Lecture/Repro - Lecture Index|Lecture Index]] · [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]
+> - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]] · [[Repro/Study Material/Integration/Completed/Repro Integration - Completed|Completed Integration]]
+> - [[Repro/Study Material/Conditions/Comparator/Repro - Cancer Molecular Markers Chart|Cancer Molecular Markers Chart]] · [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]]
+> - [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
 > - `Repro/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures
@@ -107,5 +107,5 @@ Source *R0 Weekly Schedule* (`Weeks 1–4`).
 - Pregnancy GFR/BP adaptations, glomerular endotheliosis, nephrolithiasis, RCC varicocele, and UTIs link to [[Renal/Renal Hub|Renal]]
 - Fetal-to-neonatal circulatory shunts, maternal hemodynamics, VTE risk, and pregnancy antihypertensives link to [[Cardiovascular/Cardiovascular Hub|Cardiovascular]]
 - Maternal respiratory alkalosis of pregnancy, neonatal RDS/surfactant, and choriocarcinoma/GCT lung metastases link to [[Pulmonary/Pulmonary Hub|Pulmonary]]
-- Link to the sibling system instead of duplicating its notes
 - **`TORCHeS` congenital infections (`MB33`), Group B *Streptococcus* maternal prophylaxis (`MB8`), `STI` differential (`MB25`), and RhD alloimmunization (`RhIG`, `IM18`/`IM24`) link to [[Immunology/Immunology Hub|Immunology]] and [[Microbiology/Microbiology Hub|Microbiology]]**
+- Link to the sibling system instead of duplicating its notes

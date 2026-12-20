@@ -453,12 +453,12 @@ Read approximately from the graph, blood glucose starts near 90 mg/dL, cortisol 
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Physiology|Physiology Topic]]
-- [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]]
-- [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]]
-- [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]]
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
+- [[Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]]
+- [[Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]]
+- [[Endo/Other/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH IGF-1 Growth and Metabolic Actions]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite]]

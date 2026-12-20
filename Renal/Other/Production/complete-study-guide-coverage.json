@@ -1,5 +1,5 @@
 {
-  "input_path": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+  "input_path": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
   "input_sha256": "2167fd53df783663795efdf214fc2777d06379b38ac8104dd62965e0b44f8e5f",
   "output_path": "Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md",
   "output_sha256": "6e07439d226d510bf7eecc481070bfe652cc1ad4b2b2f7a4c1460ae52b63487a",
@@ -88,7 +88,7 @@
       "id": "R12-11",
       "source_marker": "R12",
       "source_line": 55,
-      "source_excerpt": "Review [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], and",
+      "source_excerpt": "Review [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], [[Renal/Other/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], and",
       "destination_heading": "7. Acid–base reasoning and disorders",
       "status": "mapped"
     },
@@ -168,7 +168,7 @@
       "id": "R13-10",
       "source_marker": "R13",
       "source_line": 76,
-      "source_excerpt": "Review [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]], [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Blad",
+      "source_excerpt": "Review [[Renal/Other/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]], [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|Micturition and Blad",
       "destination_heading": "3. Filtration, clearance, flow, and resistance",
       "status": "mapped"
     },
@@ -232,7 +232,7 @@
       "id": "R11-08",
       "source_marker": "R11",
       "source_line": 97,
-      "source_excerpt": "Review [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]] and [[Renal/Lecture/R11 Micturition (Self-Study) - Detailed Notes|R11",
+      "source_excerpt": "Review [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]] and [[Renal/Lecture/R11 Micturition (Self-Study) - Detailed Notes|R11",
       "destination_heading": "8. Bladder storage, voiding, and lesion localization",
       "status": "mapped"
     },
@@ -304,7 +304,7 @@
       "id": "R8-09",
       "source_marker": "R8",
       "source_line": 118,
-      "source_excerpt": "Review [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]], [[Renal/Study Material/Concepts/Free Water Clearance|Free Water Clearance]], [[Renal/",
+      "source_excerpt": "Review [[Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and aquaporins]], [[Renal/Other/Study Material/Concepts/Free Water Clearance|Free Water Clearance]], [[Renal/",
       "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
       "status": "mapped"
     },
@@ -504,7 +504,7 @@
       "id": "R2-10",
       "source_marker": "R2",
       "source_line": 179,
-      "source_excerpt": "Review [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]], [[Renal/Study Material/Integration/From Osmoles to Volume Contra",
+      "source_excerpt": "Review [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]], [[Renal/Study Material/Integration/From Osmoles to Volume Contra",
       "destination_heading": "2. Compartments, losses, and effective arterial filling",
       "status": "mapped"
     },
@@ -600,7 +600,7 @@
       "id": "R3-12",
       "source_marker": "R3",
       "source_line": 204,
-      "source_excerpt": "Use [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]], [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Ren",
+      "source_excerpt": "Use [[Renal/Other/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]], [[Renal/Other/Study Material/Concepts/Renal Clearance and Solute Handling|Ren",
       "destination_heading": "3. Filtration, clearance, flow, and resistance",
       "status": "mapped"
     },
@@ -792,7 +792,7 @@
       "id": "R4-14",
       "source_marker": "R4",
       "source_line": 256,
-      "source_excerpt": "Use [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]], [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration ",
+      "source_excerpt": "Use [[Renal/Other/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]], [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration ",
       "destination_heading": "3. Filtration, clearance, flow, and resistance",
       "status": "mapped"
     },
@@ -992,7 +992,7 @@
       "id": "R9-08",
       "source_marker": "R9",
       "source_line": 318,
-      "source_excerpt": "Study [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], and ",
+      "source_excerpt": "Study [[Renal/Other/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]], [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]], and ",
       "destination_heading": "7. Acid–base reasoning and disorders",
       "status": "mapped"
     },
@@ -1064,7 +1064,7 @@
       "id": "R10-09",
       "source_marker": "R10",
       "source_line": 337,
-      "source_excerpt": "Related retrieval: [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid/EABV]] · [[Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|TGF]] ·",
+      "source_excerpt": "Related retrieval: [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid/EABV]] · [[Renal/Other/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|TGF]] ·",
       "destination_heading": "5. Medullary gradient, distal delivery, K⁺, and water",
       "status": "mapped"
     },
@@ -1120,7 +1120,7 @@
       "id": "R16-07",
       "source_marker": "R16",
       "source_line": 86,
-      "source_excerpt": "Review [[Renal/Lecture/R16 Diuretics I (Pharmacology) - Detailed Notes.md|R16 detailed notes]], [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diureti",
+      "source_excerpt": "Review [[Renal/Lecture/R16 Diuretics I (Pharmacology) - Detailed Notes.md|R16 detailed notes]], [[Renal/Other/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diureti",
       "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
       "status": "mapped"
     },
@@ -1184,7 +1184,7 @@
       "id": "R17-08",
       "source_marker": "R17",
       "source_line": 105,
-      "source_excerpt": "Review [[Renal/Lecture/R17 Diuretics II (Pharmacology) - Detailed Notes.md|R17 detailed notes]], [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuret",
+      "source_excerpt": "Review [[Renal/Lecture/R17 Diuretics II (Pharmacology) - Detailed Notes.md|R17 detailed notes]], [[Renal/Other/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuret",
       "destination_heading": "11. Diuretics, medication toxicity, and treatment traps",
       "status": "mapped"
     },
@@ -1264,7 +1264,7 @@
       "id": "R14-10",
       "source_marker": "R14",
       "source_line": 127,
-      "source_excerpt": "Review [[Renal/Study Material/Concepts/Renal Biopsy Modalities|biopsy modalities]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|nephritic versus nephro",
+      "source_excerpt": "Review [[Renal/Other/Study Material/Concepts/Renal Biopsy Modalities|biopsy modalities]], [[Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations|nephritic versus nephro",
       "destination_heading": "9. Localize renal injury before assigning etiology",
       "status": "mapped"
     },
@@ -1352,7 +1352,7 @@
       "id": "R15-11",
       "source_marker": "R15",
       "source_line": 452,
-      "source_excerpt": "For mechanisms and cross-lecture localization, use [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] and [[Renal/Study Material/Inte",
+      "source_excerpt": "For mechanisms and cross-lecture localization, use [[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] and [[Renal/Study Material/Inte",
       "destination_heading": "9. Localize renal injury before assigning etiology",
       "status": "mapped"
     },
@@ -1976,7 +1976,7 @@
       "id": "R25-09",
       "source_marker": "R25",
       "source_line": 622,
-      "source_excerpt": "Further retrieval: [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contou",
+      "source_excerpt": "Further retrieval: [[Renal/Other/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contou",
       "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
       "status": "mapped"
     },
@@ -2040,7 +2040,7 @@
       "id": "R26-08",
       "source_marker": "R26",
       "source_line": 642,
-      "source_excerpt": "Further retrieval: [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and ",
+      "source_excerpt": "Further retrieval: [[Renal/Other/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and ",
       "destination_heading": "6. Disorders of water, sodium, potassium, calcium, and magnesium",
       "status": "mapped"
     },
@@ -2320,7 +2320,7 @@
       "id": "R31-09",
       "source_marker": "R31",
       "source_line": 724,
-      "source_excerpt": "Drug anchors: [[Renal/Study Material/Drugs/Losartan|losartan]], [[Renal/Study Material/Drugs/Sparsentan|sparsentan]], [[Renal/Study Material/Drugs/Daprodustat|daprodustat]], [[Rena",
+      "source_excerpt": "Drug anchors: [[Renal/Other/Study Material/Drugs/Losartan|losartan]], [[Renal/Other/Study Material/Drugs/Sparsentan|sparsentan]], [[Renal/Other/Study Material/Drugs/Daprodustat|daprodustat]], [[Rena",
       "destination_heading": "12. CKD complications and renal replacement",
       "status": "mapped"
     },
@@ -2592,7 +2592,7 @@
       "id": "R33-08",
       "source_marker": "R33",
       "source_line": 800,
-      "source_excerpt": "Review [[Renal/Lecture/R33 Stones & Obstruction (Urology) - Detailed Notes.md|R33 detailed notes]] and [[Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone",
+      "source_excerpt": "Review [[Renal/Lecture/R33 Stones & Obstruction (Urology) - Detailed Notes.md|R33 detailed notes]] and [[Renal/Other/Study Material/Concepts/Stone Type and Urine Chemistry.md|Stone",
       "destination_heading": "10. Anatomy, imaging, obstruction, stones, and masses",
       "status": "mapped"
     },

@@ -919,14 +919,14 @@ flowchart TD
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Physiology|Physiology Topic]]
-- [[Endo - Pathology|Pathology Topic]]
-- [[Endo - Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Concepts/Endocrine Gland Histology Recognition|Endocrine Gland Histology Recognition]]
-- [[Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone Processing and Surrogate Markers]]
-- [[Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues|Embryologic Origins of Endocrine Tissues]]
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo/Other/Study Material/Concepts/Endocrine Gland Histology Recognition|Endocrine Gland Histology Recognition]]
+- [[Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone Processing and Surrogate Markers]]
+- [[Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues|Embryologic Origins of Endocrine Tissues]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/EX RXBricks/EX.2 Histology of the Endocrine System - Detailed Notes|EX.2 Histology Brick]]

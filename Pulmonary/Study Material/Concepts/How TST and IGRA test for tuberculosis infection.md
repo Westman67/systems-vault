@@ -59,4 +59,4 @@ A positive screening test must be followed by assessment for active disease befo
 
 ## Connected notes
 - [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 lecture note]]
-- [[Pulmonary - Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care|Diagnostics P15]]

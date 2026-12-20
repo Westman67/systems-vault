@@ -141,7 +141,7 @@ cssclasses:
 - Plasma includes protein, interstitial fluid has much less, and ICF is rich in K⁺, Mg²⁺, proteins, and organic phosphates
 - Composition differs even when total osmolality equilibrates, because water crosses most cell membranes readily
 - The RLS p. 21 labels its equilibrium as 290 mOsm/L while the plot axis and transcript use mOsm/kg H₂O · retain the source’s unit inconsistency and use *osmolality* for the per-kg value
-- The Lecture Slides annotation distinguishes osmoles, mOsm/kg osmolality, mOsm/L osmolarity, and mEq/L charge concentration · [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|R1’s concept]] has the fuller worked explanation. (RLS pp. 18–21 · transcript Part 4 p. 1 · Lecture Slides pp. 13–15.)
+- The Lecture Slides annotation distinguishes osmoles, mOsm/kg osmolality, mOsm/L osmolarity, and mEq/L charge concentration · [[Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|R1’s concept]] has the fuller worked explanation. (RLS pp. 18–21 · transcript Part 4 p. 1 · Lecture Slides pp. 13–15.)
 
 ### Infusions and compartment shifts
 
@@ -241,4 +241,4 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] · [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] · [[Renal/Study Material/Integration/From Osmoles to Volume Contraction|From Osmoles to Volume Contraction]] · [[Renal - Lecture Index|Renal - Lecture Index]]

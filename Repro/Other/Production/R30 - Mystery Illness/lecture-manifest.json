@@ -55,25 +55,25 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R30 Mystery Illness - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
     "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
     "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
     "drug_comparator": "Repro/Study Material/Drugs/Repro - Drug Comparator.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
-    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "organisms": "Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Physiology.md",
-      "Repro/Study Material/Topics/Repro - Clinical.md",
-      "Repro/Study Material/Topics/Repro - Pharmacology.md"
+      "Repro/Other/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Other/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Flushing Differential by Systemic Cause.md",
-      "Repro/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications.md"
+      "Repro/Other/Study Material/Concepts/Flushing Differential by Systemic Cause.md",
+      "Repro/Other/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications.md"
     ],
     "drugs": [
-      "Repro/Study Material/Drugs/Paroxetine.md",
-      "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md"
+      "Repro/Other/Study Material/Drugs/Paroxetine.md",
+      "Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy.md"
     ],
     "integration": [],
     "condition_comparators": [

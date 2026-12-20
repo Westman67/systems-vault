@@ -1282,14 +1282,14 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Pathology|Pathology Topic]]
-- [[Endo - Diagnostics|Diagnostics Topic]]
-- [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
-- [[Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes|Hypothalamic Nuclei and Lesion Syndromes]]
-- [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]]
-- [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary Secondary and Tertiary Endocrine Disorders]]
+- [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
+- [[Endo/Other/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes|Hypothalamic Nuclei and Lesion Syndromes]]
+- [[Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]]
+- [[Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary Secondary and Tertiary Endocrine Disorders]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes|EX.4 Hypothalamic-Pituitary Axis Brick]]

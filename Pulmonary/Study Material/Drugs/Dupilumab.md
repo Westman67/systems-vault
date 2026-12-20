@@ -52,7 +52,7 @@ P33 presents dupilumab as a severe chronic-rhinosinusitis-with-nasal-polyps opti
 
 ## Related links
 - [[P22-23 Drugs Used for Treatment of Asthma and COPD - Detailed Notes|P22-23 lecture note]]
-- [[Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P22-23 Drugs Used for Treatment of Asthma and COPD|Pulmonary Pharmacology]]
 - [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33 lecture note]]
 <!-- lecture:P34:start -->
 ## P34 case-study update

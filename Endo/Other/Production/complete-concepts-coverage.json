@@ -4,259 +4,259 @@
   "layer": "Concepts",
   "input_notes": [
     {
-      "path": "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
+      "path": "Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
       "sha256": "cfbe8086d0d9ad339c6ddf76a986b30f413cda9433c0108ca2f1c2c0395fecd8"
     },
     {
-      "path": "Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
+      "path": "Endo/Other/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
       "sha256": "faf847ecc4c81aa4a12b9c67e93c6c7a39bcd9dff25539b00793684c774dfb0b"
     },
     {
-      "path": "Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
+      "path": "Endo/Other/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
       "sha256": "d57c0c5fcea2fcde71936a990c073d705bbfc11609c69768f5de0a10dc977da7"
     },
     {
-      "path": "Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
+      "path": "Endo/Other/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
       "sha256": "2c6a7204c0369874b1c39d65c452a553d6d013a73ef78fb7620cfba1146b9846"
     },
     {
-      "path": "Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
+      "path": "Endo/Other/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
       "sha256": "c48153a6f5f74ac616a31fe669eb6d90b789e3d3eba68f0910c5ce65a9776523"
     },
     {
-      "path": "Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
+      "path": "Endo/Other/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
       "sha256": "8b31aee2d48ef95efd982acd842e39073a05746a0981690956f3ad27a051012e"
     },
     {
-      "path": "Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
+      "path": "Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
       "sha256": "12bf7f63971f3efb197c5e4a4d82303602f259d1924ffecea34e555052a311fb"
     },
     {
-      "path": "Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
+      "path": "Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
       "sha256": "32eae41b94cc734a2bd01c586eb52967985af2099e281494b41237a0ee211317"
     },
     {
-      "path": "Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
+      "path": "Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
       "sha256": "f2b31198a7b2b14903fa2de7d89950ee37b443952923d5843b65c03245db3476"
     },
     {
-      "path": "Endo/Study Material/Concepts/BMI Limits and Body Composition.md",
+      "path": "Endo/Other/Study Material/Concepts/BMI Limits and Body Composition.md",
       "sha256": "688c3279c53118125f11087d0823c83d26ff3ae8d3def690882ac17bee61bf50"
     },
     {
-      "path": "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "path": "Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
       "sha256": "bab0a0d49b23dc7b95befce0028b30636971fe3ae0c86f2d5b10c3bd20a2c4f7"
     },
     {
-      "path": "Endo/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
+      "path": "Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
       "sha256": "9c740638accd463cf65c98b4a4f34915dadf0e3cd0ebab066dd7440abf581df3"
     },
     {
-      "path": "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "path": "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md",
       "sha256": "c8534654e5229387aa5571f5a84acbfa254b0b435a0ae36b354461f6e4e3dda1"
     },
     {
-      "path": "Endo/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
+      "path": "Endo/Other/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
       "sha256": "711f19bf48e0090863acac4ec80b53546155a33958afe1bee38d44deae43702f"
     },
     {
-      "path": "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
+      "path": "Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
       "sha256": "7bc0392a4d3327ae30b4f957e8150ec6c2e49689ac9e994911acb6f45f680858"
     },
     {
-      "path": "Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
+      "path": "Endo/Other/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
       "sha256": "49f7dc20bacfc62bd7b783b17f85e444584c431ab6d976d0e581a80dfb451232"
     },
     {
-      "path": "Endo/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
+      "path": "Endo/Other/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
       "sha256": "31763f35a18f6498c7e108e8e58ab98fbf250eacee91b94824f09bc7056d8ba8"
     },
     {
-      "path": "Endo/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
+      "path": "Endo/Other/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
       "sha256": "cc68b87cce88a771fbefaabfecb4ae4d9cc17a16b6fc2936a42f083fd13de295"
     },
     {
-      "path": "Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
+      "path": "Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
       "sha256": "018e72cd9a6ba375b62992f17b7111075437fbd39dc4f658462c854afb811627"
     },
     {
-      "path": "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "path": "Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
       "sha256": "37b4e0c22eedec1379b7fc2bb88d2549c97ad7f2cbb6dfe9aebe998eeecfbafc"
     },
     {
-      "path": "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
+      "path": "Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
       "sha256": "7f6fa1db0ac1750a9b95a4e24fee7db2a191903d086723e37bb8305c30b08df9"
     },
     {
-      "path": "Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
+      "path": "Endo/Other/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
       "sha256": "ecc61af0bd7bfaca9899157d71fbfdca26b073e49f57a5299be5cf347b3f533a"
     },
     {
-      "path": "Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
+      "path": "Endo/Other/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
       "sha256": "edd0da8cfee45e7af639c3cd72c3e6c0f68f4c9896011144f6dae52e31e67b28"
     },
     {
-      "path": "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "path": "Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
       "sha256": "508a29249c7ab63265ce26a66aaf6418a516d5dbe28c916268d31d3dd9a842bd"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "path": "Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
       "sha256": "423dc519cbde36c77f758d82bf586ce1bd7f4e623d3504feb995a83aa6fdb81b"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
+      "path": "Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
       "sha256": "d2c7c11016bc5bbd67d59310dc1c6c3962ad8e8c550e52714925d4e3f5fe6f63"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hormone Resistance Mechanisms.md",
+      "path": "Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms.md",
       "sha256": "44d66203f86ecc9c51916afce2de32064babae083c3424dd3fc357b8b7bec6eb"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md",
+      "path": "Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms.md",
       "sha256": "89c85007921f6629be9a452412ccb4b8e156a09b9a3c74e8a1c6f61b5e802e59"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
+      "path": "Endo/Other/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
       "sha256": "81d3c57f69d40ad844db0fec66d7cc83901ed7766d86f44874c640f456a02c59"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hypocalcemia Causes and Management.md",
+      "path": "Endo/Other/Study Material/Concepts/Hypocalcemia Causes and Management.md",
       "sha256": "041644f481f2b38cc23eb36847bd5fc4ced42a5209d7f15763ad0ef2060d53e6"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
+      "path": "Endo/Other/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
       "sha256": "3f9138f1e04268984de4b09595358191a9da4dd1e2fef87f827d07e4a93d7472"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
+      "path": "Endo/Other/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
       "sha256": "246afc136e5afa686252f3eabe1b693f70375351de04069ee36b0d11cf6f96a6"
     },
     {
-      "path": "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "path": "Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
       "sha256": "cfc1d3dc7826f55ef7e7487c8ad5e6f70f429e97b6d84e8a9939fd33f8ed4854"
     },
     {
-      "path": "Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
+      "path": "Endo/Other/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
       "sha256": "6aeb5aa4c274c72f68a3729ec2282dcb5864739d4b6f6283d7a92a4c8902255b"
     },
     {
-      "path": "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
+      "path": "Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
       "sha256": "061d2b5fec94dd5e641362e3386a9d735963601859e5bfeef323667215adcbfb"
     },
     {
-      "path": "Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
+      "path": "Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
       "sha256": "199b2881406747afa98bb248fb01e6869192fc08720ed980c7940c164d8e6137"
     },
     {
-      "path": "Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
+      "path": "Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
       "sha256": "38bde5476534f8337e2c2cf4f91ddf0015168f29bea20d14cfee991187dcad6c"
     },
     {
-      "path": "Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
+      "path": "Endo/Other/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
       "sha256": "89322e5cf6a9e014ef7cf9d4b0035ae2636fb0fade2e9ffc9a7346ea31ae926b"
     },
     {
-      "path": "Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
+      "path": "Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
       "sha256": "b88eb1a08739151df2a29df56b9149e0f7aac89102cdf7a1c201017a051e8e5f"
     },
     {
-      "path": "Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
+      "path": "Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
       "sha256": "8f3778d92faf028dbdf101883b3c7a3e96484d0c05d5c8a49353e8f18e90cb7d"
     },
     {
-      "path": "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
+      "path": "Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
       "sha256": "e5d29a733d244b62faf6a5c9c42ee7f8ebaecf7e3bd8bb3fb8127004a4fa7502"
     },
     {
-      "path": "Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
+      "path": "Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
       "sha256": "cad61297b82813910f44ebba76c8bfd0153e612b667e6024b18279357fa460a8"
     },
     {
-      "path": "Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
+      "path": "Endo/Other/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
       "sha256": "c51714cce038d3a46c6711e8640643d113adc71d7f503422fc61b29b65211685"
     },
     {
-      "path": "Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
+      "path": "Endo/Other/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
       "sha256": "4090be7a103bc9c95fec2659a24170768d21d4ff97d2f6f38d22f4153457ebdb"
     },
     {
-      "path": "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
+      "path": "Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
       "sha256": "c2afc93f1f694b026a943bc553eea7a715f1c2afb8dbc7f3b70f47a8e3fd3f2f"
     },
     {
-      "path": "Endo/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
+      "path": "Endo/Other/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
       "sha256": "190f25c03b2dea54ce441f1624303dcaca38e3f5aceaceb3caed557b3dc8529c"
     },
     {
-      "path": "Endo/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
+      "path": "Endo/Other/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
       "sha256": "1feb334a82d49de616b9914dab010311cfb3de50d80412a34da062a848f50291"
     },
     {
-      "path": "Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
+      "path": "Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
       "sha256": "1cd5955b235d0f548fb596d8125976d29fbb395b43e78948f7d8635088660a7e"
     },
     {
-      "path": "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
+      "path": "Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
       "sha256": "7866f2a92ea8a4ce0970ae3f0d7bcc5c2208780505d89997bdc7641a911b723d"
     },
     {
-      "path": "Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
+      "path": "Endo/Other/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
       "sha256": "bdfb5a33b0e229b041c24edf36de37e3899580d46da0297803b9d7bd5018c174"
     },
     {
-      "path": "Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
+      "path": "Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
       "sha256": "0dad335a1c8ca789d42f9219f77f3c7230412491a96ce6a21c5b1bb8b118c78c"
     },
     {
-      "path": "Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
+      "path": "Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
       "sha256": "90d6d7c0d78923ce7679f936bc7f27985657fb17ff2ccd93ebaa9a86b3fe52d4"
     },
     {
-      "path": "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
+      "path": "Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
       "sha256": "805c89482e54d5100e013d4a5ece88a0f8ddf2e209f04672edd302584076bb19"
     },
     {
-      "path": "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
+      "path": "Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
       "sha256": "23e579330d4b245d2cb03996f6d3f75c26e9b396b234030750a663f71d31e2d0"
     },
     {
-      "path": "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "path": "Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
       "sha256": "b7114a33ab48cb5a6ecc46852d034aed4ffe45c2ac53c7d886b5315dd8219141"
     },
     {
-      "path": "Endo/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
+      "path": "Endo/Other/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
       "sha256": "287cbaae6c216026d1354ea8c44fefa9a90b22d5d8ad55a93757d4383037cdb8"
     },
     {
-      "path": "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "path": "Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
       "sha256": "ee0494ab8402f248d2f841180ac3e3f1e82981ab60f57b24445f67a9ea8fc45f"
     },
     {
-      "path": "Endo/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
+      "path": "Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
       "sha256": "14d740a94f7eec8ee3ae1d7eae30407d6102ac27c9bc5ee7ace1d753c11de98b"
     },
     {
-      "path": "Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
+      "path": "Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
       "sha256": "1c6389ab54d3881158cebc1318755e1d329466725ccdebadad373648d895cfbf"
     },
     {
-      "path": "Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
+      "path": "Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
       "sha256": "5b727c41de539fc8fbe6427fefb32ac6ca1a1678035331ce12fd2f8074f0e0db"
     },
     {
-      "path": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "path": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "sha256": "d490978b12cd2a912f82995efe59ef8bb93f7c7b23bea8c4b9a3e236b8142995"
     },
     {
-      "path": "Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
+      "path": "Endo/Other/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
       "sha256": "d030d9bf95b586166785421177019a64d057e1378c9df3c6c746e9a31b5582bd"
     },
     {
-      "path": "Endo/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
+      "path": "Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
       "sha256": "16bea21ee4735d666dc0b1cf0a79da358292f92b5c8b6188a5876b94d7df9a6d"
     },
     {
-      "path": "Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
+      "path": "Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
       "sha256": "8e3d52e54971a72931353ce701fb35e161a7a7a03d39346c9b89d25112f26771"
     }
   ],
@@ -268,1869 +268,1869 @@
   "items": [
     {
       "id": "Concepts-avp-deficiency-versus-siadh-01",
-      "source_note": "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
+      "source_note": "Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-avp-deficiency-versus-siadh-02",
-      "source_note": "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
+      "source_note": "Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-avp-deficiency-versus-siadh-03",
-      "source_note": "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
+      "source_note": "Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
       "source_excerpt": "Comparison",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-avp-deficiency-versus-siadh-04",
-      "source_note": "Endo/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
+      "source_note": "Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-acromegaly-diagnosis-and-treatment-01",
-      "source_note": "Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-acromegaly-diagnosis-and-treatment-02",
-      "source_note": "Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-acromegaly-diagnosis-and-treatment-03",
-      "source_note": "Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
       "source_excerpt": "Comparison",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-acromegaly-diagnosis-and-treatment-04",
-      "source_note": "Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Acromegaly Diagnosis and Treatment.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-excess-and-insufficiency-pattern-01",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-excess-and-insufficiency-pattern-02",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-excess-and-insufficiency-pattern-03",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
       "source_excerpt": "Comparison",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-excess-and-insufficiency-pattern-04",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-steroidogenesis-and-cah-patterns-01",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-steroidogenesis-and-cah-patterns-02",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-steroidogenesis-and-cah-patterns-03",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
       "source_excerpt": "Comparison",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-steroidogenesis-and-cah-patterns-04",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-trophic-stimulation-and-gland-mo-01",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-trophic-stimulation-and-gland-mo-02",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-trophic-stimulation-and-gland-mo-03",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
       "source_excerpt": "Comparison",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-trophic-stimulation-and-gland-mo-04",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-tumor-malignancy-criteria-and-ne-01",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
       "source_excerpt": "Overview",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-tumor-malignancy-criteria-and-ne-02",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-tumor-malignancy-criteria-and-ne-03",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
       "source_excerpt": "Comparison",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-adrenal-tumor-malignancy-criteria-and-ne-04",
-      "source_note": "Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "6. Adrenal gland",
       "status": "mapped"
     },
     {
       "id": "Concepts-anti-obesity-medication-mechanisms-and-e-01",
-      "source_note": "Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-anti-obesity-medication-mechanisms-and-e-02",
-      "source_note": "Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-anti-obesity-medication-mechanisms-and-e-03",
-      "source_note": "Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
       "source_excerpt": "Comparison",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-anti-obesity-medication-mechanisms-and-e-04",
-      "source_note": "Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-antithyroid-drugs-and-thyroid-hormone-th-01",
-      "source_note": "Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-antithyroid-drugs-and-thyroid-hormone-th-02",
-      "source_note": "Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-antithyroid-drugs-and-thyroid-hormone-th-03",
-      "source_note": "Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
       "source_excerpt": "Comparison",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-antithyroid-drugs-and-thyroid-hormone-th-04",
-      "source_note": "Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-appetite-hormones-and-hypothalamic-nucle-01",
-      "source_note": "Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-appetite-hormones-and-hypothalamic-nucle-02",
-      "source_note": "Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-appetite-hormones-and-hypothalamic-nucle-03",
-      "source_note": "Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
       "source_excerpt": "Comparison",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-appetite-hormones-and-hypothalamic-nucle-04",
-      "source_note": "Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-bmi-limits-and-body-composition-01",
-      "source_note": "Endo/Study Material/Concepts/BMI Limits and Body Composition.md",
+      "source_note": "Endo/Other/Study Material/Concepts/BMI Limits and Body Composition.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-bmi-limits-and-body-composition-02",
-      "source_note": "Endo/Study Material/Concepts/BMI Limits and Body Composition.md",
+      "source_note": "Endo/Other/Study Material/Concepts/BMI Limits and Body Composition.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-bmi-limits-and-body-composition-03",
-      "source_note": "Endo/Study Material/Concepts/BMI Limits and Body Composition.md",
+      "source_note": "Endo/Other/Study Material/Concepts/BMI Limits and Body Composition.md",
       "source_excerpt": "Comparison",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-bmi-limits-and-body-composition-04",
-      "source_note": "Endo/Study Material/Concepts/BMI Limits and Body Composition.md",
+      "source_note": "Endo/Other/Study Material/Concepts/BMI Limits and Body Composition.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-beta-cell-insulin-secretion-and-incretin-01",
-      "source_note": "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-beta-cell-insulin-secretion-and-incretin-02",
-      "source_note": "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-beta-cell-insulin-secretion-and-incretin-03",
-      "source_note": "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
       "source_excerpt": "Trigger sequence",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-beta-cell-insulin-secretion-and-incretin-04",
-      "source_note": "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
       "source_excerpt": "Modifiers",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-beta-cell-insulin-secretion-and-incretin-05",
-      "source_note": "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
       "source_excerpt": "Time course and dose response",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-beta-cell-insulin-secretion-and-incretin-06",
-      "source_note": "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
       "source_excerpt": "Oral versus intravenous glucose",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-beta-cell-insulin-secretion-and-incretin-07",
-      "source_note": "Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-bone-remodeling-and-pth-timing-01",
-      "source_note": "Endo/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-bone-remodeling-and-pth-timing-02",
-      "source_note": "Endo/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-bone-remodeling-and-pth-timing-03",
-      "source_note": "Endo/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-bone-remodeling-and-pth-timing-04",
-      "source_note": "Endo/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-diabetic-complications-and-screening-01",
-      "source_note": "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-diabetic-complications-and-screening-02",
-      "source_note": "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-diabetic-complications-and-screening-03",
-      "source_note": "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md",
       "source_excerpt": "Screening and findings",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-diabetic-complications-and-screening-04",
-      "source_note": "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md",
       "source_excerpt": "Evidence on control",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-diabetic-complications-and-screening-05",
-      "source_note": "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md",
       "source_excerpt": "Case reasoning from E32",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-diabetic-complications-and-screening-06",
-      "source_note": "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md",
       "source_excerpt": "Screening plan from E35",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-diabetic-complications-and-screening-07",
-      "source_note": "Endo/Study Material/Concepts/Diabetic Complications and Screening.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Diabetic Complications and Screening.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-drug-effects-on-endocrine-axes-and-tests-01",
-      "source_note": "Endo/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-drug-effects-on-endocrine-axes-and-tests-02",
-      "source_note": "Endo/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-drug-effects-on-endocrine-axes-and-tests-03",
-      "source_note": "Endo/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
       "source_excerpt": "Tested agents and mechanisms",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-drug-effects-on-endocrine-axes-and-tests-04",
-      "source_note": "Endo/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-embryologic-origins-of-endocrine-tissues-01",
-      "source_note": "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-embryologic-origins-of-endocrine-tissues-02",
-      "source_note": "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-embryologic-origins-of-endocrine-tissues-03",
-      "source_note": "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
       "source_excerpt": "Origin and anomaly map",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-embryologic-origins-of-endocrine-tissues-04",
-      "source_note": "Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-endocrine-case-reasoning-patterns-01",
-      "source_note": "Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-endocrine-case-reasoning-patterns-02",
-      "source_note": "Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-endocrine-case-reasoning-patterns-03",
-      "source_note": "Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
       "source_excerpt": "Comparison",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-endocrine-case-reasoning-patterns-04",
-      "source_note": "Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Endocrine Case Reasoning Patterns.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-endocrine-gland-histology-recognition-01",
-      "source_note": "Endo/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-endocrine-gland-histology-recognition-02",
-      "source_note": "Endo/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-endocrine-gland-histology-recognition-03",
-      "source_note": "Endo/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
       "source_excerpt": "Recognition table",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-endocrine-gland-histology-recognition-04",
-      "source_note": "Endo/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Endocrine Gland Histology Recognition.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-energy-expenditure-and-weight-loss-arith-01",
-      "source_note": "Endo/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-energy-expenditure-and-weight-loss-arith-02",
-      "source_note": "Endo/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-energy-expenditure-and-weight-loss-arith-03",
-      "source_note": "Endo/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
       "source_excerpt": "Comparison",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-energy-expenditure-and-weight-loss-arith-04",
-      "source_note": "Endo/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-familial-hypocalciuric-hypercalcemia-ver-01",
-      "source_note": "Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-familial-hypocalciuric-hypercalcemia-ver-02",
-      "source_note": "Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-familial-hypocalciuric-hypercalcemia-ver-03",
-      "source_note": "Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-familial-hypocalciuric-hypercalcemia-ver-04",
-      "source_note": "Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-feedback-loops-and-hormone-secretion-pat-01",
-      "source_note": "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-feedback-loops-and-hormone-secretion-pat-02",
-      "source_note": "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-feedback-loops-and-hormone-secretion-pat-03",
-      "source_note": "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
       "source_excerpt": "Loop comparison",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-feedback-loops-and-hormone-secretion-pat-04",
-      "source_note": "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
       "source_excerpt": "Rhythm comparison",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-feedback-loops-and-hormone-secretion-pat-05",
-      "source_note": "Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-fuel-use-in-fed-fasting-and-exercise-sta-01",
-      "source_note": "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-fuel-use-in-fed-fasting-and-exercise-sta-02",
-      "source_note": "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-fuel-use-in-fed-fasting-and-exercise-sta-03",
-      "source_note": "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
       "source_excerpt": "Comparison",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-fuel-use-in-fed-fasting-and-exercise-sta-04",
-      "source_note": "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-gh-igf-1-growth-and-metabolic-actions-01",
-      "source_note": "Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
+      "source_note": "Endo/Other/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-gh-igf-1-growth-and-metabolic-actions-02",
-      "source_note": "Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
+      "source_note": "Endo/Other/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-gh-igf-1-growth-and-metabolic-actions-03",
-      "source_note": "Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
+      "source_note": "Endo/Other/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
       "source_excerpt": "Comparison",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-gh-igf-1-growth-and-metabolic-actions-04",
-      "source_note": "Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
+      "source_note": "Endo/Other/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-gnrh-analogs-and-gonadotropin-therapy-01",
-      "source_note": "Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-gnrh-analogs-and-gonadotropin-therapy-02",
-      "source_note": "Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-gnrh-analogs-and-gonadotropin-therapy-03",
-      "source_note": "Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
       "source_excerpt": "Comparison",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-gnrh-analogs-and-gonadotropin-therapy-04",
-      "source_note": "Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-growth-hormone-and-prolactin-physiology-01",
-      "source_note": "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-growth-hormone-and-prolactin-physiology-02",
-      "source_note": "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-growth-hormone-and-prolactin-physiology-03",
-      "source_note": "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
       "source_excerpt": "Comparison",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-growth-hormone-and-prolactin-physiology-04",
-      "source_note": "Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-classes-and-receptor-signaling-p-01",
-      "source_note": "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-classes-and-receptor-signaling-p-02",
-      "source_note": "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-classes-and-receptor-signaling-p-03",
-      "source_note": "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
       "source_excerpt": "Pathway map",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-classes-and-receptor-signaling-p-04",
-      "source_note": "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-integration-in-exercise-and-fuel-01",
-      "source_note": "Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-integration-in-exercise-and-fuel-02",
-      "source_note": "Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-integration-in-exercise-and-fuel-03",
-      "source_note": "Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
       "source_excerpt": "Comparison",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-integration-in-exercise-and-fuel-04",
-      "source_note": "Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-resistance-mechanisms-01",
-      "source_note": "Endo/Study Material/Concepts/Hormone Resistance Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-resistance-mechanisms-02",
-      "source_note": "Endo/Study Material/Concepts/Hormone Resistance Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-resistance-mechanisms-03",
-      "source_note": "Endo/Study Material/Concepts/Hormone Resistance Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms.md",
       "source_excerpt": "Resistance map",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-hormone-resistance-mechanisms-04",
-      "source_note": "Endo/Study Material/Concepts/Hormone Resistance Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypercalcemia-mechanisms-01",
-      "source_note": "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypercalcemia-mechanisms-02",
-      "source_note": "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypercalcemia-mechanisms-03",
-      "source_note": "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypercalcemia-mechanisms-04",
-      "source_note": "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypernatremia-evaluation-and-correction-01",
-      "source_note": "Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypernatremia-evaluation-and-correction-02",
-      "source_note": "Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypernatremia-evaluation-and-correction-03",
-      "source_note": "Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
       "source_excerpt": "Comparison",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypernatremia-evaluation-and-correction-04",
-      "source_note": "Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypernatremia Evaluation and Correction.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypocalcemia-causes-and-management-01",
-      "source_note": "Endo/Study Material/Concepts/Hypocalcemia Causes and Management.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypocalcemia Causes and Management.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypocalcemia-causes-and-management-02",
-      "source_note": "Endo/Study Material/Concepts/Hypocalcemia Causes and Management.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypocalcemia Causes and Management.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypocalcemia-causes-and-management-03",
-      "source_note": "Endo/Study Material/Concepts/Hypocalcemia Causes and Management.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypocalcemia Causes and Management.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypocalcemia-causes-and-management-04",
-      "source_note": "Endo/Study Material/Concepts/Hypocalcemia Causes and Management.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypocalcemia Causes and Management.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypopituitarism-evaluation-and-replaceme-01",
-      "source_note": "Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypopituitarism-evaluation-and-replaceme-02",
-      "source_note": "Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypopituitarism-evaluation-and-replaceme-03",
-      "source_note": "Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
       "source_excerpt": "Comparison",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypopituitarism-evaluation-and-replaceme-04",
-      "source_note": "Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypopituitarism Evaluation and Replacement.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypothalamic-nuclei-and-lesion-syndromes-01",
-      "source_note": "Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypothalamic-nuclei-and-lesion-syndromes-02",
-      "source_note": "Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypothalamic-nuclei-and-lesion-syndromes-03",
-      "source_note": "Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes.md",
       "source_excerpt": "Nucleus map",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypothalamic-pituitary-axis-releasing-an-01",
-      "source_note": "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypothalamic-pituitary-axis-releasing-an-02",
-      "source_note": "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypothalamic-pituitary-axis-releasing-an-03",
-      "source_note": "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
       "source_excerpt": "Axis map",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-hypothalamic-pituitary-axis-releasing-an-04",
-      "source_note": "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-lactation-hormonal-control-and-milk-ejec-01",
-      "source_note": "Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-lactation-hormonal-control-and-milk-ejec-02",
-      "source_note": "Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-lactation-hormonal-control-and-milk-ejec-03",
-      "source_note": "Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
       "source_excerpt": "Comparison",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-lactation-hormonal-control-and-milk-ejec-04",
-      "source_note": "Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-men-syndromes-and-neuroendocrine-tumors--01",
-      "source_note": "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
+      "source_note": "Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-men-syndromes-and-neuroendocrine-tumors--02",
-      "source_note": "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
+      "source_note": "Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-men-syndromes-and-neuroendocrine-tumors--03",
-      "source_note": "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
+      "source_note": "Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-men-syndromes-and-neuroendocrine-tumors--04",
-      "source_note": "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
+      "source_note": "Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-obesity-evaluation-and-clinical-staging-01",
-      "source_note": "Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-obesity-evaluation-and-clinical-staging-02",
-      "source_note": "Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-obesity-evaluation-and-clinical-staging-03",
-      "source_note": "Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
       "source_excerpt": "Comparison",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-obesity-evaluation-and-clinical-staging-04",
-      "source_note": "Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-oral-antihyperglycemic-drug-mechanisms-01",
-      "source_note": "Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-oral-antihyperglycemic-drug-mechanisms-02",
-      "source_note": "Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-oral-antihyperglycemic-drug-mechanisms-03",
-      "source_note": "Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
       "source_excerpt": "Comparison",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-oral-antihyperglycemic-drug-mechanisms-04",
-      "source_note": "Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-osteoporosis-diagnosis-and-treatment-thr-01",
-      "source_note": "Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-osteoporosis-diagnosis-and-treatment-thr-02",
-      "source_note": "Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-osteoporosis-diagnosis-and-treatment-thr-03",
-      "source_note": "Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-osteoporosis-diagnosis-and-treatment-thr-04",
-      "source_note": "Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-osteoporosis-and-paget-disease-drug-ther-01",
-      "source_note": "Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-osteoporosis-and-paget-disease-drug-ther-02",
-      "source_note": "Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-osteoporosis-and-paget-disease-drug-ther-03",
-      "source_note": "Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-osteoporosis-and-paget-disease-drug-ther-04",
-      "source_note": "Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-pomc-derivatives-and-melanocortin-signal-01",
-      "source_note": "Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
+      "source_note": "Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pomc-derivatives-and-melanocortin-signal-02",
-      "source_note": "Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
+      "source_note": "Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pomc-derivatives-and-melanocortin-signal-03",
-      "source_note": "Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
+      "source_note": "Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
       "source_excerpt": "Pathway",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pomc-derivatives-and-melanocortin-signal-04",
-      "source_note": "Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
+      "source_note": "Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pth-calcitriol-and-calcitonin-actions-01",
-      "source_note": "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
+      "source_note": "Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-pth-calcitriol-and-calcitonin-actions-02",
-      "source_note": "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
+      "source_note": "Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-pth-calcitriol-and-calcitonin-actions-03",
-      "source_note": "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
+      "source_note": "Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-pth-calcitriol-and-calcitonin-actions-04",
-      "source_note": "Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
+      "source_note": "Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-parathyroid-tumors-and-familial-hyperpar-01",
-      "source_note": "Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-parathyroid-tumors-and-familial-hyperpar-02",
-      "source_note": "Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-parathyroid-tumors-and-familial-hyperpar-03",
-      "source_note": "Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-parathyroid-tumors-and-familial-hyperpar-04",
-      "source_note": "Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-peptide-and-protein-hormone-pharmacology-01",
-      "source_note": "Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-peptide-and-protein-hormone-pharmacology-02",
-      "source_note": "Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-peptide-and-protein-hormone-pharmacology-03",
-      "source_note": "Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
       "source_excerpt": "Comparison",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-peptide-and-protein-hormone-pharmacology-04",
-      "source_note": "Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Peptide and Protein Hormone Pharmacology.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-pituitary-control-by-hypothalamic-factor-01",
-      "source_note": "Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pituitary-control-by-hypothalamic-factor-02",
-      "source_note": "Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pituitary-control-by-hypothalamic-factor-03",
-      "source_note": "Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
       "source_excerpt": "Control map",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pituitary-control-by-hypothalamic-factor-04",
-      "source_note": "Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pituitary-neuroendocrine-tumors-and-hypo-01",
-      "source_note": "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
       "source_excerpt": "Overview",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pituitary-neuroendocrine-tumors-and-hypo-02",
-      "source_note": "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pituitary-neuroendocrine-tumors-and-hypo-03",
-      "source_note": "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
       "source_excerpt": "Lesion map",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-pituitary-neuroendocrine-tumors-and-hypo-04",
-      "source_note": "Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "2. Hypothalamus and anterior pituitary",
       "status": "mapped"
     },
     {
       "id": "Concepts-polyuria-and-polydipsia-workup-01",
-      "source_note": "Endo/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-polyuria-and-polydipsia-workup-02",
-      "source_note": "Endo/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-polyuria-and-polydipsia-workup-03",
-      "source_note": "Endo/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
       "source_excerpt": "Comparison",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-polyuria-and-polydipsia-workup-04",
-      "source_note": "Endo/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Polyuria and Polydipsia Workup.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-postoperative-triphasic-avp-response-01",
-      "source_note": "Endo/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-postoperative-triphasic-avp-response-02",
-      "source_note": "Endo/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-postoperative-triphasic-avp-response-03",
-      "source_note": "Endo/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
       "source_excerpt": "Comparison",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-postoperative-triphasic-avp-response-04",
-      "source_note": "Endo/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Postoperative Triphasic AVP Response.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-primary-secondary-and-tertiary-endocrine-01",
-      "source_note": "Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-primary-secondary-and-tertiary-endocrine-02",
-      "source_note": "Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-primary-secondary-and-tertiary-endocrine-03",
-      "source_note": "Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
       "source_excerpt": "Pathology map",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-primary-secondary-and-tertiary-endocrine-04",
-      "source_note": "Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-prohormone-processing-and-surrogate-mark-01",
-      "source_note": "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-prohormone-processing-and-surrogate-mark-02",
-      "source_note": "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-prohormone-processing-and-surrogate-mark-03",
-      "source_note": "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
       "source_excerpt": "Marker table",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-prohormone-processing-and-surrogate-mark-04",
-      "source_note": "Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-affinity-sensitivity-and-spare--01",
-      "source_note": "Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-affinity-sensitivity-and-spare--02",
-      "source_note": "Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-affinity-sensitivity-and-spare--03",
-      "source_note": "Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
       "source_excerpt": "Downregulation compared",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-affinity-sensitivity-and-spare--04",
-      "source_note": "Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
       "source_excerpt": "Worked fraction-bound example",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-affinity-sensitivity-and-spare--05",
-      "source_note": "Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-signaling-dysregulation-and-tar-01",
-      "source_note": "Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-signaling-dysregulation-and-tar-02",
-      "source_note": "Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-signaling-dysregulation-and-tar-03",
-      "source_note": "Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
       "source_excerpt": "Intervention map",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-signaling-dysregulation-and-tar-04",
-      "source_note": "Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-signaling-integration-amplifica-01",
-      "source_note": "Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
       "source_excerpt": "Overview",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-signaling-integration-amplifica-02",
-      "source_note": "Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-signaling-integration-amplifica-03",
-      "source_note": "Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
       "source_excerpt": "Pathway map",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-receptor-signaling-integration-amplifica-04",
-      "source_note": "Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "1. Hormone principles, receptors, feedback, and recognition",
       "status": "mapped"
     },
     {
       "id": "Concepts-serum-calcium-fractions-and-ph-effects-01",
-      "source_note": "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-serum-calcium-fractions-and-ph-effects-02",
-      "source_note": "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-serum-calcium-fractions-and-ph-effects-03",
-      "source_note": "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-serum-calcium-fractions-and-ph-effects-04",
-      "source_note": "Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-cancer-types-and-molecular-genet-01",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-cancer-types-and-molecular-genet-02",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-cancer-types-and-molecular-genet-03",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
       "source_excerpt": "Comparison",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-cancer-types-and-molecular-genet-04",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-function-test-and-uptake-pattern-01",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-function-test-and-uptake-pattern-02",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-function-test-and-uptake-pattern-03",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
       "source_excerpt": "Pattern table",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-function-test-and-uptake-pattern-04",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-effects-and-development-01",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-effects-and-development-02",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-effects-and-development-03",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
       "source_excerpt": "Comparison",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-effects-and-development-04",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Effects and Development.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-synthesis-and-its-interf-01",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-synthesis-and-its-interf-02",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-synthesis-and-its-interf-03",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
       "source_excerpt": "Steps",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-synthesis-and-its-interf-04",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-transport-and-action-01",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-transport-and-action-02",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-transport-and-action-03",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
       "source_excerpt": "Transport and activation",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-hormone-transport-and-action-04",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-nodule-work-up-and-thyroid-cance-01",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-nodule-work-up-and-thyroid-cance-02",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-nodule-work-up-and-thyroid-cance-03",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
       "source_excerpt": "Comparison",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroid-nodule-work-up-and-thyroid-cance-04",
-      "source_note": "Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroiditis-and-goiter-pathology-compare-01",
-      "source_note": "Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
       "source_excerpt": "Overview",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroiditis-and-goiter-pathology-compare-02",
-      "source_note": "Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroiditis-and-goiter-pathology-compare-03",
-      "source_note": "Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
       "source_excerpt": "Comparison",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-thyroiditis-and-goiter-pathology-compare-04",
-      "source_note": "Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "4. Thyroid",
       "status": "mapped"
     },
     {
       "id": "Concepts-type-1-versus-type-2-diabetes-mellitus-01",
-      "source_note": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "source_excerpt": "Overview",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-type-1-versus-type-2-diabetes-mellitus-02",
-      "source_note": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-type-1-versus-type-2-diabetes-mellitus-03",
-      "source_note": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "source_excerpt": "Comparison",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-type-1-versus-type-2-diabetes-mellitus-04",
-      "source_note": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "source_excerpt": "Acute emergencies",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-type-1-versus-type-2-diabetes-mellitus-05",
-      "source_note": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "source_excerpt": "Clinical classification and staging from E31",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-type-1-versus-type-2-diabetes-mellitus-06",
-      "source_note": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "source_excerpt": "Case reasoning from E32",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-type-1-versus-type-2-diabetes-mellitus-07",
-      "source_note": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "source_excerpt": "Management contrast from E35",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-type-1-versus-type-2-diabetes-mellitus-08",
-      "source_note": "Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "8. Endocrine pancreas and diabetes",
       "status": "mapped"
     },
     {
       "id": "Concepts-vasopressin-actions-and-water-balance-re-01",
-      "source_note": "Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
       "source_excerpt": "Overview",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-vasopressin-actions-and-water-balance-re-02",
-      "source_note": "Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-vasopressin-actions-and-water-balance-re-03",
-      "source_note": "Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
       "source_excerpt": "Map",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-vasopressin-actions-and-water-balance-re-04",
-      "source_note": "Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "3. Posterior pituitary and water balance",
       "status": "mapped"
     },
     {
       "id": "Concepts-vitamin-d-synthesis-and-activation-01",
-      "source_note": "Endo/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
       "source_excerpt": "Overview",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-vitamin-d-synthesis-and-activation-02",
-      "source_note": "Endo/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-vitamin-d-synthesis-and-activation-03",
-      "source_note": "Endo/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
       "source_excerpt": "Comparison",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-vitamin-d-synthesis-and-activation-04",
-      "source_note": "Endo/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "5. Calcium, phosphate, and bone",
       "status": "mapped"
     },
     {
       "id": "Concepts-weight-regain-and-neurohormonal-adaptati-01",
-      "source_note": "Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
       "source_excerpt": "Overview",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-weight-regain-and-neurohormonal-adaptati-02",
-      "source_note": "Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
       "source_excerpt": "Rapid answer",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-weight-regain-and-neurohormonal-adaptati-03",
-      "source_note": "Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
       "source_excerpt": "Comparison",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"
     },
     {
       "id": "Concepts-weight-regain-and-neurohormonal-adaptati-04",
-      "source_note": "Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
+      "source_note": "Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md",
       "source_excerpt": "Retrieval prompts",
       "destination_heading": "7. Energy balance and body weight",
       "status": "mapped"

@@ -119,12 +119,12 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P3|Running Study Guide — P3]]
-- Topic contributions: [[Pulmonary - Physiology#P3|Physiology — P3]] · [[Pulmonary - Diagnostics#P3|Diagnostics — P3]] · [[Pulmonary - Clinical#P3|Clinical — P3]] · [[Pulmonary - Pathology#P3|Pathology — P3]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P3|Running Study Guide — P3]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P3|Physiology — P3]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P3|Diagnostics — P3]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P3|Clinical — P3]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P3|Pathology — P3]]
 - Concepts: [[How surfactant stabilizes differently sized alveoli|How surfactant stabilizes differently sized alveoli]] · [[Why hypoxia constricts pulmonary vessels|Why hypoxia constricts pulmonary vessels]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]]

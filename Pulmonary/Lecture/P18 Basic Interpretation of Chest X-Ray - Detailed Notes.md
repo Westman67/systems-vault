@@ -116,12 +116,12 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P18|Running Study Guide — P18]]
-- Topic contributions: [[Pulmonary - Diagnostics#P18|Diagnostics — P18]] · [[Pulmonary - Pathology#P18|Pathology — P18]] · [[Pulmonary - Clinical#P18|Clinical — P18]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P18|Running Study Guide — P18]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P18|Diagnostics — P18]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P18|Pathology — P18]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P18|Clinical — P18]]
 - Concepts: [[How mediastinal shift distinguishes collapse effusion and tension pneumothorax|How mediastinal shift distinguishes collapse effusion and tension pneumothorax]] · [[How radiographic patterns localize pulmonary pathology|How radiographic patterns localize pulmonary pathology]]
 - Integration: [[How history examination and initial tests localize pulmonary dyspnea|How history examination and initial tests localize pulmonary dyspnea]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]

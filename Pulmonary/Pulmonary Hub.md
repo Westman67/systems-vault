@@ -15,7 +15,7 @@ cssclasses:
 ## Start here (Step 1 & Cumulative Review)
 
 - **High-yield review:** [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Pulmonary/Study Material/Study Guide/Pulmonary - Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary/Study Material/Study Guide/Pulmonary - Lectures in One Minute|Lectures in One Minute]] · [[Pulmonary/Study Material/Study Guide/Pulmonary - Diagnostic Flowcharts|Diagnostic Flowcharts]]
-- **Side-by-side comparators:** [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]] · [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Organisms Mentioned]]
+- **Side-by-side comparators:** [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]] · [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]] · [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Organisms Mentioned]]
 - **Completed topic roll-ups:** [[Pulmonary/Study Material/Topics/Completed/Pulmonary - Physiology - Completed|Physiology]] · [[Pulmonary/Study Material/Topics/Completed/Pulmonary - Pathology - Completed|Pathology]] · [[Pulmonary/Study Material/Topics/Completed/Pulmonary - Pharmacology - Completed|Pharmacology]] · [[Pulmonary/Study Material/Topics/Completed/Pulmonary - Diagnostics - Completed|Diagnostics]] · [[Pulmonary/Study Material/Topics/Completed/Pulmonary - Clinical - Completed|Clinical]] · *(also see [[Pulmonary/Study Material/Concepts/Pulmonary Concept Index|Concept Index]] for 72 concepts and [[Pulmonary/Study Material/Drugs/Pulmonary Drug Index|Drug Index]] / [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]] for all 40 drug notes)*
 - **Integration pathways (14 cross-lecture chains):**
   - [[Pulmonary/Study Material/Integration/How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
@@ -34,8 +34,8 @@ cssclasses:
   - [[Pulmonary/Study Material/Integration/How clinicopathologic cases connect mechanism imaging and confirmation|How clinicopathologic cases connect mechanism imaging and confirmation]]
 
 > [!note]- Reference & archive layers
-> - [[Pulmonary/Lecture/Pulmonary - Lecture Index|Lecture Index]] · [[Pulmonary/Study Material/Topics/Pulmonary Topics Index|Topics Index]] · [[Pulmonary/Study Material/Concepts/Pulmonary Concept Index|Concept Index]] · [[Pulmonary/Study Material/Drugs/Pulmonary Drug Index|Drug Index]] · [[Pulmonary/Study Material/All Diagrams/Pulmonary Diagram Index|Diagram Index]]
-> - [[Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide|Running Study Guide]] · [[Pulmonary/Study Material/Topics/Pulmonary - Not Required|Pulmonary - Not Required]]
+> - [[Pulmonary/Lecture/Pulmonary - Lecture Index|Lecture Index]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index|Topics Index]] · [[Pulmonary/Study Material/Concepts/Pulmonary Concept Index|Concept Index]] · [[Pulmonary/Study Material/Drugs/Pulmonary Drug Index|Drug Index]] · [[Pulmonary/Study Material/All Diagrams/Pulmonary Diagram Index|Diagram Index]]
+> - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Running Study Guide]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Pulmonary - Not Required]]
 > - `Pulmonary/Other/Production/` holds machine-readable provenance, manifests, and validation artifacts.
 
 ## Processed lectures

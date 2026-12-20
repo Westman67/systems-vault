@@ -45,20 +45,20 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Other/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Pharmacology.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md"
+      "Renal/Other/Study Material/Concepts/Aldosterone and Potassium Secretion.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Furosemide.md",
-      "Renal/Study Material/Drugs/Calcium Gluconate.md"
+      "Renal/Other/Study Material/Drugs/Furosemide.md",
+      "Renal/Other/Study Material/Drugs/Calcium Gluconate.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Renal/Other/Production/R32 - Serum Potassium Regulation (Pathophysiology)/lecturer-emphasis-ledger.json"

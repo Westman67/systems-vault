@@ -142,4 +142,4 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]] · [[Renal/Study Material/Drugs/Acetazolamide|acetazolamide]] · [[Renal/Study Material/Drugs/Mannitol|mannitol]] · [[Furosemide|Furosemide]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Other/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]] · [[Renal/Other/Study Material/Drugs/Acetazolamide|acetazolamide]] · [[Renal/Other/Study Material/Drugs/Mannitol|mannitol]] · [[Renal/Other/Study Material/Drugs/Furosemide|Furosemide]] · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17]]

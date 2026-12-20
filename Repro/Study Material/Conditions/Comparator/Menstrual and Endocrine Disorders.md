@@ -505,8 +505,8 @@ flowchart TD
 ## Related
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea Algorithm, Progestin Challenge, and FSH]]
-- [[Repro/Study Material/Concepts/GnRH Suppression Pathways|GnRH Suppression Pathways]]
-- [[Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG Axis Feedback and Pulsatility]]
+- [[Repro/Other/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea Algorithm, Progestin Challenge, and FSH]]
+- [[Repro/Other/Study Material/Concepts/GnRH Suppression Pathways|GnRH Suppression Pathways]]
+- [[Repro/Other/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG Axis Feedback and Pulsatility]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] for the feedback axes
-- [[Repro - Physiology|Physiology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]

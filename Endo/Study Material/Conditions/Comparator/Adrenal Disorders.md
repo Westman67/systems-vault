@@ -191,4 +191,4 @@ flowchart TD
 
 ## Related
 
-[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal Steroidogenesis and CAH Patterns]] · [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]
+[[Endo - Condition Comparators|Condition Comparators]] · [[Endo/Other/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal Steroidogenesis and CAH Patterns]] · [[Endo/Other/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal Excess and Insufficiency Patterns]] · [[Endo/Lecture/E25 Adrenal Pathology - Detailed Notes|E25 detailed note]] · [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]] · [[Endo/Endo Hub|Endo Hub]]

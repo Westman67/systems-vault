@@ -152,12 +152,12 @@
   "key_output_hashes": {
     "Cardiovascular/Cardiovascular Hub.md": "c7f60ac217b47d0a4a7ba4e8a42004de8432886c17ef00ee897ab82c53962743",
     "Cardiovascular/Lecture/Cardiovascular - Lecture Index.md": "9025ae763782954c0e005eb7ebd11af21c1fe20c0d061c39cce808d09bb2cc40",
-    "Cardiovascular/Study Material/Study Guide/Cardiovascular - Running Study Guide.md": "428070b7de37880d615a9420873ab78ac18de808a2fee670e4d6a53109eaa9b3",
+    "Cardiovascular/Other/Study Material/Study Guide/Cardiovascular - Running Study Guide.md": "428070b7de37880d615a9420873ab78ac18de808a2fee670e4d6a53109eaa9b3",
     "Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide.md": "ee57ced8b9219039ddc917a369c50f7a8859d4ba021545ca0d4c3b86bd86e118",
     "Cardiovascular/Study Material/Concepts/Cardiovascular Concept Index.md": "3d5e7a046623bce0cdaed36469a81bc1929d927751cd918b11b7e17a9c92543a",
     "Cardiovascular/Study Material/Drugs/Cardiovascular Drug Index.md": "27eea9310c451a4554fba54f9308f6b5ee819a24f3a4bcf7e9e03ce4425bddfb",
     "Cardiovascular/Study Material/Integration/Cardiovascular Integration Index.md": "95579d9fb61d95f72b94426dc488d4814ad58ae6227028be0ad218a263a987cb",
-    "Cardiovascular/Study Material/Topics/Cardiovascular Topics Index.md": "7c20b09c2b4caffca70dc6da9aed379e58b435f6a550c0de9cf9269ca3589678"
+    "Cardiovascular/Other/Study Material/Topics/Cardiovascular Topics Index.md": "7c20b09c2b4caffca70dc6da9aed379e58b435f6a550c0de9cf9269ca3589678"
   },
   "validator": {
     "command": "python3 .agents/skills/vault-complete/scripts/check_vault.py . --mode general",

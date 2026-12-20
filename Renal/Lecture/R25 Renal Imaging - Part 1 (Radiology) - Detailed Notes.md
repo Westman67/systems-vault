@@ -200,9 +200,9 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]]
+- [[Renal/Other/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contour and Functional Imaging|Cystic Kidney Contour and Functional Imaging]]
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
-- [[Renal - Diagnostics|Renal Diagnostics]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
+- [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal Diagnostics]]
 - [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Renal Conditions Study Review]]
 - [[Renal - Lecture Index|Renal Lecture Index]]

@@ -45,12 +45,12 @@
   "source_slide_count": 84,
   "outputs": {
     "detailed_notes": "Pulmonary/Lecture/P26 Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology) - Detailed Notes.md",
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How smoking status location and IHC markers distinguish the major lung cancer histologies.md",
@@ -61,13 +61,13 @@
     "integration": [
       "Pulmonary/Study Material/Integration/How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension.md"
     ],
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P26 - Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)/lecturer-emphasis-ledger.json",
-    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
+    "organisms": "Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned.md"
   },
   "cache_reuse": {
     "reused": true,

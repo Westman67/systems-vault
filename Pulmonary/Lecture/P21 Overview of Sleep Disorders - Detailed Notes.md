@@ -122,12 +122,12 @@ Insomnia requires daytime impairment and is treated first with CBT-I. OSA risk r
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P21|Running Study Guide — P21]]
-- Topic contributions: [[Pulmonary - Physiology#P21|Physiology — P21]] · [[Pulmonary - Diagnostics#P21|Diagnostics — P21]] · [[Pulmonary - Clinical#P21|Clinical — P21]] · [[Pulmonary - Pathology#P21|Pathology — P21]] · [[Pulmonary - Pharmacology#P21|Pharmacology — P21]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P21|Running Study Guide — P21]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P21|Physiology — P21]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P21|Diagnostics — P21]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P21|Clinical — P21]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P21|Pathology — P21]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P21|Pharmacology — P21]]
 - Concepts: [[How obstructive and central sleep apnea differ|How obstructive and central sleep apnea differ]] · [[How the two-process model determines sleep timing|How the two-process model determines sleep timing]]
 - Integration: [[How sleep-disordered breathing connects airway anatomy to ventilatory control|How sleep-disordered breathing connects airway anatomy to ventilatory control]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Pharmacology - Completed|Pharmacology — Completed]]

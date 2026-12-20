@@ -21,13 +21,13 @@
   "source_slide_count": 46,
   "outputs": {
     "detailed_notes": "Pulmonary/Lecture/P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes.md",
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How intrinsic and extrinsic restrictive lung disease differ.md",
@@ -38,7 +38,7 @@
     "integration": [
       "Pulmonary/Study Material/Integration/How physiology pathology and imaging localize restrictive lung disease.md"
     ],
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",

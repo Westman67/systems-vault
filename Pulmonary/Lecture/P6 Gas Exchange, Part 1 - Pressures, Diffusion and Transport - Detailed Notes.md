@@ -109,12 +109,12 @@ Carbon monoxide binds hemoglobin 250 times more avidly than O2, so even modest i
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P6|Running Study Guide — P6]]
-- Topic contributions: [[Pulmonary - Physiology#P6|Physiology — P6]] · [[Pulmonary - Clinical#P6|Clinical — P6]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P6|Running Study Guide — P6]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P6|Physiology — P6]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P6|Clinical — P6]]
 - Concepts: [[How perfusion-limited and diffusion-limited gas transport differ|How perfusion-limited and diffusion-limited gas transport differ]] · [[How the alveolar gas equation predicts alveolar oxygen|How the alveolar gas equation predicts alveolar oxygen]] · [[Why the oxygen-hemoglobin dissociation curve shifts right or left|Why the oxygen-hemoglobin dissociation curve shifts right or left]] · [[How CO2 is transported in blood and released at the lungs|How CO2 is transported in blood and released at the lungs]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]

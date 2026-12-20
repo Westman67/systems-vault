@@ -289,4 +289,4 @@ cssclasses:
 - [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 Parathyroid Pathology and MEN 1 Syndrome]]
 - [[Endo/Study Material/Conditions/Comparator/Pituitary and Water Balance Disorders|Pituitary and Water Balance Disorders]]
 - [[Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors]]
-- [[Endo/Study Material/Drugs/Bromocriptine|Bromocriptine]]
+- [[Endo/Other/Study Material/Drugs/Bromocriptine|Bromocriptine]]

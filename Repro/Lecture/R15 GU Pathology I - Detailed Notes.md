@@ -920,14 +920,14 @@ flowchart TD
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
 - [[Urogenital Malformations|Urogenital Malformations Condition Comparator]]
-- [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro - Pathology|Pathology Topic]]
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R10 Gyn Pathology I - Detailed Notes|R10 Gyn Pathology I]]
 - [[R12 Gyn Pathology II - Detailed Notes|R12 Gyn Pathology II]]
 - [[R9 Reproductive Histology - Detailed Notes|R9 Reproductive Histology]]

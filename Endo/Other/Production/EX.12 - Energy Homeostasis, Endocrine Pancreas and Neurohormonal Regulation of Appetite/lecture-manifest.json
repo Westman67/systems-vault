@@ -37,17 +37,17 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/EX RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
-      "Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md"
+      "Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei.md",
+      "Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States.md"
     ],
     "drugs": [],
     "integration": [],

@@ -201,8 +201,8 @@ Controller failure may reflect:
 - Last validation: 2026-09-10
 
 ## Related
-- [[Pulmonary - Running Study Guide|Running Study Guide]]
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[How alveolar ventilation determines PaCO2|Alveolar ventilation and PaCO₂]]
 - [[How the respiratory equation of motion separates resistive and elastic loads|Equation of motion]]
 - [[How positive pressure ventilation changes lung pressures|Positive-pressure ventilation]]

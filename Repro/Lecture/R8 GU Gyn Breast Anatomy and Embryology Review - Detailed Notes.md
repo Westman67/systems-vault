@@ -1216,13 +1216,13 @@ flowchart TD
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Repro Running Study Guide]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Repro Running Study Guide]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
-- [[Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
-- [[Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH|Alternative Androgen Pathway and CAH]]
-- [[Repro/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]]
-- [[Repro - Physiology|Repro Physiology topic]]
-- [[Repro - Pathology|Repro Pathology topic]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Repro Conditions Index]]
+- [[Repro/Other/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
+- [[Repro/Other/Study Material/Concepts/Alternative Androgen Pathway and CAH|Alternative Androgen Pathway and CAH]]
+- [[Repro/Other/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]]
+- [[Repro/Other/Study Material/Topics/Repro - Physiology|Repro Physiology topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Repro Pathology topic]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Repro Conditions Index]]
 - [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 sexual differentiation teaching]]
 - [[R2 Male Physiology - Detailed Notes|R2 male physiology]]

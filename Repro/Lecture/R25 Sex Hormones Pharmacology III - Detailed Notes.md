@@ -252,13 +252,13 @@ cssclasses:
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
-- [[Repro - Pharmacology|Pharmacology Topic]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Topics/Repro - Pharmacology|Pharmacology Topic]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R20 Sex Hormones Pharm - Detailed Notes|R20 Sex Hormones Pharm]]
 - [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 Pharmacology Therapy for GU Disorders]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]

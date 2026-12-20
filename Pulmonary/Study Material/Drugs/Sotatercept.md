@@ -37,6 +37,6 @@ Headache, diarrhea, epistaxis/bleeding, telangiectasia, increased hemoglobin, an
 Recognize the **activin–BMPR2 remodeling balance** and that sotatercept is not simply another NO/endothelin/prostacyclin vasodilator.
 
 ## Related
-- [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 - [[How multidimensional risk assessment guides PAH treatment|PAH risk and treatment]]
 - [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]

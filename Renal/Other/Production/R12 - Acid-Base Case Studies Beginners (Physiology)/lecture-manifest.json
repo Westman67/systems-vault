@@ -36,15 +36,15 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Anion Gap Interpretation.md",
-      "Renal/Study Material/Concepts/Renal Acid-Base Handling.md"
+      "Renal/Other/Study Material/Concepts/Anion Gap Interpretation.md",
+      "Renal/Other/Study Material/Concepts/Renal Acid-Base Handling.md"
     ],
     "drugs": [],
     "integration": [],

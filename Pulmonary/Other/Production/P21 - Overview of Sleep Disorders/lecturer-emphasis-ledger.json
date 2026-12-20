@@ -14,17 +14,17 @@
       "source_location": "Transcript page 6",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P21-EMPH-01",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md#Emphasized%20Exam%20Content; Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "negative",
@@ -37,17 +37,17 @@
       "source_location": "Transcript page 1",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Not Required"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology.md",
           "section": "Not Required"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P21-EMPH-02",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Not%20Required; Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md#Not%20Required"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md#Not%20Required; Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology.md#Not%20Required"
     }
   ],
   "unresolved": [],

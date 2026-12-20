@@ -36,19 +36,19 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R36 Treatment Pitfalls & AI Use Case Studies (Clinical) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Pharmacology.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md"
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Pharmacology.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md"
+      "Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Lithium.md",
-      "Renal/Study Material/Drugs/Furosemide.md"
+      "Renal/Other/Study Material/Drugs/Lithium.md",
+      "Renal/Other/Study Material/Drugs/Furosemide.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Renal/Other/Production/R36 - Treatment Pitfalls & AI Use Case Studies (Clinical)/lecturer-emphasis-ledger.json"

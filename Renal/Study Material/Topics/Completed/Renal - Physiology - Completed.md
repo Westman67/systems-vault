@@ -4,7 +4,7 @@ type: completed-topic
 system: Renal
 bucket: Physiology
 status: complete
-source: Renal/Study Material/Topics/Renal - Physiology.md
+source: Renal/Other/Study Material/Topics/Renal - Physiology.md
 cssclasses:
     - study-guide
 ---
@@ -15,7 +15,7 @@ cssclasses:
 > - Follow renal function from structure and filtration through transport, body-fluid regulation, acid–base control, and voiding
 > - **Bold** marks high-yield mechanisms, values, and distinctions
 > - Picture captions retain the original lecture source
-> - The [[Renal - Physiology|running Physiology Topic]] remains the source-audit layer
+> - The [[Renal/Other/Study Material/Topics/Renal - Physiology|running Physiology Topic]] remains the source-audit layer
 
 ## 1. Renal structure, filtration, and blood flow
 
@@ -48,8 +48,8 @@ cssclasses:
 - The taught fenestral diameter, basement-membrane pore description, and slit width measure different structures and should not be conflated
 - The annotated charge explanation adds endothelial glycosaminoglycans, basement-membrane heparan sulfate proteoglycans, and slit-associated sialic acid. [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]], S2 pp. 2–3 and S5 pp. 5–6
 
-- Use [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] for the mechanism and graph interpretation
-- Histological recognition belongs in [[Renal - Diagnostics|Renal - Diagnostics]] and [[Renal/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]]
+- Use [[Renal/Other/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] for the mechanism and graph interpretation
+- Histological recognition belongs in [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] and [[Renal/Other/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]]
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 02.webp|620]]
 
@@ -78,7 +78,7 @@ cssclasses:
 - For mEq/L, count the magnitude of ionic charge
 - The course's calcium example is 2.5 mmol/L × 2 = 5 mEq/L
 - This doubles charge equivalents relative to a monovalent ion at the same molar concentration, not osmotic particle count
-- The complete examples and denominator caveat appear in [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]] and [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]], S9 pp. 8–15
+- The complete examples and denominator caveat appear in [[Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]] and [[R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes|R1 detailed notes]], S9 pp. 8–15
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R1 - Guide photo 03.webp|380]]
 
@@ -99,7 +99,7 @@ cssclasses:
 
 - The glomerular barrier has **fenestrated endothelium**, basement membrane, and podocyte slits
 - The professor’s dextran graph shows that increasing radius reduces relative filterability and that matched-size **positive > neutral > negative** charge
-- The 40 Å average basement-membrane pore radius in the Notes is not a universal pass/fail threshold. [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] now connects R1’s structure to R3’s solvent-drag model. [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]], Notes p. 3 and RLS pp. 9–11
+- The 40 Å average basement-membrane pore radius in the Notes is not a universal pass/fail threshold. [[Renal/Other/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] now connects R1’s structure to R3’s solvent-drag model. [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]], Notes p. 3 and RLS pp. 9–11
 
 - Fluid filtration follows **SNGFR = Kf(Pgc − PT − πgc)**. Pgc pushes out · PT and πgc oppose
 - The worked example gives a 10 mmHg outward net force
@@ -108,7 +108,7 @@ cssclasses:
 - Excretion rate UxV differs from clearance UxV/Px and from whole-kidney GFR
 - Clearance approximates GFR only for a freely filtered marker with no net tubular transport in the teaching model · filtered load GFR×Px is restricted to freely filtered solutes
 - The Notes p. 16 table and its numeric values remain in the detailed note
-- See [[Renal/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]]. [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]], RLS pp. 13–20 · Notes pp. 9–16
+- See [[Renal/Other/Study Material/Concepts/Renal Clearance and Solute Handling|Renal Clearance and Solute Handling]]. [[R3 Filtration & GFR (Physiology) - Detailed Notes|R3 detailed notes]], RLS pp. 13–20 · Notes pp. 9–16
 
 ### Renal flow and filtration control
 
@@ -122,7 +122,7 @@ cssclasses:
 
 - Steady-state fluid balance is RPF = RVF + V
 - Solute balance is [RPx]RPF = [RVx]RVF + [Ux]V · approximating RVF ≈ RPF yields RPF ≈ UxV/([RPx] − [RVx])
-- For low-dose PAH with negligible renal-venous concentration, **RPF ≈ CPAH**. Proximal secretion clears the PAH not initially filtered · saturation at the professor's 80 mg/min transport maximum breaks that simplification. **RBF = RPF/(1 − hematocrit)** · **FF = GFR/RPF**. See [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]]. [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]], RLS pp. 6–12 · Notes pp. 3–5
+- For low-dose PAH with negligible renal-venous concentration, **RPF ≈ CPAH**. Proximal secretion clears the PAH not initially filtered · saturation at the professor's 80 mg/min transport maximum breaks that simplification. **RBF = RPF/(1 − hematocrit)** · **FF = GFR/RPF**. See [[Renal/Other/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]]. [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]], RLS pp. 6–12 · Notes pp. 3–5
 
 - **Afferent constriction** lowers RPF, Pgc, and GFR · afferent dilation raises them
 - **Efferent constriction** lowers RPF but raises Pgc and initially GFR · efferent dilation raises RPF while lowering Pgc and GFR
@@ -130,7 +130,7 @@ cssclasses:
 - Excessive **efferent constriction** can make πgc rise fast enough to stop later-capillary filtration
 - The example's 42-mmHg stopping point is conditional on Pgc 60 and PT 18, and its fixed GFR is deliberately artificial
 - Kf changes separately affect GFR, though the professor describes RPF/Pgc regulation as typical
-- See [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]]. [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]], RLS pp. 15–25 · Notes pp. 6–8
+- See [[Renal/Other/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]]. [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]], RLS pp. 15–25 · Notes pp. 6–8
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R4 - Guide photo 08.webp|620]]
 
@@ -153,7 +153,7 @@ cssclasses:
 - Afferent smooth muscle constricts after pressure-driven stretch and dilates when pressure falls · the lecturer's fixed-wall-tension Laplace analogy is a mnemonic, not rigorous derivation
 - The macula densa at the end of the thick ascending limb/early distal segment senses NaCl via Na⁺–2Cl⁻–K⁺ transport and coordinates TGF
 - The JGA includes macula densa, renin-releasing JG cells, and extraglomerular mesangial cells
-- See [[Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|TGF and JGA]]. [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]], RLS pp. 6–13 · Notes pp. 3–7
+- See [[Renal/Other/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|TGF and JGA]]. [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]], RLS pp. 6–13 · Notes pp. 3–7
 
 - Low MD NaCl triggers NO/PGE₂/PGI₂-dependent afferent dilation and renin→AngII-supported mild **efferent constriction** to restore Pgc/GFR
 - High NaCl triggers ATP→adenosine/A1-dependent **afferent constriction** and lower renin/AngII, allowing efferent dilation
@@ -162,7 +162,7 @@ cssclasses:
 
 - The *site and severity* of vasoconstriction matter
 - Mild AngII efferent action can preserve GFR with a small RPF reduction · severe afferent/preglomerular SNS, catecholamine, or endothelin constriction decreases both RPF and GFR
-- NO/prostaglandins counter basal constriction · ANP increases GFR during volume expansion while reducing Na⁺ reabsorption. [[Renal/Study Material/Concepts/Vasoactive Control of Renal Filtration|Vasoactive Control of Renal Filtration]]. [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]], RLS pp. 17–29 · Notes pp. 9–12
+- NO/prostaglandins counter basal constriction · ANP increases GFR during volume expansion while reducing Na⁺ reabsorption. [[Renal/Other/Study Material/Concepts/Vasoactive Control of Renal Filtration|Vasoactive Control of Renal Filtration]]. [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]], RLS pp. 17–29 · Notes pp. 9–12
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R5 - Guide photo 11.webp|620]]
 
@@ -199,7 +199,7 @@ cssclasses:
 - Glucose uptake by apical SGLT1/2 and basolateral GLUT1/2 saturates
 - The **180–200 mg/dL threshold** marks first urinary spillover, whereas Tm ≈375 mg/min is maximal reabsorption rate
 - Splay reflects differing nephron transporter capacity · retained glucose creates osmotic diuresis
-- See [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]] for the complete transporter mechanism. [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]], RLS pp. 27–28
+- See [[Renal/Other/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]] for the complete transporter mechanism. [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6 detailed notes]], RLS pp. 27–28
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R6 - Guide photo 12.webp|380]]
 
@@ -232,7 +232,7 @@ cssclasses:
 - Acidosis raises, while alkalosis lowers, ionized calcium through albumin binding
 - Loop blockade wastes both cations · chronic thiazide physiology conserves calcium but wastes magnesium. [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 source note]]
 
-*Further reading* [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns|Diuretics and Divalent Cation Patterns]]
+*Further reading* [[Renal/Other/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns|Diuretics and Divalent Cation Patterns]]
 
 ### Internal and renal potassium balance
 
@@ -260,7 +260,7 @@ cssclasses:
 - Aldosterone increases **ENaC** and pump activity · slower paracellular Cl⁻ absorption supports a lumen-negative voltage
 - ECF expansion then raises peritubular hydrostatic pressure, lowers peritubular oncotic force and sympathetic tone, and increases ANP, restoring Na⁺ excretion toward intake without normalizing BP, volume, or K⁺/H⁺ loss
 - R38 provides the contrasting shock state: CHF and septic vasodilation reduce effective renal perfusion despite total-body fluid excess, and intact tubules conserve Na⁺/water while injured tubules may not
-- Its physiology reminder is ~180 L/day filtrate, ~2 L/day urine and >99% Na⁺ reclamation · filtration may recover before tubular reabsorption after ATI. [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] · [[Renal/Study Material/Concepts/Mineralocorticoid Escape.md|mineralocorticoid escape]]
+- Its physiology reminder is ~180 L/day filtrate, ~2 L/day urine and >99% Na⁺ reclamation · filtration may recover before tubular reabsorption after ATI. [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39]] · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38]] · [[Renal/Other/Study Material/Concepts/Mineralocorticoid Escape|mineralocorticoid escape]]
 
 ## 3. Water compartments, hormones, and electrolyte balance
 
@@ -297,7 +297,7 @@ cssclasses:
 - ECF is Na⁺/Cl⁻ predominant · ICF is K⁺/phosphate predominant, yet the main spaces share about 290 mOsm/kg osmolality
 - An added hypertonic solution moves water ICF→ECF, isotonic solution has no net shift, and hypotonic solution moves water ECF→ICF
 - A *lost* hypotonic solution has the opposite effect on the remaining ECF: serum sodium rises and water shifts from cells
-- Use [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] for the EABV implications. [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2 detailed notes]], RLS pp. 20–26, 43–49 · transcript Parts 4–6. The Lecture Notes pp. 13 and 16 add a worked solute-only shift example (calculations not to memorize) and distinguish Gibbs–Donnan plasma/interstitial effects from the active transport driving ICF/ECF ion asymmetry
+- Use [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]] for the EABV implications. [[R2 Fluid Regulation & Fluid Compartments (Physiology) - Detailed Notes|R2 detailed notes]], RLS pp. 20–26, 43–49 · transcript Parts 4–6. The Lecture Notes pp. 13 and 16 add a worked solute-only shift example (calculations not to memorize) and distinguish Gibbs–Donnan plasma/interstitial effects from the active transport driving ICF/ECF ion asymmetry
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R2 - Guide photo 04.webp|620]]
 
@@ -320,13 +320,13 @@ cssclasses:
 *Source* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]]
 
 - The lecture's gradient requires water loss from the **thin descending limb**, salt loss without water from ascending limbs, urea contribution in inner medulla, and slow U-shaped vasa-recta exchange that limits washout
-- ADH inserts collecting-duct AQP2 and increases inner-medullary UT-A1/UT-A3 urea reabsorption · without a strong gradient, permeability alone cannot maximize urine concentration. [[Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|Countercurrent Gradient and Urine Concentration]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]], RLS pp. 5–8 · Notes pp. 3–5
+- ADH inserts collecting-duct AQP2 and increases inner-medullary UT-A1/UT-A3 urea reabsorption · without a strong gradient, permeability alone cannot maximize urine concentration. [[Renal/Other/Study Material/Concepts/Countercurrent Gradient and Urine Concentration|Countercurrent Gradient and Urine Concentration]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]], RLS pp. 5–8 · Notes pp. 3–5
 
 - The TAL Na⁺/K⁺/2Cl⁻ route is **water-impermeable** and uses apical K⁺ recycling to maintain uptake and a lumen-positive paracellular Mg²⁺/Ca²⁺ route
 - Early distal type 1 cells have NCC · late type 2 cells add **ENaC**
 - Collecting-duct principal cells reabsorb Na⁺ and secrete K⁺ through BK/ROMK, whereas **α-intercalated** cells reabsorb K⁺/HCO₃⁻ and secrete H⁺ · β cells have opposite acid–base polarity
 - Upstream TAL/NCC salt loss raises downstream flow and **ENaC**-mediated K⁺ loss, linking the Bartter/Gitelman and loop/thiazide examples to hypokalemia and alkalosis
-- Liddle is an **ENaC**-gain contrast. [[Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]], RLS pp. 11–19 · Lecture Slides pp. 10–14
+- Liddle is an **ENaC**-gain contrast. [[Renal/Other/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis|Distal Na Delivery and Hypokalemic Alkalosis]] · [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]], RLS pp. 11–19 · Lecture Slides pp. 10–14
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R7 - Guide photo 15.webp|620]]
 
@@ -354,11 +354,11 @@ cssclasses:
 - Ang II and increased ECF K⁺ stimulate adrenal aldosterone
 - Mineralocorticoid receptor → SGK1 → NEDD4 phosphorylation reduces **ENaC** ubiquitination, raising late-nephron Na⁺ reabsorption
 - Basolateral Na⁺/K⁺-ATPase and apical ROMK support K⁺ secretion. 11β-HSD2 protects the receptor by converting cortisol to cortisone · the Notes use licorice-mediated enzyme inhibition as a contrasting mechanism
-- Primary adrenal excess has suppressed renin/Ang II, whereas secondary excess from reduced renal perfusion raises them. [[Renal/Study Material/Concepts/Aldosterone and Potassium Secretion|Aldosterone and Potassium Secretion]] · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 detailed notes]], RLS p. 6 · Notes p. 4
+- Primary adrenal excess has suppressed renin/Ang II, whereas secondary excess from reduced renal perfusion raises them. [[Renal/Other/Study Material/Concepts/Aldosterone and Potassium Secretion|Aldosterone and Potassium Secretion]] · [[R8 ADH and Aldosterone (Physiology) - Detailed Notes|R8 detailed notes]], RLS p. 6 · Notes p. 4
 
 - ADH secretion tracks osmolality but increases more steeply during volume contraction
 - Posterior-pituitary ADH → basolateral **V2 → adenylyl cyclase → cAMP → PKA → apical AQP2** insertion
-- Water exits through constitutive basolateral AQP3/4. The medullary gradient remains essential, with ADH supporting TAL salt and inner-medullary urea uptake. (C_{H₂O}=V(1-U_{osm}/P_{osm})) · concentrated urine gives a negative sign, iso-osmotic zero, and dilute urine positive. [[Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and Aquaporins]] · [[Renal/Study Material/Concepts/Free Water Clearance|Free Water Clearance]] · R8 RLS pp. 9–13 · transcript Parts 2–3
+- Water exits through constitutive basolateral AQP3/4. The medullary gradient remains essential, with ADH supporting TAL salt and inner-medullary urea uptake. (C_{H₂O}=V(1-U_{osm}/P_{osm})) · concentrated urine gives a negative sign, iso-osmotic zero, and dilute urine positive. [[Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance|ADH and Aquaporins]] · [[Renal/Other/Study Material/Concepts/Free Water Clearance|Free Water Clearance]] · R8 RLS pp. 9–13 · transcript Parts 2–3
 
 - About 65% of filtered K⁺ is reabsorbed proximally and 25% in the TAL · late segments adjust secretion or further reabsorption, yielding the lecture's broad 10–150% final excretion range
 - Raised ECF K⁺, aldosterone, and distal flow drive secretion via intracellular K⁺ loading, **ENaC**/Na⁺–K⁺-ATPase, and ROMK/BK
@@ -448,7 +448,7 @@ cssclasses:
 
 - The renal distinction is whether secreted H⁺ meets filtered HCO₃⁻ (proximal recycling) or NH₃/titratable acid (net acid excretion with new bloodward HCO₃⁻)
 - About 80% of filtered HCO₃⁻ returns in proximal tubule · glutamine-derived NH₄⁺ and α-ketoglutarate support new bicarbonate, while collecting-duct **α-intercalated** cells fine-tune final urine pH
-- Acidosis increases ammonium and titratable-buffer availability in the taught pathway. [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]], RLS pp. 17–22
+- Acidosis increases ammonium and titratable-buffer availability in the taught pathway. [[Renal/Other/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[R9 Acid-Base Regulation (Physiology) - Detailed Notes|R9]], RLS pp. 17–22
 
 - R9’s pH–K⁺ teaching links acidosis to reduced renal K⁺ excretion and extracellular shift, but explicitly excepts diarrhea-associated K⁺ loss · the user-annotated slide cautions that serum K⁺ in DKA does not equal total-body K⁺. [[Renal/Study Material/Integration/Acid-Base and Potassium Reasoning|Acid-Base and Potassium Reasoning]] · RLS p. 25 · Lecture Slides p. 28
 
@@ -515,7 +515,7 @@ cssclasses:
 - The **guarding reflex** combines inhibited pelvic detrusor output with hypogastric detrusor relaxation/internal outlet closure and pudendal external outlet closure
 - Filling sensation returns in pelvic afferents · around 200 mL, transient sacral reflex contractions appear, then stronger self-regenerative reflexes with additional stretch
 - Cerebral and pontine control decides whether pudendal closure holds or coordinated pelvic-driven detrusor contraction and outlet relaxation proceed
-- First sensation, strong urge, and extreme-fullness override are distinct volume landmarks. (Self-Study Guide pp. 4–6 · user visual review pp. 8–12) See [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]
+- First sensation, strong urge, and extreme-fullness override are distinct volume landmarks. (Self-Study Guide pp. 4–6 · user visual review pp. 8–12) See [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 24.webp|380]]
 
@@ -559,7 +559,7 @@ cssclasses:
 *Source* [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]]
 
 - The review integrates the existing R1–R9 mechanisms as one chain: hypotonic versus isotonic loss changes EABV · afferent/efferent resistance and the rising glomerular oncotic profile modify filtration · low versus high macula-densa NaCl produces opposing TGF responses · proximal and loop transport establish the substrate/gradient for distal **ENaC** and ADH action
-- The new self-study branch is bladder filling versus voiding, routed to [[Renal/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]. The original slides and speaker repeatedly ask for *directional predictions* from diagrams rather than memorizing every label. [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]], RLS pp. 9–42 · transcript pp. 4–22
+- The new self-study branch is bladder filling versus voiding, routed to [[Renal/Other/Study Material/Concepts/Micturition and Bladder Control|Micturition and Bladder Control]]. The original slides and speaker repeatedly ask for *directional predictions* from diagrams rather than memorizing every label. [[R10 Renal Physiology Lecture Review (Physiology) - Detailed Notes|R10 detailed notes]], RLS pp. 9–42 · transcript pp. 4–22
 
 ### Mechanisms across the mini-cases
 
@@ -582,7 +582,7 @@ cssclasses:
 - Renal O₂ consumption rises with filtered Na⁺ load because reabsorption consumes ATP · declining GFR lowers extraction and can raise renal venous O₂. Beth's hypotonic sweat loss raises osmolality and ADH–V₂–cAMP–AQP2, while low macula-densa delivery favors afferent NO/prostaglandins rather than adenosine
 - Susan's high ADH plus dilute urine identifies nephrogenic resistance, and her stated 3.0 L/day losses minus 0.3 L/day metabolic water require 2.7 L/day ingestion
 - The lecture's proportional RBC-shrinkage model leaves Rick's hematocrit unchanged despite hemoconcentration · isosmotic diarrhea raises Mr
-- Krank's hematocrit. (RLS pp. 2–10, 22–23, 27–40 · transcript pp. 1–6, 18, 23–28) See [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] and [[Renal/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]]
+- Krank's hematocrit. (RLS pp. 2–10, 22–23, 27–40 · transcript pp. 1–6, 18, 23–28) See [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] and [[Renal/Other/Study Material/Concepts/CKD Endocrine Consequences|CKD Endocrine Consequences]]
 
 ![[Renal/Other/Media/Comprehensive Study Guide - Lecture Slides Photos/R11 - Guide photo 25.webp|620]]
 
@@ -717,4 +717,4 @@ $$
 
 - Glucose is in mg/dL
 
-*Further reading* [[Renal/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]] · [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Study Material/Topics/Renal Topics Index.md|Topics Index]]
+*Further reading* [[Renal/Other/Study Material/Concepts/Filtration Forces and Solvent Drag|Filtration Forces and Solvent Drag]] · [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Other/Study Material/Topics/Renal Topics Index|Topics Index]]

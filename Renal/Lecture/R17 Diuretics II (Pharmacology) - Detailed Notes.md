@@ -147,4 +147,4 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]] · [[Renal - Hydrochlorothiazide|Renal - Hydrochlorothiazide]] · [[Amiloride|Amiloride]] · [[Renal/Study Material/Drugs/Spironolactone|spironolactone]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal - Pharmacology]] · [[Renal/Other/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]] · [[Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide|Renal - Hydrochlorothiazide]] · [[Renal/Other/Study Material/Drugs/Amiloride|Amiloride]] · [[Renal/Other/Study Material/Drugs/Spironolactone|spironolactone]] · [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16]]

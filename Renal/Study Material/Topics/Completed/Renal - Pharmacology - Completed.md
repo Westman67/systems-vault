@@ -4,14 +4,14 @@ type: completed-topic
 system: Renal
 bucket: Pharmacology
 status: complete
-source: Renal/Study Material/Topics/Renal - Pharmacology.md
+source: Renal/Other/Study Material/Topics/Renal - Pharmacology.md
 cssclasses:
   - study-guide
 ---
 
 # Renal Pharmacology
 
-*Follow each drug to its nephron site, predict the urine and plasma pattern, then match it to the clinical use and the injury it can cause. The notes are grouped by reasoning task and are linked to the [[Renal - Pharmacology|running Pharmacology Topic]] and the [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]].*
+*Follow each drug to its nephron site, predict the urine and plasma pattern, then match it to the clinical use and the injury it can cause. The notes are grouped by reasoning task and are linked to the [[Renal/Other/Study Material/Topics/Renal - Pharmacology|running Pharmacology Topic]] and the [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]].*
 
 ## 1. Drugs that change renal hemodynamics
 
@@ -53,7 +53,7 @@ flowchart LR
 - **R5 quiz case** is a mildly volume-contracted, high-renin patient
     - ACE inhibition is predicted to lower GFR because loss of AngII relaxes the efferent arteriole in that simplified condition
     - The case supplies no patient-specific treatment decision
-- Related concept [[Renal/Study Material/Concepts/Vasoactive Control of Renal Filtration|Vasoactive Control of Renal Filtration]]
+- Related concept [[Renal/Other/Study Material/Concepts/Vasoactive Control of Renal Filtration|Vasoactive Control of Renal Filtration]]
 
 *Further reading:* [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5 detailed notes]] (RLS pp. 18, 25 · Notes pp. 9–10 · transcript Part 3 pp. 2, 5 · Quiz pp. 1–4) · [[R4 Renal Plasma Flow (Physiology) - Detailed Notes|R4 detailed notes]] (Notes pp. 9–10)
 
@@ -92,11 +92,11 @@ flowchart LR
 | Class and course example | Site and mechanism | Main distinction |
 |---|---|---|
 | **Carbonic anhydrase inhibitor** (acetazolamide) | Proximal HCO₃⁻ reclamation | **Bicarbonaturia, alkaline urine, K⁺ loss, hyperchloremic acidosis**<br>No other specific generic named in the source table |
-| **Osmotic** ([[Mannitol\|mannitol]]) | Luminal osmotic water retention | Compared with unreabsorbed glucose<br>Not a glucose prescription |
-| **Loop** ([[Furosemide\|furosemide]]) | TAL Na⁺/K⁺/2Cl⁻ | **Strong salt and water loss**<br>Bartter-like K⁺ wasting and alkalosis possible |
-| **Thiazide** ([[Renal - Hydrochlorothiazide\|hydrochlorothiazide]], chlorothiazide) | Distal NCC | **Lower urine Ca²⁺**<br>Gitelman-like downstream consequences |
-| **ENaC blocker** ([[Amiloride\|amiloride]], triamterene) | Direct ENaC block | Interrupts the K⁺-secretory pathway |
-| **MR antagonist** ([[Spironolactone\|spironolactone]], eplerenone, [[Finerenone\|finerenone]]) | Aldosterone antagonism upstream of ENaC | **Not direct pore block**<br>The annotated slide corrects the RLS shorthand "targets ENaC" |
+| **Osmotic** ([[Renal/Other/Study Material/Drugs/Mannitol\|mannitol]]) | Luminal osmotic water retention | Compared with unreabsorbed glucose<br>Not a glucose prescription |
+| **Loop** ([[Renal/Other/Study Material/Drugs/Furosemide\|furosemide]]) | TAL Na⁺/K⁺/2Cl⁻ | **Strong salt and water loss**<br>Bartter-like K⁺ wasting and alkalosis possible |
+| **Thiazide** ([[Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide\|hydrochlorothiazide]], chlorothiazide) | Distal NCC | **Lower urine Ca²⁺**<br>Gitelman-like downstream consequences |
+| **ENaC blocker** ([[Renal/Other/Study Material/Drugs/Amiloride\|amiloride]], triamterene) | Direct ENaC block | Interrupts the K⁺-secretory pathway |
+| **MR antagonist** ([[Renal/Other/Study Material/Drugs/Spironolactone\|spironolactone]], eplerenone, [[Renal/Other/Study Material/Drugs/Finerenone\|finerenone]]) | Aldosterone antagonism upstream of ENaC | **Not direct pore block**<br>The annotated slide corrects the RLS shorthand "targets ENaC" |
 
 - Hypokalemia and metabolic alkalosis are potential loop and thiazide effects through increased distal flow and ENaC-supported K⁺ and H⁺ loss
     - They are not inevitable outcomes and not dosing advice
@@ -155,7 +155,7 @@ flowchart LR
     - The lecturer compares it with unreabsorbed glucose, which is not a glucose prescription
 - Urea, glycerin, and isosorbide are named as other osmotic agents
 
-*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 detailed notes]] (RLS pp. 7–25 · transcript pp. 3–11) · [[Acetazolamide|Acetazolamide]] · [[Mannitol|Mannitol]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 detailed notes]] (RLS pp. 7–25 · transcript pp. 3–11) · [[Renal/Other/Study Material/Drugs/Acetazolamide|Acetazolamide]] · [[Renal/Other/Study Material/Drugs/Mannitol|Mannitol]]
 
 ### Thick ascending limb, loop diuretics
 
@@ -173,7 +173,7 @@ flowchart LR
     - **Overdiuresis** is the most common
     - AIN and ototoxicity are possible but less common
 
-*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 detailed notes]] (RLS pp. 7–25 · transcript pp. 3–11) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]] (RLS pp. 7–24 · Lecture Slides pp. 19–23 · transcript pp. 4–13) · [[Furosemide|Furosemide]]
+*Further reading:* [[R16 Diuretics I (Pharmacology) - Detailed Notes|R16 detailed notes]] (RLS pp. 7–25 · transcript pp. 3–11) · [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]] (RLS pp. 7–24 · Lecture Slides pp. 19–23 · transcript pp. 4–13) · [[Renal/Other/Study Material/Drugs/Furosemide|Furosemide]]
 
 ### Distal convoluted tubule, thiazides and thiazide-like agents
 
@@ -190,7 +190,7 @@ flowchart LR
     - Loop raises urine Ca²⁺
     - Thiazide lowers urine Ca²⁺
 
-*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]] (RLS pp. 7–24 · Lecture Slides pp. 19–23 · transcript pp. 4–13) · [[Renal - Hydrochlorothiazide|Renal - Hydrochlorothiazide]]
+*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]] (RLS pp. 7–24 · Lecture Slides pp. 19–23 · transcript pp. 4–13) · [[Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide|Renal - Hydrochlorothiazide]]
 
 ### Collecting duct, ENaC blockers versus MR antagonists
 
@@ -214,7 +214,7 @@ flowchart LR
     - Source [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] · transcript p. 13
 <!-- exam-guidance:R13:not-required:end -->
 
-*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]] (RLS pp. 7–24 · Lecture Slides pp. 19–23 · transcript pp. 4–13) · [[Amiloride|Amiloride]] · [[Spironolactone|Spironolactone]] · [[Finerenone|Finerenone]] · [[Lithium|Lithium]]
+*Further reading:* [[R17 Diuretics II (Pharmacology) - Detailed Notes|R17 detailed notes]] (RLS pp. 7–24 · Lecture Slides pp. 19–23 · transcript pp. 4–13) · [[Renal/Other/Study Material/Drugs/Amiloride|Amiloride]] · [[Renal/Other/Study Material/Drugs/Spironolactone|Spironolactone]] · [[Renal/Other/Study Material/Drugs/Finerenone|Finerenone]] · [[Renal/Other/Study Material/Drugs/Lithium|Lithium]]
 
 ### Collecting duct, ADH antagonists
 
@@ -263,7 +263,7 @@ flowchart TD
     - Electrolyte loss must stay visible
     - The lithium and HCTZ caution applies
 
-*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]] (RLS pp. 12, 14, 19, 23 · Lecture Slides p. 14 · transcript Part 4) · [[Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]] · [[Renal/Study Material/Concepts/Nephron Solute Handling Map|Nephron Solute Handling Map]]
+*Further reading:* [[R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes|R7 detailed notes]] (RLS pp. 12, 14, 19, 23 · Lecture Slides p. 14 · transcript Part 4) · [[Renal/Other/Study Material/Concepts/Diuretic Segment and Electrolyte Logic|Diuretic Segment and Electrolyte Logic]] · [[Renal/Other/Study Material/Concepts/Nephron Solute Handling Map|Nephron Solute Handling Map]]
 
 ## 3. Drugs that act on K⁺, Ca²⁺, and Mg²⁺
 
@@ -282,7 +282,7 @@ flowchart TD
     - **Daily ibuprofen can raise BP through prostaglandin inhibition but cannot by itself explain the K⁺ loss**
     - The lecture gives no dose and no final treatment, and finerenone is mentioned only as another MR antagonist
 
-*Further reading:* [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] (RLS pp. 17–19 · Lecture Slides pp. 12–13 · transcript pp. 13–15) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39 detailed notes]] (RLS pp. 12–13, 29–31 · Lecture Slides pp. 9, 12, 19–20 · transcript pp. 8–9, 12–14) · [[Ibuprofen|Ibuprofen]]
+*Further reading:* [[R13 Physiologist and Physician Mini-Case Study Review (Physiology) - Detailed Notes|R13 detailed notes]] (RLS pp. 17–19 · Lecture Slides pp. 12–13 · transcript pp. 13–15) · [[R39 Renal Mystery Illness Questions for Discussion - Detailed Notes|R39 detailed notes]] (RLS pp. 12–13, 29–31 · Lecture Slides pp. 9, 12, 19–20 · transcript pp. 8–9, 12–14) · [[Renal/Other/Study Material/Drugs/Ibuprofen|Ibuprofen]]
 
 ### Calcium and magnesium
 
@@ -293,7 +293,7 @@ flowchart TD
 - Loop agents increase urinary Ca²⁺ and Mg²⁺, whereas thiazides reduce urinary Ca²⁺
 - Emergency correction categories belong in the detailed lecture note, not in a universal treatment algorithm
 
-*Further reading:* [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 detailed notes]] · [[Cinacalcet|Cinacalcet]] · [[Lithium|Lithium]] · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32 detailed notes]] (RLS pp. 9, 20–22, 25 · transcript pp. 3, 6–9)
+*Further reading:* [[R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes|R26 detailed notes]] · [[Renal/Other/Study Material/Drugs/Cinacalcet|Cinacalcet]] · [[Renal/Other/Study Material/Drugs/Lithium|Lithium]] · [[R32 Serum Potassium Regulation (Pathophysiology) - Detailed Notes|R32 detailed notes]] (RLS pp. 9, 20–22, 25 · transcript pp. 3, 6–9)
 
 ## 4. CKD and stone-directed treatment
 
@@ -316,7 +316,7 @@ flowchart TD
 
 *RLS p. 18, R31 · CKD mineral and bone pathway with the four listed interventions*
 
-*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31 detailed notes]] (RLS pp. 10–22) · [[Losartan|Losartan]] · [[Sparsentan|Sparsentan]] · [[Daprodustat|Daprodustat]] · [[Calcitriol|Calcitriol]] · [[Sodium Bicarbonate|Sodium Bicarbonate]]
+*Further reading:* [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31 detailed notes]] (RLS pp. 10–22) · [[Renal/Other/Study Material/Drugs/Losartan|Losartan]] · [[Renal/Other/Study Material/Drugs/Sparsentan|Sparsentan]] · [[Renal/Other/Study Material/Drugs/Daprodustat|Daprodustat]] · [[Renal/Other/Study Material/Drugs/Calcitriol|Calcitriol]] · [[Renal/Other/Study Material/Drugs/Sodium Bicarbonate|Sodium Bicarbonate]]
 
 ### Stone medications are type specific
 
@@ -409,4 +409,4 @@ flowchart LR
 
 ## Related
 
-[[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Study Material/Topics/Renal Topics Index.md|Topics Index]]
+[[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Other/Study Material/Topics/Renal Topics Index|Topics Index]]

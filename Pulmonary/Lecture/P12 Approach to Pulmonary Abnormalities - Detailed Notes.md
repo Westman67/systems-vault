@@ -149,16 +149,16 @@ At the bedside, use the complete inspection, palpation, percussion, and ausculta
 No explicit “not tested,” “do not memorize,” or background-only statement was identified in the supplied sources.
 
 ## Related
-- Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 
-- [[Pulmonary - Running Study Guide#P12|Running Study Guide — P12]]
-- Topic contributions: [[Pulmonary - Diagnostics#P12|Diagnostics — P12]] · [[Pulmonary - Clinical#P12|Clinical — P12]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P12|Running Study Guide — P12]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P12|Diagnostics — P12]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P12|Clinical — P12]]
 - Concepts: [[How fremitus and percussion distinguish pneumonia from pleural effusion|How fremitus and percussion distinguish pneumonia from pleural effusion]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]
-- [[Pulmonary - Running Study Guide#P12 Approach to Pulmonary Abnormalities|Running Study Guide P12]]
-- [[Pulmonary - Diagnostics#P12 Approach to Pulmonary Abnormalities|Diagnostics]]
-- [[Pulmonary - Clinical#P12 Approach to Pulmonary Abnormalities|Clinical]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P12 Approach to Pulmonary Abnormalities|Running Study Guide P12]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P12 Approach to Pulmonary Abnormalities|Diagnostics]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P12 Approach to Pulmonary Abnormalities|Clinical]]

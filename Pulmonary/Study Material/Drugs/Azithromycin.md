@@ -42,4 +42,4 @@ Azithromycin is a selected exacerbation-prevention option; roflumilast is favore
 
 ## Related links
 - [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
-- [[Roflumilast]] · [[How GOLD airflow grade ABE group and eosinophils guide COPD treatment]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Roflumilast]] · [[How GOLD airflow grade ABE group and eosinophils guide COPD treatment]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]

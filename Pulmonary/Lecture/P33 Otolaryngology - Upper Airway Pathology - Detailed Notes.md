@@ -221,11 +221,11 @@ No explicit “not tested” or “do not memorize” instruction was identified
 - Last validation: 2026-09-09.
 
 ## Related
-- [[Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
 - [[How inspiratory expiratory and biphasic stridor localize upper-airway obstruction|Stridor localization]]
 - [[How epiglottitis and croup differ|Epiglottitis versus croup]]
 - [[How intrinsic and extrinsic tracheomalacia differ|Tracheomalacia]]
 - [[How host status and vascular invasion distinguish invasive fungal sinusitis from pulmonary fungal disease|Invasive fungal integration]]
 - [[Pulmonary/Study Material/All Diagrams/Pulmonary Diagram Index.md|Pulmonary Diagram Index]]
 - [[Budesonide]] · [[Dupilumab]] · [[Epinephrine]] · [[Oxymetazoline]]
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]

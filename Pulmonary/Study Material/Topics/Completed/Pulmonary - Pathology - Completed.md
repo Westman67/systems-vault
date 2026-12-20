@@ -4,17 +4,17 @@ type: completed-topic
 system: Pulmonary
 bucket: Pathology
 status: complete
-source: Pulmonary/Study Material/Topics/Pulmonary - Pathology.md
+source: Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md
 cssclasses:
   - study-guide
 ---
 
 # Pulmonary Pathology — Completed
 
-Disease- and lesion-organized review from the running [[Pulmonary - Pathology|Pathology Topic]].
+Disease- and lesion-organized review from the running [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pathology Topic]].
 
 > [!important] Lecturer guidance remains separate
-> Use [[Pulmonary - Pathology#Emphasized Exam Content|Emphasized Exam Content]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#Emphasized Exam Content|Emphasized Exam Content]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Compartment-first pathology
 

@@ -375,6 +375,6 @@ flowchart TD
 ## Related
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro/Study Material/Concepts/Testicular Descent and Torsion|Testicular Descent and Torsion]]
+- [[Repro/Other/Study Material/Concepts/Testicular Descent and Torsion|Testicular Descent and Torsion]]
 - [[Disorders of Sex Development|Disorders of Sex Development]] for AIS and 5α-reductase deficiency
-- [[Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]

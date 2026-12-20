@@ -28,4 +28,4 @@ R17 teaches distal NCC inhibition by thiazides. R26 contrasts the chronic net re
 | Loop | Higher | Higher | Lost TAL lumen-positive driving force |
 | Chronic thiazide | Lower | Higher | Net Ca recovery but distal Mg handling impaired |
 
-This is a course-grounded retrieval map, not a complete clinical diagnostic algorithm. [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal calcium and magnesium transport]] · [[Renal - Pharmacology|Renal - Pharmacology]]
+This is a course-grounded retrieval map, not a complete clinical diagnostic algorithm. [[Renal/Other/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal calcium and magnesium transport]] · [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal - Pharmacology]]

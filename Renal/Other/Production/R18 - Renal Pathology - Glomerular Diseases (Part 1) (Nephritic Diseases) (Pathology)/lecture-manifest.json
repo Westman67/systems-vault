@@ -60,14 +60,14 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Pathology.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md"
+      "Renal/Other/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md"
+      "Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md"
     ],
     "drugs": [],
     "integration": [

@@ -42,5 +42,5 @@ Its upstream TSLP target separates it from anti-IgE, anti-IL-5/IL-5R, and IL-4/I
 
 ## Related links
 - [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases (Pathophysiology) - Detailed Notes|P34]]
-- [[Omalizumab]] · [[Dupilumab]] · [[Mepolizumab]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Omalizumab]] · [[Dupilumab]] · [[Mepolizumab]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 

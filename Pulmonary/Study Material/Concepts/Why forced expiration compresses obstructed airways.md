@@ -45,5 +45,5 @@ Loss of elastic recoil in emphysema lowers the pressure available to hold small 
 ## Connected notes
 
 * [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5 lecture note]]
-* [[Pulmonary - Physiology#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Physiology]]
+* [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases|Physiology]]
 * [[How pressure changes drive a normal breath|How pressure changes drive a normal breath]]

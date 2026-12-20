@@ -111,4 +111,4 @@ cssclasses:
 
 ## Related
 
-- [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 nephritic glomeruli]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 interstitium]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis|Integration]]
+- [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 nephritic glomeruli]] · [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 interstitium]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis|Integration]]

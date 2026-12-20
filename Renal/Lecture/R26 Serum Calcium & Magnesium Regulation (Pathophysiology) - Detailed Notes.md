@@ -232,10 +232,10 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns|Diuretics and Divalent Cation Patterns]]
+- [[Renal/Other/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns|Diuretics and Divalent Cation Patterns]]
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
-- [[Renal - Physiology|Renal Physiology]]
-- [[Renal - Clinical|Renal Clinical]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
+- [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal Physiology]]
+- [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal Clinical]]
 - [[Renal/Study Material/Conditions/Renal - Conditions Study Review|Renal Conditions Study Review]]
 - [[Renal - Lecture Index|Renal Lecture Index]]

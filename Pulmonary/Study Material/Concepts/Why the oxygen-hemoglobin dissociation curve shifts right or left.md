@@ -29,7 +29,7 @@ cssclasses:
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Running Study Guide — P6]]
-- [[Pulmonary - Physiology#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Physiology — P6]]
-- [[Pulmonary - Clinical#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Clinical — P6]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Running Study Guide — P6]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Physiology — P6]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P6 — Gas Exchange, Part 1: Pressures, Diffusion and Transport|Clinical — P6]]
 - [[P6 Gas Exchange, Part 1 - Pressures, Diffusion and Transport - Detailed Notes|Lecture note]]

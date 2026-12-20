@@ -36,9 +36,9 @@ cssclasses:
 
 ## Start studying
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal - Diagnostics|Histology recognition]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Histology recognition]]
 
-- [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]] · [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]]
+- [[Renal/Other/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal/Other/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]] · [[Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]]
 
 ## Sources reconciled
 
@@ -487,10 +487,10 @@ $$\mathrm{mEq/L}=\mathrm{mmol/L}\times |\mathrm{valence}|$$
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
 
-- [[Renal - Physiology|Renal - Physiology]] · [[Renal - Diagnostics|Histology recognition]]
+- [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Histology recognition]]
 
-- [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]] · [[Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]]
+- [[Renal/Other/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] · [[Renal/Other/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]] · [[Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents|Osmoles, Tonicity and Milliequivalents]]
 
 - [[Renal - Lecture Index|Renal - Lecture Index]] · [[Renal/Renal Hub|Renal Hub]]

@@ -31,16 +31,16 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Physiology.md",
-      "Repro/Study Material/Topics/Repro - Pathology.md"
+      "Repro/Other/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Other/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction.md",
-      "Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH.md"
+      "Repro/Other/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction.md",
+      "Repro/Other/Study Material/Concepts/Alternative Androgen Pathway and CAH.md"
     ],
     "drugs": [],
     "integration": [],

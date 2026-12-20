@@ -127,12 +127,12 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P4|Running Study Guide — P4]]
-- Topic contributions: [[Pulmonary - Physiology#P4|Physiology — P4]] · [[Pulmonary - Diagnostics#P4|Diagnostics — P4]] · [[Pulmonary - Clinical#P4|Clinical — P4]] · [[Pulmonary - Pathology#P4|Pathology — P4]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P4|Running Study Guide — P4]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P4|Physiology — P4]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P4|Diagnostics — P4]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P4|Clinical — P4]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P4|Pathology — P4]]
 - Concepts: [[How pressure changes drive a normal breath|How pressure changes drive a normal breath]] · [[How FRC balances lung and chest wall recoil|How FRC balances lung and chest wall recoil]] · [[Why rapid shallow breathing wastes ventilation|Why rapid shallow breathing wastes ventilation]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]]

@@ -27,7 +27,7 @@ cssclasses:
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
-- [[Pulmonary - Physiology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Physiology — P7]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Running Study Guide — P7]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P7 — Gas Exchange, Part 2: Causes of Hypoxemia|Physiology — P7]]
 - [[Why the oxygen-hemoglobin dissociation curve shifts right or left|Why the oxygen-hemoglobin dissociation curve shifts right or left]]
 - [[P7 Gas Exchange, Part 2 - Causes of Hypoxemia - Detailed Notes|Lecture note]]

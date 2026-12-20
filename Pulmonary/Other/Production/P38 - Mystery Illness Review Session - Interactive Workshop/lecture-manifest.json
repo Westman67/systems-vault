@@ -36,19 +36,19 @@
   ],
   "source_slide_count": 43,
   "outputs": {
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",
     "detailed_notes": "Pulmonary/Lecture/P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How cystic fibrosis connects genetics obstruction infection and gas exchange.md",
@@ -66,7 +66,7 @@
     "integration": [
       "Pulmonary/Study Material/Integration/How cystic fibrosis integrates genetics physiology infection and precision therapy.md"
     ],
-    "organisms": "Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
+    "organisms": "Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned.md",
     "lecturer_emphasis_ledger": "Pulmonary/Other/Production/P38 - Mystery Illness Review Session - Interactive Workshop/lecturer-emphasis-ledger.json",
     "lecture_extraction": "Pulmonary/Other/Production/P38 - Mystery Illness Review Session - Interactive Workshop/lecture-extraction.json",
     "lecture_synthesis": "Pulmonary/Other/Production/P38 - Mystery Illness Review Session - Interactive Workshop/lecture-synthesis.json"

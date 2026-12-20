@@ -29,7 +29,7 @@ cssclasses:
 | Alport / thin GBM | Inherited hematuria without immune deposits | Basket-weave GBM versus uniformly thin GBM on EM |
 | Lupus nephritis | Can be nephritic and/or nephrotic | Class-specific location and activity<br>classic full-house IF, not invariant |
 
-- Review the R18 section in [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]], [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]], and [[Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy|From Nephritic Urine to Glomerular Biopsy]]
+- Review the R18 section in [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]], [[Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]], and [[Renal/Study Material/Integration/From Nephritic Urine to Glomerular Biopsy|From Nephritic Urine to Glomerular Biopsy]]
 
 ### Source and scope
 
@@ -182,4 +182,4 @@ cssclasses:
 
 ## Related
 
-- [[R14 Intro to Renal Pathology - Detailed Notes|R14 intro pathology]] · [[R15 Urinalysis - Detailed Notes|R15 urinalysis]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Organisms/Renal - Organisms Mentioned|Organism review]]
+- [[R14 Intro to Renal Pathology - Detailed Notes|R14 intro pathology]] · [[R15 Urinalysis - Detailed Notes|R15 urinalysis]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned|Organism review]]

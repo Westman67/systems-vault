@@ -193,8 +193,8 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
-- [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Clinical|Renal - Clinical]]
-- [[Renal/Study Material/Organisms/Renal - Organisms Mentioned|Renal Organism Review]]
-- [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] · [[Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization|From Urinalysis to Renal Lesion Localization]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]]
+- [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]]
+- [[Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned|Renal Organism Review]]
+- [[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]] · [[Renal/Study Material/Integration/From Urinalysis to Renal Lesion Localization|From Urinalysis to Renal Lesion Localization]]
 - [[Renal - Lecture Index|Renal Lecture Index]]

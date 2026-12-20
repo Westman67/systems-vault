@@ -39,20 +39,20 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R12 Gyn Pathology II - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
     "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
-    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "organisms": "Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Pathology.md",
-      "Repro/Study Material/Topics/Repro - Clinical.md"
+      "Repro/Other/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin.md",
-      "Repro/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia.md",
-      "Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination.md",
-      "Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma.md"
+      "Repro/Other/Study Material/Concepts/Ovarian Tumors by Cell of Origin.md",
+      "Repro/Other/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia.md",
+      "Repro/Other/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination.md",
+      "Repro/Other/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma.md"
     ],
     "drugs": [],
     "integration": [],

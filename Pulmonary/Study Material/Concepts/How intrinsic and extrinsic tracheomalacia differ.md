@@ -30,7 +30,7 @@ cssclasses:
 3. Why is bronchoscopy useful in both?
 
 ## Related
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[How inspiratory expiratory and biphasic stridor localize upper-airway obstruction|Stridor localization]]
 - [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]
 

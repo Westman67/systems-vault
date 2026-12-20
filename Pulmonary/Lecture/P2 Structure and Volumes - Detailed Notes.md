@@ -118,13 +118,13 @@ Identify tidal oscillations first, then locate maximal inspiration and expiratio
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P2|Running Study Guide — P2]]
-- Topic contributions: [[Pulmonary - Physiology#P2|Physiology — P2]] · [[Pulmonary - Diagnostics#P2|Diagnostics — P2]] · [[Pulmonary - Pharmacology#P2|Pharmacology — P2]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P2|Running Study Guide — P2]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P2|Physiology — P2]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P2|Diagnostics — P2]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P2|Pharmacology — P2]]
 - Concepts: [[How conducting and respiratory zones differ|How conducting and respiratory zones differ]] · [[Which lung volumes cannot spirometry measure|Which lung volumes cannot spirometry measure]]
 - Drugs: [[Albuterol|Albuterol]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Pharmacology - Completed|Pharmacology — Completed]]

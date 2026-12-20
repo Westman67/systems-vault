@@ -18,7 +18,7 @@
       "local_visible_destination": "Renal/Lecture/R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes.md#emphasized-exam-content",
       "topic_routes": [
         {
-          "topic_path": "Renal/Study Material/Topics/Renal - Physiology.md",
+          "topic_path": "Renal/Other/Study Material/Topics/Renal - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
@@ -39,11 +39,11 @@
       "local_visible_destination": "Renal/Lecture/R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes.md#emphasized-exam-content",
       "topic_routes": [
         {
-          "topic_path": "Renal/Study Material/Topics/Renal - Physiology.md",
+          "topic_path": "Renal/Other/Study Material/Topics/Renal - Physiology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Renal/Study Material/Topics/Renal - Pharmacology.md",
+          "topic_path": "Renal/Other/Study Material/Topics/Renal - Pharmacology.md",
           "section": "Emphasized Exam Content"
         }
       ],

@@ -52,30 +52,30 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R27 Fluid Imbalance Case Studies (Clinical) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Other/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
-      "Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md",
-      "Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md",
-      "Renal/Study Material/Concepts/Free Water Clearance.md"
+      "Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
+      "Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md",
+      "Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md",
+      "Renal/Other/Study Material/Concepts/Free Water Clearance.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
-      "Renal/Study Material/Drugs/Chlorthalidone.md",
-      "Renal/Study Material/Drugs/Tolvaptan.md"
+      "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "Renal/Other/Study Material/Drugs/Chlorthalidone.md",
+      "Renal/Other/Study Material/Drugs/Tolvaptan.md"
     ],
     "integration": [
       "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md",
       "Renal/Study Material/Integration/From Osmoles to Volume Contraction.md"
     ],
     "lecturer_emphasis_ledger": "Renal/Other/Production/R27 - Fluid Imbalance Case Studies (Clinical)/lecturer-emphasis-ledger.json",
-    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md"
+    "organisms": "Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned.md"
   },
   "validation": {
     "source_review_complete": true,

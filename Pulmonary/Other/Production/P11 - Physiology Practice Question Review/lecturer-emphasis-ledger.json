@@ -14,17 +14,17 @@
       "source_location": "Transcript page 1",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P11-EMPH-01",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -37,17 +37,17 @@
       "source_location": "Transcript page 3",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         },
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P11-EMPH-02",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content; Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -60,13 +60,13 @@
       "source_location": "Transcript page 4",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P11-EMPH-03",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -79,13 +79,13 @@
       "source_location": "Transcript page 5",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P11-EMPH-04",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -98,13 +98,13 @@
       "source_location": "Transcript page 9",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P11-EMPH-05",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md#Emphasized%20Exam%20Content"
     }
   ],
   "unresolved": [],

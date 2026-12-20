@@ -311,5 +311,5 @@ flowchart TD
 - [[Repro - Condition Comparators|Condition Comparators hub]]
 - [[Neonatal and Menopausal Conditions|Neonatal and Menopausal Conditions]] for thyroid autoimmunity
 - [[Repro - Reproductive Cancers|Cancer]] for breast carcinoma
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]

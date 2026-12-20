@@ -40,5 +40,5 @@ Pulmonary AVMs are strongly associated with **hereditary hemorrhagic telangiecta
 
 ## Related
 - [[P36 Pulmonary Developmental Anomalies - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[Why shunt causes hypoxemia that supplemental oxygen cannot fully correct]]

@@ -277,4 +277,4 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Running Study Guide]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md|Glomerular Biopsy Pattern Logic]] · [[Renal/Study Material/Drugs/Bevacizumab.md|bevacizumab]] · [[Renal/Study Material/Conditions/Renal - Conditions Study Review.md|Conditions Study Review]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]] · [[Renal/Other/Study Material/Drugs/Bevacizumab|bevacizumab]] · [[Renal/Study Material/Conditions/Renal - Conditions Study Review.md|Conditions Study Review]]

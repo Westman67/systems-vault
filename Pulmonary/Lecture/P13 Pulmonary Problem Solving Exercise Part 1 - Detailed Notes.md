@@ -99,15 +99,15 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P13|Running Study Guide — P13]]
-- Topic contributions: [[Pulmonary - Clinical#P13|Clinical — P13]] · [[Pulmonary - Diagnostics#P13|Diagnostics — P13]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P13|Running Study Guide — P13]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P13|Clinical — P13]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P13|Diagnostics — P13]]
 - Concepts: [[How progressive dyspnea with fine crackles points to interstitial lung disease|How progressive dyspnea with fine crackles points to interstitial lung disease]]
 - Integration: [[How history examination and initial tests localize pulmonary dyspnea|How history examination and initial tests localize pulmonary dyspnea]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Clinical - Completed|Clinical — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]]
-- [[Pulmonary - Running Study Guide#P13 Pulmonary Problem Solving Exercise Part 1|Running Study Guide P13]]
-- [[Pulmonary - Clinical#P13 Pulmonary Problem Solving Exercise Part 1|Clinical]]
-- [[Pulmonary - Diagnostics#P13 Pulmonary Problem Solving Exercise Part 1|Diagnostics]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P13 Pulmonary Problem Solving Exercise Part 1|Running Study Guide P13]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P13 Pulmonary Problem Solving Exercise Part 1|Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P13 Pulmonary Problem Solving Exercise Part 1|Diagnostics]]

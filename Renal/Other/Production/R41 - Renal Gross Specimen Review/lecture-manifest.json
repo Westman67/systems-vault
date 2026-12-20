@@ -36,12 +36,12 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R41 Renal Gross Specimen Review - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "organisms": "Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Pathology.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [],
     "drugs": [],

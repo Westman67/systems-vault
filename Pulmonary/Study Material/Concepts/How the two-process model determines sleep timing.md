@@ -32,4 +32,4 @@ This model explains delayed sleep-wake phase in many adolescents, advanced sleep
 
 ## Connected notes
 - [[P21 Overview of Sleep Disorders - Detailed Notes|P21 lecture note]]
-- [[Pulmonary - Physiology#P21 Overview of Sleep Disorders|Physiology P21]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P21 Overview of Sleep Disorders|Physiology P21]]

@@ -170,10 +170,10 @@ flowchart TD
 - Pictures-by-lecture and original-pixel picture-quiz extraction completed and validated.
 
 ## Related
-- [[Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
 - [[How acquisition setting and host factors narrow bacterial pneumonia|Acquisition setting and bacterial pneumonia]]
 - [[How clinical findings and imaging establish pneumonia without positive cultures|Clinical plus imaging diagnosis]]
 - [[How Light criteria distinguish exudative from transudative pleural effusions|Light criteria]]
 - [[How parapneumonic fluid determines whether drainage is required|Pleural-fluid source control]]
 - [[How radiology and microbiology converge on pulmonary infection|Radiology and microbiology integration]]
-- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]

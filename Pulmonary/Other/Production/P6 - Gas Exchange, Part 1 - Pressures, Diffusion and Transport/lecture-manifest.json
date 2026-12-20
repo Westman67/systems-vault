@@ -74,10 +74,10 @@
   ],
   "source_slide_count": 33,
   "outputs": {
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How perfusion-limited and diffusion-limited gas transport differ.md",
@@ -85,7 +85,7 @@
       "Pulmonary/Study Material/Concepts/Why the oxygen-hemoglobin dissociation curve shifts right or left.md",
       "Pulmonary/Study Material/Concepts/How CO2 is transported in blood and released at the lungs.md"
     ],
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",
     "system_hub": "Pulmonary/Pulmonary Hub.md",

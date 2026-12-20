@@ -4,14 +4,14 @@ type: completed-topic
 system: Renal
 bucket: Pathology
 status: complete
-source: Renal/Study Material/Topics/Renal - Pathology.md
+source: Renal/Other/Study Material/Topics/Renal - Pathology.md
 cssclasses:
   - study-guide
 ---
 
 # Renal Pathology
 
-*Read the compartment first, then the stain, then match the structural change to the clinical presentation. The notes are organized by disease family and linked to the [[Renal - Pathology|running Pathology Topic]] and the [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]].*
+*Read the compartment first, then the stain, then match the structural change to the clinical presentation. The notes are organized by disease family and linked to the [[Renal/Other/Study Material/Topics/Renal - Pathology|running Pathology Topic]] and the [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]].*
 
 ## 1. Biopsy method and clinical presentation
 
@@ -58,7 +58,7 @@ cssclasses:
 - **Glomerular bleeding** presents with dysmorphic RBCs, protein, and often RBC casts
 - **PIGN** is highlighted by nephritic syndrome with **low C3 and normal C4**
 
-*Further reading:* [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 5–16, 23–32 · transcript pp. 1–5) · [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] (RLS pp. 12–17, 23–24, 40–41) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31 detailed notes]] (RLS pp. 3, 18–22) · [[Renal/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]] · [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]] · [[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]]
+*Further reading:* [[R14 Intro to Renal Pathology - Detailed Notes|R14 detailed notes]] (RLS pp. 5–16, 23–32 · transcript pp. 1–5) · [[R15 Urinalysis - Detailed Notes|R15 detailed notes]] (RLS pp. 12–17, 23–24, 40–41) · [[R31 Treatment Strategies & Dialysis - Detailed Notes|R31 detailed notes]] (RLS pp. 3, 18–22) · [[Renal/Other/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]] · [[Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]] · [[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]]
 
 ## 2. Glomerular inflammation and protein-loss patterns
 
@@ -194,7 +194,7 @@ flowchart LR
     - The handout's legacy MPGN type language is retained as historical wording, not as current categories
     - Case 5 predicts chronic glomerulosclerosis, interstitial fibrosis and tubular atrophy, and arterial disease, but supplies no biopsy to choose membranous versus FSGS
 
-*Further reading:* [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] (RLS pp. 9–105 · Lecture Slides pp. 68–69) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 detailed notes]] (RLS pp. 16–20, 30–37) · [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md|Biopsy Pattern Logic]]
+*Further reading:* [[R34 Renal Pathology - Renal Diseases - Slide Review - Detailed Notes|R34 detailed notes]] (RLS pp. 9–105 · Lecture Slides pp. 68–69) · [[R37 Clinical Nephrology Case Studies (SEA Session) - Detailed Notes|R37 detailed notes]] (RLS pp. 16–20, 30–37) · [[Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Biopsy Pattern Logic]]
 
 ## 3. Tubulointerstitial and vascular injury
 
@@ -271,7 +271,7 @@ flowchart LR
 |:--:|:--:|
 | *Lecture Slides Photos, R21 · Diffuse cortical necrosis* | *Lecture Slides Photos, R21 · Renal infarction* |
 
-*Further reading:* [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 detailed notes]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 detailed notes]] (transcript pp. 1–6) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]] · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]] · [[Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md|hypoperfusion to ATI]]
+*Further reading:* [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 detailed notes]] · [[R21 Vascular Diseases (Pathology) - Detailed Notes|R21 detailed notes]] (transcript pp. 1–6) · [[R38 Nephrology Clinical Case Discussion - Detailed Notes|R38 detailed notes]] · [[R40 Renal Diseases Review Notes - Detailed Notes|R40 handout]] · [[R41 Renal Gross Specimen Review - Detailed Notes|R41 detailed notes]] · [[Renal/Other/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury|hypoperfusion to ATI]]
 
 ## 4. Cystic and congenital architecture
 
@@ -369,4 +369,4 @@ flowchart LR
 
 ## Related
 
-[[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Study Material/Topics/Renal Topics Index.md|Topics Index]]
+[[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide.md|Comprehensive Study Guide]] · [[Renal/Other/Study Material/Topics/Renal Topics Index|Topics Index]]

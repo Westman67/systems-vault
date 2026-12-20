@@ -9,7 +9,7 @@ cssclasses:
 
 # Endo Conditions Study Review
 
-This review groups every condition named in the Endo lectures by clinical and pathologic reasoning, with each entry preserving its taught aliases, role, and source links. Use the [[Endo - Conditions Index|Endo - Conditions Index]] to find a name.
+This review groups every condition named in the Endo lectures by clinical and pathologic reasoning, with each entry preserving its taught aliases, role, and source links. Use the [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Endo - Conditions Index]] to find a name.
 
 | Group | Entries | Core | Comparator | Limited mentions |
 | --- | ---: | ---: | ---: | ---: |

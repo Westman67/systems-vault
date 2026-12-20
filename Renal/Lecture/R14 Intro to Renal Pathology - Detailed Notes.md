@@ -152,7 +152,7 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
-- [[Renal - Pathology|Pathology Topic]] · [[Renal - Diagnostics|Diagnostics Topic]] · [[Renal - Clinical|Clinical Topic]]
-- [[Renal/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]] · [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]]
+- [[Renal/Other/Study Material/Topics/Renal - Pathology|Pathology Topic]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Diagnostics Topic]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Clinical Topic]]
+- [[Renal/Other/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]] · [[Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]]
 - [[Renal - Lecture Index|Renal Lecture Index]]

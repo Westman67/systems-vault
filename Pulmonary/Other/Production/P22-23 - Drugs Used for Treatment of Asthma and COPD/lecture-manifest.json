@@ -41,13 +41,13 @@
   ],
   "source_slide_count": 106,
   "outputs": {
-    "study_guide": "Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
+    "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
     "topics": [
-      "Pulmonary/Study Material/Topics/Pulmonary - Pharmacology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Physiology.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Clinical.md",
-      "Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md"
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical.md",
+      "Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md"
     ],
     "concepts": [
       "Pulmonary/Study Material/Concepts/How inhaled corticosteroids and beta2 agonists reinforce each other.md",
@@ -73,7 +73,7 @@
     "integration": [
       "Pulmonary/Study Material/Integration/How obstructive pathology determines asthma and COPD drug choice.md"
     ],
-    "topic_index": "Pulmonary/Study Material/Topics/Pulmonary Topics Index.md",
+    "topic_index": "Pulmonary/Other/Study Material/Topics/Pulmonary Topics Index.md",
     "concept_index": "Pulmonary/Study Material/Concepts/Pulmonary Concept Index.md",
     "drug_index": "Pulmonary/Study Material/Drugs/Pulmonary Drug Index.md",
     "lecture_index": "Pulmonary/Lecture/Pulmonary - Lecture Index.md",

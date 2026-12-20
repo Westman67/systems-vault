@@ -145,7 +145,7 @@ flowchart LR
 | **Insulin** | Receptor tyrosine kinase activation and GLUT4 translocation | **Hypoglycemia** |
 | **Pramlintide** | Amylin replacement slows gastric emptying and glucagon | **Hypoglycemia with insulin** and bloating |
 
-*Further reading:* [[Endo/Study Material/Drugs/Teplizumab|Teplizumab]] · [[Endo/Study Material/Drugs/Insulin|Insulin]] · [[Endo/Study Material/Drugs/Pramlintide|Pramlintide]] · [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
+*Further reading:* [[Endo/Other/Study Material/Drugs/Teplizumab|Teplizumab]] · [[Endo/Other/Study Material/Drugs/Insulin|Insulin]] · [[Endo/Other/Study Material/Drugs/Pramlintide|Pramlintide]] · [[Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 Versus Type 2 Diabetes Mellitus]]
 
 ## 2. Driving insulin secretion and incretin tone
 
@@ -314,7 +314,7 @@ flowchart TD
 | **Semaglutide** | GLP-1 receptor | Strong fall in postprandial glucose | Loss, **~13%** | Pancreatitis and **C-cell boxed warning** |
 | **Tirzepatide** | GLP-1 and GIP receptors | Strong fall in postprandial glucose | Loss, **~18%** | Pancreatitis and **C-cell boxed warning** |
 
-*Further reading:* [[Endo/Study Material/Drugs/Glyburide|Glyburide]] · [[Endo/Study Material/Drugs/Sitagliptin|Sitagliptin]] · [[Endo/Study Material/Drugs/Exenatide|Exenatide]] · [[Endo/Study Material/Drugs/Semaglutide|Semaglutide]] · [[Endo/Study Material/Drugs/Tirzepatide|Tirzepatide]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]]
+*Further reading:* [[Endo/Other/Study Material/Drugs/Glyburide|Glyburide]] · [[Endo/Other/Study Material/Drugs/Sitagliptin|Sitagliptin]] · [[Endo/Other/Study Material/Drugs/Exenatide|Exenatide]] · [[Endo/Other/Study Material/Drugs/Semaglutide|Semaglutide]] · [[Endo/Other/Study Material/Drugs/Tirzepatide|Tirzepatide]] · [[Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]] · [[Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]]
 
 ## 3. Lowering hepatic output and insulin resistance
 
@@ -392,7 +392,7 @@ flowchart TD
 | **Metformin** | Hepatic gluconeogenesis and glycogenolysis | Euglycemic with moderate fall in fasting glucose | **Neutral or loss** | **Lactic acidosis** and eGFR <30 |
 | **Pioglitazone** | PPARγ with RXR-α | **Slow over weeks to months** | **Gain and fluid retention** | **CHF**, fractures in women, bladder cancer |
 
-*Further reading:* [[Endo/Study Material/Drugs/Metformin|Metformin]] · [[Endo/Study Material/Drugs/Pioglitazone|Pioglitazone]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
+*Further reading:* [[Endo/Other/Study Material/Drugs/Metformin|Metformin]] · [[Endo/Other/Study Material/Drugs/Pioglitazone|Pioglitazone]] · [[Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
 
 ## 4. Blocking glucose absorption and renal reabsorption
 
@@ -533,7 +533,7 @@ flowchart LR
 | **Dapagliflozin** | Proximal tubule SGLT2 | **Heart failure approval without diabetes** | Class risks including euglycemic DKA |
 | **Empagliflozin** | Proximal tubule SGLT2 | EMPA-REG CV death **HR 0.62** | Fournier's gangrene and euglycemic DKA |
 
-*Further reading:* [[Endo/Study Material/Drugs/Acarbose|Acarbose]] · [[Endo/Study Material/Drugs/Canagliflozin|Canagliflozin]] · [[Endo/Study Material/Drugs/Dapagliflozin|Dapagliflozin]] · [[Endo/Study Material/Drugs/Empagliflozin|Empagliflozin]] · [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
+*Further reading:* [[Endo/Other/Study Material/Drugs/Acarbose|Acarbose]] · [[Endo/Other/Study Material/Drugs/Canagliflozin|Canagliflozin]] · [[Endo/Other/Study Material/Drugs/Dapagliflozin|Dapagliflozin]] · [[Endo/Other/Study Material/Drugs/Empagliflozin|Empagliflozin]] · [[Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral Antihyperglycemic Drug Mechanisms]]
 
 ## 5. A central dopaminergic agent
 
@@ -562,7 +562,7 @@ flowchart LR
 
 *Sources* [[Endo/Lecture/E29 Medical Treatment of Diabetes - Detailed Notes|E29]] RLS pp. 42, 44, Lecture Slides pp. 42–44, Transcript Part 2 pp. 5–6 · [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6]] · [[Endo/Lecture/E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9]]
 
-*Further reading:* [[Endo/Study Material/Drugs/Bromocriptine|Bromocriptine]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+*Further reading:* [[Endo/Other/Study Material/Drugs/Bromocriptine|Bromocriptine]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 
 ## 6. Lowering or blocking cortisol
 
@@ -676,7 +676,7 @@ flowchart TD
 | **Etomidate** | 11β-hydroxylase at subhypnotic doses | **Rapid IV in emergencies** | Off-label and adrenal suppression |
 | **Mifepristone** | Glucocorticoid receptor | Cushing-related hyperglycemia | **Cortisol stays high** and exclude pregnancy |
 
-*Further reading:* [[Endo/Study Material/Drugs/Ketoconazole|Ketoconazole]] · [[Endo/Study Material/Drugs/Metyrapone|Metyrapone]] · [[Endo/Study Material/Drugs/Etomidate|Etomidate]] · [[Endo - Mifepristone|Endo - Mifepristone]] · [[Endo - Drug Comparator|Endo - Drug Comparator]]
+*Further reading:* [[Endo/Other/Study Material/Drugs/Ketoconazole|Ketoconazole]] · [[Endo/Other/Study Material/Drugs/Metyrapone|Metyrapone]] · [[Endo/Other/Study Material/Drugs/Etomidate|Etomidate]] · [[Endo/Other/Study Material/Drugs/Endo - Mifepristone|Endo - Mifepristone]] · [[Endo - Drug Comparator|Endo - Drug Comparator]]
 
 ## Drug-to-adverse-effect map
 
@@ -702,4 +702,4 @@ flowchart TD
 - Contrast pioglitazone with the SGLT2 inhibitors in heart failure
 - Why is severe sulfonylurea overdose treated with octreotide
 
-*Further reading:* [[Endo/Study Material/Drugs/Endo Drug Index|Endo Drug Index]] · [[Endo - Drug Comparator|Endo - Drug Comparator]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo - Pharmacology|Pharmacology Topic]]
+*Further reading:* [[Endo/Other/Study Material/Drugs/Endo Drug Index|Endo Drug Index]] · [[Endo - Drug Comparator|Endo - Drug Comparator]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]

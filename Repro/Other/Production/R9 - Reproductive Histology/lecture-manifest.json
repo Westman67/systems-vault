@@ -39,17 +39,17 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R9 Reproductive Histology - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
-    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "organisms": "Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Physiology.md",
-      "Repro/Study Material/Topics/Repro - Pathology.md"
+      "Repro/Other/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Other/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility.md",
-      "Repro/Study Material/Concepts/Gonadal Steroid Cell Roles.md"
+      "Repro/Other/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility.md",
+      "Repro/Other/Study Material/Concepts/Gonadal Steroid Cell Roles.md"
     ],
     "drugs": [],
     "integration": [],

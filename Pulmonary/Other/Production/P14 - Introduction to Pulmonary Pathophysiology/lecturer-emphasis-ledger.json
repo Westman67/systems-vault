@@ -14,13 +14,13 @@
       "source_location": "Transcript page 1",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P14-EMPH-01",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content"
     },
     {
       "polarity": "positive",
@@ -33,13 +33,13 @@
       "source_location": "Transcript page 2",
       "topic_routes": [
         {
-          "topic_path": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md",
+          "topic_path": "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md",
           "section": "Emphasized Exam Content"
         }
       ],
       "verification_status": "VERIFIED",
       "emphasis_id": "P14-EMPH-02",
-      "local_visible_destination": "Pulmonary/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content"
+      "local_visible_destination": "Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology.md#Emphasized%20Exam%20Content"
     }
   ],
   "unresolved": [],

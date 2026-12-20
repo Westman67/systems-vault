@@ -29,15 +29,15 @@
   },
   "outputs": {
     "detailed_notes": "Endo/Lecture/E36 Quiz 2 - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Clinical.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md",
-      "Endo/Study Material/Topics/Endo - Pharmacology.md",
-      "Endo/Study Material/Topics/Endo - Physiology.md"
+      "Endo/Other/Study Material/Topics/Endo - Clinical.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pharmacology.md",
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "integration": [
       "Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection.md",

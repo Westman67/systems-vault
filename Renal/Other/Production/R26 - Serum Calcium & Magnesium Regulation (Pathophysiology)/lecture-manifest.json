@@ -68,23 +68,23 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R26 Serum Calcium & Magnesium Regulation (Pathophysiology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Other/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Pharmacology.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport.md"
+      "Renal/Other/Study Material/Concepts/Renal Calcium and Magnesium Transport.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Cinacalcet.md",
-      "Renal/Study Material/Drugs/Lithium.md",
-      "Renal/Study Material/Drugs/Furosemide.md",
-      "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
-      "Renal/Study Material/Drugs/Amiloride.md"
+      "Renal/Other/Study Material/Drugs/Cinacalcet.md",
+      "Renal/Other/Study Material/Drugs/Lithium.md",
+      "Renal/Other/Study Material/Drugs/Furosemide.md",
+      "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "Renal/Other/Study Material/Drugs/Amiloride.md"
     ],
     "integration": [
       "Renal/Study Material/Integration/Diuretics and Divalent Cation Patterns.md"

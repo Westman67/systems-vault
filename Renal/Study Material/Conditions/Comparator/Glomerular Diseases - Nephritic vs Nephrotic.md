@@ -103,4 +103,4 @@ flowchart TD
 
 ## Related
 
-[[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]] · [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]] · [[Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria|Why Low GFR Can Coexist with Proteinuria]] · [[Renal/Study Material/Drugs/Sparsentan|Sparsentan]] · [[Renal/Study Material/Drugs/Losartan|Losartan]]
+[[Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Glomerular Biopsy Pattern Logic]] · [[Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]] · [[Renal/Study Material/Integration/Why Low GFR Can Coexist with Proteinuria|Why Low GFR Can Coexist with Proteinuria]] · [[Renal/Other/Study Material/Drugs/Sparsentan|Sparsentan]] · [[Renal/Other/Study Material/Drugs/Losartan|Losartan]]

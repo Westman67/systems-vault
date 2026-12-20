@@ -9,7 +9,7 @@ cssclasses:
 
 # Repro Lectures in One Minute
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Lecture Index|Repro - Lecture Index]] · [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Lecture Index|Repro - Lecture Index]] · [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 
 > [!info] How this is organized
 > Each lecture's own "in one minute" summary is regrouped here **by subject**, so overlapping lectures sit side by side

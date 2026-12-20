@@ -190,7 +190,7 @@ The Lecture Slides annotation adds that danazol suppresses gonadotropin release 
 
 *Lecture Slides Photos, R20 · Danazol and fluoxymesterone, RLS p. 52*
 
-*Further reading:* [[Repro/Study Material/Drugs/Estradiol|Estradiol]] · [[Repro/Study Material/Drugs/Ethinyl Estradiol|Ethinyl Estradiol]] · [[Repro/Study Material/Drugs/Conjugated Estrogens|Conjugated Estrogens]] · [[Repro/Study Material/Drugs/Diethylstilbestrol|Diethylstilbestrol]] · [[Repro/Study Material/Drugs/Norethindrone|Norethindrone]] · [[Repro/Study Material/Drugs/Norgestrel|Norgestrel]] · [[Repro/Study Material/Drugs/Medroxyprogesterone Acetate|Medroxyprogesterone Acetate]] · [[Repro/Study Material/Drugs/Hydroxyprogesterone Caproate|Hydroxyprogesterone Caproate]] · [[Repro/Study Material/Drugs/Drospirenone|Drospirenone]] · [[Repro/Study Material/Drugs/Testosterone|Testosterone]] · [[Repro/Study Material/Drugs/Danazol|Danazol]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Estradiol|Estradiol]] · [[Repro/Other/Study Material/Drugs/Ethinyl Estradiol|Ethinyl Estradiol]] · [[Repro/Other/Study Material/Drugs/Conjugated Estrogens|Conjugated Estrogens]] · [[Repro/Other/Study Material/Drugs/Diethylstilbestrol|Diethylstilbestrol]] · [[Repro/Other/Study Material/Drugs/Norethindrone|Norethindrone]] · [[Repro/Other/Study Material/Drugs/Norgestrel|Norgestrel]] · [[Repro/Other/Study Material/Drugs/Medroxyprogesterone Acetate|Medroxyprogesterone Acetate]] · [[Repro/Other/Study Material/Drugs/Hydroxyprogesterone Caproate|Hydroxyprogesterone Caproate]] · [[Repro/Other/Study Material/Drugs/Drospirenone|Drospirenone]] · [[Repro/Other/Study Material/Drugs/Testosterone|Testosterone]] · [[Repro/Other/Study Material/Drugs/Danazol|Danazol]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]]
 
 ## 2. Emergency contraception and progesterone receptor drugs
 
@@ -253,7 +253,7 @@ It also lists prevention of medication-associated ulcers through reduced gastric
 
 In R25 misoprostol 400 micrograms orally 2 days after mifepristone stimulates uterine contractions to expel the embryo if it has not yet passed, and dinoprostone (PGE2) as a 1 mg vaginal suppository could also be used. [R25 RLS p. 69, transcript pp. 8–9]
 
-*Further reading:* [[Repro/Study Material/Drugs/Levonorgestrel|Levonorgestrel]] · [[Repro/Study Material/Drugs/Ulipristal Acetate|Ulipristal Acetate]] · [[Repro - Mifepristone|Repro - Mifepristone]] · [[Repro/Study Material/Drugs/Misoprostol|Misoprostol]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Levonorgestrel|Levonorgestrel]] · [[Repro/Other/Study Material/Drugs/Ulipristal Acetate|Ulipristal Acetate]] · [[Repro/Other/Study Material/Drugs/Repro - Mifepristone|Repro - Mifepristone]] · [[Repro/Other/Study Material/Drugs/Misoprostol|Misoprostol]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
 
 ## 3. SERMs, antiestrogens, and aromatase inhibitors
 
@@ -325,7 +325,7 @@ Anastrozole and letrozole are non-steroidal and exemestane is steroidal, all ora
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors and the androgen to estrogen conversion, RLS p. 66*
 
-*Further reading:* [[Repro/Study Material/Drugs/Clomiphene|Clomiphene]] · [[Repro/Study Material/Drugs/Tamoxifen|Tamoxifen]] · [[Repro/Study Material/Drugs/Raloxifene|Raloxifene]] · [[Repro/Study Material/Drugs/Fulvestrant|Fulvestrant]] · [[Repro/Study Material/Drugs/Aromatase Inhibitors|Aromatase Inhibitors]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Clomiphene|Clomiphene]] · [[Repro/Other/Study Material/Drugs/Tamoxifen|Tamoxifen]] · [[Repro/Other/Study Material/Drugs/Raloxifene|Raloxifene]] · [[Repro/Other/Study Material/Drugs/Fulvestrant|Fulvestrant]] · [[Repro/Other/Study Material/Drugs/Aromatase Inhibitors|Aromatase Inhibitors]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
 
 ## 4. Androgen axis, GnRH agonists, and targeted cancer therapy
 
@@ -434,7 +434,7 @@ HER2 is a membrane tyrosine kinase amplified in 20 to 30% of invasive breast can
 
 The lecturer says patients with an 8 cm basaloid tumor go on Keytruda first and the tumor melts, and long-term data are awaited. [R26 transcript pp. 16–17]
 
-*Further reading:* [[Repro/Study Material/Drugs/Androgen Receptor Antagonists|Androgen Receptor Antagonists]] · [[Repro/Study Material/Drugs/Abiraterone|Abiraterone]] · [[Repro/Study Material/Drugs/Finasteride|Finasteride]] · [[Repro/Study Material/Drugs/Dutasteride|Dutasteride]] · [[Repro/Study Material/Drugs/Goserelin|Goserelin]] · [[Repro/Study Material/Drugs/Leuprolide|Leuprolide]] · [[Repro/Study Material/Drugs/Trastuzumab|Trastuzumab]] · [[Repro/Study Material/Drugs/Pembrolizumab|Pembrolizumab]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R13 Puberty and Transgender Health - Detailed Notes|R13]] · [[R14.2 Puberty Case Study - Detailed Notes|R14.2]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31]] · [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Androgen Receptor Antagonists|Androgen Receptor Antagonists]] · [[Repro/Other/Study Material/Drugs/Abiraterone|Abiraterone]] · [[Repro/Other/Study Material/Drugs/Finasteride|Finasteride]] · [[Repro/Other/Study Material/Drugs/Dutasteride|Dutasteride]] · [[Repro/Other/Study Material/Drugs/Goserelin|Goserelin]] · [[Repro/Other/Study Material/Drugs/Leuprolide|Leuprolide]] · [[Repro/Other/Study Material/Drugs/Trastuzumab|Trastuzumab]] · [[Repro/Other/Study Material/Drugs/Pembrolizumab|Pembrolizumab]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R13 Puberty and Transgender Health - Detailed Notes|R13]] · [[R14.2 Puberty Case Study - Detailed Notes|R14.2]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31]] · [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 detailed notes]]
 
 ## 5. Menopause therapy and bone drugs
 
@@ -475,7 +475,7 @@ The lecturer says patients with an 8 cm basaloid tumor go on Keytruda first and 
 - Contraindications are personal breast cancer, personal endometrial cancer, severe active liver disease, thromboembolic disease, and undiagnosed vaginal bleeding, and BRCA carriers can still take combined pills for ovarian cancer protection
 - Systemic routes are oral, patch, Estring, and Femring, local routes are creams and vaginal tablets, and the smallest estradiol dose is used for about 2 to 4 years
 - The 2001 WHI reported more breast cancer, DVT, PE, heart attack, and stroke on estrogen plus progestin (Premarin), in women averaging 63 years of age
-- Nonhormonal options are covered in [[Repro/Study Material/Drugs/Paroxetine|Paroxetine]]
+- Nonhormonal options are covered in [[Repro/Other/Study Material/Drugs/Paroxetine|Paroxetine]]
 
 **3rd Party visuals**
 
@@ -552,7 +552,7 @@ R20 teaches that estrogen replacement relieves menopausal symptoms and lowers os
 - Side effects listed are hypertension, nausea, hypophosphatemia, fatigue, dermatitis, and eczema
 - The lecturer notes that it is generally well tolerated despite its potential adverse effects
 
-*Further reading:* [[Repro/Study Material/Drugs/Menopausal Hormone Therapy|Menopausal Hormone Therapy]] · [[Repro/Study Material/Drugs/Paroxetine|Paroxetine]] · [[Repro/Study Material/Drugs/Veozah|Veozah]] · [[Repro/Study Material/Drugs/Elinzanetant|Elinzanetant]] · [[Repro/Study Material/Drugs/Bisphosphonates|Bisphosphonates]] · [[Repro/Study Material/Drugs/Denosumab|Denosumab]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R4 Menopause - Detailed Notes|R4 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy|Menopausal Hormone Therapy]] · [[Repro/Other/Study Material/Drugs/Paroxetine|Paroxetine]] · [[Repro/Other/Study Material/Drugs/Veozah|Veozah]] · [[Repro/Other/Study Material/Drugs/Elinzanetant|Elinzanetant]] · [[Repro/Other/Study Material/Drugs/Bisphosphonates|Bisphosphonates]] · [[Repro/Other/Study Material/Drugs/Denosumab|Denosumab]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R4 Menopause - Detailed Notes|R4 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]]
 
 ## 6. Drugs for pregnancy hypertension and nausea
 
@@ -653,7 +653,7 @@ It also acts on the cerebral endothelium, where lower cell calcium blocks endoth
 - Switching the prenatal vitamin to a folate-only supplement is a dietary step and not part of this drug pair
 - Thiamine is a precaution before dextrose and not a treatment for the vomiting itself
 
-*Further reading:* [[Repro/Study Material/Drugs/Labetalol|Labetalol]] · [[Repro/Study Material/Drugs/Nifedipine|Nifedipine]] · [[Repro/Study Material/Drugs/Hydralazine|Hydralazine]] · [[Repro/Study Material/Drugs/Methyldopa|Methyldopa]] · [[Repro - Hydrochlorothiazide|Repro - Hydrochlorothiazide]] · [[Repro/Study Material/Drugs/Magnesium Sulfate|Magnesium Sulfate]] · [[Repro/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Labetalol|Labetalol]] · [[Repro/Other/Study Material/Drugs/Nifedipine|Nifedipine]] · [[Repro/Other/Study Material/Drugs/Hydralazine|Hydralazine]] · [[Repro/Other/Study Material/Drugs/Methyldopa|Methyldopa]] · [[Repro/Other/Study Material/Drugs/Repro - Hydrochlorothiazide|Repro - Hydrochlorothiazide]] · [[Repro/Other/Study Material/Drugs/Magnesium Sulfate|Magnesium Sulfate]] · [[Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
 
 ## 7. Urinary infection, stones, and symptom relief
 
@@ -729,7 +729,7 @@ Its mechanism is not fully understood and is described as modulating urinary sen
 
 It is oral and prevents uric acid stones, whereas thiazides prevent calcium oxalate stones. [R24 RLS p. 5, transcript p. 2]
 
-*Further reading:* [[Repro/Study Material/Drugs/Nitrofurantoin|Nitrofurantoin]] · [[Repro/Study Material/Drugs/Trimethoprim-Sulfamethoxazole|Trimethoprim-Sulfamethoxazole]] · [[Repro/Study Material/Drugs/Fosfomycin|Fosfomycin]] · [[Repro/Study Material/Drugs/Ciprofloxacin|Ciprofloxacin]] · [[Repro/Study Material/Drugs/Ceftriaxone|Ceftriaxone]] · [[Repro/Study Material/Drugs/Phenazopyridine|Phenazopyridine]] · [[Repro/Study Material/Drugs/Allopurinol|Allopurinol]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Nitrofurantoin|Nitrofurantoin]] · [[Repro/Other/Study Material/Drugs/Trimethoprim-Sulfamethoxazole|Trimethoprim-Sulfamethoxazole]] · [[Repro/Other/Study Material/Drugs/Fosfomycin|Fosfomycin]] · [[Repro/Other/Study Material/Drugs/Ciprofloxacin|Ciprofloxacin]] · [[Repro/Other/Study Material/Drugs/Ceftriaxone|Ceftriaxone]] · [[Repro/Other/Study Material/Drugs/Phenazopyridine|Phenazopyridine]] · [[Repro/Other/Study Material/Drugs/Allopurinol|Allopurinol]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]]
 
 ## 8. Bladder storage and outlet drugs
 
@@ -826,10 +826,10 @@ After aspiration of trapped blood, intracavernosal phenylephrine reduces arteria
 
 It acts peripherally, partly by releasing catecholamines, giving alertness without amphetamine-like euphoria, and it can worsen hypertension. In R23 Sudafed tightens the bladder neck and can precipitate retention in a man with a large prostate. [R24 RLS p. 11, transcript p. 4, R23 transcript p. 9]
 
-*Further reading:* [[Repro/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Study Material/Drugs/Trospium|Trospium]] · [[Repro/Study Material/Drugs/Mirabegron|Mirabegron]] · [[Repro/Study Material/Drugs/Botulinum Toxin A|Botulinum Toxin A]] · [[Repro/Study Material/Drugs/Duloxetine|Duloxetine]] · [[Repro - Tamsulosin|Repro - Tamsulosin]] · [[Repro/Study Material/Drugs/Phenylephrine|Phenylephrine]] · [[Repro/Study Material/Drugs/Pseudoephedrine|Pseudoephedrine]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Other/Study Material/Drugs/Trospium|Trospium]] · [[Repro/Other/Study Material/Drugs/Mirabegron|Mirabegron]] · [[Repro/Other/Study Material/Drugs/Botulinum Toxin A|Botulinum Toxin A]] · [[Repro/Other/Study Material/Drugs/Duloxetine|Duloxetine]] · [[Repro/Other/Study Material/Drugs/Repro - Tamsulosin|Repro - Tamsulosin]] · [[Repro/Other/Study Material/Drugs/Phenylephrine|Phenylephrine]] · [[Repro/Other/Study Material/Drugs/Pseudoephedrine|Pseudoephedrine]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]]
 
 ## Related
 
 - [[Repro/Repro Hub|Repro Hub]]
 - [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide|Comprehensive Study Guide]]
-- [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
+- [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]

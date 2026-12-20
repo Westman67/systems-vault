@@ -76,22 +76,22 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R7 Countercurrent Mechanism, Distal Tubule & Collecting Duct (Physiology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Pharmacology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Pharmacology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration.md",
-      "Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis.md"
+      "Renal/Other/Study Material/Concepts/Countercurrent Gradient and Urine Concentration.md",
+      "Renal/Other/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Furosemide.md",
-      "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
-      "Renal/Study Material/Drugs/Amiloride.md",
-      "Renal/Study Material/Drugs/Spironolactone.md",
-      "Renal/Study Material/Drugs/Mannitol.md"
+      "Renal/Other/Study Material/Drugs/Furosemide.md",
+      "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "Renal/Other/Study Material/Drugs/Amiloride.md",
+      "Renal/Other/Study Material/Drugs/Spironolactone.md",
+      "Renal/Other/Study Material/Drugs/Mannitol.md"
     ],
     "integration": [
       "Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration.md"

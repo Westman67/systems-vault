@@ -9,7 +9,7 @@ cssclasses:
 
 # Repro Condition Comparators
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Repro/Study Material/Conditions/Repro - All Flowcharts|All Flowcharts]] · [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Repro/Study Material/Conditions/Repro - All Flowcharts|All Flowcharts]] · [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
 
 > [!info] How to use these notes
 > Each page puts the conditions the lectures actually teach side by side, with a matrix, clue-to-condition flowcharts that start from a symptom, finding, or characteristic and end at the condition (dashed gray boxes connect to conditions on other pages), comparison tables, and the clue that identifies each condition in a question
@@ -74,13 +74,13 @@ flowchart LR
 ## 3. Completed module coverage
 
 - All **12 topic comparator sheets** (`Menstrual and Endocrine Disorders`, `Vulvovaginal Infections and Lesions`, `Disorders of Sex Development`, `Urogenital Malformations`, `Scrotal and Testicular Conditions`, `Gestational Trophoblastic Disease and Early Pregnancy`, `Neonatal and Menopausal Conditions`, `Skin and Breast Development`, `Uterine and Ovarian Conditions`, `Repro - Reproductive Cancers`, `Hypertensive Disorders of Pregnancy`, and `Urinary Tract Infection and Incontinence`) live in `Repro/Study Material/Conditions/Comparator/` alongside [[Repro/Study Material/Conditions/Comparator/Repro - Cancer Molecular Markers Chart|Repro - Cancer Molecular Markers Chart]].
-- For visual decision trees across all 12 sheets, open [[Repro/Study Material/Conditions/Repro - All Flowcharts|Repro - All Flowcharts]]. For rapid Core-only exam recall, use [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review|Repro - Conditions Quick HY Review]]; [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Repro - Conditions Study Review]] and [[Repro/Study Material/Conditions/Repro - Conditions Index|Repro - Conditions Index]] remain the exhaustive alphabetical/grouped archive.
+- For visual decision trees across all 12 sheets, open [[Repro/Study Material/Conditions/Repro - All Flowcharts|Repro - All Flowcharts]]. For rapid Core-only exam recall, use [[Repro/Study Material/Conditions/Repro - Conditions Quick HY Review|Repro - Conditions Quick HY Review]]; [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Repro - Conditions Study Review]] and [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Repro - Conditions Index]] remain the exhaustive alphabetical/grouped archive.
 - Fetal/neonatal physiology and endocrine/drug tables live in [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] and [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]].
 
 ## Related
 
 - [[Repro/Repro Hub|Repro Hub]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] for every named condition
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] for every named condition
 - [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] for the full entries
-- [[Repro - Pathology|Pathology Topic]]
-- [[Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]

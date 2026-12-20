@@ -4,7 +4,7 @@ type: completed-topic
 system: Repro
 bucket: Pharmacology
 status: complete
-source: Repro/Study Material/Topics/Repro - Pharmacology.md
+source: Repro/Other/Study Material/Topics/Repro - Pharmacology.md
 cssclasses:
   - study-guide
 ---
@@ -15,7 +15,7 @@ cssclasses:
 > - Follow pharmacology by therapeutic purpose, from sex steroids and contraceptives through antagonists, menopause therapy, GnRH agonists, pregnancy and neonatal drugs, genitourinary drugs, and gynecologic cancer therapy
 > - **Bold** marks high-yield mechanisms, values, and distinctions
 > - Picture captions retain the original lecture source
-> - The [[Repro - Pharmacology|running Pharmacology Topic]] remains the source-audit layer
+> - The [[Repro/Other/Study Material/Topics/Repro - Pharmacology|running Pharmacology Topic]] remains the source-audit layer
 
 ## 1. Sex steroids and contraceptives
 
@@ -61,7 +61,7 @@ cssclasses:
 
 *Lecture Slides Photos, R20 · DVT rate with the pill and factor V Leiden, RLS p. 41*
 
-*Further reading:* [[Repro/Study Material/Concepts/Hormonal Contraceptive Methods Compared|Contraceptive methods concept]] · [[Repro/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden|Contraceptive risk concept]] · [[Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs|SERM concept]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Hormonal Contraceptive Methods Compared|Contraceptive methods concept]] · [[Repro/Other/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden|Contraceptive risk concept]] · [[Repro/Other/Study Material/Concepts/Sex Steroid Receptors and SERMs|SERM concept]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]]
 
 ## 2. Antagonists, modulators, and synthesis inhibitors
 
@@ -97,7 +97,7 @@ cssclasses:
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors and the androgen to estrogen conversion, RLS p. 66*
 
-*Further reading:* [[Repro/Study Material/Concepts/Hormonal Contraceptive Methods Compared|Contraceptive methods concept]] · [[Repro/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden|Contraceptive risk concept]] · [[Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs|SERM concept]] · [[Repro/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant|Endocrine therapy concept]] · [[Repro/Study Material/Concepts/Prostate Cancer Antiandrogen Therapy and Resistance|Antiandrogen concept]] · [[Repro/Study Material/Drugs/Tamoxifen|Tamoxifen]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Hormonal Contraceptive Methods Compared|Contraceptive methods concept]] · [[Repro/Other/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden|Contraceptive risk concept]] · [[Repro/Other/Study Material/Concepts/Sex Steroid Receptors and SERMs|SERM concept]] · [[Repro/Other/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant|Endocrine therapy concept]] · [[Repro/Other/Study Material/Concepts/Prostate Cancer Antiandrogen Therapy and Resistance|Antiandrogen concept]] · [[Repro/Other/Study Material/Drugs/Tamoxifen|Tamoxifen]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
 
 ## 3. Menopause therapy
 
@@ -123,7 +123,7 @@ cssclasses:
 - Paroxetine is the only FDA-approved nonhormonal therapy for vasomotor symptoms, and this is a test question. [R30 Transcript p. 14, RLS p. 75] <!-- emphasis-id:R30-EMPH-10 -->
 <!-- exam-guidance:R30:emphasized:end -->
 
-*Further reading:* [[Repro/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications|Timing concept]] · [[Repro/Study Material/Drugs/Paroxetine|Paroxetine]] · [[Repro/Study Material/Drugs/Menopausal Hormone Therapy|Menopausal Hormone Therapy]] · [[R4 Menopause - Detailed Notes|R4 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications|Timing concept]] · [[Repro/Other/Study Material/Drugs/Paroxetine|Paroxetine]] · [[Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy|Menopausal Hormone Therapy]] · [[R4 Menopause - Detailed Notes|R4 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]]
 
 ## 4. GnRH agonists and puberty blockers
 
@@ -150,7 +150,7 @@ cssclasses:
 - Reference ranges for LH, FSH, and sex steroids are beyond what medical students need to know. [R14.2 Transcript p. 20, Lecture Slides p. 11] <!-- emphasis-id:R14.2-EMPH-09 -->
 <!-- exam-guidance:R14.2:not-required:end -->
 
-*Further reading:* [[Repro/Study Material/Concepts/GnRH Agonist Mechanism and Monitoring|GnRH agonist concept]] · [[Repro/Study Material/Drugs/Leuprolide|Leuprolide]] · [[R14.2 Puberty Case Study - Detailed Notes|R14.2 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/GnRH Agonist Mechanism and Monitoring|GnRH agonist concept]] · [[Repro/Other/Study Material/Drugs/Leuprolide|Leuprolide]] · [[R14.2 Puberty Case Study - Detailed Notes|R14.2 detailed notes]]
 
 ## 5. Pregnancy and neonatal drugs
 
@@ -176,7 +176,7 @@ cssclasses:
 - Teratogens are very important on Step 1, as the lecturer's Step 1 statement and not a statement about this module's exam. [R0 transcript p. 7] <!-- emphasis-id:R0-EMPH-05 -->
 <!-- exam-guidance:R0:emphasized:end -->
 
-*Further reading:* [[Repro/Study Material/Drugs/Magnesium Sulfate|Magnesium Sulfate]] · [[Repro/Study Material/Drugs/Labetalol|Labetalol]] · [[Repro/Study Material/Drugs/Hydralazine|Hydralazine]] · [[Repro/Study Material/Drugs/Nifedipine|Nifedipine]] · [[Repro/Study Material/Drugs/Methyldopa|Methyldopa]] · [[Repro/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]] · [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Magnesium Sulfate|Magnesium Sulfate]] · [[Repro/Other/Study Material/Drugs/Labetalol|Labetalol]] · [[Repro/Other/Study Material/Drugs/Hydralazine|Hydralazine]] · [[Repro/Other/Study Material/Drugs/Nifedipine|Nifedipine]] · [[Repro/Other/Study Material/Drugs/Methyldopa|Methyldopa]] · [[Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]] · [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
 
 ## 6. Genitourinary drugs
 
@@ -200,7 +200,7 @@ cssclasses:
 
 *Lecture Slides Photos, R24 · Antimicrobials for uncomplicated lower UTI, RLS p. 7*
 
-*Further reading:* [[Repro - Tamsulosin|Repro - Tamsulosin]] · [[Repro/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Study Material/Drugs/Mirabegron|Mirabegron]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Repro - Tamsulosin|Repro - Tamsulosin]] · [[Repro/Other/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Other/Study Material/Drugs/Mirabegron|Mirabegron]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]]
 
 ## 7. Chemotherapy in gynecologic cancer
 

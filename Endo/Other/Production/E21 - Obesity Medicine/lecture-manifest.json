@@ -22,25 +22,25 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E21 Obesity Medicine - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Obesity and Metabolic Comorbidities.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md",
-      "Endo/Study Material/Topics/Endo - Pharmacology.md",
-      "Endo/Study Material/Topics/Endo - Diagnostics.md",
-      "Endo/Study Material/Topics/Endo - Clinical.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pharmacology.md",
+      "Endo/Other/Study Material/Topics/Endo - Diagnostics.md",
+      "Endo/Other/Study Material/Topics/Endo - Clinical.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
-      "Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
-      "Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md"
+      "Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging.md",
+      "Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy.md",
+      "Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation.md"
     ],
     "drugs": [],
     "integration": [],

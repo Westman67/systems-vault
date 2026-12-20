@@ -29,7 +29,7 @@ R7 locates the distal machinery: principal-cell Na⁺ uptake and ROMK-mediated K
 | DKA case | The R9 RLS allows possible serum hyperkalemia; the user’s annotated slide adds that total-body K⁺ may nonetheless be depleted by hyperglycemic hyperosmolality, urinary losses, and insulin-deficient cellular uptake. |
 | Distal transport context | R7/R8 mechanisms explain why aldosterone and distal delivery also matter, rather than assigning K⁺ solely from pH. |
 
-Use the measured serum K⁺ and the whole clinical context to reason; the lecture’s acid-base category alone cannot quantify total-body stores. For the acid-excretion side, see [[Renal/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]]; for the gap distinction, see [[Renal/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]].
+Use the measured serum K⁺ and the whole clinical context to reason; the lecture’s acid-base category alone cannot quantify total-body stores. For the acid-excretion side, see [[Renal/Other/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]]; for the gap distinction, see [[Renal/Other/Study Material/Concepts/Anion Gap Interpretation|Anion Gap Interpretation]].
 
 ## R38 mixed-shock application
 

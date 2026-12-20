@@ -3,7 +3,7 @@ title: Repro - Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Repro
 status: complete
-source: Repro/Study Material/Study Guide/Repro - Running Study Guide.md
+source: Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md
 scope: full-repro-system
 cssclasses:
   - study-guide
@@ -117,7 +117,7 @@ flowchart TD
 
 *3rd Party, R1 · Pearl · Hydrophilic vs lipophilic hormone storage*
 
-*Further reading:* [[Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG axis feedback and pulsatility]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG axis feedback and pulsatility]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 detailed notes]]
 
 ## 3. Gonadal steroid synthesis and cell roles
 
@@ -196,7 +196,7 @@ flowchart TD
 
 *3rd Party, R2 · Pearl · Sertoli cells and blood-testis barrier mnemonic*
 
-*Further reading:* [[Repro/Study Material/Concepts/Gonadal Steroid Cell Roles|gonadal steroid cell roles]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Gonadal Steroid Cell Roles|gonadal steroid cell roles]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]]
 
 ## 4. The female cycle
 
@@ -249,7 +249,7 @@ flowchart TD
 
 *3rd Party, R1, R2, and R4 · Pearl · Timing of oocyte vs sperm production*
 
-*Further reading:* [[Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG axis feedback and pulsatility]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG axis feedback and pulsatility]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 detailed notes]]
 
 ## 5. Male gonad, spermatogenesis, and androgens
 
@@ -330,7 +330,7 @@ flowchart TD
 
 *3rd Party, R2 · Pearl · S2-S4 penile innervation mnemonic*
 
-*Further reading:* [[Repro/Study Material/Concepts/Gonadal Steroid Cell Roles|gonadal steroid cell roles]] · [[Repro/Study Material/Drugs/Testosterone|testosterone]] · [[Repro/Study Material/Drugs/Leuprolide|leuprolide]] · [[Repro/Study Material/Drugs/Goserelin|goserelin]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Gonadal Steroid Cell Roles|gonadal steroid cell roles]] · [[Repro/Other/Study Material/Drugs/Testosterone|testosterone]] · [[Repro/Other/Study Material/Drugs/Leuprolide|leuprolide]] · [[Repro/Other/Study Material/Drugs/Goserelin|goserelin]] · [[R2 Male Physiology - Detailed Notes|R2 detailed notes]]
 
 ## 6. Menstrual disorders and disrupted feedback
 
@@ -390,7 +390,7 @@ flowchart TD
 
 *3rd Party, R3 · Pearl · Hymen atresia*
 
-*Further reading:* [[Repro/Study Material/Concepts/GnRH Suppression Pathways|GnRH suppression pathways]] · [[Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG axis feedback and pulsatility]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/GnRH Suppression Pathways|GnRH suppression pathways]] · [[Repro/Other/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG axis feedback and pulsatility]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 detailed notes]]
 
 ## 7. Contraception and cycle pharmacology
 
@@ -421,7 +421,7 @@ flowchart TD
 
 *3rd Party, R1 · Table · Emergency contraception*
 
-*Further reading:* [[Repro/Study Material/Drugs/Levonorgestrel|levonorgestrel]] · [[Repro/Study Material/Drugs/Norgestrel|norgestrel]] · [[Repro - Mifepristone|mifepristone]] · [[Repro/Study Material/Drugs/Misoprostol|misoprostol]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Levonorgestrel|levonorgestrel]] · [[Repro/Other/Study Material/Drugs/Norgestrel|norgestrel]] · [[Repro/Other/Study Material/Drugs/Repro - Mifepristone|mifepristone]] · [[Repro/Other/Study Material/Drugs/Misoprostol|misoprostol]] · [[R1 Female Physiology - Detailed Notes|R1 detailed notes]]
 
 ## 8. Menopause
 
@@ -497,7 +497,7 @@ flowchart TD
 
 *3rd Party, R4 · Pearl · Estrogen and colon cancer risk*
 
-*Further reading:* [[Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause|estrogen loss consequences after menopause]] · [[Repro/Study Material/Drugs/Menopausal Hormone Therapy|menopausal hormone therapy]] · [[Repro/Study Material/Drugs/Veozah|Veozah]] · [[Repro/Study Material/Drugs/Elinzanetant|elinzanetant]] · [[Repro/Study Material/Drugs/Bisphosphonates|bisphosphonates]] · [[Repro/Study Material/Drugs/Denosumab|denosumab]] · [[R4 Menopause - Detailed Notes|R4 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Estrogen Loss Consequences After Menopause|estrogen loss consequences after menopause]] · [[Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy|menopausal hormone therapy]] · [[Repro/Other/Study Material/Drugs/Veozah|Veozah]] · [[Repro/Other/Study Material/Drugs/Elinzanetant|elinzanetant]] · [[Repro/Other/Study Material/Drugs/Bisphosphonates|bisphosphonates]] · [[Repro/Other/Study Material/Drugs/Denosumab|denosumab]] · [[R4 Menopause - Detailed Notes|R4 detailed notes]]
 
 ## 9. Sex determination and urogenital development
 
@@ -600,7 +600,7 @@ flowchart TD
 
 *3rd Party, R2 · Diagram · Descent of testes*
 
-*Further reading:* [[Repro/Study Material/Concepts/Phenotypic Sex Determination|phenotypic sex determination]] · [[Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|ureteric bud and metanephric mesenchyme induction]] · [[Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH|alternative androgen pathway and CAH]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Phenotypic Sex Determination|phenotypic sex determination]] · [[Repro/Other/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|ureteric bud and metanephric mesenchyme induction]] · [[Repro/Other/Study Material/Concepts/Alternative Androgen Pathway and CAH|alternative androgen pathway and CAH]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8 detailed notes]]
 
 ## 10. Implantation, hCG, and the placenta
 
@@ -675,7 +675,7 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Placental gas and nutrient exchange*
 
-*Further reading:* [[Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift|hCG rescue and the luteal-placental shift]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift|hCG rescue and the luteal-placental shift]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]]
 
 ## 11. Placental hormones and maternal adaptation
 
@@ -728,7 +728,7 @@ flowchart TD
 
 *3rd Party, R5 · Pearl · Hypercoagulability in pregnancy*
 
-*Further reading:* [[Repro/Study Material/Concepts/Fetoplacental Estriol Synthesis|fetoplacental estriol synthesis]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Fetoplacental Estriol Synthesis|fetoplacental estriol synthesis]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]]
 
 ## 12. Parturition
 
@@ -795,7 +795,7 @@ flowchart TD
 
 *3rd Party, R6 · Diagram · Hypothalamic-pituitary axis, oxytocin*
 
-*Further reading:* [[Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback|parturition and lactation positive feedback]] · [[Repro/Study Material/Concepts/Phases of Parturition and Stages of Labor|phases of parturition and stages of labor]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Parturition and Lactation Positive Feedback|parturition and lactation positive feedback]] · [[Repro/Other/Study Material/Concepts/Phases of Parturition and Stages of Labor|phases of parturition and stages of labor]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 detailed notes]]
 
 ## 13. Lactation
 
@@ -846,7 +846,7 @@ flowchart TD
 
 *3rd Party, R5 and R6 · Pearl · Breast milk passive immunity*
 
-*Further reading:* [[Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback|parturition and lactation positive feedback]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Parturition and Lactation Positive Feedback|parturition and lactation positive feedback]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 detailed notes]]
 
 ## 14. Fetal circulation and the transition at birth
 
@@ -946,7 +946,7 @@ flowchart TD
 
 *3rd Party, R7 · Pearl · Ductus arteriosus patency and prostaglandins (FEEtal)*
 
-*Further reading:* [[Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition|fetal to neonatal circulatory transition]] · [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Fetal to Neonatal Circulatory Transition|fetal to neonatal circulatory transition]] · [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]]
 
 ## 15. The newborn lung, heart, temperature, and bilirubin
 
@@ -1012,7 +1012,7 @@ flowchart TD
 
 *3rd Party, R7 · Table · Calculation of the Apgar score*
 
-*Further reading:* [[Repro/Study Material/Concepts/Non-Shivering Thermogenesis|non-shivering thermogenesis]] · [[Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism|neonatal bilirubin metabolism]] · [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Non-Shivering Thermogenesis|non-shivering thermogenesis]] · [[Repro/Other/Study Material/Concepts/Neonatal Bilirubin Metabolism|neonatal bilirubin metabolism]] · [[R7 Neo-Natal Physiology - Detailed Notes|R7 detailed notes]]
 
 ## 16. Breast and pelvic examination
 
@@ -1056,7 +1056,7 @@ flowchart TD
 |:--:|:--:|:--:|
 | *Lecture Slides Photos, RX · Lichen sclerosis* | *Lecture Slides Photos, RX · Yeast vulvovaginitis* | *Lecture Slides Photos, RX · Trichomonas infection with a strawberry cervix* |
 
-*Further reading:* [[Repro/Study Material/Concepts/Breast and Pelvic Exam Sequence|breast and pelvic exam sequence]] · [[RX Gyn Task Trainers Guide - Detailed Notes|RX detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Breast and Pelvic Exam Sequence|breast and pelvic exam sequence]] · [[RX Gyn Task Trainers Guide - Detailed Notes|RX detailed notes]]
 
 ## 17. Histology of the reproductive tract
 
@@ -1098,7 +1098,7 @@ flowchart TD
 > [!note] What the lecturer stresses
 > - The lecturer stresses telling the cycle phase from the endometrial glands, using the squamocolumnar junction as the remodeling interface, and checking nuclear size and staining on a Pap smear
 
-*Further reading:* [[Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility|Cervical Transformation Zone and HPV Susceptibility]] · [[R9 Reproductive Histology - Detailed Notes|R9 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility|Cervical Transformation Zone and HPV Susceptibility]] · [[R9 Reproductive Histology - Detailed Notes|R9 detailed notes]]
 
 ## 18. Puberty and its disorders
 
@@ -1141,7 +1141,7 @@ flowchart TD
 > [!note] What the lecturer stresses
 > - The lecturer says to store the HPG axis in your head and to record two Tanner stages, and says testicular volumes and the gender-affirming effect tables need not be memorized
 
-*Further reading:* [[Repro/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche|pubertal axes]] · [[Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence|Tanner staging]] · [[Repro/Study Material/Concepts/Delayed Versus Precocious Puberty|delayed versus precocious puberty]] · [[Repro/Study Material/Concepts/GnRH Agonist Mechanism and Monitoring|GnRH agonists]] · [[R13 Puberty and Transgender Health - Detailed Notes|R13 detailed notes]] · [[R14.2 Puberty Case Study - Detailed Notes|R14.2 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Pubertal Axes Adrenarche and Gonadarche|pubertal axes]] · [[Repro/Other/Study Material/Concepts/Tanner Staging and Pubertal Sequence|Tanner staging]] · [[Repro/Other/Study Material/Concepts/Delayed Versus Precocious Puberty|delayed versus precocious puberty]] · [[Repro/Other/Study Material/Concepts/GnRH Agonist Mechanism and Monitoring|GnRH agonists]] · [[R13 Puberty and Transgender Health - Detailed Notes|R13 detailed notes]] · [[R14.2 Puberty Case Study - Detailed Notes|R14.2 detailed notes]]
 
 ## 19. Amenorrhea and the anovulation workup
 
@@ -1205,7 +1205,7 @@ flowchart TD
 > [!note] What the lecturer stresses
 > - The lecturer says secondary amenorrhea is much more clinically important, calls the three hypothalamic causes a very common test thing, and says Kallmann syndrome, the practice cases, the details of the May 2026 PMOS renaming, and the exact challenge duration are not required
 
-*Further reading:* [[Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|amenorrhea algorithm, progestin challenge, and FSH]] · [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|amenorrhea algorithm, progestin challenge, and FSH]] · [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 detailed notes]]
 
 ## 20. Menopause in the clinic
 
@@ -1230,7 +1230,7 @@ flowchart TD
 
 - The lecturer calls the estradiol versus estrone question, clomiphene for PCOS infertility, and paroxetine test questions, and says the pheochromocytoma test statistics and rare flushing causes need not be memorized
 
-*Further reading:* [[Repro/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing Differential by Systemic Cause]] · [[Repro/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications|Hormone Therapy Timing Hypothesis and Contraindications]] · [[Repro/Study Material/Drugs/Paroxetine|Paroxetine]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing Differential by Systemic Cause]] · [[Repro/Other/Study Material/Concepts/Hormone Therapy Timing Hypothesis and Contraindications|Hormone Therapy Timing Hypothesis and Contraindications]] · [[Repro/Other/Study Material/Drugs/Paroxetine|Paroxetine]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]]
 
 ## 21. Sex hormone pharmacology
 
@@ -1284,7 +1284,7 @@ flowchart TD
 > - The lecturer says the progestin-by-progestin differences and the conjugated estrogen dose need not be memorized
 > - The lecturer says to remember the antagonist and aromatase inhibitor names, polls four exam facts, and says bazedoxifene will not be tested
 
-*Further reading:* [[Repro/Study Material/Concepts/Hormonal Contraceptive Methods Compared|contraceptive methods]] · [[Repro/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden|contraceptive risk]] · [[Repro/Study Material/Concepts/Sex Steroid Receptors and SERMs|SERMs]] · [[Repro/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant|Breast Cancer Endocrine Therapy]] · [[Repro/Study Material/Concepts/Prostate Cancer Antiandrogen Therapy and Resistance|Prostate Cancer Antiandrogen Therapy and Resistance]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Hormonal Contraceptive Methods Compared|contraceptive methods]] · [[Repro/Other/Study Material/Concepts/Estrogen Contraceptive Risk and Factor V Leiden|contraceptive risk]] · [[Repro/Other/Study Material/Concepts/Sex Steroid Receptors and SERMs|SERMs]] · [[Repro/Other/Study Material/Concepts/Breast Cancer Endocrine Therapy SERMs Aromatase Inhibitors and Fulvestrant|Breast Cancer Endocrine Therapy]] · [[Repro/Other/Study Material/Concepts/Prostate Cancer Antiandrogen Therapy and Resistance|Prostate Cancer Antiandrogen Therapy and Resistance]] · [[R20 Sex Hormones Pharm - Detailed Notes|R20 detailed notes]] · [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 detailed notes]]
 
 ## 22. Anatomy, anomalies, and imaging of the genitourinary tract
 
@@ -1322,7 +1322,7 @@ flowchart TD
 > - The lecturer says the menstrual cycle will be heavily tested, repeats Step 1 for the mole genetics and presentation, and says transvaginal image acquisition is not required
 > - The annotated slides add that memorizing the term bell clapper deformity is not required and that detailed testicular hormonal regulation is beyond this lecture
 
-*Further reading:* [[Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Complete Versus Partial Hydatidiform Mole]] · [[Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Müllerian Duct Anomalies and Their Clinical Consequences]] · [[Repro/Study Material/Concepts/Testicular Descent and Torsion|Testicular Descent and Torsion]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Complete Versus Partial Hydatidiform Mole]] · [[Repro/Other/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Müllerian Duct Anomalies and Their Clinical Consequences]] · [[Repro/Other/Study Material/Concepts/Testicular Descent and Torsion|Testicular Descent and Torsion]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 
 ## 23. Genital infections and vulvovaginal lesions
 
@@ -1371,7 +1371,7 @@ flowchart TD
 > [!note] What the lecturer stresses
 > - The lecturer says bold and red text marks the key words, calls shish kebab and yellow-green discharge keywords, and says the DES link must be remembered
 
-*Further reading:* [[Repro/Study Material/Concepts/Vaginitis and Genital Infection Discriminators|Vaginitis and Genital Infection Discriminators]] · [[Repro/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia|HPV-Positive and HPV-Negative Vulvar Neoplasia]] · [[R10 Gyn Pathology I - Detailed Notes|R10 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Vaginitis and Genital Infection Discriminators|Vaginitis and Genital Infection Discriminators]] · [[Repro/Other/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia|HPV-Positive and HPV-Negative Vulvar Neoplasia]] · [[R10 Gyn Pathology I - Detailed Notes|R10 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
 
 ## 24. Cervical, uterine, and ovarian disease
 
@@ -1523,7 +1523,7 @@ flowchart TD
 > - The lecturer says to know at least a minimum base for every tumor, to remember only HPV 6, 11, 16, and 18, and that the screening guidelines, vaccine products, grading criteria, and immunostain panels are not for memorization
 > - The lecturer calls inhibin, the BRCA chromosome locations, SCTAT with Peutz-Jeghers syndrome, and the ovarian mass with postmenopausal bleeding likely exam items
 
-*Further reading:* [[Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|cervical lesions]] · [[Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|endometrial carcinoma]] · [[Repro/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia|unopposed estrogen]] · [[Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin|ovarian tumors]] · [[Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Ovarian Tumor Markers and Eponymous Histology]] · [[Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary Gynecologic Cancer BRCA and Lynch]] · [[Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical Cancer Staging and Treatment by Extent]] · [[Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|Gestational Trophoblastic Neoplasia Clues and Molar Management]] · [[Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Case Review Immunostains and Basal Cell Markers]] · [[Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian Mass Imaging Cystic Versus Solid Pattern]] · [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia]] · [[Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and Groin Swelling Imaging Discriminators]] · [[Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|cervical lesions]] · [[Repro/Other/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|endometrial carcinoma]] · [[Repro/Other/Study Material/Concepts/Unopposed Estrogen and Endometrial Neoplasia|unopposed estrogen]] · [[Repro/Other/Study Material/Concepts/Ovarian Tumors by Cell of Origin|ovarian tumors]] · [[Repro/Other/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Ovarian Tumor Markers and Eponymous Histology]] · [[Repro/Other/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary Gynecologic Cancer BRCA and Lynch]] · [[Repro/Other/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical Cancer Staging and Treatment by Extent]] · [[Repro/Other/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|Gestational Trophoblastic Neoplasia Clues and Molar Management]] · [[Repro/Other/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Case Review Immunostains and Basal Cell Markers]] · [[Repro/Other/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian Mass Imaging Cystic Versus Solid Pattern]] · [[Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia]] · [[Repro/Other/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and Groin Swelling Imaging Discriminators]] · [[Repro/Other/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 
 ## 25. Trophoblastic disease and placental pathology
 
@@ -1573,7 +1573,7 @@ flowchart TD
 > [!note] What the lecturer stresses
 > - The lecturer says ectopic pregnancy is critical for the exam, wants the hemorrhagic uterine mass after a mole read as choriocarcinoma, and wants complete mole, partial mole 69, and p57 known
 
-*Further reading:* [[Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|complete versus partial hydatidiform mole]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R17 Placenta Pathology - Detailed Notes|R17 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|complete versus partial hydatidiform mole]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R17 Placenta Pathology - Detailed Notes|R17 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
 
 ## 26. Hypertension in pregnancy
 
@@ -1635,7 +1635,7 @@ flowchart TD
 - Eclampsia treatment is left lateral position, airway, oxygen, magnesium load, a second 2 g load for recurrence, then a benzodiazepine or phenytoin
 - Continue magnesium 24 hours after the last seizure or delivery
 
-*Further reading:* [[Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity|Hypertension in Pregnancy Classification and Preeclampsia Severity]] · [[Repro/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence|Severe Hypertension and Eclampsia Management Sequence]] · [[Hypertensive Disorders of Pregnancy|Hypertensive Disorders comparator]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity|Hypertension in Pregnancy Classification and Preeclampsia Severity]] · [[Repro/Other/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence|Severe Hypertension and Eclampsia Management Sequence]] · [[Hypertensive Disorders of Pregnancy|Hypertensive Disorders comparator]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]]
 
 ## 27. Labor assessment in the clinic
 
@@ -1660,7 +1660,7 @@ flowchart TD
 - Station zero is at the ischial spines and a patient pushes only after full dilation
 - Group B strep carriers are treated with antibiotics in labor
 
-*Further reading:* [[Repro/Study Material/Concepts/Labor Definition Cervical Change and Station|labor definition]] · [[Repro/Study Material/Concepts/Phases of Parturition and Stages of Labor|phases of parturition]] · [[R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes|R14.1 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Labor Definition Cervical Change and Station|labor definition]] · [[Repro/Other/Study Material/Concepts/Phases of Parturition and Stages of Labor|phases of parturition]] · [[R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes|R14.1 detailed notes]]
 
 ## 28. Nutrition in pregnancy and lactation
 
@@ -1693,7 +1693,7 @@ flowchart TD
 
 - The lecturer calls starting folate before pregnancy is diagnosed extremely important and says ketogenic and very low carbohydrate diets can be dangerous
 
-*Further reading:* [[Repro/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester|Pregnancy Nutrient Requirements by Trimester]] · [[Repro/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management|Hyperemesis Gravidarum Stepwise Nutrition and Drug Management]] · [[Repro/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy|Foods and Exposures to Avoid in Pregnancy]] · [[Repro/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester|Pregnancy Nutrient Requirements by Trimester]] · [[Repro/Other/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management|Hyperemesis Gravidarum Stepwise Nutrition and Drug Management]] · [[Repro/Other/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy|Foods and Exposures to Avoid in Pregnancy]] · [[Repro/Other/Study Material/Drugs/Doxylamine and Pyridoxine|Doxylamine and Pyridoxine]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
 
 ## 29. Breast disease
 
@@ -1758,7 +1758,7 @@ flowchart TD
 > - The lecturer says the TDLU is where cancer arises, that inflammatory carcinoma must be kept in mind as a mimic, that usual and atypical hyperplasia should be compared, that popcorn calcifications mean a degenerating fibroadenoma, and that a 1 to 5% ER tumor is still positive
 > - The lecturer calls breast embryology and bloody discharge test questions and says a clinical breast exam and core biopsy are essential
 
-*Further reading:* [[Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics|Breast Lesion Risk Ladder and Cancer Mimics]] · [[Repro/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy|Breast Cancer Receptor Subtypes and Targeted Therapy]] · [[Repro/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS|Breast Cancer Screening Imaging and BI-RADS]] · [[Repro/Study Material/Concepts/Breast Cancer Surgery and Adjuvant Therapy Sequence|Breast Cancer Surgery and Adjuvant Therapy Sequence]] · [[R18 Pathology of Breast Diseases - Detailed Notes|R18 detailed notes]] · [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics|Breast Lesion Risk Ladder and Cancer Mimics]] · [[Repro/Other/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy|Breast Cancer Receptor Subtypes and Targeted Therapy]] · [[Repro/Other/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS|Breast Cancer Screening Imaging and BI-RADS]] · [[Repro/Other/Study Material/Concepts/Breast Cancer Surgery and Adjuvant Therapy Sequence|Breast Cancer Surgery and Adjuvant Therapy Sequence]] · [[R18 Pathology of Breast Diseases - Detailed Notes|R18 detailed notes]] · [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]]
 
 ## 30. Male genital, prostate, and scrotal disease
 
@@ -1824,7 +1824,7 @@ flowchart TD
 > - The lecturer stresses the single luminal cell layer, the dominant Gleason pattern, no treatment of cryptorchidism before one year, torsion as an emergency, seminoma, and the hemorrhagic look of choriocarcinoma
 > - The lecturer says to read PSA with the patient's age, that an elevated PSA needs a biopsy, that the Gleason slide is important, that every cancer is placed in a risk group, and that torsion is an emergency
 
-*Further reading:* [[Repro/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage|testicular germ cell tumors]] · [[Repro/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade|Prostate Cancer Risk Stratification and Gleason Grade]] · [[Repro/Study Material/Concepts/BPH Treatment by Severity and Mechanism|BPH Treatment by Severity and Mechanism]] · [[R16 GU Pathology II - Detailed Notes|R16 detailed notes]] · [[R22 Clinical GU I - Detailed Notes|R22 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage|testicular germ cell tumors]] · [[Repro/Other/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade|Prostate Cancer Risk Stratification and Gleason Grade]] · [[Repro/Other/Study Material/Concepts/BPH Treatment by Severity and Mechanism|BPH Treatment by Severity and Mechanism]] · [[R16 GU Pathology II - Detailed Notes|R16 detailed notes]] · [[R22 Clinical GU I - Detailed Notes|R22 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 
 ## 31. Bladder, penis, urinary infection, and incontinence
 
@@ -1880,7 +1880,7 @@ flowchart TD
 > - The lecturer calls the roadmap the most important entities, and says local extension, staging, the cytologist's high-grade role, FISH, the bladder base versus dome adenocarcinoma idea, and shish kebab equals Candida are the points to remember
 > - The lecturer says sterile pyuria and *S. saprophyticus* are favorite test items and that ischemic priapism is an emergency
 
-*Further reading:* [[Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|urothelial carcinoma grade, pathway, and invasion]] · [[Repro/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]] · [[Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]] · [[Urinary Tract Infection and Incontinence|comparator]] · [[Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Case Review Immunostains and Basal Cell Markers]] · [[R15 GU Pathology I - Detailed Notes|R15 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|urothelial carcinoma grade, pathway, and invasion]] · [[Repro/Other/Study Material/Concepts/Urinary Tract Infection Types and Management|Urinary Tract Infection Types and Management]] · [[Repro/Other/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Urinary Incontinence Types Mechanism and Treatment]] · [[Urinary Tract Infection and Incontinence|comparator]] · [[Repro/Other/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Case Review Immunostains and Basal Cell Markers]] · [[R15 GU Pathology I - Detailed Notes|R15 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
 
 ## 32. Urologic pharmacology
 
@@ -1911,7 +1911,7 @@ flowchart TD
 > [!note] What the lecturer stresses
 > - The lecturer polls alpha-1 signaling, ceftriaxone and gyrase mechanisms, and norepinephrine at beta-3 receptors
 
-*Further reading:* [[Repro - Tamsulosin|Repro - Tamsulosin]] · [[Repro/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Drugs/Repro - Tamsulosin|Repro - Tamsulosin]] · [[Repro/Other/Study Material/Drugs/Oxybutynin|Oxybutynin]] · [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] · [[R24 Pharmacology Therapy for GU Disorders - Detailed Notes|R24 detailed notes]]
 
 ## 33. Retrieval checklist and scope limits
 
@@ -1968,4 +1968,4 @@ flowchart TD
 | **Tamsulosin, finasteride, and dutasteride** | Alpha blocker and 5-alpha reductase inhibitors | Benign prostatic hyperplasia |
 | **Antimuscarinics, mirabegron, and botulinum toxin A** | Bladder drugs | Urge incontinence |
 
-*Further reading:* [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]] · [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organisms Mentioned]] · [[Repro - Lecture Index|Repro - Lecture Index]]
+*Further reading:* [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]] · [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]] · [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]] · [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organisms Mentioned]] · [[Repro - Lecture Index|Repro - Lecture Index]]

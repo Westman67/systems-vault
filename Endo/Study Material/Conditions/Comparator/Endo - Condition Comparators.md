@@ -9,7 +9,7 @@ cssclasses:
 
 # Endo Condition Comparators
 
-[[Endo/Endo Hub|Endo Hub]] · [[Endo - Conditions Index|Endo - Conditions Index]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Endo - Conditions Index]] · [[Endo - Conditions Study Review|Endo - Conditions Study Review]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 
 > [!info] How to use these notes
 > - Each page puts the conditions the lectures teach side by side, with a matrix, a clue-to-condition flowchart, and exam discriminators
@@ -58,8 +58,8 @@ flowchart LR
 
 ## 3. Coverage
 
-These seven pages compare conditions with taught features in the linked lectures. Use the [[Endo - Conditions Index|Endo - Conditions Index]] for the full inventory of named conditions. The comparison pages are not a claim that every syllabus topic or future lecture is covered.
+These seven pages compare conditions with taught features in the linked lectures. Use the [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Endo - Conditions Index]] for the full inventory of named conditions. The comparison pages are not a claim that every syllabus topic or future lecture is covered.
 
 ## Related
 
-[[Endo/Endo Hub|Endo Hub]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo/Other/Study Material/Concepts/Endo Concept Index|Concept Index]]

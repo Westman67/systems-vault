@@ -47,17 +47,17 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R15 GU Pathology I - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
     "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
-    "organisms": "Repro/Study Material/Organisms/Repro - Organisms Mentioned.md",
+    "organisms": "Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Pathology.md",
-      "Repro/Study Material/Topics/Repro - Clinical.md"
+      "Repro/Other/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion.md"
+      "Repro/Other/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion.md"
     ],
     "drugs": [],
     "integration": [],

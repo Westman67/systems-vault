@@ -282,8 +282,8 @@ flowchart TD
 ## Related
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition|Fetal to Neonatal Circulatory Transition]]
-- [[Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism|Neonatal Bilirubin Metabolism]]
-- [[Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause|Estrogen Loss Consequences After Menopause]]
+- [[Repro/Other/Study Material/Concepts/Fetal to Neonatal Circulatory Transition|Fetal to Neonatal Circulatory Transition]]
+- [[Repro/Other/Study Material/Concepts/Neonatal Bilirubin Metabolism|Neonatal Bilirubin Metabolism]]
+- [[Repro/Other/Study Material/Concepts/Estrogen Loss Consequences After Menopause|Estrogen Loss Consequences After Menopause]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]] for the menopause and bone drugs
-- [[Repro - Physiology|Physiology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]

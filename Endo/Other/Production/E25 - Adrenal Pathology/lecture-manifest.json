@@ -30,7 +30,7 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E25 Adrenal Pathology - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "drug_comparator": "Endo/Study Material/Drugs/Endo - Drug Comparator.md",
@@ -38,26 +38,26 @@
       "Endo/Study Material/Conditions/Comparator/Adrenal Disorders.md",
       "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "organism_evidence": "Endo/Other/Production/organism-evidence.json",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md",
-      "Endo/Study Material/Topics/Endo - Pharmacology.md",
-      "Endo/Study Material/Topics/Endo - Diagnostics.md",
-      "Endo/Study Material/Topics/Endo - Clinical.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pharmacology.md",
+      "Endo/Other/Study Material/Topics/Endo - Diagnostics.md",
+      "Endo/Other/Study Material/Topics/Endo - Clinical.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
-      "Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
-      "Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
-      "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md"
+      "Endo/Other/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology.md",
+      "Endo/Other/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors.md",
+      "Endo/Other/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns.md",
+      "Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md"
     ],
     "drugs": [],
     "integration": [],
     "lecturer_emphasis_ledger": "Endo/Other/Production/E25 - Adrenal Pathology/lecturer-emphasis-ledger.json",
-    "organisms": "Endo/Study Material/Organisms/Endo - Organisms Mentioned.md"
+    "organisms": "Endo/Other/Study Material/Organisms/Endo - Organisms Mentioned.md"
   },
   "validation": {
     "source_review_complete": true,

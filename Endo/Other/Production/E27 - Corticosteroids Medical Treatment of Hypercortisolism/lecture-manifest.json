@@ -39,20 +39,20 @@
   "outputs": {
     "detailed_notes": "Endo/Lecture/E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes.md",
     "lecturer_emphasis_ledger": "Endo/Other/Production/E27 - Corticosteroids Medical Treatment of Hypercortisolism/lecturer-emphasis-ledger.json",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Pharmacology.md"
+      "Endo/Other/Study Material/Topics/Endo - Pharmacology.md"
     ],
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/Adrenal Disorders.md"
     ],
     "drug_comparator": "Endo/Study Material/Drugs/Endo - Drug Comparator.md",
     "drugs": [
-      "Endo/Study Material/Drugs/Ketoconazole.md",
-      "Endo/Study Material/Drugs/Metyrapone.md",
-      "Endo/Study Material/Drugs/Etomidate.md",
-      "Endo/Study Material/Drugs/Endo - Mifepristone.md"
+      "Endo/Other/Study Material/Drugs/Ketoconazole.md",
+      "Endo/Other/Study Material/Drugs/Metyrapone.md",
+      "Endo/Other/Study Material/Drugs/Etomidate.md",
+      "Endo/Other/Study Material/Drugs/Endo - Mifepristone.md"
     ]
   },
   "validation": {

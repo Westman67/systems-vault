@@ -59,4 +59,4 @@ P33 localizes obstruction by **airway level and respiratory phase**. P36 localiz
 - [[P36 Pulmonary Developmental Anomalies - Detailed Notes|P36 — Pulmonary Developmental Anomalies]]
 - [[How inspiratory expiratory and biphasic stridor localize upper-airway obstruction]]
 - [[How CPAM sequestration and congenital lobar emphysema differ]]
-- [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]

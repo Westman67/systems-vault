@@ -453,13 +453,13 @@ cssclasses:
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro - Pathology|Pathology Topic]]
-- [[Repro - Pharmacology|Pharmacology Topic]]
-- [[Repro/Study Material/Drugs/Repro Drug Index|Drug Index]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Pharmacology|Pharmacology Topic]]
+- [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 Physiology of Pregnancy (Part 1 and 2)]]
 - [[R17 Placenta Pathology - Detailed Notes|R17 Placenta Pathology]]
 - [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 Clinical Gyn Primary and Secondary Amenorrhea]]

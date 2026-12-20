@@ -3,7 +3,7 @@ title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Endo
 status: complete
-source: Endo/Study Material/Study Guide/Endo - Running Study Guide.md
+source: Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md
 cssclasses:
   - study-guide
 ---
@@ -12,7 +12,7 @@ cssclasses:
 
 > [!abstract] How to use this guide
 > - Start here for the integrated, topic-organized Endo review, then use Completed Topics for subject depth, Integration for cross-domain reasoning, individual Concepts and Drugs for specific gaps, and canonical lecture notes for source-grounded orientation
-> - Use the [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content|Emphasized Exam Content]] note for explicitly flagged topics, the [[Endo/Study Material/Topics/Endo Topics Index|Topics]] for subject rundowns, the [[Endo - Hormone Comparator|Endo - Hormone Comparator]], [[Endo - Drug Comparator|Endo - Drug Comparator]], [[Endo - Condition Comparators|Condition Comparators]], [[Endo - Conditions Study Review|Endo - Conditions Study Review]], and [[Endo - Conditions Quick HY Review|Endo - Conditions Quick HY Review]] for side-by-side contrasts
+> - Use the [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content|Emphasized Exam Content]] note for explicitly flagged topics, the [[Endo/Other/Study Material/Topics/Endo Topics Index|Topics]] for subject rundowns, the [[Endo - Hormone Comparator|Endo - Hormone Comparator]], [[Endo - Drug Comparator|Endo - Drug Comparator]], [[Endo - Condition Comparators|Condition Comparators]], [[Endo - Conditions Study Review|Endo - Conditions Study Review]], and [[Endo - Conditions Quick HY Review|Endo - Conditions Quick HY Review]] for side-by-side contrasts
 > - Sections 2 to 6 build the foundations in hormone classes, receptors, feedback, development, and histology
 > - Sections 7 to 11 follow the hypothalamus and pituitary through physiology, water balance, pathology, and drug therapy
 > - Sections 12 to 17 cover the thyroid, calcium and bone, adrenal, tumor syndromes, drug effects, and fuel use
@@ -94,7 +94,7 @@ cssclasses:
     - **TBG deficiency is X-linked, lowers total T4, and leaves TSH and free T4 normal**
 - Insulin acts on more than glucose and GH acts on more than stature
 
-*Further reading:* [[Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone classes and receptor signaling pathways]] · [[E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed notes]] · [[EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways|Hormone classes and receptor signaling pathways]] · [[E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed notes]] · [[EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 detailed notes]]
 
 ## 3. Receptors and signal transduction
 
@@ -214,7 +214,7 @@ flowchart LR
 
 *Lecture Slides, E3 · Drugs that target receptor signaling*
 
-*Further reading:* [[Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback|Integration, amplification, and feedback]] · [[Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy|Dysregulation and targeted therapy]] · [[Endo/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors|Receptor affinity, sensitivity, and spare receptors]] · [[Endo/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone resistance mechanisms]] · [[E3 Hormones, Receptors and Cell Signaling - Detailed Notes|E3 detailed notes]] · [[EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback|Integration, amplification, and feedback]] · [[Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy|Dysregulation and targeted therapy]] · [[Endo/Other/Study Material/Concepts/Receptor Affinity Sensitivity and Spare Receptors|Receptor affinity, sensitivity, and spare receptors]] · [[Endo/Other/Study Material/Concepts/Hormone Resistance Mechanisms|Hormone resistance mechanisms]] · [[E3 Hormones, Receptors and Cell Signaling - Detailed Notes|E3 detailed notes]] · [[EX.3 General Principles of Endocrinology, Receptors and Hormone Action - Detailed Notes|EX.3 detailed notes]]
 
 ## 4. Feedback loops, rhythms, markers, and assays
 
@@ -260,7 +260,7 @@ flowchart LR
 - **Assays fall into three types**
     - Bioassay, chemical assay, and radioimmunoassay
 
-*Further reading:* [[Endo/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback loops and hormone secretion patterns]] · [[Endo/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone processing and surrogate markers]] · [[E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Feedback Loops and Hormone Secretion Patterns|Feedback loops and hormone secretion patterns]] · [[Endo/Other/Study Material/Concepts/Prohormone Processing and Surrogate Markers|Prohormone processing and surrogate markers]] · [[E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]]
 
 ## 5. Development of the endocrine glands
 
@@ -304,7 +304,7 @@ flowchart LR
 
 - **Dorsal bud agenesis causes early-onset diabetes, failed fusion causes pancreatic divisum, and ventral bud rotation error causes annular pancreas**
 
-*Further reading:* [[Endo/Study Material/Concepts/Embryologic Origins of Endocrine Tissues|Embryologic origins of endocrine tissues]] · [[EX.1 Development of the Endocrine System - Detailed Notes|EX.1 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Embryologic Origins of Endocrine Tissues|Embryologic origins of endocrine tissues]] · [[EX.1 Development of the Endocrine System - Detailed Notes|EX.1 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]]
 
 ## 6. Histology of the endocrine glands
 
@@ -366,7 +366,7 @@ flowchart LR
 
 *Lecture Slides, E1 · PTH action on osteoclasts*
 
-*Further reading:* [[Endo/Study Material/Concepts/Endocrine Gland Histology Recognition|Endocrine gland histology recognition]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]] · [[EX.2 Histology of the Endocrine System - Detailed Notes|EX.2 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Endocrine Gland Histology Recognition|Endocrine gland histology recognition]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]] · [[EX.2 Histology of the Endocrine System - Detailed Notes|EX.2 detailed notes]]
 
 ## 7. The hypothalamic–pituitary axis
 
@@ -457,7 +457,7 @@ flowchart LR
 
 - **The posterior pituitary bright spot on T1 MRI reflects stored ADH** (E5)
 
-*Further reading:* [[Endo/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary control by hypothalamic factors and feedback]] · [[Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Releasing and inhibiting hormones]] · [[Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC derivatives and melanocortin signaling]] · [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, secondary, and tertiary disorders]] · [[E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 detailed notes]] · [[EX.4 Hypothalamic-Pituitary Axis - Detailed Notes|EX.4 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Pituitary Control by Hypothalamic Factors and Feedback|Pituitary control by hypothalamic factors and feedback]] · [[Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones|Releasing and inhibiting hormones]] · [[Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC derivatives and melanocortin signaling]] · [[Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, secondary, and tertiary disorders]] · [[E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 detailed notes]] · [[EX.4 Hypothalamic-Pituitary Axis - Detailed Notes|EX.4 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]]
 
 ## 8. Growth hormone and prolactin physiology
 
@@ -568,7 +568,7 @@ flowchart LR
 
 *Lecture Slides, E8 · Control of prolactin secretion and milk letdown*
 
-*Further reading:* [[Endo/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH and IGF-1 growth and metabolic actions]] · [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth hormone and prolactin physiology]] · [[Endo/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection|Lactation hormonal control and milk ejection]] · [[E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 detailed notes]] · [[E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 detailed notes]] · [[E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/GH IGF-1 Growth and Metabolic Actions|GH and IGF-1 growth and metabolic actions]] · [[Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth hormone and prolactin physiology]] · [[Endo/Other/Study Material/Concepts/Lactation Hormonal Control and Milk Ejection|Lactation hormonal control and milk ejection]] · [[E8 Physiology of Growth Hormone and Prolactin - Detailed Notes|E8 detailed notes]] · [[E4 Physiology of the Hypothalamus and Pituitary - Detailed Notes|E4 detailed notes]] · [[E2 Introduction to Endocrine Physiology - Detailed Notes|E2 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]]
 
 ## 9. Posterior pituitary hormones and water balance
 
@@ -743,7 +743,7 @@ flowchart TD
 
 *Lecture Slides, E7 · Perioperative management of AVP deficiency*
 
-*Further reading:* [[Endo/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin actions and water balance regulation]] · [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP deficiency versus SIADH]] · [[Endo/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and polydipsia workup]] · [[Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction|Hypernatremia evaluation and correction]] · [[Endo/Study Material/Concepts/Postoperative Triphasic AVP Response|Postoperative triphasic AVP response]] · [[E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed notes]] · [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 detailed notes]] · [[E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Vasopressin Actions and Water Balance Regulation|Vasopressin actions and water balance regulation]] · [[Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP deficiency versus SIADH]] · [[Endo/Other/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and polydipsia workup]] · [[Endo/Other/Study Material/Concepts/Hypernatremia Evaluation and Correction|Hypernatremia evaluation and correction]] · [[Endo/Other/Study Material/Concepts/Postoperative Triphasic AVP Response|Postoperative triphasic AVP response]] · [[E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed notes]] · [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 detailed notes]] · [[E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed notes]]
 
 ## 10. Pathology of the hypothalamus and pituitary
 
@@ -940,7 +940,7 @@ flowchart TD
 
 *Lecture Slides, E11 · Presenting features of acromegaly in percent*
 
-*Further reading:* [[Endo/Study Material/Concepts/Hypopituitarism Evaluation and Replacement|Hypopituitarism evaluation and replacement]] · [[Endo/Study Material/Concepts/Acromegaly Diagnosis and Treatment|Acromegaly diagnosis and treatment]] · [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|PitNETs and hypopituitarism]] · [[Endo/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes|Hypothalamic nuclei and lesion syndromes]] · [[Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns|Endocrine case reasoning patterns]] · [[Pituitary and Water Balance Disorders|Pituitary and water balance comparator]] · [[E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]] · [[E11 Pituitary Diseases - Detailed Notes|E11 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Hypopituitarism Evaluation and Replacement|Hypopituitarism evaluation and replacement]] · [[Endo/Other/Study Material/Concepts/Acromegaly Diagnosis and Treatment|Acromegaly diagnosis and treatment]] · [[Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|PitNETs and hypopituitarism]] · [[Endo/Other/Study Material/Concepts/Hypothalamic Nuclei and Lesion Syndromes|Hypothalamic nuclei and lesion syndromes]] · [[Endo/Other/Study Material/Concepts/Endocrine Case Reasoning Patterns|Endocrine case reasoning patterns]] · [[Pituitary and Water Balance Disorders|Pituitary and water balance comparator]] · [[E5 Pathology of Hypothalamus and Pituitary - Detailed Notes|E5 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]] · [[E11 Pituitary Diseases - Detailed Notes|E11 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]]
 
 ## 11. Medical treatment of pituitary disorders
 
@@ -1020,7 +1020,7 @@ flowchart TD
 
 *Lecture Slides, E5 · Lactotroph tumor treatment algorithm*
 
-*Further reading:* [[Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology|Peptide and protein hormone pharmacology]] · [[Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy|GnRH analogs and gonadotropin therapy]] · [[Endo/Study Material/Drugs/Bromocriptine|Bromocriptine]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]] · [[EX.4 Hypothalamic-Pituitary Axis - Detailed Notes|EX.4 detailed notes]] · [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Peptide and Protein Hormone Pharmacology|Peptide and protein hormone pharmacology]] · [[Endo/Other/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy|GnRH analogs and gonadotropin therapy]] · [[Endo/Other/Study Material/Drugs/Bromocriptine|Bromocriptine]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo/Other/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]] · [[EX.4 Hypothalamic-Pituitary Axis - Detailed Notes|EX.4 detailed notes]] · [[EX.5 Posterior Pituitary Hormones, Water Balance, AVP Deficiency, and SIADH - Detailed Notes|EX.5 detailed notes]]
 
 ## 12. Thyroid function, disease, and interference
 
@@ -1410,7 +1410,7 @@ flowchart TD
 
 *Lecture Slides, E18 · Medullary and anaplastic cancer treatment*
 
-*Further reading:* [[Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and goiter pathology compared]] · [[Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid function test and uptake patterns]] · [[Endo/Study Material/Concepts/Thyroid Hormone Effects and Development|Thyroid hormone effects and development]] · [[Endo/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid hormone transport and action]] · [[Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid drugs and thyroid hormone therapy]] · [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid hormone synthesis and its interference]] · [[Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid cancer types and molecular genetics]] · [[Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid nodule work-up and staging]] · [[Thyroid Disorders|Thyroid comparator]] · [[EX.6 All About the Thyroid - Detailed Notes|EX.6 detailed notes]] · [[E10 Physiology of the Thyroid Gland - Detailed Notes|E10 detailed notes]] · [[E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 detailed notes]] · [[E15 Treatment of Thyroid Disorders - Detailed Notes|E15 detailed notes]] · [[E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes|E18 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and goiter pathology compared]] · [[Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid function test and uptake patterns]] · [[Endo/Other/Study Material/Concepts/Thyroid Hormone Effects and Development|Thyroid hormone effects and development]] · [[Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid hormone transport and action]] · [[Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid drugs and thyroid hormone therapy]] · [[Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid hormone synthesis and its interference]] · [[Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid cancer types and molecular genetics]] · [[Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid nodule work-up and staging]] · [[Thyroid Disorders|Thyroid comparator]] · [[EX.6 All About the Thyroid - Detailed Notes|EX.6 detailed notes]] · [[E10 Physiology of the Thyroid Gland - Detailed Notes|E10 detailed notes]] · [[E12 Autoimmune Thyroid Disorders, Multinodular Goiter - Detailed Notes|E12 detailed notes]] · [[E15 Treatment of Thyroid Disorders - Detailed Notes|E15 detailed notes]] · [[E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes|E18 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
 
 ## 13. Calcium, phosphate, and bone
 
@@ -1794,7 +1794,7 @@ flowchart TD
 
 - **About 10% of primary hyperparathyroidism is hereditary, so age under 45, several glands, carcinoma, a failed parathyroidectomy, other tumors, or a family history call for genetic counseling and germline testing**
 
-*Further reading:* [[Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid tumors and familial hyperparathyroidism]] · [[Endo/Study Material/Concepts/Hypocalcemia Causes and Management|Hypocalcemia causes and management]] · [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH versus primary hyperparathyroidism]] · [[Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum calcium fractions and pH effects]] · [[Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds|Osteoporosis diagnosis and treatment thresholds]] · [[Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget disease drug therapy]] · [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone remodeling and PTH timing]] · [[Endo/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D synthesis and activation]] · [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH, calcitriol, and calcitonin actions]] · [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia mechanisms]] · [[Calcium and Bone Disorders|Calcium and bone comparator]] · [[E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed notes]] · [[E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 detailed notes]] · [[E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 detailed notes]] · [[E23 Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes|E23 detailed notes]] · [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid tumors and familial hyperparathyroidism]] · [[Endo/Other/Study Material/Concepts/Hypocalcemia Causes and Management|Hypocalcemia causes and management]] · [[Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH versus primary hyperparathyroidism]] · [[Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum calcium fractions and pH effects]] · [[Endo/Other/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds|Osteoporosis diagnosis and treatment thresholds]] · [[Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget disease drug therapy]] · [[Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone remodeling and PTH timing]] · [[Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D synthesis and activation]] · [[Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH, calcitriol, and calcitonin actions]] · [[Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia mechanisms]] · [[Calcium and Bone Disorders|Calcium and bone comparator]] · [[E14 Physiology of the Parathyroid Glands, Calcium, Vit. D - Detailed Notes|E14 detailed notes]] · [[E16 Calcium, Calcium Sensing Receptors and Correction for Albumin FHH - Detailed Notes|E16 detailed notes]] · [[E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19 detailed notes]] · [[E23 Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes|E23 detailed notes]] · [[EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 detailed notes]] · [[E1 Endocrine Histology - Detailed Notes|E1 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
 
 ## 14. Adrenal cortex and medulla
 
@@ -2292,7 +2292,7 @@ flowchart TD
 - **Surgery for Cushing disease or cortisol-lowering drugs can leave the patient cortisol deficient**
 - Metyrapone also tests the whole HPA axis, whereas cosyntropin tests only the adrenal
 
-*Further reading:* [[Endo/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal steroidogenesis and CAH patterns]] · [[Endo/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal excess and insufficiency patterns]] · [[Endo/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology|Adrenal trophic stimulation and gland morphology]] · [[Endo/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors|Adrenal tumor malignancy criteria]] · [[Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC and melanocortin signaling]] · [[Endo/Study Material/Drugs/Ketoconazole|Ketoconazole]] · [[Endo/Study Material/Drugs/Metyrapone|Metyrapone]] · [[Endo/Study Material/Drugs/Etomidate|Etomidate]] · [[Endo - Mifepristone|Endo - Mifepristone]] · [[Adrenal Disorders|Adrenal comparator]] · [[EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes|EX.8 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E24 Physiology of the Adrenal Glands - Detailed Notes|E24 detailed notes]] · [[E25 Adrenal Pathology - Detailed Notes|E25 detailed notes]] · [[E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes|E27 detailed notes]] · [[E30 Adrenal Disorders Blank Case Studies - Detailed Notes|E30 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Adrenal Steroidogenesis and CAH Patterns|Adrenal steroidogenesis and CAH patterns]] · [[Endo/Other/Study Material/Concepts/Adrenal Excess and Insufficiency Patterns|Adrenal excess and insufficiency patterns]] · [[Endo/Other/Study Material/Concepts/Adrenal Trophic Stimulation and Gland Morphology|Adrenal trophic stimulation and gland morphology]] · [[Endo/Other/Study Material/Concepts/Adrenal Tumor Malignancy Criteria and Neuroblastic Tumors|Adrenal tumor malignancy criteria]] · [[Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC and melanocortin signaling]] · [[Endo/Other/Study Material/Drugs/Ketoconazole|Ketoconazole]] · [[Endo/Other/Study Material/Drugs/Metyrapone|Metyrapone]] · [[Endo/Other/Study Material/Drugs/Etomidate|Etomidate]] · [[Endo/Other/Study Material/Drugs/Endo - Mifepristone|Endo - Mifepristone]] · [[Adrenal Disorders|Adrenal comparator]] · [[EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders - Detailed Notes|EX.8 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E24 Physiology of the Adrenal Glands - Detailed Notes|E24 detailed notes]] · [[E25 Adrenal Pathology - Detailed Notes|E25 detailed notes]] · [[E27 Corticosteroids Medical Treatment of Hypercortisolism - Detailed Notes|E27 detailed notes]] · [[E30 Adrenal Disorders Blank Case Studies - Detailed Notes|E30 detailed notes]]
 
 ## 15. Multiple endocrine neoplasia and neuroendocrine tumors
 
@@ -2347,7 +2347,7 @@ flowchart TD
 
 - **Treatment of NETs is resection, with octreotide/somatostatin analogs palliating hormone symptoms (E6)**
 
-*Further reading:* [[Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid tumors and familial hyperparathyroidism]] · [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN syndromes and neuroendocrine tumors compared]] · [[MEN Syndromes and Neuroendocrine Tumors|MEN and NET comparator]] · [[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 detailed notes]] · [[E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 detailed notes]] · [[E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes|E18 detailed notes]] · [[E25 Adrenal Pathology - Detailed Notes|E25 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid tumors and familial hyperparathyroidism]] · [[Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN syndromes and neuroendocrine tumors compared]] · [[MEN Syndromes and Neuroendocrine Tumors|MEN and NET comparator]] · [[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 detailed notes]] · [[E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 detailed notes]] · [[E18 Thyroid Neoplasms - Histopath Molecular Genetics - Detailed Notes|E18 detailed notes]] · [[E25 Adrenal Pathology - Detailed Notes|E25 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
 
 ## 16. Drug and supplement effects on endocrine function and tests
 
@@ -2366,7 +2366,7 @@ flowchart TD
 
 - **Evaluate a suspected drug effect with medication history, timing, dose relationships, and hormone patterns rather than labs or symptoms alone (EX.10 Q5)**
 
-*Further reading:* [[Endo/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests|Drug effects on endocrine axes and tests]] · [[EX.10 Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results - Detailed Notes|EX.10 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Drug Effects on Endocrine Axes and Tests|Drug effects on endocrine axes and tests]] · [[EX.10 Unintended Effects of Medications and Supplements on Endocrine System Function and Laboratory Results - Detailed Notes|EX.10 detailed notes]]
 
 ## 17. Energy homeostasis, appetite, and fuel use
 
@@ -2437,7 +2437,7 @@ flowchart TD
 
 *Lecture Slides, E20 · Falling respiratory quotient in prolonged exercise*
 
-*Further reading:* [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite hormones and hypothalamic nuclei]] · [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone integration in exercise and fuel switching]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel use in fed, fasting, and exercise states]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite hormones and hypothalamic nuclei]] · [[Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone integration in exercise and fuel switching]] · [[Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel use in fed, fasting, and exercise states]] · [[EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 detailed notes]]
 
 ## 18. Body weight, obesity, and weight-loss therapy
 
@@ -2569,7 +2569,7 @@ flowchart TD
 
 *Lecture Slides, E21 · Total weight loss from baseline by treatment, not placebo-subtracted*
 
-*Further reading:* [[Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity evaluation and clinical staging]] · [[Endo/Study Material/Concepts/BMI Limits and Body Composition|BMI limits and body composition]] · [[Endo/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic|Energy expenditure and weight loss arithmetic]] · [[Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation|Weight regain and neurohormonal adaptation]] · [[Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-obesity drug mechanisms]] · [[Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy|Energy homeostasis integration]] · [[E21 Obesity Medicine - Detailed Notes|E21 detailed notes]] · [[E22 Body Weight Control - Detailed Notes|E22 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity evaluation and clinical staging]] · [[Endo/Other/Study Material/Concepts/BMI Limits and Body Composition|BMI limits and body composition]] · [[Endo/Other/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic|Energy expenditure and weight loss arithmetic]] · [[Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation|Weight regain and neurohormonal adaptation]] · [[Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-obesity drug mechanisms]] · [[Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy|Energy homeostasis integration]] · [[E21 Obesity Medicine - Detailed Notes|E21 detailed notes]] · [[E22 Body Weight Control - Detailed Notes|E22 detailed notes]]
 
 ## 19. Endocrine pancreas
 
@@ -2720,7 +2720,7 @@ flowchart TD
 
 *Lecture Slides, E28 · Metabolic consequences of insulin deficiency*
 
-*Further reading:* [[Endo/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect|Beta cell secretion and the incretin effect]] · [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel use in fed, fasting, and exercise states]] · [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone integration in exercise]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Beta Cell Insulin Secretion and Incretin Effect|Beta cell secretion and the incretin effect]] · [[Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel use in fed, fasting, and exercise states]] · [[Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone integration in exercise]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[E28 Physiology of the Endocrine Pancreas - Detailed Notes|E28 detailed notes]]
 
 ## 20. Diabetes mellitus
 
@@ -2829,7 +2829,7 @@ flowchart TD
 > - **A 40 lb loss brought fasting glucose under 100 and A1c to 5.6%, which is normal but still at risk**
 > - **Ten years on, after regain, random glucose 295, urine glucose 3+, and A1c 9.8% are diabetes**
 
-*Further reading:* [[Endo/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 versus type 2 diabetes mellitus]] · [[Diabetes Mellitus|Diabetes mellitus comparator]] · [[EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 detailed notes]] · [[E32 Interactive Case-Based Diabetes Review - Detailed Notes|E32 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Type 1 Versus Type 2 Diabetes Mellitus|Type 1 versus type 2 diabetes mellitus]] · [[Diabetes Mellitus|Diabetes mellitus comparator]] · [[EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 detailed notes]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 detailed notes]] · [[E32 Interactive Case-Based Diabetes Review - Detailed Notes|E32 detailed notes]]
 
 ## 21. Diabetic emergencies and complications
 
@@ -2948,7 +2948,7 @@ flowchart TD
 
 *Lecture Slides, E31 · Albuminuria categories*
 
-*Further reading:* [[Endo/Study Material/Concepts/Diabetic Complications and Screening|Diabetic complications and screening]] · [[Diabetes Mellitus|Diabetes mellitus comparator]] · [[E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 detailed notes]] · [[E32 Interactive Case-Based Diabetes Review - Detailed Notes|E32 detailed notes]] · [[E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Diabetic Complications and Screening|Diabetic complications and screening]] · [[Diabetes Mellitus|Diabetes mellitus comparator]] · [[E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 detailed notes]] · [[E32 Interactive Case-Based Diabetes Review - Detailed Notes|E32 detailed notes]] · [[E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 detailed notes]]
 
 ## 22. Treating diabetes
 
@@ -3115,7 +3115,7 @@ flowchart TD
 
 *Lecture Slides, E31 · Hypoglycemia symptoms and treatment steps*
 
-*Further reading:* [[Endo/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral antihyperglycemic drug mechanisms]] · [[Endo/Study Material/Drugs/Insulin|Insulin]] · [[Endo/Study Material/Drugs/Metformin|Metformin]] · [[Endo/Study Material/Drugs/Pioglitazone|Pioglitazone]] · [[Endo/Study Material/Drugs/Glyburide|Glyburide]] · [[Endo/Study Material/Drugs/Acarbose|Acarbose]] · [[Endo/Study Material/Drugs/Sitagliptin|Sitagliptin]] · [[Endo/Study Material/Drugs/Exenatide|Exenatide]] · [[Endo/Study Material/Drugs/Semaglutide|Semaglutide]] · [[Endo/Study Material/Drugs/Tirzepatide|Tirzepatide]] · [[Endo/Study Material/Drugs/Canagliflozin|Canagliflozin]] · [[Endo/Study Material/Drugs/Dapagliflozin|Dapagliflozin]] · [[Endo/Study Material/Drugs/Empagliflozin|Empagliflozin]] · [[Endo/Study Material/Drugs/Pramlintide|Pramlintide]] · [[Endo/Study Material/Drugs/Bromocriptine|Bromocriptine]] · [[Endo/Study Material/Drugs/Teplizumab|Teplizumab]] · [[Endo - Drug Comparator|Endo - Drug Comparator]] · [[E29 Medical Treatment of Diabetes - Detailed Notes|E29 detailed notes]] · [[E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 detailed notes]] · [[E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Oral Antihyperglycemic Drug Mechanisms|Oral antihyperglycemic drug mechanisms]] · [[Endo/Other/Study Material/Drugs/Insulin|Insulin]] · [[Endo/Other/Study Material/Drugs/Metformin|Metformin]] · [[Endo/Other/Study Material/Drugs/Pioglitazone|Pioglitazone]] · [[Endo/Other/Study Material/Drugs/Glyburide|Glyburide]] · [[Endo/Other/Study Material/Drugs/Acarbose|Acarbose]] · [[Endo/Other/Study Material/Drugs/Sitagliptin|Sitagliptin]] · [[Endo/Other/Study Material/Drugs/Exenatide|Exenatide]] · [[Endo/Other/Study Material/Drugs/Semaglutide|Semaglutide]] · [[Endo/Other/Study Material/Drugs/Tirzepatide|Tirzepatide]] · [[Endo/Other/Study Material/Drugs/Canagliflozin|Canagliflozin]] · [[Endo/Other/Study Material/Drugs/Dapagliflozin|Dapagliflozin]] · [[Endo/Other/Study Material/Drugs/Empagliflozin|Empagliflozin]] · [[Endo/Other/Study Material/Drugs/Pramlintide|Pramlintide]] · [[Endo/Other/Study Material/Drugs/Bromocriptine|Bromocriptine]] · [[Endo/Other/Study Material/Drugs/Teplizumab|Teplizumab]] · [[Endo - Drug Comparator|Endo - Drug Comparator]] · [[E29 Medical Treatment of Diabetes - Detailed Notes|E29 detailed notes]] · [[E31 Diabetes from a Clinician's Perspective - Detailed Notes|E31 detailed notes]] · [[E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
 
 ## 23. Testing logic and case reasoning
 
@@ -3161,7 +3161,7 @@ flowchart LR
 - **Rule out FHH with urine calcium before parathyroidectomy, and measure PTH before ordering PTHrP**
 - **Call parathyroid carcinoma only with unequivocal invasion or metastasis, and look for a hereditary syndrome with age under 45, several glands, carcinoma, or a family history**
 
-*Further reading:* [[Endo/Study Material/Concepts/Endocrine Case Reasoning Patterns|Endocrine case reasoning patterns]] · [[Endo/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, secondary, and tertiary disorders]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
+*Further reading:* [[Endo/Other/Study Material/Concepts/Endocrine Case Reasoning Patterns|Endocrine case reasoning patterns]] · [[Endo/Other/Study Material/Concepts/Primary Secondary and Tertiary Endocrine Disorders|Primary, secondary, and tertiary disorders]] · [[E9 Physiologist and Clinician Mini-Case Study Review - Detailed Notes|E9 detailed notes]] · [[E34 Endocrine Mystery Illness Exercise - Detailed Notes|E34 detailed notes]] · [[E36 Quiz 2 - Detailed Notes|E36 detailed notes]]
 
 <!-- PRINT_PAGE_BREAK -->
 <div style="page-break-after: always;"></div>
@@ -3243,7 +3243,7 @@ $$\text{Daily deficit (kcal)} = \dfrac{\text{target loss per week (lb)} \times 3
 | **Renal glucose threshold** | About 180 mg/dL | Falls to about 90 on SGLT2 inhibitors |
 | **Pass mark of the final** | 65% | Cumulative, 100 questions |
 
-*Sources* [[Endo/Study Material/Concepts/Hypernatremia Evaluation and Correction|Hypernatremia evaluation and correction]] · [[Endo/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and polydipsia workup]] · [[E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed notes]] · [[EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 detailed notes]] · [[E22 Body Weight Control - Detailed Notes|E22 detailed notes]] · [[E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 detailed notes]]
+*Sources* [[Endo/Other/Study Material/Concepts/Hypernatremia Evaluation and Correction|Hypernatremia evaluation and correction]] · [[Endo/Other/Study Material/Concepts/Polyuria and Polydipsia Workup|Polyuria and polydipsia workup]] · [[E7 Posterior Pituitary Hormones - Detailed Notes|E7 detailed notes]] · [[EX.11 Diabetes Mellitus Pathophysiology, Diagnosis, Management and Complications - Detailed Notes|EX.11 detailed notes]] · [[E22 Body Weight Control - Detailed Notes|E22 detailed notes]] · [[E35 General Management of Diabetes and Diabetic Ketoacidosis - Detailed Notes|E35 detailed notes]]
 
 ## 25. Retrieval checklist and scope limits
 
@@ -3303,4 +3303,4 @@ $$\text{Daily deficit (kcal)} = \dfrac{\text{target loss per week (lb)} \times 3
 > - First-generation sulfonylureas are obsolete, and intermediate insulins get less emphasis
 > - Autoantibody names and the fine detail of the ADA drug algorithm are not the focus
 
-*Further reading:* [[Endo - Conditions Index|Endo - Conditions Index]] · [[Endo/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Quiz 1 Study Map|Endo - Quiz 1 Study Map]] · [[Endo - Lecture Index|Endo - Lecture Index]]
+*Further reading:* [[Endo/Other/Study Material/Conditions/Endo - Conditions Index|Endo - Conditions Index]] · [[Endo/Other/Study Material/Drugs/Endo Drug Index|Drug Index]] · [[Endo/Other/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]] · [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Quiz 1 Study Map|Endo - Quiz 1 Study Map]] · [[Endo - Lecture Index|Endo - Lecture Index]]

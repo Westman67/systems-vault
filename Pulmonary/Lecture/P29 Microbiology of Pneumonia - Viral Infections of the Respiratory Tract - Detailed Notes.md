@@ -95,9 +95,9 @@ Rhinovirus is a small nonenveloped +ssRNA picornavirus with several hundred sero
 ## Not Required
 No explicit negative study guidance was identified.
 ## Related
-- Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
-- [[Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
-- [[Pulmonary - Pathology|Pulmonary - Pathology]]
-- [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]]
-- [[Pulmonary - Clinical|Pulmonary - Clinical]]
-- [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Pulmonary Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]

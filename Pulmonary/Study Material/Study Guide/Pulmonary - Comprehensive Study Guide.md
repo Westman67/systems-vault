@@ -3,7 +3,7 @@ title: Pulmonary - Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Pulmonary
 status: complete
-source: Pulmonary/Study Material/Study Guide/Pulmonary - Running Study Guide.md
+source: Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md
 cssclasses:
   - study-guide
 ---
@@ -633,7 +633,7 @@ Use [[How acquisition setting and host factors narrow bacterial pneumonia|settin
 
 ![[13 - Pulmonary Infection Radiology and Microbiology Flow.webp]]
 
-Organism-centered review: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organism Review]]. Sources: [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27]] · [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|P28]] · [[P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes|P29]] · [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30]] · [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|P31]]
+Organism-centered review: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organism Review]]. Sources: [[P27 Radiology of Pulmonary Infections and Lung Cancer - Detailed Notes|P27]] · [[P28 Microbiology of Pneumonia - Bacterial Infections - Detailed Notes|P28]] · [[P29 Microbiology of Pneumonia - Viral Infections of the Respiratory Tract - Detailed Notes|P29]] · [[P30 Microbiology of Pneumonia - Fungal Infections - Detailed Notes|P30]] · [[P31 Review of Pneumonia - Pathology and Pharmacology - Detailed Notes|P31]]
 
 <!-- pictures:comprehensive-guide:start -->
 **Visual anchors — consolidation, alveolar exudate, and organism morphology**
@@ -835,7 +835,7 @@ Sources: [[P34 Respiratory Medicine Clinical Case Studies - Obstructive Diseases
 Lecturer guidance is kept separate from ordinary high-yield synthesis so importance is not mistaken for an explicit exam promise.
 
 - [[Pulmonary - Emphasized Exam Content|Emphasized Exam Content]] — only verified statements that material is testable, crucial, or explicitly emphasized.
-- [[Pulmonary - Not Required|Not Required]] — only verified statements that material is not tested, need not be memorized, or is background only.
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Not Required]] — only verified statements that material is not tested, need not be memorized, or is background only.
 
 Each running Topic also contains its own top-level `## Emphasized Exam Content` and `## Not Required` sections when that domain has routed items. P16 has no explicit guidance cues in its available transcript, so none were inferred.
 
@@ -871,6 +871,6 @@ Each running Topic also contains its own top-level `## Emphasized Exam Content` 
 - [[Pulmonary Concept Index|Concept Index]] — mechanism and discriminator notes.
 - [[Pulmonary Drug Index|Drug Index]] — individual generic drugs.
 - [[Pulmonary - Lecture Index|Pulmonary - Lecture Index]] — canonical detailed lecture notes.
-- [[Pulmonary - Running Study Guide|Running Study Guide]] — lecture-ordered audit trail.
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide|Running Study Guide]] — lecture-ordered audit trail.
 
 The comprehensive guide is the first-pass exam surface; completed Topics deepen one academic lens, Integration notes reduce cross-domain assembly, and detailed lecture notes preserve source chronology and professor-specific teaching.

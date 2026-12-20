@@ -1158,11 +1158,11 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Pathology|Pathology Topic]]
-- [[Endo - Diagnostics|Diagnostics Topic]]
-- [[Endo - Clinical|Clinical Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Clinical|Clinical Topic]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Adrenal Disorders|Condition Comparator, Adrenal Disorders]]
 - [[E24 Physiology of the Adrenal Glands - Detailed Notes|E24 Physiology of the Adrenal Glands]]

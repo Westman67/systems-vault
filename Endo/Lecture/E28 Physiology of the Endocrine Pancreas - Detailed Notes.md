@@ -771,9 +771,9 @@ cssclasses:
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Physiology|Physiology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Physiology|Physiology Topic]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]
 - [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Condition Comparator, Diabetes Mellitus]]
 - [[E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 Energy Homeostasis]]

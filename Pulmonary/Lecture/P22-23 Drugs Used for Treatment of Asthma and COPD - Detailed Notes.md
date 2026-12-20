@@ -154,13 +154,13 @@ For COPD, tiotropium is the lecture's preferred initial maintenance answer. LAMA
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P22-23|Running Study Guide — P22-23]]
-- Topic contributions: [[Pulmonary - Pharmacology#P22-23|Pharmacology — P22-23]] · [[Pulmonary - Pathology#P22-23|Pathology — P22-23]] · [[Pulmonary - Physiology#P22-23|Physiology — P22-23]] · [[Pulmonary - Clinical#P22-23|Clinical — P22-23]] · [[Pulmonary - Diagnostics#P22-23|Diagnostics — P22-23]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P22-23|Running Study Guide — P22-23]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology#P22-23|Pharmacology — P22-23]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology#P22-23|Pathology — P22-23]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P22-23|Physiology — P22-23]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P22-23|Clinical — P22-23]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P22-23|Diagnostics — P22-23]]
 - Concepts: [[How inhaled corticosteroids and beta2 agonists reinforce each other|How inhaled corticosteroids and beta2 agonists reinforce each other]] · [[How asthma and COPD drug strategies differ|How asthma and COPD drug strategies differ]]
 - Drugs: [[Albuterol|Albuterol]] · [[Salmeterol|Salmeterol]] · [[Formoterol|Formoterol]] · [[Ipratropium|Ipratropium]] · [[Tiotropium|Tiotropium]] · [[Budesonide|Budesonide]] · [[Prednisone|Prednisone]] · [[Montelukast|Montelukast]] · [[Zileuton|Zileuton]] · [[Theophylline|Theophylline]] · [[Roflumilast|Roflumilast]] · [[Omalizumab|Omalizumab]] · [[Mepolizumab|Mepolizumab]] · [[Benralizumab|Benralizumab]] · [[Dupilumab|Dupilumab]]
 - Integration: [[How obstructive pathology determines asthma and COPD drug choice|How obstructive pathology determines asthma and COPD drug choice]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Pharmacology - Completed|Pharmacology — Completed]] · [[Pulmonary - Pathology - Completed|Pathology — Completed]] · [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]]

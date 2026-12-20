@@ -4,7 +4,7 @@
   "buckets": [
     {
       "bucket": "Physiology",
-      "input_path": "Renal/Study Material/Topics/Renal - Physiology.md",
+      "input_path": "Renal/Other/Study Material/Topics/Renal - Physiology.md",
       "input_sha256": "271b0b04c4858f4b2ab163c816fe2ce8ab6658918eb32777d8fb8c1c95eb518c",
       "output_path": "Renal/Study Material/Topics/Completed/Renal - Physiology - Completed.md",
       "output_sha256": "fcf23f98fc5e693d8707d7c278f6bfb0e748a0f0fb6bda3140e374ba1981b4e9",
@@ -47,7 +47,7 @@
         {
           "id": "Physiology-R1-06",
           "source_marker": "R1",
-          "source_excerpt": "Use [[Renal/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] for the mechanism and graph interpretation. Histological recognition belon",
+          "source_excerpt": "Use [[Renal/Other/Study Material/Concepts/Glomerular Filtration Selectivity|Glomerular Filtration Selectivity]] for the mechanism and graph interpretation. Histological recognition belon",
           "destination_heading": "1. Renal structure, filtration, and blood flow",
           "status": "mapped"
         },
@@ -299,7 +299,7 @@
         {
           "id": "Physiology-R26-02",
           "source_marker": "R26",
-          "source_excerpt": "Further retrieval: [[Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and ",
+          "source_excerpt": "Further retrieval: [[Renal/Other/Study Material/Concepts/Renal Calcium and Magnesium Transport|Renal Calcium and Magnesium Transport]] · [[Renal/Study Material/Integration/Diuretics and ",
           "destination_heading": "2. Segmental transport and the medullary gradient",
           "status": "mapped"
         },
@@ -413,7 +413,7 @@
     },
     {
       "bucket": "Pathology",
-      "input_path": "Renal/Study Material/Topics/Renal - Pathology.md",
+      "input_path": "Renal/Other/Study Material/Topics/Renal - Pathology.md",
       "input_sha256": "d46d053a999d71c23751b79c94b7b847bf2af63674cc3bea8072c57346eec5c4",
       "output_path": "Renal/Study Material/Topics/Completed/Renal - Pathology - Completed.md",
       "output_sha256": "05e4717af0d819b7330849cae4000e6feed8002862186de929e19819d9df2cad",
@@ -442,7 +442,7 @@
         {
           "id": "Pathology-R14-04",
           "source_marker": "R14",
-          "source_excerpt": "See [[Renal/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]], [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nep",
+          "source_excerpt": "See [[Renal/Other/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]], [[Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nep",
           "destination_heading": "1. Biopsy method and clinical presentation",
           "status": "mapped"
         },
@@ -463,7 +463,7 @@
         {
           "id": "Pathology-R15-03",
           "source_marker": "R15",
-          "source_excerpt": "[[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]]",
+          "source_excerpt": "[[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]]",
           "destination_heading": "1. Biopsy method and clinical presentation",
           "status": "mapped"
         },
@@ -620,7 +620,7 @@
     },
     {
       "bucket": "Pharmacology",
-      "input_path": "Renal/Study Material/Topics/Renal - Pharmacology.md",
+      "input_path": "Renal/Other/Study Material/Topics/Renal - Pharmacology.md",
       "input_sha256": "944dc48dbe3a1efe43bec2c0374cf84caf465054c514e52f64a6b96c2e47bb92",
       "output_path": "Renal/Study Material/Topics/Completed/Renal - Pharmacology - Completed.md",
       "output_sha256": "2e48d641c8a3cf06938ff2984a66196f371f633d0dc57a61272e2e46abb1221a",
@@ -649,35 +649,35 @@
         {
           "id": "Pharmacology-R7-02",
           "source_marker": "R7",
-          "source_excerpt": "| Loop, [[Renal/Study Material/Drugs/Furosemide|furosemide]] | TAL Na⁺/K⁺/2Cl⁻ | Strong salt/water loss; Bartter-like K⁺ wasting/alkalosis possible. |",
+          "source_excerpt": "| Loop, [[Renal/Other/Study Material/Drugs/Furosemide|furosemide]] | TAL Na⁺/K⁺/2Cl⁻ | Strong salt/water loss; Bartter-like K⁺ wasting/alkalosis possible. |",
           "destination_heading": "2. Diuretics by nephron segment",
           "status": "mapped"
         },
         {
           "id": "Pharmacology-R7-03",
           "source_marker": "R7",
-          "source_excerpt": "| Thiazide, [[Renal/Study Material/Drugs/Renal - Hydrochlorothiazide|hydrochlorothiazide]] or chlorothiazide | Distal NCC | Gitelman-like downstream consequences. |",
+          "source_excerpt": "| Thiazide, [[Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide|hydrochlorothiazide]] or chlorothiazide | Distal NCC | Gitelman-like downstream consequences. |",
           "destination_heading": "2. Diuretics by nephron segment",
           "status": "mapped"
         },
         {
           "id": "Pharmacology-R7-04",
           "source_marker": "R7",
-          "source_excerpt": "| K⁺-sparing, [[Renal/Study Material/Drugs/Amiloride|amiloride]] | Direct ENaC block | Interrupts the K⁺-secretory pathway. |",
+          "source_excerpt": "| K⁺-sparing, [[Renal/Other/Study Material/Drugs/Amiloride|amiloride]] | Direct ENaC block | Interrupts the K⁺-secretory pathway. |",
           "destination_heading": "2. Diuretics by nephron segment",
           "status": "mapped"
         },
         {
           "id": "Pharmacology-R7-05",
           "source_marker": "R7",
-          "source_excerpt": "| K⁺-sparing, [[Renal/Study Material/Drugs/Spironolactone|spironolactone]] | Aldosterone antagonism upstream of ENaC | The annotated slide corrects the RLS shorthand “targets ENaC”",
+          "source_excerpt": "| K⁺-sparing, [[Renal/Other/Study Material/Drugs/Spironolactone|spironolactone]] | Aldosterone antagonism upstream of ENaC | The annotated slide corrects the RLS shorthand “targets ENaC”",
           "destination_heading": "2. Diuretics by nephron segment",
           "status": "mapped"
         },
         {
           "id": "Pharmacology-R7-06",
           "source_marker": "R7",
-          "source_excerpt": "| Osmotic, [[Renal/Study Material/Drugs/Mannitol|mannitol]] | Luminal osmotic water retention | Lecturer compares with unreabsorbed glucose, not a glucose prescription. |",
+          "source_excerpt": "| Osmotic, [[Renal/Other/Study Material/Drugs/Mannitol|mannitol]] | Luminal osmotic water retention | Lecturer compares with unreabsorbed glucose, not a glucose prescription. |",
           "destination_heading": "2. Diuretics by nephron segment",
           "status": "mapped"
         },
@@ -726,7 +726,7 @@
         {
           "id": "Pharmacology-R26-02",
           "source_marker": "R26",
-          "source_excerpt": "Related drug notes: [[Renal/Study Material/Drugs/Cinacalcet|cinacalcet]], [[Renal/Study Material/Drugs/Lithium|lithium]], [[Renal/Study Material/Drugs/Furosemide|furosemide]], [[Re",
+          "source_excerpt": "Related drug notes: [[Renal/Other/Study Material/Drugs/Cinacalcet|cinacalcet]], [[Renal/Other/Study Material/Drugs/Lithium|lithium]], [[Renal/Other/Study Material/Drugs/Furosemide|furosemide]], [[Re",
           "destination_heading": "1. Drugs that change renal hemodynamics",
           "status": "mapped"
         },
@@ -754,7 +754,7 @@
         {
           "id": "Pharmacology-R31-03",
           "source_marker": "R31",
-          "source_excerpt": "Drug notes: [[Renal/Study Material/Drugs/Losartan|losartan]], [[Renal/Study Material/Drugs/Sparsentan|sparsentan]], [[Renal/Study Material/Drugs/Daprodustat|daprodustat]], [[Renal/",
+          "source_excerpt": "Drug notes: [[Renal/Other/Study Material/Drugs/Losartan|losartan]], [[Renal/Other/Study Material/Drugs/Sparsentan|sparsentan]], [[Renal/Other/Study Material/Drugs/Daprodustat|daprodustat]], [[Renal/",
           "destination_heading": "1. Drugs that change renal hemodynamics",
           "status": "mapped"
         },
@@ -853,7 +853,7 @@
           "id": "Pharmacology-R39-01",
           "source_marker": "R39",
           "source_line": 193,
-          "source_excerpt": "Daily [[Renal/Study Material/Drugs/Ibuprofen.md|ibuprofen]] can increase BP through NSAID prostaglandin inhibition but does not explain hypokalemia. [[Renal/Stu",
+          "source_excerpt": "Daily [[Renal/Other/Study Material/Drugs/Ibuprofen.md|ibuprofen]] can increase BP through NSAID prostaglandin inhibition but does not explain hypokalemia. [[Renal/Stu",
           "destination_heading": "3. Drugs that act on K⁺, Ca²⁺, and Mg²⁺",
           "status": "mapped"
         }
@@ -875,7 +875,7 @@
     },
     {
       "bucket": "Diagnostics",
-      "input_path": "Renal/Study Material/Topics/Renal - Diagnostics.md",
+      "input_path": "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
       "input_sha256": "b38cab66c2c60597dd9ac5d4260ea01d33e1483dfea0141edc8d18a967e1ecd5",
       "output_path": "Renal/Study Material/Topics/Completed/Renal - Diagnostics - Completed.md",
       "output_sha256": "0476f2c1f2edb7f0e9750f07d50aaf09dfdb9167b20b3d16dcc1b0e24b5f95da",
@@ -1016,7 +1016,7 @@
         {
           "id": "Diagnostics-R1-20",
           "source_marker": "R1",
-          "source_excerpt": "See [[Renal/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]] for the recognition framework and [[Renal/Study Material/Concepts/Osmoles, Tonicity an",
+          "source_excerpt": "See [[Renal/Other/Study Material/Concepts/Renal Histology Recognition|Renal Histology Recognition]] for the recognition framework and [[Renal/Study Material/Concepts/Osmoles, Tonicity an",
           "destination_heading": "5. Tissue recognition and biopsy pattern",
           "status": "mapped"
         },
@@ -1037,7 +1037,7 @@
         {
           "id": "Diagnostics-R14-03",
           "source_marker": "R14",
-          "source_excerpt": "See [[Renal/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]] and [[Renal/Lecture/R14 Intro to Renal Pathology - Detailed Notes.md|R14 detailed notes]",
+          "source_excerpt": "See [[Renal/Other/Study Material/Concepts/Renal Biopsy Modalities|Renal Biopsy Modalities]] and [[Renal/Lecture/R14 Intro to Renal Pathology - Detailed Notes.md|R14 detailed notes]",
           "destination_heading": "5. Tissue recognition and biopsy pattern",
           "status": "mapped"
         },
@@ -1058,7 +1058,7 @@
         {
           "id": "Diagnostics-R15-03",
           "source_marker": "R15",
-          "source_excerpt": "[[Renal/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]]",
+          "source_excerpt": "[[Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization|Urinalysis Pattern Localization]]",
           "destination_heading": "2. Urinalysis and sediment",
           "status": "mapped"
         },
@@ -1247,7 +1247,7 @@
         {
           "id": "Diagnostics-R25-02",
           "source_marker": "R25",
-          "source_excerpt": "Further retrieval: [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contou",
+          "source_excerpt": "Further retrieval: [[Renal/Other/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing Renal Imaging by Question]] · [[Renal/Study Material/Integration/Cystic Kidney Contou",
           "destination_heading": "6. Imaging, obstruction, and solid masses",
           "status": "mapped"
         },
@@ -1432,7 +1432,7 @@
     },
     {
       "bucket": "Clinical",
-      "input_path": "Renal/Study Material/Topics/Renal - Clinical.md",
+      "input_path": "Renal/Other/Study Material/Topics/Renal - Clinical.md",
       "input_sha256": "7b30f000ea7f560f2c44d2b7b9a9a9da8136721fe0cb1145a613d340c9a21d40",
       "output_path": "Renal/Study Material/Topics/Completed/Renal - Clinical - Completed.md",
       "output_sha256": "33116d2e0cb69f44e22115054309351dce9af094af02757b6949005ea2045f21",
@@ -1601,7 +1601,7 @@
         {
           "id": "Clinical-R14-03",
           "source_marker": "R14",
-          "source_excerpt": "See [[Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]].",
+          "source_excerpt": "See [[Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations|Nephritic versus Nephrotic Presentations]].",
           "destination_heading": "4. Renal presentations, syndromes, and filtration cases",
           "status": "mapped"
         },

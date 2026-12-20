@@ -58,18 +58,18 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/EX RXBricks/EX.4 Hypothalamic-Pituitary Axis - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pharmacology.md",
-      "Endo/Study Material/Topics/Endo - Diagnostics.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pharmacology.md",
+      "Endo/Other/Study Material/Topics/Endo - Diagnostics.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
-      "Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md"
+      "Endo/Other/Study Material/Concepts/Hypothalamic-Pituitary Axis Releasing and Inhibiting Hormones.md",
+      "Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling.md"
     ],
     "drugs": [],
     "integration": [],

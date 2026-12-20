@@ -39,25 +39,25 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
     "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Clinical.md",
-      "Repro/Study Material/Topics/Repro - Pharmacology.md",
-      "Repro/Study Material/Topics/Repro - Pathology.md"
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Other/Study Material/Topics/Repro - Pharmacology.md",
+      "Repro/Other/Study Material/Topics/Repro - Pathology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity.md",
-      "Repro/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence.md"
+      "Repro/Other/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity.md",
+      "Repro/Other/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence.md"
     ],
     "drugs": [
-      "Repro/Study Material/Drugs/Magnesium Sulfate.md",
-      "Repro/Study Material/Drugs/Labetalol.md",
-      "Repro/Study Material/Drugs/Hydralazine.md",
-      "Repro/Study Material/Drugs/Nifedipine.md",
-      "Repro/Study Material/Drugs/Methyldopa.md"
+      "Repro/Other/Study Material/Drugs/Magnesium Sulfate.md",
+      "Repro/Other/Study Material/Drugs/Labetalol.md",
+      "Repro/Other/Study Material/Drugs/Hydralazine.md",
+      "Repro/Other/Study Material/Drugs/Nifedipine.md",
+      "Repro/Other/Study Material/Drugs/Methyldopa.md"
     ],
     "integration": [],
     "condition_comparators": [

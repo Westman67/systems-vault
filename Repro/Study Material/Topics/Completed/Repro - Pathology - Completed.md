@@ -4,7 +4,7 @@ type: completed-topic
 system: Repro
 bucket: Pathology
 status: complete
-source: Repro/Study Material/Topics/Repro - Pathology.md
+source: Repro/Other/Study Material/Topics/Repro - Pathology.md
 cssclasses:
   - study-guide
 ---
@@ -15,7 +15,7 @@ cssclasses:
 > - Follow the pathology of the reproductive and genitourinary tracts from normal histology and congenital anomalies through infection, cervical, uterine, ovarian, trophoblastic, breast, male genital, and urinary tract disease
 > - **Bold** marks high-yield mechanisms, values, and distinctions
 > - Picture captions retain the original lecture source
-> - The [[Repro - Pathology|running Pathology Topic]] remains the source-audit layer
+> - The [[Repro/Other/Study Material/Topics/Repro - Pathology|running Pathology Topic]] remains the source-audit layer
 
 ## 1. Histologic clues and normal structure
 
@@ -47,7 +47,7 @@ cssclasses:
 
 *Lecture Slides Photos, R9 · First case with anti-p63 immunostain, RLS p. 42*
 
-*Further reading:* [[Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility|Transformation zone concept]] · [[R9 Reproductive Histology - Detailed Notes|R9 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility|Transformation zone concept]] · [[R9 Reproductive Histology - Detailed Notes|R9 detailed notes]]
 
 ## 2. Congenital anomalies and disorders of sex development
 
@@ -73,7 +73,7 @@ cssclasses:
 
 *Lecture Slides Photos, R32 · CAIS sagittal MRI with blind-ending vaginal pouch (left) and axial MRI with undescended testes (right), RLS p. 2*
 
-*Further reading:* [[Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH|CAH concept]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Mole concept]] · [[Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Müllerian anomalies concept]] · [[Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea algorithm concept]] · [[Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal pain concept]] · [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8 detailed notes]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Alternative Androgen Pathway and CAH|CAH concept]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Other/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Mole concept]] · [[Repro/Other/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Müllerian anomalies concept]] · [[Repro/Other/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea algorithm concept]] · [[Repro/Other/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[Repro/Other/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal pain concept]] · [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8 detailed notes]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 
 ## 3. Genital infections and vulvovaginal lesions
 
@@ -125,7 +125,7 @@ cssclasses:
 
 *Lecture Slides Photos, R10 · Classic against differentiated VIN with their carcinomas, RLS p. 55*
 
-*Further reading:* [[Repro/Study Material/Concepts/Vaginitis and Genital Infection Discriminators|Infection discriminators concept]] · [[Repro/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia|VIN pathways concept]] · [[Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Immunostain concept]] · [[R10 Gyn Pathology I - Detailed Notes|R10 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Vaginitis and Genital Infection Discriminators|Infection discriminators concept]] · [[Repro/Other/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia|VIN pathways concept]] · [[Repro/Other/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Immunostain concept]] · [[R10 Gyn Pathology I - Detailed Notes|R10 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
 
 ## 4. HPV and cervical neoplasia
 
@@ -190,7 +190,7 @@ cssclasses:
 
 *Lecture Slides Photos, R28 · HPV-associated and HPV-independent vulvar progression, RLS p. 19*
 
-*Further reading:* [[Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|Cervical lesions concept]] · [[Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|Endometrial carcinoma concept]] · [[Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin|Ovarian tumors concept]] · [[Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|GTN concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|Cervical lesions concept]] · [[Repro/Other/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|Endometrial carcinoma concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Tumors by Cell of Origin|Ovarian tumors concept]] · [[Repro/Other/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|GTN concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
 
 ## 5. Endometrium, myometrium, and endometriosis
 
@@ -210,7 +210,7 @@ cssclasses:
 
 *Lecture Slides Photos, R27 · Panels A to D from proliferative endometrium to EIN, RLS p. 41, slide credits Palmer 2011*
 
-*Further reading:* [[Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|Cervical lesions concept]] · [[Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|Endometrial carcinoma concept]] · [[Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin|Ovarian tumors concept]] · [[Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Marker concept]] · [[Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary cancer concept]] · [[Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian mass imaging concept]] · [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal pain concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|Cervical lesions concept]] · [[Repro/Other/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|Endometrial carcinoma concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Tumors by Cell of Origin|Ovarian tumors concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Marker concept]] · [[Repro/Other/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary cancer concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian mass imaging concept]] · [[Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[Repro/Other/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[Repro/Other/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal pain concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 
 ## 6. Ovarian and adnexal tumors
 
@@ -287,7 +287,7 @@ cssclasses:
 
 *Lecture Slides Photos, R31 · Mature teratoma gross specimen (left) and CT with fat and calcification (right), RLS p. 25*
 
-*Further reading:* [[Repro/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|Cervical lesions concept]] · [[Repro/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|Endometrial carcinoma concept]] · [[Repro/Study Material/Concepts/Ovarian Tumors by Cell of Origin|Ovarian tumors concept]] · [[Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Marker concept]] · [[Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary cancer concept]] · [[Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Immunostain concept]] · [[Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian mass imaging concept]] · [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal pain concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Cervical Squamous Lesions Screening and Vaccination|Cervical lesions concept]] · [[Repro/Other/Study Material/Concepts/Type 1 and Type 2 Endometrial Carcinoma|Endometrial carcinoma concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Tumors by Cell of Origin|Ovarian tumors concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology|Marker concept]] · [[Repro/Other/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary cancer concept]] · [[Repro/Other/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Immunostain concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian mass imaging concept]] · [[Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[Repro/Other/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[Repro/Other/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal pain concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 
 ## 7. Causes of amenorrhea
 
@@ -299,7 +299,7 @@ cssclasses:
 - Primary ovarian insufficiency under age 40 is mostly idiopathic, with Turner mosaic, FMR1 premutation, and autoimmune oophoritis to exclude
 - Turner syndrome has streak gonads, and 46,XY Swyer syndrome streak gonads carry a 25% germ cell tumor risk, most often gonadoblastoma
 
-*Further reading:* [[Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea algorithm concept]] · [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea algorithm concept]] · [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 detailed notes]]
 
 ## 8. Placental, ectopic, and trophoblastic pathology
 
@@ -350,7 +350,7 @@ cssclasses:
 
 *Lecture Slides Photos, R17 · Complete mole vesicles, RLS p. 20*
 
-*Further reading:* [[Repro/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Mole concept]] · [[Repro/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Müllerian anomalies concept]] · [[Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|GTN concept]] · [[Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity|Classification concept]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R17 Placenta Pathology - Detailed Notes|R17 detailed notes]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Complete Versus Partial Hydatidiform Mole|Mole concept]] · [[Repro/Other/Study Material/Concepts/Mullerian Duct Anomalies and Their Clinical Consequences|Müllerian anomalies concept]] · [[Repro/Other/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|GTN concept]] · [[Repro/Other/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity|Classification concept]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R17 Placenta Pathology - Detailed Notes|R17 detailed notes]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
 
 ## 9. Breast pathology
 
@@ -386,7 +386,7 @@ cssclasses:
 
 *Lecture Slides Photos, R18 · Spiculated invasive carcinoma on mammography, RLS p. 56*
 
-*Further reading:* [[Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics|Breast risk concept]] · [[Repro/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy|Receptor subtype concept]] · [[Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian mass imaging concept]] · [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[R18 Pathology of Breast Diseases - Detailed Notes|R18 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics|Breast risk concept]] · [[Repro/Other/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy|Receptor subtype concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian mass imaging concept]] · [[Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[R18 Pathology of Breast Diseases - Detailed Notes|R18 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]]
 
 ## 10. Prostate and testis
 
@@ -439,7 +439,7 @@ cssclasses:
 
 *Lecture Slides Photos, R16 · Seminoma gross cut surface, RLS p. 38*
 
-*Further reading:* [[Repro/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage|Germ cell tumor concept]] · [[Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Immunostain concept]] · [[Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian mass imaging concept]] · [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal pain concept]] · [[R16 GU Pathology II - Detailed Notes|R16 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Testicular Germ Cell Tumors by Age and Lineage|Germ cell tumor concept]] · [[Repro/Other/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Immunostain concept]] · [[Repro/Other/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern|Ovarian mass imaging concept]] · [[Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[Repro/Other/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[Repro/Other/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis|Adnexal pain concept]] · [[R16 GU Pathology II - Detailed Notes|R16 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 
 ## 11. Bladder and penis
 
@@ -477,5 +477,5 @@ cssclasses:
 
 *Lecture Slides Photos, R15 · Low-grade papillary urothelial carcinoma, RLS p. 28*
 
-*Further reading:* [[Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|Urothelial carcinoma concept]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Immunostain concept]] · [[R15 GU Pathology I - Detailed Notes|R15 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|Urothelial carcinoma concept]] · [[Repro/Study Material/Conditions/Repro - Conditions Study Review|Conditions Study Review]] · [[Repro/Other/Study Material/Concepts/Case Review Immunostains and Basal Cell Markers|Immunostain concept]] · [[R15 GU Pathology I - Detailed Notes|R15 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
 

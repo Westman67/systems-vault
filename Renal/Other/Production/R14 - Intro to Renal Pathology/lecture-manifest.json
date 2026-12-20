@@ -36,15 +36,15 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R14 Intro to Renal Pathology - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Pathology.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Renal Biopsy Modalities.md",
-      "Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md"
+      "Renal/Other/Study Material/Concepts/Renal Biopsy Modalities.md",
+      "Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md"
     ],
     "drugs": [],
     "integration": [],

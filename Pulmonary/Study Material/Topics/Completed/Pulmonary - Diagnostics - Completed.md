@@ -4,17 +4,17 @@ type: completed-topic
 system: Pulmonary
 bucket: Diagnostics
 status: complete
-source: Pulmonary/Study Material/Topics/Pulmonary - Diagnostics.md
+source: Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics.md
 cssclasses:
   - study-guide
 ---
 
 # Pulmonary Diagnostics — Completed
 
-Diagnostic-question-organized review from the running [[Pulmonary - Diagnostics|Diagnostics Topic]].
+Diagnostic-question-organized review from the running [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Diagnostics Topic]].
 
 > [!important] Lecturer guidance remains separate
-> Use [[Pulmonary - Diagnostics#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary - Diagnostics#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
+> Use [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#Emphasized Exam Content|Emphasized Exam Content]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#Not Required|Not Required]] for the source-verified exam-emphasis and exclusion sections. They are linked rather than flattened into the ordinary domain synthesis.
 
 ## Start with history and bedside localization
 

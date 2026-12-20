@@ -192,4 +192,4 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide.md|Renal Running Study Guide]] · [[Renal/Study Material/Concepts/Renal Acid-Base Handling.md|Renal Acid-Base Handling]] · [[R30 Acid-Base Balance - Detailed Notes|R30 acid-base framework]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 beginner cases]] · [[Furosemide|Furosemide]] · [[Renal/Study Material/Drugs/Acetazolamide.md|acetazolamide]] · [[Sodium Bicarbonate|Sodium Bicarbonate]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal Running Study Guide]] · [[Renal/Other/Study Material/Concepts/Renal Acid-Base Handling|Renal Acid-Base Handling]] · [[R30 Acid-Base Balance - Detailed Notes|R30 acid-base framework]] · [[R12 Acid-Base Case Studies Beginners (Physiology) - Detailed Notes|R12 beginner cases]] · [[Renal/Other/Study Material/Drugs/Furosemide|Furosemide]] · [[Renal/Other/Study Material/Drugs/Acetazolamide|acetazolamide]] · [[Renal/Other/Study Material/Drugs/Sodium Bicarbonate|Sodium Bicarbonate]]

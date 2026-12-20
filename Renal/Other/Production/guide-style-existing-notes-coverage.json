@@ -10,7 +10,7 @@
   "no_pdf_created": true,
   "items": [
     {
-      "path": "Renal/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
+      "path": "Renal/Other/Study Material/Concepts/ADH, Aquaporins and Water Balance.md",
       "baseline_sha256": "bfd3adebcf227dcffc38e1410795e1b3065a64e0821b3e75a70f1f17c756bf5a",
       "output_sha256": "bfd3adebcf227dcffc38e1410795e1b3065a64e0821b3e75a70f1f17c756bf5a",
       "status": "already_compliant",
@@ -22,7 +22,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Aldosterone and Potassium Secretion.md",
+      "path": "Renal/Other/Study Material/Concepts/Aldosterone and Potassium Secretion.md",
       "baseline_sha256": "69403bf124420cea723141662729409290dc3beb7c246963443346efa4231aba",
       "output_sha256": "69403bf124420cea723141662729409290dc3beb7c246963443346efa4231aba",
       "status": "already_compliant",
@@ -34,7 +34,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Anion Gap Interpretation.md",
+      "path": "Renal/Other/Study Material/Concepts/Anion Gap Interpretation.md",
       "baseline_sha256": "eee2a763acbe8929d7424445332eb466b4702aa638ad258c43b3c41b69a4102d",
       "output_sha256": "eee2a763acbe8929d7424445332eb466b4702aa638ad258c43b3c41b69a4102d",
       "status": "already_compliant",
@@ -46,7 +46,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction.md",
+      "path": "Renal/Other/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction.md",
       "baseline_sha256": "7d833b605dcf1684a1a15cbf39465849987066f7e8bbe56d2031418708393da1",
       "output_sha256": "7d833b605dcf1684a1a15cbf39465849987066f7e8bbe56d2031418708393da1",
       "status": "already_compliant",
@@ -58,7 +58,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/CKD Endocrine Consequences.md",
+      "path": "Renal/Other/Study Material/Concepts/CKD Endocrine Consequences.md",
       "baseline_sha256": "a5f116a9f22608826f2fd21a49f5e291209468d2b005bac9814f42da308c9ed7",
       "output_sha256": "a5f116a9f22608826f2fd21a49f5e291209468d2b005bac9814f42da308c9ed7",
       "status": "already_compliant",
@@ -70,7 +70,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Choosing Renal Imaging by Question.md",
+      "path": "Renal/Other/Study Material/Concepts/Choosing Renal Imaging by Question.md",
       "baseline_sha256": "a149929b897b85105509578d70a720460a7105bca0ed40f47e8c4931cb9d06a9",
       "output_sha256": "a149929b897b85105509578d70a720460a7105bca0ed40f47e8c4931cb9d06a9",
       "status": "already_compliant",
@@ -82,7 +82,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Countercurrent Gradient and Urine Concentration.md",
+      "path": "Renal/Other/Study Material/Concepts/Countercurrent Gradient and Urine Concentration.md",
       "baseline_sha256": "da09544ad032b34a2a151a008fec3ecf3bd3a93aa043f4d2ae7aa5ea5e24f14d",
       "output_sha256": "da09544ad032b34a2a151a008fec3ecf3bd3a93aa043f4d2ae7aa5ea5e24f14d",
       "status": "already_compliant",
@@ -94,7 +94,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis.md",
+      "path": "Renal/Other/Study Material/Concepts/Distal Na Delivery and Hypokalemic Alkalosis.md",
       "baseline_sha256": "d683aa7e6571a63959dbc9f222d149ad5119aefe4aad61da71b2a3495873bf0e",
       "output_sha256": "d683aa7e6571a63959dbc9f222d149ad5119aefe4aad61da71b2a3495873bf0e",
       "status": "already_compliant",
@@ -106,7 +106,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic.md",
+      "path": "Renal/Other/Study Material/Concepts/Diuretic Segment and Electrolyte Logic.md",
       "baseline_sha256": "62642af3d3e1f0b4bd6986297f5f3b929d7b095d1334d4d1ab1dbdd5e80c45cf",
       "output_sha256": "62642af3d3e1f0b4bd6986297f5f3b929d7b095d1334d4d1ab1dbdd5e80c45cf",
       "status": "already_compliant",
@@ -118,7 +118,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Filtration Forces and Solvent Drag.md",
+      "path": "Renal/Other/Study Material/Concepts/Filtration Forces and Solvent Drag.md",
       "baseline_sha256": "3aae32cfd19d27176ea2ecc573090497c6daee3a879288bc573eb921f8f8813f",
       "output_sha256": "4bbd8c7835afee7cd33127d88440ad67d0378968710c2fa9856db98e1da95401",
       "status": "rebuilt",
@@ -130,7 +130,7 @@
       "intentional_exception": "Omitted disputed mean/rate from Concept; retained in canonical R3 detailed note"
     },
     {
-      "path": "Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md",
+      "path": "Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning.md",
       "baseline_sha256": "1e063c849d6fb16388e5fb3a2e36778ec1828cef83af8cb9fde625665190215e",
       "output_sha256": "1e063c849d6fb16388e5fb3a2e36778ec1828cef83af8cb9fde625665190215e",
       "status": "already_compliant",
@@ -142,7 +142,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Free Water Clearance.md",
+      "path": "Renal/Other/Study Material/Concepts/Free Water Clearance.md",
       "baseline_sha256": "878278fdc0fa9d911c92cf53f9858356baa5b43d074b60e962cee2f481c98817",
       "output_sha256": "878278fdc0fa9d911c92cf53f9858356baa5b43d074b60e962cee2f481c98817",
       "status": "already_compliant",
@@ -154,7 +154,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md",
+      "path": "Renal/Other/Study Material/Concepts/From Hypoperfusion to Acute Tubular Injury.md",
       "baseline_sha256": "60309226082156be9c19ceaf579d773a615e15dc5652b0eb923a851301816de8",
       "output_sha256": "60309226082156be9c19ceaf579d773a615e15dc5652b0eb923a851301816de8",
       "status": "already_compliant",
@@ -166,7 +166,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md",
+      "path": "Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic.md",
       "baseline_sha256": "d480ef84486f121310d6956162bd6225830f357c93186625c39c1beae266ab04",
       "output_sha256": "d480ef84486f121310d6956162bd6225830f357c93186625c39c1beae266ab04",
       "status": "already_compliant",
@@ -178,7 +178,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Glomerular Filtration Selectivity.md",
+      "path": "Renal/Other/Study Material/Concepts/Glomerular Filtration Selectivity.md",
       "baseline_sha256": "bce13a299432a2c76c7094b3d03a97de911a597c629a9341afbe05bec8cce6d5",
       "output_sha256": "bce13a299432a2c76c7094b3d03a97de911a597c629a9341afbe05bec8cce6d5",
       "status": "already_compliant",
@@ -190,7 +190,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Micturition and Bladder Control.md",
+      "path": "Renal/Other/Study Material/Concepts/Micturition and Bladder Control.md",
       "baseline_sha256": "831d683d0edd1aaf3eb68d1f2fa0f550068288add84f2c76303530c008d865e9",
       "output_sha256": "4d571795b04b2427a0dce75785600868acccb7a66bbee926c65fc3d22ce540b0",
       "status": "already_compliant",
@@ -202,7 +202,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Mineralocorticoid Escape.md",
+      "path": "Renal/Other/Study Material/Concepts/Mineralocorticoid Escape.md",
       "baseline_sha256": "9dc551968915cee79d6d52c96c8e10d8c0707bfb802e27d8c6506e4ab616a5e6",
       "output_sha256": "9dc551968915cee79d6d52c96c8e10d8c0707bfb802e27d8c6506e4ab616a5e6",
       "status": "already_compliant",
@@ -214,7 +214,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md",
+      "path": "Renal/Other/Study Material/Concepts/Nephritic versus Nephrotic Presentations.md",
       "baseline_sha256": "9d7cbc8ddafeb11ce6b145e5249b8161c2714cb37c2dce7a069d064c864239b8",
       "output_sha256": "9d7cbc8ddafeb11ce6b145e5249b8161c2714cb37c2dce7a069d064c864239b8",
       "status": "already_compliant",
@@ -226,7 +226,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Nephron Solute Handling Map.md",
+      "path": "Renal/Other/Study Material/Concepts/Nephron Solute Handling Map.md",
       "baseline_sha256": "5ac133c5f7202e787a60d7c2c83f8613e453a94db8f288230e5be2447eaeedbf",
       "output_sha256": "95f94a7c3a8ff13ee903cdb94273d2a578bbe4716948b4f1124613b1781a1390",
       "status": "rebuilt",
@@ -238,7 +238,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md",
+      "path": "Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md",
       "baseline_sha256": "fa0e18af2ec90b0dd820d4036276107e57ada4824d622262eee38d064ee9a682",
       "output_sha256": "183e6864efffc050c47909eead30d597a6da0e1d8fac218cbdb73f4fbeb37217",
       "status": "already_compliant",
@@ -250,7 +250,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling.md",
+      "path": "Renal/Other/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling.md",
       "baseline_sha256": "d580f54630632eb5478f65a7e443be6b86cac3c336a6c2f812a190e244237eaf",
       "output_sha256": "d580f54630632eb5478f65a7e443be6b86cac3c336a6c2f812a190e244237eaf",
       "status": "already_compliant",
@@ -262,7 +262,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Renal Acid-Base Handling.md",
+      "path": "Renal/Other/Study Material/Concepts/Renal Acid-Base Handling.md",
       "baseline_sha256": "327c9b63db96382aed0ed52a63abcd0128b6d2958c336fbf51738d76dd33731a",
       "output_sha256": "327c9b63db96382aed0ed52a63abcd0128b6d2958c336fbf51738d76dd33731a",
       "status": "already_compliant",
@@ -274,7 +274,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Renal Biopsy Modalities.md",
+      "path": "Renal/Other/Study Material/Concepts/Renal Biopsy Modalities.md",
       "baseline_sha256": "aa9db2415a6e754c3fe03377375904e64b960e0005f10da949e2d8e71f22f82d",
       "output_sha256": "aa9db2415a6e754c3fe03377375904e64b960e0005f10da949e2d8e71f22f82d",
       "status": "already_compliant",
@@ -286,7 +286,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Renal Calcium and Magnesium Transport.md",
+      "path": "Renal/Other/Study Material/Concepts/Renal Calcium and Magnesium Transport.md",
       "baseline_sha256": "1edf92afb0b71c0d88422b57679fff664981ca73a29b367e3c4057a577a8c953",
       "output_sha256": "1edf92afb0b71c0d88422b57679fff664981ca73a29b367e3c4057a577a8c953",
       "status": "already_compliant",
@@ -298,7 +298,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Renal Clearance and Solute Handling.md",
+      "path": "Renal/Other/Study Material/Concepts/Renal Clearance and Solute Handling.md",
       "baseline_sha256": "8948fe03545b8498f7748258e9b91b742e4d18ef457da35ad0dca55fcbe63a61",
       "output_sha256": "8948fe03545b8498f7748258e9b91b742e4d18ef457da35ad0dca55fcbe63a61",
       "status": "already_compliant",
@@ -310,7 +310,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Renal Concept Index.md",
+      "path": "Renal/Other/Study Material/Concepts/Renal Concept Index.md",
       "baseline_sha256": "3742d4e1b2a3cc10c2084fc6511426c50df9036815e922251c6d88dad2c97cea",
       "output_sha256": "3742d4e1b2a3cc10c2084fc6511426c50df9036815e922251c6d88dad2c97cea",
       "status": "already_compliant",
@@ -322,7 +322,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Renal Histology Recognition.md",
+      "path": "Renal/Other/Study Material/Concepts/Renal Histology Recognition.md",
       "baseline_sha256": "80efc5a6140fe19bb90859d36f1093447272461be6c78050d0364e639775756f",
       "output_sha256": "80efc5a6140fe19bb90859d36f1093447272461be6c78050d0364e639775756f",
       "status": "already_compliant",
@@ -334,7 +334,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance.md",
+      "path": "Renal/Other/Study Material/Concepts/Renal Plasma Flow and PAH Clearance.md",
       "baseline_sha256": "745a5ee1d338a5b8f69b34a2351061a21f4f15fb2f1ff55df21102af1e9a4e3f",
       "output_sha256": "745a5ee1d338a5b8f69b34a2351061a21f4f15fb2f1ff55df21102af1e9a4e3f",
       "status": "already_compliant",
@@ -346,7 +346,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Stone Type and Urine Chemistry.md",
+      "path": "Renal/Other/Study Material/Concepts/Stone Type and Urine Chemistry.md",
       "baseline_sha256": "2674351713fcf8fbafc29badd5f43d3e8412d5bd4f02440e52e8768992dda40c",
       "output_sha256": "e890a66f5f2ddb45edbe5d62cfca9732807fa405e840165e22d0ce949db164ca",
       "status": "rebuilt",
@@ -358,7 +358,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA.md",
+      "path": "Renal/Other/Study Material/Concepts/Tubuloglomerular Feedback and the JGA.md",
       "baseline_sha256": "3429719109a275bcbada4798f7bdf47026d79910567751df2f5c3ba0f1c3c9dd",
       "output_sha256": "3429719109a275bcbada4798f7bdf47026d79910567751df2f5c3ba0f1c3c9dd",
       "status": "already_compliant",
@@ -370,7 +370,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Urinalysis Pattern Localization.md",
+      "path": "Renal/Other/Study Material/Concepts/Urinalysis Pattern Localization.md",
       "baseline_sha256": "b5c3131cf17a99edc41c4343c5503f996c5bb2a4fa1fa0217227f017ea5ca2eb",
       "output_sha256": "b5c3131cf17a99edc41c4343c5503f996c5bb2a4fa1fa0217227f017ea5ca2eb",
       "status": "already_compliant",
@@ -382,7 +382,7 @@
       "intentional_exception": null
     },
     {
-      "path": "Renal/Study Material/Concepts/Vasoactive Control of Renal Filtration.md",
+      "path": "Renal/Other/Study Material/Concepts/Vasoactive Control of Renal Filtration.md",
       "baseline_sha256": "531e1af701dc2416191e7722092fab54d53717c2d5762f78335cb69dd2fab762",
       "output_sha256": "531e1af701dc2416191e7722092fab54d53717c2d5762f78335cb69dd2fab762",
       "status": "already_compliant",

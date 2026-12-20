@@ -208,4 +208,4 @@ flowchart TD
 - [[Repro - Condition Comparators|Condition Comparators hub]]
 - [[Gestational Trophoblastic Disease and Early Pregnancy|Gestational Trophoblastic Disease and Early Pregnancy]] for the placental pathology
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
-- [[Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]

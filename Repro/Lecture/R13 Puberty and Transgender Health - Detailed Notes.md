@@ -865,14 +865,14 @@ flowchart TD
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro - Condition Comparators|Condition Comparators]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]]
 - [[Repro/Study Material/Drugs/Repro - Drug Comparator|Drug Comparator]]
-- [[Repro - Physiology|Physiology Topic]]
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R14.2 Puberty Case Study - Detailed Notes|R14.2 Puberty Case Study]]
 - [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 Physiology of the Menstrual Cycle]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]

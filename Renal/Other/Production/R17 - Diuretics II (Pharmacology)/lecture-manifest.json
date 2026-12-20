@@ -36,24 +36,24 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R17 Diuretics II (Pharmacology) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "organisms": null,
     "topics": [
-      "Renal/Study Material/Topics/Renal - Pharmacology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Physiology.md"
+      "Renal/Other/Study Material/Topics/Renal - Pharmacology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Diuretic Segment and Electrolyte Logic.md"
+      "Renal/Other/Study Material/Concepts/Diuretic Segment and Electrolyte Logic.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
-      "Renal/Study Material/Drugs/Chlorthalidone.md",
-      "Renal/Study Material/Drugs/Amiloride.md",
-      "Renal/Study Material/Drugs/Spironolactone.md",
-      "Renal/Study Material/Drugs/Finerenone.md",
-      "Renal/Study Material/Drugs/Tolvaptan.md",
-      "Renal/Study Material/Drugs/Conivaptan.md"
+      "Renal/Other/Study Material/Drugs/Renal - Hydrochlorothiazide.md",
+      "Renal/Other/Study Material/Drugs/Chlorthalidone.md",
+      "Renal/Other/Study Material/Drugs/Amiloride.md",
+      "Renal/Other/Study Material/Drugs/Spironolactone.md",
+      "Renal/Other/Study Material/Drugs/Finerenone.md",
+      "Renal/Other/Study Material/Drugs/Tolvaptan.md",
+      "Renal/Other/Study Material/Drugs/Conivaptan.md"
     ],
     "integration": [
       "Renal/Study Material/Integration/Diuretic Resistance and Electrolyte Tradeoffs.md"

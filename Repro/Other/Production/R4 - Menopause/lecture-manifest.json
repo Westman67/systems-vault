@@ -47,24 +47,24 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R4 Menopause - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Physiology.md",
-      "Repro/Study Material/Topics/Repro - Pharmacology.md",
-      "Repro/Study Material/Topics/Repro - Clinical.md"
+      "Repro/Other/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Other/Study Material/Topics/Repro - Pharmacology.md",
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
-      "Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause.md"
+      "Repro/Other/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "Repro/Other/Study Material/Concepts/Estrogen Loss Consequences After Menopause.md"
     ],
     "drugs": [
-      "Repro/Study Material/Drugs/Menopausal Hormone Therapy.md",
-      "Repro/Study Material/Drugs/Veozah.md",
-      "Repro/Study Material/Drugs/Elinzanetant.md",
-      "Repro/Study Material/Drugs/Bisphosphonates.md",
-      "Repro/Study Material/Drugs/Denosumab.md"
+      "Repro/Other/Study Material/Drugs/Menopausal Hormone Therapy.md",
+      "Repro/Other/Study Material/Drugs/Veozah.md",
+      "Repro/Other/Study Material/Drugs/Elinzanetant.md",
+      "Repro/Other/Study Material/Drugs/Bisphosphonates.md",
+      "Repro/Other/Study Material/Drugs/Denosumab.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R4 - Menopause/lecturer-emphasis-ledger.json",

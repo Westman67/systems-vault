@@ -49,23 +49,23 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "condition_comparators": [
       "Endo/Study Material/Conditions/Comparator/MEN Syndromes and Neuroendocrine Tumors.md",
       "Endo/Study Material/Conditions/Comparator/Calcium and Bone Disorders.md"
     ],
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Pathology.md",
-      "Endo/Study Material/Topics/Endo - Diagnostics.md"
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Other/Study Material/Topics/Endo - Diagnostics.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
-      "Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
-      "Endo/Study Material/Concepts/Hypercalcemia Mechanisms.md"
+      "Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism.md",
+      "Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared.md",
+      "Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms.md"
     ],
     "drugs": [],
     "integration": [],

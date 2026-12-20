@@ -720,14 +720,14 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Pathology|Pathology Topic]]
-- [[Endo - Diagnostics|Diagnostics Topic]]
-- [[Endo - Pharmacology|Pharmacology Topic]]
-- [[Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]]
-- [[Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]]
-- [[Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]]
+- [[Endo/Other/Study Material/Topics/Endo - Pathology|Pathology Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Diagnostics|Diagnostics Topic]]
+- [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
+- [[Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]]
+- [[Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]]
+- [[Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]]
 - [[Thyroid Disorders|Thyroid Disorders Comparator]]
 - [[MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes and Neuroendocrine Tumors Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]

@@ -12,7 +12,7 @@ cssclasses:
 > [!abstract]- How to use this review
 > - Core Pulmonary conditions and exact numerical cutoffs gathered for fast Step 1 pre-exam passes across `P1`–`P40`
 > - Side-by-side matrices, Mermaid differentials, and full pathology/radiology discriminators live in [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Pulmonary - Condition Comparators]]
-> - Drug comparisons live in [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Pulmonary - Drug Comparator]]; organism taxonomic evidence lives in [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary - Organisms Mentioned]]
+> - Drug comparisons live in [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Pulmonary - Drug Comparator]]; organism taxonomic evidence lives in [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary - Organisms Mentioned]]
 
 ## Numbers to Know
 

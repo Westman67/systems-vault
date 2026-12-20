@@ -125,4 +125,4 @@ cssclasses:
 
 ## Related
 
-- [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 nephritic pathology]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Biopsy pattern logic]] · [[Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis|Integration]]
+- [[R18 Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology) - Detailed Notes|R18 nephritic pathology]] · [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Concepts/Glomerular Biopsy Pattern Logic|Biopsy pattern logic]] · [[Renal/Study Material/Integration/From Nephrotic Protein Loss to Renal Vein Thrombosis|Integration]]

@@ -447,13 +447,13 @@ cssclasses:
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
 - [[Skin and Breast Development|Skin and Breast Development Condition Comparator]]
-- [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro - Clinical|Clinical Topic]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Other/Study Material/Topics/Repro - Clinical|Clinical Topic]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R18 Pathology of Breast Diseases - Detailed Notes|R18 Pathology of Breast Diseases]]
 - [[R25 Sex Hormones Pharmacology III - Detailed Notes|R25 Sex Hormones Pharmacology III]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]

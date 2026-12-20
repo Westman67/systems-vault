@@ -33,12 +33,12 @@ cssclasses:
 
 **Integration & Comparator:** **[[Endo/Study Material/Integration/Thyroid Function Tests, Uptake, and Treatment Selection|Thyroid Function Tests, Uptake, and Treatment Selection]]** · [[Thyroid Disorders|Thyroid Disorders Comparator]]
 
-- [ ] **Synthesis & interference:** [[Endo/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]] (NIS, pendrin, TPO, Wolff-Chaikoff, Jod-Basedow)
-- [ ] **Transport & action:** [[Endo/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid Hormone Transport and Action]] & [[Endo/Study Material/Concepts/Thyroid Hormone Effects and Development|Thyroid Hormone Effects and Development]] (TBG changes vs. free T<sub>4</sub>, deiodinases D1/D2/D3)
-- [ ] **TFTs & RAIU patterns:** [[Endo/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]]
-- [ ] **Thyroiditis & goiter pathology:** [[Endo/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and Goiter Pathology Compared]] (Graves, Hashimoto, De Quervain/subacute, painless/postpartum, Riedel, MNG)
-- [ ] **Thyroid neoplasms (basics):** [[Endo/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]] & [[Endo/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]]
-- [ ] **Pharmacology:** [[Endo/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]] (MMI vs. PTU, pregnancy trimesters, beta-blockers, KI, RAI, levothyroxine, thyroid storm)
+- [ ] **Synthesis & interference:** [[Endo/Other/Study Material/Concepts/Thyroid Hormone Synthesis and Its Interference|Thyroid Hormone Synthesis and Its Interference]] (NIS, pendrin, TPO, Wolff-Chaikoff, Jod-Basedow)
+- [ ] **Transport & action:** [[Endo/Other/Study Material/Concepts/Thyroid Hormone Transport and Action|Thyroid Hormone Transport and Action]] & [[Endo/Other/Study Material/Concepts/Thyroid Hormone Effects and Development|Thyroid Hormone Effects and Development]] (TBG changes vs. free T<sub>4</sub>, deiodinases D1/D2/D3)
+- [ ] **TFTs & RAIU patterns:** [[Endo/Other/Study Material/Concepts/Thyroid Function Test and Uptake Patterns|Thyroid Function Test and Uptake Patterns]]
+- [ ] **Thyroiditis & goiter pathology:** [[Endo/Other/Study Material/Concepts/Thyroiditis and Goiter Pathology Compared|Thyroiditis and Goiter Pathology Compared]] (Graves, Hashimoto, De Quervain/subacute, painless/postpartum, Riedel, MNG)
+- [ ] **Thyroid neoplasms (basics):** [[Endo/Other/Study Material/Concepts/Thyroid Cancer Types and Molecular Genetics|Thyroid Cancer Types and Molecular Genetics]] & [[Endo/Other/Study Material/Concepts/Thyroid Nodule Work-up and Thyroid Cancer Staging|Thyroid Nodule Work-up and Thyroid Cancer Staging]]
+- [ ] **Pharmacology:** [[Endo/Other/Study Material/Concepts/Antithyroid Drugs and Thyroid Hormone Therapy|Antithyroid Drugs and Thyroid Hormone Therapy]] (MMI vs. PTU, pregnancy trimesters, beta-blockers, KI, RAI, levothyroxine, thyroid storm)
 - [ ] **EX.6 practice questions:** Review reconciled Q1–10 in [[Endo/Lecture/EX RXBricks/EX.6 All About the Thyroid - Detailed Notes|EX.6]]
 
 > [!question]- Self-check: Thyroid (click to reveal)
@@ -55,12 +55,12 @@ cssclasses:
 
 **Integration & Comparator:** **[[Endo/Study Material/Integration/Hypercalcemia and Calcium-Phosphate Workup|Hypercalcemia and Calcium-Phosphate Workup]]** · [[Calcium and Bone Disorders|Calcium and Bone Disorders Comparator]] · [[MEN Syndromes and Neuroendocrine Tumors|MEN Syndromes Comparator]]
 
-- [ ] **Calcium fractions & pH:** [[Endo/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum Calcium Fractions and pH Effects]] (albumin correction formula, alkalosis lowering ionized Ca<sup>2+</sup>)
-- [ ] **PTH, calcitriol, calcitonin:** [[Endo/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] & [[Endo/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D Synthesis and Activation]]
-- [ ] **Hypercalcemia differential:** [[Endo/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] (PTH-dependent vs. PTH-independent: PTHrP, osteolysis, granulomatous 1α-hydroxylase)
-- [ ] **CaSR & FHH vs. PHPT:** [[Endo/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]] (Ca/Cr clearance ratio < 0.01 vs. > 0.02, inactivating *CASR* mutation, no surgery in FHH)
-- [ ] **Hypocalcemia:** [[Endo/Study Material/Concepts/Hypocalcemia Causes and Management|Hypocalcemia Causes and Management]] (Chvostek, Trousseau, QT prolongation, Mg<sup>2+</sup> requirement for PTH secretion/action)
-- [ ] **Parathyroid pathology & MEN 1:** [[Endo/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid Tumors and Familial Hyperparathyroidism]] & [[Endo/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes Compared]]
+- [ ] **Calcium fractions & pH:** [[Endo/Other/Study Material/Concepts/Serum Calcium Fractions and pH Effects|Serum Calcium Fractions and pH Effects]] (albumin correction formula, alkalosis lowering ionized Ca<sup>2+</sup>)
+- [ ] **PTH, calcitriol, calcitonin:** [[Endo/Other/Study Material/Concepts/PTH Calcitriol and Calcitonin Actions|PTH Calcitriol and Calcitonin Actions]] & [[Endo/Other/Study Material/Concepts/Vitamin D Synthesis and Activation|Vitamin D Synthesis and Activation]]
+- [ ] **Hypercalcemia differential:** [[Endo/Other/Study Material/Concepts/Hypercalcemia Mechanisms|Hypercalcemia Mechanisms]] (PTH-dependent vs. PTH-independent: PTHrP, osteolysis, granulomatous 1α-hydroxylase)
+- [ ] **CaSR & FHH vs. PHPT:** [[Endo/Other/Study Material/Concepts/Familial Hypocalciuric Hypercalcemia Versus Primary Hyperparathyroidism|FHH Versus Primary Hyperparathyroidism]] (Ca/Cr clearance ratio < 0.01 vs. > 0.02, inactivating *CASR* mutation, no surgery in FHH)
+- [ ] **Hypocalcemia:** [[Endo/Other/Study Material/Concepts/Hypocalcemia Causes and Management|Hypocalcemia Causes and Management]] (Chvostek, Trousseau, QT prolongation, Mg<sup>2+</sup> requirement for PTH secretion/action)
+- [ ] **Parathyroid pathology & MEN 1:** [[Endo/Other/Study Material/Concepts/Parathyroid Tumors and Familial Hyperparathyroidism|Parathyroid Tumors and Familial Hyperparathyroidism]] & [[Endo/Other/Study Material/Concepts/MEN Syndromes and Neuroendocrine Tumors Compared|MEN Syndromes Compared]]
 - [ ] **Practice questions:** [[Endo/Lecture/E17 Parathyroid Pathology and MEN 1 Syndrome - Detailed Notes|E17 PQs]], [[Endo/Lecture/E23 Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes|E23 cases]], [[Endo/Lecture/EX RXBricks/EX.7 Calcium and Phosphate Metabolism - Detailed Notes|EX.7 PQs]], [[Endo/Lecture/EX RXBricks/EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 PQs]]
 
 > [!question]- Self-check: Parathyroid & Calcium (click to reveal)
@@ -75,9 +75,9 @@ cssclasses:
 
 **Lectures:** [[Endo/Lecture/E19 Medical Treatment of Metabolic Bone Disease - Detailed Notes|E19]] · [[Endo/Lecture/E23 Mineral Metabolism Disorders - Clinical Case Study - Detailed Notes|E23]]
 
-- [ ] **Bone remodeling & PTH paradox:** [[Endo/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]] (RANKL/OPG, continuous catabolic PTH vs. intermittent anabolic teriparatide/abaloparatide)
-- [ ] **Osteoporosis diagnosis & thresholds:** [[Endo/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds|Osteoporosis Diagnosis and Treatment Thresholds]] (DEXA T-score ≤ −2.5, FRAX, osteomalacia vs. osteoporosis vs. Paget disease labs)
-- [ ] **Drug classes & toxicities:** [[Endo/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]] (bisphosphonates, denosumab rebound, raloxifene SERM, romosozumab anti-sclerostin, teriparatide/abaloparatide, ONJ & atypical femur fracture)
+- [ ] **Bone remodeling & PTH paradox:** [[Endo/Other/Study Material/Concepts/Bone Remodeling and PTH Timing|Bone Remodeling and PTH Timing]] (RANKL/OPG, continuous catabolic PTH vs. intermittent anabolic teriparatide/abaloparatide)
+- [ ] **Osteoporosis diagnosis & thresholds:** [[Endo/Other/Study Material/Concepts/Osteoporosis Diagnosis and Treatment Thresholds|Osteoporosis Diagnosis and Treatment Thresholds]] (DEXA T-score ≤ −2.5, FRAX, osteomalacia vs. osteoporosis vs. Paget disease labs)
+- [ ] **Drug classes & toxicities:** [[Endo/Other/Study Material/Concepts/Osteoporosis and Paget Disease Drug Therapy|Osteoporosis and Paget Disease Drug Therapy]] (bisphosphonates, denosumab rebound, raloxifene SERM, romosozumab anti-sclerostin, teriparatide/abaloparatide, ONJ & atypical femur fracture)
 
 > [!question]- Self-check: Metabolic Bone (click to reveal)
 > 1. **Why is intermittent low-dose PTH (teriparatide) anabolic while continuous elevated PTH is catabolic?** *(Intermittent pulses stimulate osteoblast survival/bone formation; sustained elevation drives osteoblast RANKL expression and osteoclast-mediated resorption.)*
@@ -92,10 +92,10 @@ cssclasses:
 
 **Integration & Comparator:** **[[Endo/Study Material/Integration/Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy|Energy Homeostasis, Fuel Switching, and Anti-Obesity Therapy]]** · [[Obesity and Metabolic Comorbidities|Obesity Comparator]]
 
-- [ ] **Fed / fasting / exercise fuel switching:** [[Endo/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] & [[Endo/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]]
-- [ ] **Appetite hormones & arcuate nucleus:** [[Endo/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] & [[Endo/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]] (leptin, ghrelin, insulin, GLP-1, PYY, CCK; POMC/CART → α-MSH → MC4R vs. NPY/AgRP)
-- [ ] **Energy balance & weight regain:** [[Endo/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic|Energy Expenditure and Weight Loss Arithmetic]] & [[Endo/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation|Weight Regain and Neurohormonal Adaptation]]
-- [ ] **Obesity staging & medications:** [[Endo/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]], [[Endo/Study Material/Concepts/BMI Limits and Body Composition|BMI Limits and Body Composition]], & [[Endo/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]]
+- [ ] **Fed / fasting / exercise fuel switching:** [[Endo/Other/Study Material/Concepts/Fuel Use in Fed Fasting and Exercise States|Fuel Use in Fed Fasting and Exercise States]] & [[Endo/Other/Study Material/Concepts/Hormone Integration in Exercise and Fuel Switching|Hormone Integration in Exercise and Fuel Switching]]
+- [ ] **Appetite hormones & arcuate nucleus:** [[Endo/Other/Study Material/Concepts/Appetite Hormones and Hypothalamic Nuclei|Appetite Hormones and Hypothalamic Nuclei]] & [[Endo/Other/Study Material/Concepts/POMC Derivatives and Melanocortin Signaling|POMC Derivatives and Melanocortin Signaling]] (leptin, ghrelin, insulin, GLP-1, PYY, CCK; POMC/CART → α-MSH → MC4R vs. NPY/AgRP)
+- [ ] **Energy balance & weight regain:** [[Endo/Other/Study Material/Concepts/Energy Expenditure and Weight Loss Arithmetic|Energy Expenditure and Weight Loss Arithmetic]] & [[Endo/Other/Study Material/Concepts/Weight Regain and Neurohormonal Adaptation|Weight Regain and Neurohormonal Adaptation]]
+- [ ] **Obesity staging & medications:** [[Endo/Other/Study Material/Concepts/Obesity Evaluation and Clinical Staging|Obesity Evaluation and Clinical Staging]], [[Endo/Other/Study Material/Concepts/BMI Limits and Body Composition|BMI Limits and Body Composition]], & [[Endo/Other/Study Material/Concepts/Anti-Obesity Medication Mechanisms and Efficacy|Anti-Obesity Medication Mechanisms and Efficacy]]
 - [ ] **EX.12 practice questions:** Review reconciled Q1–14 in [[Endo/Lecture/EX RXBricks/EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite - Detailed Notes|EX.12]]
 
 > [!question]- Self-check: Energy Balance & Obesity (click to reveal)
@@ -107,4 +107,4 @@ cssclasses:
 
 ## Related
 
-[[Endo/Endo Hub|Endo Hub]] · [[Endo - Quiz 1 Study Map|Endo - Quiz 1 Study Map]] · [[Endo/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
+[[Endo/Endo Hub|Endo Hub]] · [[Endo - Quiz 1 Study Map|Endo - Quiz 1 Study Map]] · [[Endo/Other/Study Material/Concepts/Endo Concept Index|Concept Index]] · [[Endo - Hormone Comparator|Endo - Hormone Comparator]]

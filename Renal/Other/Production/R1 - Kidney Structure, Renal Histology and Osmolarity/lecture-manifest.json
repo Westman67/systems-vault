@@ -93,15 +93,15 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R1 Kidney Structure, Renal Histology and Osmolarity - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Physiology.md",
-      "Renal/Study Material/Topics/Renal - Diagnostics.md"
+      "Renal/Other/Study Material/Topics/Renal - Physiology.md",
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Glomerular Filtration Selectivity.md",
-      "Renal/Study Material/Concepts/Renal Histology Recognition.md",
-      "Renal/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md"
+      "Renal/Other/Study Material/Concepts/Glomerular Filtration Selectivity.md",
+      "Renal/Other/Study Material/Concepts/Renal Histology Recognition.md",
+      "Renal/Other/Study Material/Concepts/Osmoles, Tonicity and Milliequivalents.md"
     ],
     "drugs": [],
     "integration": [],

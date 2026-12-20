@@ -956,14 +956,14 @@ flowchart TD
 
 ## Related
 
-- [[Endo - Running Study Guide|Endo - Running Study Guide]]
+- [[Endo/Other/Study Material/Study Guide/Endo - Running Study Guide|Endo - Running Study Guide]]
 - [[Endo - Lectures in One Minute|Endo - Lectures in One Minute]]
-- [[Endo - Pharmacology|Pharmacology Topic]]
-- [[Endo/Study Material/Concepts/Peptide and Protein Hormone Pharmacology|Peptide and Protein Hormone Pharmacology]]
-- [[Endo/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy|GnRH Analogs and Gonadotropin Therapy]]
-- [[Endo/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]]
-- [[Endo/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
-- [[Endo/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]]
+- [[Endo/Other/Study Material/Topics/Endo - Pharmacology|Pharmacology Topic]]
+- [[Endo/Other/Study Material/Concepts/Peptide and Protein Hormone Pharmacology|Peptide and Protein Hormone Pharmacology]]
+- [[Endo/Other/Study Material/Concepts/GnRH Analogs and Gonadotropin Therapy|GnRH Analogs and Gonadotropin Therapy]]
+- [[Endo/Other/Study Material/Concepts/Growth Hormone and Prolactin Physiology|Growth Hormone and Prolactin Physiology]]
+- [[Endo/Other/Study Material/Concepts/Pituitary Neuroendocrine Tumors and Hypopituitarism|Pituitary Neuroendocrine Tumors and Hypopituitarism]]
+- [[Endo/Other/Study Material/Concepts/AVP Deficiency Versus SIADH|AVP Deficiency Versus SIADH]]
 - [[Endo - Hormone Comparator|Endo - Hormone Comparator]]
 - [[Pituitary and Water Balance Disorders|Pituitary and Water Balance Condition Comparator]]
 - [[Endo - Conditions Study Review|Endo - Conditions Study Review]]

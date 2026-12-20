@@ -27,6 +27,6 @@ cssclasses:
 3. What is the most likely exam trap?
 
 ## Connected notes
-- [[Pulmonary - Running Study Guide#P2 — Structure and Volumes|Running Study Guide — P2]]
-- [[Pulmonary - Physiology#P2 — Structure and Volumes|Physiology — P2]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P2 — Structure and Volumes|Running Study Guide — P2]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P2 — Structure and Volumes|Physiology — P2]]
 - [[P2 Structure and Volumes - Detailed Notes|Lecture note]]

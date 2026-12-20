@@ -61,20 +61,20 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R35 Acid-Base Case Studies Advanced (Clinical) - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Other/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Diagnostics.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md"
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md"
     ],
     "concepts": [
-      "Renal/Study Material/Concepts/Renal Acid-Base Handling.md"
+      "Renal/Other/Study Material/Concepts/Renal Acid-Base Handling.md"
     ],
     "drugs": [
-      "Renal/Study Material/Drugs/Acetazolamide.md",
-      "Renal/Study Material/Drugs/Furosemide.md",
-      "Renal/Study Material/Drugs/Sodium Bicarbonate.md"
+      "Renal/Other/Study Material/Drugs/Acetazolamide.md",
+      "Renal/Other/Study Material/Drugs/Furosemide.md",
+      "Renal/Other/Study Material/Drugs/Sodium Bicarbonate.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Renal/Other/Production/R35 - Acid-Base Case Studies Advanced (Clinical)/lecturer-emphasis-ledger.json"

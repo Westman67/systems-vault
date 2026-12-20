@@ -166,4 +166,4 @@ cssclasses:
 
 ## Related
 
-- [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 interstitial disease]] · [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|Integration]]
+- [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 interstitial disease]] · [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|Integration]]

@@ -122,11 +122,11 @@ No explicit “not tested,” “do not memorize,” or background-only statemen
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P1|Running Study Guide — P1]]
-- Topic contributions: [[Pulmonary - Physiology#P1|Physiology — P1]] · [[Pulmonary - Diagnostics#P1|Diagnostics — P1]] · [[Pulmonary - Clinical#P1|Clinical — P1]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P1|Running Study Guide — P1]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P1|Physiology — P1]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics#P1|Diagnostics — P1]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P1|Clinical — P1]]
 - Concepts: [[How airway histology changes from trachea to alveolus|How airway histology changes from trachea to alveolus]] · [[Why pseudostratified epithelium is simple|Why pseudostratified epithelium is simple]] · [[What forms the blood-air barrier|What forms the blood-air barrier]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Diagnostics - Completed|Diagnostics — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]

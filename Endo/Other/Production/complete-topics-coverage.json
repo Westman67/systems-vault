@@ -4,7 +4,7 @@
   "buckets": [
     {
       "bucket": "Physiology",
-      "input_path": "Endo/Study Material/Topics/Endo - Physiology.md",
+      "input_path": "Endo/Other/Study Material/Topics/Endo - Physiology.md",
       "input_sha256": "709aa73343fe1d02c7e63fe0e835450c1eb288d8f878641021314480787156ce",
       "output_path": "Endo/Study Material/Topics/Completed/Endo - Physiology - Completed.md",
       "output_sha256": "1a0ca84134956df7ce4761d400e59742d28f0b1108bffbc0cbc9fe8d1f942384",
@@ -2136,7 +2136,7 @@
     },
     {
       "bucket": "Pathology",
-      "input_path": "Endo/Study Material/Topics/Endo - Pathology.md",
+      "input_path": "Endo/Other/Study Material/Topics/Endo - Pathology.md",
       "input_sha256": "1ed85964273aeee219952c200da6d8af7db43c29534a9b84ded260bae62c43d8",
       "output_path": "Endo/Study Material/Topics/Completed/Endo - Pathology - Completed.md",
       "output_sha256": "0e938508d392968389955970755011a300a4619116d8b5d577d2f47b0b3274b9",
@@ -4149,7 +4149,7 @@
     },
     {
       "bucket": "Pharmacology",
-      "input_path": "Endo/Study Material/Topics/Endo - Pharmacology.md",
+      "input_path": "Endo/Other/Study Material/Topics/Endo - Pharmacology.md",
       "input_sha256": "ba5717756a919673091b2d59df69e1de4c42f7af8ab2436f4a619bbe9defecac",
       "output_path": "Endo/Study Material/Topics/Completed/Endo - Pharmacology - Completed.md",
       "output_sha256": "a793d548564d5e92139c8274f5d44afc773326751093548ac1d417195428472a",
@@ -5501,7 +5501,7 @@
     },
     {
       "bucket": "Diagnostics",
-      "input_path": "Endo/Study Material/Topics/Endo - Diagnostics.md",
+      "input_path": "Endo/Other/Study Material/Topics/Endo - Diagnostics.md",
       "input_sha256": "7a4d0ae875cc508a982b35c78071848d0e1ecda75f33540d5497ff59dba6b219",
       "output_path": "Endo/Study Material/Topics/Completed/Endo - Diagnostics - Completed.md",
       "output_sha256": "df4b2e10ceaa5efabfbd7c726d1c6b301f542fc8e23a96ed8914ea55bb387fb8",
@@ -6271,7 +6271,7 @@
     },
     {
       "bucket": "Clinical",
-      "input_path": "Endo/Study Material/Topics/Endo - Clinical.md",
+      "input_path": "Endo/Other/Study Material/Topics/Endo - Clinical.md",
       "input_sha256": "1686c34a16139eef96bc555a2f2157378de41aba80e857004b57f2a50cf4ff61",
       "output_path": "Endo/Study Material/Topics/Completed/Endo - Clinical - Completed.md",
       "output_sha256": "7837825d3edf2302f21b82abe3a72f6893d954d378cdd56e29c4cc10b99698e6",

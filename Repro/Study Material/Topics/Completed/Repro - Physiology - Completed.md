@@ -4,7 +4,7 @@ type: completed-topic
 system: Repro
 bucket: Physiology
 status: complete
-source: Repro/Study Material/Topics/Repro - Physiology.md
+source: Repro/Other/Study Material/Topics/Repro - Physiology.md
 cssclasses:
   - study-guide
 ---
@@ -15,7 +15,7 @@ cssclasses:
 > - Follow reproductive physiology from the hypothalamic–pituitary–gonadal axis through the female cycle, the male gonad, disrupted feedback, menopause, sex development, pregnancy, labor, lactation, and the fetus and newborn
 > - **Bold** marks high-yield mechanisms, values, and distinctions
 > - Picture captions retain the original lecture or 3rd-party source
-> - The [[Repro - Physiology|running Physiology Topic]] remains the source-audit layer
+> - The [[Repro/Other/Study Material/Topics/Repro - Physiology|running Physiology Topic]] remains the source-audit layer
 
 <!-- exam-guidance:R0:emphasized:start -->
 - **Explicitly testable.** Everything taught in the physiology lectures, including the recordings, is fair game for the physiology quiz
@@ -80,7 +80,7 @@ flowchart TD
 
 *Lecture Slides Photos, R1 · LH and FSH secretion throughout life, RLS p. 8*
 
-*Further reading* [[R1 Female Physiology - Detailed Notes|R1]] · [[R2 Male Physiology - Detailed Notes|R2]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3]] · [[Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG Axis Feedback and Pulsatility]]
+*Further reading* [[R1 Female Physiology - Detailed Notes|R1]] · [[R2 Male Physiology - Detailed Notes|R2]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3]] · [[Repro/Other/Study Material/Concepts/HPG Axis Feedback and Pulsatility|HPG Axis Feedback and Pulsatility]]
 
 ## 2. The female cycle
 
@@ -270,7 +270,7 @@ flowchart TD
 
 *Lecture Slides Photos, R2 · Clinical significance of HPG feedback control with exogenous testosterone, RLS p. 32*
 
-*Further reading* [[R2 Male Physiology - Detailed Notes|R2]] · [[Repro/Study Material/Concepts/Gonadal Steroid Cell Roles|Gonadal Steroid Cell Roles]]
+*Further reading* [[R2 Male Physiology - Detailed Notes|R2]] · [[Repro/Other/Study Material/Concepts/Gonadal Steroid Cell Roles|Gonadal Steroid Cell Roles]]
 
 ## 4. Disrupted feedback loops
 
@@ -383,7 +383,7 @@ flowchart TD
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
-*Further reading* [[R4 Menopause - Detailed Notes|R4]] · [[Repro/Study Material/Concepts/Estrogen Loss Consequences After Menopause|Estrogen Loss Consequences After Menopause]]
+*Further reading* [[R4 Menopause - Detailed Notes|R4]] · [[Repro/Other/Study Material/Concepts/Estrogen Loss Consequences After Menopause|Estrogen Loss Consequences After Menopause]]
 
 ## 6. Sex determination and the development of the sex organs
 
@@ -463,7 +463,7 @@ flowchart TD
 - The kidney forms from metanephric mesoderm for nephrons and the ureteric bud for the collecting system
     - WT1, GDNF with RET, FGF2, BMP7, WNT9B, PAX2, and WNT4 coordinate their induction
 
-*Further reading* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]] · [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8]] · [[Repro/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]] · [[Repro/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
+*Further reading* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]] · [[R8 GU Gyn Breast Anatomy and Embryology Review - Detailed Notes|R8]] · [[Repro/Other/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]] · [[Repro/Other/Study Material/Concepts/Ureteric Bud and Metanephric Mesenchyme Induction|Ureteric Bud and Metanephric Mesenchyme Induction]]
 
 ## 7. hCG, the placenta, and placental hormones
 
@@ -555,7 +555,7 @@ flowchart TD
 
 *3rd Party, R5 · Pearl · Unconjugated estriol in prenatal screening*
 
-*Further reading* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]] · [[Repro/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift|hCG Rescue and the Luteal-Placental Shift]] · [[Repro/Study Material/Concepts/Fetoplacental Estriol Synthesis|Fetoplacental Estriol Synthesis]]
+*Further reading* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]] · [[Repro/Other/Study Material/Concepts/hCG Rescue and the Luteal-Placental Shift|hCG Rescue and the Luteal-Placental Shift]] · [[Repro/Other/Study Material/Concepts/Fetoplacental Estriol Synthesis|Fetoplacental Estriol Synthesis]]
 
 ## 8. Maternal adaptation to pregnancy
 
@@ -683,7 +683,7 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Milk production*
 
-*Further reading* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]] · [[Repro/Study Material/Concepts/Parturition and Lactation Positive Feedback|Parturition and Lactation Positive Feedback]] · [[Repro/Study Material/Concepts/Phases of Parturition and Stages of Labor|Phases of Parturition and Stages of Labor]]
+*Further reading* [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5]] · [[Repro/Other/Study Material/Concepts/Parturition and Lactation Positive Feedback|Parturition and Lactation Positive Feedback]] · [[Repro/Other/Study Material/Concepts/Phases of Parturition and Stages of Labor|Phases of Parturition and Stages of Labor]]
 
 ## 10. Fetal and neonatal physiology
 
@@ -840,7 +840,7 @@ flowchart TD
 
 *3rd Party, R7 · Table · Calculation of the Apgar score*
 
-*Further reading* [[R7 Neo-Natal Physiology - Detailed Notes|R7]] · [[Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition|Fetal to Neonatal Circulatory Transition]] · [[Repro/Study Material/Concepts/Non-Shivering Thermogenesis|Non-Shivering Thermogenesis]] · [[Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism|Neonatal Bilirubin Metabolism]]
+*Further reading* [[R7 Neo-Natal Physiology - Detailed Notes|R7]] · [[Repro/Other/Study Material/Concepts/Fetal to Neonatal Circulatory Transition|Fetal to Neonatal Circulatory Transition]] · [[Repro/Other/Study Material/Concepts/Non-Shivering Thermogenesis|Non-Shivering Thermogenesis]] · [[Repro/Other/Study Material/Concepts/Neonatal Bilirubin Metabolism|Neonatal Bilirubin Metabolism]]
 
 ## 11. Histology of the gonads and endometrium
 
@@ -1038,5 +1038,5 @@ flowchart TD
 ## Related
 
 - [[Repro/Repro Hub|Repro Hub]]
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]

@@ -35,5 +35,5 @@ Barking cough + steeple sign → croup branch → racemic epinephrine and steroi
 
 ## Related
 - [[How epiglottitis and croup differ|Epiglottitis versus croup]]
-- [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 - [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33]]

@@ -691,15 +691,15 @@ cssclasses:
 
 ## Related
 
-- [[Repro/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
-- [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+- [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
+- [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 - [[Repro - Reproductive Cancers|Cancer Condition Comparator]]
 - [[Skin and Breast Development|Skin and Breast Development Condition Comparator]]
-- [[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
-- [[Repro - Pathology|Pathology Topic]]
-- [[Repro/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics|Breast Lesion Risk Ladder and Cancer Mimics]]
-- [[Repro/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy|Breast Cancer Receptor Subtypes and Targeted Therapy]]
-- [[Repro/Study Material/Concepts/Repro Concept Index|Concept Index]]
+- [[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Organism Review]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Concepts/Breast Lesion Risk Ladder and Cancer Mimics|Breast Lesion Risk Ladder and Cancer Mimics]]
+- [[Repro/Other/Study Material/Concepts/Breast Cancer Receptor Subtypes and Targeted Therapy|Breast Cancer Receptor Subtypes and Targeted Therapy]]
+- [[Repro/Other/Study Material/Concepts/Repro Concept Index|Concept Index]]
 - [[R15 GU Pathology I - Detailed Notes|R15 GU Pathology I]]
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]

@@ -4,7 +4,7 @@ type: completed-topic
 system: Repro
 bucket: Clinical
 status: complete
-source: Repro/Study Material/Topics/Repro - Clinical.md
+source: Repro/Other/Study Material/Topics/Repro - Clinical.md
 cssclasses:
   - study-guide
 ---
@@ -15,7 +15,7 @@ cssclasses:
 > - Follow clinical reasoning from the examination through menstrual, menopausal, infectious, cervical, gynecologic cancer, pregnancy, labor, newborn, breast, male urologic, and urinary tract presentations, with severity, management, and escalation
 > - **Bold** marks high-yield mechanisms, values, and distinctions
 > - Picture captions retain the original lecture source
-> - The [[Repro - Clinical|running Clinical Topic]] remains the source-audit layer
+> - The [[Repro/Other/Study Material/Topics/Repro - Clinical|running Clinical Topic]] remains the source-audit layer
 
 ## 1. Examination and communication
 
@@ -152,7 +152,7 @@ cssclasses:
 
 *Lecture Slides Photos, R14.2 · Female breast and pubic hair stages, RLS p. 10*
 
-*Further reading:* [[Repro/Study Material/Concepts/Delayed Versus Precocious Puberty|Delayed versus precocious puberty concept]] · [[Repro/Study Material/Concepts/Tanner Staging and Pubertal Sequence|Tanner staging concept]] · [[Repro/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea algorithm concept]] · [[Menstrual and Endocrine Disorders|Menstrual and Endocrine Disorders comparator]] · [[Repro/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing concept]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 detailed notes]] · [[R13 Puberty and Transgender Health - Detailed Notes|R13 detailed notes]] · [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]] · [[R14.2 Puberty Case Study - Detailed Notes|R14.2 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Delayed Versus Precocious Puberty|Delayed versus precocious puberty concept]] · [[Repro/Other/Study Material/Concepts/Tanner Staging and Pubertal Sequence|Tanner staging concept]] · [[Repro/Other/Study Material/Concepts/Amenorrhea Algorithm Progestin Challenge and FSH|Amenorrhea algorithm concept]] · [[Menstrual and Endocrine Disorders|Menstrual and Endocrine Disorders comparator]] · [[Repro/Other/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing concept]] · [[R3 Physiology of the Menstrual Cycle - Detailed Notes|R3 detailed notes]] · [[R13 Puberty and Transgender Health - Detailed Notes|R13 detailed notes]] · [[R19 Clinical Gyn Primary and Secondary Amenorrhea - Detailed Notes|R19 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]] · [[R14.2 Puberty Case Study - Detailed Notes|R14.2 detailed notes]]
 
 ## 3. Menopause in the clinic
 
@@ -185,7 +185,7 @@ cssclasses:
 
 *Lecture Slides Photos, R30 · FSH and estradiol around the final menstrual period, RLS p. 36*
 
-*Further reading:* [[Repro/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing concept]] · [[R4 Menopause - Detailed Notes|R4 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing concept]] · [[R4 Menopause - Detailed Notes|R4 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]]
 
 ## 4. Genital infections and vulvovaginal findings
 
@@ -241,7 +241,7 @@ cssclasses:
 
 *Lecture Slides Photos, R12 · Spectrum of CIN from normal epithelium to CIN III, RLS p. 26*
 
-*Further reading:* [[Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical staging concept]] · [[Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|GTN concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical staging concept]] · [[Repro/Other/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|GTN concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
 
 ## 6. Uterine bleeding and gynecologic cancer
 
@@ -269,7 +269,7 @@ cssclasses:
 
 *Lecture Slides Photos, R27 · Panels A to D from proliferative endometrium to EIN, RLS p. 41, slide credits Palmer 2011*
 
-*Further reading:* [[Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary cancer concept]] · [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch|Hereditary cancer concept]] · [[Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[R12 Gyn Pathology II - Detailed Notes|R12 detailed notes]] · [[R27 Clinical GYN Oncology Part I - Detailed Notes|R27 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]]
 
 ## 7. Early pregnancy, anomalies, and trophoblastic disease
 
@@ -306,7 +306,7 @@ cssclasses:
 - The distinction between the terms vas deferens and ductus deferens is not important. [R11 Lecture Slides p. 8] <!-- emphasis-id:R11-EMPH-11 -->
 <!-- exam-guidance:R11:not-required:end -->
 
-*Further reading:* [[Repro/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical staging concept]] · [[Repro/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|GTN concept]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Cervical Cancer Staging and Treatment by Extent|Cervical staging concept]] · [[Repro/Other/Study Material/Concepts/Gestational Trophoblastic Neoplasia Clues and Molar Management|GTN concept]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R28 Clinical GYN Oncology Part II - Detailed Notes|R28 detailed notes]]
 
 ## 8. Hypertension in pregnancy
 
@@ -322,7 +322,7 @@ cssclasses:
 
 *Lecture Slides Photos, R21 · Vessel remodeling, VEGF, PlGF, and sFlt1 in normal pregnancy and preeclampsia, RLS p. 29*
 
-*Further reading:* [[Repro/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity|Classification concept]] · [[Repro/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence|Management concept]] · [[Hypertensive Disorders of Pregnancy|Comparator]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Hypertension in Pregnancy Classification and Preeclampsia Severity|Classification concept]] · [[Repro/Other/Study Material/Concepts/Severe Hypertension and Eclampsia Management Sequence|Management concept]] · [[Hypertensive Disorders of Pregnancy|Comparator]] · [[R21 Clinical Obstetrics Hypertension in Pregnancy - Detailed Notes|R21 detailed notes]]
 
 ## 9. Labor, postpartum, and lactation
 
@@ -359,7 +359,7 @@ cssclasses:
 
 *Lecture Slides Photos, R14.1 · Labor curve with latent and active phases and the three stages, RLS p. 29*
 
-*Further reading:* [[Repro/Study Material/Concepts/Labor Definition Cervical Change and Station|Labor definition concept]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 detailed notes]] · [[R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes|R14.1 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Labor Definition Cervical Change and Station|Labor definition concept]] · [[R5 Physiology of Pregnancy (Part 1 and 2) - Detailed Notes|R5 detailed notes]] · [[R6 Physiology of Pregnancy (Part 3 and 4) - Detailed Notes|R6 detailed notes]] · [[R14.1 Physiologist and Physician Clinical Case Studies - Detailed Notes|R14.1 detailed notes]]
 
 ## 10. Nutrition counseling in pregnancy and lactation
 
@@ -382,7 +382,7 @@ cssclasses:
 
 *Lecture Slides Photos, R33 · Neural tube defect prevalence before and after folic acid fortification in five countries, RLS p. 7*
 
-*Further reading:* [[Repro/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester|Nutrient requirements concept]] · [[Repro/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management|Hyperemesis concept]] · [[Repro/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy|Foods to avoid concept]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Pregnancy Nutrient Requirements by Trimester|Nutrient requirements concept]] · [[Repro/Other/Study Material/Concepts/Hyperemesis Gravidarum Stepwise Nutrition and Drug Management|Hyperemesis concept]] · [[Repro/Other/Study Material/Concepts/Foods and Exposures to Avoid in Pregnancy|Foods to avoid concept]] · [[R33 Nutrition And Pregnancy - Detailed Notes|R33 detailed notes]]
 
 ## 11. Newborn assessment
 
@@ -428,7 +428,7 @@ cssclasses:
 
 *Lecture Slides Photos, R26 · BI-RADS categories, RLS p. 11*
 
-*Further reading:* [[Repro/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS|Screening concept]] · [[Repro/Study Material/Concepts/Breast Cancer Surgery and Adjuvant Therapy Sequence|Surgery concept]] · [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Breast Cancer Screening Imaging and BI-RADS|Screening concept]] · [[Repro/Other/Study Material/Concepts/Breast Cancer Surgery and Adjuvant Therapy Sequence|Surgery concept]] · [[Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]]
 
 ## 13. Male urology and scrotal conditions
 
@@ -463,7 +463,7 @@ cssclasses:
 
 *Lecture Slides Photos, R22 · Gleason grade, score, and grade group, RLS p. 41*
 
-*Further reading:* [[Repro/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade|Risk concept]] · [[Repro/Study Material/Concepts/BPH Treatment by Severity and Mechanism|BPH concept]] · [[Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R22 Clinical GU I - Detailed Notes|R22 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Prostate Cancer Risk Stratification and Gleason Grade|Risk concept]] · [[Repro/Other/Study Material/Concepts/BPH Treatment by Severity and Mechanism|BPH concept]] · [[Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia|Postmenopausal bleeding concept]] · [[Repro/Other/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[R11 GU Gyn Anatomy Physiology Through Imaging - Detailed Notes|R11 detailed notes]] · [[R22 Clinical GU I - Detailed Notes|R22 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R31 Pathology of the GU System Radiology - Detailed Notes|R31 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 
 ## 14. Bladder, urinary infection, incontinence, and hematuria
 
@@ -505,7 +505,7 @@ cssclasses:
 
 *Lecture Slides Photos, R23 · Nerve pathways in bladder control and the mode of action of OAB drugs, RLS p. 25*
 
-*Further reading:* [[Repro/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|Urothelial carcinoma concept]] · [[Repro/Study Material/Concepts/Urinary Tract Infection Types and Management|UTI concept]] · [[Repro/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Incontinence concept]] · [[R15 GU Pathology I - Detailed Notes|R15 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Urothelial Carcinoma Grade Pathway and Invasion|Urothelial carcinoma concept]] · [[Repro/Other/Study Material/Concepts/Urinary Tract Infection Types and Management|UTI concept]] · [[Repro/Other/Study Material/Concepts/Urinary Incontinence Types Mechanism and Treatment|Incontinence concept]] · [[R15 GU Pathology I - Detailed Notes|R15 detailed notes]] · [[R23 Clinical GU II - Detailed Notes|R23 detailed notes]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]]
 
 ## 15. Imaging choices and case reasoning
 
@@ -520,5 +520,5 @@ cssclasses:
 - Postmenopausal bleeding is usually vaginal atrophy, pelvic pain in a young woman asks for the last menstrual period and contraception, and CT is avoided in a 17-year-old because of radiation
 - A CAIS patient needs a plan that balances testis location, monitoring, and hormone therapy
 
-*Further reading:* [[Repro/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing concept]] · [[Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
+*Further reading:* [[Repro/Other/Study Material/Concepts/Flushing Differential by Systemic Cause|Flushing concept]] · [[Repro/Other/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators|Scrotal and groin swelling concept]] · [[R29 GU and GI Diseases - Detailed Notes|R29 detailed notes]] · [[R30 Mystery Illness - Detailed Notes|R30 detailed notes]] · [[R32 GU Radiology Cases - Detailed Notes|R32 detailed notes]]
 

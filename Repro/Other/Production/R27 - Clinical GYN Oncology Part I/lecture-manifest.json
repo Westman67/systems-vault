@@ -39,19 +39,19 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R27 Clinical GYN Oncology Part I - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
     "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
     "hormone_comparator": "Repro/Study Material/Drugs/Repro - Hormone Comparator.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Pathology.md",
-      "Repro/Study Material/Topics/Repro - Clinical.md",
-      "Repro/Study Material/Topics/Repro - Pharmacology.md"
+      "Repro/Other/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Other/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch.md",
-      "Repro/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology.md"
+      "Repro/Other/Study Material/Concepts/Hereditary Gynecologic Cancer BRCA and Lynch.md",
+      "Repro/Other/Study Material/Concepts/Ovarian Tumor Markers and Eponymous Histology.md"
     ],
     "drugs": [],
     "integration": [],

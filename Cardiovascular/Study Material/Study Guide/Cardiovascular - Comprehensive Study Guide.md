@@ -4,7 +4,7 @@ type: comprehensive-study-guide
 system: Cardiovascular
 scope: C0-C43
 status: complete
-source: Cardiovascular/Study Material/Study Guide/Cardiovascular - Running Study Guide.md
+source: Cardiovascular/Other/Study Material/Study Guide/Cardiovascular - Running Study Guide.md
 cssclasses:
   - study-guide
 ---
@@ -18,7 +18,7 @@ cssclasses:
 
 ## Navigation & Quick Surfaces
 
-- **Topic roll-ups:** [[Cardiovascular/Study Material/Topics/Cardiovascular Topics Index|Topics Index]] · [[Cardiovascular/Study Material/Integration/Cardiovascular Integration Index|Integration Index]] · [[Cardiovascular/Study Material/Concepts/Cardiovascular Concept Index|Concept Index]] · [[Cardiovascular/Study Material/Drugs/Cardiovascular Drug Index|Drug Index]] · [[Cardiovascular/Study Material/Organisms/Cardiovascular - Organisms Mentioned|Organisms Mentioned]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Running Study Guide|Running Study Guide]]
+- **Topic roll-ups:** [[Cardiovascular/Other/Study Material/Topics/Cardiovascular Topics Index|Topics Index]] · [[Cardiovascular/Study Material/Integration/Cardiovascular Integration Index|Integration Index]] · [[Cardiovascular/Study Material/Concepts/Cardiovascular Concept Index|Concept Index]] · [[Cardiovascular/Study Material/Drugs/Cardiovascular Drug Index|Drug Index]] · [[Cardiovascular/Other/Study Material/Organisms/Cardiovascular - Organisms Mentioned|Organisms Mentioned]] · [[Cardiovascular/Other/Study Material/Study Guide/Cardiovascular - Running Study Guide|Running Study Guide]]
 - **7 Condition Comparators:** [[Cardiovascular/Study Material/Conditions/Comparator/Valvular Heart Disease - Stenosis, Regurgitation, and Endocarditis|Valvular & IE]] · [[Cardiovascular/Study Material/Conditions/Comparator/Cardiomyopathies and Pericardial Disease|CMP & Pericardium]] · [[Cardiovascular/Study Material/Conditions/Comparator/Ischemic Heart Disease, ACS, and Mechanical Complications|Ischemia & MI]] · [[Cardiovascular/Study Material/Conditions/Comparator/Arrhythmias, Conduction Blocks, and EKG Patterns|Arrhythmias & EKG]] · [[Cardiovascular/Study Material/Conditions/Comparator/Heart Failure Phenotypes and Shock States|HF & Shock]] · [[Cardiovascular/Study Material/Conditions/Comparator/Hypertension, Aortic Syndromes, and Systemic Vasculitides|HTN, Aorta & Vasculitis]] · [[Cardiovascular/Study Material/Conditions/Comparator/Congenital Heart Disease and Fetal-to-Neonatal Shunts|Congenital Heart Disease]]
 
 ## High-Yield Formulas & Normal Numbers (Exam Foundation)

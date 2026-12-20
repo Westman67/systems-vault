@@ -120,10 +120,10 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 - Detailed identification of other idiopathic interstitial pneumonias—NSIP, DIP, RB-ILD, and LIP—is not required for this module.
 
 ## Related
-- Organisms: [[Pulmonary/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
+- Organisms: [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Pulmonary Organisms Mentioned]]
 - [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25 radiology]]
 - [[How physiology pathology and imaging localize restrictive lung disease|Integrated restrictive-disease approach]]
-- [[Pulmonary - Running Study Guide#P24 — Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)|Running Study Guide]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P24 — Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology)|Running Study Guide]]
 - [[How intrinsic and extrinsic restrictive lung disease differ|Intrinsic versus extrinsic restriction]]
 - [[How organizing pneumonia differs from UIP|Organizing pneumonia versus UIP]]
 - [[How exposure and pathology separate major interstitial lung diseases|Major ILD discriminators]]

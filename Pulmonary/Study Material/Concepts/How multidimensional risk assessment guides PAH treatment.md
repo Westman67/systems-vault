@@ -37,6 +37,6 @@ The lecturer explicitly did **not** require memorization of every cell. Understa
 3. What finding changes the initial branch to high-dose CCB?
 
 ## Related
-- [[Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
 - [[Sotatercept]]
 - [[P32 Pulmonary Hypertension - A Clinical Reasoning Approach - Detailed Notes|P32]]

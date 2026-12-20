@@ -71,18 +71,18 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R7 Neo-Natal Physiology - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Physiology.md",
-      "Repro/Study Material/Topics/Repro - Clinical.md",
-      "Repro/Study Material/Topics/Repro - Pharmacology.md"
+      "Repro/Other/Study Material/Topics/Repro - Physiology.md",
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Other/Study Material/Topics/Repro - Pharmacology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Fetal to Neonatal Circulatory Transition.md",
-      "Repro/Study Material/Concepts/Non-Shivering Thermogenesis.md",
-      "Repro/Study Material/Concepts/Neonatal Bilirubin Metabolism.md"
+      "Repro/Other/Study Material/Concepts/Fetal to Neonatal Circulatory Transition.md",
+      "Repro/Other/Study Material/Concepts/Non-Shivering Thermogenesis.md",
+      "Repro/Other/Study Material/Concepts/Neonatal Bilirubin Metabolism.md"
     ],
     "drugs": [],
     "integration": [],

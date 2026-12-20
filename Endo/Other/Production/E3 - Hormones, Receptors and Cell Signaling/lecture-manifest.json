@@ -45,21 +45,21 @@
   ],
   "outputs": {
     "detailed_notes": "Endo/Lecture/E3 Hormones, Receptors and Cell Signaling - Detailed Notes.md",
-    "study_guide": "Endo/Study Material/Study Guide/Endo - Running Study Guide.md",
+    "study_guide": "Endo/Other/Study Material/Study Guide/Endo - Running Study Guide.md",
     "lectures_one_minute": "Endo/Study Material/Study Guide/Endo - Lectures in One Minute.md",
     "hormone_comparator": "Endo/Study Material/Drugs/Endo - Hormone Comparator.md",
     "condition_comparators": [],
-    "conditions_index": "Endo/Study Material/Conditions/Endo - Conditions Index.md",
+    "conditions_index": "Endo/Other/Study Material/Conditions/Endo - Conditions Index.md",
     "conditions_review": "Endo/Study Material/Conditions/Endo - Conditions Study Review.md",
     "topics": [
-      "Endo/Study Material/Topics/Endo - Physiology.md",
-      "Endo/Study Material/Topics/Endo - Pathology.md",
-      "Endo/Study Material/Topics/Endo - Pharmacology.md"
+      "Endo/Other/Study Material/Topics/Endo - Physiology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pathology.md",
+      "Endo/Other/Study Material/Topics/Endo - Pharmacology.md"
     ],
     "concepts": [
-      "Endo/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
-      "Endo/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
-      "Endo/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md"
+      "Endo/Other/Study Material/Concepts/Receptor Signaling Integration Amplification and Feedback.md",
+      "Endo/Other/Study Material/Concepts/Receptor Signaling Dysregulation and Targeted Therapy.md",
+      "Endo/Other/Study Material/Concepts/Hormone Classes and Receptor Signaling Pathways.md"
     ],
     "drugs": [],
     "integration": [],

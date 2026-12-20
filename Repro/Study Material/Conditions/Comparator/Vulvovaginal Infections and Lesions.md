@@ -413,7 +413,7 @@ flowchart TD
 ## Related
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro/Study Material/Concepts/Vaginitis and Genital Infection Discriminators|Vaginitis and Genital Infection Discriminators]]
-- [[Repro/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia|HPV-Positive and HPV-Negative Vulvar Neoplasia]]
-- [[Repro/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility|Cervical Transformation Zone and HPV Susceptibility]]
-- [[Repro - Pathology|Pathology Topic]]
+- [[Repro/Other/Study Material/Concepts/Vaginitis and Genital Infection Discriminators|Vaginitis and Genital Infection Discriminators]]
+- [[Repro/Other/Study Material/Concepts/HPV-Positive and HPV-Negative Vulvar Neoplasia|HPV-Positive and HPV-Negative Vulvar Neoplasia]]
+- [[Repro/Other/Study Material/Concepts/Cervical Transformation Zone and HPV Susceptibility|Cervical Transformation Zone and HPV Susceptibility]]
+- [[Repro/Other/Study Material/Topics/Repro - Pathology|Pathology Topic]]

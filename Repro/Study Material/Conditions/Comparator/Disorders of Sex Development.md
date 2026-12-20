@@ -294,7 +294,7 @@ flowchart TD
 ## Related
 
 - [[Repro - Condition Comparators|Condition Comparators hub]]
-- [[Repro/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]]
-- [[Repro/Study Material/Concepts/Alternative Androgen Pathway and CAH|Alternative Androgen Pathway and CAH]]
+- [[Repro/Other/Study Material/Concepts/Phenotypic Sex Determination|Phenotypic Sex Determination]]
+- [[Repro/Other/Study Material/Concepts/Alternative Androgen Pathway and CAH|Alternative Androgen Pathway and CAH]]
 - [[Repro/Study Material/Drugs/Repro - Hormone Comparator|Hormone Comparator]] for the steroid pathway
-- [[Repro - Physiology|Physiology Topic]]
+- [[Repro/Other/Study Material/Topics/Repro - Physiology|Physiology Topic]]

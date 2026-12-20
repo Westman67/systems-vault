@@ -27,4 +27,4 @@ R22 provides the pathology context for cystic and congenital lesions. R25's fina
 | Is the renal unit functional? | Separate renal functional study when management depends on contribution |
 | Is this inherited or syndromic? | Bilaterality, extrarenal cysts, associated lesions, family/pathology context |
 
-[[Renal - Diagnostics|Renal - Diagnostics]] · [[Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing renal imaging by question]]
+[[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Concepts/Choosing Renal Imaging by Question|Choosing renal imaging by question]]

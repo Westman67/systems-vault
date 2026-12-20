@@ -107,12 +107,12 @@ P8 explains the receptor-level mechanism behind P7's outcomes. Mr. Smoke's low P
 
 ## Related
 
-- [[Pulmonary - Running Study Guide#P8|Running Study Guide — P8]]
-- Topic contributions: [[Pulmonary - Physiology#P8|Physiology — P8]] · [[Pulmonary - Clinical#P8|Clinical — P8]]
+- [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P8|Running Study Guide — P8]]
+- Topic contributions: [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology#P8|Physiology — P8]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical#P8|Clinical — P8]]
 - Concepts: [[How the DRG, VRG, apneustic, and pneumotaxic centers generate and shape breathing|How the DRG, VRG, apneustic, and pneumotaxic centers generate and shape breathing]] · [[How brainstem transection level predicts the resulting breathing pattern|How brainstem transection level predicts the resulting breathing pattern]] · [[Why central and peripheral chemoreceptors detect different things|Why central and peripheral chemoreceptors detect different things]] · [[How lung stretch, irritant, and J receptors trigger breathing reflexes|How lung stretch, irritant, and J receptors trigger breathing reflexes]] · [[How ventilation adapts immediately and over days to high altitude|How ventilation adapts immediately and over days to high altitude]] · [[How feedforward and feedback control ventilation during exercise|How feedforward and feedback control ventilation during exercise]]
 - Integration: [[How structure, surfactant, resistance, and mechanics keep alveoli ventilated|How structure, surfactant, resistance, and mechanics keep alveoli ventilated]]
 - [[Pulmonary - Comprehensive Study Guide|Pulmonary Comprehensive Study Guide]]
 - [[Pulmonary - Lecture Index|Pulmonary Lecture Index]]
 - [[Pulmonary - Emphasized Exam Content|Cumulative Emphasized Exam Content]]
-- [[Pulmonary - Not Required|Cumulative Not Required]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Cumulative Not Required]]
 - Completed Topics: [[Pulmonary - Physiology - Completed|Physiology — Completed]] · [[Pulmonary - Clinical - Completed|Clinical — Completed]]

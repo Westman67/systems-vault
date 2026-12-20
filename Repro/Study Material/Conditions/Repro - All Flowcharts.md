@@ -9,7 +9,7 @@ cssclasses:
 
 # All Flowcharts
 
-[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
+[[Repro/Repro Hub|Repro Hub]] · [[Repro - Condition Comparators|Condition Comparators]] · [[Repro/Other/Study Material/Conditions/Repro - Conditions Index|Conditions Index]]
 
 > [!info] How to use this page
 > Every flowchart in the Repro vault is collected here, starting with the condition comparator pages, then the lecture notes, then the drug, hormone, organism, and study guide notes, each with a link back to the note that holds it
@@ -3821,7 +3821,7 @@ flowchart TD
 
 ### Organism Review
 
-[[Repro/Study Material/Organisms/Repro - Organisms Mentioned|Open the note]]
+[[Repro/Other/Study Material/Organisms/Repro - Organisms Mentioned|Open the note]]
 
 #### High-yield comparison maps
 

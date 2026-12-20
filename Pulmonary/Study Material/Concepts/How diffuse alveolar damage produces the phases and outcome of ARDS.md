@@ -42,4 +42,4 @@ P26 taught ~40–50% mortality and often near-normal function by about one year 
 - [[P35 Acute Respiratory Failure - Detailed Notes|P35]]
 - [[How type II pneumocytes repair alveolar injury|Type II pneumocyte repair]]
 - [[Why shunt causes hypoxemia that supplemental oxygen cannot fully correct|Shunt]]
-- [[Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary - Physiology|Pulmonary - Physiology]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pathology|Pulmonary - Pathology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]]

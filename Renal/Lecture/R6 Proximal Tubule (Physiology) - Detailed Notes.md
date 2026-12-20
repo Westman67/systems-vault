@@ -170,8 +170,8 @@ cssclasses:
 
 ## Related
 
-- [[Renal/Study Material/Study Guide/Renal - Running Study Guide|Renal running study guide]]
-- [[Renal - Physiology|Renal physiology]] · [[Renal - Clinical|Renal clinical]] · [[Renal - Diagnostics|Renal diagnostics]]
-- [[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal tubule transport and glucose handling]]
+- [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Renal running study guide]]
+- [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal clinical]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal diagnostics]]
+- [[Renal/Other/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal tubule transport and glucose handling]]
 - [[Renal/Study Material/Integration/Volume Contraction and Glomerular Filtration|Volume contraction and glomerular filtration]]
 - [[Renal - Lecture Index|Renal lecture index]]

@@ -37,28 +37,28 @@
   ],
   "outputs": {
     "detailed_notes": "Renal/Lecture/R31 Treatment Strategies & Dialysis - Detailed Notes.md",
-    "study_guide": "Renal/Study Material/Study Guide/Renal - Running Study Guide.md",
-    "conditions_index": "Renal/Study Material/Conditions/Renal - Conditions Index.md",
+    "study_guide": "Renal/Other/Study Material/Study Guide/Renal - Running Study Guide.md",
+    "conditions_index": "Renal/Other/Study Material/Conditions/Renal - Conditions Index.md",
     "conditions_review": "Renal/Study Material/Conditions/Renal - Conditions Study Review.md",
     "topics": [
-      "Renal/Study Material/Topics/Renal - Diagnostics.md",
-      "Renal/Study Material/Topics/Renal - Pathology.md",
-      "Renal/Study Material/Topics/Renal - Clinical.md",
-      "Renal/Study Material/Topics/Renal - Pharmacology.md"
+      "Renal/Other/Study Material/Topics/Renal - Diagnostics.md",
+      "Renal/Other/Study Material/Topics/Renal - Pathology.md",
+      "Renal/Other/Study Material/Topics/Renal - Clinical.md",
+      "Renal/Other/Study Material/Topics/Renal - Pharmacology.md"
     ],
     "concepts": [],
     "drugs": [
-      "Renal/Study Material/Drugs/Losartan.md",
-      "Renal/Study Material/Drugs/Sparsentan.md",
-      "Renal/Study Material/Drugs/Daprodustat.md",
-      "Renal/Study Material/Drugs/Calcitriol.md",
-      "Renal/Study Material/Drugs/Sodium Bicarbonate.md",
-      "Renal/Study Material/Drugs/Finerenone.md",
-      "Renal/Study Material/Drugs/Cinacalcet.md"
+      "Renal/Other/Study Material/Drugs/Losartan.md",
+      "Renal/Other/Study Material/Drugs/Sparsentan.md",
+      "Renal/Other/Study Material/Drugs/Daprodustat.md",
+      "Renal/Other/Study Material/Drugs/Calcitriol.md",
+      "Renal/Other/Study Material/Drugs/Sodium Bicarbonate.md",
+      "Renal/Other/Study Material/Drugs/Finerenone.md",
+      "Renal/Other/Study Material/Drugs/Cinacalcet.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Renal/Other/Production/R31 - Treatment Strategies & Dialysis/lecturer-emphasis-ledger.json",
-    "organisms": "Renal/Study Material/Organisms/Renal - Organisms Mentioned.md"
+    "organisms": "Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned.md"
   },
   "validation": {
     "source_review_complete": true,

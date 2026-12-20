@@ -36,7 +36,7 @@ R2 identifies his severe isosmotic volume contraction after five days of watery 
 
 R5 resolves the compensatory side: low macula-densa NaCl prompts afferent NO/PGE₂/PGI₂ dilation and JG renin→AngII-supported efferent constriction, while the low-pressure myogenic response also dilates the afferent arteriole. If depletion becomes severe, generalized sympathetic constriction and hypotension can override these efforts; Mr. Krank’s GFR may remain reduced despite active autoregulation. The lecture does not provide measured RPF/GFR or enough laboratory information to diagnose AKI for him. [[R5 Autoregulation & Renal Hemodynamics (Physiology) - Detailed Notes|R5]], RLS pp. 32–39; transcript Part 4 pp. 1–3.
 
-The useful study distinction is **volume state → plasma delivery → Pgc and πgc → filtration**, not a numerical prediction for this individual. For equations and caveats see [[Renal/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]] and [[Renal/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]].
+The useful study distinction is **volume state → plasma delivery → Pgc and πgc → filtration**, not a numerical prediction for this individual. For equations and caveats see [[Renal/Other/Study Material/Concepts/Renal Plasma Flow and PAH Clearance|Renal Plasma Flow and PAH Clearance]] and [[Renal/Other/Study Material/Concepts/Arteriolar Resistance and Filtration Fraction|Arteriolar Resistance and Filtration Fraction]].
 
 R6 adds a distinct **post-filtration** question: once filtrate reaches the proximal tubule, basolateral Na⁺/K⁺-ATPase-supported transport and water-following-Na⁺ pathways reclaim most filtered volume. Peritubular Starling forces then return fluid from interstitium to blood. Its pressure-natriuresis example runs in the opposite pressure direction from Mr. Krank: *higher* systemic/peritubular Pcap opposes reabsorption and increases Na⁺ excretion. The R6 source defers a full hormone-plus-transporter answer for Mr. Krank until the next lectures, so his measured case should not be assigned a complete unshown transporter response. [[R6 Proximal Tubule (Physiology) - Detailed Notes|R6]], RLS pp. 3, 14–17, 22–23; transcript Parts 1 and 3.
 
@@ -49,8 +49,8 @@ R23 and R27 complete the post-filtration explanation for the low-EABV cases: red
 
 ## Related
 
-[[Renal/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|Tubuloglomerular Feedback and the JGA]] · [[Renal - Clinical|Renal - Clinical]] · [[Renal - Physiology|Renal - Physiology]] · [[Renal/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]]
+[[Renal/Other/Study Material/Concepts/Tubuloglomerular Feedback and the JGA|Tubuloglomerular Feedback and the JGA]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Concepts/Fluid Compartment and EABV Reasoning|Fluid Compartment and EABV Reasoning]]
 
-[[Renal/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]]
+[[Renal/Other/Study Material/Concepts/Proximal Tubule Transport and Glucose Handling|Proximal Tubule Transport and Glucose Handling]]
 
 R24 Ratliff Quick Nugget quantifies the *illustrative* shift from 120/600 = 0.20 to 110/370 ≈0.30 and peritubular hydrostatic/oncotic pressure changes from 13/32 to 8/38 mmHg. The new lesson is that lower absolute GFR can coexist with greater filtration fraction and proximal reclamation; these are not measurements from Mr. Krank. [[R24 Electrolyte Disorders (Pathophysiology) - Detailed Notes|R24]] (Quick Nugget pp. 2–5)

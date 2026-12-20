@@ -39,4 +39,4 @@ Both reduce TLC and often reduce FEV1 and FVC proportionally, preserving or incr
 - [[P5 Spirometry, Obstructive and Restrictive Pulmonary Diseases - Detailed Notes|P5]]
 - [[P24 Diseases of the Respiratory Tract - Part 2 - Restrictive Disease (Pathology) - Detailed Notes|P24]]
 - [[P25 Radiology of Restrictive Lung Disease and Extras - Detailed Notes|P25]]
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Diagnostics|Pulmonary - Diagnostics]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]]

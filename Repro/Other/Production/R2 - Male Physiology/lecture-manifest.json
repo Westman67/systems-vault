@@ -70,20 +70,20 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R2 Male Physiology - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Physiology.md"
+      "Repro/Other/Study Material/Topics/Repro - Physiology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
-      "Repro/Study Material/Concepts/Gonadal Steroid Cell Roles.md"
+      "Repro/Other/Study Material/Concepts/HPG Axis Feedback and Pulsatility.md",
+      "Repro/Other/Study Material/Concepts/Gonadal Steroid Cell Roles.md"
     ],
     "drugs": [
-      "Repro/Study Material/Drugs/Leuprolide.md",
-      "Repro/Study Material/Drugs/Goserelin.md",
-      "Repro/Study Material/Drugs/Testosterone.md"
+      "Repro/Other/Study Material/Drugs/Leuprolide.md",
+      "Repro/Other/Study Material/Drugs/Goserelin.md",
+      "Repro/Other/Study Material/Drugs/Testosterone.md"
     ],
     "integration": [],
     "lecturer_emphasis_ledger": "Repro/Other/Production/R2 - Male Physiology/lecturer-emphasis-ledger.json",

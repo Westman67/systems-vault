@@ -31,20 +31,20 @@
   ],
   "outputs": {
     "detailed_notes": "Repro/Lecture/R32 GU Radiology Cases - Detailed Notes.md",
-    "study_guide": "Repro/Study Material/Study Guide/Repro - Running Study Guide.md",
+    "study_guide": "Repro/Other/Study Material/Study Guide/Repro - Running Study Guide.md",
     "lectures_one_minute": "Repro/Study Material/Study Guide/Repro - Lectures in One Minute.md",
-    "conditions_index": "Repro/Study Material/Conditions/Repro - Conditions Index.md",
+    "conditions_index": "Repro/Other/Study Material/Conditions/Repro - Conditions Index.md",
     "conditions_review": "Repro/Study Material/Conditions/Repro - Conditions Study Review.md",
     "topics": [
-      "Repro/Study Material/Topics/Repro - Pathology.md",
-      "Repro/Study Material/Topics/Repro - Clinical.md",
-      "Repro/Study Material/Topics/Repro - Physiology.md"
+      "Repro/Other/Study Material/Topics/Repro - Pathology.md",
+      "Repro/Other/Study Material/Topics/Repro - Clinical.md",
+      "Repro/Other/Study Material/Topics/Repro - Physiology.md"
     ],
     "concepts": [
-      "Repro/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
-      "Repro/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators.md",
-      "Repro/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia.md",
-      "Repro/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis.md"
+      "Repro/Other/Study Material/Concepts/Ovarian Mass Imaging Cystic Versus Solid Pattern.md",
+      "Repro/Other/Study Material/Concepts/Scrotal and Groin Swelling Imaging Discriminators.md",
+      "Repro/Other/Study Material/Concepts/Postmenopausal Bleeding Imaging Polyp Versus Myoma Versus Hyperplasia.md",
+      "Repro/Other/Study Material/Concepts/Adnexal Pain Hemorrhagic Follicle Versus Endometrioma and Adenomyosis.md"
     ],
     "drugs": [],
     "integration": [],

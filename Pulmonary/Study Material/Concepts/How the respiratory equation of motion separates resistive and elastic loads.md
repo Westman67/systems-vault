@@ -43,4 +43,4 @@ ALS illustrates a different mechanism: the lungs, airways, and chest wall may ha
 - [[P35 Acute Respiratory Failure - Detailed Notes|P35]]
 - [[How positive pressure ventilation changes lung pressures|Positive-pressure ventilation]]
 - [[How pressure changes drive a normal breath|Normal breath pressures]]
-- [[Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary - Clinical|Pulmonary - Clinical]]
+- [[Pulmonary/Other/Study Material/Topics/Pulmonary - Physiology|Pulmonary - Physiology]] · [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]
