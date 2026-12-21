@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-20T12:28:16-05:00
+generated_at: 2026-12-20T19:39:36-05:00
 cssclasses:
   - study-guide
 ---
@@ -16,7 +16,7 @@ cssclasses:
 
 ## Vault overview
 
-9 systems · 339 lecture manifests · 0 blocking items · 1 provisional/actionable items
+9 systems · 339 lecture manifests · 0 blocking items · 0 provisional/actionable items
 
 | System | Lectures | Source-ready | Blocking | Concepts | Drugs | Integration | Comprehensive guide |
 |---|---:|---:|---:|---:|---:|---|---|
@@ -48,9 +48,7 @@ cssclasses:
 
 > [!success] Zero blocking manifest or source-validation issues across all 339 processed lectures.
 
-| System | Lecture | Note |
-|---|---|---|
-| Pulmonary | [[P16 Mystery Illness Review Video - Detailed Notes\|P16]] | provisional transcript-only build (no RLS) |
+> [!success] All 339 canonical lecture notes are complete. P16 now closes its diagnostic loop with the authentic P38 workshop that revisits the same patient.
 
 ## Visual & Picture Quiz handoff summary
 
@@ -141,7 +139,7 @@ Manual Picture Quiz captures and optional library gaps are tracked per system ra
 > | [[P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes\|P13 · Pulmonary Problem Solving Exercise Part 1]] | notes | complete | excluded | not_recorded |
 > | [[P14 Introduction to Pulmonary Pathophysiology - Detailed Notes\|P14 · Introduction to Pulmonary Pathophysiology]] | notes | complete | excluded | not_recorded |
 > | [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes\|P15 · Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care]] | notes | complete | excluded | not_recorded |
-> | [[P16 Mystery Illness Review Video - Detailed Notes\|P16 · Mystery Illness Review Video]] | transcript-only | complete | excluded | not_recorded |
+> | [[P16 Mystery Illness Review Video - Detailed Notes\|P16 · Mystery Illness Review Video]] | notes | complete | excluded | not_recorded |
 > | [[P17 Introduction to Respiratory Pathophysiology - Detailed Notes\|P17 · Introduction to Respiratory Pathophysiology]] | notes | complete | excluded | not_recorded |
 > | [[P18 Basic Interpretation of Chest X-Ray - Detailed Notes\|P18 · Basic Interpretation of Chest X-Ray]] | notes | complete | excluded | not_recorded |
 > | [[P19 Obstructive Diseases and Airway Diseases - Detailed Notes\|P19 · Obstructive Diseases and Airway Diseases]] | notes | complete | excluded | not_recorded |

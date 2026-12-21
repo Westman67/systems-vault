@@ -25,7 +25,7 @@ cssclasses:
 
 P18 makes the initial chest radiograph interpretable by checking technique before density and by using mediastinal direction to separate collapse, pleural fluid, and tension pneumothorax. P12 establishes the examination framework. P13 shows why the framework must be interpreted rather than merely completed: Colonel Cleary's smoking history and mildly prolonged expiration suggested obstruction, but progressive dry cough, fine basal crackles, reduced expansion, clubbing, and bronchodilator failure forced reconsideration. P15 then supplies the diagnostic ladder from PFTs and imaging to bronchoscopy, thoracentesis, and biopsy.
 
-P16 adds a second reasoning pattern: chronic purulent sputum, recurrent infections from childhood, a small hemoptysis episode, weight loss, reduced exercise capacity, and acquired clubbing localize concern toward chronic structural or suppurative lung disease. Because only its transcript is available and the prior test results and final diagnosis are not disclosed, it also demonstrates a boundary condition for this framework: stop at a prioritized differential and retrieve the missing data rather than forcing a named diagnosis.
+P16 adds a second reasoning pattern: chronic purulent sputum, recurrent infections from childhood, a small hemoptysis episode, weight loss, reduced exercise capacity, and acquired clubbing localize concern toward chronic structural or suppurative lung disease. The initial encounter correctly stops at a prioritized differential, while the later P38 workshop closes the loop with diffuse bronchiectasis, mucoid *Pseudomonas*, high sweat chloride, and homozygous F508del, confirming cystic fibrosis.
 
 ```mermaid
 ---
@@ -45,5 +45,5 @@ D --> E[Use targeted sampling only if needed]
 - [[P12 Approach to Pulmonary Abnormalities - Detailed Notes|P12 examination framework]]
 - [[P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes|P13 applied case]]
 - [[P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 diagnostic ladder]]
-- [[P16 Mystery Illness Review Video - Detailed Notes|P16 chronic productive-cough pattern and transcript-only uncertainty]]
+- [[P16 Mystery Illness Review Video - Detailed Notes|P16 chronic productive-cough pattern and completed CF resolution]]
 - [[P18 Basic Interpretation of Chest X-Ray - Detailed Notes|P18 chest radiograph interpretation]]

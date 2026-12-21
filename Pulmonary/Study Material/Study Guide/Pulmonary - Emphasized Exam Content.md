@@ -16,7 +16,7 @@ cssclasses:
 > [!important] Lecturer-emphasized assessment content
 > This note contains only information the lecturer explicitly identified as testable, important, crucial, or otherwise emphasized.
 
-**Indexed lecture sections:** P1, P2, P3, P4, P5, P6, P7, P8, P10, P11, P12, P14, P15, P17, P18, P19, P20, P21, P22-23, P31, P32, P33, P36, P37, P38, P39. This index collects recorded lecturer guidance; absence from the index is not an exam exclusion. P16 has a lecture note and manifest but remains provisional and transcript-only; its missing slides and final diagnosis are not inferred.
+**Indexed lecture sections:** P1, P2, P3, P4, P5, P6, P7, P8, P10, P11, P12, P14, P15, P17, P18, P19, P20, P21, P22-23, P31, P32, P33, P36, P37, P38, P39. This index collects recorded lecturer guidance; absence from the index is not an exam exclusion. P16 is complete through the later P38 case resolution, but its original encounter contains no separate emphasis cues; the CF emphasis remains indexed under P38.
 
 ## Lecture index
 - [[#P1 — Histology of the Respiratory System Review|P1 — Histology of the Respiratory System Review]]

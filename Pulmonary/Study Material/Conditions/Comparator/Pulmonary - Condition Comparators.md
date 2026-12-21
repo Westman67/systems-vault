@@ -58,7 +58,7 @@ flowchart LR
 
 ## 3. Coverage
 
-These seven pages synthesize conditions taught across `P1`–`P40` (`P16` remains intentionally provisional transcript-only and contributes no inferred diagnosis). Pair with [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Organisms Mentioned]] for taxonomic organism evidence and [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]] for pharmacotherapy.
+These seven pages synthesize conditions taught across `P1`–`P40`. `P16` is complete through the later P38 workshop that explicitly resolves its mystery patient as cystic fibrosis. Pair with [[Pulmonary/Other/Study Material/Organisms/Pulmonary - Organisms Mentioned|Organisms Mentioned]] for taxonomic organism evidence and [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]] for pharmacotherapy.
 
 ## Related
 

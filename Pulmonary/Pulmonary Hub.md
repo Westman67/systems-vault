@@ -10,7 +10,7 @@ cssclasses:
 # Pulmonary
 
 > [!info] Module setup
-> The Pulmonary module is the second block of the Year 2 Cardio–Pulmonary sequence. It covers respiratory histology and mechanics, lung volumes and spirometry, gas exchange and hypoxemia mechanisms, ventilatory control, chest imaging, sleep-disordered breathing, obstructive and restrictive lung diseases, pulmonary vascular disease and thoracic neoplasms, bacterial/viral/fungal pneumonias, upper-airway ENT and congenital anomalies, and acute respiratory failure. All **39 processed lectures (`P1`–`P40`, with `P22-23` combined)** are integrated across the Comprehensive Study Guide, Condition Comparators, Drug Comparator, Lectures in One Minute, Emphasized Exam Content, Completed Topics, and 14 Integration pathways (`P40` is RLS-only complete; `P16` remains intentionally provisional transcript-only).
+> The Pulmonary module is the second block of the Year 2 Cardio–Pulmonary sequence. It covers respiratory histology and mechanics, lung volumes and spirometry, gas exchange and hypoxemia mechanisms, ventilatory control, chest imaging, sleep-disordered breathing, obstructive and restrictive lung diseases, pulmonary vascular disease and thoracic neoplasms, bacterial/viral/fungal pneumonias, upper-airway ENT and congenital anomalies, and acute respiratory failure. All **39 processed lectures (`P1`–`P40`, with `P22-23` combined)** are integrated across the Comprehensive Study Guide, Condition Comparators, Drug Comparator, Lectures in One Minute, Emphasized Exam Content, Completed Topics, and 14 Integration pathways. `P16` is complete through its explicit P38 case resolution, and `P40` is RLS-only complete.
 
 ## Start here (Step 1 & Cumulative Review)
 
@@ -55,7 +55,7 @@ cssclasses:
 - [[Pulmonary/Lecture/P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes|P13 Pulmonary Problem Solving Exercise Part 1]]
 - [[Pulmonary/Lecture/P14 Introduction to Pulmonary Pathophysiology - Detailed Notes|P14 Introduction to Pulmonary Pathophysiology]]
 - [[Pulmonary/Lecture/P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes|P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care]]
-- [[Pulmonary/Lecture/P16 Mystery Illness Review Video - Detailed Notes|P16 Mystery Illness Review Video]] (Provisional — transcript only)
+- [[Pulmonary/Lecture/P16 Mystery Illness Review Video - Detailed Notes|P16 Mystery Illness Review Video]] (Complete — resolved by P38 workshop)
 - [[Pulmonary/Lecture/P17 Introduction to Respiratory Pathophysiology - Detailed Notes|P17 Introduction to Respiratory Pathophysiology]]
 - [[Pulmonary/Lecture/P18 Basic Interpretation of Chest X-Ray - Detailed Notes|P18 Basic Interpretation of Chest X-Ray]]
 - [[Pulmonary/Lecture/P19 Obstructive Diseases and Airway Diseases - Detailed Notes|P19 Obstructive Diseases and Airway Diseases]]
@@ -80,8 +80,8 @@ cssclasses:
 - [[Pulmonary/Lecture/P39 Clinical Pathology & Imaging - Interactive Workshop - Detailed Notes|P39 Clinical Pathology & Imaging - Interactive Workshop]]
 - [[Pulmonary/Lecture/P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology) - Detailed Notes|P40 Respiratory Medicine Clinical Case Studies - Restrictive Diseases (Pathophysiology)]] (RLS-only)
 
-> [!warning] P16 source limitation
-> [[Pulmonary/Lecture/P16 Mystery Illness Review Video - Detailed Notes|P16 Mystery Illness Review Video]] is intentionally transcript-only and provisional until its RLS or slides become available. Its final diagnosis is not inferred.
+> [!success] P16 diagnostic loop closed
+> [[Pulmonary/Lecture/P16 Mystery Illness Review Video - Detailed Notes|P16 Mystery Illness Review Video]] now combines the original history-and-physical transcript with the authentic P38 workshop that explicitly revisits the same patient and establishes cystic fibrosis.
 
 ## Assessments
 

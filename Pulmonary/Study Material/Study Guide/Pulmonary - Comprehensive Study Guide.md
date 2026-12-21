@@ -13,8 +13,8 @@ cssclasses:
 > [!info] How to use this guide
 > This is the canonical system-wide, subject-organized review for **P1–P40** (with P22–23 combined). Start here; use [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]], [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]], [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]], and [[Pulmonary/Study Material/Study Guide/Pulmonary - Lectures in One Minute|Lectures in One Minute]] for high-yield Step 1 drills; use completed Topics, Integration notes, Concepts, Drugs, and canonical detailed lecture notes for depth. The Running Study Guide remains the lecture-ordered audit trail.
 
-> [!warning] P16 source limitation
-> P16 is intentionally provisional and transcript-only. The encounter's history and examination are included, but missing slides, prior test results, and the final diagnosis are not inferred.
+> [!success] P16 case resolution
+> P16 is complete as a longitudinal case. Its history and examination come from the original video transcript, while the later P38 workshop explicitly supplies the withheld testing and confirms cystic fibrosis.
 
 
 ## Contents
@@ -352,7 +352,7 @@ Dullness alone cannot separate pneumonia from pleural fluid; fremitus can. Press
 
 P13 demonstrates anti-anchoring: smoking and prolonged expiration make obstruction plausible, but progressive dry cough, failed bronchodilators, basal fine crackles, reduced expansion, and rounded nails redirect toward a parenchymal/interstitial process. A prior clear radiograph does not veto progressive disease.
 
-P16 provides a transcript-only chronic productive-cough case. Recurrent infections, purulent sputum, one small hemoptysis episode, weight loss, exertional decline, and acquired clubbing raise concern for chronic structural or suppurative lung disease. Because the transcript ends before the prior-test review, the correct endpoint is a prioritized differential—not an inferred final diagnosis. See [[P16 Mystery Illness Review Video - Detailed Notes|P16 detailed notes]].
+P16 provides a chronic productive-cough case that is resolved later in P38. Recurrent infections, purulent sputum, one small hemoptysis episode, weight loss, exertional decline, low BMI, crackles, and acquired clubbing first localize chronic structural or suppurative lung disease. The P38 continuation then supplies diffuse bronchiectasis, mucoid *Pseudomonas*, sweat chloride of 96 and 99 mEq/L, and homozygous F508del, establishing cystic fibrosis. See [[P16 Mystery Illness Review Video - Detailed Notes|P16 detailed notes]] and [[P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes|P38 resolution]].
 
 P15 extends the evaluation to pleural fluid, tuberculosis, and prevention. Any positive Light criterion (pleural/serum protein >0.5, pleural/serum LDH >0.6, or pleural LDH > two-thirds the serum laboratory upper limit) makes an effusion exudative. TST and IGRA test immune sensitization but do not by themselves establish active tuberculosis.
 
@@ -837,7 +837,7 @@ Lecturer guidance is kept separate from ordinary high-yield synthesis so importa
 - [[Pulmonary - Emphasized Exam Content|Emphasized Exam Content]] — only verified statements that material is testable, crucial, or explicitly emphasized.
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Not Required|Not Required]] — only verified statements that material is not tested, need not be memorized, or is background only.
 
-Each running Topic also contains its own top-level `## Emphasized Exam Content` and `## Not Required` sections when that domain has routed items. P16 has no explicit guidance cues in its available transcript, so none were inferred.
+Each running Topic also contains its own top-level `## Emphasized Exam Content` and `## Not Required` sections when that domain has routed items. P16 itself has no explicit guidance cues; the later resolution workshop's verified CF cues remain attributed to P38.
 
 ## 27. Cross-lecture Integration frameworks
 

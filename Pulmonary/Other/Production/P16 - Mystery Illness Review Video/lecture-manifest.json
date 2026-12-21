@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "build_scope": "transcript-only",
+  "build_scope": "notes",
   "topic_exam_guidance_schema_version": 1,
   "pictures_by_lecture_schema_version": 1,
   "system": "Pulmonary",
@@ -15,8 +15,36 @@
       "mtime_ns": 1787684391493304210,
       "sha256": "1ba687850d966878161517ba13d0d1784ba937857f07084af0ce11a0a52ae3d4",
       "page_count": 4
+    },
+    {
+      "kind": "supplement",
+      "role": "later_case_resolution",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Extra.pdf",
+      "size": 433333,
+      "mtime_ns": 1789066701936008833,
+      "sha256": "7904c8b02acefb10e53093c2e7a0657d52269709a615d9ca90ac154f302196c7",
+      "page_count": 2
+    },
+    {
+      "kind": "rls",
+      "role": "later_case_resolution",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/P38 Mystery Illness Review Session - Interactive Workshop RLS.pdf",
+      "size": 4698846,
+      "mtime_ns": 1789066557964419369,
+      "sha256": "f3dd9cf04cbe595e135aaef1382841df1b3aa6030672752d8f65b32bf74eecac",
+      "page_count": 43
+    },
+    {
+      "kind": "transcript",
+      "role": "later_case_resolution",
+      "path": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Pulm/P38 Mystery Illness Review Session - Interactive Workshop Tran.pdf",
+      "size": 135501,
+      "mtime_ns": 1789217522182542652,
+      "sha256": "50ee75bfc4115aad7d3ff65e8650952a373c4ccf36f02a2b988d49e938eddf12",
+      "page_count": 52
     }
   ],
+  "source_slide_count": 43,
   "outputs": {
     "detailed_notes": "Pulmonary/Lecture/P16 Mystery Illness Review Video - Detailed Notes.md",
     "study_guide": "Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide.md",
@@ -38,16 +66,21 @@
   },
   "pictures_by_lecture": {
     "excluded": true,
-    "reason": "User requested a transcript-only provisional P16 build; no RLS or other visual professor source is available yet."
+    "reason": "P16 is a history-and-physical video. The later P38 case-resolution visuals remain indexed with the P38 lecture."
   },
   "validation": {
-    "status": "provisional_transcript_only",
+    "status": "complete",
     "source_review_complete": true,
     "topic_exam_guidance_complete": true,
     "unresolved_educational_units": 0,
     "source_hashes_verified": true,
     "downstream_notes_updated": true,
-    "checked_at": "2026-09-02T10:26:32-04:00"
+    "checked_at": "2026-12-20T19:39:36-05:00"
+  },
+  "case_resolution": {
+    "lecture_id": "P38",
+    "detailed_note": "Pulmonary/Lecture/P38 Mystery Illness Review Session - Interactive Workshop - Detailed Notes.md",
+    "relationship": "P38 explicitly revisits the P16 patient and supplies the withheld diagnostic testing, final diagnosis, physiology, and management."
   },
   "integration_candidates": [
     {
@@ -66,7 +99,6 @@
     }
   ],
   "omissions": [
-    "RLS and visual content were not supplied.",
-    "The final diagnosis and prior pulmonology test results are not disclosed in the available transcript and were not inferred."
+    "The P16 video itself stops before test review; the complete resolution is sourced from the later P38 workshop rather than inferred from the P16 transcript."
   ]
 }

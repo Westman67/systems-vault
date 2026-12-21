@@ -85,9 +85,9 @@ TST measures delayed hypersensitivity; IGRA measures antigen-stimulated interfer
 
 Polysomnography includes EEG, airflow, respiratory effort, and oxygenation. Home sleep apnea testing omits EEG, may overestimate sleep time and underestimate severity, and is best for uncomplicated patients with high pretest probability. Overnight oximetry raises suspicion but does not define the disorder. Continued effort during absent airflow supports OSA; absent effort supports CSA.
 
-## P16 provisional diagnostic endpoint
+## P16 diagnostic closure
 
-The transcript-only P16 case supplies a chronic productive-cough pattern with recurrent infection, hemoptysis, weight loss, functional decline, and acquired clubbing, but withholds prior results and the final diagnosis. Retrieve the missing tests and use targeted imaging, PFTs, microbiology, and other studies as indicated; do not infer a definitive disease from the transcript alone.
+The P16 encounter supplies a chronic productive-cough pattern with recurrent infection, hemoptysis, weight loss, functional decline, and acquired clubbing, then appropriately withholds a disease label until testing is reviewed. P38 explicitly completes the case: CT shows diffuse bronchiectasis and air trapping, BAL grows mucoid *Pseudomonas*, sweat chloride is 96/99 mEq/L, and homozygous F508del confirms cystic fibrosis.
 
 <!-- complete-system:late-material:start -->
 ## Restrictive and interstitial evaluation

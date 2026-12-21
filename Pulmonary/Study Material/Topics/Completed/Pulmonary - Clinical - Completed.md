@@ -49,7 +49,7 @@ Dullness with increased fremitus supports connected consolidation; dullness with
 
 P13 demonstrates that smoking history and mildly prolonged expiration make COPD plausible but not proven. Failed bronchodilators, progressive dry cough, basal crackles, reduced expansion, and rounded nails should redirect the differential. A prior “clear” chest radiograph does not veto progressive disease.
 
-P16 adds a different chronic pattern: purulent sputum, recurrent childhood respiratory infections, two pneumonias, hemoptysis, weight loss, exertional decline, and acquired clubbing suggest chronic structural or suppurative disease. Because only the transcript is available and the final results are withheld, preserve uncertainty rather than naming cystic fibrosis, bronchiectasis, malignancy, or another diagnosis.
+P16 adds a different chronic pattern: purulent sputum, recurrent childhood respiratory infections, two pneumonias, hemoptysis, weight loss, exertional decline, and acquired clubbing suggest chronic structural or suppurative disease. The initial visit preserves uncertainty appropriately; P38 later supplies diffuse bronchiectasis, mucoid *Pseudomonas*, sweat chloride 96/99 mEq/L, and homozygous F508del, confirming cystic fibrosis.
 
 ## Obstructive disease presentations and consequences
 

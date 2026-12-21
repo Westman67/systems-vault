@@ -16,7 +16,7 @@ cssclasses:
 > [!caution] Lecturer-provided exclusions
 > These exclusions are narrow study-priority instructions. They do not remove the underlying teaching from the vault, and any stated qualifier still applies.
 
-**Indexed lecture sections:** P2, P5, P6, P7, P8, P10, P20, P21, P22-23, P31, P32, P36, P37. This index collects recorded lecturer guidance; absence from the index is not an exam exclusion. P16 has a lecture note and manifest but remains provisional and transcript-only; its missing slides and final diagnosis are not inferred.
+**Indexed lecture sections:** P2, P5, P6, P7, P8, P10, P20, P21, P22-23, P31, P32, P36, P37. This index collects recorded lecturer guidance; absence from the index is not an exam exclusion. P16 is complete through the later P38 case resolution, and neither session supplies a separate P16 exclusion cue.
 
 ## Lecture index
 - [[#P2 — Structure and Volumes|P2 — Structure and Volumes]]

@@ -28,7 +28,7 @@ Each lecture has one canonical detailed note. The opening provides rapid orienta
 | P13 | [[Pulmonary/Lecture/P13 Pulmonary Problem Solving Exercise Part 1 - Detailed Notes\|Pulmonary Problem Solving Exercise Part 1]] | Complete |
 | P14 | [[Pulmonary/Lecture/P14 Introduction to Pulmonary Pathophysiology - Detailed Notes\|Introduction to Pulmonary Pathophysiology]] | Complete |
 | P15 | [[Pulmonary/Lecture/P15 Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care - Detailed Notes\|Approach to the Patient with Respiratory Disease and Pulmonary Preventative Care]] | Complete |
-| P16 | [[Pulmonary/Lecture/P16 Mystery Illness Review Video - Detailed Notes\|Mystery Illness Review Video]] | Provisional (transcript only) |
+| P16 | [[Pulmonary/Lecture/P16 Mystery Illness Review Video - Detailed Notes\|Mystery Illness Review Video]] | Complete — resolved by P38 workshop |
 | P17 | [[Pulmonary/Lecture/P17 Introduction to Respiratory Pathophysiology - Detailed Notes\|Introduction to Respiratory Pathophysiology]] | Complete |
 | P18 | [[Pulmonary/Lecture/P18 Basic Interpretation of Chest X-Ray - Detailed Notes\|Basic Interpretation of Chest X-Ray]] | Complete |
 | P19 | [[Pulmonary/Lecture/P19 Obstructive Diseases and Airway Diseases - Detailed Notes\|Obstructive Diseases and Airway Diseases]] | Complete |
