@@ -1,0 +1,18 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "bucket": "text",
+    "class": "text",
+    "cssclasses": "multitext",
+    "exam_priority": "text",
+    "exam_unit": "text",
+    "lecture_id": "text",
+    "source_manifest": "text",
+    "status": "text",
+    "system": "text",
+    "tags": "tags",
+    "title": "text",
+    "type": "text",
+    "updated": "datetime"
+  }
+}

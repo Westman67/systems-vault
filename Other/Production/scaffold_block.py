@@ -4,7 +4,7 @@ Scaffold a new medical-school block inside Systems Vault following Next-Block Bl
 
 Usage:
   python3 scaffold_block.py "GI" --dry-run
-  python3 scaffold_block.py "GI" --external-sources "/Users/chriselwell/Desktop/GI/Lectures" --external-pictures "/Users/chriselwell/Desktop/GI Pictures"
+  python3 scaffold_block.py "GI" --external-sources "/path/to/GI/Lectures" --external-pictures "/path/to/GI Pictures"
   python3 scaffold_block.py "Neuro" --update-bookmarks
 """
 
@@ -13,7 +13,7 @@ import json
 import sys
 from pathlib import Path
 
-CONTENT_ROOT = Path("/Users/chriselwell/Desktop/Systems Vault/Systems Vault")
+CONTENT_ROOT = Path(__file__).resolve().parents[2]
 OUTER_VAULT = CONTENT_ROOT.parent
 
 
@@ -287,8 +287,8 @@ def main() -> int:
         print("Error: pass an actual block name (e.g., GI, Neuro) without slashes or placeholder brackets.", file=sys.stderr)
         return 1
 
-    ext_sources = args.external_sources or f"/Users/chriselwell/Desktop/{system}/Lectures/"
-    ext_pictures = args.external_pictures or f"/Users/chriselwell/Desktop/{system} Pictures/"
+    ext_sources = args.external_sources or str(Path.home() / "Desktop" / system / "Lectures")
+    ext_pictures = args.external_pictures or str(Path.home() / "Desktop" / f"{system} Pictures")
 
     sdir = CONTENT_ROOT / system
     extra_dirs = [

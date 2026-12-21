@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 650" width="980" height="650" font-family="Helvetica, Arial, sans-serif">
+<rect width="980" height="650" fill="#ffffff"/>
+<rect x="10" y="40" width="230" height="470" rx="0" fill="#f0f9ff" stroke="#f0f9ff" stroke-width="1"/>
+<rect x="690" y="40" width="280" height="470" rx="0" fill="#f5f3ff" stroke="#f5f3ff" stroke-width="1"/>
+<rect x="250" y="40" width="430" height="470" rx="14" fill="#fefce8" stroke="#a16207" stroke-width="3"/>
+<text x="125" y="50" font-size="14" fill="#0369a1" text-anchor="middle" font-weight="700">
+<tspan x="125" dy="14.0">TUBULAR LUMEN</tspan>
+<tspan x="125" dy="17.5">(filtrate)</tspan>
+</text>
+<text x="465" y="50" font-size="15" fill="#92400e" text-anchor="middle" font-weight="700">
+<tspan x="465" dy="15.0">PROXIMAL TUBULE CELL</tspan>
+</text>
+<text x="830" y="50" font-size="14" fill="#6d28d9" text-anchor="middle" font-weight="700">
+<tspan x="830" dy="14.0">INTERSTITIUM /</tspan>
+<tspan x="830" dy="17.5">PERITUBULAR BLOOD</tspan>
+</text>
+<rect x="215.0" y="130.0" width="70" height="40" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<text x="250.0" y="142.1875" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="250.0" dy="12.5">SGLT1/2</tspan>
+</text>
+<rect x="645.0" y="130.0" width="70" height="40" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<text x="680.0" y="142.1875" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="680.0" dy="12.5">GLUT1/2</tspan>
+</text>
+<polyline points="80,150 213,150" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="202.6,155.0 213.0,150.0 202.6,145.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="146" y="122" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="146" dy="13.0">Na⁺ + glucose</tspan>
+</text>
+<polyline points="287,150 643,150" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="632.6,155.0 643.0,150.0 632.6,145.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="717,150 850,150" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="839.6,155.0 850.0,150.0 839.6,145.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="785" y="122" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="785" dy="13.0">glucose</tspan>
+</text>
+<rect x="215.0" y="225.0" width="70" height="40" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<text x="250.0" y="237.1875" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="250.0" dy="12.5">NHE3</tspan>
+</text>
+<polyline points="80,233 213,233" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="202.6,238.0 213.0,233.0 202.6,228.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="146" y="206" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="146" dy="13.0">Na⁺</tspan>
+</text>
+<polyline points="213,258 80,258" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90.4,253.0 80.0,258.0 90.4,263.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="146" y="264" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="146" dy="13.0">H⁺</tspan>
+</text>
+<polyline points="287,233 400,233" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="389.6,238.0 400.0,233.0 389.6,228.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="400,258 287,258" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="297.4,253.0 287.0,258.0 297.4,263.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<rect x="638.0" y="219.0" width="84" height="52" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<text x="680.0" y="229.375" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="680.0" dy="12.5">Na⁺/K⁺-</tspan>
+<tspan x="680.0" dy="15.625">ATPase</tspan>
+</text>
+<polyline points="500,233 638,233" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="627.6,238.0 638.0,233.0 627.6,228.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="722,233 850,233" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="839.6,238.0 850.0,233.0 839.6,228.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="786" y="206" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="786" dy="13.0">3 Na⁺</tspan>
+</text>
+<polyline points="850,262 722,262" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="732.4,257.0 722.0,262.0 732.4,267.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="638,262 500,262" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="510.4,257.0 500.0,262.0 510.4,267.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="786" y="268" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="786" dy="13.0">2 K⁺</tspan>
+</text>
+<rect x="28" y="330" width="192" height="62" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="124.0" y="345.375" font-size="12.5" fill="#111827" text-anchor="middle">
+<tspan x="124.0" dy="12.5">Luminal CA 4/14</tspan>
+<tspan x="124.0" dy="15.625">H⁺ + HCO₃⁻ → CO₂ + H₂O</tspan>
+</text>
+<polyline points="220,361 352,361" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="341.6,366.0 352.0,361.0 341.6,356.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="290" y="336" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="290" dy="13.0">CO₂</tspan>
+</text>
+<rect x="354" y="330" width="192" height="62" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="450.0" y="345.375" font-size="12.5" fill="#111827" text-anchor="middle">
+<tspan x="450.0" dy="12.5">Cytosolic CA 2</tspan>
+<tspan x="450.0" dy="15.625">CO₂ + H₂O → H⁺ + HCO₃⁻</tspan>
+</text>
+<polyline points="400,330 372,276" fill="none" stroke="#6b7280" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polygon points="379.5,281.6 372.0,276.0 372.3,285.4" fill="#6b7280" stroke="#6b7280" stroke-width="1" stroke-linejoin="round"/>
+<rect x="632.0" y="335.0" width="96" height="52" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<text x="680.0" y="345.375" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="680.0" dy="12.5">NBC</tspan>
+<tspan x="680.0" dy="15.625">Na⁺/3HCO₃⁻</tspan>
+</text>
+<polyline points="546,361 631,361" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="620.6,366.0 631.0,361.0 620.6,356.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="588" y="336" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="588" dy="13.0">HCO₃⁻</tspan>
+</text>
+<polyline points="729,361 850,361" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="839.6,366.0 850.0,361.0 839.6,356.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="790" y="334" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="790" dy="12.5">Na⁺ + 3HCO₃⁻</tspan>
+</text>
+<rect x="215.0" y="420.0" width="70" height="40" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<text x="250.0" y="432.1875" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="250.0" dy="12.5">AQP1</tspan>
+</text>
+<rect x="645.0" y="420.0" width="70" height="40" rx="8" fill="#ffffff" stroke="#6366f1" stroke-width="3"/>
+<text x="680.0" y="432.1875" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="680.0" dy="12.5">AQP1</tspan>
+</text>
+<polyline points="80,440 213,440" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="202.6,445.0 213.0,440.0 202.6,435.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="146" y="412" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="146" dy="13.0">H₂O</tspan>
+</text>
+<polyline points="287,440 643,440" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="632.6,445.0 643.0,440.0 632.6,435.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="717,440 850,440" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="839.6,445.0 850.0,440.0 839.6,435.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="785" y="412" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="785" dy="13.0">H₂O</tspan>
+</text>
+<text x="465" y="472" font-size="12.5" fill="#92400e" text-anchor="middle">
+<tspan x="465" dy="12.5">Basolateral Na⁺/K⁺-ATPase keeps cell Na⁺ low</tspan>
+<tspan x="465" dy="15.625">and drives much apical secondary transport</tspan>
+</text>
+<rect x="10" y="530" width="960" height="106" rx="10" fill="#f8fafc" stroke="#9ca3af" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="30" y="540" font-size="14.5" fill="#111827" text-anchor="start" font-weight="700">
+<tspan x="30" dy="14.5">Paracellular route (past the tight junctions)</tspan>
+</text>
+<polyline points="40,590 940,590" fill="none" stroke="#6b7280" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polygon points="929.6,595.0 940.0,590.0 929.6,585.0" fill="#6b7280" stroke="#6b7280" stroke-width="1" stroke-linejoin="round"/>
+<text x="30" y="604" font-size="12.5" fill="#111827" text-anchor="start">
+<tspan x="30" dy="12.5">Water follows Na⁺ (~25% paracellular)   ·   ~80% of Cl⁻ uptake, mainly later (the other ~20% is formate/oxalate-linked transcellular)   ·   ~65% of filtered K⁺ by solvent drag</tspan>
+</text>
+</svg>

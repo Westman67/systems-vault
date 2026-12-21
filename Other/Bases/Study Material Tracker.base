@@ -1,7 +1,6 @@
 filters:
   and:
     - 'file.ext == "md"'
-    - 'file.inFolder("Systems Vault")'
 
 properties:
   note.system:

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" font-family="Helvetica, Arial, sans-serif">
+<rect width="1100" height="640" fill="#ffffff"/>
+<rect x="10" y="10" width="1080" height="325" rx="0" fill="#f0f9ff" stroke="#f0f9ff" stroke-width="1"/>
+<rect x="10" y="335" width="1080" height="295" rx="0" fill="#f5f3ff" stroke="#f5f3ff" stroke-width="1"/>
+<text x="1080" y="14" font-size="14" fill="#0369a1" text-anchor="end" font-weight="700">
+<tspan x="1080" dy="14.0">CORTEX</tspan>
+</text>
+<text x="20" y="342" font-size="14" fill="#6d28d9" text-anchor="start" font-weight="700">
+<tspan x="20" dy="14.0">MEDULLA</tspan>
+</text>
+<ellipse cx="300" cy="95" rx="45" ry="45" fill="#fde68a" stroke="#374151" stroke-width="2"/>
+<text x="300" y="87" font-size="13" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="300" dy="13.0">Glom</tspan>
+</text>
+<rect x="270" y="140" width="60" height="195" rx="22" fill="#bfdbfe" stroke="#374151" stroke-width="2"/>
+<text x="300" y="228" font-size="15" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="300" dy="15.0">PCT</tspan>
+</text>
+<rect x="290" y="335" width="20" height="175" rx="6" fill="#ddd6fe" stroke="#374151" stroke-width="2"/>
+<rect x="290" y="490" width="200" height="30" rx="12" fill="#ddd6fe" stroke="#374151" stroke-width="2"/>
+<rect x="470" y="200" width="20" height="320" rx="6" fill="#a7f3d0" stroke="#374151" stroke-width="2"/>
+<rect x="470" y="160" width="215" height="40" rx="18" fill="#fde68a" stroke="#374151" stroke-width="2"/>
+<text x="578" y="170" font-size="15" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="578" dy="15.0">DCT</tspan>
+</text>
+<rect x="675" y="160" width="40" height="440" rx="14" fill="#fecaca" stroke="#374151" stroke-width="2"/>
+<text x="695" y="380" font-size="15" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="695" dy="15.0">C</tspan>
+<tspan x="695" dy="18.75">D</tspan>
+</text>
+<polyline points="300,262 300,300" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="295.9,291.5 300.0,300.0 304.1,291.5" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="300,380 300,430" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="295.9,421.5 300.0,430.0 304.1,421.5" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="480,440 480,380" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="484.1,388.5 480.0,380.0 475.9,388.5" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="500,180 540,180" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="531.5,184.1 540.0,180.0 531.5,175.9" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="695,470 695,520" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="690.9,511.5 695.0,520.0 699.1,511.5" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<rect x="20" y="148" width="240" height="115.875" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="29" y="157" font-size="13.5" fill="#111827" text-anchor="start" font-weight="700">
+<tspan x="29" dy="13.5">Proximal tubule</tspan>
+</text>
+<text x="29" y="176.875" font-size="12" fill="#111827" text-anchor="start">
+<tspan x="29" dy="12.0">Acetazolamide: carbonic anhydrase</tspan>
+<tspan x="29" dy="15.0">inhibitor → less H⁺ recycling and</tspan>
+<tspan x="29" dy="15.0">NHE3-linked HCO₃⁻ recovery →</tspan>
+<tspan x="29" dy="15.0">bicarbonaturia, alkaline urine,</tspan>
+<tspan x="29" dy="15.0">hyperchloremic acidosis, K⁺ wasting</tspan>
+</text>
+<polyline points="260,235 270,235" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="372" width="240" height="100.275" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+<text x="29" y="381" font-size="13.5" fill="#111827" text-anchor="start" font-weight="700">
+<tspan x="29" dy="13.5">Osmotic agent</tspan>
+</text>
+<text x="29" y="400.875" font-size="12" fill="#111827" text-anchor="start">
+<tspan x="29" dy="12.0">IV mannitol: filtered, unreabsorbed;</tspan>
+<tspan x="29" dy="15.0">holds tubular water; osmotic diuresis</tspan>
+<tspan x="29" dy="15.0">strongest in water-permeable</tspan>
+<tspan x="29" dy="15.0">segments; watch volume depletion</tspan>
+</text>
+<polyline points="260,420 290,420" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="500" y="232" width="175" height="156.85000000000002" rx="8" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+<text x="509" y="241" font-size="13" fill="#111827" text-anchor="start" font-weight="700">
+<tspan x="509" dy="13.0">Thick ascending limb</tspan>
+</text>
+<text x="509" y="260.25" font-size="11.5" fill="#111827" text-anchor="start">
+<tspan x="509" dy="11.5">Loop agents block NKCC2:</tspan>
+<tspan x="509" dy="14.375">lose K⁺ recycling and</tspan>
+<tspan x="509" dy="14.375">lumen-positive Ca²⁺/Mg²⁺</tspan>
+<tspan x="509" dy="14.375">uptake; strong NaCl + Ca²⁺/</tspan>
+<tspan x="509" dy="14.375">Mg²⁺ loss; impaired dilution</tspan>
+<tspan x="509" dy="14.375">and concentration</tspan>
+<tspan x="509" dy="14.375">Ethacrynic acid: non-</tspan>
+<tspan x="509" dy="14.375">sulfonamide exception</tspan>
+</text>
+<polyline points="490,330 500,330" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="410" y="18" width="268" height="84.67500000000001" rx="8" fill="#ffffff" stroke="#ca8a04" stroke-width="2"/>
+<text x="419" y="27" font-size="13.5" fill="#111827" text-anchor="start" font-weight="700">
+<tspan x="419" dy="13.5">Distal convoluted tubule</tspan>
+</text>
+<text x="419" y="46.875" font-size="12" fill="#111827" text-anchor="start">
+<tspan x="419" dy="12.0">Thiazides block NCC: lower urine</tspan>
+<tspan x="419" dy="15.0">Ca²⁺; impaired dilution, concentrating</tspan>
+<tspan x="419" dy="15.0">ability retained</tspan>
+</text>
+<polyline points="578,102.67500000000001 578,160" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="740" y="150" width="340" height="162.675" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="749" y="159" font-size="13.5" fill="#111827" text-anchor="start" font-weight="700">
+<tspan x="749" dy="13.5">Collecting duct</tspan>
+</text>
+<text x="749" y="178.875" font-size="12" fill="#111827" text-anchor="start">
+<tspan x="749" dy="12.0">Amiloride, triamterene: block apical</tspan>
+<tspan x="749" dy="15.0">   ENaC directly</tspan>
+<tspan x="749" dy="15.0">Spironolactone, eplerenone,</tspan>
+<tspan x="749" dy="15.0">   finerenone: oppose aldosterone</tspan>
+<tspan x="749" dy="15.0">   (mineralocorticoid-receptor) signaling</tspan>
+<tspan x="749" dy="15.0">Both spare K⁺/H⁺; hyperkalemia and</tspan>
+<tspan x="749" dy="15.0">acidosis possible; Liddle logic</tspan>
+<tspan x="749" dy="15.0">favors direct ENaC blockade</tspan>
+</text>
+<polyline points="715,300 740,300" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="740" y="420" width="340" height="70" rx="8" fill="#fff3c4" stroke="#d4a017" stroke-width="2"/>
+<text x="910.0" y="432.5" font-size="12" fill="#111827" text-anchor="middle">
+<tspan x="910.0" dy="12.0">Distal Na⁺ delivery ↑ after upstream block:</tspan>
+<tspan x="910.0" dy="15.0">flow-dependent K⁺ secretion and α-intercalated</tspan>
+<tspan x="910.0" dy="15.0">H⁺ secretion favor hypokalemic alkalosis</tspan>
+</text>
+<ellipse cx="300" cy="195" rx="13" ry="13" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="300" y="184" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">
+<tspan x="300" dy="22.0">×</tspan>
+</text>
+<ellipse cx="480" cy="265" rx="13" ry="13" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="480" y="254" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">
+<tspan x="480" dy="22.0">×</tspan>
+</text>
+<ellipse cx="640" cy="180" rx="13" ry="13" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="640" y="169" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">
+<tspan x="640" dy="22.0">×</tspan>
+</text>
+<ellipse cx="695" cy="270" rx="13" ry="13" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="695" y="259" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">
+<tspan x="695" dy="22.0">×</tspan>
+</text>
+<rect x="30" y="548" width="625" height="70" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="342.5" y="566.75" font-size="13" fill="#111827" text-anchor="middle">
+<tspan x="342.5" dy="13.0">Red × marks the primary site of each class</tspan>
+<tspan x="342.5" dy="16.25">Combination (loop + thiazide) can overcome resistance while compounding K⁺ loss</tspan>
+</text>
+</svg>

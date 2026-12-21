@@ -5,7 +5,9 @@
 # Dry-run by default. Pass --apply to perform the backup + copy + sync.
 set -euo pipefail
 
-LOCAL_SKILLS="/Users/chriselwell/Desktop/Systems Vault/.claude/skills"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+CONTENT_ROOT="$(cd "${SCRIPT_DIR}/../../.." && pwd)"
+LOCAL_SKILLS="$(cd "${CONTENT_ROOT}/.." && pwd)/.claude/skills"
 GLOBAL_SKILLS="${HOME}/.config/skillshare/skills"
 BACKUP_DIR="${HOME}/.local/share/vault-skill-backups/$(date +%Y%m%d-%H%M%S)-post-endo"
 

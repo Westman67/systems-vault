@@ -1,0 +1,28 @@
+name: Build private study site
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: Other/Publishing/requirements-site.txt
+      - run: pip install -r Other/Publishing/requirements-site.txt
+      - run: bash Other/Publishing/build_site.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: systems-vault-site
+          path: .site/
+          if-no-files-found: error
+
+# This workflow intentionally builds an artifact only. It does not publish
+# GitHub Pages, because Pages visibility may differ from repository visibility.

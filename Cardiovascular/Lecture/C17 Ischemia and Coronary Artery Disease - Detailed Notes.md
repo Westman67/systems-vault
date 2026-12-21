@@ -45,8 +45,7 @@ cssclasses:
 > **Gregg M. Lanier, MD** (Director of Pulmonary Hypertension; Program Director, Heart Failure
 > Fellowship, Westchester Medical Center) — **Part 2 of the same six-part "Introduction to
 > Clinical Cardiology" arc** as
-> [[C15-1 - Clinical Cardiology - Introduction and Pathophysiology of Heart Failure|C15 (Part 1,
-> heart failure)]] (Part 3: HF treatment; Part 4: arrhythmias; Part 5: HTN/valvular disease/
+> [[Cardiovascular/Lecture/C15 Heart Failure Introduction and Pathophysiology - Detailed Notes|C15 (Part 1, heart failure)]] (Part 3: HF treatment; Part 4: arrhythmias; Part 5: HTN/valvular disease/
 > hyperlipidemia; Part 6: aortic disease and cases — not supplied). Highly interactive, Socratic
 > session; the transcript preserves the lecturer's cold-call Q&A, which is kept below wherever it
 > adds a teaching point not on the slides. Sources embedded at the bottom.

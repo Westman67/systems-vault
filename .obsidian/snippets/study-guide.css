@@ -1,0 +1,160 @@
+/* Medical study-guide layout, scoped to notes with `cssclasses: study-guide`
+   (and backward-compatible with legacy `cssclasses: renal-guide`).
+   Print/PDF styling remains separate from the adjustable screen accent.
+@settings
+name: Medical study guide
+id: medical-study-guide
+settings:
+  -
+    id: study-guide-accent
+    title: Heading accent
+    description: Color for section dividers in study-guide notes.
+    type: variable-color
+    format: hex
+    default: '#6366f1'
+*/
+:is(.study-guide, .renal-guide) {
+  --study-guide-ink: #111827;
+}
+:is(.study-guide, .renal-guide) table { font-size: 0.92em; border-collapse: collapse; margin: 0.6em 0; width: 100%; }
+:is(.study-guide, .renal-guide) table th,
+:is(.study-guide, .renal-guide) table td { padding: 3px 8px; line-height: 1.35; vertical-align: top; }
+:is(.study-guide, .renal-guide) table th { background: #eaf2ff; color: var(--study-guide-ink); font-weight: 700; }
+:is(.study-guide, .renal-guide) table tbody tr:nth-child(even) td { background: rgba(99, 102, 241, 0.04); }
+/* image-only tables (figure rows) carry no table chrome */
+:is(.study-guide, .renal-guide) table:has(img) th,
+:is(.study-guide, .renal-guide) table:has(img) td { background: transparent; border: none; text-align: center; vertical-align: top; }
+:is(.study-guide, .renal-guide) table:has(img) tbody tr:nth-child(even) td { background: transparent; }
+:is(.study-guide, .renal-guide) table:has(img) td { font-size: 0.85em; color: #4b5563; }
+:is(.study-guide, .renal-guide) table img { max-width: 100%; height: auto; }
+:is(.study-guide, .renal-guide) h2 { margin-top: 1.4em; border-bottom: 2px solid var(--study-guide-accent, var(--renal-guide-accent, #6366f1)); padding-bottom: 2px; }
+:is(.study-guide, .renal-guide) h3 { margin-top: 1.1em; }
+:is(.study-guide, .renal-guide) .callout { margin: 0.6em 0; }
+:is(.study-guide, .renal-guide) .callout ul { margin: 0.2em 0; }
+:is(.study-guide, .renal-guide) p > em:only-child { font-size: 0.88em; color: #4b5563; }
+/* dark mode: lighten the gray metadata text (captions, subtitles, figure-table cells); print stays dark gray */
+.theme-dark :is(.study-guide, .renal-guide) p > em:only-child,
+.theme-dark :is(.study-guide, .renal-guide) table:has(img) td { color: #b8c0cc; }
+@media print {
+  .theme-dark :is(.study-guide, .renal-guide) p > em:only-child,
+  .theme-dark :is(.study-guide, .renal-guide) table:has(img) td { color: #4b5563; }
+}
+:is(.study-guide, .renal-guide) .block-language-tikz,
+:is(.study-guide, .renal-guide) .block-language-tikz svg { display: block; margin: 0.4em auto; max-width: 100%; height: auto; }
+:is(.study-guide, .renal-guide) .block-language-mermaid { margin: 0.4em auto; }
+:is(.study-guide, .renal-guide) .internal-embed img { display: block; margin-left: auto; margin-right: auto; }
+
+@media print {
+  /* keep each unit whole */
+  :is(.study-guide, .renal-guide) table,
+  :is(.study-guide, .renal-guide) .callout,
+  :is(.study-guide, .renal-guide) .block-language-mermaid,
+  :is(.study-guide, .renal-guide) .block-language-tikz,
+  :is(.study-guide, .renal-guide) mjx-container[display="true"],
+  :is(.study-guide, .renal-guide) img,
+  :is(.study-guide, .renal-guide) svg,
+  :is(.study-guide, .renal-guide) tr,
+  :is(.study-guide, .renal-guide) pre { break-inside: avoid; page-break-inside: avoid; }
+
+  /* long tables may break between rows (rows stay whole, header repeats) */
+  :is(.study-guide, .renal-guide) table:has(tbody tr:nth-child(6)) { break-inside: auto; page-break-inside: auto; }
+  :is(.study-guide, .renal-guide) thead { display: table-header-group; }
+  :is(.study-guide, .renal-guide) tr { break-inside: avoid; }
+
+  /* keep headings and figures with what follows (inner element and Obsidian wrapper) */
+  :is(.study-guide, .renal-guide) h1, :is(.study-guide, .renal-guide) h2, :is(.study-guide, .renal-guide) h3, :is(.study-guide, .renal-guide) h4,
+  :is(.study-guide, .renal-guide) .el-h1, :is(.study-guide, .renal-guide) .el-h2, :is(.study-guide, .renal-guide) .el-h3, :is(.study-guide, .renal-guide) .el-h4 { break-after: avoid; page-break-after: avoid; }
+  :is(.study-guide, .renal-guide) .el-h2, :is(.study-guide, .renal-guide) .el-h3, :is(.study-guide, .renal-guide) .el-h4 { break-inside: avoid; }
+  :is(.study-guide, .renal-guide) .el-pre:has(.mermaid),
+  :is(.study-guide, .renal-guide) .el-pre:has(.block-language-mermaid),
+  :is(.study-guide, .renal-guide) .el-pre:has(.block-language-tikz),
+  :is(.study-guide, .renal-guide) .el-p:has(.internal-embed),
+  :is(.study-guide, .renal-guide) .el-div:has(> .math-block),
+  :is(.study-guide, .renal-guide) .el-p:has(mjx-container[display="true"]) { break-after: avoid; page-break-after: avoid; }
+  :is(.study-guide, .renal-guide) .math-block, :is(.study-guide, .renal-guide) .el-div:has(> .callout), :is(.study-guide, .renal-guide) .mermaid { break-inside: avoid; page-break-inside: avoid; }
+
+  /* a short lead-in list line stays with the table or figure it introduces */
+  :is(.study-guide, .renal-guide) .el-p, :is(.study-guide, .renal-guide) li { orphans: 3; widows: 3; }
+
+  /* compact rhythm for print */
+  :is(.study-guide, .renal-guide) p { margin-top: 0.35em; margin-bottom: 0.35em; }
+  :is(.study-guide, .renal-guide) li { margin-top: 0.1em; margin-bottom: 0.1em; line-height: 1.4; }
+  :is(.study-guide, .renal-guide) ul { margin-top: 0.25em; margin-bottom: 0.25em; }
+  :is(.study-guide, .renal-guide) mjx-container[display="true"] { margin: 0.35em 0 !important; }
+  :is(.study-guide, .renal-guide) h2 { margin-top: 1.1em; }
+  :is(.study-guide, .renal-guide) h3 { margin-top: 0.9em; }
+  :is(.study-guide, .renal-guide) h4 { margin-top: 0.7em; margin-bottom: 0.15em; }
+  :is(.study-guide, .renal-guide) table { margin: 0.45em 0; }
+
+  :is(.study-guide, .renal-guide) table th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  :is(.study-guide, .renal-guide) img, :is(.study-guide, .renal-guide) svg { max-width: 100%; height: auto; }
+}
+
+/* Conditions Study Review badges (Kind and Role) */
+:is(.study-guide, .renal-guide) .cond-kind, :is(.study-guide, .renal-guide) .cond-role {
+  display: inline-block; font-size: 0.74em; font-weight: 600; letter-spacing: 0.03em;
+  line-height: 1.1; padding: 2px 9px; margin: 2px 6px 6px 0; border-radius: 999px;
+  border: 1px solid transparent; text-transform: uppercase;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+:is(.study-guide, .renal-guide) .cond-kind { background: #eef2ff; color: #3730a3; border-color: #c7d2fe; text-transform: none; font-weight: 500; }
+:is(.study-guide, .renal-guide) .cond-role.core { background: #dcfce7; color: #166534; border-color: #86efac; }
+:is(.study-guide, .renal-guide) .cond-role.comparator { background: #fef3c7; color: #854d0e; border-color: #fcd34d; }
+:is(.study-guide, .renal-guide) .cond-role.incidental { background: #f1f5f9; color: #475569; border-color: #cbd5e1; }
+:is(.study-guide, .renal-guide) .cond-role.distractor { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+.theme-dark :is(.study-guide, .renal-guide) .cond-kind { background: #1e1b4b; color: #c7d2fe; border-color: #3730a3; }
+.theme-dark :is(.study-guide, .renal-guide) .cond-role.core { background: #14532d; color: #bbf7d0; border-color: #166534; }
+.theme-dark :is(.study-guide, .renal-guide) .cond-role.comparator { background: #451a03; color: #fde68a; border-color: #854d0e; }
+.theme-dark :is(.study-guide, .renal-guide) .cond-role.incidental { background: #1e293b; color: #cbd5e1; border-color: #475569; }
+.theme-dark :is(.study-guide, .renal-guide) .cond-role.distractor { background: #450a0a; color: #fecaca; border-color: #991b1b; }
+:is(.study-guide, .renal-guide) h3 + p .cond-kind { margin-top: 0; }
+@media print { :is(.study-guide, .renal-guide) h3 { break-after: avoid; } :is(.study-guide, .renal-guide) h3 + p { break-after: avoid; } }
+
+:is(.study-guide, .renal-guide) .cond-lects, :is(.study-guide, .renal-guide) .cond-aka { display: inline-block; font-size: 0.8em; color: var(--text-muted); margin: 0 0.5em 0.4em 0; }
+:is(.study-guide, .renal-guide) .cond-aka { font-style: italic; }
+@media print { :is(.study-guide, .renal-guide) .cond-lects, :is(.study-guide, .renal-guide) .cond-aka { color: #475569; } }
+
+/* Center single images and their captions (images inside table cells are already centered by the table) */
+:is(.study-guide, .renal-guide) p:has(> .internal-embed.image-embed),
+:is(.study-guide, .renal-guide) p:has(> .internal-embed.image-embed) + p:has(> em:only-child) { text-align: center; }
+:is(.study-guide, .renal-guide) p > .internal-embed.image-embed { display: block; margin-left: auto; margin-right: auto; text-align: center; }
+:is(.study-guide, .renal-guide) p > .internal-embed.image-embed img { display: inline-block; margin-left: auto; margin-right: auto; }
+.markdown-source-view.mod-cm6 :is(.study-guide, .renal-guide) .cm-line:has(.internal-embed.image-embed), .markdown-source-view.mod-cm6:is(.study-guide, .renal-guide) .cm-line:has(.internal-embed.image-embed) { text-align: center; }
+@media print {
+  :is(.study-guide, .renal-guide) p:has(> .internal-embed.image-embed),
+  :is(.study-guide, .renal-guide) p:has(> .internal-embed.image-embed) + p:has(> em:only-child) { text-align: center; }
+}
+
+/* Full-width layout: let study-guide notes fill the pane instead of the readable-line-length column */
+.markdown-source-view.mod-cm6.study-guide .cm-sizer > .cm-contentContainer,
+.markdown-source-view.mod-cm6.study-guide .cm-content,
+.markdown-preview-view.study-guide .markdown-preview-sizer,
+.markdown-preview-view.study-guide .markdown-preview-sizer.markdown-preview-section {
+  max-width: none !important;
+  width: 100% !important;
+}
+.markdown-source-view.mod-cm6.study-guide .cm-content > * { max-width: none !important; }
+
+/* Responsive figures: 2 photos wide when the pane is wide, 1 wide when it is narrow.
+   Pair figures as a two-column image table (images in the header row, captions in the next row).
+   The pane (not the window) is the container, so splitting or collapsing panes also reflows. */
+.markdown-preview-view:is(.study-guide, .renal-guide),
+.markdown-source-view.mod-cm6:is(.study-guide, .renal-guide) { container-type: inline-size; container-name: sg-pane; }
+
+:is(.study-guide, .renal-guide) table:has(img) { width: 100%; table-layout: fixed; }
+:is(.study-guide, .renal-guide) table:has(img) img { width: 100%; max-width: 100%; height: auto; }
+:is(.study-guide, .renal-guide) table:has(img) .internal-embed { display: block; }
+
+@container sg-pane (max-width: 800px) {
+  :is(.study-guide, .renal-guide) table:has(img) { display: grid; grid-template-columns: minmax(0, 1fr); }
+  :is(.study-guide, .renal-guide) table:has(img) :is(thead, tbody, tr) { display: contents; }
+  :is(.study-guide, .renal-guide) table:has(img) :is(th, td) { display: block; width: 100%; }
+  :is(.study-guide, .renal-guide) table:has(img) :is(th, td):nth-child(1) { order: 0; }
+  /* interleave so each caption stays under its own image: img1, cap1, img2, cap2, img3, cap3 */
+  :is(.study-guide, .renal-guide) table:has(img) thead th:nth-child(1) { order: 1; }
+  :is(.study-guide, .renal-guide) table:has(img) tbody td:nth-child(1) { order: 2; }
+  :is(.study-guide, .renal-guide) table:has(img) thead th:nth-child(2) { order: 3; }
+  :is(.study-guide, .renal-guide) table:has(img) tbody td:nth-child(2) { order: 4; }
+  :is(.study-guide, .renal-guide) table:has(img) thead th:nth-child(3) { order: 5; }
+  :is(.study-guide, .renal-guide) table:has(img) tbody td:nth-child(3) { order: 6; }
+}

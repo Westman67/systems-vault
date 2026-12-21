@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="420" fill="#ffffff"/>
+<rect x="10" y="10" width="880" height="262" rx="14" fill="#f8fafc" stroke="#9ca3af" stroke-width="2"/>
+<text x="30" y="22" font-size="18" fill="#111827" text-anchor="start" font-weight="700">
+<tspan x="30" dy="18.0">Total body water ≈ 42 L  (course 70 kg reference adult)</tspan>
+</text>
+<rect x="30" y="62" width="540" height="190" rx="12" fill="#eaf2ff" stroke="#6366f1" stroke-width="3"/>
+<text x="300" y="82" font-size="18" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="300" dy="18.0">Intracellular fluid (ICF)</tspan>
+</text>
+<text x="300" y="108" font-size="30" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="300" dy="30.0">28 L</tspan>
+</text>
+<text x="300" y="160" font-size="17" fill="#111827" text-anchor="middle">
+<tspan x="300" dy="17.0">Na⁺ 15   ·   Cl⁻ 10   ·   K⁺ 140  mEq/L</tspan>
+</text>
+<rect x="650" y="62" width="230" height="190" rx="12" fill="#e8fbf3" stroke="#16a34a" stroke-width="3"/>
+<text x="765" y="82" font-size="18" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="765" dy="18.0">Extracellular fluid (ECF)</tspan>
+</text>
+<text x="765" y="108" font-size="30" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="765" dy="30.0">14 L</tspan>
+</text>
+<text x="765" y="160" font-size="17" fill="#111827" text-anchor="middle">
+<tspan x="765" dy="17.0">Na⁺ 140   ·   Cl⁻ 100</tspan>
+<tspan x="765" dy="21.25">K⁺ 4  mEq/L</tspan>
+</text>
+<polyline points="574,157 646,157" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="635.6,162.0 646.0,157.0 635.6,152.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="584.4,152.0 574.0,157.0 584.4,162.0" fill="#374151" stroke="#374151" stroke-width="1" stroke-linejoin="round"/>
+<text x="610" y="128" font-size="15" fill="#111827" text-anchor="middle" font-weight="700">
+<tspan x="610" dy="15.0">H₂O</tspan>
+</text>
+<rect x="10" y="292" width="430" height="112" rx="10" fill="#fff3c4" stroke="#d4a017" stroke-width="2"/>
+<text x="225.0" y="298.0" font-size="16" fill="#111827" text-anchor="middle">
+<tspan x="225.0" dy="16.0">Both spaces equilibrate near</tspan>
+<tspan x="225.0" dy="20.0">290 mOsm/kg water</tspan>
+<tspan x="225.0" dy="20.0">&#160;</tspan>
+<tspan x="225.0" dy="20.0">TBW, ECF volume, and EABV answer</tspan>
+<tspan x="225.0" dy="20.0">different questions</tspan>
+</text>
+<rect x="460" y="292" width="430" height="112" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="675.0" y="318.0" font-size="16" fill="#111827" text-anchor="middle">
+<tspan x="675.0" dy="16.0">Isotonic infusion: expands ECF, no net shift</tspan>
+<tspan x="675.0" dy="20.0">Hypertonic infusion: cells shrink</tspan>
+<tspan x="675.0" dy="20.0">Hypotonic infusion: cells swell</tspan>
+</text>
+</svg>

@@ -1,0 +1,65 @@
+site_name: Systems Vault
+site_description: Source-traceable medical school review notes
+docs_dir: .browse
+site_dir: .site
+use_directory_urls: false
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Cardiovascular: Cardiovascular/Cardiovascular Hub.markdown
+  - Pulmonary: Pulmonary/Pulmonary Hub.markdown
+  - Renal: Renal/Renal Hub.markdown
+  - Reproductive: Repro/Repro Hub.markdown
+  - Endocrine: Endo/Endo Hub.markdown
+  - Hematology and Oncology: Heme-Onc/Heme-Onc Hub.markdown
+  - Neurology and Psychiatry: Neuro-Psych/Neuro-Psych Hub.markdown
+  - Immunology: Immunology/Immunology Hub.markdown
+  - Microbiology: Microbiology/Microbiology Hub.markdown
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search
+
+extra_css:
+  - assets/site.css
+
+copyright: Private educational workspace. No public redistribution license granted.
