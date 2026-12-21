@@ -56,7 +56,7 @@ views:
         - 'type == "drug-comparator"'
         - 'type == "hormone-comparator"'
         - 'type == "conditions-quick-review"'
-      - 'type == "conditions-quick-hy-review"'
+        - 'type == "conditions-quick-hy-review"'
         - 'type == "diagnostic-flowchart-collection"'
         - 'type == "flowchart-collection"'
         - 'file.name.contains("Comparator")'

@@ -31,6 +31,7 @@ See `Other/Next-Block Blueprint.md` for full templates. Avoid duplicating conten
   `title`, `type`, `system`, `lecture_id`, `status`, `exam_unit`, `exam_priority`, `cssclasses: [study-guide]`, `source_manifest`.
 - **CSS:** Use `cssclasses: [study-guide]` (supported by `.obsidian/snippets/study-guide.css`, which remains backward-compatible with legacy `renal-guide`).
 - **Media optimization:** Keep uncompressed originals external. Every image copied into `<System>/Other/Media/<ID>/` MUST be saved as **WebP (quality 85, max 1,800 px longest side)**.
+- **Figure layout:** Keep study-guide figures responsive: pair related images as a two-column image table (images in the header row with `|330`-style embeds, captions in the next row) so they sit 2 wide on a wide pane and stack to 1 wide on a narrow pane (handled by `study-guide.css`). Notes should also run full width (`readableLineLength` is off).
 - **Live Views:** Use Obsidian Bases in `Other/Bases/` instead of manually maintaining static tables wherever possible.
 
 ## Skill routing
