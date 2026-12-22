@@ -12,7 +12,7 @@ cssclasses:
 > [!info] Module setup
 > The Endocrine module is the third module of the Renal-Reproduction-Endocrine course, Academic Year 2026–27, and runs Nov 15 to Dec 17, 2026. It covers the hypothalamic-pituitary axis, thyroid and parathyroid, calcium and vitamin D, energy balance and obesity, adrenal, and the endocrine pancreas and diabetes. The hypothalamic-pituitary-ovarian axis was taught in Repro. All **47 processed units** — lectures **E0–E25**, **E27–E32**, **E34–E36** (no E26 or E33 assigned) and all 12 Scholar Rx Bricks (**EX.1–EX.12**) — are source-verified and integrated into the Comprehensive Study Guide, Completed layers, and comparators.
 
-## Start here (Final Exam — Thu Dec 17, 70%)
+## Start here (Step 1 & Cumulative Review)
 
 - **High-yield final review:** [[Endo - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content|Emphasized Exam Content]] · [[Endo - Lectures in One Minute|Lectures in One Minute]]
 - **Side-by-side comparators:** [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Drug Comparator|Drug Comparator]] · [[Endo - Hormone Comparator|Hormone Comparator]] · [[Endo - Conditions Quick HY Review|Conditions Quick HY Review]]

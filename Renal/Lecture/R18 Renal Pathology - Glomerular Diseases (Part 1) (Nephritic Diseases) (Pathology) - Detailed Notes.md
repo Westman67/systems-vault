@@ -7,6 +7,7 @@ module: Renal
 lecture_id: R18
 status: complete
 source_scope: R18 nephritic portion only
+source_manifest: Renal/Other/Production/R18 - Renal Pathology - Glomerular Diseases (Part 1) (Nephritic Diseases) (Pathology)/lecture-manifest.json
 cssclasses:
   - study-guide
 ---
