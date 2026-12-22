@@ -8,7 +8,7 @@ cssclasses:
   - study-guide
 ---
 
-# Endo comprehensive study guide
+# Comprehensive Study Guide
 
 > [!abstract] How to use this guide
 > - Start here for the integrated, topic-organized Endo review, then use Completed Topics for subject depth, Integration for cross-domain reasoning, individual Concepts and Drugs for specific gaps, and canonical lecture notes for source-grounded orientation

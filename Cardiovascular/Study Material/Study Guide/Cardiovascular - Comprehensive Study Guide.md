@@ -1,5 +1,5 @@
 ---
-title: Cardiovascular - Comprehensive Study Guide
+title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Cardiovascular
 scope: C0-C43
@@ -9,7 +9,7 @@ cssclasses:
   - study-guide
 ---
 
-# Cardiovascular — Comprehensive Study Guide
+# Comprehensive Study Guide
 
 [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Emphasized Exam Content|Emphasized Exam Content]] · [[Cardiovascular/Study Material/Conditions/Comparator/Cardiovascular - Condition Comparators|Condition Comparators]] · [[Cardiovascular/Study Material/Conditions/Cardiovascular - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Cardiovascular/Study Material/Drugs/Cardiovascular - Drug Comparator|Drug Comparator]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Lecture Index]]
 

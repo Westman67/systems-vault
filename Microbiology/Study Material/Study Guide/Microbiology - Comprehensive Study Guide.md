@@ -1,5 +1,5 @@
 ---
-title: Microbiology - Comprehensive Study Guide
+title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Microbiology
 scope: MB1-MB38
@@ -8,7 +8,7 @@ cssclasses:
   - study-guide
 ---
 
-# Microbiology — Comprehensive Study Guide
+# Comprehensive Study Guide
 
 > [!info] Cumulative review (`MB1`–`MB38`)
 > A mechanism-first synthesis of all 38 lectures across bacteriology, antimicrobial pharmacology, mycology, parasitology, virology, sexually transmitted infections, and integrated infectious diseases.

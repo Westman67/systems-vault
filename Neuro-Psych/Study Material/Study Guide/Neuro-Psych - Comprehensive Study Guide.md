@@ -1,5 +1,5 @@
 ---
-title: Neuro-Psych - Comprehensive Study Guide
+title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Neuro-Psych
 scope: NP1.1-NP1.10, NP2.1-NP2.33
@@ -8,7 +8,7 @@ cssclasses:
   - study-guide
 ---
 
-# Neuro-Psych — Comprehensive Study Guide
+# Comprehensive Study Guide
 
 [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Emphasized Exam Content|Emphasized Exam Content]] · [[Neuro-Psych/Study Material/Conditions/Comparator/Neuro-Psych - Condition Comparators|Condition Comparators]] · [[Neuro-Psych/Study Material/Conditions/Neuro-Psych - Conditions Quick HY Review|Quick HY Review]] · [[Neuro-Psych/Study Material/Drugs/Neuro-Psych - Drug Comparator|Drug Comparator]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Lecture Index]]
 

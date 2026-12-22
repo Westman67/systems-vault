@@ -1,5 +1,5 @@
 ---
-title: Repro - Comprehensive Study Guide
+title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Repro
 status: complete
@@ -9,7 +9,7 @@ cssclasses:
   - study-guide
 ---
 
-# Repro comprehensive study guide
+# Comprehensive Study Guide
 
 > [!abstract] How to use this guide
 > - Start here for the integrated, topic-organized Repro review

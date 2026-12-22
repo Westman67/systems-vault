@@ -1,5 +1,5 @@
 ---
-title: Pulmonary - Comprehensive Study Guide
+title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Pulmonary
 status: complete
@@ -8,7 +8,7 @@ cssclasses:
   - study-guide
 ---
 
-# Pulmonary — Comprehensive Study Guide
+# Comprehensive Study Guide
 
 > [!info] How to use this guide
 > This is the canonical system-wide, subject-organized review for **P1–P40** (with P22–23 combined). Start here; use [[Pulmonary/Study Material/Conditions/Comparator/Pulmonary - Condition Comparators|Condition Comparators]], [[Pulmonary/Study Material/Drugs/Pulmonary - Drug Comparator|Drug Comparator]], [[Pulmonary/Study Material/Conditions/Pulmonary - Conditions Quick HY Review|Conditions Quick HY Review]], and [[Pulmonary/Study Material/Study Guide/Pulmonary - Lectures in One Minute|Lectures in One Minute]] for high-yield Step 1 drills; use completed Topics, Integration notes, Concepts, Drugs, and canonical detailed lecture notes for depth. The Running Study Guide remains the lecture-ordered audit trail.

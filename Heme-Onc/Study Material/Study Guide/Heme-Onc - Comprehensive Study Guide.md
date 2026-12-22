@@ -1,5 +1,5 @@
 ---
-title: Heme-Onc - Comprehensive Study Guide
+title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Heme-Onc
 scope: H1-H26
@@ -8,7 +8,7 @@ cssclasses:
   - study-guide
 ---
 
-# Heme-Onc — Comprehensive Study Guide
+# Comprehensive Study Guide
 
 [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Lectures in One Minute]] · [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Emphasized Exam Content|Emphasized Exam Content]] · [[Heme-Onc/Study Material/Conditions/Comparator/Heme-Onc - Condition Comparators|Condition Comparators]] · [[Heme-Onc/Study Material/Conditions/Heme-Onc - Conditions Quick HY Review|Quick HY Review]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Drug Comparator]] · [[Heme-Onc/Lecture/Heme-Onc - Lecture Index|Lecture Index]]
 

@@ -1,5 +1,5 @@
 ---
-title: Renal - Comprehensive Study Guide
+title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Renal
 status: complete
@@ -9,7 +9,7 @@ cssclasses:
   - study-guide
 ---
 
-# Renal comprehensive study guide
+# Comprehensive Study Guide
 
 > [!abstract] How to use this guide
 > - Start here for the integrated, topic-organized review

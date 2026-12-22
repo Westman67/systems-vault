@@ -1,5 +1,5 @@
 ---
-title: Immunology - Comprehensive Study Guide
+title: Comprehensive Study Guide
 type: comprehensive-study-guide
 system: Immunology
 scope: IM1-IM24
@@ -8,7 +8,7 @@ cssclasses:
   - study-guide
 ---
 
-# Immunology — Comprehensive Study Guide
+# Comprehensive Study Guide
 
 > [!info] Cumulative Exam 1 review (`IM1`–`IM24`)
 > Synthesizes all **24 Immunology lectures** into one deduplicated, mechanism-first review spanning **Unit 1** (Innate Immunity, Complement, Lymphoid Histology, Inflammation-Repair, Physical/Radiation Injury), **Unit 2** (B/T Development, MHC, Effectors, Regulation/Cancer Immunotherapy, Mucosal Immunity), and **Unit 3** (Immunodeficiencies, Hypersensitivity I–IV, Drug Allergy, Vaccines, Autoimmunity, Skin Immunology, Transplantation, Serology/Lab & EBM).
