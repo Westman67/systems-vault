@@ -398,7 +398,7 @@ flowchart LR
 - **Tertiary disease is a problem where the signal comes from another hormone, such as hypothalamic TRH driving pituitary TSH**
 - **The key to diagnosis is whether the gland's hormonal response fits the signals that control it**
 
-*(image unavailable in the shared repository: Levels of Endocrine Dysfunction.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 
@@ -1142,7 +1142,7 @@ flowchart LR
 - **Aqueous vasopressin that about doubles urine osmolality shows AVP deficiency, and little response shows renal resistance**
 - **Copeptin can replace water deprivation, with a baseline over 21.4 pmol/L diagnosing nephrogenic DI and hypertonic saline stimulated copeptin under 4.9 pmol/L pointing to central DI**
 
-*(image unavailable in the shared repository: Polyuria Polydipsia Workup.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 
@@ -1358,7 +1358,7 @@ flowchart LR
 - **Secondary disease moves TSH, T4, and T3 together, all down in secondary hypothyroidism and all up in secondary hyperthyroidism**
 - **Uptake is high and diffuse in Graves, focal in toxic nodules, and low in thyroiditis, iodine deficiency, and exogenous hormone**
 
-*(image unavailable in the shared repository: Thyroid Lab and Uptake Decision Tree.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 
@@ -1495,7 +1495,7 @@ flowchart LR
 - **Thyroglobulin follows treated differentiated cancer and is not a test for a new nodule, and calcitonin and CEA follow medullary cancer**
 - **AJCC staging predicts death and ATA risk predicts recurrence**
 
-*(image unavailable in the shared repository: Thyroid Nodule Test Selection.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 
@@ -2252,7 +2252,7 @@ flowchart LR
 - **Prolonged fasting and prolonged exercise lower insulin and raise glucagon and catecholamines, with fat then ketones**
 - **A sprint uses muscle glycogen and epinephrine drives muscle glycogenolysis**
 
-*(image unavailable in the shared repository: Fuel Switching Timeline.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 

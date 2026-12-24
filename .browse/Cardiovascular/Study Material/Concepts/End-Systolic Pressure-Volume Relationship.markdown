@@ -53,10 +53,10 @@ measure of the contractility, is going to be maintained the same."* Pure preload
 
 **First Aid:** p. 289
 
-*(image unavailable in the shared repository: PV Loop Increased Contractility .webp)*
+*(figure not included in the shared copy: PV Loop Increased Contractility .webp)*
 *Increased contractility steepens the ESPVR (↓ESV, ↑SV).*
 
-*(image unavailable in the shared repository: PV Loop Exercise.webp)*
+*(figure not included in the shared copy: PV Loop Exercise.webp)*
 *Exercise vs. rest PV loops — Emax (ESPVR slope) is unchanged at rest but the loop shifts with exercise.*
 
 ## Retrieval prompts

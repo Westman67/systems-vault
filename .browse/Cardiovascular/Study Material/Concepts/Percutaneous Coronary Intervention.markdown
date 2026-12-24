@@ -41,16 +41,16 @@ coated with an antiproliferative agent (e.g. paclitaxel, sirolimus) to blunt neo
 **Second-generation DES** have lower in-stent thrombosis rates and are now preferred in nearly all
 cases. **Dissolvable stents** and **drug-coated balloons** are newer/emerging options.
 
-*(image unavailable in the shared repository: clincard-bms-des-stents.webp)*
+*(figure not included in the shared copy: clincard-bms-des-stents.webp)*
 *Bare-metal (left) and drug-eluting (right) coronary stents.*
 
-*(image unavailable in the shared repository: Stent Types.webp)*
+*(figure not included in the shared copy: Stent Types.webp)*
 *Bare-metal vs drug-eluting stent tradeoff — earlier endothelialization/shorter DAPT vs lower restenosis, matching the table above.*
 
-*(image unavailable in the shared repository: Coronary artery stenting.webp)*
+*(figure not included in the shared copy: Coronary artery stenting.webp)*
 *The procedure itself — femoral access, catheter to the coronary artery, balloon expansion compressing the plaque and deploying the stent.*
 
-*(image unavailable in the shared repository: Preferred approach for non-emergency coronary revascularizaion.webp)*
+*(figure not included in the shared copy: Preferred approach for non-emergency coronary revascularizaion.webp)*
 *Stent vs CABG by disease extent — single/most 2-vessel disease favors stenting; 3-vessel, left-main, or 2-vessel-with-diabetes favors CABG.*
 
 ## Appears in

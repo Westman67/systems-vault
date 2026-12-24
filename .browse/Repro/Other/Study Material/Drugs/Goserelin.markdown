@@ -17,7 +17,7 @@ This note preserves the supplied lecture's teaching. It has not been checked aga
 
 **3rd Party visuals**
 
-*(image unavailable in the shared repository: Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis*
 

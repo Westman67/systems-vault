@@ -54,7 +54,7 @@ why their maximum diastolic potential is **less negative (~ −65 mV) and unstab
 > Relative K⁺ **conductance** is highest during **phase 4** — even though the K⁺ *current* is small
 > there, because the driving force (V<sub>m</sub> − E<sub>K</sub>) is small.
 
-*(image unavailable in the shared repository: elec-ionic-currents-ap.webp)*
+*(figure not included in the shared copy: elec-ionic-currents-ap.webp)*
 *The ionic currents that build each phase of the ventricular action potential, including IK1.*
 
 ## Appears in

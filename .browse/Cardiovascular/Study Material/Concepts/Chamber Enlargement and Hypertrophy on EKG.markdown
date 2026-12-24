@@ -31,22 +31,22 @@ Voltage is also raised by a thin chest wall/youth and lowered by effusion/obesit
 with hypertrophy.** Ties to [EKG Leads and Electrical Axis](EKG%20Leads%20and%20Electrical%20Axis.markdown) and the pressure/volume overload of
 [Myocardial Compensation](Myocardial%20Compensation.markdown).
 
-*(image unavailable in the shared repository: ekg-lvh.webp)*
+*(figure not included in the shared copy: ekg-lvh.webp)*
 *Left ventricular hypertrophy — increased left-sided voltage with "strain" ST-T changes.*
 
-*(image unavailable in the shared repository: ekg-atrial-enlargement.webp)*
+*(figure not included in the shared copy: ekg-atrial-enlargement.webp)*
 *P-wave changes: peaked "P pulmonale" vs. notched "P mitrale".*
 
-*(image unavailable in the shared repository: ECG findings in left atrial & right atrial enlargement.webp)*
+*(figure not included in the shared copy: ECG findings in left atrial & right atrial enlargement.webp)*
 *Anatomic basis of P-wave changes — right atrial enlargement (P pulmonale, peaked P) vs left atrial enlargement (P mitrale, notched/biphasic P), across leads V1 and II.*
 
-*(image unavailable in the shared repository: Left ventricular hypertrophy EKG.webp)*
+*(figure not included in the shared copy: Left ventricular hypertrophy EKG.webp)*
 *Full 12-lead LVH example — high-voltage S in V1, high-voltage R in V5/V6.*
 
-*(image unavailable in the shared repository: Left ventricular hypertrophy EKG 2.webp)*
+*(figure not included in the shared copy: Left ventricular hypertrophy EKG 2.webp)*
 *A third example using the limb-lead voltage criterion instead — high S in V3, high R in aVL.*
 
-*(image unavailable in the shared repository: Right ventricular hypertrophy EKG.webp)*
+*(figure not included in the shared copy: Right ventricular hypertrophy EKG.webp)*
 *RVH — right axis deviation plus R > S in V1 (the mirror image of the LVH voltage pattern).*
 
 ## Cardio Pictures visual atlas
@@ -56,10 +56,10 @@ with hypertrophy.** Ties to [EKG Leads and Electrical Axis](EKG%20Leads%20and%20
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Concentric and eccentric left ventricular hypertrophy.webp)*
+*(figure not included in the shared copy: 900)*
 *Concentric and eccentric left ventricular hypertrophy.*
 
-*(image unavailable in the shared repository: Left ventricular enlargement X Ray.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Left ventricular enlargement X Ray.*
 
 ## Appears in

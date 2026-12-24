@@ -9,7 +9,7 @@
 >
 > Short-term pressure relies on carotid/aortic baroreceptors signaling via CN IX/X to the NTS to balance vagal bradycardia against sympathetic vasoconstriction, alongside chemoreceptor, Bainbridge, vasovagal, Cushing, long-term RAAS/renal-pressure-natriuresis, and exercise muscle-hyperemia integration.
 
-*(image unavailable in the shared repository: Baroreceptor Reflex.webp)*
+*(figure not included in the shared copy: Baroreceptor Reflex.webp)*
 *The baroreceptor reflex arc.*
 
 ## Blood Pressure Control: Baroreceptor Reflex and Autonomic Control
@@ -24,10 +24,10 @@
 > most important slide for this baroreceptor reflex section."* Covers slide topics 1 (baroreceptor reflex),
 > the autonomic effectors, and the two bedside autonomic tests (Valsalva, tilt).
 
-*(image unavailable in the shared repository: Increased BP Baroreceptor.webp)*
+*(figure not included in the shared copy: Increased BP Baroreceptor.webp)*
 *Depressor response to increased BP.*
 
-*(image unavailable in the shared repository: Decreased BP Baroreceptor.webp)*
+*(figure not included in the shared copy: Decreased BP Baroreceptor.webp)*
 *Pressor response to decreased BP.*
 
 Blood pressure is a crucial homeostatic variable:
@@ -46,7 +46,7 @@ in this note is the anatomy and autonomic logic of that reflex.
 
 ### The reflex arc
 
-*(image unavailable in the shared repository: bp-baroreceptor-firing.webp)*
+*(figure not included in the shared copy: bp-baroreceptor-firing.webp)*
 *Baroreceptor afferent firing vs. arterial pressure — steepest (most sensitive) near the normal operating point.*
 
 | Component | Detail |
@@ -60,7 +60,7 @@ in this note is the anatomy and autonomic logic of that reflex.
 **Carotid sinus baroreceptors are more sensitive** than aortic-arch ones, so carotid-sinus pressure changes
 drive the larger efferent response. See [Baroreceptor Reflex](../Study%20Material/Concepts/Baroreceptor%20Reflex.markdown) and [Nucleus Tractus Solitarius](../Study%20Material/Concepts/Nucleus%20Tractus%20Solitarius.markdown).
 
-*(image unavailable in the shared repository: Baroreceptor Reflex Pathway.webp)*
+*(figure not included in the shared copy: Baroreceptor Reflex Pathway.webp)*
 *The reflex arc: receptors → NTS → autonomic efferents*
 
 #### What the receptor encodes
@@ -72,7 +72,7 @@ drive the larger efferent response. See [Baroreceptor Reflex](../Study%20Materia
   steepest part of the firing-vs-pressure curve, so small deviations produce large corrective signals.
   **BP < 60 → not activated; BP > 200 → fully (saturated) activated.**
 
-*(image unavailable in the shared repository: Blood Pressure.webp)*
+*(figure not included in the shared copy: Blood Pressure.webp)*
 *The arterial pressure waveform and its components*
 
 > [!IMPORTANT]
@@ -88,7 +88,7 @@ drive the larger efferent response. See [Baroreceptor Reflex](../Study%20Materia
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Baroreceptors and chemoreceptors.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental integrated baroreceptor/chemoreceptor pathway.*
 
 ### The autonomic effectors (C 108)
@@ -122,7 +122,7 @@ Releases **norepinephrine**; acts on heart *and* vessels:
 
 ### Pressor and depressor responses (the key slide)
 
-*(image unavailable in the shared repository: bp-pressor-depressor.webp)*
+*(figure not included in the shared copy: bp-pressor-depressor.webp)*
 *The reflex in both directions: ↑BP → depressor (↑vagal, ↓sympathetic); ↓BP → pressor.*
 
 > [!IMPORTANT]
@@ -140,25 +140,25 @@ Releases **norepinephrine**; acts on heart *and* vessels:
 
 ### Two bedside autonomic-function tests
 
-*(image unavailable in the shared repository: bp-valsalva-tilt.webp)*
+*(figure not included in the shared copy: bp-valsalva-tilt.webp)*
 *The Valsalva maneuver and head-up tilt test as bedside probes of autonomic function.*
 
-*(image unavailable in the shared repository: Valvalva Phase 2.webp)*
+*(figure not included in the shared copy: Valvalva Phase 2.webp)*
 *A concise phases I-IV summary.*
 
-*(image unavailable in the shared repository: Valsalva Recorded.webp)*
+*(figure not included in the shared copy: Valsalva Recorded.webp)*
 *The detailed mechanism: strain-phase pressor, release-phase depressor.*
 
-*(image unavailable in the shared repository: Valsalva Manuever Hemodynamic.webp)*
+*(figure not included in the shared copy: Valsalva Manuever Hemodynamic.webp)*
 *BP and HR staged across the four phases.*
 
-*(image unavailable in the shared repository: Valsalva Key.webp)*
+*(figure not included in the shared copy: Valsalva Key.webp)*
 *MAP and HR across the maneuver — overshoot and reflex bradycardia.*
 
-*(image unavailable in the shared repository: Valsalva Actual.webp)*
+*(figure not included in the shared copy: Valsalva Actual.webp)*
 *The Valsalva technique — breath-hold and strain.*
 
-*(image unavailable in the shared repository: Valsalva 2.webp)*
+*(figure not included in the shared copy: Valsalva 2.webp)*
 *The four phases of the Valsalva maneuver.*
 
 #### Valsalva maneuver
@@ -230,7 +230,7 @@ with the baroreflex they set the beat-to-beat heart rate.
 
 ### Chemoreceptor reflex
 
-*(image unavailable in the shared repository: bp-chemoreceptor.webp)*
+*(figure not included in the shared copy: bp-chemoreceptor.webp)*
 *Peripheral chemoreceptor afferent firing vs. arterial PO₂ at different PCO₂ levels.*
 
 **Primary job: regulate respiration** (arterial PO₂, PCO₂, pH). It becomes a **cardiovascular** regulator
@@ -274,12 +274,12 @@ only in extremis.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Barp and chemor.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Barp and chemor.*
 
 ### Bainbridge reflex (atrial / volume reflex)
 
-*(image unavailable in the shared repository: bp-bainbridge.webp)*
+*(figure not included in the shared copy: bp-bainbridge.webp)*
 *The Bainbridge reflex — atrial stretch from increased venous return raises heart rate.*
 
 Senses **volume**, not pressure:
@@ -301,7 +301,7 @@ $$\to \uparrow \text{vagal afferents} \to \text{medulla} \to \downarrow \text{va
 
 ### Integrative heart-rate control → respiratory sinus arrhythmia
 
-*(image unavailable in the shared repository: bp-hr-regulation-rsa.webp)*
+*(figure not included in the shared copy: bp-hr-regulation-rsa.webp)*
 *Integrated HR control — the Bainbridge and baroreflex together produce respiratory sinus arrhythmia.*
 
 HR is set by the **Bainbridge and baroreceptor reflexes together**, which is why HR oscillates with the
@@ -395,7 +395,7 @@ See [Cerebral Circulation](../Study%20Material/Concepts/Cerebral%20Circulation.m
 
 ### Cushing reflex (CNS ischemic pressor response)
 
-*(image unavailable in the shared repository: bp-vasovagal-cushing.webp)*
+*(figure not included in the shared copy: bp-vasovagal-cushing.webp)*
 *Vasovagal syncope and the Cushing reflex/triad (↑BP, bradycardia, irregular breathing) with rising ICP.*
 
 Triggered by **markedly raised ICP** threatening cerebral perfusion:
@@ -412,16 +412,16 @@ II). Late brainstem compression disturbs respiration.
 
 ### Long-term regulation of blood pressure
 
-*(image unavailable in the shared repository: bp-raas.webp)*
+*(figure not included in the shared copy: bp-raas.webp)*
 *The renin-angiotensin-aldosterone system — the volume/vasoconstriction axis of long-term BP control.*
 
-*(image unavailable in the shared repository: RAAS.webp)*
+*(figure not included in the shared copy: RAAS.webp)*
 *The full renin-angiotensin-aldosterone cascade.*
 
-*(image unavailable in the shared repository: RAAS Feedback and Stim.webp)*
+*(figure not included in the shared copy: RAAS Feedback and Stim.webp)*
 *Renal stimuli for renin release and the RAAS feedback loop.*
 
-*(image unavailable in the shared repository: bp-pressure-natriuresis.webp)*
+*(figure not included in the shared copy: bp-pressure-natriuresis.webp)*
 *Pressure natriuresis: the steep renal output curve and the baroreflex-suppressed RAAS/ADH loop.*
 
 > [!IMPORTANT]
@@ -552,10 +552,10 @@ metabolite-induced, then flow-induced and conducted. See [Skeletal Muscle Circul
 
 ### Integrative regulation of the exercise response
 
-*(image unavailable in the shared repository: bp-exercise-co-bp.webp)*
+*(figure not included in the shared copy: bp-exercise-co-bp.webp)*
 *How exercise raises CO and BP — central command + metaboreflex → ↑SNA on heart, vessels and adrenal medulla.*
 
-*(image unavailable in the shared repository: bp-exercise-redistribution.webp)*
+*(figure not included in the shared copy: bp-exercise-redistribution.webp)*
 *Exercise blood-flow redistribution — metabolite dilation in working muscle, sympathetic constriction elsewhere.*
 
 #### Muscle metaboreflex (exercise pressor reflex)
@@ -617,7 +617,7 @@ Blood Pressure Control Practice Questions — the take-homes: **Sitting→modera
 **EDV rise in strenuous exercise is the auxiliary pumps**; **the large PP is driven by the ↑SV**; **ESV fall
 is ↑inotropy.**
 
-*(image unavailable in the shared repository: PV Loop Exercise.webp)*
+*(figure not included in the shared copy: PV Loop Exercise.webp)*
 *Rest vs. exercise PV loops — Emax (ESPVR) unchanged, the loop shifts.*
 
 ### First Aid cross-reference

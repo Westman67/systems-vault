@@ -48,7 +48,7 @@
 | Soluble effectors | Cytokines, interferons, complement, CRP/MBL | Antibodies (IgM, IgG, IgA, IgE) |
 | Evolutionary scope | All multicellular organisms (invertebrates) | **Vertebrates only**; depends on innate priming |
 
-<img src="../../../Immunology/Other/Media/Primary-Immune-Response.webp" width="720" alt="Primary-Immune-Response">
+*(figure not included in the shared copy: 720)*
 
 *Primary immune response sequence: phagocytic uptake and antigen presentation to T cells drive cytotoxic T-cell killing alongside B-cell differentiation into antibody-secreting plasma cells and long-lived memory cells.*
 

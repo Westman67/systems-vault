@@ -88,7 +88,7 @@
     - Estrogen stimulates PG production
     - Estrogen upregulates oxytocin receptor and PG receptor expression
 
-*(image unavailable in the shared repository: Hormone Levels Across Pregnancy to Parturition - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R6 · hCG, estrogens, and progesterone across pregnancy to parturition, RLS p. 1*
 
@@ -182,7 +182,7 @@
 - The hormones potentiate one another to create a positive feedback cycle, and increased mechanical force intensifies it
     - The two systemic factors combined lead to completion of parturition
 
-*(image unavailable in the shared repository: Hormones of the posterior pituitary gland - Table.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R6 · Table · Hormones of the posterior pituitary gland, the antidiuretic hormone row is outside this lecture*
 
@@ -348,7 +348,7 @@ flowchart TD
     - Estrogen and progesterone block the action of prolactin in the breasts
     - Prolactin inhibitory hormone (PIH), which is hypothalamus-derived dopamine, also holds prolactin action down
 
-*(image unavailable in the shared repository: Hormones of Pregnancy Graph - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R6 · Hormones of pregnancy with HCG, prolactin, progesterone, and estriol, RLS p. 9*
 
@@ -362,7 +362,7 @@ flowchart TD
     - The Lecture Slides annotation says rising prolactin in pregnancy does not give substantial milk secretion because elevated estrogen and progesterone inhibit prolactin's effects on the breast
     - Their decline after placental delivery allows prolactin to stimulate lactation
 
-*(image unavailable in the shared repository: Hormonal changes in pregnancy - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R6 · Diagram · Hormonal changes in pregnancy*
 
@@ -414,7 +414,7 @@ flowchart TD
     - **Oxytocin is responsible for milk ejection (let-down)** from the alveolar lumen to the ductule by contracting myoepithelial cells that carry oxytocin receptors
     - **Baby suckling connects the two and starts a positive feedback loop** by sending a neurogenic signal that raises pituitary release of prolactin and oxytocin during nursing
 
-*(image unavailable in the shared repository: Lactation table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R6 · Table · Lactation, adds breast milk detail beyond R6*
 
@@ -486,7 +486,7 @@ flowchart TD
     - If prolactin inhibition predominates, milk production is mainly inhibited
     - If oxytocin release is inhibited, milk ejection is inhibited
 
-*(image unavailable in the shared repository: Stress and lactation - Lecture Pearl.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture-derived clinical pearl, R6 · Stress and lactation · RLS p. 11; transcript p. 6*
 

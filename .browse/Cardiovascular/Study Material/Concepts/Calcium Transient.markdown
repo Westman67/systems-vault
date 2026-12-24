@@ -32,7 +32,7 @@ Ca²⁺ **extruded** ≈ the trigger pool; Ca²⁺ **sequestered into the SR** �
 Of the fall in cytosolic Ca²⁺: **~75% by [SERCA](SERCA.markdown) sequestration**, **~25% by extrusion**
 ([NCX](Sodium-Calcium%20Exchanger%20%28NCX%29.markdown) plus the sarcolemmal Ca²⁺ pump).
 
-*(image unavailable in the shared repository: Cardiomyocytes intracellular calcium.webp)*
+*(figure not included in the shared copy: Cardiomyocytes intracellular calcium.webp)*
 *Intracellular Ca²⁺ handling in cardiomyocytes — L-type channel, RyR2, SERCA2, NCX, all in one diagram.*
 
 ## Appears in

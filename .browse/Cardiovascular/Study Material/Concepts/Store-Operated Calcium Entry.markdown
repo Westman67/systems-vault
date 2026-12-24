@@ -18,7 +18,7 @@ low SR Ca²⁺ — and **Orai1** are the proteins thought to assemble these chan
 Follows on from [Receptor-Dependent Calcium Release](Receptor-Dependent%20Calcium%20Release.markdown), which is what depletes the store in the first
 place.
 
-*(image unavailable in the shared repository: vsm-receptor-calcium-release.webp)*
+*(figure not included in the shared copy: vsm-receptor-calcium-release.webp)*
 *Receptor-dependent Ca²⁺ release and store depletion in smooth muscle.*
 
 ## Appears in

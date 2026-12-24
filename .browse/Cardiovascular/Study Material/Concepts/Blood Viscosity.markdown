@@ -52,7 +52,7 @@ must be balanced against impaired microcirculatory flow.
 **First Aid:** p. **291** — *"viscosity depends mostly on hematocrit; ↑ in hyperproteinemic states (multiple
 myeloma), polycythemia; ↓ in anemia."*
 
-*(image unavailable in the shared repository: hemo-poiseuille-viscosity.webp)*
+*(figure not included in the shared copy: hemo-poiseuille-viscosity.webp)*
 *Poiseuille's law and the effect of viscosity/hematocrit on resistance.*
 
 ## Appears in

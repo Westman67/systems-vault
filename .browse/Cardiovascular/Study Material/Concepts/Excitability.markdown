@@ -18,7 +18,7 @@ Excitability is why cardiac myocytes can be stimulated electrically to fire a
 the cell contract. The lesson notes put it plainly: contraction of atrial and ventricular myocytes
 **depends upon their APs**, and conduction of the AP through the heart coordinates the cardiac cycle.
 
-*(image unavailable in the shared repository: Non-Pacemaker Action Potential.webp)*
+*(figure not included in the shared copy: Non-Pacemaker Action Potential.webp)*
 *The working-myocyte (fast-response) action potential.*
 
 ## Appears in

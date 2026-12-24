@@ -99,10 +99,10 @@ A child with choking followed by unilateral hyperinflation needs evaluation for 
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(image unavailable in the shared repository: Hyperinflation in COPD .webp)*
+*(figure not included in the shared copy: 1000)*
 *PA and lateral radiographs demonstrate hyperinflation and enlarged retrosternal airspace.*
 
-*(image unavailable in the shared repository: hyperinflation-in-obstructive-lung-disease.webp)*
+*(figure not included in the shared copy: 1000)*
 *Mechanism diagram links expiratory airway closure to trapped gas and diaphragm flattening.*
 
 ## Organisms Mentioned

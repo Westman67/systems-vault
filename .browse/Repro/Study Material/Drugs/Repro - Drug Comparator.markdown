@@ -116,7 +116,7 @@ flowchart TD
 
 *Taught in [R1](../../Lecture/R1%20Female%20Physiology%20-%20Detailed%20Notes.markdown) and [R2](../../Lecture/R2%20Male%20Physiology%20-%20Detailed%20Notes.markdown)*
 
-*(image unavailable in the shared repository: Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis, which also shows drugs the lectures do not teach such as clomiphene, SERMs, and aromatase inhibitors*
 
@@ -180,7 +180,7 @@ flowchart TD
 | **Duration** | About 2 years in the lecturer's practice, then stop or add testosterone or estrogen |
 | **Indications taught** | Central precocious puberty and gender-affirming care, with the latter not on the exam |
 
-*(image unavailable in the shared repository: Gonadotropin-releasing hormone analogs table - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *3rd Party, R14.2 · First Aid Table · Gonadotropin-releasing hormone analogs, adds nafarelin and histrelin and the pulsatile versus continuous rule beyond R14.2*
 
@@ -227,11 +227,11 @@ flowchart LR
 | **SPRM and SERMs** | Ulipristal, clomiphene, tamoxifen, raloxifene | Oral | Tissue-selective agonist and antagonist effects |
 | **Androgens** | Testosterone, danazol, methyltestosterone | Gel, ester depot, or 17-alkylated oral | Acne, hair loss, liver toxicity |
 
-*(image unavailable in the shared repository: Estrone Estrone Sulfate and Equilin Sulfate Structures - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R20 · Estrone and its sulfate forms, RLS p. 17*
 
-*(image unavailable in the shared repository: 19 Nortestosterone Progestin Structures - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R20 · 19-nortestosterone progestins, RLS p. 23*
 
@@ -248,7 +248,7 @@ flowchart LR
 | **Emergency levonorgestrel** | Large progestin dose | About 80% within 72 hours | Over the counter |
 | **Emergency ulipristal** | SPRM prevents ovulation and impairs implantation | About 60% within 120 hours | Prescription |
 
-*(image unavailable in the shared repository: Combined contraception table - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *3rd Party, R20 · First Aid Table · Combined contraception, adds migraine with aura, breast cancer, and liver disease as contraindications that R20 does not list*
 
@@ -336,7 +336,7 @@ flowchart TD
 
 *Course study map of the hot flash pathway and the drugs that act on it*
 
-*(image unavailable in the shared repository: Treatment of menopause - Algorithm.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R4 · Algorithm · Treatment of menopause, a course-external decision aid whose branches the lecture does not teach as an algorithm*
 

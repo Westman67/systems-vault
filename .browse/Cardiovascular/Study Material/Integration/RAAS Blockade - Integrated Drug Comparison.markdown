@@ -18,7 +18,7 @@ $$\text{Angiotensinogen} \xrightarrow{\text{renin}} \text{Ang I}
 \xrightarrow{\text{ACE}} \text{Ang II} \xrightarrow{AT_1} \text{aldosterone}
 \xrightarrow{MR} \uparrow ENaC \rightarrow \uparrow Na^+/H_2O,\ \uparrow K^+\text{ secretion}$$
 
-*(image unavailable in the shared repository: c19-raas-drug-targets.webp)*
+*(figure not included in the shared copy: c19-raas-drug-targets.webp)*
 *Each class interrupts a different point in the same pressure–volume–potassium pathway.*
 
 ## Master comparison
@@ -40,7 +40,7 @@ Blocking RAAS at any level reduces this aldosterone–MR–ENaC drive:
 
 **↓aldosterone formation/action → ↓ENaC-mediated Na⁺ reabsorption → less lumen-negative potential → ↓K⁺ secretion → hyperkalemia**.
 
-*(image unavailable in the shared repository: c19-raas-hyperkalemia-pathway.webp)*
+*(figure not included in the shared copy: c19-raas-hyperkalemia-pathway.webp)*
 *The shared collecting-duct mechanism, including upstream renin modifiers and direct ENaC blockers.*
 
 ## Class-specific reasoning
@@ -107,7 +107,7 @@ potency, is eplerenone's advantage.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Renin-angiotensin-aldosterone system flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Renin-angiotensin-aldosterone system flowchart.*
 
 

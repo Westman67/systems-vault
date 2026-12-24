@@ -24,6 +24,11 @@
 | [Immunology](Immunology/Immunology%20Hub.markdown) | 24 | 24 | 0 | 0 | 4 | 6 notes | [validated](Immunology/Study%20Material/Study%20Guide/Immunology%20-%20Comprehensive%20Study%20Guide.markdown) |
 | [Microbiology](Microbiology/Microbiology%20Hub.markdown) | 38 | 38 | 0 | 0 | 6 | 8 notes | [validated](Microbiology/Study%20Material/Study%20Guide/Microbiology%20-%20Comprehensive%20Study%20Guide.markdown) |
 
+> [!NOTE]
+> **📘 Count conventions**
+>
+> `Integration` counts pathway notes (excluding index files). For `Renal`, `Repro`, and `Endo`, individual legacy `Concepts` and `Drugs` counts reflect notes archived in `<System>/Other/Study Material/`; their active `Study Material/` folders keep the lean Comparators and Completed roll-ups.
+
 ## Endo+ study surfaces
 
 | System | Comprehensive guide | Condition comparators | Quick HY review | Drug comparator | Lectures in one minute | Emphasized exam content |

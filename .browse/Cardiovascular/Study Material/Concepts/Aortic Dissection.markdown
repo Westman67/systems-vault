@@ -50,12 +50,12 @@ blood track between the medial layers, forming a false lumen.
   followed by a vasodilator if needed. Vasodilator monotherapy may produce reflex tachycardia and
   increase shear on the tear.
 
-*(image unavailable in the shared repository: clinical-c37-slide-07.webp)*
+*(figure not included in the shared copy: 1400)*
 *C37 professor slide — Stanford and DeBakey anatomy; the lecture prioritizes A = ascending.*
 
-*(image unavailable in the shared repository: path-aortic-dissection-double-barrel.webp)*
+*(figure not included in the shared copy: path-aortic-dissection-double-barrel.webp)*
 
-*(image unavailable in the shared repository: Effects of anti-impulse therapy for aortic dissection.webp)*
+*(figure not included in the shared copy: Effects of anti-impulse therapy for aortic dissection.webp)*
 *Anti-impulse (beta-blocker) therapy's rationale — reducing both the magnitude and frequency of arterial shear stress on the weakened wall.*
 *Double-barrel aorta — true and false lumens after dissection.*
 
@@ -66,7 +66,7 @@ blood track between the medial layers, forming a false lumen.
 >
 > Supplemental visual; the C37 RLS and transcript remain authoritative.
 
-*(image unavailable in the shared repository: Aortic dissection.webp)*
+*(figure not included in the shared copy: 900)*
 *Stanford and DeBakey patterns shown beside a false-lumen CT example.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -77,7 +77,7 @@ blood track between the medial layers, forming a false lumen.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Aortic dissection copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Aortic dissection.*
 
 <!-- cardio-pictures-2026-08-12:end -->

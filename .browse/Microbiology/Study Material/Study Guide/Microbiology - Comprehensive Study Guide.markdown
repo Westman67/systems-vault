@@ -133,6 +133,11 @@ Use [Parasite Comparator](../Conditions/Comparator/Protozoan%20and%20Helminthic%
 | Lipid envelope | Detergent, drying, and acid sensitive | Favors fluid, blood, droplet, or close-contact transmission |
 | Segmented genome | Permits reassortment | Influenza A shift can seed pandemics |
 
+> [!TIP]
+> **💡 First Aid-based genome recall cue (paraphrased)**
+>
+> **Parvovirus is the ssDNA outlier; reovirus is the dsRNA outlier.** Anchor the genome map with these exceptions, then apply the general rule that negative-sense RNA and dsRNA virions package RdRp. *(First Aid for the USMLE Step 1, 2023, vol. 1, pp. 158–159.)*
+
 ### 5.2 DNA viruses and herpesviruses (`MB27`–`MB29`, `MB33`)
 
 - HPV E6 degrades p53 and E7 disables Rb. Low-risk types cause papillomas; high-risk types drive anogenital malignancy. Polyomavirus BK injures renal or stem-cell transplant recipients, while JC reactivation causes PML.

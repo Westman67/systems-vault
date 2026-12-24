@@ -70,7 +70,7 @@ Review with [E14](E14%20Physiology%20of%20the%20Parathyroid%20Glands%2C%20Calciu
 - The primary hyperparathyroidism region lists hyperplasia, adenoma, carcinoma and genetic/CaSR causes. The primary hypoparathyroidism region lists surgical resection and autoimmunity
 - The PTH-independent region lists excess calcium intake, cancer and increased vitamin D
 
-*(image unavailable in the shared repository: Calcium and PTH Pattern Graph.webp)*
+*(figure not included in the shared copy: 720)*
 *Source E36 split PDF p. 2 · The supplied graph has clipped peripheral tick labels. Its labeled regions and the keyed question are readable*
 
 *Sources split PDF 2 · handout 1*
@@ -231,7 +231,7 @@ Review with [E17](E17%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome%20-%2
     - D · A TSH-secreting adenoma is very rare and causes high TSH with high T4. Keep it in the differential when TSH is not suppressed
     - E · A TPO mutation occurs in congenital hypothyroidism. The case is acquired autoimmune disease
 
-*(image unavailable in the shared repository: Hashimoto Alternatives.webp)*
+*(figure not included in the shared copy: 720)*
 *Source E36 split PDF p. 14 · Q13 explanations for the five source choices*
 
 *Sources split PDF 13, 14 · handout 7*
@@ -459,7 +459,7 @@ Review with [E10](E10%20Physiology%20of%20the%20Thyroid%20Gland%20-%20Detailed%2
 - **Marked answer C · Thyroid peroxidase oxidizes iodide and catalyzes iodination of tyrosine residues on thyroglobulin**
 - Thyroid peroxidase supports oxidation of iodide, organification of tyrosines on thyroglobulin into MIT and DIT, and coupling (MIT + DIT → T3. DIT + DIT → T4). The explanation slide flags this as a Step exam concept and notes that methimazole and PTU inhibit TPO, blocking organification and coupling
 
-*(image unavailable in the shared repository: Thyroid Peroxidase Reactions.webp)*
+*(figure not included in the shared copy: 720)*
 *Source E36 split PDF p. 29 · TPO oxidation, organification and coupling in the Q25 explanation*
 
 *Sources split PDF 28, 29 · handout 15*
@@ -572,7 +572,7 @@ Review with [E14](E14%20Physiology%20of%20the%20Parathyroid%20Glands%2C%20Calciu
 - **Glucagon** promotes glycogen breakdown during fasting and low fuel availability, including the hypoglycemia review context
 - The slide points back to Dr. Thompson’s energy balance and pancreas teaching
 
-*(image unavailable in the shared repository: Diabetes and Endocrine Pancreas.webp)*
+*(figure not included in the shared copy: 720)*
 *Source E36 split PDF p. 35 · Diabetes summary with insulin actions and the stimulus-secretion sequence*
 
 Review with [E20](E20%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration%20of%20Metabolism%20-%20Detailed%20Notes.markdown), [E28](E28%20Physiology%20of%20the%20Endocrine%20Pancreas%20-%20Detailed%20Notes.markdown), [E29](E29%20Medical%20Treatment%20of%20Diabetes%20-%20Detailed%20Notes.markdown), [E31](E31%20Diabetes%20from%20a%20Clinician%27s%20Perspective%20-%20Detailed%20Notes.markdown), [E35](E35%20General%20Management%20of%20Diabetes%20and%20Diabetic%20Ketoacidosis%20-%20Detailed%20Notes.markdown)
@@ -589,7 +589,7 @@ Review with [E20](E20%20Physiology%20of%20Energy%20Homeostasis%20-%20Integration
 - The clue list groups RET, menin, Congo red and Orphan Annie. Use the Q22 papillary nuclear clue separately from the medullary carcinoma and MEN comparison
 - The pharmacology recap points to diabetes, obesity and osteoporosis drugs and to corticosteroid physiology, muscle wasting, diabetogenic effects, adrenal suppression, adverse effects and stress dosing
 
-*(image unavailable in the shared repository: Adrenal and MEN Review.webp)*
+*(figure not included in the shared copy: 720)*
 *Source E36 split PDF p. 36 · Adrenal comparisons beside the MEN syndrome diagram*
 
 Review with [E17](E17%20Parathyroid%20Pathology%20and%20MEN%201%20Syndrome%20-%20Detailed%20Notes.markdown), [E18](E18%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics%20-%20Detailed%20Notes.markdown), [E24](E24%20Physiology%20of%20the%20Adrenal%20Glands%20-%20Detailed%20Notes.markdown), [E25](E25%20Adrenal%20Pathology%20-%20Detailed%20Notes.markdown), [E27](E27%20Corticosteroids%20Medical%20Treatment%20of%20Hypercortisolism%20-%20Detailed%20Notes.markdown), [E30](E30%20Adrenal%20Disorders%20Blank%20Case%20Studies%20-%20Detailed%20Notes.markdown)

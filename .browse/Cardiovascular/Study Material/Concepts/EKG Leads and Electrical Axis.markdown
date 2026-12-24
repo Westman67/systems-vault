@@ -18,13 +18,13 @@ view it transversely.
 The lead geometry is what lets an EKG localize [infarcts](Myocardial%20Ischemia%20and%20Infarction.markdown) and
 [hypertrophy](Chamber%20Enlargement%20and%20Hypertrophy%20on%20EKG.markdown).
 
-*(image unavailable in the shared repository: ekg-electrical-axis.webp)*
+*(figure not included in the shared copy: ekg-electrical-axis.webp)*
 *The hexaxial reference and the normal-axis quadrant; left and right axis deviation.*
 
-*(image unavailable in the shared repository: ECG leads & corresponding cardiac anatomy.webp)*
+*(figure not included in the shared copy: ECG leads & corresponding cardiac anatomy.webp)*
 *Which lead views which cardiac territory — the anatomic basis for lead placement (limb leads aVR/aVL/aVF/I and precordial V1–V6).*
 
-*(image unavailable in the shared repository: Electrical axis can be determined by how QRS deflections (positive or negative) in lead I overlap with QRS deflections in leads II or aVF EKG.webp)*
+*(figure not included in the shared copy: Electrical axis can be determined by how QRS deflections (positive or negative) in lead I overlap with QRS deflections in leads II or aVF EKG.webp)*
 *Worked axis determination — reading the QRS deflection in leads I and II/aVF to place the axis in its quadrant (normal, left, right, or extreme deviation).*
 
 ### Precordial transition zone
@@ -36,7 +36,7 @@ axis, QRS morphology, ST/T changes, and the clinical setting.
 
 | Normal transition | Supplemental right-shift example |
 |---|---|
-| *(image unavailable in the shared repository: QRS Normal Transition Zone.webp)* | *(image unavailable in the shared repository: QRS Right Shift Transition zone.webp)* |
+| *(figure not included in the shared copy: 440)* | *(figure not included in the shared copy: 440)* |
 
 *[SUPPLEMENTAL] Cardio Pictures orientation pair; it reinforces the professor-derived R-wave
 progression teaching but does not independently establish a diagnosis.*
@@ -48,10 +48,10 @@ progression teaching but does not independently establish a diagnosis.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: ECG localization of STEMI.webp)*
+*(figure not included in the shared copy: 900)*
 *STEMI localization by lead pattern and coronary territory.*
 
-*(image unavailable in the shared repository: Deviation of the cardiac axis.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Deviation of the cardiac axis.*
 
 ## Appears in

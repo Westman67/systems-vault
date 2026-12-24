@@ -35,7 +35,10 @@ def stats(system):
     notes = count(f"{system}/Lecture/*Detailed Notes.md")
     imgs = count(f"{system}/**/*.webp")
     comp = count(f"{system}/Study Material/Conditions/Comparator/*.md")
-    integ = count(f"{system}/Study Material/Integration/*.md")
+    integ = sum(
+        1 for p in glob.glob(os.path.join(ROOT, f"{system}/Study Material/Integration/*.md"))
+        if not os.path.basename(p).endswith("Index.md")
+    )
     drugs = count(f"{system}/Study Material/Drugs/*.md")
     return dict(lectures=lect, notes=notes, images=imgs, comparators=comp, integration=integ, drugs=drugs)
 
@@ -141,7 +144,7 @@ def main():
         cells = []
         for label, p in (("Hub", hub), ("Study Guide", guide), ("Lectures", idx)):
             cells.append(f"[{label}]({link(p)})" if p else "—")
-        lec_cell = "Reference library" if name == "Cardiovascular" else str(s["lectures"])
+        lec_cell = str(s["lectures"])
         rows.append(
             f"| {icon} **{name}** | {scope} | {lec_cell} | {s['comparators']} | {s['integration']} | " + " · ".join(cells) + " |"
         )
@@ -213,6 +216,12 @@ flowchart LR
 3. **As a website:** use the local MkDocs build or manual build-only workflow in [`Other/Publishing/`](Other/Publishing/). Public deployment is not enabled by default.
 
 The repository includes portable Obsidian settings for automatic link updates, full-width reading, typed properties and responsive study-guide layouts. Workspace state and third-party plugins are intentionally excluded.
+
+## 🎯 Choose a study route
+
+- **First pass through a system:** open its Hub, skim the Comprehensive Study Guide, then use **Lectures in One Minute** to spot topics that need a closer read.
+- **Exam-focused review:** start with **Emphasized Exam Content** and the relevant exam map, retrieve the key distinctions from memory, then revisit the matching lecture notes.
+- **Reasoning practice:** work an **Integration** pathway, check a condition or drug comparator when two choices feel similar, and return to the lecture note for detail.
 
 ## 🗂️ Repository layout
 

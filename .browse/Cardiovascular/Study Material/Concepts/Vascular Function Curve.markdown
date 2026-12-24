@@ -84,13 +84,13 @@ Plotted as **VR vs. RAP**. Key readings Dr. Sun draws out:
 - ↑TPR rotates the curve **counterclockwise/down** (via ↓[PVP](Peripheral%20Venous%20Pressure.markdown)).
 
 
-*(image unavailable in the shared repository: CV Function Curve Exercise or Upward-Shift.webp)*
+*(figure not included in the shared copy: CV Function Curve Exercise or Upward-Shift.webp)*
 *Transfusion/venoconstriction shifts the VR curve up*
 
-*(image unavailable in the shared repository: CV Function Curve Decreasing Venous Return.webp)*
+*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
 *Decreasing venous return shifts it down*
 
-*(image unavailable in the shared repository: CV Function Curve Shifts.webp)*
+*(figure not included in the shared copy: CV Function Curve Shifts.webp)*
 *Vascular function curve shifts — driven by blood volume, venous capacitance, or SVR.*
 
 ## Retrieval prompts

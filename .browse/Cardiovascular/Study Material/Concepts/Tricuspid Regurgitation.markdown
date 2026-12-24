@@ -20,7 +20,7 @@ ventricle back into the right atrium during systole. Murmur: **systolic, holosys
 - Maneuvers: like other backward-flow (insufficiency) murmurs, **handgrip increases** it
   (↑afterload impedes forward flow, enhances backward/regurgitant flow).
 
-*(image unavailable in the shared repository: Tricupsid Regurgitation JVP Waveform.webp)*
+*(figure not included in the shared copy: Tricupsid Regurgitation JVP Waveform.webp)*
 *Tricuspid regurgitation — the giant, fused CV wave that replaces the normal C and V waves on the JVP.*
 
 ## Appears in

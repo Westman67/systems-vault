@@ -25,10 +25,10 @@ Sarcoplasmic [Ca²⁺] rises from **~10⁻⁷ M (diastolic) into the 10⁻⁶–
 > [receptor-dependent release](Receptor-Dependent%20Calcium%20Release.markdown), not CICR. This distinction is
 > tested directly in Vascular Smooth Muscle Practice Questions Q7.
 
-*(image unavailable in the shared repository: muscle-ec-coupling.webp)*
+*(figure not included in the shared copy: muscle-ec-coupling.webp)*
 *Cardiac E-C coupling — Ca²⁺-induced Ca²⁺ release linking the AP to the contractile machinery.*
 
-*(image unavailable in the shared repository: Cardiomyocytes intracellular calcium.webp)*
+*(figure not included in the shared copy: Cardiomyocytes intracellular calcium.webp)*
 *CICR in context — L-type Ca²⁺ entry triggers RyR2-mediated SR Ca²⁺ release.*
 
 ## Appears in

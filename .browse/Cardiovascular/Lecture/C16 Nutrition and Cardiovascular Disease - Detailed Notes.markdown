@@ -52,7 +52,7 @@ cytokine production and raises CVD risk. A Mediterranean-pattern diet is consist
 effective pattern for both **primary and secondary** CVD prevention; **replacing saturated fat
 with polyunsaturated and monounsaturated fat** is associated with reduced morbidity and mortality.
 
-*(image unavailable in the shared repository: nutcvd-nutrition-cvd-risk-diagram.webp)*
+*(figure not included in the shared copy: nutcvd-nutrition-cvd-risk-diagram.webp)*
 *How nutrition influences cardiovascular disease risk — obesity, poor dietary habits,
 pro-inflammatory food intake, and chronic micronutrient deficiencies all converge on CVD.*
 
@@ -97,7 +97,7 @@ vigorous) aerobic activity, or an equivalent combination. If scheduled exercise 
 park farther away, take stairs, brief walks, chair exercises. Beginners should aim for a lower
 target heart rate (~50% of the age-predicted maximum).
 
-*(image unavailable in the shared repository: nutcvd-physical-activity-infographic.webp)*
+*(figure not included in the shared copy: nutcvd-physical-activity-infographic.webp)*
 *AHA physical activity recommendations for adults.*
 
 ### The anti-inflammatory diet
@@ -117,7 +117,7 @@ pressure — **potassium, magnesium, calcium, fiber, protein**. See [DASH Diet](
 > vegetables, and low-fat dairy produced **significant reductions in both systolic and diastolic
 > blood pressure** compared with a diet low in fruits/vegetables/dairy.
 
-*(image unavailable in the shared repository: nutcvd-dash-diet-bp-graph.webp)*
+*(figure not included in the shared copy: nutcvd-dash-diet-bp-graph.webp)*
 *The DASH trial — significant reductions in systolic and diastolic blood pressure across 8 weeks.*
 
 ## How nutrition influences CVD risk — mechanism
@@ -142,7 +142,7 @@ the B12/folate deficiency raising **homocysteine**, itself a vascular risk facto
 some hospitalized patients present with levels as low as **3**. Severe deficiency should be
 corrected with supplementation.
 
-*(image unavailable in the shared repository: nutcvd-inflammation-foods-obesity.webp)*
+*(figure not included in the shared copy: nutcvd-inflammation-foods-obesity.webp)*
 *Foods/patterns that contribute to inflammation, and the obesity → inflammation → chronic disease
 pathway (diet/FFA/glucose/triglycerides, inflammation markers, and metabolic syndrome all converge
 on insulin resistance).*
@@ -164,7 +164,7 @@ and thromboxanes (2-series)** (aggregate platelets, immunosuppressive). Diets hi
 are linked to chronic inflammation and increased CVD risk. Sources: sunflower, safflower, and corn
 oils; fried foods.
 
-*(image unavailable in the shared repository: nutcvd-omega6-oils-fried-foods.webp)*
+*(figure not included in the shared copy: nutcvd-omega6-oils-fried-foods.webp)*
 *Oils high in omega-6 fatty acids (polyunsaturated seed oils) and fried foods.*
 
 **Omega-3 fatty acids:** metabolized via the parallel pathway to **eicosapentaenoic acid (EPA)** and
@@ -180,10 +180,10 @@ suppress production of arachidonic-acid-derived eicosanoids (PGE2, LTB4); (3) in
 inflammasome activation** via **GPR120/40**, a direct ω-3 PUFA receptor; (4) induce transcellular
 biosynthesis of **specialized pro-resolving mediators (SPMs)** including resolvins and protectins.
 
-*(image unavailable in the shared repository: nutcvd-omega3-antiinflammatory-pathway.webp)*
+*(figure not included in the shared copy: nutcvd-omega3-antiinflammatory-pathway.webp)*
 *The molecular pathway of omega-3 PUFA anti-inflammatory action.*
 
-*(image unavailable in the shared repository: nutcvd-healthy-fats-foods.webp)*
+*(figure not included in the shared copy: nutcvd-healthy-fats-foods.webp)*
 *Healthy fat sources that lower CVD risk — omega-3 and monounsaturated fats (nuts, avocado, olive
 oil, oily fish).*
 
@@ -221,7 +221,7 @@ anti-oxidative, anti-inflammatory, anti-mutagenic, and anti-carcinogenic propert
 cellular enzymes. A flavonoid-rich diet significantly lowers cardiovascular mortality and helps
 prevent CHD.
 
-*(image unavailable in the shared repository: nutcvd-flavonoids-health-effects.webp)*
+*(figure not included in the shared copy: nutcvd-flavonoids-health-effects.webp)*
 *Flavonoids and their broad spectrum of health-promoting effects.*
 
 ### Underlying mechanisms of the Mediterranean diet's benefit
@@ -260,10 +260,10 @@ fish, legumes, nuts/seeds, healthy fat use, limited red/processed meat; work up 
 8–9); "MyPlate" as a visual guide to a healthy plate (half fruits/vegetables, plus grains, protein,
 and dairy).
 
-*(image unavailable in the shared repository: nutcvd-mediterranean-diet-score-tool.webp)*
+*(figure not included in the shared copy: nutcvd-mediterranean-diet-score-tool.webp)*
 *The Mediterranean Diet Score Tool — a patient self-assessment and education tool.*
 
-*(image unavailable in the shared repository: nutcvd-myplate-healthy-plate.webp)*
+*(figure not included in the shared copy: nutcvd-myplate-healthy-plate.webp)*
 *"MyPlate" — what a heart-healthy plate looks like.*
 
 ### Practical counseling points

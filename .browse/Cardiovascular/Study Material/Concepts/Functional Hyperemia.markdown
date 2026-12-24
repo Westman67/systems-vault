@@ -93,7 +93,7 @@ contraction** — e.g. running. Accumulating **metabolites (CO₂, H⁺, K⁺, a
 match flow to metabolic demand and **functionally inhibit neurogenic constrictor tone**; there is **no
 increase in sympathetic drive to working-muscle vessels**. See [Skeletal Muscle Circulation](Skeletal%20Muscle%20Circulation.markdown).
 
-*(image unavailable in the shared repository: micro-functional-hyperemia.webp)*
+*(figure not included in the shared copy: micro-functional-hyperemia.webp)*
 *Functional (active) hyperemia — blood flow rises to match increased metabolic activity.*
 
 ## Appears in

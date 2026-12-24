@@ -15,7 +15,7 @@ It treats ER-positive breast cancer in pre- and postmenopausal women and prevent
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(image unavailable in the shared repository: Tamoxifen Potent ER antagonist on breast; effective Rx - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R25 · Tamoxifen and raloxifene, RLS p. 64*
 

@@ -26,12 +26,12 @@ adult.
 
 **First Aid:** pp. 293, 296
 
-*(image unavailable in the shared repository: cycle-mitral-regurgitation.webp)*
+*(figure not included in the shared copy: cycle-mitral-regurgitation.webp)*
 *Mitral regurgitation — the pressure traces and systolic murmur.*
 
-*(image unavailable in the shared repository: Mitral Insufficency BP Time Graph.webp)*
+*(figure not included in the shared copy: Mitral Insufficency BP Time Graph.webp)*
 
-*(image unavailable in the shared repository: Mitral Regurgitation BP Time Graph vs Normal.webp)*
+*(figure not included in the shared copy: Mitral Regurgitation BP Time Graph vs Normal.webp)*
 *Same regurgitant tracing beside the normal cycle, isolating the systolic LA v-wave that's easy to miss without the side-by-side comparison.*
 *Mitral regurgitation pressure trace, showing the systolic V wave in the left atrium.*
 
@@ -44,7 +44,7 @@ diagnosis. See [Heart Sounds](Heart%20Sounds.markdown).
 **Maneuvers:** a backward-flow (insufficiency) murmur — **handgrip increases** it.
 
 
-*(image unavailable in the shared repository: Chronic mitral regurgitation.webp)*
+*(figure not included in the shared copy: Chronic mitral regurgitation.webp)*
 *Chronic MR by etiology (myxomatous/MVP being most common), clinical progression to LV dilation, and afterload-reduction-based management.*
 **Distinguishing from [tricuspid regurgitation](Tricuspid%20Regurgitation.markdown):** both holosystolic;
 mitral regurgitation is louder on **expiration**, tricuspid regurgitation on **inspiration**
@@ -52,12 +52,12 @@ mitral regurgitation is louder on **expiration**, tricuspid regurgitation on **i
 
 ## In Cardiovascular Pathology (C28)
 
-*(image unavailable in the shared repository: Causes of mitral regurgitation.webp)*
+*(figure not included in the shared copy: Causes of mitral regurgitation.webp)*
 *MR by structural category — leaflet (rheumatic, endocarditis, myxomatous), annular (calcification,
 LV-dilation-driven enlargement), chordal rupture, and papillary muscle rupture/displacement — matching
 the etiology breakdown above.*
 
-*(image unavailable in the shared repository: Regurgitant fraction in mitral regurgitation (MR).webp)*
+*(figure not included in the shared copy: Regurgitant fraction in mitral regurgitation (MR).webp)*
 *Regurgitant fraction = regurgitant volume ÷ total stroke volume; severe MR when ≥ 50%.*
 
 **Etiology, by structural category:**
@@ -76,7 +76,7 @@ usually well tolerated (Frank-Starling compensation) unless severe. Chronic MR p
 LV dilation** — LA dilation carries the same thrombus/AFib risk as in mitral stenosis; LV dilation adds
 its own (more dangerous) **LV thrombus risk**, a single heartbeat from the systemic circulation.
 
-*(image unavailable in the shared repository: path-c28-mr-pressure-tracing.webp)*
+*(figure not included in the shared copy: path-c28-mr-pressure-tracing.webp)*
 *LA pressure during systole — a tall systolic v-wave from regurgitant flow, distinct from mitral
 stenosis’s diastolic gradient.*
 

@@ -32,62 +32,62 @@ antibody-mediated, or cell-mediated).
 **First Aid:** no direct Cardiovascular-chapter entry — the vasculitides are covered in First
 Aid's **Immunology** chapter, not Cardiovascular.
 
-*(image unavailable in the shared repository: path-temporal-arteritis-micro.webp)*
+*(figure not included in the shared copy: path-temporal-arteritis-micro.webp)*
 *Giant cell (temporal) arteritis — granulomatous destruction of the internal elastic lamina.*
 
-*(image unavailable in the shared repository: path-takayasu-arteritis-gross.webp)*
+*(figure not included in the shared copy: path-takayasu-arteritis-gross.webp)*
 
-*(image unavailable in the shared repository: path-giant-cell-aortitis.webp)*
+*(figure not included in the shared copy: path-giant-cell-aortitis.webp)*
 *Giant cell aortitis — aortic involvement of GCA, with aneurysm/aortic-insufficiency risk.*
 
-*(image unavailable in the shared repository: path-takayasu-gross-angiogram.webp)*
+*(figure not included in the shared copy: path-takayasu-gross-angiogram.webp)*
 *Takayasu arteritis — gross carotid cross-section and an aortic-arch angiogram showing branch-vessel narrowing.*
 *Takayasu arteritis — thickened, fibrotic aortic arch vessel.*
 
-*(image unavailable in the shared repository: path-pan-micro.webp)*
+*(figure not included in the shared copy: path-pan-micro.webp)*
 *Polyarteritis nodosa — thrombosed, fibrinoid-necrotic small artery.*
 
-*(image unavailable in the shared repository: path-kawasaki-coronary-aneurysms.webp)*
+*(figure not included in the shared copy: path-kawasaki-coronary-aneurysms.webp)*
 *Kawasaki disease — coronary artery aneurysms in an infant heart.*
 
-*(image unavailable in the shared repository: path-buerger-disease-micro.webp)*
+*(figure not included in the shared copy: path-buerger-disease-micro.webp)*
 *Thromboangiitis obliterans — an inflamed artery and its accompanying vein both involved.*
 
-*(image unavailable in the shared repository: Giant cell arteritis clinical manifestations.webp)*
+*(figure not included in the shared copy: Giant cell arteritis clinical manifestations.webp)*
 *Giant cell arteritis — localized symptoms (jaw claudication is the most specific), visual
 symptoms (amaurosis fugax, AION), and the glucocorticoid-dose escalation for vision loss.*
 
-*(image unavailable in the shared repository: Giant cell arteritis histology.webp)*
+*(figure not included in the shared copy: Giant cell arteritis histology.webp)*
 *Giant cell arteritis histology — transmural inflammation with multinucleated giant cells,
 lymphocytes, and macrophages destroying the vessel wall.*
 
-*(image unavailable in the shared repository: Takayasu arteritis.webp)*
+*(figure not included in the shared copy: Takayasu arteritis.webp)*
 *Takayasu arteritis — risk factors, exam findings (BP discrepancies, pulse deficits, bruits), and
 imaging findings summarized.*
 
-*(image unavailable in the shared repository: Takayasu arteritis imaging.webp)*
+*(figure not included in the shared copy: Takayasu arteritis imaging.webp)*
 *Takayasu arteritis on CT — circumferential wall thickening causing descending-aortic stenosis.*
 
-*(image unavailable in the shared repository: Polyarteritis nodosa.webp)*
+*(figure not included in the shared copy: Polyarteritis nodosa.webp)*
 *Polyarteritis nodosa — hepatitis B/C association, fibrinoid necrosis mechanism, and the organ-by-organ clinical picture.*
 
-*(image unavailable in the shared repository: Polyarteritis nodosa echo.webp)*
+*(figure not included in the shared copy: Polyarteritis nodosa echo.webp)*
 *PAN's mechanism illustrated — transmural inflammation narrows the lumen (ischemia) or damages the elastic lamina (microaneurysm), giving the classic "beads on a string" angiographic pattern.*
 
-*(image unavailable in the shared repository: Polyarteritis nodosa histo.webp)*
+*(figure not included in the shared copy: Polyarteritis nodosa histo.webp)*
 *PAN histology — fibrinoid necrosis of the vessel wall with a dense inflammatory infiltrate.*
 
-*(image unavailable in the shared repository: Granulomatosis with polyangiitis.webp)*
+*(figure not included in the shared copy: Granulomatosis with polyangiitis.webp)*
 *Granulomatosis with polyangiitis — the upper/lower respiratory and renal triad, PR3-ANCA
 (~70%), and the three biopsy sites used to confirm it.*
 
-*(image unavailable in the shared repository: Kawasaki disease.webp)*
+*(figure not included in the shared copy: Kawasaki disease.webp)*
 *Kawasaki disease — the fever-plus-four diagnostic criteria, lab findings, and IVIG/aspirin treatment.*
 
-*(image unavailable in the shared repository: Thromboangiitis obliterans (Buerger disease).webp)*
+*(figure not included in the shared copy: Thromboangiitis obliterans (Buerger disease).webp)*
 *Thromboangiitis obliterans — ischemic digital ulcerations from nonatherosclerotic small/medium-vessel occlusion in a young smoker.*
 
-*(image unavailable in the shared repository: Thromboangiitis obliterans (Buerger disease) chart.webp)*
+*(figure not included in the shared copy: Thromboangiitis obliterans (Buerger disease) chart.webp)*
 *Buerger disease — clinical features, evaluation, and smoking cessation as definitive treatment.*
 
 ## Cardio Pictures visual atlas
@@ -97,19 +97,19 @@ imaging findings summarized.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Giant cell arteritis.webp)*
+*(figure not included in the shared copy: 900)*
 *Giant cell arteritis.*
 
-*(image unavailable in the shared repository: Overview of ANCA-associated small-vessel vasculitides.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Overview of ANCA-associated small-vessel vasculitides.*
 
-*(image unavailable in the shared repository: Overview of large-vessel vasculitides.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Overview of large-vessel vasculitides.*
 
-*(image unavailable in the shared repository: Overview of medium-vessel vasculitides.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Overview of medium-vessel vasculitides.*
 
-*(image unavailable in the shared repository: Types of vasculitis.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Types of vasculitis.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -120,7 +120,7 @@ imaging findings summarized.*
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Kawasaki disease copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Kawasaki disease.*
 
 <!-- cardio-pictures-2026-08-12:end -->
@@ -136,31 +136,31 @@ imaging findings summarized.*
 
 | Giant cell aortitis | Takayasu angiography | Takayasu gross cross-section |
 |---|---|---|
-| *(image unavailable in the shared repository: c14-gca-aortitis-angiogram-crop.webp)* | *(image unavailable in the shared repository: c14-takayasu-angiogram-crop.webp)* | *(image unavailable in the shared repository: c14-takayasu-gross-crosssection-crop.webp)* |
+| *(figure not included in the shared copy: 420)* | *(figure not included in the shared copy: 420)* | *(figure not included in the shared copy: 420)* |
 
-*(image unavailable in the shared repository: c14-gca-aortitis-giant-cells-crop.webp)*
+*(figure not included in the shared copy: 700)*
 *Supplemental giant-cell histology crop.*
 
 ### Medium-vessel vasculitis
 
 | PAN angiography | Buerger angiography | Kawasaki coronary complication |
 |---|---|---|
-| *(image unavailable in the shared repository: bootcamp-pan-angiogram-crop.webp)* | *(image unavailable in the shared repository: bootcamp-buerger-angiogram-crop.webp)* | *(image unavailable in the shared repository: kawasaki-coronary-aneurysm-illustration-crop.webp)* |
+| *(figure not included in the shared copy: 400)* | *(figure not included in the shared copy: 400)* | *(figure not included in the shared copy: 400)* |
 
 ### ANCA-associated small-vessel vasculitis
 
-*(image unavailable in the shared repository: anca-vasculitis-comparison-table.webp)*
+*(figure not included in the shared copy: 1100)*
 *Supplemental GPA/EGPA/MPA comparison.*
 
 | GPA c-ANCA | MPA p-ANCA | GPA/MPA chest radiograph examples |
 |---|---|---|
-| *(image unavailable in the shared repository: bootcamp-gpa-c-anca-if-crop.webp)* | *(image unavailable in the shared repository: bootcamp-mpa-p-anca-if-crop.webp)* | *(image unavailable in the shared repository: bootcamp-gpa-cxr-crop.webp)* *(image unavailable in the shared repository: bootcamp-mpa-cxr-crop.webp)* |
+| *(figure not included in the shared copy: 350)* | *(figure not included in the shared copy: 350)* | *(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)* |
 
 | EGPA histology crop | Higher-resolution eosinophilic vasculitis histology |
 |---|---|
-| *(image unavailable in the shared repository: bootcamp-egpa-histology-crop.webp)* | *(image unavailable in the shared repository: egpa-histology-eosinophilic-vasculitis-CC-BY-SA-Bonert.webp)* |
+| *(figure not included in the shared copy: 500)* | *(figure not included in the shared copy: 700)* |
 
-*(image unavailable in the shared repository: egpa-three-phase-clinical-features-table.webp)*
+*(figure not included in the shared copy: 1000)*
 *Supplemental EGPA phase table; use the course-controlled C14/C33 text above as first-line.*
 
 
@@ -172,15 +172,15 @@ imaging findings summarized.*
 >
 > Several newly added JPG files are alternate encodings of the PNG visuals above. They remain linked for provenance but are not displayed twice. The unique GPA/MPA morphology panels are embedded below.
 
-**Alternate-encoding source visuals:** bootcamp-buerger-angiogram-crop.webp · bootcamp-egpa-histology-crop.webp · bootcamp-gpa-c-anca-if-crop.webp · bootcamp-gpa-cxr-crop.webp · bootcamp-mpa-cxr-crop.webp · bootcamp-mpa-p-anca-if-crop.webp · bootcamp-pan-angiogram-crop.webp · c14-gca-aortitis-angiogram-crop.webp · c14-gca-aortitis-giant-cells-crop.webp · c14-takayasu-angiogram-crop.webp · c14-takayasu-gross-crosssection-crop.webp · egpa-histology-eosinophilic-vasculitis-CC-BY-SA-Bonert.webp · kawasaki-coronary-aneurysm-illustration-crop.webp
+**Alternate-encoding source visuals:** *(figure not included in the shared copy: bootcamp-buerger-angiogram-crop.webp)* · *(figure not included in the shared copy: bootcamp-egpa-histology-crop.webp)* · *(figure not included in the shared copy: bootcamp-gpa-c-anca-if-crop.webp)* · *(figure not included in the shared copy: bootcamp-gpa-cxr-crop.webp)* · *(figure not included in the shared copy: bootcamp-mpa-cxr-crop.webp)* · *(figure not included in the shared copy: bootcamp-mpa-p-anca-if-crop.webp)* · *(figure not included in the shared copy: bootcamp-pan-angiogram-crop.webp)* · *(figure not included in the shared copy: c14-gca-aortitis-angiogram-crop.webp)* · *(figure not included in the shared copy: c14-gca-aortitis-giant-cells-crop.webp)* · *(figure not included in the shared copy: c14-takayasu-angiogram-crop.webp)* · *(figure not included in the shared copy: c14-takayasu-gross-crosssection-crop.webp)* · *(figure not included in the shared copy: egpa-histology-eosinophilic-vasculitis-CC-BY-SA-Bonert.webp)* · *(figure not included in the shared copy: kawasaki-coronary-aneurysm-illustration-crop.webp)*
 
 | GPA histology 1 | GPA histology 2 |
 |---|---|
-| *(image unavailable in the shared repository: c14-gpa-histology-1-crop.webp)* | *(image unavailable in the shared repository: c14-gpa-histology-2-crop.webp)* |
+| *(figure not included in the shared copy: 520)* | *(figure not included in the shared copy: 520)* |
 
 | MPA histology 1 | MPA histology 2 | Cutaneous gross example |
 |---|---|---|
-| *(image unavailable in the shared repository: c14-mpa-histology-1-crop.webp)* | *(image unavailable in the shared repository: c14-mpa-histology-2-crop.webp)* | *(image unavailable in the shared repository: c14-mpa-cutaneous-gross-crop.webp)* |
+| *(figure not included in the shared copy: 420)* | *(figure not included in the shared copy: 420)* | *(figure not included in the shared copy: 420)* |
 
 ## Appears in
 

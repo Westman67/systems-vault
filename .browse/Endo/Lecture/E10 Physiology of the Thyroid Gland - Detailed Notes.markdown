@@ -41,11 +41,11 @@
     - The follicles contain homogeneous pink-staining colloid (the stored protein material) surrounded by follicular cells
     - Endothelial cells of adjacent blood vessels deliver the hormones into the circulation
 
-*(image unavailable in the shared repository: Thyroid Gland Anatomy - Diagram.webp)*
+*(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, E10 · Thyroid gland relative to the trachea, laryngeal cartilages, and vessels, Figure 42.1, RLS p. 5*
 
-*(image unavailable in the shared repository: Thyroid Follicle and Colloid - Histology.webp)*
+*(figure not included in the shared copy: 360)*
 
 *Lecture Slides Photos, E10 · H&E thyroid at low and high magnification showing follicle and colloid, Figure 42.2, RLS p. 5*
 
@@ -63,11 +63,11 @@
 | **Hypothyroidism** | Enlarged | Too little hormone made |
 | **Hyperthyroidism** | Enlarged | Too much hormone made |
 
-| *(image unavailable in the shared repository: Hypothyroidism Patient 1 - Clinical Photo.webp)* | *(image unavailable in the shared repository: Hypothyroidism Patient 2 - Clinical Photo.webp)* |
+| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Hypothyroidism, treated example, RLS p. 6* | *Lecture Slides Photos, E10 · Hypothyroidism, untreated with goiter, RLS p. 6* |
 
-| *(image unavailable in the shared repository: Hyperthyroidism Patient 1 - Clinical Photo.webp)* | *(image unavailable in the shared repository: Hyperthyroidism Patient 2 Neck - Clinical Photo.webp)* |
+| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Hyperthyroidism, treated example, RLS p. 7* | *Lecture Slides Photos, E10 · Hyperthyroidism, untreated with goiter, RLS p. 7* |
 
@@ -101,7 +101,7 @@
 | **D2** | Heart, skeletal muscle, fat, pituitary, central nervous system | T3 from T4 |
 | **D3** | Location not given | Reverse T3, inactive |
 
-*(image unavailable in the shared repository: Structures of T4 T3 and Reverse T3 - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, E10 · Structures of T4, T3, and reverse T3 from the tyrosine backbone, Figure 42.3, RLS p. 8*
 
@@ -146,7 +146,7 @@ flowchart LR
     - Uncoupled MIT and DIT are deiodinated so the iodine can be recycled inside the cell
     - The main function of thyroglobulin is to help produce the hormones, and it also stores them in the gland
 
-*(image unavailable in the shared repository: Thyroid Hormone Synthesis in the Follicular Cell - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, E10 · Key steps of thyroid hormone synthesis in the follicular cell, Figure 42.5, RLS p. 12*
 
@@ -262,7 +262,7 @@ flowchart LR
     - Growth abnormalities may be partly reversible, while neurological impairment from prolonged early deficiency can be permanent
     - **The lecturer emphasizes measuring thyroid hormone in every newborn, because early treatment prevents irreversible intellectual disability**
 
-*(image unavailable in the shared repository: Thyroid Deficient Child Developmental Age Graph - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E10 · Developmental age against chronologic age in a child with congenital hypothyroidism treated from 4.5 years, Figure 7, RLS p. 26*
 
@@ -271,7 +271,7 @@ flowchart LR
     - Compared with the right radiograph there is markedly reduced ossification of the carpal bones and epiphyses
     - **Thyroid hormone is essential for normal bone development**
 
-*(image unavailable in the shared repository: Hand Radiographs A and B - Radiograph.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides Photos, E10 · Hand radiographs, delayed skeletal maturation in a hypothyroid child on the left, Figure 8, RLS p. 27*
 
@@ -340,7 +340,7 @@ flowchart LR
 | **T3 and T4** | Low | **High** |
 | **Gland** | Painless goiter | Enlarged, with exophthalmos |
 
-| *(image unavailable in the shared repository: Graves Disease Exophthalmos Patient 1 - Clinical Photo.webp)* | *(image unavailable in the shared repository: Graves Disease Exophthalmos Patient 2 - Clinical Photo.webp)* |
+| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
 |:--:|:--:|
 | *Lecture Slides Photos, E10 · Graves disease exophthalmos, patient 1, RLS p. 35* | *Lecture Slides Photos, E10 · Graves disease exophthalmos, patient 2, RLS p. 35* |
 
@@ -394,7 +394,7 @@ flowchart LR
     - Reduced TSH lowers thyroidal T4 secretion, yet serum T4 stays unchanged because T4 degradation by D1 and D2 also decreases
     - **The inactive metabolite reverse T3 rises with age, which the lecturer attributes to increased type 3 deiodinase activity, although the diagram also shows reduced reverse T3 degradation**
 
-*(image unavailable in the shared repository: Thyroid Hormone Deiodination in the Elderly - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E10 · Age-related changes in TRH, TSH, T4, and deiodinase activity, RLS p. 40*
 
@@ -405,7 +405,7 @@ flowchart LR
 - The closing slide is a table from the NIH website that integrates the multisystem consequences of abnormal thyroid hormone levels
     - **The lecturer emphasizes familiarity with the major clinical manifestations of hypothyroidism and hyperthyroidism covered throughout the lecture, but the whole table does not have to be memorized**
 
-*(image unavailable in the shared repository: Clinical Manifestations of Thyroid Hormone Deficiency and Excess - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *Lecture Slides Photos, E10 · Manifestations of thyroid hormone deficiency and excess by organ system, RLS p. 41*
 

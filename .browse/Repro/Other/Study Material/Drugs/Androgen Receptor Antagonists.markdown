@@ -15,7 +15,7 @@ They raise testosterone unless paired with a GnRH analog, and they also block ad
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(image unavailable in the shared repository: ANTIANDROGENS = Androgen receptor (AR) antagonists - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R25 · Antiandrogens, RLS p. 58*
 

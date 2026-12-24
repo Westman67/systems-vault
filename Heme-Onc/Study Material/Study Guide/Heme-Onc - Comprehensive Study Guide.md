@@ -21,6 +21,14 @@ cssclasses:
 - **Drug Surfaces:** [[Heme-Onc/Study Material/Drugs/Heme-Onc - Drug Comparator|Drug Comparator]] · [[Heme-Onc/Study Material/Drugs/Heme-Onc Drug Index|Drug Index]] · [[Heme-Onc/Study Material/Drugs/Antimetabolites and Cell-Cycle S-Phase Chemotherapy|Antimetabolites]] · [[Heme-Onc/Study Material/Drugs/Alkylating Agents and Platinum Compounds|Alkylators & Platinums]] · [[Heme-Onc/Study Material/Drugs/Microtubule, Topoisomerase, and Antitumor Antibiotic Agents|Microtubules/Topo/Abx]] · [[Heme-Onc/Study Material/Drugs/Targeted Small-Molecule and Monoclonal Antibody Therapies|Targeted -ibs/-mabs]] · [[Heme-Onc/Study Material/Drugs/Hematopoietic Growth Factors and Transfusion Adjuncts|Growth Factors & Adjuncts]]
 - **6 Integration Pathways:** [[Heme-Onc/Study Material/Integration/From MCV and Reticulocytes to Anemia Mechanism and Therapy|Anemia Workup]] · [[Heme-Onc/Study Material/Integration/From Mixing Study and Platelets to Hemostasis Localization|Hemostasis Localization]] · [[Heme-Onc/Study Material/Integration/From Thrombosis Mechanism to Antithrombotic and Reversal Selection|Thrombosis & Antithrombotics]] · [[Heme-Onc/Study Material/Integration/From Transfusion Reaction Timing to Mechanism and Immediate Action|Transfusion Triage]] · [[Heme-Onc/Study Material/Integration/From Cytogenetics and Morphology to Hematologic Malignancy Therapy|Malignant Heme Cytogenetics]] · [[Heme-Onc/Study Material/Integration/From Hallmarks of Cancer and Oncogenes to Targeted and Cytotoxic Regimens|Cancer Hallmarks & Regimens]]
 
+> [!tip] A four-pass study loop
+> 1. **Orient:** scan the unit headings and the high-yield benchmark table; choose one unit rather than rereading the whole guide at once.
+> 2. **Retrieve:** hide the benchmark and exam-trap columns, then recall the discriminator before revealing the answer.
+> 3. **Apply:** work one linked Integration Pathway without looking at its resolution, then use a comparator to explain the closest alternative.
+> 4. **Close gaps:** open only the relevant canonical lecture note, update your own error list, and return later to retest the missed distinction.
+>
+> For a fast survey, use [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Lectures in One Minute]]. For faculty emphasis and exam boundaries, use [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Emphasized Exam Content|Emphasized Exam Content]].
+
 ## High-Yield Formulas, Cutoffs & Core Benchmarks (`H1`–`H26`)
 
 | Concept / Test | High-yield benchmark | Key exam trap |
@@ -63,6 +71,10 @@ cssclasses:
 - **Leukemia & Lymphoma Diagnostic Pillars (`H14`, `H20`, `H26`):** **`≥20%` blasts** separates acute (`AML` **`MPO+/Auer rods`** vs. `ALL` **`TdT+`**, CNS prophylaxis) from chronic; **CLL is `CD5+ CD23+`** (`smudge cells`) vs. **Mantle `CD5+ CD23− t(11;14)`**; **Hairy cell (`BRAF V600E, dry tap`) → cladribine**. Never diagnose lymphoma from a CBC alone — obtain **excisional node biopsy** + **PET-CT**: **Hodgkin (`CD15+/30+ RS cells`)**, **DLBCL (`R-CHOP`)**, **Burkitt (`t(8;14) MYC` + `TLS`)**, **Follicular (`t(14;18) BCL2`)**.
 - **Emergencies:** **`t(15;17)` APL (`DIC`) → emergent `ATRA + ATO`**; **leukostasis (`>100k` blasts)** → leukapheresis/hydroxyurea; **TLS (`↑K, ↑PO₄, ↑UA, ↓Ca`)** → hyperhydration + allopurinol/rasburicase.
 - **Plasma Cell Dyscrasias (`H21`):** **MGUS (`<10%`, `<3 g/dL`) → Smoldering → Active MM (`≥10% + CRAB`)** (`VTD/VRD` + bortezomib `VZV ppx`, watch carfilzomib/lenalidomide clots). **AL amyloid (`lambda`)**: **Congo red (`apple-green`)**, macroglossia, periorbital purpura, nephrotic kidneys, restrictive heart, ↓FX. **Waldenström (`IgM, MYD88`)** hyperviscosity → **plasmapheresis**.
+
+> [!tip] First Aid myeloma recall cue (paraphrased)
+> **CRAB** is an end-organ injury checklist—calcium, renal function, anemia, and bone lesions—not a stand-alone screening test. Interpret it alongside clonal plasma-cell burden. *(First Aid for the USMLE Step 1, 2023, vol. 2, pp. 436–437.)*
+
 - **MPNs (`H22`):** **`t(9;22)` CML (`↓NAP`, `imatinib/dasatinib`)** vs. **`JAK2 V617F / CALR / MPL`** triad: **PV (`↓EPO`, aquagenic pruritus, phlebotomy `<45%`)**, **ET (`plts ≥450k`, `>1.5M` bleeding from ↓vWF)**, **PMF (`dry tap`, teardrops, leukoerythroblastic → `ruxolitinib`)**.
 
 ![[Heme-Onc/Other/Media/Tumor-Lysis-Syndrome.webp|740]]

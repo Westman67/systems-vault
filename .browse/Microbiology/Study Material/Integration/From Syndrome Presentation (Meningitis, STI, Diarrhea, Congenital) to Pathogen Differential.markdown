@@ -8,7 +8,7 @@
 
 ## High-Yield Four-Syndrome Board Triage (`MB25`, `MB30`, `MB33`, `MB38`)
 
-<img src="../../../../Microbiology/Other/Media/Bacterial-Meningitis-Causes-by-Age.webp" width="420" alt="Bacterial-Meningitis-Causes-by-Age">
+*(figure not included in the shared copy: 420)*
 
 1. **Acute Meningitis by Age & CSF Profile (`MB6`, `MB12`, `MB30`, `NP1.7`):**
    - **Neonates (`<1 mo`):** ***S. agalactiae` (`GBS`) > *E. coli* (`K1`) > *Listeria*** → **Ampicillin + Cefotaxime** (`avoid ceftriaxone <28 d!`; cephalosporins miss *Listeria*).

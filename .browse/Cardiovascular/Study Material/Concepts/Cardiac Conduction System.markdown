@@ -4,7 +4,7 @@
 <sub>Cardiovascular</sub>
 
 
-*(image unavailable in the shared repository: Cardiac Conduction system.webp)*
+*(figure not included in the shared copy: Cardiac Conduction system.webp)*
 *The cardiac conduction system — SA node, AV node, bundle of His, left/right bundle branches, and
 the Purkinje conduction pathway.*
 
@@ -38,9 +38,9 @@ The conduction anatomy is what the EKG maps: SA → atria (P) → **AV node/His 
 → ventricles (QRS). Block anywhere gives a signature — **[AV Block](AV%20Block.markdown)** (nodal) or **[Bundle Branch Block](Bundle%20Branch%20Block.markdown)**
 (infranodal, wide QRS). A failed higher pacemaker is rescued by escape ([Premature and Escape Beats](Premature%20and%20Escape%20Beats.markdown)).
 
-*(image unavailable in the shared repository: Conducting System of the Heart.webp)*
+*(figure not included in the shared copy: Conducting System of the Heart.webp)*
 
-*(image unavailable in the shared repository: Typical Cardiac Blood Supply.webp)*
+*(figure not included in the shared copy: Typical Cardiac Blood Supply.webp)*
 *The conduction system's own blood supply — RCA feeds the SA node, AV node, and bundle of His in the typical (right-dominant) pattern, which is why an inferior/RCA infarct can directly cause AV block.*
 *SA → AV → His → bundles → Purkinje*
 
@@ -52,7 +52,7 @@ The conduction anatomy is what the EKG maps: SA → atria (P) → **AV node/His 
 
 ## Cardio Pictures supplement
 
-*(image unavailable in the shared repository: Heart conduction pathway and EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental conduction-anatomy and ECG alignment.*
 
 ## Appears in

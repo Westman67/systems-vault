@@ -41,7 +41,7 @@
     - The central nervous system regulates peripheral energy expenditure mainly through sympathetic adrenergic signaling, and exercise is voluntary while much expenditure is governed by involuntary processes
     - Therapy tries to restore balance by decreasing intake, increasing expenditure, or altering energy storage
 
-*(image unavailable in the shared repository: Energy Balance Scale - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E22 · Energy in as appetite and storage versus energy out as exercise and sympathetic nervous system, RLS p. 3*
 
@@ -142,7 +142,7 @@ $$
     - The lecturer reminds students that this is correlation and not causation
     - The paper has many similar charts for cancer, cardiac disease, peripheral vascular disease, and stroke that show the same J shape
 
-*(image unavailable in the shared repository: BMI and All-Cause Mortality Curves by Sex and Age - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E22 · Hazard ratio versus BMI by sex and by age, Lancet Diabetes and Endocrinology 2018, RLS p. 15*
 
@@ -175,11 +175,11 @@ $$
     - California had no data in the 2025 map, and the lecturer says earlier maps show it was also affected
     - By map color, no state exceeds 14% in 1990, most states are 15 to 24% in 2000, and states with data are 20% or higher in 2010
 
-*(image unavailable in the shared repository: US Adult Obesity Trend Maps 1990 2000 2010 - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E22 · BRFSS obesity trends among US adults 1990, 2000, and 2010, RLS p. 18*
 
-*(image unavailable in the shared repository: US Adult Obesity Prevalence Map - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E22 · Adult obesity prevalence map for 2025, RLS p. 19*
 
@@ -203,7 +203,7 @@ $$
     - **If neither is present it is preclinical obesity, and if either is present it is clinical obesity**
     - The slide draws a green double arrow between no obesity and obesity, and the lecturer says the key distinguishing feature is whether fat mass is in excess
 
-*(image unavailable in the shared repository: Clinical vs Preclinical Obesity Flowchart - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E22 · Algorithm from elevated body weight or BMI to preclinical or clinical obesity, Lancet Diabetes and Endocrinology 2025, RLS p. 22*
 
@@ -214,7 +214,7 @@ $$
     - By eye the leaner abdomen looks healthier, which assumes the difference is excess fat
     - BMI-based estimates of individual health risk are unreliable without separating muscle and adipose tissue
 
-*(image unavailable in the shared repository: Same BMI Different Fat Distribution Higher Abdominal Fat - Clinical Photo.webp)* *(image unavailable in the shared repository: Same BMI Different Fat Distribution Leaner Abdomen - Clinical Photo.webp)*
+*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
 
 *Lecture Slides Photos, E22 · Two people with the same BMI and different mass distribution, RLS p. 23*
 
@@ -367,7 +367,7 @@ $$
     - Carbohydrate restriction lowers insulin and so lowers insulin inhibition of adipose lipolysis, raising fatty acid availability
     - More fat oxidation does not necessarily mean more net body fat loss, because dietary fat intake must be considered
 
-*(image unavailable in the shared repository: Substrate Oxidation vs Fat and Non-Fat Intake - Diagram.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, E22 · Fat and non-fat oxidation versus fat and non-fat intake, Hall 2007, RLS p. 39*
 
@@ -378,7 +378,7 @@ $$
     - Because visceral fat is riskier than subcutaneous fat, exercise can improve health without large changes in weight or BMI
     - **The lecturer concludes that diet and exercise together have real benefits**
 
-*(image unavailable in the shared repository: Exercise Dose Response Weight Fat Mass Visceral Fat - Diagram.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, E22 · Dose response of exercise on body weight, fat mass, and visceral fat, Obesity 2009, RLS p. 40*
 
@@ -398,7 +398,7 @@ $$
     - Leptin also acts on peripheral tissues such as liver and reproductive organs, and 1/adiponectin is drawn with adipose tissue
     - Adiponectin is another adipose hormone linked to increased insulin sensitivity, and the lecturer skips it because it was probably more important in rats than in humans
 
-*(image unavailable in the shared repository: Long-Term Leptin Regulation full slide - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E22 · Integrated control of long-term regulation with human obesity leptin resistant and elevated leptin, RLS p. 41*
 
@@ -407,7 +407,7 @@ $$
     - It also acts on food intake, energy expenditure, autonomic regulation, insulin, bone marrow for hematopoiesis, and the immune system
     - The lecturer says leptin in the hypothalamus coordinates puberty, which links the need for essential fat in females to the hypothalamic control of fertility
 
-*(image unavailable in the shared repository: Leptin Actions Network - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E22 · Adipose as an endocrine gland, leptin has many actions, RLS p. 42*
 
@@ -453,7 +453,7 @@ $$
     - The lecturer says GLP-1 operates in other peripheral tissues, mentions a recent article on migraine headaches, and says effects on heart function are known but risk factors are still low
     - The effects on insulin and glucagon are for the following week's lecture
 
-*(image unavailable in the shared repository: GLP-1 Receptor Signaling Brain and Periphery - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E22 · GLP-1R signaling in the brain and periphery regulates energy and glucose metabolism, RLS p. 47*
 

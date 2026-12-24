@@ -268,7 +268,7 @@ flowchart TD
     - When the allantois lumen is obliterated a thick fibrous cord, the **urachus**, connects the apex of the bladder to the umbilicus
     - In the adult the urachus is the median umbilical ligament
 
-*(image unavailable in the shared repository: Umbilical cord vessels and allantois - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R8 · Diagram · Umbilical cord vessels and allantois*
 
@@ -399,7 +399,7 @@ flowchart TD
 
 ### Male genital ducts
 
-*(image unavailable in the shared repository: Genital embryology (male) - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Third-party diagram, male genital duct development. Source image: 3rd Party.*
 
@@ -422,7 +422,7 @@ flowchart TD
 
 ### Female genital ducts
 
-*(image unavailable in the shared repository: Genital embryology (female) - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Third-party diagram, female genital duct development. Source image: 3rd Party.*
 
@@ -445,7 +445,7 @@ flowchart TD
 
 - Without testosterone the mesonephric ducts in the female degenerate
 
-*(image unavailable in the shared repository: Male and female genital duct embryology - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R8 · Diagram · Male and female genital duct embryology, calls anti-Müllerian hormone MIF*
 
@@ -526,7 +526,7 @@ flowchart LR
     - **Uterus arcuatus** is the least severe form with only a slight central indentation
     - **Uterus bicornis** has two horns entering a common vagina and is normal in many mammals below the primates
 
-*(image unavailable in the shared repository: Mullerian duct anomalies normal septate bicornuate didelphys - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R8 · Diagram · Mullerian duct anomalies normal septate bicornuate didelphys, shows a septate uterus, which R8 does not name*
 
@@ -543,7 +543,7 @@ flowchart LR
 
 ### Indifferent external genitalia
 
-*(image unavailable in the shared repository: External Genitalia at the Indifferent Stage - EM.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Textbook figure, indifferent external genitalia. Source: R8 Urogenital System textbook PDF, PDF p. 21; crop recorded in the R8 extraction index.*
 
@@ -560,7 +560,7 @@ flowchart LR
 
 ### Male external genitalia
 
-*(image unavailable in the shared repository: Male vs Female External Genitalia Development - EM.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Textbook figure, male and female external genitalia. Source: R8 Urogenital System textbook PDF, PDF p. 22; crop recorded in the R8 extraction index.*
 
@@ -603,7 +603,7 @@ flowchart LR
 
 - The summary names the analogous structures as penis and clitoris and scrotum and labia majora
 
-*(image unavailable in the shared repository: Male and female genital homologs - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R8 · Diagram · Male and female genital homologs, adds the Bartholin and Skene gland homologs*
 
@@ -624,7 +624,7 @@ flowchart LR
 
 - Errors in production of or sensitivity to testis hormones leave a predominance of female characteristics under the influence of maternal and placental estrogens
 
-*(image unavailable in the shared repository: Three hormone jobs - Lecture Pearl.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture-derived student pearl, R8 · Three hormone jobs · Urogenital pp. 274, 288*
 
@@ -684,7 +684,7 @@ flowchart LR
 
 - **A bifid or double penis may occur if the genital tubercle splits**
 
-*(image unavailable in the shared repository: Congenital penile abnormalities table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R8 · Table · Congenital penile abnormalities, adds associations that R8 does not teach*
 
@@ -707,7 +707,7 @@ flowchart LR
 
 - **46,XY DSD is a male with undermasculinized ambiguous genitalia from low circulating androgens**
 
-*(image unavailable in the shared repository: Other disorders of sex development table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R8 · Table · Other disorders of sex development*
 
@@ -756,7 +756,7 @@ flowchart TD
 
 ### 46,XY disorders of sex development
 
-*(image unavailable in the shared repository: 46 XY Infant with Ambiguous Genitalia - Clinical Photo.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Textbook clinical photograph, ambiguous genitalia in a 46,XY infant. Source: R8 Urogenital System textbook PDF, PDF p. 25; crop recorded in the R8 extraction index.*
 
@@ -824,7 +824,7 @@ flowchart TD
     - As the testis nears the internal ring an extra-abdominal portion grows toward the scrotal swellings
     - The gubernaculum forms in females too but stays rudimentary in normal cases
 
-*(image unavailable in the shared repository: Descent of testes and ovaries table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R8 · Table · Descent of testes and ovaries*
 

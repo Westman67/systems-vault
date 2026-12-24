@@ -14,7 +14,7 @@
 
 ## 1. Typical (`FGAs`) vs. atypical (`SGAs`) antipsychotics (`NP2.22`)
 
-*(image unavailable in the shared repository: Antipsychotics-Pathways.webp)*
+*(figure not included in the shared copy: 740)*
 
 | Class & agents | Potency / Receptor focus | Key adverse-effect traps | Specific clinical notes |
 |---|---|---|---|
@@ -27,7 +27,7 @@
 
 ## 2. Parkinson disease & Huntington disease pharmacology (`NP2.10`, `NP2.11`)
 
-*(image unavailable in the shared repository: Parkinsons-Drugs-MoA.webp)*
+*(figure not included in the shared copy: 700)*
 
 | Drug / Class | Exact mechanism | Signature side effects & classic boards trap |
 |---|---|---|

@@ -18,7 +18,7 @@ producing a shunt whose direction and consequences change across development.
 
 *(PVR = pulmonary vascular resistance; SVR = systemic vascular resistance.)*
 
-*(image unavailable in the shared repository: Ventricular Septal Defect.webp)*
+*(figure not included in the shared copy: Ventricular Septal Defect.webp)*
 *Moderate/large VSD pathophysiology across development — the shunt reverses once pulmonary vascular disease develops.*
 
 ## Why the direction flips
@@ -47,7 +47,7 @@ C39 identifies VSD as the **most common congenital heart defect** and perimembra
 common anatomic type. A small restrictive defect can be loud because jet velocity is high; a large defect
 may be quieter but causes pulmonary overcirculation, LV volume load, failure to thrive, and CHF as PVR falls.
 
-*(image unavailable in the shared repository: clinical-c39-slide-030.webp)*
+*(figure not included in the shared copy: 1400)*
 *C39 professor clinical pattern of a hemodynamically important VSD.*
 
 Management ranges from observation of a small defect to anticongestive/growth support and selected
@@ -62,19 +62,19 @@ device or surgical patch closure. Repair before irreversible pulmonary vascular 
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Cardiac hemodynamics in ventricular septal defect (2).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Cardiac hemodynamics in ventricular septal defect (2).*
 
-*(image unavailable in the shared repository: Cardiac hemodynamics in ventricular septal defect.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Cardiac hemodynamics in ventricular septal defect.*
 
-*(image unavailable in the shared repository: Hemodynamics of small vs large VSD.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Hemodynamics of small vs large VSD.*
 
-*(image unavailable in the shared repository: Ventricular septal defect copy 2.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Ventricular septal defect.*
 
-*(image unavailable in the shared repository: Ventricular septal defect copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Ventricular septal defect.*
 
 <!-- cardio-pictures-2026-08-12:end -->

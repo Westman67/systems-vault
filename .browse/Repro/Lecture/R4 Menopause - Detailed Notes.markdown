@@ -205,7 +205,7 @@ flowchart TD
 | **Fallopian tubes** | Shrinkage in length<br>Loss of ciliated epithelia and mucosa contributes to loss of fertility |
 | **Vagina** | Loss of elasticity and shortening in length<br>Reduced vaginal secretions and thinning of the epithelial lining<br>These raise the risk of tears, bleeding, and infection |
 
-*(image unavailable in the shared repository: Physiological Changes in Female Reproductive Tract - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R4 · Physiological changes in the female reproductive tract, RLS p. 9*
 
@@ -238,15 +238,15 @@ flowchart TD
 
 *Sources RLS p. 10, Lecture Slides p. 10, transcript p. 3*
 
-*(image unavailable in the shared repository: Menopausal changes due to decreased estrogen - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
-*(image unavailable in the shared repository: Menopause clinical features - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R4 · Diagram · Menopause clinical features*
 
-*(image unavailable in the shared repository: Menopause - Table.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R4 · Table · Menopause*
 
@@ -371,7 +371,7 @@ flowchart TD
 
 - **Hormone therapy is not effective in treating cardiovascular disease or dementia**
 
-*(image unavailable in the shared repository: Hormone replacement therapy table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R4 · Table · Hormone replacement therapy, adds cardiovascular risk wording beyond R4*
 
@@ -381,7 +381,7 @@ flowchart TD
 
 *Sources RLS p. 16, Lecture Slides p. 16, transcript p. 6*
 
-*(image unavailable in the shared repository: Treatment of menopause - Algorithm.webp)*
+*(figure not included in the shared copy: 440)*
 
 *3rd Party, R4 · Algorithm · Treatment of menopause*
 

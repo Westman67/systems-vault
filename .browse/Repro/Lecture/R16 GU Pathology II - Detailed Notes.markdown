@@ -47,11 +47,11 @@
     - A fibroelastic capsule rich in smooth muscle sends septa into the gland, which divide it into lobes that are indistinct in adults
     - Ducts (D) and acini (A) are separate, and basal cells lie beneath the luminal cells
 
-*(image unavailable in the shared repository: Prostate Zones Front and Side View - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Prostate zones in front and side view, RLS p. 5*
 
-*(image unavailable in the shared repository: Normal Prostate Basal Cells Histology with caption - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Normal prostate with duct, acini, and basal cells marked by yellow arrows, RLS p. 6*
 
@@ -82,11 +82,11 @@
     - Medical therapy lowers muscle tone with α-blockers or shrinks the prostate with 5-α-reductase inhibitors
     - **Surgical therapy is TURP (transurethral resection of the prostate), the first-line therapy for recurrent urinary retention**
 
-*(image unavailable in the shared repository: BPH Gross Nodular Cut Surface - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Gross BPH with nodular cut surface, RLS p. 8*
 
-*(image unavailable in the shared repository: BPH Histology Nodular Hyperplasia - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · BPH nodule compressing adjacent tissue, RLS p. 9*
 
@@ -99,7 +99,7 @@
     - Most patients are over 60, and 20% of men at 50 and 70% of men at 70–80 have it
     - It is more common in African Americans and in the Western world
 
-*(image unavailable in the shared repository: Prostate Cancer Incidence and Mortality by Age - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Prostate cancer incidence and mortality curves, RLS p. 10*
 
@@ -121,13 +121,13 @@
 
 - Diagnosis uses 12 needle core biopsies by ultrasound-guided transrectal needle biopsy, 3 on each side from base to apex
 
-*(image unavailable in the shared repository: Prostate Biopsy Schematic - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Ultrasound-guided transrectal biopsy with 12 cores, RLS p. 14*
 
 - Grossly cancer is peripheral, ill-defined, and yellow, whereas BPH is periurethral, nodular, and whitish
 
-*(image unavailable in the shared repository: BPH vs Prostate Cancer Gross - Gross.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Gross BPH versus prostate cancer, RLS p. 15*
 
@@ -137,7 +137,7 @@
     - The lecturer says this is the thing to remember from the long slide that also lists enlarged nuclei, hyperchromasia, prominent nucleoli, mitoses, apoptosis, amphophilic cytoplasm, blue mucinous secretions, pink amorphous secretions, and crystalloids
     - 80% of cancers also show high-grade PIN (prostatic intraepithelial neoplasia)
 
-*(image unavailable in the shared repository: Prostatic Adenocarcinoma High Power Histology - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Prostatic adenocarcinoma at high power, RLS p. 16*
 
@@ -147,7 +147,7 @@
     - Red glands without brown basal cells support invasive cancer, and a gland with red cells inside and a brown outline is PIN
     - The Lecture Slides annotation notes that AMACR alone does not establish malignancy
 
-*(image unavailable in the shared repository: PIN-4 Immunostain Benign vs Adenocarcinoma - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · PIN-4 immunostain separating benign glands, adenocarcinoma, and a PIN gland, RLS p. 18*
 
@@ -159,15 +159,15 @@
     - **The total score of 5–7 is potentially treatable**
     - PIN keeps its basal layer, and the Lecture Slides annotation says it is an intraepithelial lesion and not invasive
 
-*(image unavailable in the shared repository: Gleason Grading Patterns Diagram - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Gleason patterns 1 to 5, RLS p. 19*
 
-*(image unavailable in the shared repository: Gleason Grading Three Panels Histology with caption - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Gleason pattern 3, pattern 4 cribriform, and pattern 5, RLS p. 20*
 
-*(image unavailable in the shared repository: Gleason Grade Groups Table - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Gleason grade groups, RLS p. 23*
 
@@ -175,7 +175,7 @@
     - 5-year biochemical relapse-free survival is 97.5% for score 6 or less (group 1), 93.1% for 3+4 (group 2), 78.1% for 4+3 (group 3), 63.6% for 8 (group 4), and 48.9% for 9–10 (group 5)
     - Reports give the Gleason score and its grade group, and biochemical relapse-free survival means freedom from PSA-defined recurrence
 
-*(image unavailable in the shared repository: Survival by Gleason Score After Surgery - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Recurrence-free survival by Gleason score after prostatectomy, RLS p. 22*
 
@@ -186,7 +186,7 @@
     - Most tumors destroy bone and are osteolytic, which is the contrast
     - The Lecture Slides annotation says obturator node involvement means advanced disease but is not invariably fatal, and that osteoblastic lesions are suggestive and not exclusive
 
-*(image unavailable in the shared repository: Vertebral Metastases Gross - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Metastatic osteoblastic prostate carcinoma in vertebral bodies, RLS p. 24*
 
@@ -207,7 +207,7 @@
     - The lecturer's trick is seminiferous, supporting, Sertoli all share the letter S
     - The Lecture Slides annotation says spermatogonia lie near the basement membrane, primary spermatocytes sit more centrally, and sperm pass through the rete testis and efferent ductules to the epididymis
 
-*(image unavailable in the shared repository: Seminiferous Tubules Sertoli Cells Only Medium Power - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Seminiferous tubules with Sertoli cells and no spermatogenesis, RLS p. 29*
 
@@ -225,7 +225,7 @@
     - It may lead to sterility, and granulomas are non-tender masses that are confused with cancer, so cancer must be ruled out
     - The images show bacterial orchiepididymitis and a case of TB granulomatous orchiepididymitis
 
-*(image unavailable in the shared repository: Bacterial Orchiepididymitis Gross - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Bacterial and granulomatous orchiepididymitis, RLS p. 30*
 
@@ -271,7 +271,7 @@
     - The table also lists spermatocytic type, embryonal carcinoma, yolk sac tumor, teratoma, choriocarcinoma, and mixed tumors, sex cord–stromal tumors (Leydig, Sertoli, granulosa), gonadoblastoma, lymphoma, plasmacytoma, leukemia, and metastases
     - The lecturer says it is almost identical to the ovary, so learning one side teaches the other
 
-*(image unavailable in the shared repository: Overview of Testicular Neoplasia Table - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Overview of testicular neoplasia, RLS p. 34*
 
@@ -284,7 +284,7 @@
     - They present as a non-painful testicular mass, and PLAP (placental alkaline phosphatase) stains germ cell tumors, ITGCN, and trophoblastic tumors
     - The Lecture Slides annotation says PLAP supports but is not specific for ITGCN
 
-*(image unavailable in the shared repository: Germ Cell Neoplasia in Situ Histology with caption - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Intratubular germ cell neoplasia with the PLAP immunostain, RLS p. 36*
 
@@ -310,7 +310,7 @@
 
 *Lecture Slides Photos, R16 · Seminoma gross cut surface, RLS p. 38*
 
-*(image unavailable in the shared repository: Seminoma Histology with caption - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Seminoma histology and immunohistochemistry, RLS p. 39*
 
@@ -320,7 +320,7 @@
     - Its markers are CD117+ and SALL4+ and PLAP−, OCT3/4−, and CD30−
     - Sarcomatous transformation (rhabdomyo or undifferentiated) gives a worse prognosis
 
-*(image unavailable in the shared repository: Spermatocytic Tumor Gross with caption - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Spermatocytic tumor with myxoid cut surface, RLS p. 40*
 
@@ -332,11 +332,11 @@
     - Microscopy shows solid, glandular, and papillary growth, anaplastic cells, and necrosis
     - β-hCG is elevated in 60%, and CD30 and cytokeratin are positive
 
-*(image unavailable in the shared repository: Embryonal Carcinoma Hemorrhagic Necrotic Gross - Gross.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Embryonal carcinoma, hemorrhagic and necrotic, RLS p. 43*
 
-*(image unavailable in the shared repository: Embryonal Carcinoma Histology - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Embryonal carcinoma histology, RLS p. 43*
 
@@ -348,7 +348,7 @@
     - In the gross specimen cartilage is whitish-blue, fat is yellow, and there are cysts with hemorrhage
     - Microscopy shows glands as endoderm, cartilage as mesoderm, and keratinizing squamous skin as ectoderm
 
-*(image unavailable in the shared repository: Teratoma Endoderm and Mesoderm Histology - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Teratoma with endoderm and mesoderm marked, RLS p. 47*
 
@@ -361,11 +361,11 @@
     - **A Schiller-Duval body is a central blood vessel in loose primitive stroma, with cuboidal to columnar tumor cells in a space lined by flattened tumor cells, which is pathognomonic but found in only 35–50%**
     - Eosinophilic hyaline globules contain AFP, and absence of Schiller-Duval bodies does not exclude the tumor
 
-*(image unavailable in the shared repository: Yolk Sac Tumor Gross - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Pure yolk sac tumor in an infant, RLS p. 48*
 
-*(image unavailable in the shared repository: Yolk Sac Tumor High Power Histology - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Yolk sac tumor with an eosinophilic hyaline globule marked, RLS p. 50*
 
@@ -375,11 +375,11 @@
     - It gives small palpable masses, often with no testicular enlargement, and often presents with hematogenous metastasis
     - Microscopy shows cytotrophoblasts (smaller polygonal cells, single nucleus, clear cytoplasm, distinct borders) and syncytiotrophoblasts (large multinucleated cells with abundant eosinophilic cytoplasm, hCG+)
 
-*(image unavailable in the shared repository: Choriocarcinoma Gross with Arrow with caption - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Choriocarcinoma, hemorrhagic gross, RLS p. 52*
 
-*(image unavailable in the shared repository: Choriocarcinoma Syncytiotrophoblasts and Cytotrophoblasts Histology with caption - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Choriocarcinoma with syncytiotrophoblasts and cytotrophoblasts, RLS p. 52*
 
@@ -387,7 +387,7 @@
     - Frequent components are embryonal carcinoma, teratoma, and yolk sac tumor, and about 90% of patients have elevated hCG and AFP
     - The gross specimen shows homogeneous gray seminoma next to a variegated hemorrhagic nonseminomatous component
 
-*(image unavailable in the shared repository: Mixed Germ Cell Tumor Hemorrhagic Gross - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Mixed germ cell tumor, hemorrhagic gross, RLS p. 54*
 
@@ -405,15 +405,15 @@
 
 - **Sertoli cell tumor presents as a mass with no hormone production, or as small firm nodules, with trabeculae or tubules and 90% benign**
 
-*(image unavailable in the shared repository: Leydig Cell Tumor Gross - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Leydig cell tumor, gross, RLS p. 56*
 
-*(image unavailable in the shared repository: Leydig Cell Tumor Reinke Crystalloids Histology - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Crystalloids of Reinke, RLS p. 56*
 
-*(image unavailable in the shared repository: Sertoli Cell Tumor Gross with caption - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R16 · Sertoli cell tumor, gross, RLS p. 57*
 
@@ -430,7 +430,7 @@
     - **Seminoma is curable in over 95% with localized disease or spread to nodes below the diaphragm, and 90% of non-seminomatous tumors enter remission with aggressive treatment**
     - The Lecture Slides annotation says detailed staging also uses serum tumor markers
 
-*(image unavailable in the shared repository: Seminoma Para-aortic Node Spread PET CT - CT.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R16 · Seminoma from the right testis spread to para-aortic nodes, RLS p. 58*
 

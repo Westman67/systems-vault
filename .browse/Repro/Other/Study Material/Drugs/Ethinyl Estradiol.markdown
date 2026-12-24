@@ -15,7 +15,7 @@ The 17-ethinyl group lowers hepatic first-pass metabolism, giving good oral bioa
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(image unavailable in the shared repository: Esterified and Synthetic Estrogen Structures full slide - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Esterified and synthetic estrogens, RLS p. 18*
 

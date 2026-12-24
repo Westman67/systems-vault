@@ -24,7 +24,7 @@ viewed near 90°.
 > septum imaged edge-on can mimic an **[ASD](Atrial%20Septal%20Defect.markdown)**. Re-image from a **perpendicular** angle
 > to confirm. *"ASD? — NOPE!"*
 
-*(image unavailable in the shared repository: echo-dropout-pseudo-asd.webp)*
+*(figure not included in the shared copy: echo-dropout-pseudo-asd.webp)*
 *Drop-out: a septum viewed edge-on can mimic a defect that isn't there.*
 
 ## Appears in

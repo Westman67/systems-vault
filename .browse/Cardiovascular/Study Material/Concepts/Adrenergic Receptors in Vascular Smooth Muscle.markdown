@@ -59,7 +59,7 @@ C6 works one level up from C1's receptor-subtype analysis, but the two agree.
 
 See [Neural Control of Vascular Tone](Neural%20Control%20of%20Vascular%20Tone.markdown).
 
-*(image unavailable in the shared repository: Beta vs. Alpha Receptors.webp)*
+*(figure not included in the shared copy: Beta vs. Alpha Receptors.webp)*
 *α vs. β receptor distribution and effects across the vasculature.*
 
 ## Appears in

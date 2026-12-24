@@ -42,7 +42,7 @@
     - **Rising estradiol precedes the midcycle LH surge**
     - **Progesterone increases primarily after ovulation** as the corpus luteum (the temporary hormone-secreting structure left after ovulation) develops
 
-*(image unavailable in the shared repository: Cycle timing - Lecture Pearl.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture-derived student pearl, R3 · Cycle timing · RLS pp. 3–4*
 
@@ -50,7 +50,7 @@
 
 *Lecture Slides Photos, R3 · Hormonal changes during the menstrual cycle, Fig. 44.24, RLS p. 4, the slide's own figure title is clipped in the source image*
 
-*(image unavailable in the shared repository: Menstrual cycle ovarian hormonal and endometrial phases - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R3 · Diagram · Menstrual cycle ovarian hormonal and endometrial phases*
 
@@ -156,7 +156,7 @@ flowchart TD
 
 *3rd Party, R3 · Diagram · Adenomyosis vs fibroids*
 
-*(image unavailable in the shared repository: Page 668 - Uterine Leiomyomas - Gross Pathology.webp)*
+*(figure not included in the shared copy: 400)*
 
 *3rd Party, R3 · Gross pathology · Uterine Leiomyomas*
 
@@ -237,7 +237,7 @@ flowchart TD
 
 *3rd Party, R3 · Table · Most common causes of anovulation, lists causes beyond R3's amenorrhea list*
 
-*(image unavailable in the shared repository: Primary ovarian insufficiency table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R3 · Table · Primary ovarian insufficiency, adds karyotype and autoimmune detail that R3 does not teach*
 
@@ -254,7 +254,7 @@ flowchart TD
 - Amenorrhea and oligomenorrhea can occur with polycystic ovarian syndrome (PCOS)
     - The ovaries produce high amounts of androgens (male-type sex steroids)
 
-*(image unavailable in the shared repository: Polyendocrine metabolic ovarian syndrome clinical manifestations - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *3rd Party, R3 · Diagram · Polyendocrine metabolic ovarian syndrome clinical manifestations*
 

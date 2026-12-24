@@ -45,7 +45,7 @@ synthase (**L-NAME**) *or* cyclooxygenase (**indomethacin**) each **reduces** th
 **Clinically**, endothelium-dependent dilation is **impaired in diabetes, hypertension and heart failure**,
 while **exercise training improves it**. See [Arterioles and Arteriolar Tone](Arterioles%20and%20Arteriolar%20Tone.markdown).
 
-*(image unavailable in the shared repository: vsm-cgmp-signaling.webp)*
+*(figure not included in the shared copy: vsm-cgmp-signaling.webp)*
 *NO → soluble guanylyl cyclase → cGMP → PKG, the core EDRF pathway.*
 
 ## Appears in

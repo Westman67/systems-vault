@@ -23,7 +23,7 @@ The RLS directs teams to answer one assigned case, review the other three, compa
 and **2017 ACC/AHA** approaches, and record other teams' findings. Its explicit warning is that **all
 four cases are relevant cardiovascular pharmacology and may appear on the next exam**.
 
-*(image unavailable in the shared repository: cvpharm-c41-case-01.webp)*
+*(figure not included in the shared copy: 1400)*
 *C41 professor instructions and source boundary.*
 
 > [!IMPORTANT]
@@ -46,7 +46,7 @@ four cases are relevant cardiovascular pharmacology and may appear on the next e
 
 ## Case 1 — uncontrolled BP plus metabolic syndrome and proteinuria
 
-*(image unavailable in the shared repository: cvpharm-c41-case-02.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor case sheet: 41-year-old woman on hydrochlorothiazide with obesity, dysglycemia, dyslipidemia, creatinine elevation, and proteinuria.*
 
 ### Recognize the cluster
@@ -84,7 +84,7 @@ its own lifestyle and pharmacologic decision.
 
 ## Case 2 — HFrEF/CKD context, ACE-inhibitor cough, and hyperkalemia risk
 
-*(image unavailable in the shared repository: cvpharm-c41-case-03.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor case sheet: HTN and CHF on lisinopril/thiazide with dry cough, creatinine 2.1 mg/dL, and proteinuria.*
 
 ### Why the cough changes the RAAS drug
@@ -106,12 +106,12 @@ avoiding the main ACE/bradykinin mechanism.
 The electrolyte of greatest concern when renal function worsens during ACEI/ARB/MRA therapy is
 **hyperkalemia**. Recheck creatinine and K⁺ after substitution or escalation.
 
-*(image unavailable in the shared repository: cvpharm-c41-answer-05.webp)*
+*(figure not included in the shared copy: 1200)*
 *Worked-answer export RAAS pathway. Use C19/C25/C26 for the course-controlled mechanisms and contraindications.*
 
 ## Case 3 — post-MI hypertension and remodeling
 
-*(image unavailable in the shared repository: cvpharm-c41-case-04.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor case sheet: recent MI/PCI, persistent hypertension, LVH, HR 62, remote asthma, and current metoprolol.*
 
 ### Ramipril versus amlodipine
@@ -137,12 +137,12 @@ If ACEI + beta blocker remain insufficient, verify adherence/lifestyle and add a
 usually a thiazide-type diuretic or DHP CCB in the worked answer. Secondary prevention also includes the
 supplied aspirin/statin/PCI context and cardiac rehabilitation.
 
-*(image unavailable in the shared repository: cvpharm-c41-answer-10.webp)*
+*(figure not included in the shared copy: 1200)*
 *Worked-answer comparison of ACE-inhibitor remodeling and beta-blocker rate/ischemia effects after MI.*
 
 ## Case 4 — hypertension plus exertional angina
 
-*(image unavailable in the shared repository: cvpharm-c41-case-05.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor case sheet: persistent ~150/100 pressure on HCTZ plus exertional chest pain and V1–V3 T-wave inversion.*
 
 The prompt asks which options both improve chronic BP control and reduce anginal symptoms. The worked
@@ -226,13 +226,13 @@ not as a substitute for individualized comorbidity, adverse-effect, response, an
 >
 > These visuals are supplemental; the C41 cases and finalized course pharmacology above control.
 
-*(image unavailable in the shared repository: Hypertension treatment.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental comorbidity-based antihypertensive overview.*
 
-*(image unavailable in the shared repository: Hypertension management in chronic kidney.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental CKD-oriented treatment/monitoring reinforcement.*
 
-*(image unavailable in the shared repository: First-line antihypertensive medications.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental first-line class overview; apply after the case-specific compelling indication.*
 
 ## Sources

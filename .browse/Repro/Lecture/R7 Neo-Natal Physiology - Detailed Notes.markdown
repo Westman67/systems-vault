@@ -99,7 +99,7 @@
     - Hyperplasia predominates in the embryonic and fetal phases
     - After birth, once the cell number reaches a set level, growth shifts to hypertrophy driven by higher cardiac workload
 
-*(image unavailable in the shared repository: Overview of Functional Cardiac Development full slide - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *Lecture Slides Photos, R7 · Overview of functional cardiac development, RLS p. 4*
 
@@ -513,7 +513,7 @@ $$
 
 *Sources RLS pp. 14–15, Lecture Slides pp. 14–15, Lecture Notes pp. 9–10, transcript pp. 12–13*
 
-*(image unavailable in the shared repository: Types of neonatal jaundice.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R7 · Diagram · Types of neonatal jaundice*
 

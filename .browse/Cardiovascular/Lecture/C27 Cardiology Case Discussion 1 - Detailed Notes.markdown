@@ -43,12 +43,12 @@ stress-induced (Takotsubo) cardiomyopathy (see
 embolism, pneumonia with parapneumonic effusion/pleuritis, musculoskeletal pain, trauma, GERD or
 peptic ulcer disease, esophageal spasm, herpes zoster, anxiety.
 
-*(image unavailable in the shared repository: Chest Discomfort Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental cardiovascular chest-discomfort branch. It helps organize the case, but the professor differential above is broader and remains first-line.*
 
 ### ECG
 
-*(image unavailable in the shared repository: c27-case1-ecg-inferior-stemi.webp)*
+*(figure not included in the shared copy: c27-case1-ecg-inferior-stemi.webp)*
 *This patient's actual presenting 12-lead — ST elevation in II, III, and aVF with reciprocal
 depression, confirming an [inferior STEMI](../Study%20Material/Concepts/Myocardial%20Ischemia%20and%20Infarction.markdown).*
 
@@ -59,7 +59,7 @@ depression, confirming an [inferior STEMI](../Study%20Material/Concepts/Myocardi
 > (they signify a problem but not its location) — the same indicative-vs-reciprocal logic already
 > established in [Myocardial Ischemia and Infarction](../Study%20Material/Concepts/Myocardial%20Ischemia%20and%20Infarction.markdown), restated here as the session's own pearl.
 
-*(image unavailable in the shared repository: c27-stemi-evolution-grid.webp)*
+*(figure not included in the shared copy: c27-stemi-evolution-grid.webp)*
 *STEMI electrocardiographic evolution over time, P-QRS-T labeled at each stage: normal → hyperacute
 T (< 1 h) → ST elevation (1–6 h) → developing Q wave with ST elevation (12–24 h) → ST elevation with
 T-wave inversion (24–72 h) → isolated Q wave, ST/T normalized (> 72 h). Timing the ECG pattern can
@@ -136,7 +136,7 @@ Remains asymptomatic, active, but has not lost weight.
   thrombolytics if delivered promptly. Goals: **door-to-balloon (DTB) 90 minutes**, **door-to-needle
   (DTN) 30 minutes**.
 
-  *(image unavailable in the shared repository: c27-dtb-mortality-curve.webp)*
+  *(figure not included in the shared copy: c27-dtb-mortality-curve.webp)*
   *Time from symptom onset to reperfusion vs. mortality reduction — nearly all of the achievable
   mortality benefit is concentrated in the first ~4 hours (the "critical time-dependent period");
   beyond that the curve flattens into a "time-independent" open-artery goal. (Gersh BJ et al., JAMA
@@ -152,7 +152,7 @@ Remains asymptomatic, active, but has not lost weight.
   shock, arrhythmias (VT, heart block), and the mechanical complications below. Late complications
   include functional debility, depression, impaired socioeconomic function, and sexual dysfunction.
 
-  *(image unavailable in the shared repository: clincard-mechanical-complications-mi.webp)*
+  *(figure not included in the shared copy: clincard-mechanical-complications-mi.webp)*
   *The four mechanical complications of acute MI: papillary-muscle rupture (acute severe MR,
   pulmonary edema/cardiogenic shock), ventricular septal rupture (new left-to-right shunt), contained
   rupture/pseudoaneurysm (small-neck to-and-fro flow), and free-wall rupture (pericardial tamponade,
@@ -173,7 +173,7 @@ Remains asymptomatic, active, but has not lost weight.
   own Case 1 outcome (12-week program starting 3 weeks post-MI, patient remaining asymptomatic and
   active) is its worked example. See [Cardiac Rehabilitation](../Study%20Material/Integration/Ischemic%20Heart%20Disease%20-%20Supply%20Demand%20to%20Reperfusion.markdown).
 
-  *(image unavailable in the shared repository: clincard-post-mi-rehab.webp)*
+  *(figure not included in the shared copy: clincard-post-mi-rehab.webp)*
   *The eight core components of a cardiac-rehab program — exercise training, patient assessment,
   nutrition counseling, weight/BP/lipid/diabetes management, tobacco cessation, and psychosocial
   management — bundled together rather than exercise alone. Also embedded in
@@ -196,15 +196,15 @@ MI, or CHF.
 lung-base crackles, right clear, no dullness. Warm extremities, no edema noted on this exam despite
 the ROS weight gain/edema history.
 
-*(image unavailable in the shared repository: Dyspnea Chronic Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental chronic-dyspnea organizer — use the history, examination and cardiac testing in this case to establish the heart-failure branch rather than treating the image as a complete differential.*
 
-*(image unavailable in the shared repository: Generalized Edema Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental edema organizer linking overfill/underfill physiology to Starling, permeability and lymphatic mechanisms.*
 
 ### Workup
 
-*(image unavailable in the shared repository: c27-case2-tte-dilated-lv-rv.webp)*
+*(figure not included in the shared copy: c27-case2-tte-dilated-lv-rv.webp)*
 *This patient's TTE — dilated LV and RV, **EF 20%**.*
 
 **Recommended evaluation of new-onset HF, as taught here:** detailed history/exam; ECG, CXR, BNP,
@@ -276,14 +276,14 @@ required doses associate with increased mortality); supplemental O₂; [Ivabradi
 slows sinus HR); [Vericiguat](../Study%20Material/Drugs/Vericiguat.markdown) (Class IIb, guanylate-cyclase stimulator); inotropy — milrinone
 and dobutamine (may increase mortality but can improve quality of life).
 
-*(image unavailable in the shared repository: c27-hfref-additional-therapies.webp)*
+*(figure not included in the shared copy: c27-hfref-additional-therapies.webp)*
 *Additional HFrEF therapies once GDMT is optimized, matched to the patient scenario that triggers
 each: ivabradine (NYHA II–III, sinus rhythm, HR ≥ 70 on a maximally-tolerated beta blocker);
 vericiguat (NYHA II–IV, EF < 45%, a recent HF hospitalization or IV diuretics, elevated
 natriuretic peptides); digoxin (symptomatic HFrEF); PUFA; potassium binders (HF with hyperkalemia
 on RAAS inhibition).*
 
-*(image unavailable in the shared repository: c27-gdmt-staged-algorithm.webp)*
+*(figure not included in the shared copy: c27-gdmt-staged-algorithm.webp)*
 *The full staged GDMT pathway: Step 1 establishes the HFrEF diagnosis and starts guideline-directed
 therapy (ARNi/ACEi/ARB, beta blocker, MRA, SGLT2i); Step 2 titrates to target; Step 3 checks for
 patient scenarios that add hydralazine-nitrates (Black patients, NYHA III–IV), an ICD (NYHA I–III,
@@ -292,7 +292,7 @@ with QRS ≥ 150 ms and LBBB); Step 4 implements that additional therapy; Step 5
 refers refractory (Stage D) disease for durable mechanical circulatory support, transplant, or
 palliative care, while patients who improved continue GDMT with serial reassessment.*
 
-*(image unavailable in the shared repository: c27-acc-stage-hf-staircase.webp)*
+*(figure not included in the shared copy: c27-acc-stage-hf-staircase.webp)*
 *The same Stage A→D progression restated as an escalating-therapy staircase — risk-factor reduction
 and patient education at Stage A, ACEI/ARB ± beta blocker as structural disease appears, the full
 four-pillar regimen plus diuretics/digoxin at Stage C, and CRT, revascularization, aldosterone
@@ -309,7 +309,7 @@ prognosis); the definitions and both algorithm figures above have been added to
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: ACC:AHA stages of heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — ACC:AHA stages of heart failure.*
 
 ### Advanced therapy — discussion questions (posed, not answered, in the deck)
@@ -325,7 +325,7 @@ specific guidance from this deck is recorded here beyond the prompts themselves:
 - What role do ventricular assist devices play in advanced CHF?
 - What role does transplant play, and what are its pros/cons?
 
-*(image unavailable in the shared repository: c27-heartmate3-lvad.webp)*
+*(figure not included in the shared copy: c27-heartmate3-lvad.webp)*
 *The **Heart Mate 3**, a durable left ventricular assist device (LVAD) — magnetically-levitated
 centrifugal pump, external controller and battery pack worn on shoulder straps. The **MOMENTUM 3**
 trial's 2-year outcomes are cited as showing practically no pump thrombosis and decreased GI

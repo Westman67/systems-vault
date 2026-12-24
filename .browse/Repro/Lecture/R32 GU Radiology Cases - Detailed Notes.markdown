@@ -50,11 +50,11 @@
     - The images show a large seminoma in axial and sagittal planes and a chest X-ray with metastatic lesions
     - **The cure rate can be extremely high**
 
-*(image unavailable in the shared repository: Large Abdominal Mass CT 1 - CT.webp)* *(image unavailable in the shared repository: Large Abdominal Mass CT 2 - CT.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R32 · Large seminoma on axial CT (left) and sagittal CT (right), RLS p. 3*
 
-*(image unavailable in the shared repository: Multiple Pulmonary Nodules Chest Radiograph - Radiograph.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Chest radiograph with multiple pulmonary nodules, RLS p. 3*
 
@@ -81,7 +81,7 @@
     - **Testicular torsion is an easy diagnosis on ultrasound, whereas ovarian torsion is shockingly difficult because ovaries torse and untorse and testicles do not**
     - Once a testicle torses it stays torsed
 
-*(image unavailable in the shared repository: Testicular Torsion Doppler Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, R32 · Doppler ultrasound of right (RT) and left (LT) testicles for the torsion diagnosis, RLS p. 5*
 
@@ -113,7 +113,7 @@
     - Ultrasound is the lecturer's choice, and the slide shows a CT and an ultrasound with arrows and labels
     - The CT shows bowel with contrast going into the processus vaginalis and the ultrasound shows bowel next to the testicle
 
-*(image unavailable in the shared repository: Inguinal Hernia CT - CT.webp)* *(image unavailable in the shared repository: Inguinal Hernia Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R32 · Inguinal hernia on CT (left) and ultrasound (right), RLS p. 7*
 
@@ -122,11 +122,11 @@
     - A patent processus vaginalis does not let the testes go back up, because the gubernaculum tethers them, but the pathway stays open
     - Indirect hernias can be bilateral
 
-*(image unavailable in the shared repository: Inguinal Hernia into Groin Illustration - Diagram.webp)* *(image unavailable in the shared repository: Inguinal Hernia into Scrotum Illustration - Diagram.webp)*
+*(figure not included in the shared copy: 240)* *(figure not included in the shared copy: 240)*
 
 *Lecture Slides Photos, R32 · Inguinal hernia into the groin (left) and into the scrotum (right), RLS p. 8*
 
-*(image unavailable in the shared repository: Inguinal Hernia Bowel and Testis Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Ultrasound with bowel beside the testis, RLS p. 8*
 
@@ -134,7 +134,7 @@
     - This is not usually due to a processus vaginalis
     - The ultrasound example shows uterus with bowel next to it in the inguinal canal
 
-*(image unavailable in the shared repository: Female Inguinal Hernia Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Inguinal hernia in a woman with uterus and bowel, RLS p. 8*
 
@@ -142,7 +142,7 @@
     - The lecturer says direct hernias are really quite rare
     - The slide adds a diagram of the direct hernia pathway through the conjoint tendon and superficial inguinal ring
 
-*(image unavailable in the shared repository: Direct Inguinal Hernia Anatomy Diagram - Diagram.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Direct inguinal hernia anatomy, RLS p. 8*
 
@@ -157,13 +157,13 @@
     - The photo pair shows the swelling and the transilluminated scrotum
     - The next step is an ultrasound
 
-*(image unavailable in the shared repository: Hydrocele Scrotal Swelling Photo A - Clinical Photo.webp)* *(image unavailable in the shared repository: Hydrocele Transillumination Photo B - Clinical Photo.webp)*
+*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
 
 *Lecture Slides Photos, R32 · Scrotal swelling (A) and transillumination (B), RLS p. 9*
 
 - The ultrasound compares the right and left testicle and shows a large hydrocele around the right testicle
 
-*(image unavailable in the shared repository: Right Testicle Ultrasound - Echo.webp)* *(image unavailable in the shared repository: Left Testicle Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R32 · Right testicle with large surrounding hydrocele (left) and left testicle (right), RLS p. 10*
 
@@ -174,11 +174,11 @@
 - **A noncommunicating hydrocele has a closed processus vaginalis and a communicating hydrocele has a patent one**
     - A fetal ultrasound shows fluid around the testes in utero because the processus vaginalis has not closed, which is not abnormal in a fetus
 
-*(image unavailable in the shared repository: Types of Hydrocele - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R32 · Types of hydrocele, normal, noncommunicating, and communicating, RLS p. 11*
 
-*(image unavailable in the shared repository: Hydrocele Fetal Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Fetal ultrasound with fluid around the testes, RLS p. 11*
 
@@ -195,7 +195,7 @@
     - A horseshoe kidney was suggested, but the well-positioned left kidney goes against it
     - The next step is pelvic imaging to look for the other kidney
 
-*(image unavailable in the shared repository: Right Kidney Region Ultrasound - Echo.webp)* *(image unavailable in the shared repository: Left Kidney and Spleen Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R32 · Region of the right kidney (left) and left kidney with spleen (right), RLS p. 12*
 
@@ -222,7 +222,7 @@
     - A thoracentesis (draining the fluid) is a good next step because a metastatic effusion has malignant cells
     - **Metastatic effusions are common with breast cancer, lung cancer, and lymphoma, whereas Meigs syndrome gives a transudate of fluid crossing the diaphragm with no cells**
 
-*(image unavailable in the shared repository: Meigs Syndrome Chest Radiograph - Radiograph.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Chest radiograph with right pleural effusion, RLS p. 14*
 
@@ -239,7 +239,7 @@
     - The ascites is caused by transudation of fluid from the ovarian fibroma
     - **The lecturer says they love this on Step 1 but it is actually quite rare**
 
-*(image unavailable in the shared repository: Meigs Syndrome Callout Box - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R32 · Meigs syndrome definition box, RLS p. 15*
 
@@ -248,11 +248,11 @@
     - Sex cord–stromal tumors give solid tumors like the fibroma
     - The cell types are the same reminder as in R31
 
-*(image unavailable in the shared repository: Ovarian Cell Types CT 1 - CT.webp)* *(image unavailable in the shared repository: Ovarian Cell Types CT 2 - CT.webp)*
+*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
 
 *Lecture Slides Photos, R32 · Cystic epithelial tumor on CT (left) and ascites with omental caking on CT (right), RLS p. 16*
 
-*(image unavailable in the shared repository: Ovarian Cell Types Ultrasound 2 - Echo.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Cystic epithelial tumor with thin septations on ultrasound, RLS p. 16*
 
@@ -267,7 +267,7 @@
     - A cervical carcinoma can also present with bleeding
 - The transvaginal ultrasound shows a thickened endometrium, so the next step is a saline infusion sonogram
 
-*(image unavailable in the shared repository: Postmenopausal Bleeding Transvaginal Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, R32 · Transvaginal ultrasound with a thickened endometrium, RLS p. 17*
 
@@ -286,7 +286,7 @@
     - The film shows teeth, so the diagnosis is a mature teratoma
     - Imaging is done before removal, and CT probably would not be used in a 17-year-old because of radiation
 
-*(image unavailable in the shared repository: Mature Teratoma Pelvic Radiograph - Radiograph.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Pelvic radiograph showing teeth in a mature teratoma, RLS p. 18*
 
@@ -294,11 +294,11 @@
 - **On MRI fat is bright, and fat saturation makes it dark, which proves there is fat in the tumor**
     - **Fat in a tumor suggests benignity unless the tumor is a liposarcoma**
 
-*(image unavailable in the shared repository: Mature Teratoma Pelvic Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Mature teratoma on pelvic ultrasound with shadowing, RLS p. 19*
 
-*(image unavailable in the shared repository: Mature Teratoma MRI Fat Sat 1 - Radiograph.webp)* *(image unavailable in the shared repository: Mature Teratoma MRI Fat Sat 2 - Radiograph.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R32 · Mature teratoma on MRI with fat saturation, before (left) and after (right) the dark fat signal, RLS p. 19*
 
@@ -323,11 +323,11 @@
 - The endometrium shows a trilaminar (triple layer) appearance, which is the typical look of an ovulating endometrium
     - The left ovary has normal follicles
 
-*(image unavailable in the shared repository: Endometrium Thickness Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R32 · Endometrium with trilaminar pattern, 6.3 mm, RLS p. 22*
 
-*(image unavailable in the shared repository: Left Ovary Long Ultrasound - Echo.webp)* *(image unavailable in the shared repository: Right Ovary Long Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R32 · Normal left ovary with follicles (left) and right ovary with a hemorrhagic follicle (right), RLS p. 22*
 
@@ -336,7 +336,7 @@
     - **They are of no clinical concern other than symptomatic treatment**
     - They form following ovulation and have many ultrasound appearances
 
-*(image unavailable in the shared repository: Typical Hemorrhagic Ovarian Cysts Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R32 · Typical hemorrhagic ovarian cysts on ultrasound, RLS p. 23*
 
@@ -346,11 +346,11 @@
     - The dominant follicle has one of the highest blood flows in the body apart from syncytiotrophoblast once pregnancy begins
     - At about 14 days it is supposed to rupture, so blood goes into the peritoneal cavity (the mid-cycle pain the lecturer calls mittelschmerz) or into the dominant follicle to make the hemorrhagic follicle
 
-*(image unavailable in the shared repository: Resting Ovary Doppler Ultrasound - Echo.webp)* *(image unavailable in the shared repository: Active Ovary Doppler Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R32 · Resting ovary with high-resistance waveform (left) and active ovary with low-resistance flow (right), RLS p. 24*
 
-*(image unavailable in the shared repository: Dominant Follicle Doppler Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Dominant follicle with markedly increased flow, RLS p. 24*
 
@@ -362,11 +362,11 @@
     - Ultrasound is next, with images of the uterus, left ovary, and right adnexal region
     - The students first guessed a hemorrhagic follicle, then endometriosis
 
-*(image unavailable in the shared repository: Uterus Sagittal Ultrasound - Echo.webp)* *(image unavailable in the shared repository: Left Ovary Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 380)* *(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Sagittal uterus (left) and left ovary (right) on ultrasound, RLS p. 25*
 
-*(image unavailable in the shared repository: Right Adnexa Endometrioma Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R32 · Right adnexa endometrioma on ultrasound, RLS p. 25*
 
@@ -376,7 +376,7 @@
     - **Endometriomas look uniformly homogeneous, whereas hemorrhagic follicles have many different appearances**
     - Endometriosis can involve areas all through the abdomen
 
-*(image unavailable in the shared repository: Endometrioma MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R32 · Endometrioma on MRI with signal intensity regions of interest, RLS p. 27*
 
@@ -384,7 +384,7 @@
     - It is diagnosed when endometrial tissue is seen in the junctional zone, the layer between the outer myometrium and the endometrium taught last time
     - The uterus ultrasound in this case showed that
 
-*(image unavailable in the shared repository: Endometriosis Illustration - Diagram.webp)* *(image unavailable in the shared repository: Adenomyosis Illustration - Diagram.webp)*
+*(figure not included in the shared copy: 240)* *(figure not included in the shared copy: 240)*
 
 *Lecture Slides Photos, R32 · Endometriosis (left) and adenomyosis (right) illustrations, RLS p. 27*
 

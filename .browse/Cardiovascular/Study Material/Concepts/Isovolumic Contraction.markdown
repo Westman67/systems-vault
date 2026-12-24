@@ -25,7 +25,7 @@ so **pressure rises steeply while volume does not change**. The mechanical begin
 > In [aortic regurgitation](Aortic%20Regurgitation.markdown) there is **no true isovolumic contraction**, because
 > blood is still entering from the aorta as the ventricle begins to contract.
 
-*(image unavailable in the shared repository: The Cardiac Cycle.webp)*
+*(figure not included in the shared copy: The Cardiac Cycle.webp)*
 *The integrated cardiac cycle — pressures, volumes, valves and sounds, including the isovolumic phases.*
 
 ## Appears in

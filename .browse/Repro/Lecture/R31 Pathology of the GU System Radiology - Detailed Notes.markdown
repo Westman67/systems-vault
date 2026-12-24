@@ -38,7 +38,7 @@
     - Each lobe is made of lobules that contain the terminal ductal–lobular unit (TDLU)
     - **The lecturer calls the TDLU critical when the lecture reaches pathology**
 
-*(image unavailable in the shared repository: Breast Duct and Lobule Anatomy - Diagram.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, R31 · Breast duct and lobule anatomy, RLS p. 4*
 
@@ -52,11 +52,11 @@
     - The lactating breast has enlarged lumina that reflect secretory activity and milk accumulation
     - After menopause involution leaves fewer TDLUs and proportionally more adipose tissue
 
-*(image unavailable in the shared repository: Early Pubescent Breast - Histology.webp)* *(image unavailable in the shared repository: Normal Adult Breast Tissue TDLU - Histology.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R31 · Early pubescent breast (left) and normal adult female breast tissue (right), RLS p. 4*
 
-*(image unavailable in the shared repository: Breast Lactational Change - Histology.webp)* *(image unavailable in the shared repository: Breast After Menopause - Histology.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R31 · Lactational change (left) and breast after menopause (right), RLS p. 4*
 
@@ -79,7 +79,7 @@
     - The slide labels A as least and D as most fibroglandular tissue
 - Fatty tissue appears darker, which gives greater contrast for suspicious lesions
 
-*(image unavailable in the shared repository: Mammographic Breast Density Decreasing with Age - Radiograph.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R31 · Decreasing density with age, paired diagrams and mammograms, RLS p. 5*
 
@@ -98,7 +98,7 @@
 - **Invasive or infiltrating ductal carcinoma is up to 80% of newly diagnosed breast cancers, and invasive lobular carcinoma is much rarer**
 - **The key distinction is whether malignant cells stay inside the ductal system or breach the basement membrane and invade the stroma**
 
-*(image unavailable in the shared repository: Types of Breast Cancer - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R31 · Types of breast cancer, RLS p. 6*
 
@@ -110,11 +110,11 @@
 - Early detection saves lives, and finding DCIS would lead to higher survival and lower mortality
     - DCIS does not invariably progress to invasive cancer, so detecting every DCIS lesion would not necessarily prevent an invasive cancer death
 
-*(image unavailable in the shared repository: DCIS Mammogram - Radiograph.webp)* *(image unavailable in the shared repository: Invasive Carcinoma Mammogram - Radiograph.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R31 · DCIS mammogram (left) and invasive carcinoma mammogram (right), RLS p. 7*
 
-*(image unavailable in the shared repository: DCIS vs Invasive Ductal Carcinoma Illustration - Diagram.webp)*
+*(figure not included in the shared copy: 240)*
 
 *Lecture Slides Photos, R31 · Ductal carcinoma in situ and invasive ductal carcinoma illustration, RLS p. 7*
 
@@ -145,7 +145,7 @@
     - Her own recommendation is start at 40, no age limit, every year
 - Fatty replacement of breast tissue with age can improve mammographic sensitivity
 
-*(image unavailable in the shared repository: Mammography Screening Guidelines Table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R31 · Mammography screening guidelines in average-risk women, RLS p. 8*
 
@@ -169,7 +169,7 @@
     - Annual mammography with annual MRI is the high-risk schedule for ACS, ACR and SBI, and NCCN at ages 25 to the 40s depending on risk
     - Contrast-enhanced mammography (CEM) is the option for women who cannot undergo MRI
 
-*(image unavailable in the shared repository: High Risk Breast Screening Graphic - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R31 · High-risk breast screening by BRCA mutation, chest radiation, and family history, RLS p. 10*
 
@@ -228,15 +228,15 @@
 - A simple cyst is anechoic, with brightening deep to it called posterior acoustic enhancement
     - Fibrocystic breasts on MRI show many bilateral cystic structures
 
-*(image unavailable in the shared repository: Fibroadenoma Mammography - Radiograph.webp)* *(image unavailable in the shared repository: Fibroadenoma Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 240)* *(figure not included in the shared copy: 240)*
 
 *Lecture Slides Photos, R31 · Fibroadenoma on mammography (left) and ultrasound (right), RLS p. 15*
 
-*(image unavailable in the shared repository: Simple Breast Cyst Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, R31 · Simple breast cyst on ultrasound, RLS p. 15*
 
-*(image unavailable in the shared repository: Fibrocystic Breasts MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R31 · Fibrocystic breasts on MRI, RLS p. 15*
 
@@ -250,7 +250,7 @@
 - Surface epithelial cells give epithelial tumors, granulosa and theca cells give sex cord–stromal tumors, and primitive germ cells give germ cell tumors
     - When clinicians say ovarian cancer they usually mean epithelial ovarian carcinoma
 
-*(image unavailable in the shared repository: Normal Ovary Cell Types - Diagram.webp)*
+*(figure not included in the shared copy: 500)*
 
 *Lecture Slides Photos, R31 · Normal ovary cell types, RLS p. 17*
 
@@ -286,11 +286,11 @@
 
 *Lecture Slides Photos, R31 · Complex mucinous epithelial tumor on ultrasound and CT, RLS p. 20*
 
-*(image unavailable in the shared repository: Epithelial Ovarian Tumor Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R31 · Thinly septated serous-pattern ovarian tumor on ultrasound, RLS p. 20*
 
-*(image unavailable in the shared repository: Omental Caking CT - CT.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R31 · Omental caking on CT, RLS p. 20*
 
@@ -308,7 +308,7 @@
 - The coronal CT shows the fibroma, the ascites, and the pleural effusion
     - The combination can resemble advanced malignancy, yet classic Meigs syndrome involves a benign fibroma
 
-*(image unavailable in the shared repository: Sex Cord Stromal Tumors full slide - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R31 · Sex cord–stromal tumors with a solid ovarian mass, Meigs syndrome box, and coronal CT, RLS p. 21*
 
@@ -324,7 +324,7 @@
     - The lecturer still expects a few UWorld questions on them
 - The CT shows the gastric carcinoma and, lower down, the large solid ovarian masses
 
-*(image unavailable in the shared repository: Krukenberg Tumors full slide - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R31 · Krukenberg tumors with gastric carcinoma and large solid ovarian masses, RLS p. 22*
 
@@ -376,11 +376,11 @@
 
 *Lecture Slides Photos, R31 · Mature teratoma gross specimen (left) and CT with fat and calcification (right), RLS p. 25*
 
-*(image unavailable in the shared repository: Mature Teratoma MRI - Radiograph.webp)* *(image unavailable in the shared repository: Mature Teratoma Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R31 · Mature teratoma on MRI (left) and ultrasound (right), RLS p. 25*
 
-*(image unavailable in the shared repository: Immature Teratoma MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 300)*
 
 *Lecture Slides Photos, R31 · Immature teratoma on MRI, a large solid mass in a young girl, RLS p. 25*
 
@@ -396,7 +396,7 @@
     - **Seminoma is similar to ovarian dysgerminoma**
     - Nonseminomatous types are embryonal carcinoma, yolk sac tumor (endodermal sinus tumor), teratoma, and choriocarcinoma
 
-*(image unavailable in the shared repository: Testicular Tumor Classification Flowchart - Algorithm.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R31 · Testicular tumor classification flowchart, RLS p. 27*
 
@@ -414,11 +414,11 @@
     - **Survival is 99% when confined to the testicle, 96% with spread to lymph nodes, and over 70% with distant metastases**
     - Metastasis therefore does not mean an incurable testicular cancer
 
-*(image unavailable in the shared repository: Seminoma Testicular Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, R31 · Seminoma on testicular ultrasound, RLS p. 29*
 
-*(image unavailable in the shared repository: Pulmonary Metastases Chest Radiograph - Radiograph.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, R31 · Chest radiograph with multiple rounded pulmonary metastases, RLS p. 29*
 
@@ -433,7 +433,7 @@
     - The slide lists hCG and alpha-fetoprotein (AFP) for embryonal carcinoma, AFP for yolk sac carcinoma, hCG for choriocarcinoma, and no rise in hCG or AFP for teratoma
     - Pure teratomas do not raise AFP or hCG on their own, so a rise suggests another component
 
-*(image unavailable in the shared repository: Non-Seminomatous Tumor Markers Table - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R31 · Primary tumor markers of nonseminomatous testicular tumors, RLS p. 30*
 
@@ -460,7 +460,7 @@
     - **Submucosal fibroids lie within the endometrium, protrude into the cavity, and bleed a lot**
 - Treatment depends on symptoms, fertility needs, closeness to menopause, and size and location
 
-*(image unavailable in the shared repository: Uterine Fibroid Locations - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R31 · Uterine fibroid locations, RLS p. 35*
 
@@ -482,11 +482,11 @@
 - **Uterine artery embolization works like the prostate artery embolization for BPH taught last time, and the angiogram and MRI show fibroids shrinking afterward**
 - Fertility is thought to be preserved by embolization but not necessarily 100%
 
-*(image unavailable in the shared repository: Uterine Artery Embolization Angiogram - Radiograph.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, R31 · Uterine artery embolization angiograms, RLS p. 34*
 
-*(image unavailable in the shared repository: Fibroid MRI Before and After UFE - Radiograph.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R31 · Fibroid MRI before and after uterine fibroid embolization, RLS p. 34*
 
@@ -499,7 +499,7 @@
     - A submucosal fibroid protrudes into the endometrial cavity and bleeds a lot
     - A subserosal fibroid suits removal of just that one myoma
 
-*(image unavailable in the shared repository: Uterine Fibroids MRI full slide - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R31 · Uterine fibroid locations on sagittal MRI, intramural, submucosal, and subserosal, RLS p. 35*
 
@@ -507,7 +507,7 @@
     - The intramural fibroid sits within the myometrium next to the endometrium
     - The submucosal fibroid sits in the endometrial cavity, and a 3D ultrasound shows it better in the cavity
 
-*(image unavailable in the shared repository: Uterine Fibroids US full slide - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R31 · Uterine fibroids on ultrasound with 3D ultrasound and saline sonogram, RLS p. 36*
 
@@ -525,11 +525,11 @@
     - The fluid outlines the cavity, and a normal endometrium looks smooth
 - **A submucosal myoma is recognized because it is seen continuing from the myometrium into the endometrium with the classic blood flow of a myoma**
 
-*(image unavailable in the shared repository: Saline Infused Sonography Illustration and Sonogram - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R31 · Saline infusion sonography technique with catheter and sonogram, RLS p. 37*
 
-*(image unavailable in the shared repository: Submucosal Fibroid Saline Infused Sonogram - Echo.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, R31 · Submucosal fibroid on saline infused sonogram, RLS p. 36*
 
@@ -545,7 +545,7 @@
 - **An endometrial polyp is a focal blob in the cavity after saline goes in, with a single feeding vessel**
     - This changes management because the OB/GYN removes the polyp instead of doing D&C (dilation and curettage) or a hysterectomy for hyperplasia or carcinoma
 
-*(image unavailable in the shared repository: Pathology of the Endometrium full slide - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R31 · Pathology of the endometrium, thickening, hyperplasia, cancer, and polyp with single feeding vessel, RLS p. 38*
 
@@ -565,7 +565,7 @@
 - Advanced disease extends to the side wall where the ureter runs, so the patient can present with hydronephrosis, as taught in the renal module
     - Very advanced cases are probably not resectable but are amenable to radiation
 
-*(image unavailable in the shared repository: Cervical Cancer MRI 1 - Radiograph.webp)* *(image unavailable in the shared repository: Hydroureter and Dilated Renal Pelvis Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 330)* *(figure not included in the shared copy: 330)*
 
 *Lecture Slides Photos, R31 · Early cervical cancer on sagittal MRI (left) and hydroureter with dilated renal pelvis on ultrasound (right), RLS p. 39*
 
@@ -577,7 +577,7 @@
 - **There are four zones, the peripheral zone, the central zone, the transition zone, and the anterior fibromuscular stroma**
     - The lecturer says she will not discuss the anterior fibromuscular stroma in detail
 
-*(image unavailable in the shared repository: Prostate Zonal Anatomy Diagram - Diagram.webp)* *(image unavailable in the shared repository: Prostate Zonal Anatomy MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 280)* *(figure not included in the shared copy: 280)*
 
 *Lecture Slides Photos, R31 · Prostate zonal anatomy diagram (left) and coronal MRI (right), RLS p. 41*
 
@@ -602,7 +602,7 @@
     - Men often choose by side effects, because the prostate has many roles
     - The options are surgery, radiation, hormonal therapy, chemotherapy, immunotherapy, and targeted therapy, and the lecturer does not go into them
 
-*(image unavailable in the shared repository: Prostate Cancer Mass in PZ Illustration - Diagram.webp)* *(image unavailable in the shared repository: Prostate Cancer Mass in PZ MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 280)* *(figure not included in the shared copy: 280)*
 
 *Lecture Slides Photos, R31 · Prostate cancer mass in the peripheral zone, illustration (left) and MRI (right), RLS p. 43*
 
@@ -624,11 +624,11 @@
 - The example shows a small diverticulum on either side of the urethra, which is unusual and was chosen because ultrasound and MRI matched
     - Most diverticula are single
 
-*(image unavailable in the shared repository: Urethral Stricture Retrograde Urethrogram - Radiograph.webp)* *(image unavailable in the shared repository: Urethral Tear Retrograde Urethrogram - Radiograph.webp)*
+*(figure not included in the shared copy: 280)* *(figure not included in the shared copy: 280)*
 
 *Lecture Slides Photos, R31 · Retrograde urethrogram with stricture (left) and tear with contrast spill (right), RLS p. 44*
 
-*(image unavailable in the shared repository: Urethral Diverticulum Ultrasound - Echo.webp)* *(image unavailable in the shared repository: Urethral Diverticulum MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 280)* *(figure not included in the shared copy: 280)*
 
 *Lecture Slides Photos, R31 · Female urethral diverticula on ultrasound (left) and MRI (right), RLS p. 44*
 

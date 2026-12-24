@@ -18,7 +18,7 @@ anemia** (↓O₂ delivery → vasodilation, hyperdynamic state), **AV malformat
 **Core mechanism: ↓SVR → ↑cardiac output and ↑venous return** — the heart is asked to keep up with an
 abnormally low-resistance circulation, not a failing pump.
 
-*(image unavailable in the shared repository: High-Output Cardiac Failure.webp)*
+*(figure not included in the shared copy: High-Output Cardiac Failure.webp)*
 *High-output heart failure — a primary disturbance of decreased SVR raises CVP, PCWP, and CO
 together (contrast [Cardiogenic Shock](Cardiogenic%20Shock.markdown) and hypovolemic shock, where CO falls).*
 
@@ -30,14 +30,14 @@ together (contrast [Cardiogenic Shock](Cardiogenic%20Shock.markdown) and hypovol
 | **Peripheral vasodilation from unmet metabolic demand** | Hyperthyroidism, severe anemia, thiamine deficiency (wet beriberi), myeloproliferative disease, chronic lung disease |
 | **Peripheral vasodilation from other factors** | Morbid obesity (vasodilatory adipokines), cirrhosis (splanchnic vasodilation) |
 
-*(image unavailable in the shared repository: Common mechanisms of reduced systemic vascular resistance leading to high-output heart failure.webp)*
+*(figure not included in the shared copy: Common mechanisms of reduced systemic vascular resistance leading to high-output heart failure.webp)*
 *Common mechanisms of reduced systemic vascular resistance leading to high-output heart failure.*
 
 **Clinical presentation:** hyperdynamic circulation (↑pulse pressure, warm extremities), peripheral
 and pulmonary edema, laterally displaced PMI, systolic flow murmur. **Echo:** dilated LV, RV and
 inferior vena cava; elevated resting cardiac index.
 
-*(image unavailable in the shared repository: High-output heart failure.webp)*
+*(figure not included in the shared copy: High-output heart failure.webp)*
 *High-output heart failure — pathophysiology, causes, clinical presentation, and echocardiographic
 findings summarized.*
 
@@ -45,7 +45,7 @@ findings summarized.*
 e.g. surgically created for hemodialysis access) — is the prototype "bypass" mechanism: it shunts
 blood past the systemic arteriolar resistance bed entirely, chronically lowering effective SVR.
 
-*(image unavailable in the shared repository: AV Fistula.webp)*
+*(figure not included in the shared copy: AV Fistula.webp)*
 *An arteriovenous fistula (radial artery–cephalic wrist fistula) — a direct arterial-to-venous
 connection that bypasses arteriolar resistance.*
 
@@ -56,13 +56,13 @@ connection that bypasses arteriolar resistance.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: High-output heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *High-output heart failure.*
 
-*(image unavailable in the shared repository: Common mechanisms of reduced systemic vascular resistance leading to high-output heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Common mechanisms of reduced systemic vascular resistance leading to high-output heart failure.*
 
-*(image unavailable in the shared repository: High Output Heart Failure.webp)*
+*(figure not included in the shared copy: 900)*
 *High-output heart-failure causes and defining high-output physiology.*
 
 ## Appears in

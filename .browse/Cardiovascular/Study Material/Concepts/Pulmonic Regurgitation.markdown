@@ -16,7 +16,7 @@ same shape as [aortic regurgitation](Aortic%20Regurgitation.markdown).
   and respiratory behavior.
 - Maneuvers: like other backward-flow (insufficiency) murmurs, **handgrip increases** it.
 
-*(image unavailable in the shared repository: Chronic pulmonic regurgitation.webp)*
+*(figure not included in the shared copy: Chronic pulmonic regurgitation.webp)*
 *Etiologies (iatrogenic post-repair of pulmonic stenosis/RVOT obstruction is most common; also
 rheumatic heart disease, endocarditis), RV volume overload pathophysiology, and clinical findings.*
 

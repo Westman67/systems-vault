@@ -9,7 +9,7 @@
 >
 > Applies 2025/guideline <130/80 mmHg targets (avoiding precipitous drops in non-emergency HTN), ASCVD statin intensity rules, and timing/tradeoffs of surgical vs. transcatheter valve repair/replacement (SAVR/TAVR vs. mechanical warfarin/bioprosthetic durability, TEER in MR).
 
-*(image unavailable in the shared repository: clinical-c31-slide-01.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 About this note**
@@ -24,7 +24,7 @@ The clinical approach begins with a lipid profile and the question of **primary 
 prevention**. Established atherosclerotic disease, diabetes, severe LDL elevation/familial disease,
 and calculated risk change the treatment threshold and desired intensity.
 
-*(image unavailable in the shared repository: clinical-c31-slide-06.webp)*
+*(figure not included in the shared copy: 1400)*
 *The course's contemporary prevention framework and lipid-guideline context.*
 
 ### Statins remain the foundation
@@ -38,7 +38,7 @@ The clinical goal is a meaningful LDL reduction and risk reduction, not simply i
 Confirm adherence, tolerability, and response. If reduction is inadequate, add a complementary mechanism
 rather than assuming every elevated value reflects drug failure.
 
-*(image unavailable in the shared repository: clinical-c31-slide-10.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Escalation beyond statins
 
@@ -46,8 +46,8 @@ The lecture includes ezetimibe, PCSK9 inhibitors, and other contemporary LDL-low
 blockade reduces LDL-receptor turnover/degradation, increasing receptor availability and plasma LDL
 clearance.
 
-*(image unavailable in the shared repository: clinical-c31-slide-11.webp)*
-*(image unavailable in the shared repository: clinical-c31-slide-12.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 The visible target ladder **<100, <70, <55 mg/dL** is presented in increasing-risk contexts. Use the
 risk category printed in the assigned source rather than applying the lowest number to every patient.
@@ -58,8 +58,8 @@ The session uses a treatment goal of **<130/80 mm Hg** and stresses the high lif
 hypertension. Chronic complications include stroke, retinopathy, coronary disease, heart failure,
 renal injury, peripheral arterial disease, aortic disease, and hypertensive remodeling.
 
-*(image unavailable in the shared repository: clinical-c31-slide-16.webp)*
-*(image unavailable in the shared repository: clinical-c31-slide-19.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 ### Essential versus secondary
 
@@ -73,7 +73,7 @@ The deck's first-line medication families are thiazide-type diuretics, ACE inhib
 calcium-channel blockers. Comorbidity directs selection; a patient far above goal often needs two
 complementary agents.
 
-*(image unavailable in the shared repository: clinical-c31-slide-22.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Source-version flag — guideline year labels**
@@ -83,7 +83,7 @@ complementary agents.
 
 ## Valvular disease: identify lesion, severity, symptoms, and ventricular response
 
-*(image unavailable in the shared repository: clinical-c31-slide-24.webp)*
+*(figure not included in the shared copy: 1400)*
 
 The core questions are:
 
@@ -101,13 +101,13 @@ situations needing higher-resolution valve/chamber assessment.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Auscultation of the heart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental auscultation-area map.*
 
-*(image unavailable in the shared repository: Manuever effects.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental maneuver-to-murmur response table.*
 
-*(image unavailable in the shared repository: Splitting of S2 copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental S2-splitting patterns.*
 
 ## Aortic stenosis
@@ -115,19 +115,19 @@ situations needing higher-resolution valve/chamber assessment.
 Common etiologies in the lecture are calcific/age-related disease, bicuspid valve disease, and rheumatic
 disease. Progressive obstruction increases LV afterload and drives concentric remodeling.
 
-*(image unavailable in the shared repository: clinical-c31-slide-29.webp)*
+*(figure not included in the shared copy: 1400)*
 
 The symptom triad is framed as **angina, syncope, and heart failure**; symptom development marks a major
 change in clinical risk. Echo assesses valve area, gradients, flow, and ventricular response.
 
-*(image unavailable in the shared repository: clinical-c31-slide-31.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Treatment options include surgical replacement, transcatheter aortic valve replacement (TAVR), and
 balloon valvuloplasty in selected bridging/palliative contexts. The lecture follows the expansion of
 TAVR from high-risk into lower-risk populations rather than treating procedure choice as age alone.
 
-*(image unavailable in the shared repository: clinical-c31-slide-33.webp)*
-*(image unavailable in the shared repository: clinical-c31-slide-36.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 ## Aortic regurgitation
 
@@ -135,7 +135,7 @@ Aortic regurgitation imposes LV volume overload. Chronic disease permits dilatio
 acute severe regurgitation—such as destructive endocarditis—does not allow time for adaptation and can
 cause abrupt pulmonary edema and shock.
 
-*(image unavailable in the shared repository: clinical-c31-slide-37.webp)*
+*(figure not included in the shared copy: 1400)*
 
 The source discusses surgical replacement and emerging transcatheter options. Ascending-aortic disease
 and connective-tissue context may make the operation an aortic as well as a valve intervention.
@@ -147,7 +147,7 @@ Obstruction raises left-atrial pressure, enlarges the atrium, promotes AF and th
 pulmonary hypertension/right-sided consequences while relatively protecting the LV from direct volume
 overload.
 
-*(image unavailable in the shared repository: clinical-c31-slide-39.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Intervention may involve balloon valvotomy when valve morphology is suitable or surgical treatment when
 it is not.
@@ -160,14 +160,14 @@ The lecture separates:
 - **Secondary/functional MR:** LV or annular dilation prevents coaptation despite structurally less
   abnormal leaflets.
 
-*(image unavailable in the shared repository: clinical-c31-slide-42.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Surgical repair is preferred when feasible for appropriate primary disease; replacement is used when
 repair is not durable. Transcatheter edge-to-edge repair is discussed for selected high-risk patients,
 especially severe secondary MR despite optimized HF therapy.
 
-*(image unavailable in the shared repository: clinical-c31-slide-43.webp)*
-*(image unavailable in the shared repository: clinical-c31-slide-47.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 The COAPT result printed in the deck shows lower all-cause mortality at 24 months in the device group
 (**29.1% vs 46.1%**, HR 0.62) for its selected population; the selection criteria and optimized therapy
@@ -181,8 +181,8 @@ A young patient with fever, hypoxemia, and mobile valve echodensities illustrate
 infection may require combined antimicrobial, imaging, surgical, and anticoagulation decisions. The
 case proceeds to removal of an infected bioprosthesis and mechanical mitral replacement.
 
-*(image unavailable in the shared repository: clinical-c31-slide-48.webp)*
-*(image unavailable in the shared repository: clinical-c31-slide-52.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 ### Severe inherited/clinical lipid risk
 
@@ -201,7 +201,7 @@ A mean gradient of **25 mmHg** and valve area **1.6 cm²** are explicitly descri
 to explain recurrent syncope. The case redirects attention toward arrhythmia/EP evaluation rather than
 anchoring on a visible but insufficient valve lesion.
 
-*(image unavailable in the shared repository: clinical-c31-slide-60.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Severe secondary MR in HFrEF
 

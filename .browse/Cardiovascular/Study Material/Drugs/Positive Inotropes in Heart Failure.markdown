@@ -17,43 +17,43 @@ routine long-term use.
   can cause atrial/ventricular tachyarrhythmias, and carried increased mortality in the cited data.
 - **[Digoxin](Digoxin.markdown):** oral chronic option for selected symptom/hospitalization benefit without mortality benefit.
 
-*(image unavailable in the shared repository: c22-beta-agonist-inotropes.webp)*
+*(figure not included in the shared copy: c22-beta-agonist-inotropes.webp)*
 *The C22 comparison of short-term IV adrenergic inotropes.*
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: Mechanism of action- inotropic drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental receptor-to-calcium map for positive and negative inotropic drug targets.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Dobutamine pharmacology.webp)*
+*(figure not included in the shared copy: 900)*
 *Dobutamine pharmacology.*
 
-*(image unavailable in the shared repository: Vasopressors and inotropes.webp)*
+*(figure not included in the shared copy: 900)*
 *Vasopressors and inotropes.*
 
-*(image unavailable in the shared repository: Milrinone pharmacology.webp)*
+*(figure not included in the shared copy: 900)*
 *Milrinone pharmacology.*
 
-*(image unavailable in the shared repository: Inotropes Dobutamine.webp)*
+*(figure not included in the shared copy: 900)*
 *Dobutamine hemodynamic profile and beta-adrenergic effects.*
 
-*(image unavailable in the shared repository: Inotropes Dopamine.webp)*
+*(figure not included in the shared copy: 900)*
 *Dose-dependent dopamine receptor, beta-1, and alpha effects.*
 
-*(image unavailable in the shared repository: Inotropes Epinephrine.webp)*
+*(figure not included in the shared copy: 900)*
 *Dose-dependent beta and alpha effects of epinephrine.*
 
-*(image unavailable in the shared repository: Inotropes Milrinone.webp)*
+*(figure not included in the shared copy: 900)*
 *Milrinone as a PDE3 inhibitor producing inotropy and vasodilation.*
 
-*(image unavailable in the shared repository: Inoconstrictor drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Inoconstrictor drugs.*
 
-*(image unavailable in the shared repository: Inodilator drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Inodilator drugs.*
 
 ## Retrieval prompts

@@ -42,7 +42,7 @@ Paramyxoviruses are enveloped, **non-segmented, negative-sense ssRNA** viruses w
 
 - Class I fusion protein (`F`): After `H`, `HN`, or `G` binds host **sialic acid**, it activates `F`, which snaps shut like a clothespin (like influenza HA, HIV, and Ebola) to fuse membranes and drive **syncytia** formation. Because anti-`F` antibodies neutralize infectivity, 1960s formalin-killed measles (`KMV`) and RSV vaccines—which lacked protective anti-F antibodies—primed Fc-mediated enhanced disease (**atypical measles** and severe RSV) upon wild-type exposure.
 
-<img src="../../../Microbiology/Other/Media/Sketchy-Measles-Mumps-Parainfluenza.webp" alt="Sketchy-Measles-Mumps-Parainfluenza">
+*(figure not included in the shared copy: Sketchy-Measles-Mumps-Parainfluenza.webp)*
 
 ## Measles (`Morbillivirus`) and Mumps (`Rubulavirus`)
 

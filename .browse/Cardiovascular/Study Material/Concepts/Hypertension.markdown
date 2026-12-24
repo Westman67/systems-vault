@@ -45,53 +45,53 @@ alcohol, end-organ damage — visualized directly and non-invasively via **fundo
 
 **First Aid:** p. 304 (treatment p. 321; hypertensive emergency p. 323). Arteriolosclerosis p. 306.
 
-*(image unavailable in the shared repository: path-hyaline-arteriolosclerosis.webp)*
+*(figure not included in the shared copy: path-hyaline-arteriolosclerosis.webp)*
 *Hyaline arteriolosclerosis — homogeneous pink hyaline thickening of renal arterioles.*
 
-*(image unavailable in the shared repository: path-hyperplastic-arteriolosclerosis.webp)*
+*(figure not included in the shared copy: path-hyperplastic-arteriolosclerosis.webp)*
 
-*(image unavailable in the shared repository: path-malignant-hypertension-fibrinoid.webp)*
+*(figure not included in the shared copy: path-malignant-hypertension-fibrinoid.webp)*
 *Malignant hypertension — labeled fibrinoid necrosis of a small renal vessel.*
 
-*(image unavailable in the shared repository: path-bp-regulation-schematic.webp)*
+*(figure not included in the shared copy: path-bp-regulation-schematic.webp)*
 *BP as cardiac-output × peripheral-resistance, with the humoral, cardiac, and neural/local levers that set each.*
 *Hyperplastic arteriolosclerosis — concentric "onion-skin" thickening, malignant hypertension.*
 
 ## Clinical management (Cardio Pictures reference set)
 
-*(image unavailable in the shared repository: Lifestyle interventions for hypertension.webp)*
+*(figure not included in the shared copy: Lifestyle interventions for hypertension.webp)*
 *Nonpharmacologic BP reduction by intervention — DASH diet and weight loss give the largest effect sizes.*
 
-*(image unavailable in the shared repository: Severe hypertension.webp)*
+*(figure not included in the shared copy: Severe hypertension.webp)*
 *Severe asymptomatic hypertension (oral therapy) vs hypertensive emergency (end-organ damage, IV therapy).*
 
-*(image unavailable in the shared repository: Hypertensive crisis.webp)*
+*(figure not included in the shared copy: Hypertensive crisis.webp)*
 *Hypertensive urgency vs emergency — the defining line is end-organ damage, not the BP number alone.*
 
-*(image unavailable in the shared repository: Antihypertensives during pregnancy.webp)*
+*(figure not included in the shared copy: Antihypertensives during pregnancy.webp)*
 *Pregnancy-safe agents (labetalol, nifedipine, hydralazine, methyldopa) vs the RAAS-blocker class contraindicated for fetal toxicity.*
 
-*(image unavailable in the shared repository: Hypertension management in chronic kidney.webp)*
+*(figure not included in the shared copy: Hypertension management in chronic kidney.webp)*
 *Stepwise CKD hypertension management — proteinuria dictates whether an ACE inhibitor/ARB is first-line.*
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: Hypertension Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental etiologic organizer for primary versus secondary hypertension. Use C31/C35 for course-specific definitions, thresholds and treatment.*
 
-*(image unavailable in the shared repository: Hypertension.webp)*
-*(image unavailable in the shared repository: Hypertension treatment types.webp)*
-*(image unavailable in the shared repository: Hypertensive emergency treatment.webp)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
 *Supplemental overview — hypertension features, comorbidity-based treatment choices and emergency agents.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Classification of hypertension in adults.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Classification of hypertension in adults.*
 
-*(image unavailable in the shared repository: Hypertension fact sheet.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Hypertension fact sheet.*
 
 | Pattern | In-office BP | Out-of-office BP |
@@ -100,15 +100,15 @@ alcohol, end-organ damage — visualized directly and non-invasively via **fundo
 | White-coat hypertension | Elevated | Normal |
 | Masked hypertension | Normal | Elevated |
 
-Source visual: Interpretation of blood pressure readings.webp
+Source visual: *(figure not included in the shared copy: Interpretation of blood pressure readings.webp)*
 
-*(image unavailable in the shared repository: Lifestyle changes for managing hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Lifestyle changes for managing hypertension.*
 
-*(image unavailable in the shared repository: Managment of hypertensive crisis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Managment of hypertensive crisis.*
 
-*(image unavailable in the shared repository: String of beads sign in fibromuscular dysplasia.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — String of beads sign in fibromuscular dysplasia.*
 
 
@@ -119,13 +119,13 @@ Source visual: Interpretation of blood pressure readings.webp
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Hyaline arteriolosclerosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Hyaline arteriolosclerosis.*
 
-*(image unavailable in the shared repository: Hyperplastic arteriolosclerosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Hyperplastic arteriolosclerosis.*
 
-*(image unavailable in the shared repository: Laboratory evaluation of hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Laboratory evaluation of hypertension.*
 
 <!-- cardio-pictures-2026-08-12:end -->

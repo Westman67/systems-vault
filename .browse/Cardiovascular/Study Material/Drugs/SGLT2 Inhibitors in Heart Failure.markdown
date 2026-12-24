@@ -13,10 +13,10 @@ The lecture uses **dapagliflozin** to show that a class developed for type 2 dia
 cardiovascular death or HF hospitalization in patients without diabetes. It is incorporated as a
 major HF therapy rather than treated only as glucose lowering.
 
-*(image unavailable in the shared repository: c22-dapagliflozin-outcomes.webp)*
+*(figure not included in the shared copy: c22-dapagliflozin-outcomes.webp)*
 *Dapagliflozin outcome data highlighted in C22.*
 
-*(image unavailable in the shared repository: SGLT-2 inhibitor use in chronic kidney disease.webp)*
+*(figure not included in the shared copy: SGLT-2 inhibitor use in chronic kidney disease.webp)*
 *The renal (not just cardiac) rationale — proximal Na⁺ reabsorption blockade restores tubuloglomerular feedback, dilating the efferent arteriole and lowering glomerular pressure to preserve GFR long-term.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -27,7 +27,7 @@ major HF therapy rather than treated only as glucose lowering.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: SGLT-2 & renal hyperfiltration.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: SGLT-2 & renal hyperfiltration.*
 
 <!-- cardio-pictures-2026-08-12:end -->

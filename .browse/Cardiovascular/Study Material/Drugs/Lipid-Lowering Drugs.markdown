@@ -17,7 +17,7 @@ phenotype: reduce atherogenic LDL burden, severe triglyceride burden, or both.
 - Fibrates activate PPAR-α and promote triglyceride clearance.
 - Niacin reduces VLDL secretion.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-13.webp)*
+*(figure not included in the shared copy: 1400)*
 *The LDL receptor is a convergence point for several different drug classes.*
 
 ## In Clinical Cardiology
@@ -27,25 +27,25 @@ the lecture's risk-based goals.
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: Overview of lipid metabolism and lipid-lowering agents .webp)*
-*(image unavailable in the shared repository: Overview of lipid-lowering agents.webp)*
-*(image unavailable in the shared repository: Lipid-lowering agents (continued).webp)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
 *Supplemental comparison set — lipid transport, drug targets and major class effects.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Indications for statin therapy in the prevention of ASCVD.webp)*
+*(figure not included in the shared copy: 900)*
 *Indications for statin therapy in the prevention of ASCVD.*
 
-*(image unavailable in the shared repository: Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.webp)*
+*(figure not included in the shared copy: 900)*
 *Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.*
 
-*(image unavailable in the shared repository: Hypertension medicine map.webp)*
+*(figure not included in the shared copy: 900)*
 *Lipid-lowering drug targets across hepatic synthesis, circulating lipoproteins, and intestinal absorption.*
 
-*(image unavailable in the shared repository: Lipid-lowering agents.webp)*
+*(figure not included in the shared copy: 900)*
 *Lipid-lowering classes compared by lipid effects, mechanisms, and adverse effects.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -56,10 +56,10 @@ the lecture's risk-based goals.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Antihyperlipidemic agents.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Antihyperlipidemic agents.*
 
-*(image unavailable in the shared repository: Effects and indications of lipid-lowering treatments.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Effects and indications of lipid-lowering treatments.*
 
 <!-- cardio-pictures-2026-08-12:end -->

@@ -55,7 +55,7 @@ The MSE provides an objective cross-sectional snapshot that fluctuates rapidly i
 | Perception | Intact sensory reality | Hallucinations (auditory ~70%, tactile ~40%, visual ~10% in psychosis — **well-formed visual, olfactory, or gustatory = withdrawal, delirium, or seizures**); hypnagogic/hypnopompic (narcolepsy); illusions; command hallucinations |
 | Cognition, insight & judgment | Alert, AOx4, intact attention | Consciousness: drowsy -> confused -> disoriented (**situation -> time -> place -> person last**) -> lethargic -> stuporous -> comatose. Test memory + **serial 7s / WORLD backwards**. Insight vs. Judgment (consequences, not morality) |
 
-*(image unavailable in the shared repository: Delirium-causes.webp)*
+*(figure not included in the shared copy: 740)*
 *Systemic, toxic-metabolic, infectious, paraneoplastic, and intracranial delirium etiologies requiring exclusion during the MSE (MD Anderson Manual of Psychosocial Oncology).*
 
 ---
@@ -110,7 +110,7 @@ ADHD (~6% worldwide, ~10–11% US children, ~3–3.5% adults) carries 3–5× fa
 - Neurobiology & diagnosis: Volumetric MRI (Castellanos, Volkow, Casey) shows smaller **caudate, globus pallidus, and striatum** plus thinned frontostriatal pathways and **DAT/dopamine receptor** dysregulation (chr 3, 5, 11 variants; methylphenidate linked to structural catch-up). Diagnose via clinical interview + multi-setting parent/teacher scales (Conners, Vanderbilt, CBCL, BASC) plus CPTs as adjuncts only.
 - Multimodal treatment: Combine external scaffolding (checklists, one-step instructions like *"pick up your shoes"*) and school plans (**IDEA -> IEP** [local school services] vs. **ADA -> 504 plan** [federal, lifelong]) with medication. Stimulants are universally **1st-, 2nd-, and 3rd-line** (methylphenidate/dexmethylphenidate, amphetamine/lisdexamfetamine, pseudostimulants), monitoring **insomnia**, **appetite loss**, and mild tachycardia. Non-stimulants include **α2 agonists** (clonidine, guanfacine—calm autonomic anxiety and bridge evening sleep) and **atomoxetine** (selective NET inhibitor), SNRIs, or bupropion.
 
-*(image unavailable in the shared repository: Stimulant-MoA.webp)*
+*(figure not included in the shared copy: 740)*
 *Presynaptic stimulant mechanisms: DAT/NET reuptake blockade and VMAT2 vesicular displacement elevating synaptic dopamine and norepinephrine (Bootcamp.com).*
 
 ---

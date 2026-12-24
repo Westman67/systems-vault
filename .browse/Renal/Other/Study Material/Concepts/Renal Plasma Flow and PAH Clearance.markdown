@@ -45,7 +45,7 @@ $$
     - With hematocrit 0.60, RBF is **1,250 mL/min**
     - These are printed-data results, not reference ranges
 
-*(image unavailable in the shared repository: R4 Slide 006 - Renal Plasma Flow and PAH Clearance.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R4 · Renal plasma flow and PAH clearance*
 

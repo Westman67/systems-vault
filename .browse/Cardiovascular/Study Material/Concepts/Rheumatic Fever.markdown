@@ -40,14 +40,14 @@ central, irregular, wavy bar with fine radiating wisps, resembling a caterpillar
 section (a different appearance in cross-section). Aschoff bodies are classically **perivascular** and
 can occur anywhere in the heart; finding one is diagnostic (pathognomonic) for acute rheumatic fever.
 
-*(image unavailable in the shared repository: path-c28-rf-aschoff-body-anitschkow-cell.webp)*
+*(figure not included in the shared copy: path-c28-rf-aschoff-body-anitschkow-cell.webp)*
 *Aschoff body with Anitschkow ("caterpillar") cells, longitudinal and cross-section.*
 
 **Acute valve lesions:** small, verrucous (wart-like), sterile **non-infectious thrombotic
 vegetations** along the line of valve closure — the infection itself is already gone by this point, so
 no organisms are present.
 
-*(image unavailable in the shared repository: path-c28-rf-jones-criteria.webp)*
+*(figure not included in the shared copy: path-c28-rf-jones-criteria.webp)*
 *Jones criteria for the clinical diagnosis of acute rheumatic fever.*
 
 ### Chronic rheumatic heart disease (mitral stenosis, and sometimes regurgitation)
@@ -103,7 +103,7 @@ mitral stenosis without a significant regurgitant component.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Rheumatic fever.webp)*
+*(figure not included in the shared copy: 900)*
 *Rheumatic-fever immune mechanism, Jones criteria, and cardiac sequelae.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -114,13 +114,13 @@ mitral stenosis without a significant regurgitant component.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Acute rheumatic fever.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Acute rheumatic fever.*
 
-*(image unavailable in the shared repository: Acute rheumatic heart disease.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Acute rheumatic heart disease.*
 
-*(image unavailable in the shared repository: Pathophysiology of acute rheumatic fever.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Pathophysiology of acute rheumatic fever.*
 
 <!-- cardio-pictures-2026-08-12:end -->

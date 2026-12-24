@@ -19,7 +19,7 @@ the same: faster and greater Ca²⁺ sequestration → **higher SR Ca²⁺ load*
 > Knocking it down raises SR [Ca²⁺] — the point tested in Cardiac Muscle Practice Questions Q7 —
 > and β-adrenergic stimulation *increases* SERCA activity rather than reducing it (Q12).
 
-*(image unavailable in the shared repository: muscle-ca-handling-proteins.webp)*
+*(figure not included in the shared copy: muscle-ca-handling-proteins.webp)*
 *The key Ca²⁺-handling proteins, including phospholamban.*
 
 ## Appears in

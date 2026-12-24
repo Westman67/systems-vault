@@ -27,17 +27,17 @@ About 90% of clinical headaches are primary (onset typically age 20–40, declin
 
 ## 2. Primary Headache Syndromes: TTH, Migraine & Cluster
 
-*(image unavailable in the shared repository: Tension-Headache.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Tension-type headache overview highlighting bilateral band-like tightness, musculoskeletal pericranial tenderness, absence of neurologic deficits, stress/sleep triggers, and conservative/NSAID acute care.*
 
-*(image unavailable in the shared repository: Migraines.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Migraine summary showing POUND criteria, scintillating scotoma visual aura, CGRP-mediated meningeal vasodilation/inflammation, and 5-HT1B/1D agonist acute therapies.*
 
 Migraine pathophysiology unfolds in three overlapping stages: (1) cortical spreading depression (slow 2–5 mm/min depolarization wave starting in occipital cortex, driving visual aura and activating the **trigeminal nucleus caudalis [TNC]** and meningeal neurogenic inflammation), (2) **trigeminocervical complex (TCC)** convergence (dural V1 afferents and upper cervical dorsal roots merge at TNC → thalamus → cortex, explaining why **80% of migraineurs** experience neck pain caused by the migraine), and (3) peripheral and **central sensitization** causing cutaneous allodynia and pain aggravation with routine movement. Attacks span prodrome (hypothalamus-mediated yawning via D1/D2, mood shifts, polyuria, neck stiffness), aura (5–60 min; 80% visual—flashes, zigzags, scintillating scotoma, *never* simple blurry vision; sensory; speech; rare hemiplegic or brainstem stroke mimics), headache (4–72 h), and postdrome (24–48 h fatigue/brain fog).
 
-*(image unavailable in the shared repository: Cluster-headaches.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Cluster headache summary illustrating severe unilateral periorbital pain (<3 h), ipsilateral cranial autonomic features, male/tobacco association, nocturnal clustering, and 100% oxygen + sumatriptan treatment.*
 
@@ -73,11 +73,11 @@ Overusing acute OTC analgesics (acetaminophen, ibuprofen, naproxen) **>15 days/m
 | O (Older age >50 yr) | New headache without prior primary history **>50 yr** | Giant cell arteritis (GCA), intracranial neoplasm |
 | P (Positional / Prior change / Papilledema) | Worse upright (CSF leak) or supine; quality shift; visual obscurations | **IIH**, intracranial hypotension, posterior fossa lesion → fundoscopy + MRI/MRV/LP |
 
-*(image unavailable in the shared repository: Secondary-Headaches.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Secondary headache emergency matrix comparing idiopathic intracranial hypertension (IIH), bacterial meningitis, giant cell arteritis (GCA), and subarachnoid hemorrhage (SAH).*
 
-*(image unavailable in the shared repository: Carbonic-Anhydride.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Acetazolamide carbonic anhydrase inhibition reducing CSF production in IIH alongside metabolic acidosis, hypokalemia, and nephrolithiasis contraindications/risks.*
 
@@ -85,7 +85,7 @@ Overusing acute OTC analgesics (acetaminophen, ibuprofen, naproxen) **>15 days/m
 - Giant cell arteritis (GCA): Patients >50 yr (predominantly Northern European women) with new temporal headache, exquisite scalp tenderness, **jaw claudication**, tender pulseless temporal artery, and elevated ESR/CRP. Start high-dose **corticosteroids immediately BEFORE biopsy** (biopsy stays positive for days–weeks) to prevent irreversible ischemic vision loss; add tocilizumab as steroid-sparing therapy.
 - Bacterial meningitis vs. SAH: Bacterial meningitis presents abruptly with fever (39.5°C/103.1°F), nuchal rigidity, Kernig/Brudzinski signs, and cloudy CSF (neutrophils, low glucose, high protein; CT before LP if ICP signs, **never delay IV antibiotics**; TB meningitis evolves subacutely over weeks with lymphocytic CSF and tuberculomas). **SAH** ("worst headache of life" in smokers/HTN/aneurysm history) follows a strict cascade: non-contrast **CT head (<6 h sensitivity)** → **LP xanthochromia** (lasts up to 2 wk) if CT negative → CTA/MRA → **DSA** (gold standard); manage with aneurysm clipping/coiling, BP <130/80, nimodipine (prevents delayed cerebral vasospasm up to 2 wk), and ≥1 week ICU observation (>50% mortality untreated).
 
-*(image unavailable in the shared repository: High-Yield-Headache.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Rapid board-style comparison across tension headache, migraine, cluster headache, IIH, and trigeminal neuralgia.*
 

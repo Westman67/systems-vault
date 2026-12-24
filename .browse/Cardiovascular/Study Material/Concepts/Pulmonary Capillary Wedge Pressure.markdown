@@ -24,10 +24,10 @@ wedge pressure serves as a clinical index of **[preload](Preload.markdown)** —
 
 **First Aid:** p. 300
 
-*(image unavailable in the shared repository: Cardiac Pressure Curve-Mitral Stenosis.webp)*
+*(figure not included in the shared copy: Cardiac Pressure Curve-Mitral Stenosis.webp)*
 *The LA–LV diastolic pressure gradient — PCWP is a catheter estimate of left atrial pressure.*
 
-*(image unavailable in the shared repository: Pulmonary artery Catheter Waveform.webp)*
+*(figure not included in the shared copy: Pulmonary artery Catheter Waveform.webp)*
 *Right heart catheter waveforms — RA, RV, PA, and the wedge (PCWP) tracing.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -38,7 +38,7 @@ wedge pressure serves as a clinical index of **[preload](Preload.markdown)** —
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.*
 
 <!-- cardio-pictures-2026-08-12:end -->

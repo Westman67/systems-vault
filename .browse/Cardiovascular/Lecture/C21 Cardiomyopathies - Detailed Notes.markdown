@@ -61,17 +61,17 @@ DCM is characterized by progressive ventricular enlargement—often involving al
 - Stasis in enlarged chambers increases mural-thrombus risk.
 - The gross heart is heavy, enlarged, and flabby; histology is often nonspecific, with myocyte hypertrophy and interstitial fibrosis.
 
-*(image unavailable in the shared repository: c21-professor-slide-15.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS gross pathology: four-chamber dilatation, eccentric remodeling, and mural-thrombus risk in DCM.*
 
-*(image unavailable in the shared repository: c21-professor-slide-17.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS gross specimen of a markedly dilated explanted heart.*
 
 
-*(image unavailable in the shared repository: Dilated cardiomyopathy gross view.webp)*
+*(figure not included in the shared copy: Dilated cardiomyopathy gross view.webp)*
 *Dilated ventricular cavities with thin ventricular walls, labeled LV/RV.*
 
-*(image unavailable in the shared repository: Dilated cardiomyopathy.webp)*
+*(figure not included in the shared copy: Dilated cardiomyopathy.webp)*
 *One-slide summary — pathophysiology and notable causes (infection incl. Chagas, toxins, medications
 incl. anthracyclines, inherited incl. Duchenne, infiltrative, nutritional, other).*
 ### Etiologic categories emphasized
@@ -82,7 +82,7 @@ incl. anthracyclines, inherited incl. Duchenne, infiltrative, nutritional, other
 - Pregnancy-associated/peripartum cardiomyopathy
 - Stress (Takotsubo) cardiomyopathy
 
-  *(image unavailable in the shared repository: Takotsubo Cardiomyopathy.webp)*
+  *(figure not included in the shared copy: Takotsubo Cardiomyopathy.webp)*
   *Takotsubo (stress) cardiomyopathy — apical ballooning gives the left ventricle its namesake "octopus trap" shape.*
 - Metabolic or endocrine disease
 - Nutritional deficiency
@@ -94,7 +94,7 @@ incl. anthracyclines, inherited incl. Duchenne, infiltrative, nutritional, other
 >
 > Dystrophin links the sarcomere through the cell membrane to extracellular matrix. Loss of this structural linkage in muscular dystrophy can lead to DCM.
 
-*(image unavailable in the shared repository: c21-professor-slide-19.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS dystrophin-associated disease slide linking skeletal-muscle pathology to cardiomyopathy.*
 
 ### Myocarditis as a route to DCM
@@ -103,32 +103,32 @@ Myocarditis is myocardial inflammation with myocyte injury.
 
 - Viral associations discussed include coxsackie B virus, adenovirus, and parvovirus B19.
 
-  *(image unavailable in the shared repository: Causes of myocarditis.webp)*
+  *(figure not included in the shared copy: Causes of myocarditis.webp)*
   *Fuller differential beyond the viral causes named in lecture — protozoal (Chagas), spirochetal, rickettsial, fungal, mycobacterial, helminthic, toxin-mediated, and noninfectious (rheumatologic, drug hypersensitivity) myocarditis.*
 
-  *(image unavailable in the shared repository: Myocarditis histology.webp)*
+  *(figure not included in the shared copy: Myocarditis histology.webp)*
   *General myocarditis histology — inflammatory mononuclear infiltrate and myofibrillary necrosis.*
 
-  *(image unavailable in the shared repository: Chagas Disease.webp)*
+  *(figure not included in the shared copy: Chagas Disease.webp)*
   *Chagas disease (T. cruzi, transmitted by the triatomine "kissing bug", endemic to Central/South
   America) — the protozoal cause named in the differential above — with its own cardiac (DCM,
   biventricular failure, apical aneurysm/thrombus, ventricular arrhythmia) and GI (megaesophagus,
   megacolon) manifestations.*
 
-  *(image unavailable in the shared repository: Chagas disease histology.webp)*
+  *(figure not included in the shared copy: Chagas disease histology.webp)*
   *T. cruzi amastigotes within myocardial fibers, with inflammatory infiltrate.*
 
-  *(image unavailable in the shared repository: Trypanosoma cruzi stain.webp)*
+  *(figure not included in the shared copy: Trypanosoma cruzi stain.webp)*
   *T. cruzi extracellular trypomastigotes on a peripheral blood smear (Giemsa stain) — the
   bloodstream form, distinct from the intracellular amastigote form seen in myocardial tissue above.*
 - Lymphocytic inflammation and myocyte necrosis are key pathologic findings.
 - Symptoms may range from nonspecific viral illness to arrhythmia, chest discomfort, heart failure, or sudden dysfunction.
 - Persistent injury and repair can leave fibrosis and a chronically dilated, weak ventricle.
 
-*(image unavailable in the shared repository: c21-professor-slide-23.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS lymphocytic myocarditis histology showing inflammatory injury of myocardium.*
 
-*(image unavailable in the shared repository: c21-professor-slide-24.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS giant-cell myocarditis histology.*
 
 > [!NOTE]
@@ -136,7 +136,7 @@ Myocarditis is myocardial inflammation with myocyte injury.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Myocarditis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental myocarditis overview.*
 
 ### Clinical pattern and treatment logic
@@ -163,25 +163,25 @@ HCM is a genetic myocardial disease most often involving sarcomeric contractile 
 - The classic gross pattern is **asymmetric septal hypertrophy**, although morphology varies.
 - HCM must be distinguished from secondary hypertrophy and infiltrative processes such as amyloid.
 
-*(image unavailable in the shared repository: c21-professor-slide-30.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS HCM histology showing myocyte hypertrophy, myofiber disarray, and interstitial fibrosis.*
 
-*(image unavailable in the shared repository: c21-professor-slide-32.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS morphology of obstructive HCM, including asymmetric septal hypertrophy and outflow-tract narrowing.*
 
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy gross view.webp)*
+*(figure not included in the shared copy: Hypertrophic cardiomyopathy gross view.webp)*
 *Labeled cross-section — the outlined interventricular septum is disproportionately thick compared with
 the lateral LV wall, the asymmetric-septal-hypertrophy pattern.*
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy vs normal histology.webp)*
+*(figure not included in the shared copy: Hypertrophic cardiomyopathy vs normal histology.webp)*
 *Normal parallel myocyte architecture vs. HCM’s disorganized myocytes, side by side.*
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy stain histology.webp)*
+*(figure not included in the shared copy: Hypertrophic cardiomyopathy stain histology.webp)*
 *The same myocyte disarray and interstitial fibrosis on H&E vs. trichrome stain (fibrosis highlighted
 blue).*
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy.webp)*
+*(figure not included in the shared copy: Hypertrophic cardiomyopathy.webp)*
 *One-slide summary — pathophysiology, clinical features, ECG/echo diagnosis, and management (beta
 blocker/CCB, avoid dehydration and vasodilators, ICD if high SCD risk, septal ablation, transplant).*
 ### Physiology
@@ -197,7 +197,7 @@ A stiff, hypertrophied ventricle relaxes poorly.
 - Reduced preload or afterload and increased contractility can worsen dynamic obstruction.
 
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy EKG.webp)*
+*(figure not included in the shared copy: Hypertrophic cardiomyopathy EKG.webp)*
 *HCM EKG — LVH voltage criteria plus repolarization abnormalities (T-wave inversion); LVH voltage alone without these is a normal athletic variant.*
 ### Presentation and major risks
 
@@ -208,13 +208,13 @@ A stiff, hypertrophied ventricle relaxes poorly.
 - Possible progression from primarily diastolic disease to an end-stage dilated/systolic phenotype
 
 
-*(image unavailable in the shared repository: Distinguishing hypertrophic cardiomyopathy from athlete's heart.webp)*
+*(figure not included in the shared copy: Distinguishing hypertrophic cardiomyopathy from athlete's heart.webp)*
 *HCM vs athlete's heart — family history, LV cavity size, diastolic function, and focal septal hypertrophy are the key discriminators when LVH criteria alone are ambiguous.*
 
-*(image unavailable in the shared repository: Effect of maneuvers on hypertrophic cardiomyopathy.webp)*
+*(figure not included in the shared copy: Effect of maneuvers on hypertrophic cardiomyopathy.webp)*
 *Bedside maneuvers and the obstructive murmur — anything that ↓preload (Valsalva strain, standing, nitroglycerin) worsens obstruction and ↑murmur intensity; anything that ↑preload/afterload (squatting, handgrip) does the opposite.*
 
-*(image unavailable in the shared repository: Physical examination features of LVOT obstruction due to aortic stenosis & ypertrophic cardiomyopathy.webp)*
+*(figure not included in the shared copy: Physical examination features of LVOT obstruction due to aortic stenosis & ypertrophic cardiomyopathy.webp)*
 *HCM vs aortic stenosis at the bedside — both can have LVOT-obstruction murmurs, but they respond oppositely to reduced preload, and only AS has an ejection click with delayed carotid upstroke.*
 ### Treatment logic
 
@@ -225,7 +225,7 @@ A stiff, hypertrophied ventricle relaxes poorly.
 - Screen family members once a pathogenic familial pattern is identified.
 
 
-*(image unavailable in the shared repository: Management of hypertrophic cardiomyopathy.webp)*
+*(figure not included in the shared copy: Management of hypertrophic cardiomyopathy.webp)*
 *HCM management ladder — from routine monitoring, through rate/afterload-reducing drugs and SCD risk stratification, to septal reduction or transplantation for refractory disease.*
 ---
 
@@ -241,11 +241,11 @@ RCM is the least common of the three lecture patterns. The ventricles are rigid 
 - Both atria can enlarge as filling pressures remain chronically elevated.
 - Clinical findings overlap with constrictive pericardial disease and other causes of HFpEF.
 
-*(image unavailable in the shared repository: c21-professor-slide-41.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS gross and histologic appearance of idiopathic restrictive cardiomyopathy.*
 
 
-*(image unavailable in the shared repository: Restrictive cardiomyopathy vs constrictive pericarditis.webp)*
+*(figure not included in the shared copy: Restrictive cardiomyopathy vs constrictive pericarditis.webp)*
 *RCM vs constrictive pericarditis at the bedside — pericardial knock and calcification favor constrictive pericarditis; S3 and an elevated BNP favor restrictive cardiomyopathy.*
 ### Etiologic categories emphasized
 
@@ -262,13 +262,13 @@ Amyloid is a heterogeneous protein-misfolding disorder that produces extracellul
 - Histology shows acellular extracellular eosinophilic deposits.
 - Congo red staining with polarized light demonstrates **apple-green birefringence**.
 
-*(image unavailable in the shared repository: Amyloid histology .webp)*
+*(figure not included in the shared copy: Amyloid histology .webp)*
 *The finding itself — amorphous eosinophilic deposits between myocytes on H&E, and the diagnostic apple-green birefringence under polarized light with Congo red.*
 - Congo red establishes amyloid but does not identify the protein.
 - Immunohistochemistry or, preferably in the lecture review, mass spectrometry identifies the causative protein.
 - Cardiac deposition can thicken the ventricular walls while functionally producing restrictive physiology; this can mimic HCM morphologically.
 
-*(image unavailable in the shared repository: c21-professor-slide-42.webp)*
+*(figure not included in the shared copy: 1400)*
 *Clean RLS cardiac amyloidosis gross pathology with accompanying histology.*
 
 ### Treatment and prognosis
@@ -285,10 +285,10 @@ Amyloid is a heterogeneous protein-misfolding disorder that produces extracellul
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Cardiac sarcoidosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Cardiac sarcoidosis.*
 
-*(image unavailable in the shared repository: Takotsubo cardiomyopathy (text extract).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Takotsubo cardiomyopathy (text extract).*
 
 ## High-yield comparison
@@ -307,10 +307,10 @@ Amyloid is a heterogeneous protein-misfolding disorder that produces extracellul
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Nonischemic Cardiomyopathy EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental tachycardia-mediated cardiomyopathy example.*
 
-*(image unavailable in the shared repository: Overview of cardiomyopathies.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Overview of cardiomyopathies.*
 
 ## First Aid cross-reference
@@ -318,7 +318,7 @@ Amyloid is a heterogeneous protein-misfolding disorder that produces extracellul
 - Cardiomyopathies: *First Aid for the USMLE Step 1* (2023), book p. **315**
 - Myocarditis: book p. **320**
 
-*(image unavailable in the shared repository: first-aid-315-cardiomyopathies.webp)*
+*(figure not included in the shared copy: 1400)*
 
 _First Aid is supplemental; the professor slides and transcript remain primary._
 

@@ -34,7 +34,7 @@ Dr. Rachlin's diagnostic framework pairs **patient age** (children ~10 yr: choro
 | Adjacent bone & edema | No bone changes; **prominent vasogenic edema** (T1 dark, T2 bright) | Hyperostosis or bone invasion; **little to NO vasogenic edema** |
 | Prototypes | Astrocytoma/GBM, oligodendroglioma, metastases, lymphoma | Meningioma, vestibular schwannoma, pituitary adenoma |
 
-*(image unavailable in the shared repository: Coronal-brain.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Coronal brain anatomy illustrating intra-axial cerebral white matter, corpus callosum (pathway for butterfly GBM and CNS lymphoma), lateral and third ventricles, and sellar/hypothalamic interfaces.*
 

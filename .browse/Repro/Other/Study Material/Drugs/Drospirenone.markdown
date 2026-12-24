@@ -15,7 +15,7 @@ It may cause less water retention and breast tenderness than 19-nortestosterone 
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(image unavailable in the shared repository: Drospirenone Structure - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Drospirenone, RLS p. 24*
 

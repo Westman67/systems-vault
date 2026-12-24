@@ -21,9 +21,9 @@ $$\text{stress} \to \text{CNS} \to \text{sympathetic withdrawal (vasodilation)} 
 > The detailed mechanism is stated in the notes as **not required** for the CV exams; the examinable core is
 > the CBV → VR → BP logic.
 
-*(image unavailable in the shared repository: bp-vasovagal-cushing.webp)*
+*(figure not included in the shared copy: bp-vasovagal-cushing.webp)*
 
-*(image unavailable in the shared repository: Reflex syncope.webp)*
+*(figure not included in the shared copy: Reflex syncope.webp)*
 *The broader reflex-syncope category — vasovagal, carotid-sinus, and situational triggers all converging on the same cardioregulatory-center pathway (↑parasympathetic/↓sympathetic → bradycardia + vasodilation → cerebral hypoperfusion).*
 *Vasovagal syncope — sympathetic withdrawal and vagal activation dropping BP and cerebral flow.*
 
@@ -35,13 +35,13 @@ brief nauseated recovery. Situational triggers include defecation, pain and emot
 events without a benign prodrome, or presentations with structural/electrical clues require broader
 evaluation for orthostatic, arrhythmic, structural cardiopulmonary and noncardiovascular causes.
 
-*(image unavailable in the shared repository: clinical-c37-slide-14.webp)*
+*(figure not included in the shared copy: 1400)*
 *C37 professor slide — the five-category syncope differential and vasovagal predominance.*
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: Syncope All Flowchart.webp)*
-*(image unavailable in the shared repository: Syncope Cardiac Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
 *Supplemental sequence: begin with the broad syncope differential, then use structural, exertional, ECG and family-history clues to identify a potentially cardiac event. C37 remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -52,7 +52,7 @@ evaluation for orthostatic, arrhythmic, structural cardiopulmonary and noncardio
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Vasovagal & situational syncope.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Vasovagal & situational syncope.*
 
 <!-- cardio-pictures-2026-08-12:end -->

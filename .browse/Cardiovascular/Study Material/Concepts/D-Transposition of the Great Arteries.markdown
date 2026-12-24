@@ -8,7 +8,7 @@ Ventriculoarterial discordance connects the RV to the aorta and the LV to the pu
 creating **parallel** rather than serial circuits. Survival requires mixing through an ASD/PFO, PDA,
 and/or VSD.
 
-*(image unavailable in the shared repository: clinical-c39-slide-088.webp)*
+*(figure not included in the shared copy: 1400)*
 *C39 professor figure: parallel D-TGA circulations.*
 
 High-yield newborn pattern: severe first-day cyanosis, little/no murmur, poor hyperoxia response,
@@ -16,7 +16,7 @@ normal-sized heart with a narrow mediastinal “egg-on-a-string” appearance. M
 PGE₁; perform balloon atrial septostomy if atrial mixing is inadequate; definitive treatment is an
 arterial switch with coronary reimplantation.
 
-*(image unavailable in the shared repository: clinical-c39-slide-100.webp)*
+*(figure not included in the shared copy: 1400)*
 *C39 professor arterial-switch reconstruction.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -27,25 +27,25 @@ arterial switch with coronary reimplantation.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Intracardiac shunt in the transposition of the great vessels.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Intracardiac shunt in the transposition of the great vessels.*
 
-*(image unavailable in the shared repository: Parallel circulation in transposition of the great arteries.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Parallel circulation in transposition of the great arteries.*
 
-*(image unavailable in the shared repository: Transposition of the great arteries (2).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Transposition of the great arteries (2).*
 
-*(image unavailable in the shared repository: Transposition of the great arteries (3).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Transposition of the great arteries (3).*
 
-*(image unavailable in the shared repository: Transposition of the great arteries.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Transposition of the great arteries.*
 
-*(image unavailable in the shared repository: Transposition of the great vessels (TGV).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Transposition of the great vessels (TGV).*
 
-*(image unavailable in the shared repository: Transposition of the great vessels.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Transposition of the great vessels.*
 
 <!-- cardio-pictures-2026-08-12:end -->

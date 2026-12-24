@@ -149,7 +149,7 @@
     - Oxytocin is present in both sexes and may help parent-offspring bonding
     - Evidence for this behavioral role is stronger in rodents than in humans
 
-*(image unavailable in the shared repository: Classical endocrine system - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E2 · Classical endocrine system with hypothalamic and pituitary hormones, RLS p. 10*
 
@@ -161,11 +161,11 @@
     - Pancreatic exocrine function and digestion belong to the GI module
 - The ovary makes estrogen and progesterone and the menstrual cycle, and the testis makes testosterone and supports spermatogenesis, as covered in Repro
 
-*(image unavailable in the shared repository: Peripheral endocrine organs - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E2 · Peripheral endocrine organs, RLS p. 11*
 
-*(image unavailable in the shared repository: Hormones produced by the endocrine system - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E2 · Hormones produced by the endocrine system, RLS p. 13*
 
@@ -313,7 +313,7 @@
     - Neural integration of the light-dark cycle and sleep-wake pattern synchronizes endocrine and metabolic activity with daily change
     - Neuroscience covers the clock generators
 
-*(image unavailable in the shared repository: Circadian rhythm pathway - Diagram.webp)*
+*(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, E2 · Circadian rhythm pathway, RLS p. 23*
 
@@ -359,7 +359,7 @@
     - **The cascade amplifies the signal, so a few receptor events can produce a large cellular response**
     - Second messenger production is the example the notes give, with cAMP as the classic one
 
-*(image unavailable in the shared repository: Peptide hormone cAMP action - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E2 · Typical peptide hormone action through cAMP, RLS p. 26*
 

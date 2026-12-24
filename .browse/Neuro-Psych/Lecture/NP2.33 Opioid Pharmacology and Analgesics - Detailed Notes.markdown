@@ -21,7 +21,7 @@
 
 Three gene families encode endogenous opioids acting at inhibitory Gi-coupled GPCRs ($\mu, \kappa, \delta$): **$\beta$-endorphin** (31 aa from **POMC** alongside ACTH/$\alpha$-MSH; anterior pituitary; strongest $\mu$ affinity), **met-/leu-enkephalin** (5 aa from proenkephalin A; $\delta$-selective; met-enkephalin forms the N-terminus of $\beta$-endorphin), and **dynorphin** (17 aa from proenkephalin B / prodynorphin; $\kappa$-selective).
 
-*(image unavailable in the shared repository: Opioid-Receptor-Physiology.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Gi-coupled opioid receptor signaling: agonist binding decreases adenylyl cyclase/cAMP, blocks presynaptic $\text{Ca}^{2+}$ influx (suppressing neurotransmitter release), and increases postsynaptic $\text{K}^+$ efflux (hyperpolarization); full agonists (methadone/heroin), partial agonist (buprenorphine), and antagonists (naloxone/naltrexone) show opposing dose-response profiles.*
 
@@ -61,7 +61,7 @@ Morphine simultaneously suppresses sensory pain localization and limbic sufferin
 
 - Tolerance & physical dependence vs. addiction: Physical dependence (requiring drug to avoid abstinence syndrome: anxiety, dysphoria, nausea, vomiting, **piloerection ["goosebumps"]**, restlessness, diaphoresis) is **NOT addiction** (compulsive drug-seeking behavior driven by psychological craving that persists long after physical detox). Tolerance builds rapidly (20–30× dose escalation) to euphoria, analgesia, sedation, and respiratory depression, moderately to bradycardia, and **minimally/not at all to miosis and constipation**.
 
-*(image unavailable in the shared repository: Common-Withdrawal-symptoms.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Comparative withdrawal syndromes highlighting opioid abstinence hallmarks (dilated pupils, yawning, piloerection, lacrimation, hyperactive bowel sounds, GI cramps) against alcohol, benzodiazepine, and stimulant withdrawal.*
 

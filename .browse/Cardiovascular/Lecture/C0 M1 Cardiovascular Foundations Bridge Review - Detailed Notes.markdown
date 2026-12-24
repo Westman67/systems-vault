@@ -66,7 +66,7 @@
 | Main Ca²⁺ regulatory switch emphasized | Troponin–tropomyosin | Troponin–tropomyosin | Calmodulin → MLCK → myosin light-chain phosphorylation |
 | Regenerative/plastic capacity | Satellite-cell contribution | Limited regenerative capacity; adaptation is prominent | Capable of hypertrophy and hyperplasia in the supplied comparison |
 
-*(image unavailable in the shared repository: c0-muscle-histology-comparison.webp)*
+*(figure not included in the shared copy: 1400)*
 *Z5 professor slide 2 — histologic comparison: peripheral nuclei and striations in skeletal muscle, central nucleus/striations/intercalated discs in cardiac muscle, and central nucleus without striations in smooth muscle.*
 
 > [!TIP]
@@ -84,14 +84,14 @@ Cardiac muscle is built from myocytes connected end-to-end. The M1 materials rep
 - **T tubules and sarcoplasmic reticulum:** bring membrane depolarization close to the SR Ca²⁺ store.
 - **Mitochondria:** abundant in cardiac myocytes, supporting continuous oxidative work.
 
-*(image unavailable in the shared repository: c0-cardiac-muscle-structure.webp)*
+*(figure not included in the shared copy: 1400)*
 *Z6 professor slide 4 — branched cardiac cells, intercalated discs, desmosomes, gap junctions, and sarcomeric organization.*
 
 ## Heart wall and conducting tissue
 
 The heart wall proceeds from **endocardium → myocardium → epicardium/visceral pericardium**. The endocardial lining is continuous with vascular endothelium. In the myocardium, working myocytes generate force; pale, glycogen-rich **Purkinje fibers** form the terminal conducting network beneath the endocardium. Valves are connective-tissue folds covered by endothelium rather than contractile flaps.
 
-*(image unavailable in the shared repository: c0-heart-wall-histology.webp)*
+*(figure not included in the shared copy: 1050)*
 *Z5 professor slide 4 — sections of the ventricular wall with chamber lumen, endocardial surface, and myocardium.*
 
 ## Arterial, venous, capillary, and lymphatic architecture
@@ -106,10 +106,10 @@ The heart wall proceeds from **endocardium → myocardium → epicardium/viscera
 | Discontinuous/sinusoidal capillary | Large gaps/discontinuous barrier | Permits larger structures to cross |
 | Lymphatic capillary | Blind-ended, thin overlapping endothelial flaps | Returns interstitial fluid and proteins toward the venous system |
 
-*(image unavailable in the shared repository: c0-aorta-histology.webp)*
+*(figure not included in the shared copy: 1000)*
 *Z5 professor slide 6 — aortic elastic tissue, tunica media, adventitia, and vasa vasorum.*
 
-*(image unavailable in the shared repository: c0-vena-cava-histology.webp)*
+*(figure not included in the shared copy: 1000)*
 *Z5 professor slide 7 — vena cava with a thinner media and prominent adventitial organization.*
 
 > [!NOTE]
@@ -132,7 +132,7 @@ The heart wall proceeds from **endocardium → myocardium → epicardium/viscera
 
 In a closed negative-feedback loop, a **controlled variable** is compared with its **set point**. The difference is the **error signal**; the controller activates an effector whose response opposes the disturbance. Feedback is therefore error-driven and necessarily delayed. Feedforward acts before the disturbance is fully expressed.
 
-*(image unavailable in the shared repository: c0-negative-feedback-loop.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z3 professor slide 24 — set point, comparator, error signal, and response in negative feedback.*
 
 The source defines **gain** as the correction divided by the error remaining after correction. High gain means that the control system prevents most of the potential deviation.
@@ -149,10 +149,10 @@ $$Q=\frac{\Delta P\,\pi r^4}{8\eta \ell}$$
 
 Thus resistance increases with viscosity and length and falls steeply as radius increases. Resistances in **series add directly**; parallel branches add as reciprocals, so adding a parallel pathway decreases total resistance.
 
-*(image unavailable in the shared repository: c0-poiseuille-law.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z3 professor slide 45 — Poiseuille's relation and the fourth-power dependence on radius.*
 
-*(image unavailable in the shared repository: c0-resistance-series-parallel.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z3 professor slide 46 — series resistance contrasted with parallel pathways.*
 
 ## Transcapillary fluid movement
@@ -166,7 +166,7 @@ $$\text{Transcapillary flow}=PS[(P_c-P_i)-(\pi_c-\pi_i)]$$
 - Plasma oncotic pressure favors movement toward plasma.
 - Interstitial oncotic pressure favors movement toward interstitium.
 
-*(image unavailable in the shared repository: c0-starling-forces.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z3 professor slide 43 — the supplied Starling-force formulation for movement across a capillary wall.*
 
 **Current-module handoff:** [C5-2 - Hemodynamics - Ohms Law, Blood Flow and Blood Pressure](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown), [C5-3 - Hemodynamics - Flow Resistance and Vessel Arrangement](C5%20Hemodynamics%20-%20Detailed%20Notes.markdown), [C6-1 - Microcirculation - Structure and Transcapillary Exchange](C6%20Microcirculation%20and%20Local%20Flow%20Control%20-%20Detailed%20Notes.markdown), and [C7-2 - Lymphatic System - Edema and Capillary Filtration](C7%20Lymphatics%20and%20Edema%20-%20Detailed%20Notes.markdown).
@@ -185,10 +185,10 @@ $$\text{Transcapillary flow}=PS[(P_c-P_i)-(\pi_c-\pi_i)]$$
 6. Repolarization stops release; SERCA-2a sequesters Ca²⁺ into SR, while NCX and a sarcolemmal Ca²⁺ pump extrude Ca²⁺.
 7. In steady state, Ca²⁺ extrusion balances trigger entry, and SR sequestration balances SR release.
 
-*(image unavailable in the shared repository: c0-cardiac-ec-coupling.webp)*
+*(figure not included in the shared copy: 1400)*
 *Z6 professor slide 8 — trigger Ca²⁺ entry, RyR-mediated activator release, troponin activation, SERCA sequestration, and sarcolemmal extrusion.*
 
-*(image unavailable in the shared repository: c0-action-potential-calcium-twitch.webp)*
+*(figure not included in the shared copy: 1050)*
 *Z6 professor slide 11 — action potential precedes the Ca²⁺ transient and twitch; the long electrical event/refractory period prevents tetanic contraction.*
 
 > [!CAUTION]
@@ -202,10 +202,10 @@ $$\text{Transcapillary flow}=PS[(P_c-P_i)-(\pi_c-\pi_i)]$$
 
 Increasing preload increases active force on the ascending limb of the cardiac length–tension relationship. The source attributes this to filament overlap plus **length-dependent Ca²⁺ sensitivity**, with titin contributing passive tension and limiting excessive sarcomere stretch.
 
-*(image unavailable in the shared repository: c0-length-tension-active.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z6 professor slide 24 — active length–tension relationship and overlap model.*
 
-*(image unavailable in the shared repository: c0-preload-frank-starling.webp)*
+*(figure not included in the shared copy: 1200)*
 *Z6 professor slide 27 — preload indices and the Frank–Starling relationship in the heart.*
 
 **Frank–Starling principle in the supplied notes:** within physiologic limits, greater filling increases the energy of contraction and output, helping the right and left ventricular outputs remain matched in steady state.
@@ -216,17 +216,17 @@ Increasing preload increases active force on the ascending limb of the cardiac l
 - **Vmax:** extrapolated shortening velocity at zero afterload; preload does not change it in the source model.
 - **Contractility:** change in cardiac performance independent of preload or afterload. It changes force at a given starting length and changes the force–velocity relationship.
 
-*(image unavailable in the shared repository: c0-force-velocity-afterload.webp)*
+*(figure not included in the shared copy: 1300)*
 *Z6 professor slide 33 — afterloaded contraction and the inverse force–velocity relation.*
 
-*(image unavailable in the shared repository: c0-contractility-lv-pressure.webp)*
+*(figure not included in the shared copy: 1200)*
 *Z6 professor slide 42 — increased contractility produces stronger and faster LV pressure development with faster relaxation.*
 
 ## β-adrenergic increase in force and relaxation
 
 The source pathway is **norepinephrine/epinephrine → β-adrenergic receptor → Gs → adenylyl cyclase → cAMP → PKA**. PKA phosphorylation increases L-type channel trigger entry and RyR release, increases myofilament cycling, and phosphorylates phospholamban so SERCA reuptake accelerates. The result is greater SR Ca²⁺ load/next-beat release plus faster relaxation.
 
-*(image unavailable in the shared repository: c0-beta-adrenergic-contractility.webp)*
+*(figure not included in the shared copy: 1400)*
 *Z6 professor slide 42 — β-adrenergic/PKA targets underlying increased contractility and faster relaxation.*
 
 **Current-module handoff:** [C1-CM1 - Cardiac Muscle Structure and EC Coupling](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown), [C1-CM2 - Regulation of Contractile Force - Preload](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown), [C1-CM3 - Regulation of Contractile Force - Contractility](C1%20Cardiac%20and%20Vascular%20Muscle%20-%20Detailed%20Notes.markdown), [C2-2 - Properties of the Action Potential](C2%20Cardiac%20Electrical%20Activity%20-%20Detailed%20Notes.markdown), and [C3-2 - Events of the Cardiac Cycle - Pressure-Volume Loop](C3%20Events%20of%20the%20Cardiac%20Cycle%20-%20Detailed%20Notes.markdown).
@@ -243,28 +243,28 @@ $$Ca^{2+}\!\!\text{–calmodulin}\rightarrow MLCK\rightarrow \text{myosin light-
 
 **MLCP** removes the phosphate and favors relaxation. Ca²⁺ can enter from extracellular space and be released from SR; membrane potential, receptors, autonomic input, hormones, metabolites, and endothelium all modulate the balance.
 
-*(image unavailable in the shared repository: c0-smooth-muscle-mlck.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z6 smooth-muscle slide 8 — Ca²⁺–calmodulin activation of MLCK and myosin phosphorylation.*
 
 ## Latch state
 
 When phosphorylated myosin attaches to actin and is subsequently dephosphorylated while still attached, it can remain as a slowly cycling **latch bridge**. This sustains force with low ATP consumption—ideal for vascular tone.
 
-*(image unavailable in the shared repository: c0-smooth-muscle-latch.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z6 professor slide 10 — latch mechanism and sustained force with reduced ATP use.*
 
 ## Tone: Ca²⁺ concentration plus Ca²⁺ sensitivity
 
 Tone can increase by raising cytosolic Ca²⁺ or by shifting the contractile apparatus toward phosphorylation at the same Ca²⁺. The Rho-kinase pathway inhibits MLCP and therefore promotes Ca²⁺ sensitization/contraction. Relaxing pathways lower Ca²⁺, open K⁺ channels, reduce MLCK drive, or enhance MLCP.
 
-*(image unavailable in the shared repository: c0-smooth-muscle-regulation.webp)*
+*(figure not included in the shared copy: 1300)*
 *Z6 professor slide 20 — receptor and second-messenger regulation of vascular smooth-muscle tone.*
 
 ## Endothelium–NO–cGMP axis
 
 Endothelial nitric-oxide synthase generates NO, which diffuses into smooth muscle and stimulates soluble guanylyl cyclase. Increased cGMP favors relaxation; phosphodiesterase activity terminates the signal.
 
-*(image unavailable in the shared repository: c0-endothelial-no-tone.webp)*
+*(figure not included in the shared copy: 1300)*
 *Z6 professor slide 26 — endothelial NO, smooth-muscle cGMP, phosphodiesterase, and tone.*
 
 > [!NOTE]
@@ -287,19 +287,19 @@ The pericardial cavity is a **potential space** between smooth serous surfaces. 
 3. Pericardial cavity with a thin lubricating fluid layer.
 4. Visceral pericardium (epicardium) adherent to the heart.
 
-*(image unavailable in the shared repository: c0-pericardium-layers.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z8 professor slide 5 — fibrous and serous parietal pericardium, pericardial space, and visceral pericardium.*
 
 The **phrenic nerves** descend with pericardiacophrenic vessels between pleura and pericardium toward the diaphragm. The vagus nerves lie more medially/posteriorly; the left recurrent laryngeal nerve loops under the aortic arch, whereas the right loops under the right subclavian artery.
 
-*(image unavailable in the shared repository: c0-pericardial-nerves-vessels.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z8 professor slide 6 — phrenic, vagus, recurrent laryngeal, and pericardiacophrenic relationships.*
 
 ## Great vessels and pericardial sinuses
 
 The transverse pericardial sinus separates the arterial outflow (ascending aorta/pulmonary trunk) from venous inflow; the oblique sinus is a cul-de-sac posterior to the left atrium among pulmonary venous reflections.
 
-*(image unavailable in the shared repository: c0-pericardial-sinuses.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z8 professor slide 10 — transverse and oblique pericardial sinuses.*
 
 ## Chambers, valves, and coronary surface anatomy
@@ -308,23 +308,23 @@ The transverse pericardial sinus separates the arterial outflow (ascending aorta
 - **Semilunar valves:** cusps without chordae or papillary muscles; pressure differences open and close them.
 - The cardiac skeleton anchors valve leaflets and myocardium, maintains orifice shape, and electrically isolates atria from ventricles except through the specialized conduction pathway.
 
-*(image unavailable in the shared repository: c0-atrioventricular-valve.webp)*
+*(figure not included in the shared copy: 1000)*
 *Z8 professor slide 16 — AV valve, chordae tendineae, and papillary muscle.*
 
-*(image unavailable in the shared repository: c0-semilunar-valve.webp)*
+*(figure not included in the shared copy: 1000)*
 *Z8 professor slide 17 — semilunar cusps without chordae or papillary muscles.*
 
-*(image unavailable in the shared repository: c0-coronary-vessels.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z8 professor slide 12 — right and left coronary arteries and the great cardiac vein on the heart surface.*
 
 ## Mediastinal compartments
 
 The superior mediastinum contains the aortic arch and its branches, SVC/brachiocephalic veins, vagus/phrenic nerves, trachea, esophagus, and thoracic duct. Inferior mediastinum is divided into anterior, middle, and posterior portions; the **middle** contains heart/pericardium, ascending aorta, pulmonary trunk, and intrapericardial great-vessel roots, while the **posterior** contains the descending thoracic aorta, esophagus, thoracic duct, azygos system, vagal trunks, sympathetic chains, and thoracic splanchnic nerves.
 
-*(image unavailable in the shared repository: c0-mediastinal-compartments.webp)*
+*(figure not included in the shared copy: 1200)*
 *Z8 professor slide 21 — superior and inferior mediastinal organization.*
 
-*(image unavailable in the shared repository: c0-middle-posterior-mediastinum.webp)*
+*(figure not included in the shared copy: 1200)*
 *Z8 professor slide 23 — middle and posterior mediastinal contents.*
 
 **Current-module handoff:** [C13-1 - Clinical Cardiology - Bedside Cardiac and Peripheral Vascular Exam](C13%20Bedside%20Cardiac%20and%20Peripheral%20Vascular%20Examination%20-%20Detailed%20Notes.markdown), [C17-1 - Clinical Cardiology - Ischemia and Coronary Artery Disease](C17%20Ischemia%20and%20Coronary%20Artery%20Disease%20-%20Detailed%20Notes.markdown), and [C38-1 - Clinical Cardiology - Diseases of the Pericardium](C38%20Diseases%20of%20the%20Pericardium%20-%20Detailed%20Notes.markdown).
@@ -337,10 +337,10 @@ The superior mediastinum contains the aortic arch and its branches, SVC/brachioc
 
 Paired heart fields arise in anterior lateral splanchnic mesoderm. Folding brings the paired structures to the midline to form the primitive heart tube. The source assigns first-heart-field derivatives mainly to atria and left ventricle, with second-heart-field contribution to right ventricle and outflow structures. Tube growth/looping and realignment place inflow, ventricles, and outflow in their eventual relationships.
 
-*(image unavailable in the shared repository: c0-heart-tube.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z7 professor slide 9 — first and second heart fields and the primitive heart tube.*
 
-*(image unavailable in the shared repository: c0-heart-tube-realignment.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z7 professor slide 16 — heart-tube realignment.*
 
 ## Atrial septation
@@ -350,42 +350,42 @@ Paired heart fields arise in anterior lateral splanchnic mesoderm. Folding bring
 3. Septum secundum grows to the right, leaving the foramen ovale.
 4. Septum primum functions as the flap valve that permits right-to-left fetal flow.
 
-*(image unavailable in the shared repository: c0-atrial-septation-primum.webp)*
+*(figure not included in the shared copy: 1050)*
 *Z7 professor slide 23 — septum primum and ostium primum around day 28.*
 
-*(image unavailable in the shared repository: c0-atrial-septation-secundum.webp)*
+*(figure not included in the shared copy: 1050)*
 *Z7 professor slide 26 — septum secundum, ostium secundum, and foramen ovale relationship.*
 
 ## Ventricular and conotruncal septation
 
 The muscular interventricular septum grows upward but initially leaves an interventricular foramen. Closure requires a membranous component associated with endocardial-cushion and conotruncal contributions. Conotruncal swellings spiral and divide outflow into aorta and pulmonary trunk; abnormal alignment can connect ventricular septal defects with outflow obstruction or overriding vessels.
 
-*(image unavailable in the shared repository: c0-ventricular-septation.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z7 professor slide 33 — muscular and membranous components after ventricular septation.*
 
-*(image unavailable in the shared repository: c0-conotruncal-septation.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z7 professor slide 37 — conotruncal septation and alignment of the aortic and pulmonary channels.*
 
 ### Tetralogy of Fallot in the source
 
 The slide's four linked findings are **ventricular septal defect, overriding aorta, pulmonary stenosis, and right-ventricular hypertrophy**.
 
-*(image unavailable in the shared repository: c0-tetralogy-of-fallot.webp)*
+*(figure not included in the shared copy: 950)*
 *Z7 professor slide 34 — the four findings in tetralogy of Fallot.*
 
 ## Fetal circulation and postnatal change
 
 Placental oxygenated blood enters through the umbilical vein; much bypasses liver through the ductus venosus and reaches the IVC. IVC streaming directs relatively oxygenated blood through the foramen ovale to the left atrium and systemic outflow. High fetal pulmonary resistance diverts much right-ventricular output through the ductus arteriosus into the descending aorta.
 
-*(image unavailable in the shared repository: c0-fetal-circulation-overview.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z7 professor slide 52 — placental gas exchange and fetal bypass routes.*
 
-*(image unavailable in the shared repository: c0-fetal-shunts.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z7 professor slide 55 — net effect of fetal atrial and arterial shunting.*
 
 After birth, lung expansion shifts pulmonary flow and pressure, the foramen ovale functionally closes as left-atrial pressure exceeds right, the ductus arteriosus constricts, and placental vessels become redundant.
 
-*(image unavailable in the shared repository: c0-postnatal-circulation.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z7 professor slide 57 — transition from fetal to postnatal circulation.*
 
 > [!CAUTION]
@@ -401,7 +401,7 @@ After birth, lung expansion shifts pulmonary flow and pressure, the foramen oval
 
 With nonphysiologic stress, a cell may adapt, become reversibly injured and recover, become irreversibly injured and die, or acquire a mutation that survives. Morphology lags behind biochemical and ultrastructural change, so function may be abnormal before light-microscopic or gross findings appear.
 
-*(image unavailable in the shared repository: c0-cell-stress-adaptation-injury.webp)*
+*(figure not included in the shared copy: 1200)*
 *Z9 “High-Yield Concept” slide 12 — the possible cellular responses to stress.*
 
 ### Adaptation terms
@@ -411,17 +411,17 @@ With nonphysiologic stress, a cell may adapt, become reversibly injured and reco
 - **Hyperplasia:** increased cell number in cells capable of division; not the principal adult cardiomyocyte response.
 - **Metaplasia:** altered differentiation from one mature cell type to another, usually as an adaptive but potentially harmful response.
 
-*(image unavailable in the shared repository: c0-cardiac-hypertrophy.webp)*
+*(figure not included in the shared copy: 1000)*
 *Z9 professor slide 27 — compensatory and abnormal causes of cardiac hypertrophy.*
 
 ## Hypoxia and ischemic injury
 
 The M1 lecture separates lack of blood flow (**ischemia**) from low arterial oxygen (**hypoxemia**) and reduced oxygen-carrying capacity (**anemia**). It lists brain, myocardium—especially subendocardium—kidney, and hepatic zone 3 among vulnerable tissues.
 
-*(image unavailable in the shared repository: c0-hypoxia-causes.webp)*
+*(figure not included in the shared copy: 1000)*
 *Z9 professor slide 45 — ischemia, hypoxemia, anemia, and impaired cellular oxygen use as causes of tissue hypoxia.*
 
-*(image unavailable in the shared repository: c0-hypoxia-vulnerable-tissues.webp)*
+*(figure not included in the shared copy: 1000)*
 *Z9 professor slide 46 — tissues emphasized as particularly susceptible to hypoxia.*
 
 Reversible injury includes ATP-dependent pump failure, cell swelling, structural alterations, and impaired protein synthesis. Irreversibility is associated with failure to restore membrane function, inability to reverse mitochondrial dysfunction, and loss of cellular integrity.
@@ -430,15 +430,15 @@ Reversible injury includes ATP-dependent pump failure, cell swelling, structural
 
 **Necrosis** is pathologic cell death involving groups of cells and usually provokes inflammation. Ischemic infarction in solid organs classically produces **coagulative necrosis** with initially preserved tissue outlines, increased eosinophilia, and loss of nuclei. The heart slide shows this pattern in acute MI.
 
-*(image unavailable in the shared repository: c0-recent-acute-mi.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z9 professor slide 56 — gross and microscopic coagulative necrosis in a recent acute myocardial infarction.*
 
-*(image unavailable in the shared repository: c0-mi-biomarker-timeline.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z9 professor slide 57 — diagnostic-testing/biomarker timing after myocardial infarction.*
 
 **Apoptosis** is an energy-dependent regulated pattern, typically affecting individual cells without the same inflammatory response. The source expects direct comparison with necrosis by stimulus, mechanism, morphology, and inflammatory consequence.
 
-*(image unavailable in the shared repository: c0-necrosis-vs-apoptosis.webp)*
+*(figure not included in the shared copy: 1100)*
 *Z9 professor slide 72 — source comparison of necrosis and apoptosis.*
 
 ## Vessel and myocardial morphology hooks
@@ -447,10 +447,10 @@ Reversible injury includes ATP-dependent pump failure, cell swelling, structural
 - **Calcification:** dystrophic deposition in damaged tissue despite normal serum calcium versus metastatic deposition with hypercalcemia.
 - **Amyloid:** extracellular insoluble fibrillar protein that can produce a thick, rigid myocardium and impair function through pressure atrophy, rigidity, and diffusion problems.
 
-*(image unavailable in the shared repository: c0-fibrinoid-necrosis.webp)*
+*(figure not included in the shared copy: 1000)*
 *Z9 professor slide 66 — fibrinoid necrosis of blood vessels.*
 
-*(image unavailable in the shared repository: c0-cardiac-amyloid.webp)*
+*(figure not included in the shared copy: 1050)*
 *Z9 professor slide 86 — cardiac amyloid entrapping myocytes and producing a thick, rigid myocardium.*
 
 **Current-module handoff:** [C12-2 - Cardiovascular Pathology - Atherosclerosis and Ischemic Syndromes](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown), [C12-3 - Cardiovascular Pathology - Myocardial Infarction Pathology and Complications](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown), [C21-1 - Cardiovascular Pathology - Cardiomyopathies](C21%20Cardiomyopathies%20-%20Detailed%20Notes.markdown), and [C33-1 - Cardiovascular Pathology - Hypertension Aneurysm Dissection and Vasculitis](C33%20Hypertension%2C%20Aneurysm%2C%20Dissection%20and%20Vasculitis%20Pathology%20-%20Detailed%20Notes.markdown).
@@ -469,10 +469,10 @@ Reversible injury includes ATP-dependent pump failure, cell swelling, structural
 
 Vascular events are vasodilation and increased permeability. Cellular recruitment proceeds through margination/rolling, activation and firm adhesion, transmigration/diapedesis—mainly in venules—and chemotaxis. Selectins mediate rolling, integrins firm adhesion, and PECAM-1 diapedesis in the supplied questions.
 
-*(image unavailable in the shared repository: c0-inflammatory-response-five-steps.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z10 professor slide 11 — the five-step inflammatory response.*
 
-*(image unavailable in the shared repository: c0-leukocyte-recruitment.webp)*
+*(figure not included in the shared copy: 1350)*
 *Z10 professor slide 20 — rolling, activation, adhesion, transmigration, and chemotaxis.*
 
 ## Exudates and pericardial linkage
@@ -483,21 +483,21 @@ Vascular events are vasodilation and increased permeability. Cellular recruitmen
 | Fibrinous | Protein-rich exudate with fibrin strands after large vascular leak/local procoagulant stimulus | Classic pericarditis morphology; persistent fibrin may organize into fibrosis/adhesions |
 | Purulent/suppurative | Neutrophils, necrotic debris, ± microbes | Fibrinopurulent epicarditis/pericarditis can produce a friction rub |
 
-*(image unavailable in the shared repository: c0-fibrinous-pericarditis.webp)*
+*(figure not included in the shared copy: 1200)*
 *Z10 professor slide 43 — gross and histologic fibrinous pericarditis.*
 
 ## Chronic inflammation and repair
 
 Chronic inflammation simultaneously shows **inflammatory-cell infiltrate, tissue destruction, and attempts at repair/healing**. Macrophages dominate many chronic reactions. Classically activated M1 macrophages emphasize microbial killing and inflammation; alternatively activated M2 macrophages emphasize resolution, tissue repair, and fibrosis.
 
-*(image unavailable in the shared repository: c0-macrophage-activation.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z10 professor slide 21 — proinflammatory M1 and pro-resolution/repair M2 activation patterns.*
 
 Repair is a mixture of regeneration and scarring determined by the proliferative capacity of cells and integrity of the extracellular matrix. Because cardiac myocytes are permanent cells in the supplied framework, substantial myocardial injury is repaired mainly by scar rather than restoration of normal contractile tissue.
 
 Granulation tissue—new capillaries, fibroblasts, inflammatory cells, and early collagen—is the hallmark of repair. It matures through collagen deposition, contraction, and remodeling; infection, poor perfusion, diabetes, nutritional deficiency, glucocorticoids, foreign bodies, and mechanical stress can delay healing.
 
-*(image unavailable in the shared repository: c0-granulation-tissue.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z10 professor slide 17 — granulation tissue during the proliferative phase of repair.*
 
 **Current-module handoff:** [C12-3 - Cardiovascular Pathology - Myocardial Infarction Pathology and Complications](C12%20Cardiovascular%20Pathology%201%20-%20Heart%20Failure%2C%20Atherosclerosis%20and%20MI%20-%20Detailed%20Notes.markdown) and [C38-1 - Clinical Cardiology - Diseases of the Pericardium](C38%20Diseases%20of%20the%20Pericardium%20-%20Detailed%20Notes.markdown).
@@ -514,7 +514,7 @@ Granulation tissue—new capillaries, fibroblasts, inflammatory cells, and early
 - **Thrombosis:** inappropriate/pathologic clot formation.
 - **Fibrinolysis:** plasmin-mediated clot removal after the plug has served its purpose.
 
-*(image unavailable in the shared repository: c0-primary-secondary-hemostasis.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z11 professor slide 5 — primary hemostasis, secondary hemostasis, and fibrinolysis.*
 
 von Willebrand factor connects platelet adhesion to factor VIII biology: it binds platelet GPIb during primary hemostasis and stabilizes factor VIII, so vWF abnormalities can influence both platelet-function testing and aPTT.
@@ -528,10 +528,10 @@ von Willebrand factor connects platelet adhesion to factor VIII biology: it bind
 | aPTT | Intrinsic + common: XII, XI, IX, VIII, X, V, II, I | Isolated aPTT prolongation points toward intrinsic factors, heparin, or an inhibitor |
 | Thrombin time | Conversion of fibrinogen to fibrin | Prolonged when the final thrombin–fibrinogen step is impaired/interfered with |
 
-*(image unavailable in the shared repository: c0-pt-aptt-pathways.webp)*
+*(figure not included in the shared copy: 1300)*
 *Z11 professor slide 23 — PT and aPTT as diagnostic laboratory pathways.*
 
-*(image unavailable in the shared repository: c0-pt-aptt-interpretation.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z11 professor slide 34 — pattern-based interpretation of abnormal PT and aPTT.*
 
 > [!CAUTION]
@@ -543,19 +543,19 @@ von Willebrand factor connects platelet adhesion to factor VIII biology: it bind
 
 In vivo, tissue factor–VIIa initiates a small thrombin signal. Thrombin activates platelets and factors V, VIII, and XI, creating a propagation surface that generates enough thrombin and fibrin to stabilize the platelet plug. Hemophilia A/B bleeds despite an intact tissue-factor initiator because amplification/propagation is impaired.
 
-*(image unavailable in the shared repository: c0-initiation-propagation-coagulation.webp)*
+*(figure not included in the shared copy: 1250)*
 *Z11 professor slide 38 — tissue-factor initiation and intrinsic-pathway propagation linked by thrombin.*
 
 Endogenous brakes in the lecture are **TFPI** on the tissue-factor pathway, **protein C/protein S** on factors Va and VIIIa, and **antithrombin III** on thrombin and other activated factors. Heparin accelerates antithrombin action. Warfarin reduces vitamin-K-dependent γ-carboxylation of factors II, VII, IX, X and proteins C/S; PT/INR monitors its effect.
 
-*(image unavailable in the shared repository: c0-coagulation-regulators.webp)*
+*(figure not included in the shared copy: 1200)*
 *Z11 professor slide 42 — TFPI, protein C/S, and antithrombin III as physiologic regulators.*
 
 ## Fibrinolysis and the bridge to C23
 
 Plasminogen is activated to plasmin, which cleaves fibrin into split products including D-dimer. The source places clot formation and clot removal in balance; current-module pharmacology then targets platelet activation, coagulation factors, thrombin/Xa, or fibrinolysis.
 
-*(image unavailable in the shared repository: c0-fibrinolysis.webp)*
+*(figure not included in the shared copy: 1150)*
 *Z11 professor slide 55 — fibrin clot removal and fibrin split products.*
 
 **Current-module handoff:** [C23-1 - Anticoagulants Thrombolytics and Antiplatelet Drugs](C23%20Anticoagulants%2C%20Thrombolytics%20and%20Antiplatelet%20Drugs%20-%20Detailed%20Notes.markdown) and [Antithrombotic Therapy - Clot Biology to Drug Target and Reversal](../Study%20Material/Integration/Antithrombotic%20Therapy%20-%20Clot%20Biology%20to%20Drug%20Target%20and%20Reversal.markdown).

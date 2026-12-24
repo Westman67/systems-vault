@@ -11,7 +11,7 @@
 >
 > Bifunctional alkylators and platinum complexes covalently cross-link DNA strands (**primarily at `N7` of guanine**), triggering strand scission/apoptosis across resting and dividing cells (**Watch emetogenesis, secondary `AML/MDS`, and organ-specific toxicities**, `H25`).
 
-*(image unavailable in the shared repository: Cyclophosphamide.webp)*
+*(figure not included in the shared copy: 740)*
 
 | Drug | Activation & mechanism | Classic malignancies | Signature toxicity & rescue / prevention |
 |---|---|---|---|

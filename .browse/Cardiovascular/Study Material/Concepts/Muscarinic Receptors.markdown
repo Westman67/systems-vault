@@ -14,7 +14,7 @@ cardiovascular one is **M2 at the SA node**, where ACh slows heart rate.
 - **Direct muscarinic agonists are rarely therapeutic** — the **cholinergic toxidrome** (bradycardia,
   nausea/vomiting, ↑secretions, ↑GI motility, urinary urgency). Blocked by **[Atropine](../Drugs/Atropine.markdown)** (antagonist of all M receptors).
 
-*(image unavailable in the shared repository: pharm-ans-wiring.webp)*
+*(figure not included in the shared copy: pharm-ans-wiring.webp)*
 *Post-ganglionic PNS wiring — ACh acting on muscarinic receptors.*
 
 ## Appears in

@@ -43,7 +43,7 @@
   - **VWF concentrate** (plasma-derived or recombinant): Type 1 failing DDAVP, some Type 2, almost all Type 3, major surgery/prophylaxis.
   - Estrogen hormonal therapy for heavy menstrual bleeding (also screen/treat iron deficiency).
 
-*(image unavailable in the shared repository: Clotting.webp)*
+*(figure not included in the shared copy: Clotting.webp)*
 
 ## 2. Hemophilias & Rare Inherited Factor Deficiencies
 

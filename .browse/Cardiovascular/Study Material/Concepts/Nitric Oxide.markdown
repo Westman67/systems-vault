@@ -56,10 +56,10 @@ $$\text{L-arginine} + \text{O}_2 \xrightarrow{\textbf{eNOS}} \textbf{NO} + \text
 bioavailability** — the basis for exercise therapy in [Intermittent Claudication](Intermittent%20Claudication.markdown). See
 [Flow-Induced Dilation](Flow-Induced%20Dilation.markdown) and [Skeletal Muscle Circulation](Skeletal%20Muscle%20Circulation.markdown).
 
-*(image unavailable in the shared repository: vsm-cgmp-signaling.webp)*
+*(figure not included in the shared copy: vsm-cgmp-signaling.webp)*
 *NO → soluble guanylyl cyclase → cGMP → PKG → smooth-muscle relaxation.*
 
-*(image unavailable in the shared repository: Endothelium Dependent Vasodilation.webp)*
+*(figure not included in the shared copy: Endothelium Dependent Vasodilation.webp)*
 *The full ACh → eNOS → NO → guanylate cyclase → cGMP pathway.*
 
 ## Appears in

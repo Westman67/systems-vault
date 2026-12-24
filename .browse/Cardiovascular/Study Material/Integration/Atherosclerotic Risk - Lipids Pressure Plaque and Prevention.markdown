@@ -92,13 +92,13 @@ mechanism of the chosen drug.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Foam cells.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Foam cells.*
 
-*(image unavailable in the shared repository: Pathogenesis of atherosclerosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Pathogenesis of atherosclerosis.*
 
-*(image unavailable in the shared repository: Secondary causes of dyslipidemia.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Secondary causes of dyslipidemia.*
 
 

@@ -70,13 +70,13 @@
 
 ## 5. Antiplatelet Pharmacology
 
-*(image unavailable in the shared repository: Platelet-Mechanisms.webp)*
+*(figure not included in the shared copy: Platelet-Mechanisms.webp)*
 
 ### Aspirin (COX-1) & $\text{P2Y}_{12}$ ADP Receptor Antagonists
 
 - **Aspirin (ASA):** Irreversibly acetylates platelet **COX-1**, blocking **$\text{TXA}_2$** synthesis for the platelet's lifespan. Low oral dose (81–83 mg/day) selectively inhibits platelet COX-1 in the portal circulation before hepatic first-pass inactivation, sparing systemic/gastric $\text{PGE}_1$ mucus protection (chronic prophylaxis). High dose ($\ge$325 mg) rapidly inhibits platelet and systemic COX (acute MI/stroke).
 
-*(image unavailable in the shared repository: AA-Pathway.webp)*
+*(figure not included in the shared copy: AA-Pathway.webp)*
 
 - $\text{P2Y}_{12}$ (ADP GPCR) antagonists:
   - **Clopidogrel:** Thienopyridine **prodrug** needing slow 2-step hepatic **CYP2C19** activation $\rightarrow$ irreversible blockade (7–10 days); 300 mg loading (300–150 mg on slide) then 75 mg QD; CYP2C19 poor metabolizers respond poorly (theoretical PPI interaction not clinically validated).

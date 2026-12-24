@@ -19,7 +19,7 @@ its target near-perpendicular).
 Part of the [Echocardiography](Echocardiography.markdown) study; used to measure [Ejection Fraction](Ejection%20Fraction.markdown) and apply
 [Doppler Echocardiography](Doppler%20Echocardiography.markdown).
 
-*(image unavailable in the shared repository: echo-imaging-planes.webp)*
+*(figure not included in the shared copy: echo-imaging-planes.webp)*
 *The long-axis, short-axis and apical imaging planes through the heart.*
 
 ## Appears in

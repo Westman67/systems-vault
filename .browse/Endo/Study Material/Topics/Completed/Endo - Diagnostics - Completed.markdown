@@ -144,7 +144,7 @@ flowchart TD
 
 *Lecture Slides, E5 · Hyperprolactinemia diagnostic algorithm*
 
-*(image unavailable in the shared repository: Serum Prolactin Ranges by Cause of Hyperprolactinemia - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides, E11 · Serum prolactin concentration ranges showing overlap below 200 ng/mL*
 
@@ -392,7 +392,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
 
 *Brick, EX.7 · Total serum calcium split into ionized, protein-bound, and complexed fractions*
 
-*(image unavailable in the shared repository: Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides, E16 · H⁺ competition on albumin raising ionized calcium in acidemia and lowering it in alkalemia*
 
@@ -420,7 +420,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
 
 *Lecture Slides, E16 · Diagnostic quadrants plotting intact PTH against concurrent serum calcium*
 
-*(image unavailable in the shared repository: Hypercalcemia Diagnostic Testing - Algorithm.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides, E23 · Stepwise vs concurrent hypercalcemia testing algorithm*
 
@@ -452,7 +452,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured total calcium (mg/dL)} + 0.8
 
 *Lecture Slides, E17 · Unequivocal thyroid invasion proving parathyroid carcinoma*
 
-*(image unavailable in the shared repository: Gene Testing Approach in Primary Hyperparathyroidism - Algorithm.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides, E17 · Algorithm for genetic counseling and germline testing in primary hyperparathyroidism*
 
@@ -621,7 +621,7 @@ $$\mathrm{BMI}\ (\mathrm{kg/m^2}) = \dfrac{\text{weight (kg)}}{\text{height (m)}
     - **Basic labs** include **CBC, CMP, lipid profile, hemoglobin A1c, and TSH**
 - **Metabolic syndrome** is diagnosed by **any three of five** criteria (waist circumference, triglycerides, HDL, blood pressure, and fasting glucose)
 
-*(image unavailable in the shared repository: Waist Circumference Measurement - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides, E21 · Measuring waist circumference at the iliac crest at the end of normal expiration*
 

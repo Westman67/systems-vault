@@ -15,7 +15,7 @@ C25–C26 organize first-tier therapy around **thiazide-type diuretics, RAAS inh
 calcium-channel blockade**. Diuretics require prediction of potassium and sodium changes; ACE
 inhibitors/ARBs require potassium, renal-function, pregnancy, and renal-artery-stenosis screening.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-15.webp)*
+*(figure not included in the shared copy: 1400)*
 *The professor's first-tier class framework.*
 
 ## In Clinical Cardiology
@@ -31,25 +31,25 @@ threshold differences rather than treating every printed cutoff as timeless.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Site of action for various diuretics.webp)*
+*(figure not included in the shared copy: 900)*
 *Site of action for various diuretics.*
 
-*(image unavailable in the shared repository: Cardiovascular agents and molecular targets.webp)*
+*(figure not included in the shared copy: 900)*
 *Overview of cardiovascular drug targets in vascular smooth muscle and endothelium.*
 
-*(image unavailable in the shared repository: Hydralazine.webp)*
+*(figure not included in the shared copy: 900)*
 *Hydralazine mechanism, clinical uses, and adverse effects.*
 
-*(image unavailable in the shared repository: Hypertension treatment.webp)*
+*(figure not included in the shared copy: 900)*
 *Antihypertensive selection organized by major comorbidity and special population.*
 
-*(image unavailable in the shared repository: Hypertensive emergency.webp)*
+*(figure not included in the shared copy: 900)*
 *Hypertensive-emergency agents highlighted by mechanism and adverse effects.*
 
-*(image unavailable in the shared repository: First-line antihypertensive medications.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — First-line antihypertensive medications.*
 
-*(image unavailable in the shared repository: Second-line antihypertensive medications .webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Second-line antihypertensive medications.*
 
 ## Retrieval prompts

@@ -184,7 +184,7 @@
     - Without testosterone the Wolffian duct regresses because it depends only on testosterone stimulation
     - Without anti-Müllerian hormone the Müllerian duct develops into the uterus, the oviduct (fallopian tube), and the vagina
 
-*(image unavailable in the shared repository: Androgen insensitivity syndrome - Diagram.webp)*
+*(figure not included in the shared copy: 360)*
 
 *3rd Party, R5 · Diagram · Androgen insensitivity syndrome*
 
@@ -192,7 +192,7 @@
     - The male development figure labels the epididymis, testes, Wolffian duct (vas deferens), degenerated Müllerian duct, seminal vesicle, ejaculatory duct, prostate, urethra, urinary bladder, ureters, and metanephric kidneys
     - The female development figure labels the ovaries, Müllerian duct (oviduct), degenerated Wolffian duct, uterus, vagina, urethra, urinary bladder, ureters, and metanephric kidneys
 
-*(image unavailable in the shared repository: Genital development - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *3rd Party, R5 · Diagram · Genital development*
 
@@ -271,7 +271,7 @@ flowchart TD
     - The division is mitosis, not meiosis, from one cell to two, four, eight, and on
     - The blastocyst has about **100 cells**
 
-*(image unavailable in the shared repository: Cleavage to blastocyst - Diagram.webp)*
+*(figure not included in the shared copy: 380)*
 
 *3rd Party, R5 · Diagram · Cleavage to blastocyst*
 
@@ -302,7 +302,7 @@ flowchart TD
 
 - The figure on the slide labels fertilization (day 1), cell division, zygote, fallopian tube, blastocyst, ovum, ovary, blastocyst reaches uterus (days 4–5), and blastocyst implants (days 5–7)
 
-*(image unavailable in the shared repository: Fertilization steps - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *3rd Party, R5 · Diagram · Fertilization steps*
 
@@ -376,7 +376,7 @@ flowchart TD
 - hCG is the basis of the early pregnancy test
     - It is detectable in urine about **9 days after ovulation**
 
-*(image unavailable in the shared repository: Human chorionic gonadotropin table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R5 · Table · Human chorionic gonadotropin, adds thyroid and disease associations that R5 does not teach*
 
@@ -420,7 +420,7 @@ flowchart TD
     - It is filled with maternal blood from the maternal artery and drains into the maternal vein
     - It is the **maternal placental capillary**
 
-*(image unavailable in the shared repository: Placental structure and maternal fetal circulation - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *3rd Party, R5 · Diagram · Placental structure and maternal fetal circulation*
 
@@ -438,7 +438,7 @@ flowchart TD
 
 *Sources RLS p. 15, Lecture Slides p. 15, Lecture Notes p. 4, Part 2 transcript pp. 3–4*
 
-*(image unavailable in the shared repository: Structure of the placental barrier - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R5 · Diagram · Structure of the placental barrier*
 
@@ -446,7 +446,7 @@ flowchart TD
 
 *3rd Party, R5 · Diagram · Placental gas and nutrient exchange*
 
-*(image unavailable in the shared repository: Mature placenta 2 - Histology.webp)*
+*(figure not included in the shared copy: 600)*
 
 *3rd Party, R5 · Histology · Mature placenta 2*
 
@@ -471,7 +471,7 @@ flowchart TD
 
 *Sources RLS p. 16, Lecture Slides p. 16, Lecture Notes p. 4, Part 2 transcript pp. 3–4*
 
-*(image unavailable in the shared repository: Cross section of umbilical cord - Histology.webp)*
+*(figure not included in the shared copy: 480)*
 
 *3rd Party, R5 · Histology · Cross section of umbilical cord*
 
@@ -532,7 +532,7 @@ flowchart TD
     - The Lecture Notes describe hPL as similar in structure and function to growth hormone and prolactin
     - The Lecture Slides annotation states that mild maternal hyperglycemia facilitates fetal glucose uptake, while excessive insulin resistance can produce gestational diabetes and excessive fetal growth that may complicate delivery
 
-*(image unavailable in the shared repository: Human placental lactogen table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R5 · Table · Human placental lactogen*
 
@@ -545,7 +545,7 @@ flowchart TD
     - Estrogen has the opposite effect and favors contraction, but progesterone dominates during pregnancy
     - Both circulating hormones stay high through gestation
 
-*(image unavailable in the shared repository: Progesterone table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R5 · Table · Progesterone, adds details beyond R5*
 
@@ -634,7 +634,7 @@ flowchart TD
     - hCG peaks early at about week 10 and then declines, while progesterone, estriol, and prolactin keep increasing
     - The bar above the graph marks corpus luteum early and placenta later
 
-*(image unavailable in the shared repository: Hormone levels across gestation - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R5 · Diagram · Hormone levels across gestation, plots hPL and estrogens where the R5 slide plots estriol*
 
@@ -695,7 +695,7 @@ flowchart TD
 
 *3rd Party, R5 · Table · Maternal cardiopulmonary adaptations to pregnancy*
 
-*(image unavailable in the shared repository: Hematologic changes of pregnancy - Table.webp)*
+*(figure not included in the shared copy: 340)*
 
 *3rd Party, R5 · Table · Hematologic changes of pregnancy*
 
@@ -707,15 +707,15 @@ flowchart TD
         - The large uterus pushes the diaphragm upward and limits its excursion, so respiratory rate rises but breathing is shallow
     - The lecturer calls progesterone sensitivity the main reason for respiratory alkalosis in pregnancy
 
-*(image unavailable in the shared repository: Renal adaptations during pregnancy - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R5 · Diagram · Renal adaptations during pregnancy*
 
-*(image unavailable in the shared repository: Pulmonary changes in pregnancy - Table.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R5 · Table · Pulmonary changes in pregnancy*
 
-*(image unavailable in the shared repository: Lung volume changes in pregnancy - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R5 · Diagram · Lung volume changes in pregnancy*
 
@@ -723,7 +723,7 @@ flowchart TD
     - Tubular reabsorption of Na+, Cl−, and water rises by about 50%, with the same rise in glomerular filtration, which keeps water balance
     - The Lecture Notes add that renal blood flow rises along with glomerular filtration
 
-*(image unavailable in the shared repository: Renal & urinary changes in normal pregnancy - Table.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R5 · Table · Renal & urinary changes in normal pregnancy*
 
@@ -942,7 +942,7 @@ flowchart TD
     - The ducts merge into the lactiferous sinus just before the nipple
     - The figure labels pectoralis major, adipose tissue, lobules and alveoli, lactiferous sinus (ampulla), lactiferous duct, nipple, areola, lobule, and alveoli
 
-*(image unavailable in the shared repository: Mammary Gland Structure and Milk Ejection - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *Lecture Slides Photos, R5 · Mammary gland structure and milk ejection, RLS p. 33*
 
@@ -980,7 +980,7 @@ flowchart TD
     - **Oxytocin is responsible for milk ejection (let-down)** from the alveolar lumen to the ductules by contracting myoepithelial cells that carry oxytocin receptors
     - **Baby suckling connects the two and starts a positive feedback loop**, as neurogenic signaling increases pituitary release of prolactin and oxytocin during nursing
 
-*(image unavailable in the shared repository: Lactation table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R5 · Table · Lactation, adds breast milk detail beyond R5*
 

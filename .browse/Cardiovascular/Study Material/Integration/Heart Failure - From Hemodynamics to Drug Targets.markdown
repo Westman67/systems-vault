@@ -30,7 +30,7 @@ The same compensation that temporarily maintains pressure and perfusion therefor
 failure when sustained. This explains why long-term treatment often blocks a response that was
 initially helpful.
 
-*(image unavailable in the shared repository: Heart Failure CV Fucntion.webp)*
+*(figure not included in the shared copy: Heart Failure CV Fucntion.webp)*
 *As cardiac function declines, adequate output requires progressively higher filling pressure.*
 
 ## Master synthesis — identify the dominant problem before choosing the lever
@@ -57,10 +57,10 @@ initially helpful.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(image unavailable in the shared repository: Left-sided heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Left-sided heart failure.*
 
-*(image unavailable in the shared repository: Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.*
 
 ## From compensatory mechanism to therapeutic interruption
@@ -73,7 +73,7 @@ initially helpful.
 | **Hypertrophy/remodeling** | Initially normalizes wall stress or preserves ejection | Stiffness, fibrosis, ischemia, lusitropic failure or progressive dilation | RAAS/SNS blockade and the C22 disease-modifying regimen | Slower progression rather than immediate inotropic rescue |
 | **Natriuretic-peptide release** | Opposes volume/pressure overload through cGMP, vasodilation and natriuresis | Endogenous response may be insufficient; recombinant BNP lacked survival benefit in C22 | Neprilysin inhibition within ARNI prolongs endogenous peptide action | ↑natriuretic-peptide signaling plus AT₁ blockade |
 
-*(image unavailable in the shared repository: c22-beta-blockade-remodeling.webp)*
+*(figure not included in the shared copy: c22-beta-blockade-remodeling.webp)*
 *The chronic beta-blocker paradox: blocking excessive stimulation preserves rather than simply suppresses long-term function.*
 
 ## Drug effects by physiologic axis
@@ -113,10 +113,10 @@ dose, timing, or patient state.
 > HFmrEF **41–49%**, and HFpEF **≥50%**. These are different source frameworks, not numbers to
 > average or silently normalize.
 
-*(image unavailable in the shared repository: path-hf-systolic-pvloop.webp)*
+*(figure not included in the shared copy: path-hf-systolic-pvloop.webp)*
 *HFrEF: reduced contractility shifts the end-systolic relation and increases residual volume.*
 
-*(image unavailable in the shared repository: path-hf-diastolic-pvloop.webp)*
+*(figure not included in the shared copy: path-hf-diastolic-pvloop.webp)*
 *HFpEF: reduced compliance raises diastolic pressure at a given volume.*
 
 > [!NOTE]
@@ -124,10 +124,10 @@ dose, timing, or patient state.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(image unavailable in the shared repository: Indications for cardiac resynchronization therapy in patients with heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Indications for cardiac resynchronization therapy in patients with heart failure.*
 
-*(image unavailable in the shared repository: Indications for implantable cardioverter-defibrillator placement.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Indications for implantable cardioverter-defibrillator placement.*
 
 ## Common confusions and exceptions
@@ -155,34 +155,34 @@ dose, timing, or patient state.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Heart Failure Treatment Pathway.webp)*
+*(figure not included in the shared copy: 900)*
 *Acute-to-chronic heart-failure treatment pathway.*
 
-*(image unavailable in the shared repository: Heart Failure BNP.webp)*
+*(figure not included in the shared copy: 900)*
 *Natriuretic peptides versus RAAS in heart failure.*
 
-*(image unavailable in the shared repository: Starling Curves.webp)*
+*(figure not included in the shared copy: 900)*
 *Starling-curve shifts with contractility and failure.*
 
-*(image unavailable in the shared repository: Stress response.webp)*
+*(figure not included in the shared copy: 900)*
 *Neurohormonal compensation and remodeling loop.*
 
-*(image unavailable in the shared repository: ACC:AHA stages of heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — ACC:AHA stages of heart failure.*
 
-*(image unavailable in the shared repository: Initial pharmacotherapy for HErEF.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
-*(image unavailable in the shared repository: Mechanism of action- drugs used in heart failure .webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Mechanism of action- drugs used in heart failure.*
 
-*(image unavailable in the shared repository: NYHA functional classification.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — NYHA functional classification.*
 
-*(image unavailable in the shared repository: Pathophysiology of heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Pathophysiology of heart failure.*
 
-*(image unavailable in the shared repository: Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.*
 
 ## Retrieval prompts

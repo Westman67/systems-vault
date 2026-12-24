@@ -21,7 +21,7 @@ Measured from **brachial systolic pressure** (both arms) and **ankle systolic pr
 dorsalis pedis (DP) and posterior tibial (PT) sites (both legs) — the ratio of the higher ankle
 reading to the higher brachial reading is the index.
 
-*(image unavailable in the shared repository: clincard-ankle-brachial-index.webp)*
+*(figure not included in the shared copy: clincard-ankle-brachial-index.webp)*
 *Ankle-brachial index — measurement sites (brachial, dorsalis pedis, posterior tibial) and
 interpretation scale.*
 

@@ -44,7 +44,7 @@ Mental status testing evaluates the cerebral cortex and requires an adequate lev
 
 ### Cranial Nerve Examination
 
-*(image unavailable in the shared repository: Ventral-CN.webp)*
+*(figure not included in the shared copy: 740)*
 *Inferior (ventral) view of the brainstem and cranial nerve exits (Bootcamp.com).*
 
 | CN | Name | Primary Bedside Test & Clinical Pearl |

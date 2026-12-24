@@ -29,7 +29,7 @@ Recurrent infection presentation -> check Age of Onset + Pathogen Class
         '-- Recurrent Neisseria (↓↓ CH50 + AH50) --> MAC C5-C9 | SLE-like (↓ CH50) --> C1/C2/C4 | All pyogenic --> C3
 ```
 
-<img src="../../../../Immunology/Other/Media/SCID-Clinical-Presentation.webp" width="720" alt="SCID-Clinical-Presentation">
+*(figure not included in the shared copy: 720)*
 
 ## Critical Step 1 & Course Discriminators (`IM2`, `IM3`, `IM14`, `IM17`)
 

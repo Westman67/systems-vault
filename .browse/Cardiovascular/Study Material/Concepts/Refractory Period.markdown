@@ -50,7 +50,7 @@ Excitation during the RRP produces APs that are **smaller and slower to rise —
 How does the heart speed up if it is refractory for so long? See
 [Action Potential Duration and Rate Adaptation](Action%20Potential%20Duration%20and%20Rate%20Adaptation.markdown).
 
-*(image unavailable in the shared repository: elec-refractory-period.webp)*
+*(figure not included in the shared copy: elec-refractory-period.webp)*
 *The effective (absolute) and relative refractory periods mapped onto the action potential.*
 
 ## Retrieval prompts

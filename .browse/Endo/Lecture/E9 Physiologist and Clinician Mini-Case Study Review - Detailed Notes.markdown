@@ -100,7 +100,7 @@
     - Stress (CRH), starvation (FGF21 and leptin), primary hypothyroidism (TRH), Cushing syndrome or stress (cortisol), androgen excess, and congenital adrenal hyperplasia (progesterone) all act on GnRH or on FSH and LH
     - Prolactin inhibits GnRH through reduced kisspeptin, and the same diagram returns on the case 9 slide
 
-*(image unavailable in the shared repository: Hypothalamic Pituitary GnRH Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E9 · Hypothalamic control of GnRH and FSH and LH, with prolactin, stress, starvation, thyroid, cortisol, androgen, and progesterone inputs, RLS p. 2*
 
@@ -616,7 +616,7 @@
     - Question 5 about where the anterior and posterior pituitary hormones are synthesized has no printed answer, and the lecturer taught that ADH and oxytocin are made in the hypothalamus
     - Bilateral loss of peripheral vision localizes to the optic chiasm and means the sellar mass is large enough to compress it
 
-*(image unavailable in the shared repository: Prolactin Effects on Ovulation Kiss1 and GnRH Neurons - Diagram.webp)*
+*(figure not included in the shared copy: 360)*
 
 *Lecture Slides Photos, E9 · Prolactin acting through Kiss1 neurons on GnRH neurons, LH and FSH, and the ovary, RLS p. 17*
 
@@ -632,7 +632,7 @@
 | **Systemic disorders** | Chronic renal failure, hypothyroidism (primary and secondary), ectopic production (hypernephroma, bronchogenic sarcoma), cirrhosis, pseudocyesis, epileptic seizures |
 | **Drug-induced** | Dopamine receptor blockers, which are phenothiazines (chlorpromazine, thioridazine, trifluoperazine, prochlorperazine), butyrophenones (haloperidol, pimozide), and benzamides (metoclopramide, clebopride)<br>Dopamine depleting agents (reserpine, alpha-methyldopa, opiates)<br>Histamine receptor antagonists (cimetidine, ranitidine)<br>Serotonergic stimulators (amphetamine, hallucinogens)<br>Estrogens and antiandrogens<br>Serotonin reuptake inhibitor (fluoxetine)<br>Calcium channel blocker (verapamil) |
 
-*(image unavailable in the shared repository: Causes of Hyperprolactinemia List - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E9 · Causes of hyperprolactinemia by category, RLS p. 17*
 
@@ -644,7 +644,7 @@
         - A microadenoma gets medical management, and the chart also routes it to expectant management
         - A macroadenoma gets medical management or surgical management
 
-*(image unavailable in the shared repository: Hyperprolactinemia Workup Flowchart - Algorithm.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E9 · Hyperprolactinemia workup from repeat prolactin and TSH to MRI or CT and management, RLS p. 17*
 

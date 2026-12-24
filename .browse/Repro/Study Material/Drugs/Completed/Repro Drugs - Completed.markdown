@@ -57,7 +57,7 @@ flowchart LR
 
 Patches avoid hepatic metabolism, creams, pessaries, and Silastic rings give local effect, and micronized tablets work by mouth. Esterified forms, estradiol valerate and cypionate, are given by intramuscular injection in oil and release estradiol over 2 to 4 weeks, treating hypogonadism, and estradiol valerate is in some combination pills. Estrone is about 10% as potent. [R20 RLS pp. 16 and 18, transcript pp. 6–7]
 
-*(image unavailable in the shared repository: Estradiol Structure with A Ring - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Estradiol with the aromatic A ring, RLS p. 16*
 
@@ -69,7 +69,7 @@ Patches avoid hepatic metabolism, creams, pessaries, and Silastic rings give loc
 
 The 17-ethinyl group lowers hepatic first-pass metabolism, giving good oral bioavailability, a half-life of 13 to 27 hours, enterohepatic cycling, and direct receptor activation. Mestranol is a prodrug that the liver demethylates. A pill holds 20 to 50 μg of estrogen. [R20 RLS pp. 18 and 25, transcript pp. 7–8 and 11]
 
-*(image unavailable in the shared repository: Esterified and Synthetic Estrogen Structures full slide - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Esterified and synthetic estrogens, RLS p. 18*
 
@@ -81,7 +81,7 @@ The 17-ethinyl group lowers hepatic first-pass metabolism, giving good oral bioa
 
 Gut bacteria remove the sulfate and the lower GI tract absorbs estrone and equilin, which the liver inactivates, with a little converted to estradiol. Effects are milder than estradiol. The RLS gives 0.3 to 0.6 mg a day as equal to 5 to 10 μg ethinyl estradiol, and the transcript says 3 to 6 mg and says the dose need not be memorized. [R20 RLS pp. 17 and 36, transcript pp. 7 and 15]
 
-*(image unavailable in the shared repository: Estrone Estrone Sulfate and Equilin Sulfate Structures - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Estrone and its sulfate forms, RLS p. 17*
 
@@ -93,7 +93,7 @@ Gut bacteria remove the sulfate and the lower GI tract absorbs estrone and equil
 
 It is rarely used in high palliative doses for advanced prostate or breast cancer after other therapy fails. It was once given to prevent miscarriage, and female fetuses exposed in utero have a higher risk of reproductive tract cancers. [R20 RLS p. 19, transcript p. 8]
 
-*(image unavailable in the shared repository: Diethylstilbestrol Structure - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Diethylstilbestrol, RLS p. 19*
 
@@ -105,7 +105,7 @@ It is rarely used in high palliative doses for advanced prostate or breast cance
 
 The 17-ethinyl group gives good oral bioavailability, and these progestins strongly inhibit LH and FSH with little anti-aldosterone activity. Norethindrone and levonorgestrel have weak androgen and antiestrogen effects, norethynodrel is weakly estrogenic, desogestrel and norgestimate have neither, and dienogest is antiandrogenic. The lecturer says the differences need not be memorized. [R20 RLS p. 23, transcript p. 10]
 
-*(image unavailable in the shared repository: 19 Nortestosterone Progestin Structures - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · 19-nortestosterone progestins, RLS p. 23*
 
@@ -147,7 +147,7 @@ The Lecture Slides annotation records the lecturer calling the preterm birth ben
 
 It may cause less water retention and breast tenderness than 19-nortestosterone progestins, with some users showing more venous thromboembolism when paired with ethinyl estradiol. Yaz with ethinyl estradiol has FDA approval for acne, and a drospirenone-only minipill approved in 2019 has 24 active and 4 blank pills. [R20 RLS pp. 24, 28, and 29, transcript pp. 10–13]
 
-*(image unavailable in the shared repository: Drospirenone Structure - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Drospirenone, RLS p. 24*
 
@@ -181,7 +181,7 @@ It once treated endometriosis by lowering LH and FSH, but pills or GnRH analogs 
 
 The Lecture Slides annotation adds that danazol suppresses gonadotropin release to ease estrogen-dependent endometriosis symptoms, that the suppression may be temporary without proving permanent resolution, and that hereditary angioedema is impaired complement regulation often from C1 inhibitor deficiency with life-threatening airway swelling. [R20 Lecture Slides p. 51]
 
-*(image unavailable in the shared repository: Danazol and Fluoxymesterone Structures - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Danazol and fluoxymesterone, RLS p. 52*
 
@@ -224,7 +224,7 @@ R20 places levonorgestrel among the 19-nortestosterone progestins with weak andr
 
 A 5-day course is about 60% effective when begun within 120 hours of intercourse, it prevents ovulation and impairs implantation, and it can cause headache, nausea, and dysmenorrhea. [R20 RLS p. 31, transcript pp. 13–14]
 
-*(image unavailable in the shared repository: Ulipristal Acetate Structure - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Ulipristal acetate, RLS p. 24*
 
@@ -272,7 +272,7 @@ Loss of estrogen feedback inhibition on the hypothalamus produces a surge in LH 
 
 In R25 clomiphene is a SERM used only for infertility, where 12 days of therapy blocks estrogen negative feedback so LH and FSH rise and ovulation can follow in patients with adequate pituitary reserve. [R25 RLS p. 65, transcript pp. 5–6]
 
-*(image unavailable in the shared repository: Menstrual Cycle Hormones and HPO Feedback - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Sites where contraceptives and clomiphene act, RLS p. 13*
 
@@ -284,7 +284,7 @@ In R25 clomiphene is a SERM used only for infertility, where 12 days of therapy 
 
 It treats ER-positive breast cancer in pre- and postmenopausal women and prevents it in high-risk women, and it is not approved for osteoporosis. It raises the risk of venous thromboembolism through the liver and causes hot flashes. In R26 it is used for 5 to 10 years after treatment, usually in younger patients. [R25 RLS pp. 63–64, transcript pp. 4–6, R26 RLS p. 53]
 
-*(image unavailable in the shared repository: Tamoxifen Potent ER antagonist on breast; effective Rx - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R25 · Tamoxifen and raloxifene, RLS p. 64*
 
@@ -304,7 +304,7 @@ It is an ER antagonist in breast and agonist in bone, with a low risk of uterine
 
 It is a drug of last resort, would be expected to raise osteoporosis risk, and claims that it degrades the receptor are weak. R26 lists it with the antiestrogens that block estrogen's effects. [R25 RLS p. 68, transcript p. 8, R26 RLS p. 53]
 
-*(image unavailable in the shared repository: Fulvestrant Structure - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R25 · Fulvestrant structure, RLS p. 68*
 
@@ -345,7 +345,7 @@ Anastrozole and letrozole are non-steroidal and exemestane is steroidal, all ora
 
 They raise testosterone unless paired with a GnRH analog, and they also block adrenal androgens, so they are used for castration-resistant metastatic prostate cancer. Resistance can arise from androgen receptor mutation that lets the antagonist act as an agonist. Spironolactone and cyproterone acetate are other antiandrogens. [R25 RLS pp. 58–59, 72, transcript pp. 1–3, 10]
 
-*(image unavailable in the shared repository: ANTIANDROGENS = Androgen receptor (AR) antagonists - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R25 · Antiandrogens, RLS p. 58*
 
@@ -383,7 +383,7 @@ The notes describe an initial testosterone flare followed after roughly 1–3 we
 
 **3rd Party visuals**
 
-*(image unavailable in the shared repository: Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis*
 
@@ -401,7 +401,7 @@ The notes describe an initial testosterone flare followed after roughly 1–3 we
 
 **3rd Party visuals**
 
-*(image unavailable in the shared repository: Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis*
 
@@ -474,7 +474,7 @@ The lecturer says patients with an 8 cm basaloid tumor go on Keytruda first and 
 
 **3rd Party visuals**
 
-*(image unavailable in the shared repository: Treatment of menopause - Algorithm.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R4 · Algorithm · Treatment of menopause*
 
@@ -571,7 +571,7 @@ R20 teaches that estrogen replacement relieves menopausal symptoms and lowers os
 
 The IV protocol gives 20 mg over 2 minutes, then 40 mg, then 80 mg at 10-minute checks, with a repeat 80 mg to a maximum of 220 mg before hydralazine. The threshold is a systolic of 160 or a diastolic of 105 to 110 and the target is 140 to 150 over 90 to 100. Without IV access, oral 200 mg is repeated after 30 minutes. Chronic use is 200 to 2,400 mg per day orally in two to three doses. Its bronchoconstrictive effect means it is avoided in asthma, preexisting myocardial disease, decompensated heart function, heart block, and bradycardia. [R21 RLS pp. 68–70, 77]
 
-*(image unavailable in the shared repository: Severe Hypertension Treatment Algorithm - Algorithm.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R21 · Labetalol mechanism of action, RLS p. 69*
 
@@ -583,7 +583,7 @@ The IV protocol gives 20 mg over 2 minutes, then 40 mg, then 80 mg at 10-minute 
 
 The oral algorithm gives 10 mg, rechecks at 20 minutes, gives 20 mg then 40 mg if pressure stays at 160/110 or more, and calls for specialist consultation, with a maximum of 5 doses in the text slide. Chronic use is 30 to 120 mg per day of an extended-release form started at 30 to 60 mg. The sublingual form is not used, immediate release is reserved for severe hospital use, and it is avoided in tachycardia. The class slide also lists verapamil, diltiazem, and amlodipine. [R21 RLS pp. 68, 73–74, 77]
 
-*(image unavailable in the shared repository: Calcium Channel Blockers Mechanism - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R21 · Calcium channel blocker mechanism, RLS p. 74*
 
@@ -619,7 +619,7 @@ The lecturer briefly misspoke an increase and then confirmed a decrease in calci
 
 It also acts on the cerebral endothelium, where lower cell calcium blocks endothelial contraction and tight junction opening, and it is not an antihypertensive. The MAGPIE trial found 58% fewer seizures, 45% fewer maternal deaths (not statistically significant), and 33% fewer placental abruptions. The load is 4 to 6 g over 15 to 20 minutes with 1 to 2 g per hour maintained, and it continues 24 hours after the last seizure or delivery. A level of 4.8 to 8.4 mg/dL (4 to 7 mEq/L) is the goal, toxicity is lost reflexes above 8 mEq/L, respiratory depression above 12, and arrest above 25, and IV calcium gluconate is the antidote. [R21 RLS pp. 59–63, 75, practice questions pp. 5–6]
 
-*(image unavailable in the shared repository: Magnesium Sulfate Anticonvulsant Mechanism of Action - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R21 · Anticonvulsant action of magnesium sulfate, RLS p. 61*
 
@@ -749,7 +749,7 @@ It is oral and prevents uric acid stones, whereas thiazides prevent calcium oxal
 
 It is given three times daily or as an extended-release once daily tablet, and it blocks excitatory M3 receptors coupled to IP3 and diacylglycerol, so it reduces involuntary detrusor contractions. Side effects are dry mouth, dry eyes, constipation, blurred vision, tachycardia, and cognitive effects, and dry mouth and constipation work against treatment. It can cause urinary retention, so stopping anticholinergics is the first step for retention. Darifenacin, solifenacin, tolterodine (once daily), and fesoterodine (a prodrug) are related drugs. [R23 RLS pp. 25–26, transcript pp. 6–7, 9, R24 RLS p. 14]
 
-*(image unavailable in the shared repository: Antimuscarinic Agents for Urge Incontinence - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Antimuscarinic agents for urge incontinence, RLS p. 14*
 
@@ -769,7 +769,7 @@ The lecturer notes it is combined with a centrally acting cholinergic agonist in
 
 The brand named in R23 is Betmiga. The adverse effect is hypertension, a concern in elderly patients with cardiovascular disease. The normal sympathetic agonist at the beta-3 receptor is norepinephrine, which was a poll question. [R23 RLS p. 25, R24 RLS p. 15, transcript pp. 5–7]
 
-*(image unavailable in the shared repository: Mirabegron and Botulinum Toxin - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Mirabegron and botulinum toxin A, RLS p. 15*
 
@@ -789,7 +789,7 @@ Careful infusion of small doses destroys cholinergic nerve endings by acting on 
 
 It is oral, labeled for depression, anxiety, and chronic pain, and inhibits hepatic CYP2D6 so it has many drug interactions. [R24 RLS p. 11, transcript p. 4]
 
-*(image unavailable in the shared repository: SUI Drug Treatments - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Drug treatments for stress urinary incontinence, RLS p. 11*
 
@@ -801,7 +801,7 @@ It is oral, labeled for depression, anxiety, and chronic pain, and inhibits hepa
 
 Alpha-1 receptors are abundant in the prostatic urethra and bladder neck, and blocking them opens the urethra without shrinking the gland, so benefit is rapid. The dose is 0.4 mg daily, and the other alpha blockers are silodosin, alfuzosin, terazosin, and doxazosin, of which terazosin and doxazosin are also antihypertensives. Side effects are orthostatic hypotension and retrograde ejaculation. The R24 poll teaches that alpha-1 signaling raises intracellular calcium through Gq, phospholipase C, and IP3. [R22 RLS pp. 23–25, R24 RLS pp. 5, 17, transcript pp. 1, 6–7]
 
-*(image unavailable in the shared repository: Finasteride and Dutasteride - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Finasteride and dutasteride with tamsulosin context, RLS p. 17*
 

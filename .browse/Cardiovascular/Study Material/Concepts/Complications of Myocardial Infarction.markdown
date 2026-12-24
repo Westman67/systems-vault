@@ -19,18 +19,18 @@ size, location and thickness matter.
 worse prognosis; **inferior** → conduction abnormalities, RV involvement. Follows
 [Myocardial Infarction Pathology](Myocardial%20Infarction%20Pathology.markdown). **First Aid:** pp. 307–308
 
-*(image unavailable in the shared repository: path-mi-aneurysm.webp)*
+*(figure not included in the shared copy: path-mi-aneurysm.webp)*
 
-*(image unavailable in the shared repository: Post-myocardial infarction ACE inhibition.webp)*
+*(figure not included in the shared copy: Post-myocardial infarction ACE inhibition.webp)*
 *Why ACE inhibitors are started post-MI — blocking angiotensin II-driven remodeling limits infarct-zone ballooning and preserves contractile function.*
 *Ventricular aneurysm — a late mechanical complication, often with persistent ST elevation.*
 
 
-*(image unavailable in the shared repository: Etiologies of pericarditis.webp)*
+*(figure not included in the shared copy: Etiologies of pericarditis.webp)*
 *Pericarditis etiologies broadly — infection (viral, most common), iatrogenic, connective tissue
 disease, **cardiac (Dressler syndrome, 1–6 weeks post-MI)**, uremic, and malignancy.*
 
-*(image unavailable in the shared repository: Differentiating acute pericarditis from myocardial infarction EKG.webp)*
+*(figure not included in the shared copy: Differentiating acute pericarditis from myocardial infarction EKG.webp)*
 *The bedside EKG distinction that matters when a post-MI patient develops new chest pain —
 pericarditis’s diffuse, concave (“smiley”) ST elevation vs. STEMI’s convex (“frowny”), territorial
 elevation.*
@@ -67,7 +67,7 @@ strength — though it can occur anywhere from **day 1 to day 7**. Rupture withi
 is unusual. **Most patients who die soon after an MI die of ventricular fibrillation instead of
 rupture** — rupture with pericardial tamponade is the less common terminal event.
 
-*(image unavailable in the shared repository: path-c34-mi-gross-rupture.webp)*
+*(figure not included in the shared copy: path-c34-mi-gross-rupture.webp)*
 *A lateral-wall MI with full-thickness rupture and hemorrhage dissecting to the epicardium — this
 particular case ruptured unusually early, ~24 hours post-infarct.*
 
@@ -100,13 +100,13 @@ correlated against this gross image.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Myocardial infarction complications.webp)*
+*(figure not included in the shared copy: 900)*
 *Post-infarction complications organized by timing, presentation, and pathology.*
 
-*(image unavailable in the shared repository: ECG findings in complications of acute myocardial infarction.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — ECG findings in complications of acute myocardial infarction.*
 
-*(image unavailable in the shared repository: Timeline of most common post myocardial infarction complications.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Timeline of most common post myocardial infarction complications.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -117,7 +117,7 @@ correlated against this gross image.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Mechanical complications of acute myocardial infarction.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Mechanical complications of acute myocardial infarction.*
 
 <!-- cardio-pictures-2026-08-12:end -->

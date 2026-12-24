@@ -16,7 +16,7 @@ produces. That balance is what "Ca²⁺ sensitivity" means in smooth muscle:
 
 See [Calcium Sensitization](Calcium%20Sensitization.markdown).
 
-*(image unavailable in the shared repository: vsm-mlck-mlcp-contraction.webp)*
+*(figure not included in the shared copy: vsm-mlck-mlcp-contraction.webp)*
 *MLCP dephosphorylates myosin light chains → relaxation (reversing MLCK).*
 
 ## Appears in

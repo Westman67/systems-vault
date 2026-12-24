@@ -50,7 +50,7 @@ branch. **So arterioles, not capillaries, are the major component of
 
 **First Aid:** p. **291** — *"R = ΔP/Q = 8η(viscosity) × length / πr⁴"* and **R ∝ 1/r⁴**, stated exactly.
 
-*(image unavailable in the shared repository: hemo-poiseuille-viscosity.webp)*
+*(figure not included in the shared copy: hemo-poiseuille-viscosity.webp)*
 *Poiseuille's fourth-power law and the effect of viscosity/hematocrit on resistance.*
 
 ## Appears in

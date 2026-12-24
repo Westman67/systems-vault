@@ -18,9 +18,9 @@ provide selected **inotropic support**.
 | Rate/rhythm | Beta blockers, [Ivabradine](../Drugs/Ivabradine.markdown), low-dose [Digoxin](../Drugs/Digoxin.markdown), selected antiarrhythmics | Increase filling time and control tachyarrhythmia |
 | Contractility | [Digoxin](../Drugs/Digoxin.markdown), [Positive Inotropes in Heart Failure](../Drugs/Positive%20Inotropes%20in%20Heart%20Failure.markdown) | Selected symptom relief or short-term rescue; not routine disease modification |
 
-*(image unavailable in the shared repository: c22-chronic-systolic-hf-treatment.webp)*
+*(figure not included in the shared copy: c22-chronic-systolic-hf-treatment.webp)*
 
-*(image unavailable in the shared repository: Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp)*
+*(figure not included in the shared copy: Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp)*
 *The same regimen restated as an initial-therapy/step-2/step-3/supplementary ladder, with each drug's mortality/hospitalization/symptom benefit called out individually.*
 *The C22 chronic systolic-HF combination organized by volume, remodeling, vascular load, and rhythm.*
 
@@ -29,13 +29,13 @@ provide selected **inotropic support**.
 The four-pillar regimen above is the *what*; this session adds the *when/next* — a staged pathway
 from diagnosis through device therapy to advanced/end-stage options.
 
-*(image unavailable in the shared repository: c27-hfref-additional-therapies.webp)*
+*(figure not included in the shared copy: c27-hfref-additional-therapies.webp)*
 *Additional HFrEF therapies once GDMT is optimized: ivabradine (NYHA II–III, sinus rhythm, HR ≥ 70
 on a maximally-tolerated beta blocker), vericiguat (NYHA II–IV, EF < 45%, a recent HF
 hospitalization or IV diuretics, elevated natriuretic peptides), digoxin, PUFA, and potassium
 binders — each matched to the patient scenario that triggers it.*
 
-*(image unavailable in the shared repository: c27-gdmt-staged-algorithm.webp)*
+*(figure not included in the shared copy: c27-gdmt-staged-algorithm.webp)*
 *The full staged pathway: Step 1 establishes the HFrEF diagnosis and starts GDMT (ARNi/ACEi/ARB,
 beta blocker, MRA, SGLT2i); Step 2 titrates to target; Step 3 checks for patient scenarios adding
 hydralazine-nitrates, an ICD, or CRT-D; Step 4 implements that therapy; Step 5 reassesses; Step 6
@@ -52,19 +52,19 @@ C27-1 - Clinical Cardiology - Cardiology Case Discussion 1 for the worked Stage-
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp)*
+*(figure not included in the shared copy: 900)*
 *Pharmacotherapy for chronic heart failure with reduced ejection.*
 
-*(image unavailable in the shared repository: Heart Failure Treatment Pathway.webp)*
+*(figure not included in the shared copy: 900)*
 *Treatment pathway distinguishing acute therapy from chronic systolic and diastolic heart-failure management.*
 
-*(image unavailable in the shared repository: Additional pharmacotherapy for HErEF.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Additional pharmacotherapy for HErEF.*
 
-*(image unavailable in the shared repository: Initial pharmacotherapy for HErEF.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
-*(image unavailable in the shared repository: Mechanism of action- drugs used in heart failure .webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Mechanism of action- drugs used in heart failure.*
 
 ## Appears in

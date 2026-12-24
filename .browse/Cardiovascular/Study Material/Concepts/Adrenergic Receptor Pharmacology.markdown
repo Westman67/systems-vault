@@ -25,9 +25,9 @@ family, and underlies [Beta-Adrenergic Receptor Signaling](Beta-Adrenergic%20Rec
 > **⚠️ Any β₁-agonist activity raises arrhythmia risk in ischemic myocardium.**
 >
 
-*(image unavailable in the shared repository: Beta vs. Alpha Receptors.webp)*
+*(figure not included in the shared copy: Beta vs. Alpha Receptors.webp)*
 
-*(image unavailable in the shared repository: Autonomic nervous system effects.webp)*
+*(figure not included in the shared copy: Autonomic nervous system effects.webp)*
 *The full sympathetic/parasympathetic receptor map across every organ system, not just the cardiovascular one — useful for placing the heart's β1/M2 response in the broader autonomic pattern.*
 *α vs. β receptor distribution and effects*
 
@@ -38,25 +38,25 @@ family, and underlies [Beta-Adrenergic Receptor Signaling](Beta-Adrenergic%20Rec
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: a-2 receptor agonists.webp)*
+*(figure not included in the shared copy: 900)*
 *a-2 receptor agonists.*
 
-*(image unavailable in the shared repository: a-1 receptor agonists.webp)*
+*(figure not included in the shared copy: 900)*
 *a-1 receptor agonists.*
 
-*(image unavailable in the shared repository: Autonomic nervous system overview.webp)*
+*(figure not included in the shared copy: 900)*
 *Autonomic nervous system overview.*
 
-*(image unavailable in the shared repository: Hemodynamic effects of autonomic agonists.webp)*
+*(figure not included in the shared copy: 900)*
 *Hemodynamic effects of autonomic agonists.*
 
-*(image unavailable in the shared repository: Hemodynamic effects of autonomic antagonists (blockers).webp)*
+*(figure not included in the shared copy: 900)*
 *Hemodynamic effects of autonomic antagonists (blockers).*
 
-*(image unavailable in the shared repository: Autonomic nervous system receptor characteristics.webp)*
+*(figure not included in the shared copy: 900)*
 *Autonomic nervous system receptor characteristics.*
 
-*(image unavailable in the shared repository: Peripheral receptors in the autonomic nervous system.webp)*
+*(figure not included in the shared copy: 900)*
 *Peripheral receptors in the autonomic nervous system.*
 
 ## Appears in

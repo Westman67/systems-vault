@@ -39,15 +39,15 @@
 - Internal tract structures include epididymis (coiled duct where sperm mature), vas deferens (duct carrying sperm onward), seminal vesicles (glands adding fluid to semen), ejaculatory duct, prostate, and bulbourethral glands (small glands adding a lubricating fluid)
     - Penis and scrotum are external
 
-*(image unavailable in the shared repository: Reproductive System Genetic Gonadal Phenotypic Sex - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, R2 · Genetic, gonadal, and phenotypic sex, RLS p. 3*
 
-*(image unavailable in the shared repository: Male Reproductive System Sagittal Section - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R2 · Male reproductive system sagittal section, RLS p. 5*
 
-*(image unavailable in the shared repository: Testis and Epididymis Structure - Diagram.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, R2 · Testis and epididymis structure, RLS p. 6*
 
@@ -79,7 +79,7 @@
 
 *Lecture Slides Photos, R2 · Spermatogenesis germ cell stages, RLS p. 8*
 
-*(image unavailable in the shared repository: Leydig Cells and Seminiferous Tubules - Histology.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, R2 · Leydig cells and seminiferous tubules, RLS p. 9, image credited to Brian Bich, Lake Superior College on the source slide*
 
@@ -110,11 +110,11 @@ flowchart TD
 
 *3rd Party, R2 · Diagram · Spermatogenesis and Spermiogenesis*
 
-*(image unavailable in the shared repository: Spermiogenesis - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R2 · Diagram · Spermiogenesis*
 
-*(image unavailable in the shared repository: Convoluted seminiferous tubule - Histology.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R2 · Histology · Convoluted seminiferous tubule*
 
@@ -131,13 +131,13 @@ flowchart TD
 - The Lecture Notes say sperm spend about a month in the epididymis
     - They may be stored in the tail and vas deferens for several months
 
-*(image unavailable in the shared repository: Sperm production pathway - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R2 · Diagram · Sperm production pathway*
 
 - **The Lecture Notes give an average sperm-count range of 60–100 million/mL**
 
-*(image unavailable in the shared repository: Efferent duct of the epididymis - Histology.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R2 · Histology · Efferent duct of the epididymis*
 
@@ -145,7 +145,7 @@ flowchart TD
     - They contribute fructose (a critical nutrient for sperm) and semenogelin (a protein that promotes coagulation of semen into a gel-like coagulum)
     - Semenogelin helps form a post-ejaculatory coagulum (the gel-like clot semen forms immediately after ejaculation)
 
-*(image unavailable in the shared repository: Seminal Vesicle Sagittal Section - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R2 · Seminal vesicle and neighboring accessory glands, RLS p. 14*
 
@@ -181,11 +181,11 @@ flowchart TD
 
 - The transcript mentions phosphodiesterase inhibition (blocking the enzyme that breaks down cGMP) as a way of prolonging cGMP action
 
-*(image unavailable in the shared repository: Penis Sagittal and Cross Section - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *Lecture Slides Photos, R2 · Penis sagittal and cross section, RLS p. 17*
 
-*(image unavailable in the shared repository: Mechanism of Penile Erection - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *Lecture Slides Photos, R2 · Mechanism of penile erection, RLS p. 18*
 
@@ -243,7 +243,7 @@ flowchart TD
 
 *Sources RLS pp. 4, 9, 11–12, and 29, Lecture Slides pp. 11–12, Lecture Notes pp. 1, 3–4, and 7, PQ answered pp. 2–3*
 
-*(image unavailable in the shared repository: Page 648 - Seminiferous Tubule Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R2 · Diagram · Seminiferous Tubule Regulation*
 
@@ -341,7 +341,7 @@ flowchart TD
 
 *Sources RLS pp. 10 and 21, PQ answered p. 1*
 
-*(image unavailable in the shared repository: 5-alpha reductase deficiency - Table.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R2 · Table · 5-alpha reductase deficiency*
 
@@ -351,7 +351,7 @@ flowchart TD
 
 - Exogenous testosterone can maintain peripheral androgenic effects while suppressing the HPG axis and sperm production
 
-*(image unavailable in the shared repository: Testosterone, methyltestosterone table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R2 · Table · Testosterone, methyltestosterone, adds methyltestosterone beyond R2*
 
@@ -388,7 +388,7 @@ flowchart TD
 
 *Lecture Slides Photos, R2 · Testosterone and gonadotropins across the lifespan, RLS p. 28*
 
-*(image unavailable in the shared repository: Events of Male Puberty - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, R2 · Events of male puberty, RLS p. 25*
 
@@ -407,11 +407,11 @@ flowchart TD
 
 *Sources RLS p. 27 and Lecture Notes p. 7*
 
-*(image unavailable in the shared repository: Male sexual maturity rating (Tanner stages) - Diagram.webp)*
+*(figure not included in the shared copy: 360)*
 
 *3rd Party, R2 · Diagram · Male sexual maturity rating (Tanner stages)*
 
-*(image unavailable in the shared repository: Normal pubertal growth in boys - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R2 · Diagram · Normal pubertal growth in boys*
 
@@ -495,7 +495,7 @@ flowchart TD
 
 - Continuous GnRH agonist exposure ultimately lowers LH/FSH and testicular testosterone
 
-*(image unavailable in the shared repository: Gonadotropin-releasing hormone analogs table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R2 · Table · Gonadotropin-releasing hormone analogs, adds other agonists and clinical uses that R2 does not teach*
 
@@ -515,7 +515,7 @@ flowchart TD
 
 *Sources RLS pp. 31–32 and Lecture Notes pp. 7–8*
 
-*(image unavailable in the shared repository: Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R2 · Diagram · Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis*
 

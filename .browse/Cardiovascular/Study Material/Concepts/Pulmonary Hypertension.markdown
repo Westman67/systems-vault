@@ -13,7 +13,7 @@ A supplemental classification visual for the pulmonary-hypertension contexts ref
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Classification of pulmonary hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Classification of pulmonary hypertension.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -24,10 +24,10 @@ A supplemental classification visual for the pulmonary-hypertension contexts ref
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Pathogenesis of pulmonary arterial hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Pathogenesis of pulmonary arterial hypertension.*
 
-*(image unavailable in the shared repository: Pulmonary hypertension due to left-sided heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Pulmonary hypertension due to left-sided heart failure.*
 
 <!-- cardio-pictures-2026-08-12:end -->

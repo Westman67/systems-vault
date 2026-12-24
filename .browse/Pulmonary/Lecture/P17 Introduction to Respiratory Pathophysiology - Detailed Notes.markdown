@@ -92,10 +92,10 @@ The A-a gradient separates low inspired oxygen or extrapulmonary hypoventilation
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(image unavailable in the shared repository: hypoxia-causes-overview-diagram.webp)*
+*(figure not included in the shared copy: 1000)*
 *Integrates major hypoxemia and tissue-hypoxia mechanisms with the expected A-a gradient response.*
 
-*(image unavailable in the shared repository: P227_A-a_Gradient.webp)*
+*(figure not included in the shared copy: 1000)*
 *Shows the core alveolar gas relationship used to calculate the A-a oxygen gradient emphasized in the lecture.*
 
 ## Organisms Mentioned

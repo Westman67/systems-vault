@@ -44,22 +44,22 @@ estimate of RAP** (≈ [CVP](Central%20Venous%20Pressure.markdown)).
 > lives with the cardiac cycle.
 
 
-*(image unavailable in the shared repository: venous-respiratory-pump-jvp.webp)*
+*(figure not included in the shared copy: venous-respiratory-pump-jvp.webp)*
 *The actual RAP/JVP tracing during a normal inspiration (Fig. 19.15).*
 
-*(image unavailable in the shared repository: AFib JVP Waveform.webp)*
+*(figure not included in the shared copy: AFib JVP Waveform.webp)*
 
-*(image unavailable in the shared repository: Normal JVP waveform.webp)*
-*(image unavailable in the shared repository: Jugular venous pulsation waveform.webp)*
+*(figure not included in the shared copy: Normal JVP waveform.webp)*
+*(figure not included in the shared copy: Jugular venous pulsation waveform.webp)*
 *JVP waveform components (A, C, x, V, y) labeled against the normal tracing, plus cannon A waves
 (atrial contraction against a closed AV valve) for comparison.*
 *The normal A-C-x-V-y waveform, labeled against ventricular systole/diastole — the baseline every pathological waveform (cannon A, absent A in AFib, giant V) is read against.*
 *Atrial fibrillation — the A wave disappears on the JVP tracing.*
 
-*(image unavailable in the shared repository: Estimating CVP.webp)*
+*(figure not included in the shared copy: Estimating CVP.webp)*
 *Bedside CVP estimation from the JVP: CVP = JVP height + 5 cm (depth to right atrium).*
 
-*(image unavailable in the shared repository: Tricupsid Regurgitation JVP Waveform.webp)*
+*(figure not included in the shared copy: Tricupsid Regurgitation JVP Waveform.webp)*
 *Tricuspid regurgitation — a giant, fused CV wave replaces the normal C and V waves.*
 
 ## In Clinical Cardiology (C13)
@@ -91,7 +91,7 @@ it apart from a carotid pulsation**, and **what abnormal wave patterns imply**.
 person sitting upright they collapse, so persistent distention while upright (up to the jaw) is the
 abnormal bedside finding.
 
-*(image unavailable in the shared repository: clincard-jugular-venous-distention.webp)*
+*(figure not included in the shared copy: clincard-jugular-venous-distention.webp)*
 *Jugular venous distention, visible along the course of the external jugular vein.*
 
 ## Cardio Pictures visual atlas
@@ -101,13 +101,13 @@ abnormal bedside finding.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Jugular venous pressure tracings.webp)*
+*(figure not included in the shared copy: 900)*
 *Normal and abnormal JVP waveforms in atrial fibrillation, tricuspid regurgitation, constriction, and tamponade.*
 
-*(image unavailable in the shared repository: JVD changes.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — JVD changes.*
 
-*(image unavailable in the shared repository: JVP waves and abnormalities.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — JVP waves and abnormalities.*
 
 ## Retrieval prompts

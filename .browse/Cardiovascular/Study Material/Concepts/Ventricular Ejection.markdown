@@ -30,7 +30,7 @@ is the **LV end-systolic volume**; what left is the **[stroke volume](Stroke%20V
 Left atrial pressure **rises** throughout, since blood returning from the lungs accumulates behind a closed
 mitral valve — the **v wave** of the [venous pulse](Jugular%20Venous%20Pulse.markdown).
 
-*(image unavailable in the shared repository: PV Loop Normal.webp)*
+*(figure not included in the shared copy: PV Loop Normal.webp)*
 *The ejection phase read off the normal pressure-volume loop.*
 
 ## Appears in

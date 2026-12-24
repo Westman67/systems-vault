@@ -60,7 +60,7 @@ CO as the functional output.
 reserve), ↑contractility (reduced systolic reserve), ↑SV — *and* ↑afterload, which alone would not have
 raised it.
 
-*(image unavailable in the shared repository: PV Loop Normal.webp)*
+*(figure not included in the shared copy: PV Loop Normal.webp)*
 *Stroke work is the area enclosed by the pressure-volume loop.*
 
 ## Retrieval prompts

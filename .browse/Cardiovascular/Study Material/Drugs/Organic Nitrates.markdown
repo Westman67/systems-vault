@@ -60,13 +60,13 @@ ischemic myocardium**. See [Coronary Flow Reserve](../Concepts/Coronary%20Flow%2
   functionally antagonize the sympathetic venoconstriction that normally prevents venous pooling on
   standing), syncope.
 
-*(image unavailable in the shared repository: Nitroglycerin.webp)*
+*(figure not included in the shared copy: Nitroglycerin.webp)*
 *Nitroglycerin — NO/cGMP-mediated relief of angina.*
 
 ## In Cardiovascular Pharmacology (C22)
 
 
-*(image unavailable in the shared repository: Nitrate mechanism of action.webp)*
+*(figure not included in the shared copy: Nitrate mechanism of action.webp)*
 *The shared NO/cGMP endpoint — nitrates donate NO directly (bypassing the endothelium), converging on the same guanylyl cyclase pathway that sildenafil normally prolongs, which is exactly why the combination is dangerous.*
 At lower doses, nitrate venodilation increases venous capacitance and **reduces preload**, relieving
 pulmonary congestion; higher doses also dilate arterial and coronary vessels. IV/sublingual
@@ -76,20 +76,20 @@ highlighted for its demonstrated benefit in African American patients with HF.
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: Mechanism of action- nitrates and phosphodiesterase-5 inhibitors.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental cGMP pathway comparison for nitrates and PDE-5 inhibitors.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Nitrates effects.webp)*
+*(figure not included in the shared copy: 900)*
 *Nitrate hemodynamic effects dominated by venodilation and reduced preload.*
 
-*(image unavailable in the shared repository: Nitrates.webp)*
+*(figure not included in the shared copy: 900)*
 *Organic-nitrate mechanism, clinical uses, tolerance, and adverse effects.*
 
-*(image unavailable in the shared repository: Physiologic effects of Beta blockers and Nitrates.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Physiologic effects of Beta blockers and Nitrates.*
 
 ## Retrieval prompts

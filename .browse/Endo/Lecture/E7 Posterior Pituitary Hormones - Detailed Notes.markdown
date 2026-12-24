@@ -38,7 +38,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
 - **Cells swell in extracellular hyponatremia (too much solvent outside) and shrink in hypernatremia or hyperglycemia (too much solute outside), because membranes are much more permeable to water than to NaCl**
     - Water moves toward the compartment with the higher effective solute concentration, tending to equalize osmolality
 
-*(image unavailable in the shared repository: Water vs NaCl Permeability and Cell Volume - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E7 · Cell volume in normal, hyponatremia, and hypernatremia or hyperglycemia, RLS p. 2*
 
@@ -56,7 +56,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - Parvocellular AVP enters the hypophyseal portal circulation and acts with CRH on anterior pituitary corticotrophs to stimulate ACTH, a separate role that uses a different receptor
 - AVP is released with another peptide, copeptin
 
-*(image unavailable in the shared repository: AVP Synthesis and Secretion Hypothalamus - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E7 · Parvocellular and magnocellular AVP neurons with portal and posterior pituitary release, RLS p. 4*
 
@@ -66,7 +66,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
     - **Copeptin is released in equimolar amounts with AVP, is more stable for assay, and serves as a surrogate marker of circulating AVP**
     - The slide shows chromosome 20, transcription, splicing, translation to preprovasopressin, cleavage and glycosylation to provasopressin, enzymatic cleavage, AVP and neurophysin complexes, and secretion at the axon terminal
 
-*(image unavailable in the shared repository: AVP Neuron Synthesis and Secretion - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E7 · Steps of AVP synthesis from chromosome 20 to axon terminal release with copeptin, RLS p. 20*
 
@@ -102,7 +102,7 @@ $$P_{osm} = 2\,[\mathrm{Na^+}] + 2\,[\mathrm{K^+}] + \frac{\text{glucose}}{18}$$
 - On the same nomogram, daily urine volume falls from about 24 L with AVP absent to about 1 L at maximal urine concentration
     - *Sources RLS p. 7*
 
-*(image unavailable in the shared repository: AVP and Thirst vs Serum Sodium - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E7 · AVP and thirst versus serum sodium after Robertson, the citation is cut at the right edge of the source slide, RLS p. 6*
 
@@ -264,7 +264,7 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - With polyuria and polydipsia, exclude hypercalcemia, hypokalemia, and hyperglycemia before blaming a primary AVP disorder
     - The transcript captions say hypoglycemia, which the slides show is a caption error for hyperglycemia
 
-*(image unavailable in the shared repository: V2 Receptor Structure and Mutations - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E7 · Vasopressin type 2 receptor structure with mutation sites, RLS p. 23*
 

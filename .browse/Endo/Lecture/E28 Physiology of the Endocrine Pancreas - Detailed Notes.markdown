@@ -125,7 +125,7 @@
     - Perhaps as much as half is extracted and degraded on one pass
     - The lecturer linked this to internalization of the insulin and receptor complex with insulin receptor substrate 1 (IRS-1)
 
-*(image unavailable in the shared repository: Insulin and C-peptide Kinetics - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E28 · Hepatic extraction reshapes plasma insulin kinetics while C-peptide largely passes through · RLS p. 7*
 
 - **Monomers are the active form, and monomers and dimers predominate in the circulation**
@@ -152,7 +152,7 @@
 - Because glucose entry does not need insulin, the β cell is a good monitor of plasma glucose
 - Sulfonylureas act on the same KATP channel to enhance secretion
 
-*(image unavailable in the shared repository: Beta Cell Glucose-Stimulated Insulin Secretion - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E28 · KATP-dependent and KATP-independent pathways with reserve, docked, readily releasable, and immediately releasable granules · RLS p. 8*
 
 - **A second set of pathways is independent of the KATP channel** and helps move granules into place
@@ -190,7 +190,7 @@
 - **GIP and GLP-1 rise after oral but not intravenous glucose**
     - In 10 healthy volunteers GIP peaked near 65 pmol/L and GLP-1 near 32 pmol/L after the oral load
 
-*(image unavailable in the shared repository: Oral vs IV Glucose GIP and GLP-1 Response - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 *Lecture Slides Photos, E28 · Incretin levels after oral and isoglycemic intravenous glucose · RLS p. 13*
 
 *Sources Notes pp. 10–11, RLS pp. 9, 12–13, 15, Tran pp. 4–6*
@@ -217,12 +217,12 @@
     - Glucose feeds back negatively on insulin release as insulin lowers it
     - Potentiators raise secretion at any given glucose level
 
-*(image unavailable in the shared repository: Glucose and Potentiator Insulin Secretion Curve - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 *Lecture Slides Photos, E28 · Glucose alone versus glucose plus potentiator · RLS p. 15*
 
 - Isolated human and rat islet cells show very similar glucose responses despite their different islet anatomy
 
-*(image unavailable in the shared repository: Isolated Islet Insulin Secretion Curve full slide - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E28 · Isolated islet secretion rate against glucose, with the final axis label clipped on the source slide · RLS p. 16*
 
 *Sources Notes pp. 9–10, RLS pp. 14–16, Tran p. 6*
@@ -252,7 +252,7 @@
 - Many hormones act indirectly by interfering with peripheral insulin action, including glucocorticoids, glucagon, thyroid hormone, estrogen, growth hormone, and progesterone
 - **Removing anabolic insulin action during stress lets catabolic actions proceed**
 
-*(image unavailable in the shared repository: Secondary Insulin Secretagogue Pathways - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 *Lecture Slides Photos, E28 · Receptor pathways for amino acid, parasympathetic, and sympathetic control of the β cell · RLS p. 10*
 
 - **When insulin is released, catabolic enzymes are inhibited and anabolic enzymes are stimulated**
@@ -399,7 +399,7 @@
     - The slide pathway runs through mitochondrial reactive oxygen species, oxidative stress, NF-κB, p38 MAPK, and JNK/SAPK
     - Downstream are sorbitol, advanced glycation end products with their receptor RAGE, diacylglycerol with protein kinase C, and cytokines and prostanoids
 
-*(image unavailable in the shared repository: Prolonged Insulin Deficiency Complications - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 *Lecture Slides Photos, E28 · Oxidative stress pathway from free fatty acids and hyperglycemia to complications · RLS p. 26*
 
 - **Weight loss** reflects inactive lipoprotein lipase and uninhibited hormone-sensitive lipase
@@ -410,14 +410,14 @@
     - Kidney disease is probably vascular, and the lecturer described the kidney as one big capillary bed
 - **Neuropathy** is progressive peripheral and autonomic nerve damage, the most common cause of nontraumatic amputation and autonomic failure in the source
 
-*(image unavailable in the shared repository: Chronic Hyperglycemia Neuropathy Pathway - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 *Lecture Slides Photos, E28 · Hyperglycemia pathways to reduced nerve blood flow and axonal degradation · RLS p. 27*
 
 - **Obesity links to diabetes because excess fat stores alter pancreatic insulin release**
     - The model joins energy homeostasis and glucose homeostasis through insulin
     - In the figure insulin raises muscle glucose uptake and lowers liver glucose output, and the brain it acts on raises energy expenditure, lowers intake, and lowers liver output
 
-*(image unavailable in the shared repository: Insulin Energy and Glucose Homeostasis Model - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 *Lecture Slides Photos, E28 · Model linking obesity and diabetes through insulin action on brain, muscle, and liver · RLS p. 28*
 
 - **Regular physical activity reduces type 2 diabetes prevalence** in adolescents and adults, with or without body composition change
@@ -436,7 +436,7 @@
 - **The insulin-to-glucagon ratio in the liver sets fuel metabolism**
 - It signals through membrane receptors, cAMP, and protein phosphorylation
 
-*(image unavailable in the shared repository: Glucagon and Insulin Blood Glucose Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 *Lecture Slides Photos, E28 · Negative feedback control of blood glucose by insulin, glucagon, and catecholamines · RLS p. 31*
 
 | Fuel | Glucagon action |
@@ -461,7 +461,7 @@
     - The slide states they activate gluconeogenic enzymes
     - **Their release spares glucose** by giving other tissues an alternative fuel
 
-*(image unavailable in the shared repository: Glucagon and FFA Effects on Liver - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 *Lecture Slides Photos, E28 · Free fatty acid and glycerol delivery to liver, with uncertain steps marked by question marks · RLS p. 33*
 
 - **Glucagon increases insulin secretion**
@@ -498,7 +498,7 @@
 <img src="../../../Endo/Other/Media/E28%20-%20Physiology%20of%20the%20Endocrine%20Pancreas/Integrated%20Control%20of%20Glucagon%20Secretion%20-%20Diagram.webp" width="520" alt="Integrated Control of Glucagon Secretion - Diagram">
 *Lecture Slides Photos, E28 · Integrated stimulators, inhibitors, and effects of glucagon secretion · RLS p. 37*
 
-*(image unavailable in the shared repository: Insulin and Glucagon Counter-Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 *Lecture Slides Photos, E28 · Opposite control of α and β cells by glucose and nerves, with GLP-1 acting on β cells · RLS p. 39*
 
 - **The α cell has the same KATP channel but fires differently from the β cell**
@@ -508,7 +508,7 @@
     - The notes state the exact mechanism is not completely known
     - The slide figure is a mouse α cell taking up glucose through SLC2A1
 
-*(image unavailable in the shared repository: Alpha Cell Glucagon Secretion Model full slide - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 *Lecture Slides Photos, E28 · Glucose-dependent channel model of glucagon secretion in the mouse α cell · RLS p. 36*
 
 *Sources Notes pp. 18–19, RLS pp. 36–37, 39–41, Tran pp. 11*

@@ -46,7 +46,7 @@ one hemodynamic state and hazardous in another because it changes more than one 
 | **Platelet activity** | Aspirin, P2Y12, GPIIb/IIIa inhibitors | N/A | Platelet-rich arterial biology is not identical to venous coagulation biology |
 | **Coagulation/fibrin** | Warfarin, direct thrombin/Xa inhibitors, heparin-class agents | Antifibrinolytics preserve fibrin when excessive lysis drives bleeding | Anticoagulation prevents propagation; thrombolysis removes existing fibrin |
 
-*(image unavailable in the shared repository: Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures map of chronic HFrEF pharmacotherapy.*
 
 ## Toxicity clusters predict monitoring
@@ -61,7 +61,7 @@ one hemodynamic state and hazardous in another because it changes more than one 
 | **QRS/QT/PR change** | Antiarrhythmic classes and nodal agents | Which tissue/current is targeted and which ECG interval reports the effect |
 | **Increased oxygen demand** | Adrenergic agonists and positive inotropes | Is the immediate perfusion benefit worth ischemia/arrhythmia risk? |
 
-*(image unavailable in the shared repository: ECG effects of antiarrhythmic drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures table connecting antiarrhythmic mechanisms to ECG monitoring.*
 
 ## Drug-family decision frameworks
@@ -72,7 +72,7 @@ Use [RAAS Blockade - Integrated Drug Comparison](RAAS%20Blockade%20-%20Integrate
 mineralocorticoid-receptor blockade and direct renin inhibition. All can converge on hyperkalemia,
 but cough/angioedema, renin activity and endocrine adverse effects remain class-specific.
 
-*(image unavailable in the shared repository: Renin-angiotensin-aldosterone system & antihypertensives.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures pathway map for target location within RAAS.*
 
 ### Antithrombotic therapy
@@ -81,7 +81,7 @@ Use [Antithrombotic Therapy - Clot Biology to Drug Target and Reversal](Antithro
 target, monitoring and reversal. The core separation is **platelet inhibition vs anticoagulation vs
 fibrinolysis**.
 
-*(image unavailable in the shared repository: Anticoagulants mechanisms of action.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures map of anticoagulant target locations.*
 
 ### Rhythm pharmacology
@@ -90,7 +90,7 @@ Use [Arrhythmia - Tracing to Drug and Device](Arrhythmia%20-%20Tracing%20to%20Dr
 choosing a drug. Medication can modify conduction or refractoriness; it cannot replace the distinct
 questions answered by cardioversion, ablation, pacing, ICD or CRT.
 
-*(image unavailable in the shared repository: Antiarrhythmic drug Vaughan Williams classification.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures Vaughan Williams overview.*
 
 > [!NOTE]
@@ -98,10 +98,10 @@ questions answered by cardioversion, ablation, pacing, ICD or CRT.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(image unavailable in the shared repository: EKG effects of antiarrhythmic drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — EKG effects of antiarrhythmic drugs.*
 
-*(image unavailable in the shared repository: Effects and indications of lipid-lowering treatments.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Effects and indications of lipid-lowering treatments.*
 
 ## Endpoint discipline
@@ -134,31 +134,31 @@ questions answered by cardioversion, ablation, pacing, ICD or CRT.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Cardiovascular agents and molecular targets.webp)*
+*(figure not included in the shared copy: 900)*
 *Cardiovascular molecular targets across vascular smooth muscle and endothelium.*
 
-*(image unavailable in the shared repository: Heart Failure Treatment Pathway.webp)*
+*(figure not included in the shared copy: 900)*
 *Heart-failure therapy organized by clinical state.*
 
-*(image unavailable in the shared repository: Lipid-lowering agents.webp)*
+*(figure not included in the shared copy: 900)*
 *Lipid-lowering class comparison.*
 
-*(image unavailable in the shared repository: Antiarrhythmics—potassium channel blockers (class III).webp)*
+*(figure not included in the shared copy: 900)*
 *Class III antiarrhythmic mechanism and toxicity summary.*
 
-*(image unavailable in the shared repository: Additional pharmacotherapy for HErEF.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Additional pharmacotherapy for HErEF.*
 
-*(image unavailable in the shared repository: Inoconstrictor drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Inoconstrictor drugs.*
 
-*(image unavailable in the shared repository: Inodilator drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Inodilator drugs.*
 
-*(image unavailable in the shared repository: Physiologic effects of Beta blockers and Nitrates.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Physiologic effects of Beta blockers and Nitrates.*
 
-*(image unavailable in the shared repository: Pure vasoconstrictor drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Pure vasoconstrictor drugs.*
 
 ## Retrieval prompts

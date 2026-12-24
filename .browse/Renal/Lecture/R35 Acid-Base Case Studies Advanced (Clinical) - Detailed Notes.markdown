@@ -55,7 +55,7 @@
 - This inference can be skewed when urine Na⁺ or K⁺ is unusual
 - A urine pH is not the same as total acid excretion, and the lecturer warns that real-world delays before urine analysis can change pH · exam cases assume a more reliable sample. (Pre Lecture pp. 3, 6, 11 · annotated Lecture Slides pp. 4–5 · continued Lecture Slides pp. 2–5, 27 · transcript pp. 9, 15)
 
-*(image unavailable in the shared repository: R35 RLS p03.webp)*
+*(figure not included in the shared copy: 720)*
 
 ## Workshop Case 1 — hyperglycemia, ketones, diarrhea, and water deficit
 
@@ -83,7 +83,7 @@
 - Saline-responsive versus saline-unresponsive alkalosis and diuretic timing matter more than a single urine chloride result
 - The RLS contrasts vomiting/diuretics with primary hyperaldosteronism and Cushing's disease as examples in the broader alkalosis differential. (RLS p. 7 · Lecture Slides pp. 16–17 · transcript pp. 4–5)
 
-*(image unavailable in the shared repository: R35 RLS p05.webp)*
+*(figure not included in the shared copy: 720)*
 
 ## Workshop Case 3 — chronic CO₂ retention becomes post-hypercapnic alkalosis
 
@@ -100,7 +100,7 @@
 - The RLS lists acetazolamide as an option · the live lecturer says she would reserve it for refractory excess bicarbonate and would not have used it here
 - The RLS records sodium restriction, ACE inhibitor, antibiotics, oxygen, intubation and tracheal aspiration, but provides no BP reading to confirm the indication for ACE inhibition. (RLS pp. 8–12 · Lecture Slides pp. 18–21 · transcript pp. 5–6)
 
-*(image unavailable in the shared repository: R35 RLS p10.webp)*
+*(figure not included in the shared copy: 720)*
 
 ## Workshop Case 4 — high gap plus high osmolal gap and ongoing acid
 
@@ -117,8 +117,8 @@
 - The RLS favors methanol in the case narrative, but methanol and ethylene glycol both remain possible without discriminating testing · severe lactic acidosis is another persistent-acid comparator
 - The transcript also names fomepizole and possible dialysis for suspected toxic alcohol ingestion without specifying a patient-specific regimen. (RLS pp. 16–18 · Lecture Slides pp. 24–26 · transcript pp. 7–8)
 
-*(image unavailable in the shared repository: R35 RLS p13.webp)*
-*(image unavailable in the shared repository: R35 RLS p18.webp)*
+*(figure not included in the shared copy: 720)*
+*(figure not included in the shared copy: 720)*
 
 ## Pre-lecture and extra-case RTA discriminator
 
@@ -132,7 +132,7 @@
 - The rare historical type 3 mixed pattern is noted in pre-lecture narration but not part of its practical three-type flowchart
 - These are the course's teaching patterns, not a substitute for full clinical evaluation. (Pre Lecture pp. 7–11 · pre-lecture transcript pp. 1–3 · continued Lecture Slides pp. 4–5, 11–22)
 
-*(image unavailable in the shared repository: R35 PreLecture p10.webp)*
+*(figure not included in the shared copy: 720)*
 
 | Extra case | Printed clues | Course conclusion and the useful calculation |
 |---|---|---|

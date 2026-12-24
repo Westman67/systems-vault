@@ -33,10 +33,10 @@
 
 Embryologically, the mesencephalon forms midbrain, metencephalon forms pons and cerebellum, and myelencephalon forms medulla. A plane through the cerebral aqueduct separates the dorsal **tectum** (pineal, superior [vision] and inferior [hearing] colliculi) from the **tegmentum**; ventrally, the crus cerebri -> basis pontis -> medullary pyramids carry the descending corticospinal tract (CST, decussating in caudal medulla). Dorsally run ascending medial lemniscus (decussates caudal medulla), spinothalamic tract (already crossed in cord), MLF, autonomic fibers, red nucleus, substantia nigra, and cranial nerve nuclei.
 
-*(image unavailable in the shared repository: BC-Rule-of-4.webp)*
+*(figure not included in the shared copy: 740)*
 *Bootcamp Rule of 4s summary: cranial nerve levels, 4 medial "M" structures, 4 lateral "S" structures, medial vs lateral arterial territories, and CN V / CN VIII localization caveats.*
 
-*(image unavailable in the shared repository: Ventral-CN.webp)*
+*(figure not included in the shared copy: 740)*
 *Inferior (ventral) view of cranial nerve exits across midbrain, pons, and medulla (Bootcamp.com).*
 
 - Rule of 4s & exceptions: CN I–II bypass brainstem; III–IV = midbrain; V–VIII = pons; IX–XII = medulla (CN XI spinal accessory originates in medulla). **Spinal trigeminal nucleus (CN V)** descends to upper C-spine, allowing medullary or C-spine lesions to cause ipsilateral facial pain/temp loss. **CN IV** is the sole dorsally decussating cranial nerve; CN XII lesions deviate the tongue ipsilaterally ("licks the wound").
@@ -47,10 +47,10 @@ Embryologically, the mesencephalon forms midbrain, metencephalon forms pons and 
 
 ### Midbrain, Pontine & Medullary Syndromes
 
-*(image unavailable in the shared repository: Anatomy-of-the-midbrain.webp)*
+*(figure not included in the shared copy: 740)*
 *Transverse midbrain sections at the superior colliculus (CN III, Edinger-Westphal, red nucleus, crus cerebri) and inferior colliculus (dorsal trochlear decussation, SCP decussation) (Bootcamp.com).*
 
-*(image unavailable in the shared repository: Brainstem-blood-supply.webp)*
+*(figure not included in the shared copy: 740)*
 *Brainstem arterial territories: PCA (midbrain), basilar perforators (medial pons) vs AICA (lateral pons), and ASA (medial medulla) vs PICA (lateral medulla) (Bootcamp.com).*
 
 | Syndrome & Level | Artery / Etiology | Damaged Structures | Hallmark Clinical Triad / Deficit Pattern |

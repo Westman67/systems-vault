@@ -28,7 +28,7 @@
      - $\alpha$-granules (*"large proteins"*, light microscopy): vWF, fibrinogen, PF4 (neutralizes heparin-like molecules), Factor V, PDGF, TGF-$\beta_1$, and P-selectin.
   3. Aggregation: Activated **GPIIb/IIIa** receptors cross-link via **fibrinogen** (or vWF) to build the temporary white thrombus scaffold for secondary fibrin deposition.
 
-*(image unavailable in the shared repository: Platelet-Mechanisms.webp)*
+*(figure not included in the shared copy: Platelet-Mechanisms.webp)*
 
 ## 2. Secondary Hemostasis, Fibrinogen & Fibrinolysis Primer
 

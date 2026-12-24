@@ -45,7 +45,7 @@
 
 *Scenario: 60M with 30 pack-year smoking history presents with an initially solitary Stage I lung lesion, later progressing with bilateral mediastinal nodes, bone pain, and liver metastases.*
 
-*(image unavailable in the shared repository: PD-1-or-PD-L1.webp)*
+*(figure not included in the shared copy: PD-1-or-PD-L1.webp)*
 
 - USPSTF Lung Cancer Screening: **Annual low-dose chest CT (LDCT)** for ages **50–80**, **≥20 pack-years** (`packs/day × years`), currently smoking or quit within **≤15 years**.
 - NSCLC TNM Staging & Early Treatment:

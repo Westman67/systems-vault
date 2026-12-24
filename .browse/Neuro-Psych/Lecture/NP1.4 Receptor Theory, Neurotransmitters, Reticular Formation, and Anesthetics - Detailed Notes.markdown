@@ -48,7 +48,7 @@ Selective drug binding depends on **multiple weak hydrogen bonds and dipole inte
 
 - Therapeutic index (**TI = TD50 / ED50**): Wide margins (penicillin) contrast with narrow ones (warfarin), but **TD50/ED50 misleads** when shallow dose–response curves overlap (`TD1/ED50` better reflects toxicity). No single authoritative TI list replaces clinical titration; likewise, biologics (monoclonal antibodies, decoy receptors) carry batch heterogeneity complicating biosimilars vs small molecules.
 
-*(image unavailable in the shared repository: GABA-A-Receptor-Modulators.webp)*
+*(figure not included in the shared copy: 740)*
 *Orthosteric GABA binding (beta–alpha interface) vs positive allosteric modulation by benzodiazepines (alpha–gamma interface, antagonized by flumazenil), barbiturates (transmembrane duration prolongation), etomidate, and zolpidem (Bootcamp.com).*
 
 ---
@@ -72,7 +72,7 @@ In the **tripartite synapse** (presynaptic + postsynaptic + astrocytic wrap), gl
 | TCAs | NET & SERT | Inhibit reuptake; secondary amines (**desipramine**) favor NET, tertiary (**clomipramine**) block both |
 | SSRIs (fluoxetine, paroxetine) | SERT | Selective 5-HT reuptake inhibition |
 
-*(image unavailable in the shared repository: 5-HT-2A.webp)*
+*(figure not included in the shared copy: 740)*
 *Synaptic targets across serotonergic transmission: MDMA (VMAT2 reversal), SSRI/SNRI/TCA (SERT blockade), MAOI/RIMA, and 5-HT2A partial agonists (LSD, psilocybin) vs antagonists.*
 
 ### Ionotropic Glutamate, GABA-A/Glycine & Synaptic Integration
@@ -84,7 +84,7 @@ In the **tripartite synapse** (presynaptic + postsynaptic + astrocytic wrap), gl
 | Co-transmitter & drugs | None; blocked by CNQX | Needs astrocyte **glycine or D-serine**; blocked by APV | GABA-A: benzos/barbs enhance current; **picrotoxin/bicuculline** = convulsants. Glycine (spinal cord): **strychnine** = spasms |
 | Functional role | Drives routine EPSPs | **Coincidence detector** (Glu + ~30 mV depolarization) -> plasticity | Prevents runaway cortical/spinal excitation |
 
-*(image unavailable in the shared repository: Drug-MoA-at-synapses.webp)*
+*(figure not included in the shared copy: 740)*
 *Excitatory glutamatergic (AMPA/kainate/NMDA) vs inhibitory GABAergic (GABA-A Cl- channel) synaptic pharmacology, including modulators featured here and in Exam 2 antiseizure therapy.*
 
 - NMJ vs CNS summation: Skeletal muscle gets 1 excitatory motor axon with hundreds of active zones (**>30 mV unitary EPP**, high safety factor, no summation needed). CNS neurons integrate >100–1,000s of excitatory/inhibitory inputs of **<1 mV unitary EPSP** each, requiring spatial/temporal summation at the **axon initial segment**.

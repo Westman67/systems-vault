@@ -22,7 +22,7 @@ development, because so much more Ca²⁺ is released per cycle.
 A **cardiac troponin isoform, likely TnI**, is one of the three candidate explanations for
 [Length-Dependent Calcium Sensitivity](Length-Dependent%20Calcium%20Sensitivity.markdown).
 
-*(image unavailable in the shared repository: muscle-ec-coupling.webp)*
+*(figure not included in the shared copy: muscle-ec-coupling.webp)*
 *Cardiac E-C coupling — Ca²⁺ binding troponin to trigger cross-bridge cycling.*
 
 ## Appears in

@@ -12,7 +12,7 @@
 > Supplemental visual-library entry. Congenital heart disease has not yet been formally completed
 > in the lecture sequence.
 
-*(image unavailable in the shared repository: Patent ductus arteriosus.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental anatomy and association summary for persistent patency of the ductus arteriosus.*
 
 ## In Clinical Cardiology (C39)
@@ -28,7 +28,7 @@ the first postnatal days. Premature lungs oxygenate and clear circulating prosta
 so persistent patency becomes more likely. The RLS estimates PDA in about **45% of infants below 1,750 g**
 and **80% below 1,200 g**.
 
-*(image unavailable in the shared repository: clinical-c39-slide-044.webp)*
+*(figure not included in the shared copy: 1400)*
 *C39 professor clinical PDA slide.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -39,22 +39,22 @@ and **80% below 1,200 g**.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Cardiac hemodynamics in patent ductus arteriosus.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Cardiac hemodynamics in patent ductus arteriosus.*
 
-*(image unavailable in the shared repository: Cardiac oxygenation in patent ductus arteriosus.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Cardiac oxygenation in patent ductus arteriosus.*
 
-*(image unavailable in the shared repository: Evolution of the pressure gradient & murmur associated with ductus arteriosus.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Evolution of the pressure gradient & murmur associated with ductus arteriosus.*
 
-*(image unavailable in the shared repository: Heart murmur in patent ductus arteriosus.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Heart murmur in patent ductus arteriosus.*
 
-*(image unavailable in the shared repository: Hemodynamics of patent ductus arteriosus.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Hemodynamics of patent ductus arteriosus.*
 
-*(image unavailable in the shared repository: Patent ductus arteriosus copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Patent ductus arteriosus.*
 
 <!-- cardio-pictures-2026-08-12:end -->

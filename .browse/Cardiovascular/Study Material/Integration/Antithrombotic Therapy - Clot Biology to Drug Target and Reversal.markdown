@@ -25,7 +25,7 @@ Platelets accelerate thrombin generation; thrombin reinforces platelets through 
 the plug with fibrin. This is why acute coronary syndrome is not treated as a purely platelet or
 purely coagulation problem.
 
-*(image unavailable in the shared repository: clincard-c17-antiplatelet-anticoagulant-targets.webp)*
+*(figure not included in the shared copy: 1400)*
 *C17 places antiplatelet and anticoagulant targets on the same acute-coronary-thrombus pathway.*
 
 ## Choose the intervention from the clot problem
@@ -38,7 +38,7 @@ purely coagulation problem.
 | Existing acute fibrin occlusion selected for lysis | Cross-linked fibrin scaffold | Alteplase, reteplase, or tenecteplase activates plasmin at the clot | **Dissolves existing fibrin** |
 | Bleeding driven by excess fibrinolysis | Plasmin-mediated fibrin breakdown | Tranexamic acid, ε-aminocaproic acid, or aprotinin | Preserves clot by opposing fibrinolysis |
 
-*(image unavailable in the shared repository: c23-professor-slide-04.webp)*
+*(figure not included in the shared copy: 1400)*
 *C23's arterial “white” versus venous “red” clot distinction identifies the dominant target without
 pretending the two systems are isolated.*
 
@@ -58,11 +58,11 @@ pretending the two systems are isolated.*
 | **tPA drugs** | Plasminogen → plasmin on fibrin | Time window and contraindication screen | Stop/avoid when bleeding risk dominates; no specific antidote supplied | Major hemorrhage, especially suspected head trauma |
 | **Antifibrinolytics** | Prevent plasminogen activation or inhibit plasmin | Clinical bleeding context | Not presented as anticoagulant reversal drugs | Used when fibrinolysis contributes to bleeding |
 
-*(image unavailable in the shared repository: c23-professor-slide-09.webp)*
+*(figure not included in the shared copy: 1400)*
 *Fibrinolysis is a separate control point: anticoagulants prevent further fibrin generation, whereas
 tPA drugs accelerate breakdown of fibrin that is already present.*
 
-*(image unavailable in the shared repository: Anticoagulation reversal.webp)*
+*(figure not included in the shared copy: Anticoagulation reversal.webp)*
 *The reversal matrix restated as a lookup table — heparin/protamine, warfarin/PCC-FFP-vitamin K,
 and direct thrombin inhibitors/idarucizumab, matching the master matrix above.*
 
@@ -81,7 +81,7 @@ toward reperfusion. Each lever answers a different question:
 4. **Will the stent become a new thrombogenic surface?** Continue the lecture-specified dual
    antiplatelet strategy after PCI.
 
-*(image unavailable in the shared repository: clincard-pathogenesis-acs.webp)*
+*(figure not included in the shared copy: 1400)*
 *Plaque inflammation and disruption explain why anti-ischemic symptom control alone cannot treat
 the thrombotic substrate.*
 
@@ -111,7 +111,7 @@ The resulting action sequence is:
 2. continue necessary anticoagulation with fondaparinux, argatroban, or bivalirudin in the lecture;
 3. avoid warfarin during active HIT because early protein C/S reduction increases skin-necrosis risk.
 
-*(image unavailable in the shared repository: c23-professor-slide-21.webp)*
+*(figure not included in the shared copy: 1400)*
 *The platelet count falls because platelets are being activated and consumed in a hypercoagulable
 state—not because thrombosis has stopped.*
 

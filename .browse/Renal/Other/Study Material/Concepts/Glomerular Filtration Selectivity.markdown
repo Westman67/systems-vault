@@ -56,11 +56,11 @@
     - A negative molecule is not automatically excluded at every size
 - The lecturer's cue does not establish that every listed molecular constituent or dimensional value was separately declared testable
 
-*(image unavailable in the shared repository: R1.1 Slide 007 - Glomerular Filtration Barrier Layers.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R1 · Glomerular filtration barrier layers*
 
-*(image unavailable in the shared repository: R1.1 Slide 008 - Glomerular Filtration Barrier Size and Charge Selectivity.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R1 · Size and charge selectivity of the glomerular filtration barrier*
 

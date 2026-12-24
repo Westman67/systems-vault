@@ -74,7 +74,7 @@ surgery.**
 
 **First Aid:** p. **301** — *"↑ interstitial fluid oncotic pressure (↑π<sub>i</sub>; eg, **lymphatic blockage**)."*
 
-*(image unavailable in the shared repository: lymph-lymphedema-clinical.webp)*
+*(figure not included in the shared copy: lymph-lymphedema-clinical.webp)*
 *Lymphedema after radical mastectomy, and compression-garment treatment.*
 
 ## Appears in

@@ -31,7 +31,7 @@ Vascular Smooth Muscle Practice Questions Q3.
 > This is **not** the cardiac mechanism. Cardiac muscle amplifies a small Ca²⁺ influx through
 > [CICR](Calcium-Induced%20Calcium%20Release.markdown); smooth muscle releases SR Ca²⁺ in response to **IP₃**.
 
-*(image unavailable in the shared repository: IP3 DAG Pathway.webp)*
+*(figure not included in the shared copy: IP3 DAG Pathway.webp)*
 *Gq → PLC → IP₃/DAG → SR Ca²⁺ release*
 
 ## Appears in

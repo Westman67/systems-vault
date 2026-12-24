@@ -81,10 +81,10 @@ Colonel Cleary's worsening exertional dyspnea and dry cough, fine basal end-insp
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(image unavailable in the shared repository: physical-exam-findings-in-lung-disease.webp)*
+*(figure not included in the shared copy: 1000)*
 *Compares symptoms, fremitus, percussion, breath sounds, and tracheal deviation across major causes of dyspnea.*
 
-*(image unavailable in the shared repository: common-pathologies-breath-sounds-percussion.webp)*
+*(figure not included in the shared copy: 1000)*
 *Concise pattern table linking common acute pulmonary disorders to breath sounds, percussion, and tracheal deviation.*
 
 ## Emphasized Exam Content

@@ -41,7 +41,7 @@ Therapeutic manipulation either suppresses unwanted immunity or amplifies protec
 
 A **primary response** begins with a ~12-day lag because naive precursor frequency is tiny (1 in 10⁴–10⁵) and activation requires high antigen/co-stimulatory thresholds, initially yielding low-affinity IgM before class-switching to IgG. Following affinity maturation via somatic hypermutation, a **secondary memory response** mobilizes an expanded pool (1 in 10²–10³) with a low activation threshold, rapidly producing massive titers of high-affinity IgG (or sIgA/IgE).
 
-<img src="../../../Immunology/Other/Media/Primary-Immune-Response.webp" width="720" alt="Primary-Immune-Response">
+*(figure not included in the shared copy: 720)*
 
 *Primary vs. secondary antibody kinetics: a ~12-day primary lag with initial IgM gives way to rapid, high-magnitude, affinity-matured IgG upon memory re-challenge.*
 

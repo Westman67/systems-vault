@@ -99,7 +99,7 @@ Pretest probability plus D-dimer precedes CTPA in appropriate acute PE evaluatio
 
 A compatible syndrome plus a new infiltrate establishes pneumonia even without fever or positive culture. Describe consolidation, interstitial/nodular pattern, cavitation, pleural fluid, and volume change before inferring cause. Use [setting and host](../../Concepts/How%20acquisition%20setting%20and%20host%20factors%20narrow%20bacterial%20pneumonia.markdown), Gram stain/culture, antigen/PCR, and local susceptibility data. Ultrasound identifies dynamic air bronchograms and pleural loculations; [pleural pH/glucose/LDH and loculation determine source control](../../Concepts/How%20parapneumonic%20fluid%20determines%20whether%20drainage%20is%20required.markdown).
 
-*(image unavailable in the shared repository: 29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp)*
+*(figure not included in the shared copy: 29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp)*
 
 ## Airway, developmental, spirometry, and clinicopathologic diagnosis
 

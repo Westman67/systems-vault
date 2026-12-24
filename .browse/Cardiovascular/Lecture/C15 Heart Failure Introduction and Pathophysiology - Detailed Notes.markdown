@@ -55,7 +55,7 @@ See [Preload](../Study%20Material/Concepts/Preload.markdown), [Afterload](../Stu
 developed earlier in this vault (C1–C4) — this lecture applies that machinery clinically rather
 than re-deriving it.
 
-*(image unavailable in the shared repository: clincard-wiggers-hf.webp)*
+*(figure not included in the shared copy: clincard-wiggers-hf.webp)*
 *The Wiggers diagram — the physiologic reference frame for reading systolic vs. diastolic heart
 failure.*
 
@@ -67,28 +67,28 @@ normal, volumes normal, increased diastolic and systolic pressures. See [Heart F
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Left heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental left-sided congestion pattern.*
 
-*(image unavailable in the shared repository: Right heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental right-sided congestion pattern.*
 
-*(image unavailable in the shared repository: Heart Failure Signs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental forward-failure findings.*
 
-*(image unavailable in the shared repository: High Output Heart Failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental high-output heart-failure pattern.*
 
-*(image unavailable in the shared repository: Pathophysiology of heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Pathophysiology of heart failure.*
 
-*(image unavailable in the shared repository: Clinical findings for heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Integrated clinical findings of left- and right-sided heart failure.*
 
-*(image unavailable in the shared repository: Cardiorenal syndrome.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Bidirectional heart–kidney interactions in cardiorenal syndrome.*
 
-*(image unavailable in the shared repository: High-Output Cardiac Failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — High-output heart-failure physiology.*
 
 ## Classification of HF by LVEF
@@ -143,7 +143,7 @@ arrhythmia (new AF), drug use (cocaine).
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Heart failure with reduced ejection fraction (HFrEF) (LV systolic dysfunction).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Pressure–volume consequence of systolic dysfunction in HFrEF.*
 
 ### HFpEF etiologies
@@ -153,7 +153,7 @@ transthyretin/TTR more common — found in **25% of patients over 80** at autops
 **hypertrophic cardiomyopathy** (genetic, 1 in 500 gene-positive, a disorder of the tropomyosin
 complex), and **cardiac sarcoidosis**.
 
-*(image unavailable in the shared repository: clincard-hfpef-etiologies.webp)*
+*(figure not included in the shared copy: clincard-hfpef-etiologies.webp)*
 *Differential diagnosis of HFpEF — restrictive/hypertrophic cardiomyopathy, pericardial disease,
 primary RV failure, storage disease, and other causes, all presenting as HF with normal LVEF.*
 
@@ -176,7 +176,7 @@ diastole.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Concentric and eccentric left ventricular hypertrophy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Concentric and eccentric ventricular remodeling patterns.*
 
 > [!NOTE]
@@ -184,7 +184,7 @@ diastole.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Heart failure with preserved ejection fraction (HFpEF) due to LV diastolic dysfunction.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Pressure–volume consequence of diastolic dysfunction in HFpEF.*
 
 ## NYHA functional classification
@@ -201,7 +201,7 @@ diastole.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: NYHA functional classification.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — NYHA functional classification.*
 
 ## Cardiogenic shock
@@ -209,7 +209,7 @@ diastole.
 **Systolic BP < 90 and malperfusion.** Graded by the **SCAI shock classification**, stages A
 (at risk) through E (extremis):
 
-*(image unavailable in the shared repository: clincard-scai-shock-classification.webp)*
+*(figure not included in the shared copy: clincard-scai-shock-classification.webp)*
 *SCAI shock classification — A (at risk, hemodynamically stable) → B (beginning, hemodynamic
 instability without hypoperfusion) → C (classic, hypoperfusion requiring support) → D
 (deteriorating despite escalation) → E (extremis, refractory/impending collapse). Modifier (A):
@@ -220,26 +220,26 @@ cardiac arrest with concern for anoxic brain injury.* See [Cardiogenic Shock](..
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Obstructive shock (postpulmonary).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Obstructive shock (postpulmonary).*
 
-*(image unavailable in the shared repository: Pathophysiology of massive pulmonary embolism.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Pathophysiology of massive pulmonary embolism.*
 
-*(image unavailable in the shared repository: Classification of acute heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Classification of acute heart failure.*
 
-*(image unavailable in the shared repository: Classification of shock.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Classification of shock.*
 
-*(image unavailable in the shared repository: Clinical features of shock.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Clinical features of shock.*
 
-*(image unavailable in the shared repository: Shock Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental bedside organizer using temperature and JVP to narrow shock physiology. Confirm against the professor hemodynamics; no single branch is perfectly specific.*
 
-*(image unavailable in the shared repository: Left-Sided Heart Failure Flowchart.webp)*
-*(image unavailable in the shared repository: Isolated Right-Sided Heart Failure Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
 *Supplemental left- versus isolated-right heart-failure organizers. The lecture's EF, pressure and invasive-hemodynamic framework remains first-line.*
 
 ## Diagnosis and evaluation of HF
@@ -258,7 +258,7 @@ cardiac arrest with concern for anoxic brain injury.* See [Cardiogenic Shock](..
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Left-sided heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Left-sided heart failure.*
 
 ### BNP (B-type/brain natriuretic peptide)
@@ -278,7 +278,7 @@ an ARNI)**, which affects BNP but not NT-proBNP metabolism. See [B-Type Natriure
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Heart Failure BNP.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental natriuretic-peptide balance in heart failure.*
 
 ### Imaging
@@ -287,7 +287,7 @@ an ARNI)**, which affects BNP but not NT-proBNP metabolism. See [B-Type Natriure
   direction of blood flow and can estimate pressures/gradients. **A great test to assess LV
   function (EF).**
 
-  *(image unavailable in the shared repository: clincard-echo-4chamber.webp)*
+  *(figure not included in the shared copy: clincard-echo-4chamber.webp)*
   *A four-chamber echo view — the routine bedside tool for assessing LV size and function.*
 
 - **Cardiac MRI:** acquires images via transmission/reception of energy. A standard scan obtains
@@ -295,7 +295,7 @@ an ARNI)**, which affects BNP but not NT-proBNP metabolism. See [B-Type Natriure
   Can confirm **hemochromatosis, amyloidosis, cardiac sarcoidosis**, and distinguish
   ischemic vs. non-ischemic HF — all non-invasively. **Excellent for quantitating RV and LV EF.**
 
-  *(image unavailable in the shared repository: clincard-cardiac-mri-myocarditis.webp)*
+  *(figure not included in the shared copy: clincard-cardiac-mri-myocarditis.webp)*
   *Cardiac MRI, late gadolinium enhancement — patchy mid-myocardial/epicardial enhancement in a
   26-year-old with acute parvovirus B19 myocarditis (biopsy-confirmed).*
 
@@ -307,7 +307,7 @@ an ARNI)**, which affects BNP but not NT-proBNP metabolism. See [B-Type Natriure
   - **Technetium pyrophosphate (PYP) "bone scan"** — cardiac uptake is consistent with
     **transthyretin (TTR) amyloid**.
 
-  *(image unavailable in the shared repository: clincard-pyp-scan-ttr-amyloid.webp)*
+  *(figure not included in the shared copy: clincard-pyp-scan-ttr-amyloid.webp)*
   *Technetium-PYP scan for TTR amyloid — negative (left) vs. positive, with diffuse cardiac uptake
   (right).*
 
@@ -322,7 +322,7 @@ an ARNI)**, which affects BNP but not NT-proBNP metabolism. See [B-Type Natriure
   test for contractile reserve. **Endomyocardial biopsy** can be added for new-onset HF or to
   evaluate amyloidosis/sarcoidosis.
 
-  *(image unavailable in the shared repository: clincard-swan-ganz-catheter.webp)*
+  *(figure not included in the shared copy: clincard-swan-ganz-catheter.webp)*
   *Swan-Ganz (pulmonary artery) catheters — the "VIP swan" (manual PA-sat draw + thermodilution
   injection) vs. a continuous-cardiac-output swan.*
 
@@ -362,10 +362,10 @@ an ARNI)**, which affects BNP but not NT-proBNP metabolism. See [B-Type Natriure
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Classification of pulmonary hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Classification of pulmonary hypertension.*
 
-*(image unavailable in the shared repository: Typical hemodynamic parameters of types of shock.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Typical hemodynamic parameters of types of shock.*
 
 > [!NOTE]
@@ -373,14 +373,14 @@ an ARNI)**, which affects BNP but not NT-proBNP metabolism. See [B-Type Natriure
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Measurement of pulmonary capillary wedge pressure (PCWP) during right heart catheterization.*
 
 ### Cardiac output: two major approaches
 
 $$CO = \frac{\dot{V}_{O_2}}{[O_2]_{art} - [O_2]_{RA}}\qquad\text{(Fick — see \[\[Fick Principle\]\])}$$
 
-*(image unavailable in the shared repository: clincard-co-thermodilution-fick.webp)*
+*(figure not included in the shared copy: clincard-co-thermodilution-fick.webp)*
 *Cardiac output: thermodilution (known thermal indicator → downstream temperature-time curve) vs.
 the Fick principle (whole-body O₂ consumption ÷ arteriovenous O₂ content difference). Neither
 method is perfect — know how your CO was obtained before interpreting derived variables.*
@@ -424,7 +424,7 @@ Ambulatory monitoring of HF status without an office visit:
 - **Medtronic Optivol** — tracks **thoracic impedance** (a falling impedance trend reflects
   accumulating fluid) at routine device interrogation.
 
-*(image unavailable in the shared repository: clincard-cardiomems.webp)*
+*(figure not included in the shared copy: clincard-cardiomems.webp)*
 *CardioMEMS — the implanted PA-pressure sensor (shown beside a coin for scale) and the CHAMPION
 trial's primary-endpoint result.*
 

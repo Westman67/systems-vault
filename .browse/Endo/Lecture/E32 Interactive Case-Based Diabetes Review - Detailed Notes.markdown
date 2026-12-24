@@ -76,7 +76,7 @@
     - The largest meal varies by culture, such as lunch in much of Europe
 - Recall link to E28, glucose raises the beta-cell ATP/ADP ratio, closes the K-ATP channel, depolarizes the cell, and Ca²⁺ entry releases insulin
 
-*(image unavailable in the shared repository: Physiologic 24-Hour Insulin and Glucose Profile - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 *Lecture Slides Photos, E32 · 24-hour insulin and glucose profile with basal and meal peaks, Joslin Diabetes Center, RLS p. 6*
 
 | Replacement | What it copies | Examples |
@@ -116,7 +116,7 @@
     - Testing every week says little, because old glycated cells must first be cleared
 - The lecturer said the test is only about 30 years old
 
-*(image unavailable in the shared repository: Daily Blood Sugar Diabetic vs Optimal - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 *Lecture Slides Photos, E32 · The higher daily glucose bath in diabetes, bloodsugarbattles.com, RLS p. 9*
 
 *Sources RLS pp. 8–9, Tran pp. 4–5, LS p. 8*
@@ -215,7 +215,7 @@
     - Glucose can look normal while insulin is higher than it should be
     - Measuring insulin would reveal the resistance
 
-*(image unavailable in the shared repository: Insulin Profile Obese vs Normal BMI - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E32 · Insulin levels over a day with obesity and normal BMI, redrawn from Medscape, RLS p. 16*
 
 *Sources RLS pp. 14–16, Tran pp. 8–9, LS pp. 14–16*
@@ -457,7 +457,7 @@ flowchart TD
 - **A large intraocular clot on the left, in the vitreous in front of the retina**
 - **Hard exudates, flame-shaped hemorrhages, and extensive neovascularization on the right**
 
-*(image unavailable in the shared repository: Proliferative Diabetic Retinopathy Fundus with caption - Clinical Photo.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E32 · Proliferative diabetic retinopathy with new vessels at the disc, source credit clipped on the slide, RLS p. 29*
 
 - Disc margins remain sharp, so there is no papilledema (disc swelling)

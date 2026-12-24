@@ -25,9 +25,9 @@ along the same disease spectrum — see **[Intermittent Claudication](Intermitte
 side of claudication (why exercise itself provokes the pain, and why regular exercise training is
 paradoxically a treatment).
 
-*(image unavailable in the shared repository: clincard-pad-signs-feet.webp)*
+*(figure not included in the shared copy: clincard-pad-signs-feet.webp)*
 
-*(image unavailable in the shared repository: Peripheral arterial vs venous insufficiency.webp)*
+*(figure not included in the shared copy: Peripheral arterial vs venous insufficiency.webp)*
 *Arterial vs venous insufficiency side by side — opposite exam findings (cool/pale/dry vs warm/pigmented/edematous) from opposite mechanisms (atherosclerotic obstruction vs valve incompetence).*
 *Signs of peripheral arterial disease — dependent rubor, pallor on elevation, ischemic ulceration
 and gangrene.*
@@ -39,16 +39,16 @@ and gangrene.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Subclavian steal.webp)*
+*(figure not included in the shared copy: 900)*
 *Subclavian steal.*
 
-*(image unavailable in the shared repository: Peripheral artery disease.webp)*
+*(figure not included in the shared copy: 900)*
 *Peripheral artery disease.*
 
-*(image unavailable in the shared repository: Features of arterial, venous, and neuropathic ulcers.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Features of arterial, venous, and neuropathic ulcers.*
 
-*(image unavailable in the shared repository: Palpation of the arterial pulse.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Palpation of the arterial pulse.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -59,7 +59,7 @@ and gangrene.*
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Ankle-brachial index (ABI).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Ankle-brachial index (ABI).*
 
 <!-- cardio-pictures-2026-08-12:end -->

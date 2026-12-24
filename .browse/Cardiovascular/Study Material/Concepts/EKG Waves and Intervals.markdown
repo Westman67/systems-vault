@@ -21,10 +21,10 @@
 hyperkalemia (tall peaked)**; **QT ← ischemia and many drugs** (long QT → [torsades](Ventricular%20Arrhythmias.markdown)).
 Paper: 1 mm = 0.04 s, 1 big box = 0.20 s; 10 mm = 1 mV. Extends the C2 [Electrocardiogram](Electrocardiogram.markdown).
 
-*(image unavailable in the shared repository: ekg-waves-intervals.webp)*
+*(figure not included in the shared copy: ekg-waves-intervals.webp)*
 *The waves, segments and intervals — P, PR, QRS, ST, T, and QT.*
 
-*(image unavailable in the shared repository: Causes of QT-interval prolongation.webp)*
+*(figure not included in the shared copy: Causes of QT-interval prolongation.webp)*
 *Acquired (drugs — macrolides/fluoroquinolones, antiemetics, azoles, antipsychotics/TCAs/SSRIs,
 methadone, Class Ia/III antiarrhythmics; electrolyte ↓Mg/↓K/↓Ca) vs. congenital (Romano-Ward,
 Jervell and Lange-Nielsen) causes of long QT — the substrate for torsades de pointes.*
@@ -36,13 +36,13 @@ Jervell and Lange-Nielsen) causes of long QT — the substrate for torsades de p
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Abnormalities of the PR interval .webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Abnormalities of the PR interval.*
 
-*(image unavailable in the shared repository: EKG Intervals.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — EKG Intervals.*
 
-*(image unavailable in the shared repository: QT interval abnormalities.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — QT interval abnormalities.*
 
 

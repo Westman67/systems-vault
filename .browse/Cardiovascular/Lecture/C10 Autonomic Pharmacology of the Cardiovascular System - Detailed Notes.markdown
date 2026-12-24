@@ -44,7 +44,7 @@ phenylephrine, fenoldopam**); and **phentolamine / phenoxybenzamine**.
 
 ## Autonomic wiring of the cardiovascular system
 
-*(image unavailable in the shared repository: pharm-ans-wiring.webp)*
+*(figure not included in the shared copy: pharm-ans-wiring.webp)*
 *Pre- and post-ganglionic transmitters/receptors and the PNS vs. SNS cardiovascular targets.*
 
 | Site | Transmitter → receptor |
@@ -55,13 +55,13 @@ phenylephrine, fenoldopam**); and **phentolamine / phenoxybenzamine**.
 | **Adrenal medulla** | Releases **EPI + NE** into blood → α and β (systemic/endocrine) |
 
 
-*(image unavailable in the shared repository: Peripheral receptors in the autonomic nervous system.webp)*
+*(figure not included in the shared copy: Peripheral receptors in the autonomic nervous system.webp)*
 *The full receptor map, including the muscarinic M1/M2/M3 subtypes this table above compresses to one row.*
 
-*(image unavailable in the shared repository: Autonomic nervous system overview.webp)*
+*(figure not included in the shared copy: Autonomic nervous system overview.webp)*
 *Primary effect of each receptor at a glance — a fast reference for the α/β/M framework above.*
 
-*(image unavailable in the shared repository: Autonomic nervous system receptor characteristics.webp)*
+*(figure not included in the shared copy: Autonomic nervous system receptor characteristics.webp)*
 *G protein and second-messenger for every receptor, including the muscarinic subtypes.*
 **PNS CV target:** heart **SA node, M2** — ACh slows HR. **SNS CV targets:** SA node & cardiac muscle
 **β₁**, vascular smooth muscle **α₁**, skeletal-muscle vasculature **β₂**.
@@ -75,10 +75,10 @@ phenylephrine, fenoldopam**); and **phentolamine / phenoxybenzamine**.
 See [Autonomic Nervous System Organization](C10%20Autonomic%20Pharmacology%20of%20the%20Cardiovascular%20System%20-%20Detailed%20Notes.markdown), [Muscarinic Receptors](../Study%20Material/Concepts/Muscarinic%20Receptors.markdown), [Nicotinic Receptors](C10%20Autonomic%20Pharmacology%20of%20the%20Cardiovascular%20System%20-%20Detailed%20Notes.markdown),
 [Adrenergic Receptor Pharmacology](../Study%20Material/Concepts/Adrenergic%20Receptor%20Pharmacology.markdown).
 
-*(image unavailable in the shared repository: Beta vs. Alpha Receptors.webp)*
+*(figure not included in the shared copy: Beta vs. Alpha Receptors.webp)*
 *α vs. β receptor distribution and effects*
 
-*(image unavailable in the shared repository: Heart Innervation.webp)*
+*(figure not included in the shared copy: Heart Innervation.webp)*
 *Sympathetic and parasympathetic innervation of the heart*
 
 > [!NOTE]
@@ -86,16 +86,16 @@ See [Autonomic Nervous System Organization](C10%20Autonomic%20Pharmacology%20of%
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Autonomic nervous system effects.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Cardiovascular effects of parasympathetic and sympathetic signaling.*
 
 ## Cholinergic side & atropine
 
-*(image unavailable in the shared repository: pharm-atropine.webp)*
+*(figure not included in the shared copy: pharm-atropine.webp)*
 *Atropine — competitive muscarinic antagonist; the anticholinergic-toxidrome overdose picture.*
 
 
-*(image unavailable in the shared repository: Atropine.webp)*
+*(figure not included in the shared copy: Atropine.webp)*
 *Atropine, compressed to its two clinical uses: raising HR in symptomatic bradycardia, and reversing cholinergic toxicity.*
 **Direct muscarinic agonists are rarely therapeutic** — the **cholinergic toxidrome** (bradycardia,
 nausea/vomiting, ↑secretions — salivary/bronchial/lacrimal/sweat, ↑GI motility, urinary urgency). The same
@@ -114,18 +114,18 @@ effect):
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Organophosphate poisoning.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Organophosphate poisoning.*
 
-*(image unavailable in the shared repository: Anticholinergic toxicity chart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Clinical pattern of anticholinergic toxicity.*
 
 ## Adrenergic agonists (sympathomimetics)
 
-*(image unavailable in the shared repository: pharm-agonist-mechanisms.webp)*
+*(figure not included in the shared copy: pharm-agonist-mechanisms.webp)*
 *Direct, indirect and mixed-action adrenergic agonists, with the drug classes in each group.*
 
-*(image unavailable in the shared repository: pharm-receptor-affinities.webp)*
+*(figure not included in the shared copy: pharm-receptor-affinities.webp)*
 *The key sympathomimetics' relative receptor affinities, with second messengers and G proteins.*
 
 **Mechanism classes:** **Direct** (activate α/β directly) · **Indirect** (↑ release of NE/DA) · **Mixed**
@@ -143,11 +143,11 @@ effect):
 Epinephrine **α₁=α₂, β₁=β₂**; Isoproterenol **β₁=β₂ (≫α)**; Dobutamine **β₁≫**; Dopamine **D₁=D₂ > β > α**
 (dose-dependent); Fenoldopam **D₁≫D₂**.
 
-*(image unavailable in the shared repository: Hemodynamic effects of autonomic agonists.webp)*
+*(figure not included in the shared copy: Hemodynamic effects of autonomic agonists.webp)*
 *SVR/HR direction for every agonist above, plus the muscarinic agonists (neostigmine-class) this
 lecture doesn't cover directly.*
 
-*(image unavailable in the shared repository: Vasopressors and inotropes.webp)*
+*(figure not included in the shared copy: Vasopressors and inotropes.webp)*
 *The full vasopressor/inotrope picture — every drug above, organized by receptor, hemodynamic
 effect, and indication, plus vasopressin and angiotensin II (not covered in this lecture, but the
 next-line agents when norepinephrine fails in septic shock).*
@@ -159,7 +159,7 @@ next-line agents when norepinephrine fails in septic shock).*
 
 ### Epinephrine (α₁=α₂, β₁=β₂) — the emergency drug
 
-*(image unavailable in the shared repository: pharm-epinephrine-actions.webp)*
+*(figure not included in the shared copy: pharm-epinephrine-actions.webp)*
 *Epinephrine's major cardiovascular actions (β₁ inotropy/chronotropy, α₁ vasoconstriction, β₂ dilation, renin).*
 
 - **CV:** ↑contractility & HR (β₁), skin/mucosa/viscera vasoconstriction (α₁), **↑systolic BP** (β₁+α₁),
@@ -202,7 +202,7 @@ next-line agents when norepinephrine fails in septic shock).*
 - **Adverse:** as EPI, **plus extravasation necrosis** (α₁, no offsetting β₂ vasodilation) — infiltrate the
   site with **phentolamine** to restore local perfusion.
 
-*(image unavailable in the shared repository: Extravasation.webp)*
+*(figure not included in the shared copy: Extravasation.webp)*
 *What extravasation actually looks like — a dislodged catheter lets a vesicant (including these
 vasopressors) infiltrate tissue, causing the pain/swelling/necrosis phentolamine is used to treat.*
 
@@ -224,7 +224,7 @@ vasopressors) infiltrate tissue, causing the pain/swelling/necrosis phentolamine
   **"stunned" myocardium**; caution in **atrial fibrillation** (↑AV conduction, arrhythmias) and in
   **myocardial ischemia**.
 
-*(image unavailable in the shared repository: Dobutamine pharmacology.webp)*
+*(figure not included in the shared copy: Dobutamine pharmacology.webp)*
 *Dobutamine's β-receptor → cAMP cascade — Ca²⁺ channel activation drives contractility in cardiac
 muscle while the same cAMP pathway drives vasodilation in smooth muscle.*
 
@@ -237,7 +237,7 @@ muscle while the same cAMP pathway drives vasodilation in smooth muscle.*
 > also vasodilates smooth muscle via the same cAMP-PKA pathway, so it lowers rather than
 > spares vascular resistance. See [Positive Inotropes in Heart Failure](../Study%20Material/Drugs/Positive%20Inotropes%20in%20Heart%20Failure.markdown).
 >
-> *(image unavailable in the shared repository: Milrinone pharmacology.webp)*
+> *(figure not included in the shared copy: Milrinone pharmacology.webp)*
 > *Milrinone's PDE3-inhibition route to the same cAMP endpoint dobutamine reaches via the β-receptor.*
 
 - **Fenoldopam:** IV **D₁** agonist, **not a catecholamine** — ↑renal blood flow in **severe hypertensive
@@ -249,11 +249,11 @@ muscle while the same cAMP pathway drives vasodilation in smooth muscle.*
   infiltration into a site of NE (or other α₁-agonist) extravasation helps restore local tissue perfusion
   before injury progresses to scarring or gangrene.
 
-*(image unavailable in the shared repository: Nonselective alpha.webp)*
+*(figure not included in the shared copy: Nonselective alpha.webp)*
 *Both nonselective α-antagonists compressed to one row — vasodilation, with pheochromocytoma
 (phenoxybenzamine, pre-op) and hypotension/extravasation (phentolamine) as the two clinical uses.*
 
-*(image unavailable in the shared repository: Hemodynamic effects of autonomic antagonists (blockers).webp)*
+*(figure not included in the shared copy: Hemodynamic effects of autonomic antagonists (blockers).webp)*
 *Where phentolamine/phenoxybenzamine sit alongside the beta-blocker classes and atropine — none of
 the beta-blockers are covered in this lecture (later sessions, C18/C22), but the same SVR/HR framework applies.*
 - **Phenoxybenzamine:** **irreversible ("non-competitive")** α-alkylator (covalently binds the ligand-binding
@@ -275,13 +275,13 @@ catheter) lets several drugs be infused simultaneously at different rates throug
 reduces unwanted drug mixing/incompatibility — particularly useful in critically ill patients on several
 simultaneous vasoactive medications.
 
-*(image unavailable in the shared repository: pharm-central-venous-catheter-vasopressor-delivery.webp)*
+*(figure not included in the shared copy: pharm-central-venous-catheter-vasopressor-delivery.webp)*
 *Central venous catheter placement and a triple-lumen CVC — how vasopressors are actually delivered at the
 bedside.*
 
 See [Sympathomimetics](../Study%20Material/Drugs/Sympathomimetics.markdown) and [Alpha-Adrenergic Antagonists](../Study%20Material/Concepts/Alpha-Adrenergic%20Antagonists.markdown).
 
-*(image unavailable in the shared repository: A1 Agonist.webp)*
+*(figure not included in the shared copy: A1 Agonist.webp)*
 *α₁-agonist action*
 
 > [!NOTE]
@@ -289,13 +289,13 @@ See [Sympathomimetics](../Study%20Material/Drugs/Sympathomimetics.markdown) and 
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: a-2 receptor agonists.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — a-2 receptor agonists.*
 
-*(image unavailable in the shared repository: a-1 receptor agonists.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — a-1 receptor agonists.*
 
-*(image unavailable in the shared repository: Catecholamine synthesis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Catecholamine biosynthesis pathway.*
 
 ## First Aid cross-reference

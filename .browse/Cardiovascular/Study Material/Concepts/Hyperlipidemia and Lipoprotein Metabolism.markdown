@@ -13,7 +13,7 @@ determines which pharmacologic mechanism is most useful.
 C29 maps the Fredrickson phenotypes to LDL- versus triglyceride-directed therapy and uses the LDL
 receptor as the common endpoint linking statins, ezetimibe, bile-acid sequestrants, and PCSK9 blockade.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-03.webp)*
+*(figure not included in the shared copy: 1400)*
 *Lipoprotein origin, processing, and receptor-mediated clearance.*
 
 ## In Clinical Cardiology
@@ -28,7 +28,7 @@ and escalation beyond statins.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Secondary causes of dyslipidemia.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Secondary causes of dyslipidemia.*
 
 
@@ -40,16 +40,16 @@ and escalation beyond statins.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Common patterns of dyslipidemias & their causes.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Common patterns of dyslipidemias & their causes.*
 
-*(image unavailable in the shared repository: Important inherited hyperlipoproteinemias.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Important inherited hyperlipoproteinemias.*
 
-*(image unavailable in the shared repository: Lipoprotein lipase.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Lipoprotein lipase.*
 
-*(image unavailable in the shared repository: Lipoproteins.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Lipoproteins.*
 
 <!-- cardio-pictures-2026-08-12:end -->

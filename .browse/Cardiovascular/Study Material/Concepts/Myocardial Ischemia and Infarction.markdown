@@ -48,7 +48,7 @@ plaque rupture ([Vulnerable Plaque](Vulnerable%20Plaque.markdown)) → thrombosi
 ([Myocardial Infarction Pathology](Myocardial%20Infarction%20Pathology.markdown)) → **[complications](Complications%20of%20Myocardial%20Infarction.markdown)**.
 Transmural = STEMI (Q-wave, localizes); subendocardial = NSTEMI. Diagnosis adds **troponin**.
 
-*(image unavailable in the shared repository: path-mi-transmural-subendo.webp)*
+*(figure not included in the shared copy: path-mi-transmural-subendo.webp)*
 *Transmural (STEMI, Q-wave) vs. subendocardial (NSTEMI) infarction.*
 
 ## In Clinical Cardiology (C17)
@@ -69,36 +69,36 @@ depression while every other lead is elevated). **Pericarditis mimics but is not
 diffuse ST elevation not confined to one vascular territory, concave-up ("happy face") rather
 than concave-down ("unhappy face"), often younger patients with severe positional pain.
 
-*(image unavailable in the shared repository: clincard-stemi-ecg-evolution.webp)*
+*(figure not included in the shared copy: clincard-stemi-ecg-evolution.webp)*
 *Evolution of a STEMI over time — hyperacute changes through Q-wave formation to the chronic scar.*
 
-*(image unavailable in the shared repository: clincard-pericarditis-vs-stemi-ecg.webp)*
+*(figure not included in the shared copy: clincard-pericarditis-vs-stemi-ecg.webp)*
 *Pericarditis vs. STEMI — diffuse, non-territorial ST elevation distinguishes pericarditis.*
 
-*(image unavailable in the shared repository: ST-elevation myocardial infarction STEMI EKG.webp)*
+*(figure not included in the shared copy: ST-elevation myocardial infarction STEMI EKG.webp)*
 *STEMI — ST elevation in ≥2 contiguous leads with reciprocal depression; the involved leads localize the infarct.*
 
-*(image unavailable in the shared repository: Inferior ST-segment elevation myocardial infarction EKG.webp)*
+*(figure not included in the shared copy: Inferior ST-segment elevation myocardial infarction EKG.webp)*
 *Inferior STEMI — ST elevation in II, III, aVF (usually RCA), reciprocal depression in aVL.*
 
-*(image unavailable in the shared repository: Anterolateral ST-elevation myocardial infarction EKG.webp)*
+*(figure not included in the shared copy: Anterolateral ST-elevation myocardial infarction EKG.webp)*
 *Anterolateral STEMI — ST elevation in I, aVL, V1–V5 (LAD), reciprocal depression in II, III, aVF.*
 
-*(image unavailable in the shared repository: NSTEMI EKG.webp)*
+*(figure not included in the shared copy: NSTEMI EKG.webp)*
 *NSTEMI — a partially occluding thrombus produces subendocardial, non-transmural ischemia (ST depression, no Q wave), distinct from STEMI's fully-occlusive transmural picture.*
 
 
-*(image unavailable in the shared repository: NSTEMI EKG Features.webp)*
+*(figure not included in the shared copy: NSTEMI EKG Features.webp)*
 *A full 12-lead NSTEMI example — ST depressions across multiple leads that, unlike STEMI, don’t
 correlate with a single vascular territory.*
 
-*(image unavailable in the shared repository: Subendocardial (NSTEMI) vs transmural (STEMI) infarct.webp)*
+*(figure not included in the shared copy: Subendocardial (NSTEMI) vs transmural (STEMI) infarct.webp)*
 *Anatomic basis of the EKG distinction — partial thrombotic obstruction confines injury to the vulnerable subendocardium (NSTEMI); total obstruction produces a full-thickness transmural infarct (STEMI).*
 
-*(image unavailable in the shared repository: ST Elevations EKG.webp)*
+*(figure not included in the shared copy: ST Elevations EKG.webp)*
 *Distinguishing ischemic ST elevation (convex or straight) from benign non-ischemic elevation (concave) — relevant to the pericarditis-vs-STEMI distinction above.*
 
-*(image unavailable in the shared repository: Comparison of left ventricular & right ventricular myocardial infarction.webp)*
+*(figure not included in the shared copy: Comparison of left ventricular & right ventricular myocardial infarction.webp)*
 *LV vs RV infarct — RV infarct gives clear lungs with JVD and marked hypotension (preload-dependent), the opposite management logic from LV infarct's pulmonary edema.*
 
 ## Cardio Pictures visual atlas
@@ -108,7 +108,7 @@ correlate with a single vascular territory.*
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Subendocardial and transmural myocardial infarction.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Subendocardial and transmural myocardial infarction.*
 
 
@@ -119,8 +119,8 @@ correlate with a single vascular territory.*
 >
 > Supplemental text cards from `Other/Cardio Pictures`; the module lectures and professor tracings remain first-line.
 
-*(image unavailable in the shared repository: Acute anterior ST-elevation myocardial infarction (STEMI) EKG description.webp)*
-*(image unavailable in the shared repository: Acute inferior ST-segment elevation myocardial infarction (STEMI) EKG description.webp)*
+*(figure not included in the shared copy: 500)*
+*(figure not included in the shared copy: 650)*
 *Focused descriptions of anterior and inferior STEMI examples; use the full course territory and reciprocal-change framework.*
 
 ## Retrieval prompts

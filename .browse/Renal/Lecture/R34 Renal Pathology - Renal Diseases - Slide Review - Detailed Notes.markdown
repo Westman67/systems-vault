@@ -68,7 +68,7 @@
 - Serology may not be available before biopsy, and ANCA GN can coexist with another glomerulopathy
 - Other diseases also form crescents · the lecturer's discriminator is the pauci-immune IF in this setting. (RLS pp. 9–17 · transcript pp. 3–4 · Lecture Slides pp. 7–12)
 
-*(image unavailable in the shared repository: R34 RLS p010 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 10, full-page low-power crescent image
 - The title and all source-page boundaries are retained.*
@@ -83,7 +83,7 @@
 - The final slide diagnoses diffuse acute necrotizing/crescentic GN consistent with anti-GBM disease
 - Dysmorphic urinary RBCs suggest a glomerular bleeding source, but are not a disease-specific diagnosis. (RLS pp. 19–30 · transcript pp. 4–6 · Lecture Slides pp. 13–20)
 
-*(image unavailable in the shared repository: R34 RLS p024 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 24, complete linear-IgG IF slide
 - Compare with the granular IF cases below.*
@@ -97,7 +97,7 @@
 - In the workshop, no cutaneous manifestations support IgA nephropathy · purpura with leukocytoclastic vasculitis on skin biopsy would support systemic IgA vasculitis
 - A prognostic biopsy score appears on the final slide but is not a memorization target in this session. (RLS pp. 32–42 · transcript p. 7 · Lecture Slides pp. 21–27)
 
-*(image unavailable in the shared repository: R34 RLS p036 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 36, complete mesangial-IgA IF page.*
 
@@ -111,7 +111,7 @@
 - The broad biopsy differential is infection-associated versus systemic-autoimmune immune-complex GN · the recent pharyngitis and laboratory setting favor infection-associated GN in this case
 - Crescents are not unique to it. (RLS pp. 44–54 · transcript pp. 7–9 · Lecture Slides pp. 28–35)
 
-*(image unavailable in the shared repository: R34 RLS p045 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 45, intact neutrophil-rich glomerular image.*
 
@@ -129,11 +129,11 @@
 - The final slide is PLA2R-associated membranous glomerulopathy
 - Contrast the granular IgG and dense deposits here with linear IgG and no dense immune deposits in case 2. (RLS pp. 56–66 · transcript pp. 9–10 · Lecture Slides pp. 36–43)
 
-*(image unavailable in the shared repository: R34 RLS p057 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 57, complete capillary-wall LM page.*
 
-*(image unavailable in the shared repository: R34 RLS p062 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 62, complete PLA2R IF page.*
 
@@ -146,7 +146,7 @@
 - The final slide diagnoses nodular diabetic glomerulosclerosis
 - The **multi-compartment chronic injury**, not the nodule alone, is the workshop's visual explanation of diabetic kidney disease. (RLS pp. 68–74 · transcript pp. 10–11 · Lecture Slides pp. 44–47)
 
-*(image unavailable in the shared repository: R34 RLS p069 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 69, full-page nodular mesangial lesion.*
 
@@ -157,7 +157,7 @@
 - LM finds a **segmentally sclerosed** part of one glomerulus, IF has no immune-complex/paraprotein deposits, and EM shows diffuse foot-process flattening with loss of slit diaphragms across capillaries
 - The segmental scar plus widespread effacement identifies primary FSGS in this case · diffuse effacement alone would not distinguish it from minimal change disease. (RLS pp. 76–81 · transcript p. 11 · Lecture Slides pp. 48–52)
 
-*(image unavailable in the shared repository: R34 RLS p077 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 77, complete LM page with a focal segmental scar.*
 
@@ -172,7 +172,7 @@
 - This is acute TMA linked to endothelial homeostasis disruption during anti-VEGF therapy, not a glomerular immune-deposit lesion
 - The lecturer describes case-dependent discussion of stopping or substituting the cancer agent when renal toxicity outweighs benefit, not an automatic treatment rule. (RLS pp. 83–90 · transcript pp. 11–13 · Lecture Slides pp. 53–57)
 
-*(image unavailable in the shared repository: R34 RLS p085 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 85, full-page glomerular thrombus image.*
 
@@ -185,7 +185,7 @@
 - He describes stopping/switching the implicated drug, with immunosuppression considered for severe inflammation
 - Immune checkpoint inhibitors are mentioned as another treatment-related AIN example, not the medication used in this case. (RLS pp. 92–96 · transcript pp. 13–14 · Lecture Slides pp. 58–61)
 
-*(image unavailable in the shared repository: R34 RLS p094 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 94, complete eosinophil-rich interstitial histology page.*
 
@@ -201,11 +201,11 @@
 - Filtered light chains can instead form injurious tubular casts
 - AL amyloid and cast nephropathy usually occur separately in the lecturer's experience but may coexist · light-chain biophysical properties and renal milieu influence the lesion, so not every myeloma patient develops either one. (RLS pp. 98–105 · transcript pp. 14–16 · Lecture Slides pp. 62–69)
 
-*(image unavailable in the shared repository: R34 RLS p101 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 101, full-page polarized Congo-red view.*
 
-*(image unavailable in the shared repository: R34 RLS p102 full page.webp)*
+*(figure not included in the shared copy: 700)*
 
 - *RLS p. 102, full-page kappa/lambda IF comparison.*
 

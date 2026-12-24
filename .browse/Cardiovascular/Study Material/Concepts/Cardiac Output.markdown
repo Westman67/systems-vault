@@ -95,7 +95,7 @@ This constant-flow fact is the tool C5 uses to answer nearly every "why": invers
 ([Blood Flow Velocity and Cross-Sectional Area](Blood%20Flow%20Velocity%20and%20Cross-Sectional%20Area.markdown)), why pulmonary pressure is low, why the arteriolar ΔP is
 large, and why the lungs receive 100% of CO. See C5-1 - Hemodynamics - General Information and Flow-Velocity.
 
-*(image unavailable in the shared repository: Cardiac Output.webp)*
+*(figure not included in the shared copy: Cardiac Output.webp)*
 *Determinants of cardiac output*
 
 ## Retrieval prompts
@@ -106,7 +106,7 @@ large, and why the lungs receive 100% of CO. See C5-1 - Hemodynamics - General I
 
 ## Cardio Pictures supplement
 
-*(image unavailable in the shared repository: Cardiac output equations.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental equation table for stroke volume, ejection fraction, cardiac output, pulse pressure and mean arterial pressure.*
 
 ## Appears in

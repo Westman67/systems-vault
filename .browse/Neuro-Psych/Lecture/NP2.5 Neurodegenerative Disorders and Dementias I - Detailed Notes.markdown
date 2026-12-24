@@ -31,7 +31,7 @@ Late-life psychiatric syndromes fall into acute late-onset disorders (depression
 
 Delirium in older adults is frequently underrecognized and carries high morbidity and mortality, affecting up to 42% of general hospital inpatients, 60% of nursing home residents, 73% of post-operative patients, and **87% of ICU patients**. Pre-existing dementia is a major predisposing risk factor because baseline brain dysfunction lowers the threshold for acute decompensation.
 
-*(image unavailable in the shared repository: Delirium-causes.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Multifactorial systemic triggers of delirium—infections (UTI, pneumonia), medications (anticholinergics, opioids, benzodiazepines), metabolic/electrolyte derangements, hypoxia, organ failure, and intracranial disease.*
 

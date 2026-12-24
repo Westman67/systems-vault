@@ -34,7 +34,7 @@ considered a contraindication to ARBs as well).
 **Combination with a dihydropyridine CCB:** the supplied C19 deck also pairs an ARB (or ACE
 inhibitor) with **amlodipine** for additive BP lowering and attenuation of CCB-induced ankle edema.
 
-*(image unavailable in the shared repository: c19-arb-comparison.webp)*
+*(figure not included in the shared copy: c19-arb-comparison.webp)*
 *The supplied lecture comparison of non-peptide AT1 receptor antagonists.*
 
 ## In Cardiovascular Pharmacology (C22)

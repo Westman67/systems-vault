@@ -16,7 +16,7 @@ convert electricity ↔ sound in both directions.
 
 The front end of [Echocardiography](Echocardiography.markdown); its emitted wave obeys [Ultrasound Physics](Ultrasound%20Physics.markdown).
 
-*(image unavailable in the shared repository: echo-piezoelectric-effect.webp)*
+*(figure not included in the shared copy: echo-piezoelectric-effect.webp)*
 *The piezoelectric effect runs both ways — voltage ↔ sound.*
 
 ## Appears in

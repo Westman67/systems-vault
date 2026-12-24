@@ -152,7 +152,7 @@ flowchart TD
         - Iodide blocks *release* within **1–7 days**
         - Beta-blockers blunt adrenergic symptoms immediately in *every* hyperthyroid state
 
-*(image unavailable in the shared repository: Thyroid Lab and Uptake Decision Tree.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Thyroid lab and uptake decision tree · editable source open in Excalidraw*
 
@@ -250,7 +250,7 @@ flowchart TD
         - Gut hormones gate meal size, with **ghrelin** for hunger and **PYY, GLP-1, CCK, and insulin** for satiety
         - Weight loss drops leptin and resting energy expenditure, which pushes the body back toward the defended set-point unless pharmacotherapy or surgery resets the signal
 
-*(image unavailable in the shared repository: Fuel Switching Timeline.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Fuel switching timeline · editable source open in Excalidraw*
 

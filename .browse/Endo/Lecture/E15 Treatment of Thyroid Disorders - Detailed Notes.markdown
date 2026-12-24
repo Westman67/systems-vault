@@ -38,7 +38,7 @@
     - Endemic goiter and cretinism have largely been eliminated from the developed world by iodized table salt and routine newborn screening, and salt without iodine can still be bought
     - Hypothyroidism from iodine deficiency can still arise in isolated communities with low iodine availability
 
-*(image unavailable in the shared repository: Endemic Goiter Patient - Clinical Photo.webp)* *(image unavailable in the shared repository: Cretinism Infant - Clinical Photo.webp)*
+*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
 
 *Lecture Slides Photos, E15 · Endemic goiter, Cretinism in an infant, RLS p. 3*
 
@@ -63,7 +63,7 @@
     - **The effect is slow because the large store of previously iodinated thyroglobulin in the colloid has to be depleted first, so inhibiting new synthesis does not resolve hyperthyroidism immediately**
     - Perchlorate and thiocyanate inhibit iodide transport but are not used clinically for this purpose
 
-*(image unavailable in the shared repository: Thyroid Hormone Synthesis in the Follicular Cell - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E15 · Thyroid hormone synthesis in the follicular cell with the metabolic steps A to F and their inhibitors, RLS p. 6*
 
@@ -118,7 +118,7 @@
     - Histone acetyltransferases (HATs) open DNA for transcription and histone deacetylases (HDACs) promote repression, and unlike receptors that bind DNA only after ligand activation, TRs are bound and silent beforehand
     - The lecturer says he does not want many exam questions on this and wants the focus on basic physiology and the pharmacology of the agents and their clinical use
 
-*(image unavailable in the shared repository: Thyroid Hormone Receptor Gene Regulation Model - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E15 · A model for gene regulation by the thyroid hormone receptor with and without T3, RLS p. 8*
 
@@ -160,7 +160,7 @@
 | **Impaired T4 to T3 conversion** | **Amiodarone** |
 | **Mechanism uncertain or multifactorial** | Estrogen and pregnancy, ethionamide, tyrosine kinase inhibitors (imatinib, sunitinib), lovastatin, simvastatin |
 
-*(image unavailable in the shared repository: Factors That Alter Binding of Thyroxine to TBG Table - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E15 · Factors that alter binding of thyroxine to thyroxine-binding globulin, with lithium noted, RLS p. 10*
 
@@ -180,11 +180,11 @@
     - Rare symptoms are deafness from a defect in auditory function, psychosis, and other CNS dysfunctions
     - Reduced stimulation of thermogenesis, lipid metabolism, CNS activity, and growth explains the cold intolerance, weight gain, lethargy, and impaired childhood development
 
-*(image unavailable in the shared repository: Hypothyroidism Common and Rare Symptoms - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E15 · Symptoms of hypothyroidism from Hashimoto thyroiditis and iodine deficiency, RLS p. 11*
 
-*(image unavailable in the shared repository: Etiology and Pathogenesis of Hypothyroidism Table - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E15 · Etiology and pathogenesis of hypothyroidism with goiter and degree of hypothyroidism, RLS p. 11*
 
@@ -242,7 +242,7 @@
     - Symptoms are weight loss, lack of energy, heat intolerance, anxiety, sweating, increased thirst and appetite, and palpitations
     - Excess thyroid hormone enhances sympathetic responsiveness, which explains the tachycardia, tremor, palpitations, and anxiety, and increased thermogenesis explains heat intolerance and sweating
 
-*(image unavailable in the shared repository: Hyperthyroidism Signs and Symptoms - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E15 · Signs and symptoms of hyperthyroidism from Graves disease, toxic nodular goiter, and postpartum thyroiditis, RLS p. 15*
 
@@ -279,11 +279,11 @@
     - The lecturer calls methimazole the clear favorite, and PTU has been losing popularity but is still fairly widely used
     - Some studies suggest methimazole may increase the risk of a rare birth defect while other studies do not support it
 
-*(image unavailable in the shared repository: Thioamide Drug Structures - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E15 · Structures of propylthiouracil, methimazole, and carbimazole, RLS p. 17*
 
-*(image unavailable in the shared repository: Selected Pharmacokinetic Features of Antithyroid Drugs Table - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E15 · Selected pharmacokinetic features of propylthiouracil and methimazole, RLS p. 17*
 
@@ -371,7 +371,7 @@
     - The same figure shows an autoimmune regulator driving thyroglobulin, TPO, NIS, and TSH receptor expression in the CD34-positive cells, with CD34-negative fibroblasts opposing it
     - Graves disease thus produces two distinct processes through TSH receptor antibodies, one in thyroid follicular cells raising hormone synthesis and one in orbital fibroblasts causing structural change, so treating the hyperthyroidism does not necessarily resolve the orbitopathy
 
-*(image unavailable in the shared repository: Graves Orbitopathy Bulging Eyes - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E15 · Bulging eyes with eyelid retraction and redness in Graves orbitopathy, RLS p. 24*
 

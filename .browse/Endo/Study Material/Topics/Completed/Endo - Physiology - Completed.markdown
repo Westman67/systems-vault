@@ -205,7 +205,7 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 
 *Lecture Slides, E2 · Dose response with spare receptors and downregulation*
 
-*(image unavailable in the shared repository: Dose-Response Curves for Four Hormones - Diagram.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides, E13 · Dose-response curves comparing potency by EC50 across hormones A through D*
 
@@ -260,11 +260,11 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 
 *Lecture Slides, E1 · Parathyroid embryology from the third and fourth pouches*
 
-*(image unavailable in the shared repository: Adrenal gland development.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Brick, EX.1 · Adrenal cortex mesodermal zonation and neural crest medullary origin*
 
-*(image unavailable in the shared repository: Pancreatic bud development.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Brick, EX.1 · Dorsal and ventral pancreatic bud development*
 
@@ -291,7 +291,7 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 - **Adrenal cortex** cells are **granule-free steroid secretors** packed with smooth ER, tubular-cristae mitochondria, and LDL-derived lipid droplets, arranged as **zona glomerulosa (aldosterone)**, **zona fasciculata (cortisol)**, and **zona reticularis (DHEA, testosterone)** over the **chromaffin medulla**
 - **Pancreatic islets** contain interspersed **β cells (~60%)**, **α cells (~30%)**, **δ cells (~10%)**, and **PP cells** permitting local paracrine crosstalk
 
-| <img src="../../../../../Endo/Other/Media/EX.2%20-%20Histology%20of%20the%20Endocrine%20System/Anterior%20pituitary%20histology.webp" width="330" alt="Anterior pituitary histology"> | *(image unavailable in the shared repository: Posterior pituitary H&E - Histology.webp)* |
+| <img src="../../../../../Endo/Other/Media/EX.2%20-%20Histology%20of%20the%20Endocrine%20System/Anterior%20pituitary%20histology.webp" width="330" alt="Anterior pituitary histology"> | *(figure not included in the shared copy: 330)* |
 |:--:|:--:|
 | *Brick, EX.2 · Anterior pituitary acidophils, basophils, and chromophobes* | *Lecture Slides, E1 · Posterior pituitary pale neural tissue beside anterior lobe* |
 
@@ -299,19 +299,19 @@ $$\frac{[H]}{K_d} = \frac{[RH]}{[R]} = \frac{\mathrm{Bound}}{\mathrm{Free}} \qqu
 
 *Lecture Slides, E1 · Anterior pituitary cell types with chromophobe about 50%, acidophilic about 40%, and basophilic about 10%*
 
-*(image unavailable in the shared repository: Pituicytes and Herring bodies - Diagram.webp)*
+*(figure not included in the shared copy: 500)*
 
 *Lecture Slides, E1 · Pituicytes retracting processes around Herring bodies and fenestrated capillaries*
 
-*(image unavailable in the shared repository: Thyroid follicular cells H&E - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides, E1 · Thyroid follicular cell polarity with apical colloid and basal vasculature*
 
-| *(image unavailable in the shared repository: Parafollicular cells calcitonin IHC and H&E - Histology.webp)* | <img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Parathyroid%20chief%20cells%20and%20oxyphils%20-%20Histology.webp" width="330" alt="Parathyroid chief cells and oxyphils - Histology"> |
+| *(figure not included in the shared copy: 330)* | <img src="../../../../../Endo/Other/Media/E1%20-%20Endocrine%20Histology/Parathyroid%20chief%20cells%20and%20oxyphils%20-%20Histology.webp" width="330" alt="Parathyroid chief cells and oxyphils - Histology"> |
 |:--:|:--:|
 | *Lecture Slides, E1 · Parafollicular C cells on calcitonin IHC and H&E* | *Lecture Slides, E1 · Parathyroid chief cells and oxyphils* |
 
-*(image unavailable in the shared repository: Steroid secreting cell - EM.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides, E1 · Steroid-secreting adrenocortical cell electron micrograph showing SER, mitochondria, and LDL lipid droplets*
 
@@ -648,7 +648,7 @@ flowchart TD
 - **Follicular functional state**: **resting follicles** have low cuboidal cells and **dense fractured colloid**, whereas **hyperfunctioning follicles** have tall cells and **pale scalloped colloid**
 - **Parafollicular C cells** lie outside the HPT axis and secrete **calcitonin**, which **inhibits osteoclast-mediated bone resorption** and lowers blood calcium (serum calcitonin also serves as a marker for medullary thyroid carcinoma)
 
-*(image unavailable in the shared repository: Normal Thyroid Histology - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides, E12 · Normal resting thyroid follicles showing cuboidal cells and fractured dense colloid*
 
@@ -706,7 +706,7 @@ flowchart LR
 
 *Mechanism · seven-step thyroid hormone biosynthesis and points of physiologic or pharmacologic block*
 
-*(image unavailable in the shared repository: Thyroid Hormone Synthesis in the Follicular Cell - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *Lecture Slides, E10 · Seven steps of thyroid hormone synthesis, storage, endocytosis, and proteolysis*
 
@@ -856,7 +856,7 @@ flowchart TD
 
 *Lecture Slides, E1 · Chief cell calcium sensing*
 
-*(image unavailable in the shared repository: PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides, E14 · Reciprocal PTH and calcitonin secretion across plasma calcium concentrations*
 
@@ -1022,7 +1022,7 @@ flowchart TD
 - **Aldosterone actions** increase **ENaC, Na⁺/K⁺ ATPase, ROMK, and NCC**, driving sodium/water retention alongside **potassium and hydrogen excretion**
 - **Renal 11β-HSD2 protection**: cortisol binds the mineralocorticoid receptor as strongly as aldosterone, so **renal 11β-HSD2 converts cortisol into inactive cortisone** to prevent glucocorticoid-driven mineralocorticoid excess
 
-*(image unavailable in the shared repository: Renin Angiotensin Aldosterone System - Diagram.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides, E24 · Renin-angiotensin-aldosterone system regulating zona glomerulosa output*
 
@@ -1347,7 +1347,7 @@ flowchart TD
 
 *Mechanism · beta-cell glucose triggering and glucose-dependent incretin amplification*
 
-*(image unavailable in the shared repository: Beta Cell Glucose-Stimulated Insulin Secretion - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides, E28 · Glucose-stimulated insulin secretion via ATP-sensitive potassium channels and calcium influx*
 
@@ -1367,7 +1367,7 @@ flowchart TD
 
 *Lecture Slides, E28 · Integrated control of insulin secretion*
 
-*(image unavailable in the shared repository: Physiologic 24-Hour Insulin and Glucose Profile - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides, E32 · Physiologic 24-hour insulin and glucose peaks around meals over basal secretion*
 

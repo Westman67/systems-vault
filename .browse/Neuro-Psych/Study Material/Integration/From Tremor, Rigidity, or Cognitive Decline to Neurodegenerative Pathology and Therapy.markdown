@@ -37,7 +37,7 @@ flowchart LR
     class DEL,AD,DLB,FTD,NPH,PD,HD out
 ```
 
-*(image unavailable in the shared repository: Basal-Ganglia-Pathway.webp)*
+*(figure not included in the shared copy: 740)*
 
 ## 2. Circuit logic, proteinopathies & pharmacologic safety traps
 

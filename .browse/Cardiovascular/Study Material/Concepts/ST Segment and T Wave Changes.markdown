@@ -27,28 +27,28 @@
 > **QT-prolonging drugs** (psychotropics, some antibiotics like **ciprofloxacin**) are relatively
 > contraindicated without checking a baseline EKG first.
 
-*(image unavailable in the shared repository: ekg-waves-intervals.webp)*
+*(figure not included in the shared copy: ekg-waves-intervals.webp)*
 *The waves, segments and intervals — including the ST segment and T wave.*
 
-*(image unavailable in the shared repository: ECG effects of common electrolyte abnormalities.webp)*
+*(figure not included in the shared copy: ECG effects of common electrolyte abnormalities.webp)*
 *Electrolyte-driven ST/T and interval changes — hyperkalemia's peaked T waves, hypokalemia's ST depression/U waves, and the magnesium/calcium interval effects.*
 
-*(image unavailable in the shared repository: EKG Depression.webp)*
+*(figure not included in the shared copy: EKG Depression.webp)*
 *Where the ST segment comes from (the AP plateau) and how deviation is actually measured — the J point and J-60 point, referenced to the PR-segment baseline.*
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: Types of ST segment depression EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental tracing schematic of ST-segment depression patterns.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Abnormalities of the ST segment.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Abnormalities of the ST segment.*
 
-*(image unavailable in the shared repository: T Wave variations EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — T Wave variations.*
 
 
@@ -60,7 +60,7 @@
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: ST-segment variation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: ST-segment variation.*
 
 <!-- cardio-pictures-2026-08-12:end -->

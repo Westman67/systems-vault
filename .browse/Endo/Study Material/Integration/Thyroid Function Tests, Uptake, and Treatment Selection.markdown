@@ -16,7 +16,7 @@ Every thyroid workup connects three layers:
 2. **Synthesis vs. leakage (RAIU):** High uptake means the gland is actively making hormone (Graves = diffuse; toxic MNG/adenoma = focal hot); low/absent uptake means preformed hormone is leaking out (thyroiditis) or coming from outside (exogenous).
 3. **Drug step matches mechanism:** Thioamides block *new* synthesis (TPO) so they take **3–4 weeks** and **do nothing** in destructive thyroiditis; iodide blocks *release* in **1–7 days**; beta-blockers blunt adrenergic symptoms immediately in *every* hyperthyroid state.
 
-*(image unavailable in the shared repository: Thyroid Lab and Uptake Decision Tree.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Editable source: open in Excalidraw.*
 

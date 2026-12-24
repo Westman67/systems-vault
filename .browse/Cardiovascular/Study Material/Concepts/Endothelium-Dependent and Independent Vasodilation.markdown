@@ -63,10 +63,10 @@ See [Nitric Oxide](Nitric%20Oxide.markdown), [cGMP Signaling](cGMP%20Signaling.m
 **First Aid:** p. **322** (*cardiovascular agents and molecular targets*); p. **323** (*nitroprusside*,
 *nitrates*).
 
-*(image unavailable in the shared repository: Effect of Vasodilators on VSM.webp)*
+*(figure not included in the shared copy: Effect of Vasodilators on VSM.webp)*
 *Vasodilator actions on vascular smooth muscle, endothelium-dependent and -independent.*
 
-*(image unavailable in the shared repository: Endothelium Dependent Vasodilation.webp)*
+*(figure not included in the shared copy: Endothelium Dependent Vasodilation.webp)*
 *The endothelium-dependent pathway in full: shear stress/ACh/bradykinin → eNOS → NO → cGMP.*
 
 ## Cardio Pictures visual atlas
@@ -76,7 +76,7 @@ See [Nitric Oxide](Nitric%20Oxide.markdown), [cGMP Signaling](cGMP%20Signaling.m
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Loss of nitric oxide-mediated vasodilation in dysfunctional endothelium.webp)*
+*(figure not included in the shared copy: 900)*
 *Loss of nitric oxide-mediated vasodilation in dysfunctional endothelium.*
 
 ## Appears in

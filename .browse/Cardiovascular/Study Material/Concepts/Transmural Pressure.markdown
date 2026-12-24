@@ -52,7 +52,7 @@ Reference = heart. **Arterial pressure at heart level = 95 mmHg; CVP = 2 mmHg**,
 
 **First Aid:** no direct Cardiovascular entry for the three-forms scheme — follow the lecture.
 
-*(image unavailable in the shared repository: hemo-three-pressures.webp)*
+*(figure not included in the shared copy: hemo-three-pressures.webp)*
 *The three forms of pressure, including transmural pressure.*
 
 ## Appears in

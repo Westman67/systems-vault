@@ -35,7 +35,7 @@
     - Ultrasound, history, and size determine malignancy risk, and a small stable nodule is a very different situation from a rapidly enlarging mass that causes breathing difficulty
     - Initial evaluation asks about symptoms, prior radiation exposure, family history, and cervical lymph nodes
 
-*(image unavailable in the shared repository: Thyroid Neoplasm Gross Specimen - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E18 · Thyroid gross specimen with a nodular tumor, RLS p. 1*
 
@@ -80,7 +80,7 @@
 - **A mutation changes the DNA sequence while a gene fusion joins portions of separate genes**
 - **Molecular testing helps interpret indeterminate biopsies and choose drugs in advanced cancer, but it complements and does not replace pathologic evaluation**
 
-*(image unavailable in the shared repository: Molecular Drivers in Thyroid Neoplasm - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E18 · Molecular drivers of PTC, FTC, ATC, and MTC, RLS p. 8*
 
@@ -105,7 +105,7 @@
     - Regional node involvement may raise recurrence risk without raising mortality much, particularly in younger patients
     - **The exam emphasis is on connecting the characteristic nuclear morphology with papillary carcinoma and its lymphatic spread**
 
-<img src="../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Papillary%20Thyroid%20Carcinoma%20Histology%20Panels%20-%20Histology.webp" width="420" alt="Papillary Thyroid Carcinoma Histology Panels - Histology"> *(image unavailable in the shared repository: Papillary Thyroid Carcinoma High Power Inset - Histology.webp)*
+<img src="../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Papillary%20Thyroid%20Carcinoma%20Histology%20Panels%20-%20Histology.webp" width="420" alt="Papillary Thyroid Carcinoma Histology Panels - Histology"> *(figure not included in the shared copy: 260)*
 
 *Lecture Slides Photos, E18 · Papillary carcinoma histology with papillae, nuclear features, and psammoma bodies, High power inset of papillary carcinoma nuclei, RLS p. 9*
 
@@ -145,7 +145,7 @@
     - **Loss of normal follicular cell function prevents effective iodine uptake, so radioactive iodine is generally ineffective, and dedifferentiation goes with rapid growth, limited treatment options, and poor prognosis**
     - The lecturer says to recognize this link and not to memorize every microscopic pattern
 
-*(image unavailable in the shared repository: Anaplastic Thyroid Carcinoma Giant Cell - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E18 · Anaplastic carcinoma with pleomorphic giant cells, RLS p. 12*
 
@@ -180,7 +180,7 @@
     - Persistently high or rising calcitonin and CEA after surgery may mean residual or recurrent disease
     - The proximity of the thyroid to the recurrent laryngeal nerves, esophagus, and trachea explains hoarseness, dysphagia, and dyspnea with local invasion, as in anaplastic carcinoma
 
-*(image unavailable in the shared repository: Medullary Carcinoma Anatomy and Local Invasion - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E18 · Medullary carcinoma invading toward the larynx, trachea, esophagus, and recurrent laryngeal nerves, RLS p. 15*
 
@@ -206,11 +206,11 @@
     - **A core needle biopsy can give more information than FNA because it preserves tissue architecture, and an adequate biopsy guides lymphoma-specific therapy**
     - **Treatment is lymphoma-directed systemic therapy and sometimes radiotherapy and not routine thyroid removal**
 
-*(image unavailable in the shared repository: Primary Thyroid Lymphoma Neck Mass - Clinical Photo.webp)* <img src="../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Primary%20Thyroid%20Lymphoma%20Tracheal%20Compression%20-%20CT.webp" width="300" alt="Primary Thyroid Lymphoma Tracheal Compression - CT">
+*(figure not included in the shared copy: 300)* <img src="../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Primary%20Thyroid%20Lymphoma%20Tracheal%20Compression%20-%20CT.webp" width="300" alt="Primary Thyroid Lymphoma Tracheal Compression - CT">
 
 *Lecture Slides Photos, E18 · A, rapidly enlarging thyroid mass, B, CT with tracheal compression, RLS p. 17*
 
-*(image unavailable in the shared repository: Primary Thyroid Lymphoma Enlarged Gland - Gross.webp)* <img src="../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Primary%20Thyroid%20Lymphoma%20Lymphocytic%20Infiltration%20-%20Histology.webp" width="300" alt="Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology">
+*(figure not included in the shared copy: 300)* <img src="../../../Endo/Other/Media/E18%20-%20Thyroid%20Neoplasms%20-%20Histopath%20Molecular%20Genetics/Primary%20Thyroid%20Lymphoma%20Lymphocytic%20Infiltration%20-%20Histology.webp" width="300" alt="Primary Thyroid Lymphoma Lymphocytic Infiltration - Histology">
 
 *Lecture Slides Photos, E18 · C, grossly enlarged thyroid gland, D, lymphocytic infiltration replacing thyroid tissue, RLS p. 17*
 
@@ -244,7 +244,7 @@
     - **No single sign proves cancer, so the findings are integrated, and dyspnea or stridor is an airway emergency and not just another risk factor**
     - **The faculty emphasized linking punctate microcalcifications on ultrasound with the concentrically laminated psammoma bodies of papillary carcinoma**
 
-*(image unavailable in the shared repository: Rare Thyroid Symptoms Infographic - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E18 · Infographic of rare thyroid symptoms such as neck pain, difficulty swallowing, difficulty breathing, and persistent cough, RLS p. 19*
 
@@ -265,7 +265,7 @@
     - **Calcitonin and CEA are used when MTC is diagnosed or suspected and in follow-up, RET testing is recommended in all MTC patients, and metanephrine testing in MEN2 detects pheochromocytoma before surgery**
     - **Serum thyroglobulin is not used to diagnose a new nodule, because normal thyroid follicular cells also make it, so a high level in a patient who still has a thyroid does not prove cancer**
 
-*(image unavailable in the shared repository: Laboratory Investigations in Thyroid Nodules - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E18 · Laboratory tests in thyroid nodules, TSH, calcitonin and CEA, RET testing, and thyroglobulin, RLS p. 22*
 
@@ -349,7 +349,7 @@
     - **The lecturer says to understand persistent growth signaling and its therapeutic inhibition and not to memorize every arrow**
     - Dabrafenib inhibits BRAF and trametinib inhibits downstream MEK, so together they inhibit the same proliferative pathway at two points
 
-*(image unavailable in the shared repository: Targeted Therapy Pathways RET RAS BRAF - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E18 · Targeted therapy pathways from the receptor tyrosine kinase through RAS, BRAF, MEK, and ERK and through PI3K, AKT, and mTOR, RLS p. 29*
 
@@ -364,7 +364,7 @@
     - **Redifferentiation tries to restore lost follicular function, so that iodine-refractory differentiated cancers take up iodine again and radioactive iodine becomes possible**
     - The lecturer says a treatment seen in a research paper is not automatically proven for routine use, and these approaches are promising but not standard for every patient
 
-*(image unavailable in the shared repository: Emerging Approaches in Thyroid Cancers - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E18 · Emerging approaches with immunotherapy, BRAF and MEK therapy, and redifferentiation, RLS p. 31*
 
@@ -374,7 +374,7 @@
 
 - **The lecturer says to combine origin, histology, spread, and the molecular markers to reach the correct diagnosis, which decides treatment, and the slide pairs each tumor with its key feature**
 
-*(image unavailable in the shared repository: Key Take-home Messages Thyroid Neoplasms - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E18 · Take-home messages for papillary, follicular, medullary, and anaplastic carcinoma, RLS p. 32*
 

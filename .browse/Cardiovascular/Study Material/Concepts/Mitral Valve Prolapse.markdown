@@ -20,7 +20,7 @@ the left atrium during systole**, so the valve does not seal.
 
 **First Aid:** pp. 293, 295, 296
 
-*(image unavailable in the shared repository: cycle-mitral-regurgitation.webp)*
+*(figure not included in the shared copy: cycle-mitral-regurgitation.webp)*
 *MVP is the most common cause of mitral regurgitation — same pressure/murmur picture.*
 
 ## In Clinical Cardiology (C13)
@@ -36,7 +36,7 @@ smaller LV brings the prolapsing leaflet and its tethering chordae closer to the
 sooner in systole. This is the opposite behavior from every other systolic murmur on the
 [maneuvers table](Heart%20Murmurs.markdown). See [Valsalva Maneuver](Valsalva%20Maneuver.markdown).
 
-*(image unavailable in the shared repository: Mitral valve prolapse standing vs squatting.webp)*
+*(figure not included in the shared copy: Mitral valve prolapse standing vs squatting.webp)*
 *Standing (smaller LV → earlier click/murmur) vs squatting (larger LV, tauter chordae → delayed click/murmur) — the maneuver logic worked visually.*
 
 ## Appears in

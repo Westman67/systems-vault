@@ -27,7 +27,7 @@ Ca²⁺**.
 > desensitisation. **PKC is on the contraction side.** See
 > Vascular Smooth Muscle Practice Questions Q1.
 
-*(image unavailable in the shared repository: Effect of Vasodilators on VSM.webp)*
+*(figure not included in the shared copy: Effect of Vasodilators on VSM.webp)*
 *Vasodilator actions on vascular smooth muscle*
 
 ## Appears in

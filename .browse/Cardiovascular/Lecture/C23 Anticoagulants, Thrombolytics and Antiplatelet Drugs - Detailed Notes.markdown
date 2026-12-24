@@ -9,7 +9,7 @@
 >
 > Matches platelet (COX-1 aspirin, P2Y12, GPIIb/IIIa) vs. coagulation factor targets (UFH/LMWH/fondaparinux, warfarin/VKORC1, DOAC Xa/IIa inhibitors) and thrombolytics (alteplase/tenecteplase) with lab monitoring (aPTT/INR/anti-Xa), HIT management (argatroban), and specific reversal agents.
 
-*(image unavailable in the shared repository: c23-professor-slide-01.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 About this note**
@@ -28,7 +28,7 @@
 | **Already formed fibrin clot** | Cross-linked fibrin scaffold | Activate plasminogen to plasmin with a thrombolytic |
 | **Excess fibrinolytic bleeding** | Excess plasmin-mediated fibrin breakdown | Inhibit plasminogen activation or plasmin |
 
-*(image unavailable in the shared repository: c23-professor-slide-04.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 4 — arterial platelet-rich and venous fibrin-rich thromboses overlap, but their
 dominant initiating mechanisms differ.*
 
@@ -42,7 +42,7 @@ Vessel injury exposes **tissue factor**, which binds factor VII and triggers the
 The cascade converts **prothrombin (factor II) → thrombin (IIa)**; thrombin converts **fibrinogen →
 fibrin**, whose threads trap RBCs.
 
-*(image unavailable in the shared repository: c23-professor-slide-06.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 6 — drug targets placed on the coagulation cascade.*
 
 The platelet side proceeds in parallel:
@@ -53,7 +53,7 @@ The platelet side proceeds in parallel:
 4. The platelet aggregate accelerates coagulation and thrombin generation.
 5. Thrombin also activates platelet **PAR-1** by cleavage, creating a tethered ligand.
 
-*(image unavailable in the shared repository: c23-professor-slide-07.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 7 — platelet adhesion, feed-forward activation, aggregation, and thrombin/fibrin
 reinforcement.*
 
@@ -62,10 +62,10 @@ reinforcement.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Platelet plug formation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Primary-hemostasis and platelet-plug sequence.*
 
-*(image unavailable in the shared repository: Coagulation cascade pathway.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Coagulation-cascade overview.*
 
 ## Fibrinolysis
@@ -75,7 +75,7 @@ convert plasminogen to **plasmin**, which digests fibrin. Fibrin localization br
 substrate together and partly protects the reaction from circulating plasmin inhibitors. Fibrin
 breakdown produces **D-dimer**.
 
-*(image unavailable in the shared repository: c23-professor-slide-09.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 9 — clot-localized plasmin generation, fibrin digestion, D-dimer, thrombolytics,
 and antifibrinolytic drugs.*
 
@@ -84,7 +84,7 @@ and antifibrinolytic drugs.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Fibrinolytic pathway.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Fibrinolytic pathway and drug targets.*
 
 ## Oral anticoagulants
@@ -96,7 +96,7 @@ K. Reduced vitamin K is the cofactor for γ-carboxylation of glutamate residues 
 VII, IX, and X** and anticoagulant proteins **C and S**. The γ-carboxylated residues bind Ca²⁺ and
 allow clotting-factor complexes to assemble on platelet surfaces.
 
-*(image unavailable in the shared repository: c23-professor-slide-10.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 10 — vitamin K recycling, γ-carboxylation, and the delayed warfarin effect.*
 
 | Feature | Lecture emphasis |
@@ -110,7 +110,7 @@ allow clotting-factor complexes to assemble on platelet surfaces.
 | Toxicity | Hemorrhage, teratogenicity, rare skin necrosis from early protein C/S impairment, chronic osteoporosis risk |
 | Reversal | Stop drug or give **phytonadione (vitamin K₁)** for mild cases; blood products or clotting-factor concentrate for severe cases |
 
-*(image unavailable in the shared repository: c23-professor-slide-12.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 12 — uses, toxicities, and reversal of warfarin.*
 
 > [!NOTE]
@@ -118,7 +118,7 @@ allow clotting-factor complexes to assemble on platelet surfaces.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Vitamin K.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Vitamin-K cycle and vitamin-K-dependent coagulation factors.*
 
 ### [Direct Oral Anticoagulants](../Study%20Material/Drugs/Direct%20Oral%20Anticoagulants.markdown) and parenteral direct thrombin inhibitors
@@ -132,11 +132,11 @@ allow clotting-factor complexes to assemble on platelet surfaces.
 | **Apixaban** | Factor Xa active site | Oral BID; reduce dose with impaired renal function; no INR/aPTT titration | **Andexanet**; same major uses as rivaroxaban |
 | **Edoxaban/betrixaban** | Factor Xa active site | Oral class members; renal elimination matters in the lecture | The slide notes andexanet may reverse edoxaban but does not list approval for that use |
 
-*(image unavailable in the shared repository: c23-professor-slide-14.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 14 — dabigatran mechanism, activation, elimination, interactions, and hemorrhage
 risk.*
 
-*(image unavailable in the shared repository: c23-professor-slide-17.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 17 — factor Xa inhibitors and reversal with andexanet or four-factor PCC.*
 
 The lecture presents **andexanet** as an inactive factor-Xa decoy given as an 800-mg bolus followed
@@ -146,7 +146,7 @@ rule is to consider **renal and hepatic function** when choosing or dosing these
 
 ## Parenteral anticoagulants: [heparins](../Study%20Material/Drugs/Heparins%20and%20Heparin-Induced%20Thrombocytopenia.markdown)
 
-*(image unavailable in the shared repository: c23-professor-slide-18.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 18 — UFH, LMWH, fondaparinux, antithrombin III, and protamine sensitivity.*
 
 | Feature | Unfractionated heparin | LMWH (e.g., enoxaparin) | Fondaparinux |
@@ -160,7 +160,7 @@ rule is to consider **renal and hepatic function** when choosing or dosing these
 | Reversal | **Protamine** | Partially reversed by protamine | Resistant to protamine |
 | HIT risk | Highest | Lower | Lowest in the lecture hierarchy |
 
-*(image unavailable in the shared repository: c23-professor-slide-19.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 19 — the chain-length requirement explains why UFH inhibits thrombin and Xa while
 LMWH/fondaparinux are Xa-predominant.*
 
@@ -175,7 +175,7 @@ hypercoagulable state with thrombosis, falling platelets, VTE, gangrene, or ampu
 - Avoid **warfarin during HIT** because early protein C/S impairment increases skin-necrosis risk.
 - Risk hierarchy: **UFH ≫ LMWH > fondaparinux**.
 
-*(image unavailable in the shared repository: c23-professor-slide-21.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 21 — HIT mechanism, timing, clinical danger, treatment, and agent hierarchy.*
 
 > [!NOTE]
@@ -183,7 +183,7 @@ hypercoagulable state with thrombosis, falling platelets, VTE, gangrene, or ampu
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Heparin's mechanism of action.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Heparin potentiation of antithrombin.*
 
 ## [Thrombolytic and antifibrinolytic drugs](../Study%20Material/Drugs/Fibrinolysis%20and%20Thrombolytic%20Drugs.markdown)
@@ -194,7 +194,7 @@ These recombinant tissue plasminogen activators bind fibrin and convert clot-bou
 plasmin. The lecture gives 10–30-minute half-lives; most are infused, while **tenecteplase** permits
 bolus dosing.
 
-*(image unavailable in the shared repository: c23-professor-slide-24.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 24 — clot-localized tPA activation of plasmin and fibrin degradation.*
 
 | Use in the lecture | Timing/qualification |
@@ -208,7 +208,7 @@ slide. Avoid thrombolysis with recent or suspected head trauma. The worked case�
 three hours from PCI who also had a forehead laceration and confusion—therefore withheld lysis to
 avoid converting MI treatment into an intracranial hemorrhage risk.
 
-*(image unavailable in the shared repository: c23-professor-slide-25.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 25 — thrombolytic timing, uses, hemorrhage risk, and head-trauma warning.*
 
 ### Antifibrinolytics
@@ -219,7 +219,7 @@ avoid converting MI treatment into an intracranial hemorrhage risk.
 - **Aprotinin** is a broad-spectrum protease inhibitor that inhibits endogenous plasmin and can
   reduce bleeding during open-heart surgery/CABG.
 
-*(image unavailable in the shared repository: c23-professor-slide-26.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 26 — antifibrinolytic mechanisms and uses.*
 
 ## [Antiplatelet Drugs](../Study%20Material/Drugs/Antiplatelet%20Drugs.markdown)
@@ -230,7 +230,7 @@ Aspirin irreversibly inhibits platelet **COX-1**, reducing TXA₂ production. Th
 low daily oral dosing as preferentially inactivating platelet COX-1 during portal transit, whereas
 higher oral doses produce rapid platelet inhibition plus systemic COX effects.
 
-*(image unavailable in the shared repository: c23-professor-slide-27.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 27 — aspirin mechanism, uses, and low- versus high-dose teaching framework.*
 
 Uses include acute MI/stroke management; secondary prevention after MI, stroke, or TIA; prevention
@@ -246,7 +246,7 @@ all antiplatelet therapy is bleeding.
 
 ### P2Y12 inhibitors
 
-*(image unavailable in the shared repository: c23-professor-slide-28.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 28 — multiple platelet-receptor pathways converge on GPIIb/IIIa activation.*
 
 | Drug | Activation/binding | Duration/dosing logic in the lecture |
@@ -256,8 +256,8 @@ all antiplatelet therapy is bleeding.
 | **Ticagrelor** | Active nucleoside analog; reversible negative allosteric P2Y12 modulation | No activation required; active metabolite; BID because effects are reversible and half-life is shorter |
 | **C23 slide spelling: “Canagrelor”** | Reversible P2Y12 inhibitor | IV control during PCI |
 
-*(image unavailable in the shared repository: c23-professor-slide-29.webp)*
-*(image unavailable in the shared repository: c23-professor-slide-30.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *Professor slides 29–30 — P2Y12 mechanism, prodrug activation, reversibility, CYP phenotype, and
 dosing frequency.*
 
@@ -279,10 +279,10 @@ dosing frequency.*
 | **Dipyridamole** | PDE inhibition plus reduced adenosine reuptake → ↑cAMP, vasodilation, platelet inhibition | With aspirin for secondary prevention after stroke/TIA |
 | **Cilostazol** | PDE-3 inhibition → ↑cAMP, vasodilation, platelet inhibition | Intermittent claudication |
 
-*(image unavailable in the shared repository: c23-professor-slide-31.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 31 — final-common-pathway platelet aggregation blocked by GPIIb/IIIa antagonists.*
 
-*(image unavailable in the shared repository: c23-professor-slide-34.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor slide 34 — dipyridamole and cilostazol combine vasodilation with platelet inhibition.*
 
 > [!NOTE]
@@ -290,7 +290,7 @@ dosing frequency.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Antiplatelet medications.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Major antiplatelet drug targets.*
 
 ## Drug-target comparison
@@ -313,10 +313,10 @@ dosing frequency.*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Anticoagulants mechanisms of action.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Anticoagulant targets across the coagulation pathway.*
 
-*(image unavailable in the shared repository: Anticoagulation reversal.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Reversal strategies paired with anticoagulant classes.*
 
 ## Worked retrieval cases from the lecture
@@ -338,7 +338,7 @@ dosing frequency.*
 |---|---|
 | Acute coronary syndrome treatments | **315** |
 
-*(image unavailable in the shared repository: first-aid-315-acute-coronary-syndrome-treatment.webp)*
+*(figure not included in the shared copy: 1400)*
 *First Aid for the USMLE Step 1 (2023), p. 315 — tightly cropped ACS treatment context for
 anticoagulation, aspirin/P2Y12 inhibition, and reperfusion.*
 

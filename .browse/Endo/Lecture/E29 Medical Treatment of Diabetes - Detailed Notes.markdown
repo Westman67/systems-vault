@@ -61,7 +61,7 @@
 - **Event-free probability trial curve** shows patients receiving teplizumab (TZIELD, starting n = 44) remain free of Stage 3 T1D onset longer than placebo (starting n = 32), with 20 cumulative diagnoses in the teplizumab group versus 23 in placebo by 72 months
     - Progressive decline in both curves demonstrates that treatment **delays rather than permanently prevents** disease progression, so patients will eventually require insulin replacement
 
-*(image unavailable in the shared repository: Teplizumab Delay of Stage 3 T1D - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, E29 · Teplizumab Delay of Stage 3 T1D Kaplan-Meier curve, RLS p. 5*
 
@@ -83,7 +83,7 @@
     - Insulin undergoes **proteolytic degradation** in many tissues, particularly the **liver and kidney**
     - Its **plasma half-life is only a few minutes**, enabling rapid physiologic adjustments to changing blood glucose concentrations and explaining why therapeutic formulations must be engineered to prolong subcutaneous absorption
 
-*(image unavailable in the shared repository: Insulin Secretion in Beta Cells - Diagram.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, E29 · Insulin Secretion in Beta Cells (Katzung & Vanderah, Basic & Clinical Pharmacology, 15th ed., McGraw-Hill), RLS p. 6*
 
@@ -106,7 +106,7 @@
     - Water follows excreted glucose to cause **dehydration** and, in severe cases, **hyperosmolar coma** with altered CNS function
     - **Electrolyte loss** (notably potassium depletion), **ketoacidosis**, and **muscle wasting** (from loss of anabolic substrates and energy stores) also follow
 
-*(image unavailable in the shared repository: Insulin Receptor and Insulin Actions - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, E29 · Insulin Receptor and Insulin Actions (Katzung, Masters & Trevor, Basic & Clinical Pharmacology, 12th ed.), RLS p. 7*
 
@@ -134,7 +134,7 @@
 | **Insulin glargine** | Substitutes **A21 Gly** (for Asn) and adds **B31 Arg, B32 Arg** | Sustained peakless basal release (>24 hr) |
 | **Insulin detemir** | Removes B30 Thr and adds **εN-myristoyl fatty acid at B29 Lys** | Prolongs activity via albumin binding (12–24 hr) |
 
-*(image unavailable in the shared repository: Insulin Preparations full slide - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *Lecture Slides Photos, E29 · Insulin Preparations Glucose Infusion Rates and Amino Acid Modifications (McGraw-Hill), RLS p. 10*
 
@@ -164,7 +164,7 @@
     - Patients on intensive regimens learn **carbohydrate counting** to match mealtime rapid-acting insulin doses to meal carbohydrate loads
     - **Dr. Powers emphasized that simpler regimens can yield better outcomes** when intensive carbohydrate counting and dose calculations are intimidating or overwhelming for a patient
 
-*(image unavailable in the shared repository: Idealized Glucose and Insulin Patterns - Diagram.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides Photos, E29 · Idealized Glucose and Insulin Patterns across three meals with basal glargine and rapid-acting boluses, RLS p. 13*
 
@@ -283,7 +283,7 @@ flowchart LR
 | **All-cause mortality** | ↓36% | 0.011 |
 | **Myocardial infarction** | **↓39%** (highlighted as nearly 40%) | 0.01 |
 
-*(image unavailable in the shared repository: Metformin UKPDS Cardiovascular Risk Reduction - Diagram.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides Photos, E29 · UKPDS Metformin Cardiovascular Risk Reduction (UKPDS Group, Lancet 1998;352:854–865), RLS p. 25*
 
@@ -308,7 +308,7 @@ flowchart LR
     - Bicarbonate buffers excess H+ to raise plasma pH, though Dr. Powers cautioned not to overcorrect pH up to normal
     - Lecture Slides p. 27 notes sodium bicarbonate addresses acidemia without removing accumulated lactate/metformin, is not routinely indicated in every lactic acidosis case, and severe metformin-associated lactic acidosis may require **hemodialysis**
 
-*(image unavailable in the shared repository: Metformin Dosing by eGFR full slide - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *Lecture Slides Photos, E29 · Metformin Dosing by eGFR, NHANES III GFR Prevalence, Lactic Acidosis Symptoms, and CKD Drug Chart, RLS p. 26*
 
@@ -408,7 +408,7 @@ flowchart LR
         - Visceral fat area fell from **140.0 cm² to 105.1 cm²** while subcutaneous fat area rose from **144.3 cm² to 204.7 cm²**
         - Total body weight rose from **67.4 kg to 69.2 kg** even as fasting plasma glucose dropped from **184 mg/dL to 117 mg/dL** and **HbA1c fell from 7.3% to 6.5%**
 
-*(image unavailable in the shared repository: Effect of Thiazolidinediones on Fat Topography - CT.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides Photos, E29 · Effect of Pioglitazone (16 Weeks) on Visceral vs Subcutaneous Fat Topography (Martin J. Abrahamson, MD, Medscape Education), RLS p. 36*
 
@@ -452,7 +452,7 @@ flowchart LR
         - **Death from any cause** — **HR 0.68** (95% CI 0.57–0.82, p < 0.001)
         - **Hospitalization for heart failure** — **HR 0.65** (95% CI 0.50–0.85, p = 0.002)
 
-*(image unavailable in the shared repository: Empagliflozin Cardiovascular Outcomes Kaplan-Meier - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, E29 · EMPA-REG OUTCOME Kaplan-Meier Curves for Empagliflozin (N Engl J Med 2015;373:2117–2128), RLS p. 39*
 
@@ -464,7 +464,7 @@ flowchart LR
         - **Renal composite (40% eGFR reduction, renal-replacement therapy, or renal death)** (slide arrow) — 5.5 vs 9.0 per 1,000 patient-yr, **HR 0.60** (95% CI 0.47–0.77)
     - **Class benefit and non-diabetic heart failure indication** — other SGLT2 inhibitors likewise reduce CV morbidity and mortality, and **dapagliflozin is FDA-approved for heart failure treatment even in patients without diabetes mellitus**, directly contrasting with TZDs (which promote fluid retention and exacerbate heart failure)
 
-*(image unavailable in the shared repository: Canagliflozin CANVAS Hazard Ratios - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, E29 · Integrated CANVAS Program Forest Plot for Canagliflozin (N Engl J Med 2017;377:7), RLS p. 40*
 
@@ -478,7 +478,7 @@ flowchart LR
     - **Side effects** — **flatulence, diarrhea, and abdominal pain** (unpleasant GI fermentation of undigested carbohydrates, reducing compliance) and **increased risk of hypoglycemia in patients taking sulfonylureas**
     - Chemical structures on RLS p. 41 show **acarbose** (Component I acarviosine active site containing cyclohexitol + amino sugar, and Component II + 2 × D-glucose) and **miglitol**
 
-*(image unavailable in the shared repository: Acarbose and Miglitol Structures - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E29 · Acarbose and Miglitol Structures and Actions, RLS p. 41*
 
@@ -492,7 +492,7 @@ flowchart LR
     - **Adverse effects** — **nausea, vomiting, and headache**
     - Cross-lecture link (LS p. 42) — bromocriptine shares D2 agonism with cabergoline in suppressing prolactinomas, giving it two distinct endocrine uses
 
-*(image unavailable in the shared repository: Bromocriptine full slide - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, E29 · Rapid-Release Bromocriptine (CYCLOSET) and 12-Month MACE Trial, RLS p. 42*
 
@@ -501,7 +501,7 @@ flowchart LR
     - Escalates every ~3 months if HbA1c target is unmet from **monotherapy** to **dual therapy** (metformin + SU, TZD, DPP-4i, SGLT2i, GLP-1 RA, or basal insulin), **triple therapy**, and **combination injectable therapy** (metformin + basal insulin + mealtime insulin or GLP-1 RA)
     - Dr. Powers highlighted that **metformin remains the consensus first-line drug**, **SGLT2 inhibitors and GLP-1 agonists** are now the most popular add-ons because of weight and CV benefits, **insulin** appears as an option at multiple stages (not only the final stage), and **he will not test the 2015 combination grid**
 
-*(image unavailable in the shared repository: Combination Therapy for Type 2 DM full slide - Algorithm.webp)*
+*(figure not included in the shared copy: 640)*
 
 *Lecture Slides Photos, E29 · 2015 ADA Combination Therapy Algorithm for Type 2 DM (not tested in detail), RLS p. 43*
 

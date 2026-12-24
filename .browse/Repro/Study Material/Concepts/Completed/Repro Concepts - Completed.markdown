@@ -97,7 +97,7 @@ Several conditions lower GnRH secretion and therefore LH and FSH, which halts ov
 
 **3rd Party visuals**
 
-*(image unavailable in the shared repository: Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R1 · Diagram · Drugs influencing the HPG axis*
 
@@ -242,7 +242,7 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 *3rd Party, R5 · Table · Differences of sex development*
 
-*(image unavailable in the shared repository: Androgen insensitivity syndrome - Diagram.webp)*
+*(figure not included in the shared copy: 360)*
 
 *3rd Party, R5 · Diagram · Androgen insensitivity syndrome*
 
@@ -250,7 +250,7 @@ The two lectures both teach androgen-to-estrogen aromatization. R1 uses it to ex
 
 *3rd Party, R5 · Table · Development of external genitalia*
 
-*(image unavailable in the shared repository: Genital development - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R5 · Diagram · Genital development*
 
@@ -494,7 +494,7 @@ Falling estrogen acts on the hypothalamus, genital tract, bone, and CNS, and it 
 
 **3rd Party visuals**
 
-*(image unavailable in the shared repository: Menopausal changes due to decreased estrogen - Diagram.webp)*
+*(figure not included in the shared copy: 500)*
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
@@ -1152,7 +1152,7 @@ R17 adds that p57 is lost in complete mole and retained in partial mole, that a 
 
 **3rd Party visuals**
 
-*(image unavailable in the shared repository: Types of neonatal jaundice.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R7 · Table · Types of neonatal jaundice*
 

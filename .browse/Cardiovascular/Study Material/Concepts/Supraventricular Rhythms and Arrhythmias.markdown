@@ -16,89 +16,89 @@
 
 Contrast wide-QRS [Ventricular Arrhythmias](Ventricular%20Arrhythmias.markdown); mechanism often [Reentry](Reentry.markdown).
 
-*(image unavailable in the shared repository: ekg-rhythms-supraventricular.webp)*
+*(figure not included in the shared copy: ekg-rhythms-supraventricular.webp)*
 *Supraventricular: SVT, atrial flutter, atrial fibrillation — all narrow QRS.*
 
-*(image unavailable in the shared repository: AFib JVP Waveform.webp)*
+*(figure not included in the shared copy: AFib JVP Waveform.webp)*
 *Atrial fibrillation's JVP signature — loss of the A wave (no coordinated atrial contraction).*
 
-*(image unavailable in the shared repository: Atrioventricular nodal reentrant tachycardia (AVNRT) EKG.webp)*
+*(figure not included in the shared copy: Atrioventricular nodal reentrant tachycardia (AVNRT) EKG.webp)*
 *AVNRT — dual AV-node pathways (fast/slow), regular narrow QRS 120–180 bpm, P waves buried within the QRS.*
 
-*(image unavailable in the shared repository: Atrioventricular reentrant tachycardia (AVRT) EKG.webp)*
+*(figure not included in the shared copy: Atrioventricular reentrant tachycardia (AVRT) EKG.webp)*
 *AVRT — accessory pathway (e.g. WPW), regular narrow QRS 140–250 bpm, retrograde P waves often visible.*
 
-*(image unavailable in the shared repository: Atrial flutter EKG.webp)*
+*(figure not included in the shared copy: Atrial flutter EKG.webp)*
 *Atrial flutter — sawtooth flutter waves ~300/min, variable ventricular conduction ratio.*
 
-*(image unavailable in the shared repository: Atrial flutter EKG 2.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental atrial-flutter strip — regular ventricular R–R intervals can coexist with multiple
 flutter waves between QRS complexes; count the ventricular rate separately from the atrial activity.*
 
-*(image unavailable in the shared repository: Paroxysmal supraventricular tachycardia.webp)*
+*(figure not included in the shared copy: 800)*
 *Supplemental PSVT organizer — abrupt onset/offset and a narrow QRS support a supraventricular
 paroxysmal tachycardia rather than gradual sinus tachycardia.*
 
-*(image unavailable in the shared repository: Atrial Flutter Treatment.webp)*
+*(figure not included in the shared copy: 800)*
 *Supplemental management reminder — pair rate/rhythm control or cardioversion decisions with stroke-risk assessment and anticoagulation when indicated.*
 
-*(image unavailable in the shared repository: Atrial fibrillation with rapid ventricular response EKG.webp)*
+*(figure not included in the shared copy: Atrial fibrillation with rapid ventricular response EKG.webp)*
 *Atrial fibrillation with RVR — no organized P waves, irregularly irregular R-R, > 100 bpm.*
 
-*(image unavailable in the shared repository: Junctional rhythm EKG.webp)*
+*(figure not included in the shared copy: Junctional rhythm EKG.webp)*
 *Junctional rhythm — 40–60 bpm, narrow QRS, no normal preceding P wave (retrograde P may sit adjacent to the QRS).*
 
-*(image unavailable in the shared repository: Multifocal atrial tachycardia EKG.webp)*
+*(figure not included in the shared copy: Multifocal atrial tachycardia EKG.webp)*
 *Multifocal atrial tachycardia — ≥3 distinct P-wave morphologies, irregular R-R, classically seen in COPD exacerbation.*
 
-*(image unavailable in the shared repository: Sick sinus syndrome EKG.webp)*
+*(figure not included in the shared copy: Sick sinus syndrome EKG.webp)*
 *Sick sinus syndrome — sinus pause/arrest from SA-node dysfunction, sometimes rescued by a junctional escape beat.*
 
-*(image unavailable in the shared repository: Intravenous adenosine for diagnosis of undifferentiated narrow-complex tachycardia EKG.webp)*
+*(figure not included in the shared copy: Intravenous adenosine for diagnosis of undifferentiated narrow-complex tachycardia EKG.webp)*
 *Adenosine's diagnostic use — transiently blocking AV-node conduction unmasks the underlying atrial activity (or terminates AVNRT/AVRT) when a narrow-complex tachycardia can't otherwise be classified.*
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: Types of Arrhythmia Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental rate–QRS width–regularity organizer for rhythm classification.*
 
-*(image unavailable in the shared repository: Causes of Arrhythmia Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental palpitations/arrhythmia differential. Treat it as a broad organizer rather than a substitute for ECG-based diagnosis.*
 
-*(image unavailable in the shared repository: Narrow complex tachycardia.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental narrow-complex tachycardia comparison with rhythm-strip discriminators.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Narrow complex tachycardias.webp)*
+*(figure not included in the shared copy: 900)*
 *Narrow-complex tachycardias compared by rhythm description and ECG findings.*
 
-*(image unavailable in the shared repository: Sick sinus syndrome copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Sick-sinus-syndrome tracing with sinus pauses and escape activity.*
 
-*(image unavailable in the shared repository: Wolff-Parkinson-White syndrome EKG 2.webp)*
+*(figure not included in the shared copy: 900)*
 *WPW conduction pathways and orthodromic versus antidromic reentry patterns.*
 
-*(image unavailable in the shared repository: ECG findings in AVRT.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — ECG findings in AVRT.*
 
-*(image unavailable in the shared repository: Orthodromic and antidromic AVRT EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Orthodromic and antidromic AVRT.*
 
-*(image unavailable in the shared repository: Types of SVT EGK.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Types of SVT.*
 
-*(image unavailable in the shared repository: Wolff-Parkinson-White (WPW) syndrome and pattern EKG 1.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Wolff-Parkinson-White (WPW) syndrome and pattern.*
 
-*(image unavailable in the shared repository: Wolff-Parkinson-White (WPW) Delta Waves EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Focused sinus-rhythm example of the slurred delta-wave upstroke that identifies manifest pre-excitation.*
 
 ## Supplemental filename/content mismatch
 
-*(image unavailable in the shared repository: Torsades de pointes EKG description.webp)*
+*(figure not included in the shared copy: 650)*
 *Despite its filename, this inspected card describes **atrial flutter with 2:1 AV conduction**, not torsades. It is classified here and excluded as evidence for ventricular torsades.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -109,16 +109,16 @@ paroxysmal tachycardia rather than gradual sinus tachycardia.*
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: ECG patterns in Wolff-Parkinson-White syndrome.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: ECG patterns in Wolff-Parkinson-White syndrome.*
 
-*(image unavailable in the shared repository: Pre-excited atrial fibrillation EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: pre-excited atrial fibrillation — the rhythm strip for the "preexcited atrial fibrillation" row of the table above, showing the irregularly irregular rhythm, intermittent delta waves, and varying QRS morphology.*
 
-*(image unavailable in the shared repository: Origin locations of common supraventricular arrhythmias.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Origin locations of common supraventricular arrhythmias.*
 
-*(image unavailable in the shared repository: Wolff-Parkinson-White triad.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Wolff-Parkinson-White triad.*
 
 <!-- cardio-pictures-2026-08-12:end -->

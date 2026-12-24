@@ -38,7 +38,7 @@ pressure → more venous return → greater RV end-diastolic volume → by
 time**, delaying pulmonic valve closure.
 
 
-*(image unavailable in the shared repository: Splitting of S2.webp)*
+*(figure not included in the shared copy: Splitting of S2.webp)*
 *Physiologic vs. pathologic splitting — widened (delayed P2: pulmonic stenosis, pulmonary HTN, ASD,
 RBBB), narrowed, and paradoxical (delayed A2: aortic stenosis, LBBB, HCM) patterns, inspiration vs.
 expiration.*
@@ -52,16 +52,16 @@ The extra heart sounds localize the failure type: **S3** (early diastolic) with 
 failure (HFrEF)**; **S4** (late diastolic) with a **stiff, non-compliant ventricle (HFpEF, LVH)**. See
 [Heart Failure](Heart%20Failure.markdown).
 
-*(image unavailable in the shared repository: Pathologic S2 Splitting.webp)*
+*(figure not included in the shared copy: Pathologic S2 Splitting.webp)*
 *Patterns of S2 splitting*
 
-*(image unavailable in the shared repository: S3.webp)*
+*(figure not included in the shared copy: S3.webp)*
 *The S3 gallop (early diastolic)*
 
-*(image unavailable in the shared repository: Extra Heart Sounds.webp)*
+*(figure not included in the shared copy: Extra Heart Sounds.webp)*
 *S3 and S4 — features and the disorders each is associated with.*
 
-*(image unavailable in the shared repository: Extra Heart Sounds S3 Explanation.webp)*
+*(figure not included in the shared copy: Extra Heart Sounds S3 Explanation.webp)*
 *A worked S3 case: heart failure with rapid ventricular filling.*
 
 ## In Clinical Cardiology (C13)
@@ -85,9 +85,9 @@ Bedside additions to the splitting mechanism above:
   [mitral valve prolapse](Mitral%20Valve%20Prolapse.markdown)** (chordae tendineae snapping taut as the leaflet
   everts).
 
-*(image unavailable in the shared repository: clincard-murmur-timing.webp)*
+*(figure not included in the shared copy: clincard-murmur-timing.webp)*
 
-*(image unavailable in the shared repository: Cardiac auscultatory locations.webp)*
+*(figure not included in the shared copy: Cardiac auscultatory locations.webp)*
 *The five auscultation areas (aortic, pulmonic, tricuspid, mitral, left midsternal border) and which lesion's murmur is loudest at each.*
 *Timing of S1, S2, S3 and S4 across two cardiac cycles.*
 
@@ -98,16 +98,16 @@ Bedside additions to the splitting mechanism above:
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Splitting of S2 copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Physiologic, wide, fixed, and paradoxical splitting of S2.*
 
-*(image unavailable in the shared repository: Extra heart sounds (gallops).webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Extra heart sounds (gallops).*
 
-*(image unavailable in the shared repository: Normal heart sounds.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Normal heart sounds.*
 
-*(image unavailable in the shared repository: Splitting of heart sounds.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Splitting of heart sounds.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -118,7 +118,7 @@ Bedside additions to the splitting mechanism above:
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Splitting of S2 chart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Splitting of S2 chart.*
 
 <!-- cardio-pictures-2026-08-12:end -->

@@ -34,7 +34,7 @@ A 73-year-old woman with hypertension, diabetes, and hypothyroidism reports one 
 edema, weight gain, and syncope. Medications are aspirin 81 mg daily, rosuvastatin 10 mg daily,
 lisinopril 10 mg daily, levothyroxine 75 mcg daily, and metformin 500 mg twice daily.
 
-*(image unavailable in the shared repository: clinical-c36-slide-02.webp)*
+*(figure not included in the shared copy: 1400)*
 *Case 3 history and initial differential prompt.*
 
 The RLS differential includes premature atrial or ventricular beats, AF, atrial flutter, SVT,
@@ -48,13 +48,13 @@ non-sustained VT, heart failure, and noncardiac causes.
 - Tachycardic, **irregularly irregular** pulse; no S3 or murmur.
 - Warm extremities without edema.
 
-*(image unavailable in the shared repository: clinical-c36-slide-04.webp)*
+*(figure not included in the shared copy: 1400)*
 *The irregularly irregular examination narrows the rhythm differential.*
 
-*(image unavailable in the shared repository: clinical-c36-slide-05.webp)*
+*(figure not included in the shared copy: 1400)*
 *Case 3 chest radiograph.*
 
-*(image unavailable in the shared repository: clinical-c36-slide-06.webp)*
+*(figure not included in the shared copy: 1400)*
 *Case 3 rhythm strip/ECG supplied by the RLS.*
 
 ## Atrial fibrillation framework
@@ -62,7 +62,7 @@ non-sustained VT, heart failure, and noncardiac causes.
 The RLS defines AF as chaotic depolarization of both atria, commonly arising from pulmonary-vein
 triggers. Incidence rises with age and heart disease.
 
-*(image unavailable in the shared repository: clinical-c36-slide-07.webp)*
+*(figure not included in the shared copy: 1400)*
 *AF mechanism and surface-rhythm comparison.*
 
 ### Risk-factor map
@@ -92,7 +92,7 @@ valve repair.
 - Consider troponin/ischemic evaluation.
 - TEE to evaluate left-atrial thrombus when cardioversion or ablation is planned.
 
-*(image unavailable in the shared repository: clinical-c36-slide-11.webp)*
+*(figure not included in the shared copy: 1400)*
 *The case's post-ECG diagnostic workup.*
 
 ### Two consequences require two management pathways
@@ -103,8 +103,8 @@ valve repair.
 AF can also worsen or cause heart failure; the RLS asks whether AF caused LV dysfunction or whether
 underlying ischemic/structural disease caused both.
 
-*(image unavailable in the shared repository: clinical-c36-slide-12.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-13.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *AF consequences and the left-atrial-appendage thrombus mechanism.*
 
 ## AF treatment in the supplied case
@@ -121,8 +121,8 @@ not excluded. Long-standing/permanent AF emphasizes rate control and anticoagula
 control considered for persistent symptoms, failed cardioversion/antiarrhythmics, or selected LV
 systolic dysfunction.
 
-*(image unavailable in the shared repository: clinical-c36-slide-14.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-15.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *The RLS separates rate control, rhythm control, and anticoagulation.*
 
 ### Stroke prevention
@@ -131,11 +131,11 @@ The case applies a CHADS-VASc risk table, then lists warfarin and direct oral an
 presents left-atrial appendage occlusion as a nonpharmacologic option for selected patients with high
 bleeding risk.
 
-*(image unavailable in the shared repository: clinical-c36-slide-17.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-18.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *Stroke-risk and anticoagulant selection slides as supplied.*
 
-*(image unavailable in the shared repository: clinical-c36-slide-19.webp)*
+*(figure not included in the shared copy: 1400)*
 *Left-atrial appendage occlusion devices answer a different problem from rate/rhythm drugs.*
 
 ### Pulmonary-vein isolation
@@ -146,8 +146,8 @@ phrenic injury, pulmonary-vein stenosis, and atrioesophageal fistula. It lists l
 and inability to anticoagulate as absolute contraindications, and notes early recurrence around
 40–50%.
 
-*(image unavailable in the shared repository: clinical-c36-slide-23.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-25.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *Pulmonary-vein isolation and the supplied risk/contraindication summary.*
 
 ## Case 4 — Dizziness and palpitations for three days
@@ -161,11 +161,11 @@ current chest pain, PND, orthopnea, and medication changes.
 The examination shows BP 94/50 mm Hg, HR 140/min, oxygen saturation 92%, mild distress/dyspnea,
 canon a waves, bilateral basilar crackles, tachycardia with S3, and warm extremities without edema.
 
-*(image unavailable in the shared repository: clinical-c36-slide-28.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-29.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *Case 4 history and examination establish structural heart disease and hemodynamic concern.*
 
-*(image unavailable in the shared repository: clinical-c36-slide-31.webp)*
+*(figure not included in the shared copy: 1400)*
 *The supplied Case 4 wide-complex tachycardia ECG.*
 
 ### Workup
@@ -177,7 +177,7 @@ canon a waves, bilateral basilar crackles, tachycardia with S3, and warm extremi
 - Labs: hs-troponin 340, creatinine 1.0, WBC 8, Hgb 12, platelets 350, normal LFTs,
   NT-proBNP 746, K 3.4, Mg 1.8.
 
-*(image unavailable in the shared repository: clinical-c36-slide-33.webp)*
+*(figure not included in the shared copy: 1400)*
 *Case 4 structural, coronary, hemodynamic, and laboratory data.*
 
 ## Wide-complex tachycardia framework
@@ -191,7 +191,7 @@ The RLS defines a wide QRS as greater than 120 ms and gives this differential:
 
 In this older patient with prior MI, scar, and reduced EF, VT is the dominant working diagnosis.
 
-*(image unavailable in the shared repository: clinical-c36-slide-35.webp)*
+*(figure not included in the shared copy: 1400)*
 *Wide-complex tachycardia differential.*
 
 ### ECG clues
@@ -203,9 +203,9 @@ In this older patient with prior MI, scar, and reduced EF, VT is the dominant wo
 - fusion beats;
 - capture beats.
 
-*(image unavailable in the shared repository: clinical-c36-slide-36.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-37.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-38.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *The RLS shows the discriminator list, AV dissociation, and fusion/capture beats.*
 
 > [!NOTE]
@@ -213,10 +213,10 @@ In this older patient with prior MI, scar, and reduced EF, VT is the dominant wo
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: VT vs. SVT with aberrancy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — VT vs. SVT with aberrancy.*
 
-*(image unavailable in the shared repository: Irregular Tachycardias (V Tach vs A Fib) EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental visual — compare a wide irregular tachycardia with a narrow irregular tachycardia, then apply the professor-derived differential above rather than diagnosing from width alone.*
 
 ## Ventricular tachycardia substrate and causes
@@ -226,8 +226,8 @@ lists acute MI/ischemia, reduced EF or valve disease, QT-prolonging or digoxin e
 disorder, sarcoidosis, infiltrative disease, HCM, and ARVC. The major mechanisms are **re-entry** and
 **increased automaticity**.
 
-*(image unavailable in the shared repository: clinical-c36-slide-40.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-43.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *Causes of VT and myocardial scar as a re-entry substrate.*
 
 ## Acute and definitive VT treatment
@@ -246,7 +246,7 @@ flecainide; beta blockade and reduction of sympathetic stimulation are also disc
 > institutional resuscitation protocol for real-time treatment rather than treating this archived
 > course slide as a live algorithm.
 
-*(image unavailable in the shared repository: clinical-c36-slide-42.webp)*
+*(figure not included in the shared copy: 1400)*
 *The supplied unstable-VT treatment slide.*
 
 ### Stable/ongoing and nonpharmacologic treatment
@@ -257,8 +257,8 @@ external defibrillation, reperfusion for ischemia, mechanical support, transplan
 pacing in pause-dependent VT, and stellate-ganglion blockade. An implanted ICD may use shock or
 antitachycardia pacing.
 
-*(image unavailable in the shared repository: clinical-c36-slide-44.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-45.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *Medical and nonmedical VT treatment options from the case discussion.*
 
 ### Ablation and device logic
@@ -267,9 +267,9 @@ Activation mapping color-codes timing around the surface QRS/VT cycle to identif
 circuit. Ablation targets the scar-channel isthmus. The final device slide shows a biventricular ICD
 / CRT framework for selected reduced-EF LBBB patients and a subcutaneous ICD example.
 
-*(image unavailable in the shared repository: clinical-c36-slide-46.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-48.webp)*
-*(image unavailable in the shared repository: clinical-c36-slide-49.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *Activation mapping, ablation termination, and device examples.*
 
 ## Case integration

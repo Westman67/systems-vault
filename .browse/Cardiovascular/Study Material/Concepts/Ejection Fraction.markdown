@@ -13,7 +13,7 @@ fraction of heart failure is what [cardiac glycosides](Cardiac%20Glycosides.mark
 ## In Cardiac Cycle
 
 
-*(image unavailable in the shared repository: Stroke volume & ejection fraction.webp)*
+*(figure not included in the shared copy: Stroke volume & ejection fraction.webp)*
 *SV = EDV − ESV; EF = SV ÷ EDV, restated as a simple visual.*
 $$EF = \frac{\text{Stroke volume}}{\text{LV end-diastolic volume}}$$
 
@@ -68,7 +68,7 @@ Echo is the routine bedside tool for **EF (SV/EDV)**, computed from chamber volu
 [standard views](Echocardiographic%20Views.markdown); **3D imaging** improves volumetric accuracy over geometric 2D
 estimates. EF is the standard measure of systolic function and the HFrEF/HFpEF divide (see [Heart Failure](Heart%20Failure.markdown)).
 
-*(image unavailable in the shared repository: PV Loop Normal.webp)*
+*(figure not included in the shared copy: PV Loop Normal.webp)*
 *The normal LV pressure-volume loop — EF = SV/EDV read directly off it.*
 
 ## In Clinical Cardiology (C15)

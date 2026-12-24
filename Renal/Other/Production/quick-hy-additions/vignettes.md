@@ -1,3 +1,12 @@
+---
+title: Renal - Quick HY Vignettes Production Draft
+type: production-log
+system: Renal
+status: complete
+cssclasses:
+  - study-guide
+---
+
 ## 1
 | Clue | Diagnosis | Discriminator |
 |---|---|---|

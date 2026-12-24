@@ -37,7 +37,7 @@ Picornaviruses are small, **naked icosahedral** virions enclosing a **single-str
 | **Enteroviruses** | **Acid-stable**; resists detergents, 70% ethanol, phenolics (inactivated by formaldehyde, chlorine) | **Fecal-oral** (diapers, food/water, hands, fomites, aerosols); replicates in oropharynx & gut | Poliovirus (1–3), Coxsackie A (23), Coxsackie B (6), Echovirus (33), EV-D68, 70, 71, 72 (HAV) |
 | **Rhinoviruses** | **Acid-labile**; replicates poorly **>33°C** | Unwashed hands & fomites (early Fall / late Spring); nasal mucosa (**ICAM-1**) | `>100` serotypes; **#1 cause of the common cold** |
 
-<img src="../../../Microbiology/Other/Media/Sketchy-Picornaviridae-Overview.webp" alt="Sketchy-Picornaviridae-Overview">
+*(figure not included in the shared copy: Sketchy-Picornaviridae-Overview.webp)*
 
 ## Enteroviruses and Rhinoviruses
 
@@ -69,7 +69,7 @@ Three poliovirus serotypes exist (types 1 and 3 still circulate; wild **type 2**
   - **EV71:** Causes HFMD plus CNS meningitis, encephalitis, and paralysis (large global outbreaks since 1971 CA isolation).
   - **EV72:** Hepatitis A (`MB35`). Also note Aichi virus and human parechovirus 1 as picornaviral GI agents.
 
-<img src="../../../Microbiology/Other/Media/Sketchy-Coxsackievirus-A-and-B.webp" alt="Sketchy-Coxsackievirus-A-and-B">
+*(figure not included in the shared copy: Sketchy-Coxsackievirus-A-and-B.webp)*
 
 ### Rhinoviruses (`Common Cold`)
 
@@ -95,9 +95,9 @@ Reoviridae (isolated by Albert Sabin in 1959) possess a double-layered naked ico
 - Rotavirus ("wheel"): Six groups (**A–F** via **VP6** group antigen; Group A predominates globally, Group B in Chinese adult outbreaks, Group C sporadic infants). Outer capsid proteins **VP4** and **VP7** elicit neutralizing antibodies. Early/late transcription in enterocytes precedes dsRNA assembly; cell injury plus enteric nervous system activation produces watery secretion.
   - Rotavirus vaccines: **RotaShield** (1998) was **withdrawn in October 1999 due to intussusception**. Two oral live vaccines (`85–98%` effective, 2006) are standard: **Rotarix** (attenuated human monovalent, **2 doses** at `6–24 wk`) and **RotaTeq (RV5)** (5 bovine-human reassortants carrying human VP4/VP7, **3 doses** at 2, 4, and 6 mo).
 
-<img src="../../../Microbiology/Other/Media/Sketchy-Rotavirus-Colorado-Tick-Fever.webp" alt="Sketchy-Rotavirus-Colorado-Tick-Fever">
+*(figure not included in the shared copy: Sketchy-Rotavirus-Colorado-Tick-Fever.webp)*
 
-<img src="../../../Microbiology/Other/Media/Sketchy-Norovirus-Caliciviridae.webp" alt="Sketchy-Norovirus-Caliciviridae">
+*(figure not included in the shared copy: Sketchy-Norovirus-Caliciviridae.webp)*
 
 ## Navigation
 

@@ -75,7 +75,7 @@
   - Late-onset (**7–90 days**): Horizontal transmission presenting predominantly with meningitis. Main virulence factor is its polysaccharide capsule (vaccine focus in `MB8`).
 - *Streptococcus pneumoniae*: Strictly human nasopharyngeal colonizer (**20–40%** carriage) migrating via eustachian tube (**otitis media** ~30% of cases, sinusitis), lower airway (#1 bacterial CAP), or bloodstream/sinuses (meningitis). Risk factors include smoking, post-**influenza** ciliary injury, and **asplenia** / sickle cell (not late C8 complement deficiency).
 
-<img src="../../../Microbiology/Other/Media/Bacterial-Meningitis-Causes-by-Age.webp" width="420" alt="Bacterial-Meningitis-Causes-by-Age">
+*(figure not included in the shared copy: 420)*
 
 *Age-stratified etiology of bacterial meningitis linking neonatal Group B Streptococcus and adult Streptococcus pneumoniae.*
 

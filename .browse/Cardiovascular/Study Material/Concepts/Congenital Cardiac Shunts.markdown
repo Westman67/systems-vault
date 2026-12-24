@@ -12,10 +12,10 @@
 > Supplemental visual-library entry. Congenital heart disease has not yet been formally completed
 > in the lecture sequence, so these images remain supplemental rather than being assigned to C37.
 
-*(image unavailable in the shared repository: LEFT-TO-RIGHT SHUNTS Congenital.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental left-to-right shunt mnemonic (VSD, ASD and PDA).*
 
-*(image unavailable in the shared repository: RIGHT-TO-LEFT SHUNTS Congential.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental right-to-left shunt mnemonic.*
 
 ## C39 framework
@@ -26,7 +26,7 @@ acyanotic but can cause pulmonary overcirculation and eventually [Eisenmenger
 reversal](Eisenmenger%20Syndrome.markdown). Right-to-left or parallel lesions cause systemic desaturation when pulmonary flow or mixing is
 inadequate.
 
-*(image unavailable in the shared repository: clinical-c39-slide-020.webp)*
+*(figure not included in the shared copy: 1400)*
 *C39 professor classification of congenital lesions.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -37,25 +37,25 @@ inadequate.
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Approach to neonatal cyanosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Approach to neonatal cyanosis.*
 
-*(image unavailable in the shared repository: Cardiac shunts & the development of Eisenmenger syndrome.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Cardiac shunts & the development of Eisenmenger syndrome.*
 
-*(image unavailable in the shared repository: Classically cyanotic & acyanotic congenital heart defects.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Classically cyanotic & acyanotic congenital heart defects.*
 
-*(image unavailable in the shared repository: Comparison of common features of VSD and ASD.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Comparison of common features of VSD and ASD.*
 
-*(image unavailable in the shared repository: Cyanosis in children.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Cyanosis in children.*
 
-*(image unavailable in the shared repository: Ductal-dependent congenital heart defects copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Ductal-dependent congenital heart defects.*
 
-*(image unavailable in the shared repository: Ductal-dependent congenital heart defects.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Ductal-dependent congenital heart defects.*
 
 | Supplemental lesion | Dominant overload | Ventricle primarily affected |
@@ -65,18 +65,18 @@ inadequate.
 | PDA | Volume | Left |
 | Aortic coarctation | Pressure | Left |
 
-Source visual: Hemodynamic effects of common congenital heart defects.webp
+Source visual: *(figure not included in the shared copy: Hemodynamic effects of common congenital heart defects.webp)*
 
-*(image unavailable in the shared repository: Left-to-right cardiac shunts & Eisenmenger syndrome.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Left-to-right cardiac shunts & Eisenmenger syndrome.*
 
-*(image unavailable in the shared repository: Left-to-right cardiac shunts & volume overload copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Left-to-right cardiac shunts & volume overload.*
 
-*(image unavailable in the shared repository: Left-to-right cardiac shunts & volume overload.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Left-to-right cardiac shunts & volume overload.*
 
-*(image unavailable in the shared repository: Overview of acyanotic CHDs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Overview of acyanotic CHDs.*
 
 <!-- cardio-pictures-2026-08-12:end -->

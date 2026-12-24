@@ -23,7 +23,7 @@ rises during systole — i.e. **to prevent regurgitation**.
 
 **First Aid:** p. 288
 
-*(image unavailable in the shared repository: cycle-valve-anatomy-chordae.webp)*
+*(figure not included in the shared copy: cycle-valve-anatomy-chordae.webp)*
 *Cardiac valve anatomy — chordae tendineae tether the AV valve leaflets to the papillary muscles.*
 
 ## Appears in

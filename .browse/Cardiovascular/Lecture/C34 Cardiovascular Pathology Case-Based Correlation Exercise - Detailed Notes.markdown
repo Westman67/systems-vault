@@ -28,18 +28,18 @@
 **Image 1** (gross) and **Image 2** (low-power histology) show large, friable vegetations on the
 mitral valve; **Images 3–4** (high-power histology) show the vegetation substance.
 
-*(image unavailable in the shared repository: path-c34-ie-gross-vegetation.webp)*
+*(figure not included in the shared copy: path-c34-ie-gross-vegetation.webp)*
 *Case 1, Image 1 — gross mitral valve vegetations: bulky, irregular, tan-brown friable material
 along the line of valve closure.*
 
-*(image unavailable in the shared repository: path-c34-ie-lowpower-valve.webp)*
+*(figure not included in the shared copy: path-c34-ie-lowpower-valve.webp)*
 *Case 1, Image 2 — low-power valve histology: fibrin/platelet vegetation with an inflammatory
 infiltrate superimposed on the valve leaflet.*
 
-*(image unavailable in the shared repository: path-c34-ie-highpower-valve1.webp)*
+*(figure not included in the shared copy: path-c34-ie-highpower-valve1.webp)*
 *Case 1, Image 3 — high-power valve histology: the fibrin/inflammatory vegetation surface.*
 
-*(image unavailable in the shared repository: path-c34-ie-highpower-valve2.webp)*
+*(figure not included in the shared copy: path-c34-ie-highpower-valve2.webp)*
 *Case 1, Image 4 — high-power valve histology, a second field: dense inflammatory infiltrate
 within the vegetation.*
 
@@ -77,7 +77,7 @@ bacteria within the biofilm are not killed by β-lactams.
 **Image 5** — an intramyocardial vessel containing an intraluminal embolus, bland in appearance
 (no organisms/significant inflammation) — most likely originating from the valvular vegetation.
 
-*(image unavailable in the shared repository: path-c34-ie-embolus-vessel.webp)*
+*(figure not included in the shared copy: path-c34-ie-embolus-vessel.webp)*
 *Case 1, Image 5 — bland intraluminal embolus within an intramyocardial vessel, embolized from
 the valvular vegetation.*
 
@@ -85,14 +85,14 @@ the valvular vegetation.*
 survival of interstitial cells, secondary to the microembolism (the same process often seen at the
 margins of larger infarcts, the "marginal zone").
 
-*(image unavailable in the shared repository: path-c34-ie-myocytolysis.webp)*
+*(figure not included in the shared copy: path-c34-ie-myocytolysis.webp)*
 *Case 1, Image 6 — myocytolysis, a microscopic ischemic focus from microembolism.*
 
 **Image 7** — a **myocardial abscess**, most likely from **septic** microembolism from the
 valvular vegetation (in contrast to Image 6's *non-septic* microthromboembolism — both septic and
 sterile emboli can originate from infective endocarditis's valve lesions).
 
-*(image unavailable in the shared repository: path-c34-ie-myocardial-abscess.webp)*
+*(figure not included in the shared copy: path-c34-ie-myocardial-abscess.webp)*
 *Case 1, Image 7 — myocardial abscess from septic microembolism.*
 
 ### Clinical picture and diagnosis
@@ -126,19 +126,19 @@ immunocompetent people.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Infective endocarditis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental infective-endocarditis overview.*
 
-*(image unavailable in the shared repository: Clinical features of infective endocarditis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Clinical features of infective endocarditis.*
 
-*(image unavailable in the shared repository: Endocarditis classified by location of valves involved.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Endocarditis classified by location of valves involved.*
 
-*(image unavailable in the shared repository: Endocarditis classified by type of valve involved and clinical course.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Endocarditis classified by type of valve involved and clinical course.*
 
-*(image unavailable in the shared repository: Infective endocarditis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Infective endocarditis.*
 
 ## Case 2 — Chronic rheumatic heart disease (fatal mitral stenosis)
@@ -146,15 +146,15 @@ immunocompetent people.
 A 54-year-old woman, admitted for work-up toward possible cardiac surgery, died suddenly and
 unexpectedly shortly after hospital arrival; autopsy performed.
 
-*(image unavailable in the shared repository: path-c34-rhd-gross-la-mv.webp)*
+*(figure not included in the shared copy: path-c34-rhd-gross-la-mv.webp)*
 *Case 2, Image 8 — left atrium and mitral valve viewed from above: thickened, fibrotic, fish-
 mouth-narrowed orifice.*
 
-*(image unavailable in the shared repository: path-c34-rhd-dissected-mv1.webp)*
+*(figure not included in the shared copy: path-c34-rhd-dissected-mv1.webp)*
 *Case 2, Image 9 — the dissected mitral valve: thickened, shortened chordae and leaflets with
 commissural fusion.*
 
-*(image unavailable in the shared repository: path-c34-rhd-dissected-mv2.webp)*
+*(figure not included in the shared copy: path-c34-rhd-dissected-mv2.webp)*
 *Case 2, Image 10 — a second dissected view, same valve.*
 
 **Diagnosis:** rheumatic heart disease with **chronic recurrent mitral valvulitis resulting in
@@ -167,7 +167,7 @@ pulmonary artery, enlarged left atrium, and enlarged right ventricle.
 dilatation**, meaning it was never subjected to the volume overload that significant mitral
 regurgitation would have produced. This is **pure mitral stenosis**.
 
-*(image unavailable in the shared repository: path-c34-rhd-gross-rv.webp)*
+*(figure not included in the shared copy: path-c34-rhd-gross-rv.webp)*
 *Case 2, Image 11 — gross right ventricle, hypertrophied — consistent with pulmonary hypertension
 from the mitral obstruction, not with a volume-overload (regurgitant) process.*
 
@@ -176,11 +176,11 @@ develops from partial obstruction of flow at the mitral valve — confirming the
 conclusion (pure stenosis, not mixed with insufficiency) drawn from the normal-sized left
 ventricle.
 
-*(image unavailable in the shared repository: path-c34-rhd-aschoff-low.webp)*
+*(figure not included in the shared copy: path-c34-rhd-aschoff-low.webp)*
 *Case 2, Image 12 — an Aschoff body in the myocardium: a perivascular nodular collection of
 activated macrophages, the pathognomonic lesion of acute rheumatic fever.*
 
-*(image unavailable in the shared repository: path-c34-rhd-aschoff-high.webp)*
+*(figure not included in the shared copy: path-c34-rhd-aschoff-high.webp)*
 *Case 2, Image 13 — higher power of a similar focus, with hemorrhage/red cells nearby.*
 
 **Histopathology:** these images show **Aschoff bodies** — see [Rheumatic Fever](../Study%20Material/Concepts/Rheumatic%20Fever.markdown) for the full
@@ -197,7 +197,7 @@ some frequency in atrial appendages removed during valve surgery for chronic dis
 
 ## Case 3 — Acute myocardial infarction with rupture
 
-*(image unavailable in the shared repository: path-c34-mi-gross-rupture.webp)*
+*(figure not included in the shared copy: path-c34-mi-gross-rupture.webp)*
 *Case 3, Image 14 — cross-section of the heart: a pale area of recent lateral-wall infarction with
 a full-thickness myocardial rupture, hemorrhage dissecting to the epicardial surface.*
 
@@ -208,22 +208,22 @@ tensile strength), though it can occur anywhere from day 1 to day 7.
 
 **Histologic timeline, matched to these images:**
 
-*(image unavailable in the shared repository: path-c34-mi-coag-necrosis-med.webp)*
+*(figure not included in the shared copy: path-c34-mi-coag-necrosis-med.webp)*
 *Case 3, Image 15 — coagulative necrosis of cardiac muscle, medium power; viable myocardium at
 the image margin. Well-developed coagulative necrosis is typically seen by ~24 hours
 post-infarction.*
 
-*(image unavailable in the shared repository: path-c34-mi-coag-necrosis-high.webp)*
+*(figure not included in the shared copy: path-c34-mi-coag-necrosis-high.webp)*
 *Case 3, Image 16 — the same process at high power, with contraction bands visible.*
 
-*(image unavailable in the shared repository: path-c34-mi-acute-inflammation-med.webp)*
+*(figure not included in the shared copy: path-c34-mi-acute-inflammation-med.webp)*
 *Case 3, Image 17 — coagulative necrosis with associated acute (neutrophilic) inflammation,
 medium power; peak inflammation occurs between days 1–3 post-infarction.*
 
-*(image unavailable in the shared repository: path-c34-mi-acute-inflammation-high.webp)*
+*(figure not included in the shared copy: path-c34-mi-acute-inflammation-high.webp)*
 *Case 3, Image 18 — the same acute inflammatory infiltrate at high power.*
 
-*(image unavailable in the shared repository: path-c34-mi-granulation-tissue.webp)*
+*(figure not included in the shared copy: path-c34-mi-granulation-tissue.webp)*
 *Case 3, Image 19 — granulation tissue (fibroblastic proliferation with new small vessels) —
 a later-stage healing response.*
 

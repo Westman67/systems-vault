@@ -51,7 +51,7 @@ Ca²⁺ → [Calmodulin](Calmodulin.markdown) → [MLCK](Myosin%20Light%20Chain%
 Its Ca²⁺ comes mainly from [IP₃-mediated SR release](Receptor-Dependent%20Calcium%20Release.markdown) rather than
 CICR. See [Smooth Muscle Contractile Apparatus](Smooth%20Muscle%20Contractile%20Apparatus.markdown).
 
-*(image unavailable in the shared repository: muscle-ec-coupling.webp)*
+*(figure not included in the shared copy: muscle-ec-coupling.webp)*
 *Cardiac E-C coupling — Ca²⁺-induced Ca²⁺ release linking the AP to the contractile machinery.*
 
 ## Appears in

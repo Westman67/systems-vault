@@ -127,7 +127,7 @@
     - Pamidronate and alendronate differ from etidronate by nitrogen-containing side chains, and alendronate was an important step because it could be given orally
     - Osteomalacia is defective mineralization of osteoid, while osteoporosis is reduced bone quantity
 
-*(image unavailable in the shared repository: Bisphosphonate Structures - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E19 · Structures of pyrophosphoric acid, etidronate, pamidronate, and alendronate, RLS p. 12*
 
@@ -185,11 +185,11 @@
 - The prevalence graph shows ONJ rising with duration of oral bisphosphonate use, especially after about 4 years
     - Read approximately from the graph, prevalence is near 0% at 1 to 1.9 years, about 0.05% at 2 to 3.9 years, and about 0.2% at 4 or more years
 
-*(image unavailable in the shared repository: Osteonecrosis of the Jaw - Clinical Photo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E19 · Osteonecrosis of the jaw near a tooth extraction site in a patient on a bisphosphonate, RLS p. 14*
 
-*(image unavailable in the shared repository: ONJ Prevalence by Oral Bisphosphonate Duration - Diagram.webp)*
+*(figure not included in the shared copy: 300)*
 
 *Lecture Slides Photos, E19 · Prevalence of osteonecrosis of the jaw by duration of oral bisphosphonate use, RLS p. 22*
 

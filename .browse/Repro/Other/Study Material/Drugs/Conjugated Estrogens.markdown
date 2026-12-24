@@ -15,7 +15,7 @@ Gut bacteria remove the sulfate and the lower GI tract absorbs estrone and equil
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(image unavailable in the shared repository: Estrone Estrone Sulfate and Equilin Sulfate Structures - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Estrone and its sulfate forms, RLS p. 17*
 

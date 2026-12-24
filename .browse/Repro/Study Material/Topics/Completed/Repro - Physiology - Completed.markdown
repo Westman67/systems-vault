@@ -165,15 +165,15 @@ flowchart TD
 
 *Lecture Slides Photos, R1 · Synthesis of ovarian progesterone in the luteal phase, RLS p. 25*
 
-*(image unavailable in the shared repository: Estrogen synthesis - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R1 · Diagram · Estrogen synthesis*
 
-*(image unavailable in the shared repository: Physiological effects of LH and FSH - Table.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R1 · Table · Physiological effects of LH and FSH*
 
-*(image unavailable in the shared repository: Overview of female sex hormones - Table.webp)*
+*(figure not included in the shared copy: 600)*
 
 *3rd Party, R1 · Table · Overview of female sex hormones*
 
@@ -225,7 +225,7 @@ flowchart TD
 
 *Lecture Slides Photos, R2 · Sertoli cells, Leydig cells, and seminiferous tubules, RLS p. 11*
 
-*(image unavailable in the shared repository: Spermiogenesis - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R2 · Diagram · Spermiogenesis*
 
@@ -374,7 +374,7 @@ flowchart TD
 
 *Lecture Slides Photos, R4 · Menopause leads to osteoporosis, RLS p. 17, source Cecil Essentials of Medicine ch. 75, the source slide clips some edge labels*
 
-*(image unavailable in the shared repository: Menopausal changes due to decreased estrogen - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R4 · Diagram · Menopausal changes due to decreased estrogen*
 
@@ -579,19 +579,19 @@ flowchart TD
 
 *3rd Party, R5 · Table · Maternal cardiopulmonary adaptations to pregnancy*
 
-*(image unavailable in the shared repository: Pulmonary changes in pregnancy - Table.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R5 · Table · Pulmonary changes in pregnancy*
 
-*(image unavailable in the shared repository: Lung volume changes in pregnancy - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *3rd Party, R5 · Diagram · Lung volume changes in pregnancy*
 
-*(image unavailable in the shared repository: Renal adaptations during pregnancy - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R5 · Diagram · Renal adaptations during pregnancy*
 
-*(image unavailable in the shared repository: Hematologic changes of pregnancy - Table.webp)*
+*(figure not included in the shared copy: 340)*
 
 *3rd Party, R5 · Table · Hematologic changes of pregnancy*
 
@@ -670,7 +670,7 @@ flowchart TD
 
 *Lecture Slides Photos, R5 · Lactation is blocked in pregnancy and starts after delivery, RLS p. 32*
 
-*(image unavailable in the shared repository: Mammary Gland Structure and Milk Ejection - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *Lecture Slides Photos, R5 · Mammary gland structure and milk ejection, RLS p. 33*
 
@@ -858,7 +858,7 @@ flowchart TD
 - Subnuclear secretory vacuoles with a piano-key pattern are an important recognition feature of early secretory endometrium. [R9 Lecture Slides p. 18] <!-- emphasis-id:R9-EMPH-05 -->
 <!-- exam-guidance:R9:emphasized:end -->
 
-*(image unavailable in the shared repository: Normal Ovary Follicle Stages - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R11 · Follicle stages within the ovary, RLS p. 36*
 
@@ -887,7 +887,7 @@ flowchart TD
 - The menstrual cycle is heavily tested and will be taught in depth by others. [R11 Transcript p. 12] <!-- emphasis-id:R11-EMPH-02 -->
 <!-- exam-guidance:R11:emphasized:end -->
 
-*(image unavailable in the shared repository: Menstrual Cycle Hormones and Endometrium - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R11 · Hormones, follicle, and endometrium across the cycle, RLS p. 34*
 
@@ -925,7 +925,7 @@ flowchart TD
 - Expect a board question on how puberty starts, whose answer is pulsatile GnRH release overnight. [R14.2 Transcript p. 20] <!-- emphasis-id:R14.2-EMPH-06 -->
 <!-- exam-guidance:R14.2:emphasized:end -->
 
-*(image unavailable in the shared repository: Adrenarche vs Gonadarche Hormonal Axes - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R13 · The two hormonal systems of puberty, RLS p. 3*
 

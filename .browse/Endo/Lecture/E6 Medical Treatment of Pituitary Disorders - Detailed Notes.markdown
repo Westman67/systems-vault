@@ -36,7 +36,7 @@
     - The PVN mainly makes oxytocin for uterine contraction and milk letdown
     - The SON mainly makes ADH, which conserves free water in the kidney, covered in the renal module
 
-*(image unavailable in the shared repository: Hypothalamic and Pituitary Hormones Overview - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E6 · Hypothalamic and pituitary hormones with DT and D markers, RLS p. 2*
 
@@ -267,7 +267,7 @@
 |---|---|
 | Leukocyte accumulation<br>Decreased leukocyte function<br>Monocytopenia and eosinopenia<br>Decreased complement components<br>Decreased histamine-mediated reactions | Decreased lymphocyte and monocyte function<br>Lymphocytopenia and monocytopenia<br>Decreased complement levels |
 
-*(image unavailable in the shared repository: Corticosteroid Anti-inflammatory and Immunosuppressive Effects - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E6 · Anti-inflammatory and immunosuppressive effects of corticosteroids, RLS p. 14*
 
@@ -287,7 +287,7 @@
     - FSH has 203 amino acids in both subunits and hCG has 237
     - The colored regions of the structure illustrations mark the alpha and beta subunits
 
-*(image unavailable in the shared repository: FSH Protein Structure - Diagram.webp)* *(image unavailable in the shared repository: hCG Protein Structure - Diagram.webp)*
+*(figure not included in the shared copy: 300)* *(figure not included in the shared copy: 300)*
 
 *Lecture Slides Photos, E6 · FSH and hCG ribbon structures, the subunit label text above them is not included, RLS p. 16*
 
@@ -469,14 +469,14 @@ flowchart TD
     - The slide caption says the luteal phase is supported with progesterone injections
         - *Sources RLS p. 25, Lecture Slides p. 26*
 
-*(image unavailable in the shared repository: Controlled Ovarian Stimulation IVF Protocol Timeline - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E6 · Controlled ovarian stimulation timeline across luteal, follicular, and luteal phases, RLS p. 25*
 
 - **Gonadotropin injections, an FSH analog, begin about 2 days after menses and stimulate follicle development, and the poll question used 3 days after the onset of menses**
     - Follicular maturation is monitored by blood estrogen (estradiol) and ultrasound measurement of follicle size
     - Estradiol rises across the days of stimulation, reaching about 3,000 pg/mL by day 10 when hCG is given
-*(image unavailable in the shared repository: Estradiol Rise During IVF Stimulation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E6 · Blood estradiol by day of stimulation, RLS p. 26*
 
@@ -485,7 +485,7 @@ flowchart TD
     - Oocytes are retrieved by ultrasound-guided aspiration before spontaneous follicular rupture
     - Each dark fluid-filled compartment on the transvaginal ultrasound is a follicle, and an aspiration needle on the probe punctures follicles and suctions out the oocytes
     - About 15 follicles may be mature in one cycle
-*(image unavailable in the shared repository: Transvaginal Oocyte Retrieval Illustration - Diagram.webp)* *(image unavailable in the shared repository: Ovarian Follicles Transvaginal Ultrasound - Echo.webp)*
+*(figure not included in the shared copy: 400)* *(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, E6 · Transvaginal oocyte retrieval and ovarian follicles on ultrasound, the device readout text is part of the source image, RLS p. 26*
 
@@ -497,7 +497,7 @@ flowchart TD
     - Hormones from the resulting uteroplacental unit suffice for normal embryonic and fetal development, and exogenous support can then stop
     - The lecturer's aim was to show which options exist and not to give a course on IVF
 
-*(image unavailable in the shared repository: In Vitro Fertilization Steps and Embryo Transfer - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, E6 · IVF steps from oocyte retrieval to embryo transfer, RLS p. 27*
 

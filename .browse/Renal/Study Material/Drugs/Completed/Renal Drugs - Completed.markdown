@@ -168,7 +168,7 @@ flowchart LR
 
 *Schematic · consequences of NKCC2 blockade*
 
-*(image unavailable in the shared repository: R16 RLS p22.webp)*
+*(figure not included in the shared copy: 560)*
 
 *RLS p. 22, R16 · Ion transport across the thick ascending limb cell (Katzung)*
 
@@ -265,7 +265,7 @@ flowchart LR
 - Lower intracellular DCT Na⁺ favors **basolateral Na⁺/Ca²⁺ exchange**, so Ca²⁺ reabsorption rises and urine Ca²⁺ falls
 - Chlorothiazide is the other named class example, and no separate pharmacokinetics are taught here
 
-*(image unavailable in the shared repository: R17 RLS p09.webp)*
+*(figure not included in the shared copy: 560)*
 
 *RLS p. 9, R17 · Ion transport across the distal convoluted tubule with PTH influence (Katzung)*
 
@@ -741,7 +741,7 @@ flowchart LR
 - One option within a wider CKD strategy that also includes SGLT2 inhibitors, finerenone, and sparsentan
 - Not an individual treatment order
 
-*(image unavailable in the shared repository: R31 RLS p12.webp)*
+*(figure not included in the shared copy: 600)*
 
 *RLS p. 12, R31 · Change in albuminuria versus hazard ratio for the renal end point and ESRD (RENAAL analysis)*
 
@@ -792,7 +792,7 @@ flowchart LR
 - Nutritional vitamin D3 (ergocalciferol) is a separate first intervention in the same pathway
 - One option within a wider CKD strategy, not an individual treatment order
 
-*(image unavailable in the shared repository: R31 RLS p18.webp)*
+*(figure not included in the shared copy: 640)*
 
 *RLS p. 18, R31 · CKD mineral and bone pathway with the four listed interventions*
 

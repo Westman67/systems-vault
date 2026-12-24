@@ -16,7 +16,7 @@ maternal abdomen).
 Built on [Ultrasound Physics](Ultrasound%20Physics.markdown) and the [piezoelectric transducer](Ultrasound%20Transducer%20and%20Piezoelectric%20Effect.markdown);
 read through [standard views](Echocardiographic%20Views.markdown) and [Doppler](Doppler%20Echocardiography.markdown).
 
-*(image unavailable in the shared repository: echo-transducer.webp)*
+*(figure not included in the shared copy: echo-transducer.webp)*
 *The transducer: piezoelectric crystals behind the matching/backing layers.*
 
 ## Appears in

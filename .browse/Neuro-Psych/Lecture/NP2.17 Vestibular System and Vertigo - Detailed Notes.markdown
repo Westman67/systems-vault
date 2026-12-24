@@ -23,7 +23,7 @@
 
 Head motion comprises three translational axes (forward/backward $x$, left/right $y$, up/down $z$) and three rotational axes (roll around $x$, pitch around $y$, yaw around vertical $z$). Embedded in the petrous temporal bone, five end-organs per side provide complete 3D motion encoding via bipolar CN VIII afferents whose cell bodies lie in **Scarpa's (vestibular) ganglion** (distinct from the cochlear spiral ganglion). Sudden unilateral vestibular loss produces severe vertigo, postural collapse, and rolling, though visual and somatosensory compensation restores near-normal equilibrium over several weeks.
 
-*(image unavailable in the shared repository: Sensory-region-of-membranous-labryinth.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Sensory epithelia of the membranous labyrinth: utricular and saccular maculae (gravity and linear acceleration) and the three cristae ampullares (angular acceleration).*
 

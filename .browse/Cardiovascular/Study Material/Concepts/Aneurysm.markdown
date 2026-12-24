@@ -23,12 +23,12 @@ rupture-prone. **Shape:** fusiform, saccular, or cylindroid.
 
 **Dissecting aneurysms** are a distinct mechanism — see [Aortic Dissection](Aortic%20Dissection.markdown).
 
-*(image unavailable in the shared repository: path-atherosclerotic-aaa-gross.webp)*
+*(figure not included in the shared copy: path-atherosclerotic-aaa-gross.webp)*
 
-*(image unavailable in the shared repository: path-berry-aneurysm-circle-of-willis.webp)*
+*(figure not included in the shared copy: path-berry-aneurysm-circle-of-willis.webp)*
 *Multiple congenital berry aneurysms on the circle of Willis — the exception to "true aneurysms rarely rupture."*
 
-*(image unavailable in the shared repository: path-mycotic-aneurysm-gross.webp)*
+*(figure not included in the shared copy: path-mycotic-aneurysm-gross.webp)*
 *A mycotic (infected, not fungal) aneurysm of the splanchnic vasculature — most often seeded by septic emboli from infective endocarditis.*
 *A fusiform atherosclerotic abdominal aortic aneurysm.*
 
@@ -42,19 +42,19 @@ this source), and consideration when the aorta is >4 cm and aortic-valve replace
 needed. At-risk patients undergo serial TTE, CTA or MRA. Beta blockade and possibly losartan are
 presented as ways to limit progressive aortic-matrix deterioration in Marfan/bicuspid disease.
 
-*(image unavailable in the shared repository: clinical-c37-slide-11.webp)*
+*(figure not included in the shared copy: 1400)*
 *C37 professor slide — surveillance and elective-repair decision path in Marfan syndrome and bicuspid aortic valve.*
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: Aortic aneurysm.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures visual — thoracic and abdominal aortic aneurysm patterns; C37 professor thresholds remain first-line.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Types of aneurysms.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Types of aneurysms.*
 
 ## Retrieval prompts

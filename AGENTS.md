@@ -4,7 +4,7 @@ This directory (`/Users/chriselwell/Desktop/Systems Vault/Systems Vault`) is the
 
 ## Scope & completed systems
 - Workflows are **module-neutral**: accept any future course block without hardcoded system allowlists, lecture prefixes, or image paths. Resolve the new block's exact name, external source root, and external pictures root explicitly.
-- Completed blocks: **Cardiovascular** (imported review library; no prospective manifests), **Pulmonary** (38 lectures), **Renal** (41 lectures), **Repro** (36 lectures), and **Endo** (47 lectures/Bricks: E0–E25, E27–E32, E34–E36, EX.1–EX.12).
+- Completed blocks (9 systems, 339 lectures): **Cardiovascular** (45 lectures), **Pulmonary** (39 lectures), **Renal** (41 lectures), **Repro** (36 lectures), **Endo** (47 lectures/Bricks: E0–E25, E27–E32, E34–E36, EX.1–EX.12), **Heme-Onc** (26 lectures), **Neuro-Psych** (43 lectures), **Immunology** (24 lectures), and **Microbiology** (38 lectures).
 - Keep all professor source files (RLS, Lecture Slides, transcripts, Scholar Rx Bricks) **external and read-only**.
 
 ## Next-block lean 5-layer architecture (mandatory for all new blocks)

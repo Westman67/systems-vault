@@ -33,15 +33,15 @@ Compare [Aortic Regurgitation](Aortic%20Regurgitation.markdown); a valve may be 
 
 **First Aid:** pp. 293, 296
 
-*(image unavailable in the shared repository: PV Loop Aortic Stenosis.webp)*
+*(figure not included in the shared copy: PV Loop Aortic Stenosis.webp)*
 *Pressure-overload loop*
 
-*(image unavailable in the shared repository: Cardiac Pressure Curve-Aortic Stenosis.webp)*
+*(figure not included in the shared copy: Cardiac Pressure Curve-Aortic Stenosis.webp)*
 *LV–aortic systolic pressure gradient*
 
-*(image unavailable in the shared repository: Aortic Stenosis BP Time Graph.webp)*
+*(figure not included in the shared copy: Aortic Stenosis BP Time Graph.webp)*
 
-*(image unavailable in the shared repository: Aortic Stenosis BP Time Graph vs Normal.webp)*
+*(figure not included in the shared copy: Aortic Stenosis BP Time Graph vs Normal.webp)*
 *Same tracing beside the normal cycle — the shaded LV-aortic systolic pressure gradient is the stenosis signature, absent from the normal panel.*
 *Aortic stenosis pressure trace — high LV systolic pressure, low aortic pressure (gradient).*
 
@@ -59,20 +59,20 @@ sounds are louder with inspiration).
 
 ## In Cardiovascular Pathology (C28)
 
-*(image unavailable in the shared repository: Bicuspid aortic valve disease.webp)*
+*(figure not included in the shared copy: Bicuspid aortic valve disease.webp)*
 *Normal tri-leaflet vs. bicuspid aortic valve — conjoined cusps, raphe, and single-cusp
 appearance, matching the gross-pathology raphe discussion above.*
 
-*(image unavailable in the shared repository: Aortic stenosis.webp)*
+*(figure not included in the shared copy: Aortic stenosis.webp)*
 *One-slide clinical summary — causes, manifestations, exam findings, and management.*
 
-*(image unavailable in the shared repository: Pathogenesis of calcific aortic valve disease.webp)*
+*(figure not included in the shared copy: Pathogenesis of calcific aortic valve disease.webp)*
 *A proposed active, atherosclerosis-like mechanism for calcific AS (endothelial dysfunction → oxidized
 LDL → macrophage/cytokine recruitment → osteoblast-like differentiation → calcification) — more granular
 than the lecture’s own “akin to atherosclerosis” framing, shown here as the general mechanism this
 research area proposes.*
 
-*(image unavailable in the shared repository: Transcatheter aortic valve implantation.webp)*
+*(figure not included in the shared copy: Transcatheter aortic valve implantation.webp)*
 *TAVR — catheter-delivered valve positioned across the diseased native valve, expanded in place.*
 
 **Etiology:** overwhelmingly **acquired** — **senile calcific AS** (most common; ages 70s–80s;
@@ -87,7 +87,7 @@ calcification with intact commissures; **rheumatic AS adds commissural fusion**;
 single leaflet with a teardrop orifice; bicuspid AS typically shows unequal cusp sizes and a **raphe**
 (a ridge from a failure of apoptosis during leaflet separation).
 
-*(image unavailable in the shared repository: path-c28-as-etiology-comparison-gross.webp)*
+*(figure not included in the shared copy: path-c28-as-etiology-comparison-gross.webp)*
 *Senile calcific vs. unicuspid vs. rheumatic vs. bicuspid AS — distinguishing gross features.*
 
 **Pathophysiology:** pressure overload drives **concentric LV hypertrophy** (parallel sarcomere
@@ -97,14 +97,14 @@ cause angina. Insidious, typically decades-long progression; cardiac output even
 **“fixed”** — unable to rise with physiologic demand — and the hypertrophied ventricle eventually dilates
 into systolic failure.
 
-*(image unavailable in the shared repository: path-c28-as-concentric-lvh-histology.webp)*
+*(figure not included in the shared copy: path-c28-as-concentric-lvh-histology.webp)*
 *Concentric LVH — expanded myocyte cytoplasm and enlarged, boxcar-shaped nuclei vs. normal at left.*
 
 **Natural history:** symptoms (angina, exertional syncope, heart failure — in roughly that order) only
 emerge past a critical stenosis threshold; **heart failure carries the worst prognosis**. Surgical or
 transcatheter (**TAVR**) valve replacement, done before heart failure develops, can be life-saving.
 
-*(image unavailable in the shared repository: path-c28-as-natural-history-survival.webp)*
+*(figure not included in the shared copy: path-c28-as-natural-history-survival.webp)*
 *Survival vs. age — rapidly diverging curves once angina, syncope, or (worst) heart failure develop.*
 
 See C28-1 - Cardiovascular Pathology - Native Valve Disease for the full etiology/histology
@@ -118,7 +118,7 @@ discussion, including the HCM-vs-AS bedside distinction (Valsalva, not handgrip,
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Transcatheter aortic valve implantation copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Transcatheter aortic valve implantation.*
 
 <!-- cardio-pictures-2026-08-12:end -->

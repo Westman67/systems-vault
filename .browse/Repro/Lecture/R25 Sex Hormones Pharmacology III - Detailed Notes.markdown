@@ -39,7 +39,7 @@
     - **They reliably cause gynecomastia, since androgen receptor blockade removes the androgen restraint on breast sensitivity to estrogen, and GnRH analogs reduce it by cutting the testosterone available for conversion to estrogen**
     - They also block adrenal androgens (androstenedione and DHEA), so they are used with a GnRH analog for castration-resistant metastatic prostate cancer
 
-*(image unavailable in the shared repository: ANTIANDROGENS = Androgen receptor (AR) antagonists - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R25 · Antiandrogens with bicalutamide and enzalutamide structures, RLS p. 58*
 
@@ -47,7 +47,7 @@
     - The GnRH superagonist further lowers LH and FSH even when testosterone is minimal, and the lecturer notes many men die of heart disease or other causes with long survival
     - Eventually tumors become resistant and escape these drugs
 
-*(image unavailable in the shared repository: ➢ bicalutamide, nilutamide, enzalutamide used - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R25 · Antiandrogens for castration-resistant prostate cancer, spironolactone, and cyproterone, RLS p. 59*
 
@@ -58,7 +58,7 @@
 - **Abiraterone is a 17-hydroxylase inhibitor for castration-resistant metastatic prostate cancer that blocks both adrenal androgen and cortisol synthesis, so oral prednisone replaces glucocorticoid effects and prevents ACTH and aldosterone increases**
     - Ketoconazole, a systemic antifungal and broad CYP inhibitor, also blocks androgen and corticosteroid synthesis
 
-*(image unavailable in the shared repository: Drugs inhibiting androgen synthesis - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R25 · Spironolactone, ketoconazole, and abiraterone inhibit androgen synthesis, RLS p. 60*
 
@@ -75,7 +75,7 @@
     - They avoid knocking out all androgen effects, so men keep anabolic effects
 - The lecturer's first poll asks which androgen effect is irreversible and accepts deepening of the voice (larynx and vocal cord thickening) as the best answer, with male pattern baldness also not readily reversible
 
-*(image unavailable in the shared repository: Finasteride Structure - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R25 · Finasteride structure, RLS p. 61*
 
@@ -87,7 +87,7 @@
     - Uses are breast cancer treatment (tamoxifen, toremifene), breast cancer prevention (tamoxifen, raloxifene), osteoporosis treatment (raloxifene), infertility (clomiphene), and postmenopausal symptoms (bazedoxifene with conjugated estrogens)
     - **All share the estrogen effect on the liver that raises VTE risk, so avoid them with a personal or family history of VTE**
 
-*(image unavailable in the shared repository: ANTIESTROGENS AROMATASE INHIBITORS All can evoke - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R25 · SERMs and their uses, RLS p. 63*
 
@@ -98,14 +98,14 @@
 | **Raloxifene** | Antagonist, less effective than tamoxifen | Agonist | Minimal agonist, low uterine cancer risk | Prevention of breast cancer in high-risk postmenopausal women, and osteoporosis treatment and prevention |
 | **Clomiphene** | Similar to tamoxifen | Not stated | Not stated | Infertility only, 12 days of therapy raises LH and FSH to induce ovulation |
 
-*(image unavailable in the shared repository: Tamoxifen Potent ER antagonist on breast; effective Rx - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R25 · Tamoxifen and raloxifene, RLS p. 64*
 
 - **Clomiphene blocks estrogen negative feedback so LH and FSH rise and ovulation can follow, and it works in patients with adequate pituitary LH and FSH reserve**
     - The lecturer suggests a quick GnRH test for a gonadotropin pulse before starting, and calls it an inexpensive alternative to in vitro fertilization
 
-*(image unavailable in the shared repository: Clomiphene Similar to tamoxifen but only used for the - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R25 · Clomiphene and bazedoxifene, RLS p. 65*
 
@@ -125,11 +125,11 @@
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors and the androgen to estrogen conversion, RLS p. 66*
 
-*(image unavailable in the shared repository: Letrozole Structure - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R25 · Letrozole structure, RLS p. 66*
 
-*(image unavailable in the shared repository: Exemestane Structure - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R25 · Exemestane structure, RLS p. 57*
 
@@ -137,7 +137,7 @@
     - They have no estrogen agonist effects, so they do not raise VTE or endometrial cancer risk
     - Menopausal complaints resemble tamoxifen, and unlike tamoxifen they markedly raise osteoporosis risk, so bone density is checked and bone-protective therapy given
 
-*(image unavailable in the shared repository: Aromatase inhibitors now considered 1 st -line agents - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R25 · Aromatase inhibitors as first-line therapy and their osteoporosis risk, RLS p. 67*
 
@@ -145,7 +145,7 @@
     - It is given by subcutaneous depot injection for advanced breast cancer resistant to other therapies, a drug of last resort, and would be expected to raise osteoporosis risk
     - Claims that it degrades the receptor by impairing dimerization and nuclear retention are weak, and there is no evidence degradation is needed for potent antagonism
 
-*(image unavailable in the shared repository: Fulvestrant Structure - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R25 · Fulvestrant, an estradiol nucleus with a side chain, RLS p. 68*
 
@@ -160,7 +160,7 @@
     - Misoprostol stimulates uterine contractions that expel the embryo, and dinoprostone (PGE2) as a 1 mg vaginal suppository could be used too
     - After an induced abortion the lecturer says to confirm the products have left the uterus
 
-*(image unavailable in the shared repository: Mifepristone Structure - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R25 · Mifepristone structure, RLS p. 69*
 

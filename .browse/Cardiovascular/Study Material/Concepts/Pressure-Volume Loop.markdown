@@ -37,9 +37,9 @@ without aortic stenosis* · **[Stroke Volume](Stroke%20Volume.markdown)** (loop 
 
 **First Aid:** p. 292
 
-*(image unavailable in the shared repository: PV Loop Normal.webp)*
+*(figure not included in the shared copy: PV Loop Normal.webp)*
 
-*(image unavailable in the shared repository: Cardiac chamber pressures.webp)*
+*(figure not included in the shared copy: Cardiac chamber pressures.webp)*
 *Normal systolic/diastolic pressures in every chamber and great vessel at once — the numeric baseline every PV loop and pressure tracing in this module is read against.*
 *The normal left-ventricular PV loop*
 
@@ -50,16 +50,16 @@ without aortic stenosis* · **[Stroke Volume](Stroke%20Volume.markdown)** (loop 
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: PV Systolic vs Diastolic.webp)*
+*(figure not included in the shared copy: 900)*
 *Pressure-volume patterns contrasting systolic contractile failure with diastolic loss of compliance.*
 
-*(image unavailable in the shared repository: Pressure-volume loops and cardiac cycle.webp)*
+*(figure not included in the shared copy: 900)*
 *Cardiac-cycle phases and preload, afterload, and contractility shifts on the pressure-volume loop.*
 
-*(image unavailable in the shared repository: Pressure-volume loops and valvular disease.webp)*
+*(figure not included in the shared copy: 900)*
 *Pressure-volume changes in aortic stenosis/regurgitation and mitral stenosis/regurgitation.*
 
-*(image unavailable in the shared repository: Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Pressure-volume loops of the left ventricle in systolic and diastolic dysfunction.*
 
 ## Retrieval prompts

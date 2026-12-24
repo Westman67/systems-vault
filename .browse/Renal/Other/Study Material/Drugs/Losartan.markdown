@@ -17,7 +17,7 @@
 - One option within a wider CKD strategy that also includes SGLT2 inhibitors, finerenone, and sparsentan
 - Not an individual treatment order
 
-*(image unavailable in the shared repository: R31 RLS p12.webp)*
+*(figure not included in the shared copy: 600)*
 
 *RLS p. 12, R31 · Change in albuminuria versus hazard ratio for the renal end point and ESRD (RENAAL analysis)*
 

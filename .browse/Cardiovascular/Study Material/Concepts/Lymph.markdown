@@ -39,7 +39,7 @@ the same as interstitial fluid."*
 
 **First Aid:** no entry in the Cardiovascular chapter.
 
-*(image unavailable in the shared repository: lymph-gross-anatomy.webp)*
+*(figure not included in the shared copy: lymph-gross-anatomy.webp)*
 *Lymph is interstitial fluid entering blind-ended lymphatic capillaries.*
 
 ## Appears in

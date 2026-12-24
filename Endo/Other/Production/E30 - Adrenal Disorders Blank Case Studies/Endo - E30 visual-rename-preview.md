@@ -1,3 +1,13 @@
+---
+title: Endo - E30 Visual Rename Preview
+type: production-log
+system: Endo
+lecture_id: E30
+status: complete
+cssclasses:
+  - study-guide
+---
+
 # Visual filename corrections
 
 7 non-destructive corrections to the E30 study-visual export. Source PDFs and image pixels remain unchanged.

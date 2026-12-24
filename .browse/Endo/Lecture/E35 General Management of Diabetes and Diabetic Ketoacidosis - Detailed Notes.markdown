@@ -80,7 +80,7 @@ flowchart TD
 - **Inadequate insulin and acute illness are the major precipitants**
 - Nausea and vomiting are given as the most common presenting symptoms
 
-*(image unavailable in the shared repository: Insulin Versus Counter-Regulatory Hormones - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E35 · Insulin outweighed by glucagon, growth hormone, cortisol, and epinephrine · RLS p. 4*
 
 *Sources Filled pp. 1, 3, RLS pp. 3–4*
@@ -184,7 +184,7 @@ flowchart TD
     - DKA triggers
 - **Prevention matters because high glucose damages vessels silently and damaged tissue does not recover**
 
-*(image unavailable in the shared repository: Hypoglycemia Rescue Supplies and Medical ID - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 *Lecture Slides Photos, E35 · Oral glucose sources, medical ID, continuous monitor, and glucagon products · RLS p. 6*
 
 *Sources Filled pp. 2–3, RLS p. 6*
@@ -282,7 +282,7 @@ $$
 - Exercise raises insulin-independent GLUT4 uptake and may lower insulin need
 - Illness or omitted insulin raises glucose and can bring on DKA
 
-*(image unavailable in the shared repository: Physiologic 24-Hour Insulin and Glucose Profile - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 *Lecture Slides Photos, E35 · Basal and mealtime insulin and glucose over 24 hours, Joslin Diabetes Center · RLS p. 11*
 
 *Sources Filled pp. 5–6, RLS pp. 11–12*
@@ -325,7 +325,7 @@ $$
     - Normal is given as 4.0–5.6%
     - Checking it weekly tells nothing new
 
-*(image unavailable in the shared repository: ADA Glycemic Goals for Nonpregnant Adults - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 *Lecture Slides Photos, E35 · ADA Table 6.3 glycemic goals · RLS p. 13*
 
 *Sources Filled p. 6, RLS p. 13*

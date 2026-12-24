@@ -9,7 +9,7 @@
 >
 > Applies `BP = CO × TPR` to first-tier antihypertensive classes—thiazide-type diuretics (chlorthalidone/HCTZ; ↓Ca²⁺ excretion, gout/hyponatremia/hypokalemia), loop diuretics, K⁺-sparing blockers, ACE inhibitors, ARBs, and aliskiren.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-01.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 About this note**
@@ -28,7 +28,7 @@ progressively damaging vessels and target organs. Lowering blood pressure aims t
 vascular cognitive injury**. Patient education therefore matters: the benefit is delayed, whereas the
 burden and adverse effects of daily medication are immediate.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-04.webp)*
+*(figure not included in the shared copy: 1400)*
 *Hypertension is presented as a complex renovascular disease whose measured pressure reflects severity.*
 
 The lecturer favors **combination therapy** when needed rather than driving one agent to a maximally
@@ -45,7 +45,7 @@ Therapy can therefore reduce:
 - **Vascular resistance** by relaxing arterioles or reducing vasoconstrictor signaling.
 - **Long-term sodium/volume retention** by targeting the kidney and [RAAS](../Study%20Material/Concepts/Renin-Angiotensin-Aldosterone%20System.markdown).
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-10.webp)*
+*(figure not included in the shared copy: 1400)*
 *The physiologic choice of drug starts with the determinants of systemic pressure.*
 
 ### Classification and targets are source-dependent
@@ -67,7 +67,7 @@ risk, comorbidity, age, and tolerability, then use the currently assigned clinic
 The lecture lists the DASH-style pattern, lower sodium intake, weight control, physical activity, and
 moderation of alcohol as interventions that may reduce drug burden and improve control.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-08.webp)*
+*(figure not included in the shared copy: 1400)*
 *Lifestyle measures are not a substitute for indicated pharmacotherapy, but they remain part of every plan.*
 
 ## Primary versus secondary hypertension
@@ -78,7 +78,7 @@ moderation of alcohol as interventions that may reduce drug burden and improve c
   pregnancy-associated hypertension, sleep apnea, drugs/substances, and other identifiable processes.
 - When a reversible driver is present, treating the driver may change the medication strategy.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-14.webp)*
+*(figure not included in the shared copy: 1400)*
 *The slide's secondary-cause checklist supports a targeted history and work-up rather than reflex escalation.*
 
 ## First-tier strategy in the lecture
@@ -93,7 +93,7 @@ Choice and combination depend on the patient's physiology and comorbidities. The
 warns against treating demographic categories as the only determinant; individual response and adverse
 effects still govern titration.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-15.webp)*
+*(figure not included in the shared copy: 1400)*
 *First-tier antihypertensive classes in the supplied deck.*
 
 > [!NOTE]
@@ -101,7 +101,7 @@ effects still govern titration.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Hypertension treatment.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental hypertension-treatment matrix.*
 
 ## Diuretics: lower sodium content, then vascular resistance
@@ -116,7 +116,7 @@ Representative agents in the lecture include **hydrochlorothiazide, chlorthalido
 Low doses are emphasized because escalating the dose increases metabolic and electrolyte toxicity more
 than it improves pressure control.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-18.webp)*
+*(figure not included in the shared copy: 1400)*
 *Thiazide site of action and its role in hypertension.*
 
 ### Loop diuretics
@@ -125,7 +125,7 @@ Loop agents inhibit salt reabsorption in the thick ascending limb and are more p
 The lecture positions them particularly for patients in whom greater volume removal is needed, rather
 than as the default uncomplicated-hypertension drug.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-22.webp)*
+*(figure not included in the shared copy: 1400)*
 *Loop-diuretic site and representative drugs.*
 
 ### Potassium-sparing diuretics
@@ -140,7 +140,7 @@ Two mechanisms appear in the source:
 These drugs are not used merely to normalize a laboratory value when pressure is already controlled;
 the transcript recommends oral potassium replacement when no further antihypertensive effect is needed.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-24.webp)*
+*(figure not included in the shared copy: 1400)*
 *Mineralocorticoid-receptor blockade in the collecting nephron.*
 
 > [!NOTE]
@@ -148,10 +148,10 @@ the transcript recommends oral potassium replacement when no further antihyperte
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Mineralocorticoid Receptor Antagonists.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental MRA hemodynamics.*
 
-*(image unavailable in the shared repository: Mechanism of action- potassium-sparing diuretics.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Mechanisms of mineralocorticoid antagonists and ENaC blockers.*
 
 ### Diuretic adverse-effect logic
@@ -165,7 +165,7 @@ the transcript recommends oral potassium replacement when no further antihyperte
 | **Glucose/lipid changes** | More prominent at higher historical thiazide doses; one reason to favor lower-dose combinations |
 | **Sexual dysfunction** | Can undermine adherence and should be asked about directly |
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-26.webp)*
+*(figure not included in the shared copy: 1400)*
 *Electrolyte toxicity is the central dose-limiting teaching point for diuretics.*
 
 > [!NOTE]
@@ -173,10 +173,10 @@ the transcript recommends oral potassium replacement when no further antihyperte
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Site of action for various diuretics.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Site of action for various diuretics.*
 
-*(image unavailable in the shared repository: Overview of diuretics diagram.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Nephron sites and major effects of diuretic classes.*
 
 ## RAAS inhibition
@@ -184,7 +184,7 @@ the transcript recommends oral potassium replacement when no further antihyperte
 Angiotensin II raises pressure through **vasoconstriction** and promotion of **aldosterone/ADH-mediated
 salt and water retention**. It also participates in maladaptive vascular, renal, and cardiac remodeling.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-30.webp)*
+*(figure not included in the shared copy: 1400)*
 *Angiotensin II links resistance, volume retention, and tissue remodeling.*
 
 ### ACE inhibitors
@@ -202,7 +202,7 @@ Major adverse effects/contraindications in the supplied material:
 - Avoid in **pregnancy**, **bilateral renal-artery stenosis**, prior ACEI angioedema, or significant
   pre-existing hyperkalemia.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-34.webp)*
+*(figure not included in the shared copy: 1400)*
 *ACE-inhibitor adverse effects and contraindications.*
 
 ### Angiotensin receptor blockers
@@ -211,7 +211,7 @@ ARBs block the AT₁ receptor and therefore block the major vasoconstrictor and 
 actions of angiotensin II without inhibiting bradykinin breakdown. They share the key renal, potassium,
 and pregnancy cautions of ACE inhibitors but cause much less cough.
 
-*(image unavailable in the shared repository: cvpharm-c25-26-slide-36.webp)*
+*(figure not included in the shared copy: 1400)*
 *AT₁ receptor blockade preserves the RAAS treatment logic while avoiding the ACE/bradykinin mechanism.*
 
 ## First Aid cross-reference

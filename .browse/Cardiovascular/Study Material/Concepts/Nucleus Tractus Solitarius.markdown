@@ -19,7 +19,7 @@ autonomic output.
 
 **First Aid:** p. 299
 
-*(image unavailable in the shared repository: bp-pressor-depressor.webp)*
+*(figure not included in the shared copy: bp-pressor-depressor.webp)*
 *The reflex NTS integrates: ↑BP → depressor; ↓BP → pressor.*
 
 ## Appears in

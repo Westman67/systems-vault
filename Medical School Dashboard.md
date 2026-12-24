@@ -2,7 +2,7 @@
 title: Medical School Dashboard
 type: medical-vault-dashboard
 status: generated
-generated_at: 2026-12-20T19:39:36-05:00
+generated_at: 2026-12-23T23:01:00-05:00
 cssclasses:
   - study-guide
 ---
@@ -29,6 +29,9 @@ cssclasses:
 | [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | 43 | 43 | 0 | 0 | 7 | 8 notes | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide\|validated]] |
 | [[Immunology/Immunology Hub\|Immunology]] | 24 | 24 | 0 | 0 | 4 | 6 notes | [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide\|validated]] |
 | [[Microbiology/Microbiology Hub\|Microbiology]] | 38 | 38 | 0 | 0 | 6 | 8 notes | [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide\|validated]] |
+
+> [!note] Count conventions
+> `Integration` counts pathway notes (excluding index files). For `Renal`, `Repro`, and `Endo`, individual legacy `Concepts` and `Drugs` counts reflect notes archived in `<System>/Other/Study Material/`; their active `Study Material/` folders keep the lean Comparators and Completed roll-ups.
 
 ## Endo+ study surfaces
 

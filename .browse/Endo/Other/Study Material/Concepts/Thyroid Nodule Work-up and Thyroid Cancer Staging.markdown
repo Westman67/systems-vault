@@ -17,7 +17,7 @@
 - **Thyroglobulin follows treated differentiated cancer and is not a test for a new nodule, and calcitonin and CEA follow medullary cancer**
 - **AJCC staging predicts death and ATA risk predicts recurrence**
 
-*(image unavailable in the shared repository: Thyroid Nodule Test Selection.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 

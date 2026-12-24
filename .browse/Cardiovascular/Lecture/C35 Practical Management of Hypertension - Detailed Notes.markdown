@@ -9,7 +9,7 @@
 >
 > Stresses standardized cuff technique, out-of-office ABPM/HBPM for white-coat, masked, and nocturnal non-dipping patterns, screening secondary hypertension (OSA, primary aldosteronism, renal artery stenosis, pheochromocytoma), and resolving drug side-effect swaps.
 
-*(image unavailable in the shared repository: clinical-c35-slide-01.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 About this note**
@@ -25,7 +25,7 @@ common with age and obesity, and remaining frequently undertreated. Its importan
 risk of stroke, coronary disease, heart failure, kidney injury, and other end-organ damage—not from
 whether a patient currently feels ill.
 
-*(image unavailable in the shared repository: clinical-c35-slide-02.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ## Essential, secondary, and variant patterns
 
@@ -36,7 +36,7 @@ Modifiable associations include obesity, poor diabetes control, tobacco/stimulan
 low potassium, inactivity, and stress; nonmodifiable associations include family history, age, and the
 source's demographic risk observations.
 
-*(image unavailable in the shared repository: clinical-c35-slide-04.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Secondary hypertension
 
@@ -48,17 +48,17 @@ Secondary disease may be reversible if its driver is identified. The lecture gro
   endocrine syndromes.
 - Sleep apnea, coarctation, medications/substances, and pregnancy-related disease.
 
-*(image unavailable in the shared repository: clinical-c35-slide-05.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Consider secondary causes when disease is early, abrupt, unusually severe, resistant, or accompanied by
 a mechanism-specific clue such as hypokalemic metabolic alkalosis.
 
-*(image unavailable in the shared repository: Hypertension Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental etiologic organizer. Use this lecture for current course thresholds, confirmation and treatment rather than inferring management from the image.*
 
 ### White-coat, masked, and isolated systolic hypertension
 
-*(image unavailable in the shared repository: clinical-c35-slide-06.webp)*
+*(figure not included in the shared copy: 1400)*
 
 - **White-coat:** elevated in the clinical setting with normal out-of-office readings.
 - **Masked/concealed:** normal in clinic but elevated at home.
@@ -69,8 +69,8 @@ Ambulatory or carefully performed home measurements help distinguish these patte
 
 ## Correct measurement comes before escalation
 
-*(image unavailable in the shared repository: clinical-c35-slide-07.webp)*
-*(image unavailable in the shared repository: clinical-c35-slide-10.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 The patient should rest, sit with back supported and feet on the floor, avoid talking/moving, and keep the
 supported arm at heart level. Use an appropriate cuff and repeat measurements. Position, recent activity,
@@ -84,17 +84,17 @@ technique and adherence, not just three elevated numbers.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Diagnosis of orthostatic hypotension.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Diagnosis of orthostatic hypotension.*
 
-*(image unavailable in the shared repository: Interpretation of blood pressure readings.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Interpretation of blood pressure readings.*
 
 ## Physiology guides treatment
 
 $$\text{Blood pressure}=\text{cardiac output}\times\text{systemic vascular resistance}$$
 
-*(image unavailable in the shared repository: clinical-c35-slide-12.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Therapy can reduce volume/preload, heart rate/contractility, vascular tone, or the hormonal systems that
 maintain both.
@@ -103,7 +103,7 @@ maintain both.
 
 ### Diuretics
 
-*(image unavailable in the shared repository: clinical-c35-slide-14.webp)*
+*(figure not included in the shared copy: 1400)*
 
 - Thiazides: effective foundational drugs; adverse effects include hypokalemia, hyponatremia, volume
   depletion, and metabolic effects.
@@ -118,11 +118,11 @@ ACE inhibitors/ARBs reduce angiotensin-II effects and aldosterone signaling. The
 renal, diabetes, heart-failure, and coronary contexts. Review creatinine and potassium; avoid ACEI/ARB in
 pregnancy and use caution with renal-artery stenosis.
 
-*(image unavailable in the shared repository: clinical-c35-slide-20.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Calcium-channel blockers
 
-*(image unavailable in the shared repository: clinical-c35-slide-23.webp)*
+*(figure not included in the shared copy: 1400)*
 
 - Dihydropyridines primarily lower arteriolar resistance; edema, flushing, and reflex effects are common
   class consequences.
@@ -135,8 +135,8 @@ The deck reviews beta blockers, alpha blockers, central α₂ agonists, hydralaz
 agents. Their use is often driven by comorbidity or resistant disease rather than uncomplicated first-line
 monotherapy.
 
-*(image unavailable in the shared repository: clinical-c35-slide-26.webp)*
-*(image unavailable in the shared repository: clinical-c35-slide-28.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 Mechanism predicts compensations: direct arteriolar dilation may cause reflex tachycardia and fluid
 retention, so combination therapy is often required.
@@ -146,10 +146,10 @@ retention, so combination therapy is often required.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Hypertension treatment.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental treatment matrix by comorbidity.*
 
-*(image unavailable in the shared repository: First-line antihypertensive medications.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — First-line antihypertensive medications.*
 
 ## Thresholds changed over time
@@ -158,8 +158,8 @@ The case with repeated **138/85 mm Hg** demonstrates that the classification dep
 prehypertension under JNC7, below the JNC8 hypertension threshold, but stage 1 under the 2017 ACC/AHA
 framework.
 
-*(image unavailable in the shared repository: clinical-c35-slide-34.webp)*
-*(image unavailable in the shared repository: clinical-c35-slide-37.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 The slide set also states that the 2025 AHA framework retains a definition of **≥130/80** and a goal
 **<130/80**. These are time-stamped course statements. Lower thresholds increase the number of patients
@@ -174,8 +174,8 @@ labeled hypertensive, which affects prevention, coding, and insurance as well as
 
 ## Lifestyle and absolute risk
 
-*(image unavailable in the shared repository: clinical-c35-slide-53.webp)*
-*(image unavailable in the shared repository: clinical-c35-slide-54.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 The lecture's lifestyle package includes DASH eating, lower sodium, adequate dietary potassium when
 safe, weight/waist reduction, exercise, tobacco cessation, diabetes/lipid control, and moderation of
@@ -187,10 +187,10 @@ and changing the urgency of combined risk-factor treatment.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Lifestyle changes for managing hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Lifestyle changes for managing hypertension.*
 
-*(image unavailable in the shared repository: Lifestyle interventions for hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Lifestyle interventions that lower blood pressure.*
 
 ## When to start two drugs
@@ -199,18 +199,18 @@ The source recommends two different classes when pressure is markedly elevated�
 about **20/10 mm Hg above target**—rather than waiting through prolonged sequential monotherapy. A
 thiazide-type diuretic commonly participates unless contraindicated.
 
-*(image unavailable in the shared repository: clinical-c35-slide-56.webp)*
+*(figure not included in the shared copy: 1400)*
 
 The SHEP slide reinforces the outcome evidence behind thiazide-based treatment in older patients.
 
-*(image unavailable in the shared repository: clinical-c35-slide-57.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ## Nocturnal dipping and out-of-office patterns
 
 Normal pressure falls during sleep. Blunted or reversed dipping can signal higher risk and helps explain
 why a single daytime office value may not represent the patient's full pressure burden.
 
-*(image unavailable in the shared repository: clinical-c35-slide-59.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ## Case-based choices
 
@@ -219,20 +219,20 @@ why a single daytime office value may not represent the patient's full pressure 
 A 45-year-old with **160/100** and normal labs is far above target; the lecture selects prompt combination
 therapy rather than low-dose watchful monotherapy.
 
-*(image unavailable in the shared repository: clinical-c35-slide-61.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Hypertensive emergency.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental hypertensive-emergency treatment summary.*
 
-*(image unavailable in the shared repository: Hypertensive crisis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Distinction between hypertensive urgency and emergency.*
 
-*(image unavailable in the shared repository: Managment of hypertensive crisis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Management pathway for hypertensive crisis.*
 
 ### Persistent hypertension on ACE inhibitor + thiazide
@@ -241,21 +241,21 @@ An older Black patient remains uncontrolled on benazepril and chlorthalidone. Th
 complementary class such as a dihydropyridine calcium-channel blocker while reassessing adherence,
 measurement, volume, and secondary causes.
 
-*(image unavailable in the shared repository: clinical-c35-slide-63.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Fibromuscular dysplasia
 
 Young women with renovascular hypertension may show a “string of beads” pattern. The lecture separates
 this from atherosclerotic renal-artery stenosis by age and morphology.
 
-*(image unavailable in the shared repository: clinical-c35-slide-66.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: String of beads sign in fibromuscular dysplasia.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — String of beads sign in fibromuscular dysplasia.*
 
 ### Primary aldosteronism
@@ -264,12 +264,12 @@ Hypertension plus **K⁺ 2.9** and **HCO₃⁻ 32** on several drugs suggests mi
 localization/confirmation, surgery is preferred for a resectable secreting adenoma; if refused, a
 mineralocorticoid-receptor antagonist targets the mechanism.
 
-*(image unavailable in the shared repository: clinical-c35-slide-67.webp)*
-*(image unavailable in the shared repository: clinical-c35-slide-69.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 ### Comorbidity anchors
 
-*(image unavailable in the shared repository: clinical-c35-slide-70.webp)*
+*(figure not included in the shared copy: 1400)*
 
 - Diabetes/CKD: ACE inhibitor or ARB emphasized for appropriate renal protection.
 - Coronary disease: beta blockers gain a compelling role in the lecture framework.
@@ -277,16 +277,16 @@ mineralocorticoid-receptor antagonist targets the mechanism.
 - Resistant disease: confirm technique/adherence and look for secondary causes before adding drugs
   indefinitely.
 
-*(image unavailable in the shared repository: clinical-c35-slide-71.webp)*
-*(image unavailable in the shared repository: clinical-c35-slide-75.webp)*
-*(image unavailable in the shared repository: clinical-c35-slide-76.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Hypertension management in chronic kidney.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — CKD-focused hypertension treatment considerations.*
 
 > [!NOTE]
@@ -294,7 +294,7 @@ mineralocorticoid-receptor antagonist targets the mechanism.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Laboratory evaluation of hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Laboratory evaluation of hypertension.*
 
 ## First Aid cross-reference

@@ -178,7 +178,7 @@
 
 *Lecture Slides Photos, E4 · Hypothalamic factors controlling the anterior pituitary, RLS p. 13*
 
-*(image unavailable in the shared repository: Clinically Administered Hypothalamic Factors - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, E4 · Clinically administered hypothalamic factors with GRH, somatostatin, TRH, PRF, PIH, GnRH, and CRH, RLS p. 14*
 
@@ -190,7 +190,7 @@
     - Environmental factors such as stress can raise or lower hypothalamic release, so first-time mothers often have lactation trouble from stress affecting prolactin or oxytocin
     - CRH sensitivity of the pituitary rises when vasopressin is co-secreted, which marks a higher level of stress
 
-*(image unavailable in the shared repository: Environmental Integration of Pituitary Control - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E4 · Environmental integration of anterior pituitary control, RLS p. 16*
 
@@ -259,7 +259,7 @@
 
 *Lecture Slides Photos, E4 · Prolactin regulation by TRH and dopamine with suckling, RLS p. 29*
 
-*(image unavailable in the shared repository: Prolactin Physiological Function - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E4 · Prolactin physiologic function with GnRH inhibition, milk production, and drug effects, RLS p. 30*
 

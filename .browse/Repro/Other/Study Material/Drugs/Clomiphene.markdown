@@ -17,7 +17,7 @@ In R25 clomiphene is a SERM used only for infertility, where 12 days of therapy 
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(image unavailable in the shared repository: Menstrual Cycle Hormones and HPO Feedback - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Sites where contraceptives and clomiphene act, RLS p. 13*
 

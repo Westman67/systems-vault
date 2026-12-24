@@ -293,7 +293,7 @@ flowchart LR
 
 *Lecture Slides, E18 · Medullary and anaplastic thyroid cancer treatment algorithms, RLS p. 28*
 
-*(image unavailable in the shared repository: Targeted Therapy Pathways RET RAS BRAF - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides, E18 · Targeted kinase pathways across RET, BRAF, and MEK in thyroid cancer, RLS p. 29*
 
@@ -365,7 +365,7 @@ flowchart TD
 
 *Lecture Slides, E19 · Mevalonate pathway blockade of farnesyl pyrophosphate synthase by nitrogen bisphosphonates, RLS p. 13*
 
-*(image unavailable in the shared repository: Osteoporosis Pharmacology - Table.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides, E23 · Osteoporosis antiresorptive and anabolic drug comparison, RLS p. 25*
 
@@ -522,7 +522,7 @@ flowchart LR
 
 - **Native GLP-1 has a 2-minute half-life**, so chemical extension enables weekly injection or daily oral dosing and much stronger adherence while **reducing appetite, slowing gastric emptying, raising glucose-dependent insulin, and suppressing glucagon**
 
-*(image unavailable in the shared repository: Orlistat Pancreatic Lipase Inhibition - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides, E21 · Orlistat inhibiting pancreatic lipase to block triglyceride absorption, RLS p. 37*
 
@@ -530,7 +530,7 @@ flowchart LR
 
 *Lecture Slides, E21 · Naltrexone and bupropion sustaining POMC neuron α-MSH signaling, RLS p. 38*
 
-*(image unavailable in the shared repository: GLP-1 Receptor Signaling Brain and Periphery - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides, E22 · Central and peripheral GLP-1 receptor signaling regulating weight and glucose, RLS p. 47*
 
@@ -595,7 +595,7 @@ flowchart LR
 | **Intermediate-acting** | NPH, NPL, NPA | Protamine-complexed intermediate coverage (less emphasis than rapid or basal analogs) |
 | **Long-acting peakless basal** | **Glargine (Lantus), degludec, detemir** | Once-daily peakless basal coverage (glargine and degludec >24 hr<br>paired with lispro at discharge after DKA) |
 
-*(image unavailable in the shared repository: Teplizumab Delay of Stage 3 T1D - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides, E29 · Teplizumab Kaplan-Meier delay of Stage 3 type 1 diabetes onset, RLS p. 5*
 
@@ -624,7 +624,7 @@ flowchart LR
 
 *Lecture Slides, E35 · Metformin renal dosing thresholds by eGFR and lactic acidosis warning, RLS p. 16*
 
-*(image unavailable in the shared repository: Metformin UKPDS Cardiovascular Risk Reduction - Diagram.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides, E29 · UKPDS cardiovascular and 39% myocardial infarction risk reduction with metformin, RLS p. 25*
 
@@ -636,11 +636,11 @@ flowchart LR
 
 *Lecture Slides, E29 · SGLT2 blockade lowering the renal threshold for glycosuria in the proximal tubule, RLS p. 37*
 
-*(image unavailable in the shared repository: Empagliflozin Cardiovascular Outcomes Kaplan-Meier - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides, E29 · EMPA-REG OUTCOME cardiovascular and heart failure mortality curves for empagliflozin, RLS p. 39*
 
-*(image unavailable in the shared repository: Canagliflozin CANVAS Hazard Ratios - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides, E29 · Integrated CANVAS Program cardiovascular and renal hazard ratios for canagliflozin, RLS p. 40*
 
@@ -648,11 +648,11 @@ flowchart LR
 
 *Lecture Slides, E29 · Pioglitazone activation of nuclear PPARγ and RXR-α heterodimers, RLS p. 35*
 
-*(image unavailable in the shared repository: Effect of Thiazolidinediones on Fat Topography - CT.webp)*
+*(figure not included in the shared copy: 540)*
 
 *Lecture Slides, E29 · Visceral-to-subcutaneous fat redistribution after 16 weeks of pioglitazone, Medscape, RLS p. 36*
 
-*(image unavailable in the shared repository: Bromocriptine full slide - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides, E29 · Rapid-release bromocriptine MACE trial and clinical skepticism, RLS p. 42*
 
@@ -691,11 +691,11 @@ flowchart TD
 
 *Lecture Slides, E31 · Goal-based glucose-lowering medication selection in type 2 diabetes, RLS p. 88*
 
-*(image unavailable in the shared repository: Incretin Agonist Non-Glycemic Indications Table - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides, E31 · FDA-approved non-glycemic indications of incretin agonists, RLS p. 86*
 
-*(image unavailable in the shared repository: SGLT2 Inhibitor Non-Glycemic Indications Table - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides, E31 · FDA-approved non-glycemic indications of SGLT2 inhibitors, RLS p. 87*
 
@@ -747,11 +747,11 @@ flowchart LR
 | **Propranolol** (non-selective β-blocker) | **Masks hypoglycemia** on sulfonylureas | Blunts adrenergic tachycardia and tremor warnings<br>also causes hyperkalemia/unopposed α vasoconstriction if given before α-blockade in pheochromocytoma |
 | **Thiazides** | **Hypercalcemia** | Increase renal calcium reabsorption (stop in mild/moderate hypercalcemia) |
 
-*(image unavailable in the shared repository: Medications That Cause Hyperprolactinemia - Diagram.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides, E11 · Medication classes causing hyperprolactinemia by mechanism and elevation frequency, RLS p. 26*
 
-*(image unavailable in the shared repository: Factors That Alter Binding of Thyroxine to TBG Table - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides, E15 · Drugs increasing or decreasing thyroxine-binding globulin*
 

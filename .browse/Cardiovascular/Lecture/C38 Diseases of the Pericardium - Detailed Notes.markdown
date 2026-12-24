@@ -41,10 +41,10 @@ vessels. The outer fibrous/parietal layer supplies relative inelasticity. The vi
 single mesothelial layer on the heart surface (epicardium) that reflects onto the inner surface of
 the parietal layer.
 
-*(image unavailable in the shared repository: clinical-c38-slide-03.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor anatomy slide: pericardial reflection around the heart and proximal great vessels.*
 
-*(image unavailable in the shared repository: clinical-c38-slide-04.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor histology/schematic: visceral and parietal layers with the fluid-containing pericardial cavity.*
 
 The RLS gives **approximately 10–30 mL** of normal lubricating fluid. Proposed functions are to:
@@ -68,7 +68,7 @@ The course divides acquired disease into:
 - inflammatory, neoplastic, traumatic/iatrogenic, and hemorrhagic mechanisms that connect these
   phenotypes.
 
-*(image unavailable in the shared repository: clinical-c38-slide-08.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor organizing slide: common phenotypes versus the complications that most threaten filling.*
 
 ## Pericarditis
@@ -91,7 +91,7 @@ inflammation and preserves the lecturer's aside that he was “not sure if it is
 Complications include an effusion with or without tamponade physiology, recurrence, and organization
 into fibrosis with or without constriction.
 
-*(image unavailable in the shared repository: clinical-c38-slide-11.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor etiology slide: infectious and noninfectious branches.*
 
 ### Morphology: bread-and-butter pericarditis
@@ -100,7 +100,7 @@ The pathologic pattern depends on cause: serous, fibrinous/serofibrinous, suppur
 or hemorrhagic. Acute fibrinous pericarditis deposits proteinaceous fibrin on both facing surfaces,
 creating the rough **“bread-and-butter”** gross appearance and the anatomic substrate for a friction rub.
 
-*(image unavailable in the shared repository: clinical-c38-slide-14.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor gross and histologic examples of fibrinous pericarditis.*
 
 > [!TIP]
@@ -129,7 +129,7 @@ Acute pericarditis usually produces **diffuse, upward-concave ST elevation**, wi
 segment depression**. The lecturer's discriminator is geographic: an MI follows a coronary territory,
 whereas diffuse pericardial inflammation cannot be assigned to one vascular territory.
 
-*(image unavailable in the shared repository: clinical-c38-slide-26.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor ECG slide: diffuse concave ST elevation with PR depression in acute pericarditis.*
 
 > [!NOTE]
@@ -138,7 +138,7 @@ whereas diffuse pericardial inflammation cannot be assigned to one vascular terr
 > The professor ECG above remains first-line. This inspected supplemental tracing emphasizes the
 > diffuse lead distribution and PR-segment changes.
 >
-> *(image unavailable in the shared repository: Acute Pericarditis EKG.webp)*
+> *(figure not included in the shared copy: 1000)*
 > *Supplemental diffuse acute-pericarditis ECG pattern.*
 
 | Feature | Pericarditis in C38 | Acute MI comparison in C38 |
@@ -160,7 +160,7 @@ whereas diffuse pericardial inflammation cannot be assigned to one vascular terr
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Differentiating acute pericarditis from myocardial infarction EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — ECG features distinguishing acute pericarditis from myocardial infarction.*
 
 ## Neoplastic pericardial disease
@@ -169,7 +169,7 @@ Metastatic disease is far more common than a primary pericardial malignancy. The
 breast, and melanoma as common metastatic sources. Primary angiosarcoma or mesothelioma is rare.
 Tumor can encase the heart and obliterate the pericardial space.
 
-*(image unavailable in the shared repository: clinical-c38-slide-15.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor pathology image: metastatic tumor encasing the heart/pericardial space.*
 
 ## Pericardial effusion
@@ -185,10 +185,10 @@ A pericardial effusion may be:
 - **hemorrhagic/hemopericardium** after trauma, myocardial rupture, aortic/coronary dissection,
   bleeding tendency/anticoagulation, or neoplasia.
 
-*(image unavailable in the shared repository: clinical-c38-slide-17.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor autopsy photograph: a large pericardial effusion in the opened mediastinum.*
 
-*(image unavailable in the shared repository: clinical-c38-slide-21.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor hemopericardium example after myocardial rupture.*
 
 The lecturer revisits the post-MI rupture window: **3–5 days is the “sweet spot,”** with rupture
@@ -204,13 +204,13 @@ Exam findings include tachycardia, loss of the PMI, and loss of the rub when flu
 inflamed surfaces. ECG may show **diffusely low QRS voltage** because fluid separates myocardium
 from surface electrodes, plus possible **electrical alternans**.
 
-*(image unavailable in the shared repository: clinical-c38-slide-28.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor tracing: low voltage with beat-to-beat QRS-amplitude alternation.*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
-> *(image unavailable in the shared repository: Electrical alternans EKG.webp)*
+> *(figure not included in the shared copy: 1000)*
 > *Supplemental beat-to-beat QRS-amplitude alternation tracing.*
 
 Electrical alternans arises from the **swinging heart** changing its position relative to the
@@ -223,10 +223,10 @@ enlargement can resemble it. Echocardiography is the **imaging modality of choic
 nonionizing, and directly demonstrates fluid and cardiac motion. CT/MRI provides better anatomic
 detail and may help characterize tissue, fluid versus blood, calcification, and possible cause.
 
-*(image unavailable in the shared repository: clinical-c38-slide-29.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor imaging slide: nonspecific water-bottle radiograph versus diagnostic echocardiography.*
 
-*(image unavailable in the shared repository: clinical-c38-slide-30.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor echo: the heart swings within a large effusion.*
 
 ## Cardiac tamponade
@@ -240,7 +240,7 @@ pressure (about **15 mm Hg** in the RLS) and prevents diastolic filling. It depe
 2. pericardial compliance; and—most importantly—
 3. the **rate of accumulation**.
 
-*(image unavailable in the shared repository: clinical-c38-slide-22.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor pressure-volume curves: rapid accumulation reaches tamponade at far lower volume than slow accumulation.*
 
 - Acute trauma, myocardial rupture, or aortic dissection can cause tamponade with only **50–200 mL**.
@@ -269,7 +269,7 @@ The supplied findings reflect **high venous pressure plus low output**:
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
-> *(image unavailable in the shared repository: Cardiac tamponade.webp)*
+> *(figure not included in the shared copy: 900)*
 > *Supplemental bedside-mechanism diagram linking constrained filling to venous distension,
 > hypotension, muffled heart sounds, and pulsus paradoxus.*
 
@@ -278,7 +278,7 @@ The supplied findings reflect **high venous pressure plus low output**:
 In tamponade, elevated intrapericardial pressure prevents ventricular filling, so the normal **y
 descent is abolished**.
 
-*(image unavailable in the shared repository: clinical-c38-slide-33.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor JVP slide: the tamponade waveform loses the y descent.*
 
 ## Pulsus paradoxus
@@ -293,7 +293,7 @@ The course threshold is **greater than 10 mm Hg**; up to 10 mm Hg is normal.
 3. Continue deflating until sounds are heard during both expiration and inspiration.
 4. The pressure difference is the pulsus measurement.
 
-*(image unavailable in the shared repository: clinical-c38-slide-34.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor measurement sequence for pulsus paradoxus.*
 
 ### Physiology
@@ -303,7 +303,7 @@ shift the septum, causing a small fall in LV filling/stroke volume. In tamponade
 constraint, the RV cannot expand laterally and instead shifts the septum farther left. LV filling
 and stroke volume fall more sharply during inspiration.
 
-*(image unavailable in the shared repository: clinical-c38-slide-35.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor ventricular-interdependence diagram: constrained RV expansion exaggerates inspiratory LV compression.*
 
 The course also lists constrictive pericarditis, restrictive cardiomyopathy, acute asthma, and severe
@@ -314,16 +314,16 @@ COPD as settings in which pulsus paradoxus may occur.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Characteristics of cardiac tamponade.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Characteristics of cardiac tamponade.*
 
-*(image unavailable in the shared repository: Cardiac tamponade JVP waveform.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Cardiac tamponade JVP waveform.*
 
-*(image unavailable in the shared repository: Pulsus paradoxus.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Pulsus paradoxus.*
 
-*(image unavailable in the shared repository: Pericardial effusion.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Pericardial effusion.*
 
 ## Constrictive pericarditis
@@ -333,13 +333,13 @@ and secondarily calcify. This develops over months to years and inhibits filling
 thin-walled right-sided chambers. Tuberculosis is the historical cause emphasized; contemporary
 cases are often labeled idiopathic in the lecturer's experience.
 
-*(image unavailable in the shared repository: clinical-c38-slide-23.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor pathology slide: fibrotic, fused and calcified constrictive pericardium.*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
-> *(image unavailable in the shared repository: Constrictive pericarditis JVP waveform.webp)*
+> *(figure not included in the shared copy: 900)*
 > *Supplemental constrictive-pericarditis JVP waveform.*
 
 | Feature | Tamponade | Constrictive pericarditis |
@@ -355,12 +355,12 @@ cases are often labeled idiopathic in the lecturer's experience.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Kussmaul sign.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Kussmaul sign as a bedside clue to impaired right-sided filling.*
 
 ## Diagnostic and therapeutic modalities
 
-*(image unavailable in the shared repository: clinical-c38-slide-36.webp)*
+*(figure not included in the shared copy: 1400)*
 *Professor closing slide: diagnostic and therapeutic options.*
 
 - **Echo:** first-line confirmation of effusion and hemodynamic effect.

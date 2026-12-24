@@ -25,7 +25,7 @@ condition characterised by decreased ventricular [contractility](Contractility.m
 > Tested directly in Cardiac Muscle Practice Questions Q9 and raised again in the handout's
 > question 12.
 
-*(image unavailable in the shared repository: Digoxin Summary.webp)*
+*(figure not included in the shared copy: Digoxin Summary.webp)*
 *Digoxin mechanism and effects*
 
 ## Appears in

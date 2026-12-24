@@ -35,11 +35,11 @@ Epidemiologically, **new-onset seizure incidence now peaks in the elderly** (>60
 
 ASMs dampen hyperexcitability through four major mechanisms: voltage-gated $\text{Na}^+$ channel blockade, $\text{Ca}^{2+}$ channel modulation (presynaptic $\alpha_2\delta$ or thalamic T-type), GABAergic potentiation, and excitatory glutamate (AMPA/NMDA) antagonism.
 
-*(image unavailable in the shared repository: ASM-Pos.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Excitatory synapse targets: voltage-gated $\text{Na}^+$ channel blockers, $\alpha_2\delta$ $\text{Ca}^{2+}$ modulators, SV2A vesicle modulators, and postsynaptic NMDA/AMPA antagonists.*
 
-*(image unavailable in the shared repository: ASM-Neg.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Inhibitory synapse targets: GABA-A allosteric enhancers (benzodiazepines, barbiturates, topiramate, zonisamide, felbamate), GABA transaminase inhibition (vigabatrin), and GAT1 blockade (tiagabine).*
 
@@ -51,7 +51,7 @@ ASMs dampen hyperexcitability through four major mechanisms: voltage-gated $\tex
 | Valproic acid | Blocks $\text{Na}^+$, T-type $\text{Ca}^{2+}$, ↑ GABA; **90% protein-bound**; PO/PR/IV; **CYP inhibitor** | **Broad spectrum** (focal + generalized); migraine prophylaxis | Check free level; **most teratogenic ASM** (**neural tube defects**); hepatotoxicity, pancreatitis, thrombocytopenia/coagulopathy, weight gain, alopecia, tremor; **inhibits lamotrigine → SJS/TEN** |
 | Ethosuximide | Thalamic **T-type $\text{Ca}^{2+}$ block**; $t_{1/2}$ 56–60 h | **Absence seizures ONLY** | Mild GI upset/sedation; ineffective for focal or GTC seizures |
 
-*(image unavailable in the shared repository: Cytochrome-P450-II.webp)*
+*(figure not included in the shared copy: 740)*
 
 *CYP450 induction ("PCP": phenytoin, barbiturates, carbamazepine) vs. inhibition (valproic acid) governing warfarin, OCP, and lamotrigine drug interactions.*
 
@@ -59,7 +59,7 @@ ASMs dampen hyperexcitability through four major mechanisms: voltage-gated $\tex
 
 Newer ASMs exhibit lower protein binding, fewer CYP450 interactions, and cleaner tolerability while covering focal, generalized, and epileptic encephalopathy syndromes.
 
-*(image unavailable in the shared repository: Antiepilepsy.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Narrow-spectrum (focal/absence) vs. broad-spectrum vs. emergency/neonatal ASM overview.*
 
@@ -92,11 +92,11 @@ Selecting an ASM requires matching efficacy to seizure type while avoiding predi
 
 - Auras & seizure clusters: Fast-acting rescue benzodiazepines abort prolonged focal-aware auras or back-to-back clusters at home without IV access: **intranasal midazolam (Nayzilam)**, **intranasal diazepam (Valtoco)**, clonazepam ODT, or rectal diazepam (replaced largely by intranasal sprays).
 
-*(image unavailable in the shared repository: Benzos.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Benzodiazepine pharmacokinetic comparison across half-life and clinical roles (lorazepam for status epilepticus; midazolam intranasal/infusion; diazepam acute/rectal/intranasal; clonazepam ODT/clusters).*
 
-*(image unavailable in the shared repository: GABA-A-Receptor-Modulators.webp)*
+*(figure not included in the shared copy: 740)*
 
 *$\text{GABA}_\text{A}$ receptor binding sites contrasting benzodiazepines ($\alpha\text{–}\gamma$ interface, $\uparrow$ $\text{Cl}^-$ opening frequency; reversed by flumazenil) and barbiturates (transmembrane site, $\uparrow$ opening duration).*
 

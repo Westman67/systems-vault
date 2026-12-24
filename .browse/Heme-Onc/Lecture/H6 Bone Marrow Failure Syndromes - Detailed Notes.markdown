@@ -71,7 +71,7 @@ First described by **Paul Ehrlich (1885)** in benzene-exposed workers, aplastic 
 | Immunosuppressive Therapy (IST) + TPO Agonist | Lacking 10/10 matched donor: **Horse ATG + Cyclosporine + Eltrombopag** | 71.2% ORR (59.8% CR); 12-yr EFS ~25% (~80% relapse off IST -> long-term maintenance); never cured — monitor for MDS/AML/PNH |
 | Concurrent PNH Clone Care | Symptomatic intravascular hemolysis or thrombosis | Add **eculizumab (C5 blocker)**; switch to **pegcetacoplan (C3 blocker)** if extravascular C3-mediated hemolysis persists |
 
-*(image unavailable in the shared repository: Immunosuppressants.webp)*
+*(figure not included in the shared copy: Immunosuppressants.webp)*
 
 - Why Eltrombopag Works: **Eltrombopag** binds the **transmembrane domain of c-MPL**, stimulating HSPC proliferation while bypassing **IFN-γ**, which blocks endogenous TPO signaling.
 

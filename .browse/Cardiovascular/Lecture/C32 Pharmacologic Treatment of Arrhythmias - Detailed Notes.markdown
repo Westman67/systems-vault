@@ -9,7 +9,7 @@
 >
 > Applies Vaughan Williams Classes IA/IB/IC (`Na⁺` block → ↑QRS/variable APD & torsades vs. ischemia-selective lidocaine vs. use-dependent flecainide), II (`β-blockers` → ↑PR), III (`amiodarone/sotalol/dofetilide` → ↑QT), IV (`verapamil/diltiazem` → ↑PR), and adenosine to reentrant and automatic arrhythmias.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-01.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 About this note**
@@ -26,7 +26,7 @@ cells depend more on calcium current for their upstroke and have spontaneous pha
 This explains why a drug can slow ventricular conduction, nodal conduction, automaticity, repolarization,
 or several of these at once.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-03.webp)*
+*(figure not included in the shared copy: 1400)*
 *Action potentials differ by cardiac tissue; one class cannot be understood without its target tissue.*
 
 Surface intervals provide readouts:
@@ -35,7 +35,7 @@ Surface intervals provide readouts:
 - **QRS:** ventricular depolarization/conduction time.
 - **QT/QTc:** ventricular depolarization plus repolarization; excessive prolongation raises torsades risk.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-04.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!WARNING]
 > **⚠️ Antiarrhythmic drugs can be proarrhythmic**
@@ -46,7 +46,7 @@ Surface intervals provide readouts:
 
 ## Vaughan Williams overview
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-02.webp)*
+*(figure not included in the shared copy: 1400)*
 
 | Class | Dominant target | Main electrophysiologic effect |
 |---|---|---|
@@ -61,10 +61,10 @@ Surface intervals provide readouts:
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Antiarrhythmic drug Vaughan Williams classification.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Antiarrhythmic drug Vaughan Williams classification.*
 
-*(image unavailable in the shared repository: Overview of antiarrhythmic drug classes.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Vaughan Williams antiarrhythmic class overview.*
 
 ## Class I: sodium-channel blockers
@@ -73,7 +73,7 @@ Class I drugs bind preferentially to open/inactivated sodium channels, making th
 state and often on rate. Rapidly firing or depolarized tissue accumulates block more than normal resting
 tissue.
 
-*(image unavailable in the shared repository: EKG RAPID REVIEW One page.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Class I comparison — IA prolongs AP/ERP, IB shortens AP/ERP, and IC primarily slows conduction; professor C32 slides and wording remain first-line.*
 
 ### IA: conduction slowing plus repolarization prolongation
@@ -82,7 +82,7 @@ The source groups **quinidine, procainamide, and disopyramide** as moderate sodi
 also prolong repolarization. Their combined conduction slowing and QT prolongation creates both treatment
 utility and torsades risk.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-07.webp)*
+*(figure not included in the shared copy: 1400)*
 
 The lecturer notes that quinidine is now used infrequently, but classic toxicities and mechanisms remain
 examinable. Procainamide's course associations include lupus-like toxicity; disopyramide has prominent
@@ -93,10 +93,10 @@ antimuscarinic/negative-inotropic effects in the pharmacology framework.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Class IA antiarrhythmic effects on action potential.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class IA antiarrhythmic effects on action potential.*
 
-*(image unavailable in the shared repository: Antiarrhythmics— sodium channel blockers (class IA).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class IA sodium-channel blocker summary.*
 
 ### IB: ischemic/depolarized ventricular tissue
@@ -105,8 +105,8 @@ antimuscarinic/negative-inotropic effects in the pharmacology framework.
 ischemic ventricular tissue. Lidocaine is IV because of extensive first-pass metabolism; mexiletine is
 orally active.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-08.webp)*
-*(image unavailable in the shared repository: cvpharm-c32-slide-10.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 The source links this class to ventricular arrhythmias, particularly when abnormal tissue is already
 depolarized. Neurologic toxicity is an important dose limitation.
@@ -116,10 +116,10 @@ depolarized. Neurologic toxicity is an important dose limitation.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Class IB antiarrhythmic effects on action potential.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class IB antiarrhythmic effects on action potential.*
 
-*(image unavailable in the shared repository: Antiarrhythmics— sodium channel blockers (class IB).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class IB sodium-channel blocker summary.*
 
 ### IC: marked conduction slowing
@@ -128,20 +128,20 @@ depolarized. Neurologic toxicity is an important dose limitation.
 less direct repolarization change. Their proarrhythmic risk makes structural/ischemic heart disease an
 important exclusion in the course teaching.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-11.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Class I antiarrhythmics (Na* channel blockers).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class I antiarrhythmics (Na* channel blockers).*
 
-*(image unavailable in the shared repository: Class antiarrhythmic binding curve.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class antiarrhythmic binding curve.*
 
-*(image unavailable in the shared repository: Antiarrhythmics-sodium channel blockers (class I).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental class I antiarrhythmic summary.*
 
 > [!NOTE]
@@ -149,10 +149,10 @@ important exclusion in the course teaching.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Class IC antiarrhythmic effects on action potential.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class IC antiarrhythmic effects on action potential.*
 
-*(image unavailable in the shared repository: Antiarrhythmics— sodium channel blockers (class IC).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class IC sodium-channel blocker summary.*
 
 ## Class II: beta blockers
@@ -161,7 +161,7 @@ Beta blockade reduces sympathetic cAMP signaling, decreases the slope of nodal p
 slows AV-nodal conduction, and reduces triggered activity. The deck uses **atenolol and metoprolol** as
 representative β₁-selective drugs.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-14.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Clinical uses include rate control and catecholamine-sensitive arrhythmias. Excessive nodal suppression
 can cause bradycardia or AV block; negative inotropy matters in decompensated patients.
@@ -171,13 +171,13 @@ can cause bradycardia or AV block; negative inotropy matters in decompensated pa
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Antiarrhythmics—B-blockers (class II).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental class II antiarrhythmic summary.*
 
-*(image unavailable in the shared repository: Antiarrhythmics—B blockers (class II).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class II beta-blocker summary.*
 
-*(image unavailable in the shared repository: Beta Blockers Pacemaker Graph Effect.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental nodal-action-potential map — beta blockade decreases phase-4 slope and nodal automaticity. The C32 professor slide and text above remain first-line.*
 
 ## Class III: potassium-channel block and prolonged refractoriness
@@ -185,7 +185,7 @@ can cause bradycardia or AV block; negative inotropy matters in decompensated pa
 Class III drugs reduce repolarizing potassium current, prolonging action-potential duration, effective
 refractory period, and QT.
 
-*(image unavailable in the shared repository: K Channel Blockade Torsades EGK.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental mechanism bridge — excessive repolarization/QT prolongation creates a torsades substrate; professor C32 slides and wording remain first-line.*
 
 ### Amiodarone
@@ -193,7 +193,7 @@ refractory period, and QT.
 Amiodarone has effects spanning classes I, II, III, and IV. It is broadly useful for atrial and ventricular
 arrhythmias, but the lecture emphasizes that long-term extracardiac toxicities make monitoring essential.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-16.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Course toxicity anchors include pulmonary, thyroid, hepatic, ocular/skin, neurologic, and bradycardic
 adverse effects. Its very long persistence explains why toxicity and interactions do not vanish when a
@@ -205,7 +205,7 @@ Sotalol combines class III potassium-channel block with nonselective beta blocka
 arrhythmias but prolongs QT and can provoke torsades, particularly when renal clearance/electrolytes
 increase exposure.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-17.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Other class III agents in the source are understood through the same balance: prolonged refractoriness
 versus excessive QT prolongation.
@@ -215,10 +215,10 @@ versus excessive QT prolongation.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Antiarrhythmics—potassium channel blockers (class III).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental class III antiarrhythmic summary.*
 
-*(image unavailable in the shared repository: Antiarrhythmics— potassium channel blockers (class III).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class III potassium-channel blocker summary.*
 
 ## Class IV: non-dihydropyridine calcium-channel blockers
@@ -227,7 +227,7 @@ versus excessive QT prolongation.
 prolonging nodal refractoriness. This makes them useful for rate control and AV-node-dependent SVT, not
 for a wide-complex rhythm assumed to be ventricular.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-22.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Bradycardia, AV block, hypotension, and negative inotropy are the major mechanism-predicted cautions.
 
@@ -236,13 +236,13 @@ Bradycardia, AV block, hypotension, and negative inotropy are the major mechanis
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Antiarrhythmics—calcium channel blockers (class IV).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental class IV antiarrhythmic summary.*
 
-*(image unavailable in the shared repository: Antiarrhythmics— calcium channel blockers (class IV).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Class IV calcium-channel blocker summary.*
 
-*(image unavailable in the shared repository: CCB Pacemaker Graph Effect.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental nodal-action-potential map — verapamil/diltiazem slow calcium-dependent nodal firing and conduction; do not generalize this graph to vascular-selective dihydropyridines.*
 
 ## Other agents
@@ -253,21 +253,21 @@ Digoxin inhibits Na⁺/K⁺-ATPase and indirectly increases vagal activity, slow
 It can support rate control in selected settings, but its narrow therapeutic window, renal handling,
 electrolyte sensitivity, and ability to cause multiple arrhythmias demand caution.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-24.webp)*
-*(image unavailable in the shared repository: cvpharm-c32-slide-25.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Digoxin mechanism of action.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Digoxin mechanism of action.*
 
-*(image unavailable in the shared repository: Clinical manifestations of digoxin toxicity.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Clinical manifestations of digoxin toxicity.*
 
-*(image unavailable in the shared repository: Digoxin.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental digoxin summary.*
 
 ### Adenosine and magnesium
@@ -281,7 +281,7 @@ electrolyte sensitivity, and ability to cause multiple arrhythmias demand cautio
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Other antiarrhythmics.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental adenosine and magnesium summary.*
 
 ## Drug-to-ECG anchors
@@ -299,16 +299,16 @@ electrolyte sensitivity, and ability to cause multiple arrhythmias demand cautio
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: EKG effects of antiarrhythmic drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — ECG effects of antiarrhythmic drugs.*
 
-*(image unavailable in the shared repository: ECG effects of antiarrhythmic drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — ECG effects of antiarrhythmic drugs.*
 
-*(image unavailable in the shared repository: Proarrhythmic adverse effects of antiarrhythmic drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Proarrhythmic adverse effects of antiarrhythmic drugs.*
 
-*(image unavailable in the shared repository: QT interval abnormalities.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — QT interval abnormalities.*
 
 ## First Aid cross-reference

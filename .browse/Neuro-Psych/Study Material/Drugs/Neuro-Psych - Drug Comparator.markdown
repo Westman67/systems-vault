@@ -14,7 +14,7 @@
 
 ## 1. Emergency CNS drug toxidromes & antidotes at a glance
 
-*(image unavailable in the shared repository: SS-vs-NMS-drugs.webp)*
+*(figure not included in the shared copy: 740)*
 
 ```mermaid
 ---
@@ -52,7 +52,7 @@ flowchart LR
 
 ## 3. High-yield CYP450 & pregnancy teratogen rules (`NP1.10`, `NP2.13`, `NP2.22`)
 
-*(image unavailable in the shared repository: Cytochrome-P450-II.webp)*
+*(figure not included in the shared copy: 720)*
 
 - **Major CYP Inducers (`CRAP GPS` — lower warfarin, OCPs, lamotrigine, protease inhibitors):** **Carbamazepine** *(auto-induces own clearance!)*, **Phenytoin**, **Phenobarbital**, St. John's wort *(also triggers Serotonin Syndrome w/ SSRIs!)*.
 - **Major CYP Inhibitors (`raise lamotrigine → SJS risk!`):** **Valproate** *(halve lamotrigine starting dose!)*, **Fluoxetine / Paroxetine (`CYP2D6`)**, **Fluvoxamine (`CYP1A2` → ↑clozapine toxicity!)**.

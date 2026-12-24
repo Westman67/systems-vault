@@ -95,7 +95,7 @@
   - Clinical impact: **Reduces spleen volume**, suppresses inflammatory constitutional symptoms (fatigue, anorexia), and improves survival in MF and PV.
 - Additional PMF options: Erythropoiesis-stimulating agents (ESAs, e.g., Procrit) for anemia, interferon, androgens, lenalidomide, and **allogeneic bone marrow transplant** (curative option for fit candidates). *(Investigational CALR-targeted drugs are in trials.)*
 
-*(image unavailable in the shared repository: Hydroxyurea.webp)*
+*(figure not included in the shared copy: Hydroxyurea.webp)*
 
 ### Exclusionary Testing, Splenectomy Warning & TLS Prophylaxis
 

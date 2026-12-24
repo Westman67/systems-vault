@@ -15,7 +15,7 @@ Patches avoid hepatic metabolism, creams, pessaries, and Silastic rings give loc
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(image unavailable in the shared repository: Estradiol Structure with A Ring - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Estradiol with the aromatic A ring, RLS p. 16*
 

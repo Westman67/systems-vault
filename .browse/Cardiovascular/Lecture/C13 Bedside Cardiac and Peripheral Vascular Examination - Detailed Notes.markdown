@@ -33,7 +33,7 @@ buttock pain, and slow-healing lesions. See [Intermittent Claudication](../Study
 **Signs:** skin changes (coolness, thinning, hair loss, **dependent rubor**) and **diminished
 pulses**.
 
-*(image unavailable in the shared repository: clincard-pad-signs-feet.webp)*
+*(figure not included in the shared copy: clincard-pad-signs-feet.webp)*
 *Signs of peripheral arterial disease — dependent rubor, pallor on elevation, and ischemic
 ulceration/gangrene.*
 
@@ -48,7 +48,7 @@ $$ABI = \frac{\text{Ankle systolic pressure}}{\text{Brachial systolic pressure}}
 | **0.41–0.90** | Mild-to-moderate peripheral arterial disease |
 | **< 0.41** | Severe peripheral arterial disease |
 
-*(image unavailable in the shared repository: clincard-ankle-brachial-index.webp)*
+*(figure not included in the shared copy: clincard-ankle-brachial-index.webp)*
 *Ankle-brachial index — measurement sites and interpretation.* See [Ankle-Brachial Index](../Study%20Material/Concepts/Ankle-Brachial%20Index.markdown).
 
 ### Peripheral arterial pulses
@@ -66,10 +66,10 @@ characteristic pulse alterations:
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Palpation of the arterial pulse.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Palpation of the arterial pulse.*
 
-*(image unavailable in the shared repository: Pulse abnormalities Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental pulse-abnormality organizer. Use the professor lesion associations above and C31/C38 for course-specific interpretation.*
 
 ## Peripheral venous disease
@@ -78,7 +78,7 @@ characteristic pulse alterations:
 relieved by elevation**; itchiness; thickening of the skin; hyperpigmentation; varicosities; leg
 ulcers. See [Chronic Venous Insufficiency](C14%20Vascular%20Pathology%20-%20Detailed%20Notes.markdown).
 
-*(image unavailable in the shared repository: clincard-venous-disease-leg.webp)*
+*(figure not included in the shared copy: clincard-venous-disease-leg.webp)*
 *Chronic venous disease — edema, hyperpigmentation, and skin changes of the lower leg.*
 
 > [!NOTE]
@@ -86,7 +86,7 @@ ulcers. See [Chronic Venous Insufficiency](C14%20Vascular%20Pathology%20-%20Deta
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Features of arterial, venous, and neuropathic ulcers.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Features of arterial, venous, and neuropathic ulcers.*
 
 ## Jugular venous pulsations
@@ -99,12 +99,12 @@ ulcers. See [Chronic Venous Insufficiency](C14%20Vascular%20Pathology%20-%20Deta
 | **"V" wave** | Atrial venous filling |
 | **"Y" descent** | Ventricular filling (tricuspid opens) |
 
-*(image unavailable in the shared repository: clincard-jvp-waveform-labeled.webp)*
+*(figure not included in the shared copy: clincard-jvp-waveform-labeled.webp)*
 *The JVP waveform with its physiologic correlates — atrial contraction (a), tricuspid bulging with
 ventricular contraction (c), atrial relaxation (x), atrial filling against a shut tricuspid (v), and
 tricuspid opening (y).*
 
-*(image unavailable in the shared repository: clincard-wiggers-jvp-heartsounds.webp)*
+*(figure not included in the shared copy: clincard-wiggers-jvp-heartsounds.webp)*
 *The JVP tracing set against left heart pressures, heart sounds, ventricular volume and the ECG —
 the full timing picture of one cardiac cycle.* See [Jugular Venous Pulse](../Study%20Material/Concepts/Jugular%20Venous%20Pulse.markdown).
 
@@ -134,7 +134,7 @@ Measured however the patient is positioned — the jugular veins don't need to b
 visible; sitting upright, they may collapse in a normal patient, so persistent visible distention
 while upright (or up to the level of the jaw) is the abnormal finding.
 
-*(image unavailable in the shared repository: clincard-jugular-venous-distention.webp)*
+*(figure not included in the shared copy: clincard-jugular-venous-distention.webp)*
 *Jugular venous distention, visible along the course of the external jugular vein.*
 
 > [!NOTE]
@@ -142,19 +142,19 @@ while upright (or up to the level of the jaw) is the abnormal finding.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Constrictive pericarditis JVP waveform.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Constrictive pericarditis JVP waveform.*
 
-*(image unavailable in the shared repository: Jugular venous pressure tracings.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental normal and abnormal JVP tracings.*
 
-*(image unavailable in the shared repository: JVD changes.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — JVD changes.*
 
-*(image unavailable in the shared repository: JVP waves and abnormalities.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — JVP waves and abnormalities.*
 
-*(image unavailable in the shared repository: Normal JVP waveform.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Normal JVP waveform and its components.*
 
 ## Physical exam of the heart
@@ -188,7 +188,7 @@ Use **all senses possible** — vision (inspection), touch (palpation), hearing 
     the right side is **chronically overfilled relative to the left** — an intracardiac shunt,
     classically an **ASD**.
 
-*(image unavailable in the shared repository: clincard-murmur-timing.webp)*
+*(figure not included in the shared copy: clincard-murmur-timing.webp)*
 *Timing of S1, S2, S3 and S4 across two cardiac cycles.*
 
 ### Diastolic filling sounds (S3, S4)
@@ -208,7 +208,7 @@ See [Heart Sounds](../Study%20Material/Concepts/Heart%20Sounds.markdown).
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Extra Heart Sounds S3 Explanation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Mechanistic visual for the third heart sound.*
 
 ### Clicks
@@ -226,16 +226,16 @@ Two distinct mechanisms produce a systolic click, and distinguishing them is a b
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Extra heart sounds (gallops).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Extra heart sounds (gallops).*
 
-*(image unavailable in the shared repository: Normal heart sounds.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Normal heart sounds.*
 
-*(image unavailable in the shared repository: Splitting of heart sounds.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Splitting of heart sounds.*
 
-*(image unavailable in the shared repository: Splitting of S2.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Physiologic and pathologic splitting of S2.*
 
 ## Heart murmurs
@@ -289,21 +289,21 @@ together and makes the murmur louder, the opposite of every other murmur on this
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Auscultation of the heart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental auscultation-area map.*
 
-*(image unavailable in the shared repository: Auscultation in valvular defects.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Auscultation in valvular defects.*
 
-*(image unavailable in the shared repository: Grading of murmur intensity.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Grading of murmur intensity.*
 
-*(image unavailable in the shared repository: Timing of heart murmurs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Timing of heart murmurs.*
 
-*(image unavailable in the shared repository: Diastolic Murmor Flowchart.webp)*
-*(image unavailable in the shared repository: Systolic Murmur Hyperdynamic and Stenosis Flowchart.webp)*
-*(image unavailable in the shared repository: Systolic Murmur Incompetent Valve and Other Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
 *Supplemental timing-first murmur flowcharts. The C13 open-valve/closed-valve logic, locations and maneuvers above remain first-line.*
 
 > [!NOTE]
@@ -311,14 +311,14 @@ together and makes the murmur louder, the opposite of every other murmur on this
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Variation in intensity of cardiac murmurs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Changes in murmur intensity with common bedside maneuvers.*
 
 ## Specific systolic murmurs
 
 **Stenosis — which valves are open?**
 
-*(image unavailable in the shared repository: clincard-systolic-murmurs-schematic.webp)*
+*(figure not included in the shared copy: clincard-systolic-murmurs-schematic.webp)*
 *Specific systolic murmurs — aortic stenosis, pulmonic stenosis (crescendo/decrescendo, "open-valve"),
 mitral regurgitation, tricuspid regurgitation (holosystolic, "closed-valve").*
 
@@ -343,14 +343,14 @@ mitral regurgitation, tricuspid regurgitation (holosystolic, "closed-valve").*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Phonocardiogram of systolic heart murmurs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Phonocardiogram of systolic heart murmurs.*
 
 ## Specific diastolic murmurs
 
 **Regurgitation — which valves are closed?**
 
-*(image unavailable in the shared repository: clincard-diastolic-murmurs-schematic.webp)*
+*(figure not included in the shared copy: clincard-diastolic-murmurs-schematic.webp)*
 *Specific diastolic murmurs — aortic regurgitation, pulmonic regurgitation (decrescendo, "closed-valve"),
 mitral stenosis, tricuspid stenosis (rumbling, "open-valve").*
 
@@ -372,7 +372,7 @@ mitral stenosis, tricuspid stenosis (rumbling, "open-valve").*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Phonocardiogram of diastolic murmurs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Phonocardiogram of diastolic murmurs.*
 
 ## Order of presentation

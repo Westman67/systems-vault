@@ -21,7 +21,7 @@ Velocity → gradient by the **modified Bernoulli equation**: $\Delta P = 4v^2$ 
 (yellow/light blue). **Aliasing** is the wrap-around artifact past the Nyquist limit. Turbulent flow relates to
 the [Reynolds Number](Reynolds%20Number.markdown); gradients extend [Valve Stenosis](Valve%20Stenosis.markdown).
 
-*(image unavailable in the shared repository: echo-doppler-effect.webp)*
+*(figure not included in the shared copy: echo-doppler-effect.webp)*
 *The Doppler effect — reflected frequency shifts with flow direction relative to the probe.*
 
 ## Appears in

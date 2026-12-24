@@ -37,7 +37,7 @@ This note preserves the supplied lecture's teaching. It has not been checked aga
 
 **3rd Party visuals**
 
-*(image unavailable in the shared repository: Treatment of menopause - Algorithm.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R4 · Algorithm · Treatment of menopause*
 

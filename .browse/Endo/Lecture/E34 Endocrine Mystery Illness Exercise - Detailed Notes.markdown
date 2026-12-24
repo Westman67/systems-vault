@@ -53,7 +53,7 @@
     - **Metoclopramide (Reglan)** under antiemetics, which efficiently raises prolactin via D2 blockade when taken regularly
     - Cyclic antidepressant **clomipramine** (high frequency), methyldopa (moderate, reduced L-dopa to dopamine conversion), verapamil (low), and transient rises with opioids
 
-*(image unavailable in the shared repository: Hyperprolactinemia Mechanisms by Level - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E34 · Mechanisms of hyperprolactinemia by anatomic level with lecturer ovals, RLS p. 8*
 
 *Sources RLS pp. 6–9, Notes p. 1, Tran pp. 1–2*
@@ -86,7 +86,7 @@
 | **Premenopausal women** | **galactorrhea** (common) | **irregular menstrual cycles, anovulation, infertility** from estrogen deficiency |
 | **Men** | **galactorrhea is rare** | **decreased libido** (typical), **male infertility**, **decreased lean muscle mass** from testosterone deficiency |
 
-*(image unavailable in the shared repository: Hyperprolactinemia-Induced Hypogonadism Mechanism - Diagram.webp)*
+*(figure not included in the shared copy: 360)*
 *Lecture Slides Photos, E34 · Prolactin suppression of Kiss1, kisspeptin, GnRH, and pituitary LH/FSH, RLS p. 15*
 
 *Sources RLS pp. 13–16, Notes p. 1, Tran p. 2*
@@ -101,7 +101,7 @@
     - **Osteoclasts** — increases apoptosis and decreases RANKL-induced differentiation directly and via osteoblasts and T-cells, lowering bone resorption
 - **When estrogen falls, bone formation maintenance is lost while osteoclast resorption rises**
 
-*(image unavailable in the shared repository: Estrogen Regulation of Bone Remodeling - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 *Lecture Slides Photos, E34 · Estrogen actions on osteocytes, osteoblasts, T-cells, and osteoclasts, RLS p. 19*
 
 *Sources RLS pp. 17–19, Notes p. 1, Tran p. 3*
@@ -122,7 +122,7 @@
 - **Non-functioning pituitary adenomas are almost always gonadotroph adenomas**
     - They stain positive for gonadotropes on pathology and negative for other hormones, yet do not produce a clinical hypergonadism syndrome
 
-*(image unavailable in the shared repository: Large Sellar Mass Gadolinium MRI with caption - Radiograph.webp)*
+*(figure not included in the shared copy: 560)*
 *Lecture Slides Photos, E34 · Coronal and sagittal gadolinium MRI of a large gonadotroph macroadenoma elevating the optic chiasm, UpToDate, RLS p. 23*
 
 *Sources RLS pp. 20–24, Notes p. 1, Tran pp. 3–4*
@@ -149,7 +149,7 @@
     - **Combination oral contraceptive pills (OCPs)** can regulate menstrual cycles and provide contraception in women with microprolactinomas who do not wish to conceive
     - **Surgery** is reserved for the small percentage refractory to dopamine agonists, or in combination with medical therapy for locally invasive giant prolactinomas
 
-*(image unavailable in the shared repository: Lactotroph Macroadenoma Shrinkage with Cabergoline with caption - Radiograph.webp)*
+*(figure not included in the shared copy: 560)*
 *Lecture Slides Photos, E34 · Serial post-gadolinium MRI showing dramatic macroprolactinoma shrinkage on cabergoline, UpToDate, RLS p. 27*
 
 *Sources RLS pp. 25–28, Notes p. 1, Tran pp. 4–5*

@@ -26,7 +26,7 @@ in the body (~2,000–2,500 mL/min/100 g). Afferents via **CN IX and CN X → [N
 
 **First Aid:** pp. 299–300
 
-*(image unavailable in the shared repository: bp-chemoreceptor.webp)*
+*(figure not included in the shared copy: bp-chemoreceptor.webp)*
 *Peripheral chemoreceptor afferent firing vs. arterial PO₂ at different PCO₂ levels.*
 
 ## Appears in

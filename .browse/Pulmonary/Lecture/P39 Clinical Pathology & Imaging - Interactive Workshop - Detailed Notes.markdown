@@ -152,6 +152,6 @@ Death may result from local obstruction and respiratory failure, infection/cache
 No explicit “not tested,” “do not memorize,” or “background only” boundary was stated for P39.
 
 ## Related
-- P39 clinicopathologic flow
+- *(figure not included in the shared copy: P39 clinicopathologic flow)*
 - [Pulmonary organism synthesis](../Other/Study%20Material/Organisms/Pulmonary%20-%20Organisms%20Mentioned.markdown)
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Pulmonary%20-%20Running%20Study%20Guide.markdown)

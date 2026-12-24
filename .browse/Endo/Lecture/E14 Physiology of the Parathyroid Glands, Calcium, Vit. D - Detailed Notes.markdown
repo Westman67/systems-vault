@@ -36,7 +36,7 @@
     - **The kidney conserves calcium and excretes phosphate, so PTH separates calcium from phosphate**
     - The lecturer says that if one hormone and one site had to be picked, it is PTH acting on the kidney, with vitamin D a minor supporting role
 
-*(image unavailable in the shared repository: Hormones and Organs of Calcium and Phosphate Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E14 · Hormones and organs of calcium and phosphate regulation, Berne and Levy Fig. 40.1, RLS p. 5*
 
@@ -70,11 +70,11 @@
     - On the sigmoidal graph PTH is near maximal at a free calcium of about 1.0 mM, about half maximal near 1.2 mM, and low but not zero above about 1.3 mM
     - On the paired graph PTH secretion falls and calcitonin secretion rises with plasma calcium, and the two lines cross near 10 to 11 mg/dL
 
-*(image unavailable in the shared repository: PTH Secretion Versus Free Calcium Curve - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E14 · PTH secretion against free calcium, Berne and Levy Fig. 40.3, RLS p. 9*
 
-*(image unavailable in the shared repository: PTH and Calcitonin Secretion Versus Plasma Calcium - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E14 · Opposing PTH and calcitonin secretion curves against plasma calcium, RLS p. 10*
 
@@ -116,15 +116,15 @@
     - Low phosphate therefore corrects hypophosphatemia without PTH, because calcitriol raises intestinal phosphate absorption and PTH would otherwise waste phosphate in the urine
     - Dietary fortification in milk and bread means deficiency is rare in Western countries, and the lecturer says people on boats without UV exposure first showed the need for dietary vitamin D
 
-*(image unavailable in the shared repository: Vitamin D Synthesis Pathway - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E14 · Vitamin D synthesis from 7-dehydrocholesterol to calcitriol, RLS p. 34*
 
-*(image unavailable in the shared repository: PTH Promotes Active Vitamin D Formation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E14 · PTH drives active vitamin D formation, Hollis and Wagner, RLS p. 33*
 
-*(image unavailable in the shared repository: Low Phosphate Activates Vit D in the Absence of PTH - Diagram.webp)*
+*(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, E14 · Low phosphate lowers FGF23 and activates 1-alpha hydroxylase, RLS p. 20*
 
@@ -144,15 +144,15 @@
     - A Notes graph compares six young and six old subjects, with intestinal calcium absorption rising with luminal calcium concentration in both
     - Young subjects absorb clearly more after a low-calcium diet than after a high-calcium diet, about 0.6 against 0.4 mmol per 60 cm per hour at the highest concentration, while the difference in old subjects is not significant
 
-*(image unavailable in the shared repository: Vitamin D Actions in Target Tissues - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E14 · Endocrine, paracrine, and intracrine functions of vitamin D, Hollis and Wagner, RLS p. 16*
 
-*(image unavailable in the shared repository: Gastrointestinal Calcium and Phosphorus Absorption Pathways - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E14 · Intestinal calcium and phosphate absorption pathways, Blaine et al., RLS p. 18*
 
-*(image unavailable in the shared repository: GI Calcium Uptake Versus Ca Load and Vit D - Diagram.webp)*
+*(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, E14 · Fractional calcium uptake against calcium load with and without added vitamin D, RLS p. 19*
 
@@ -179,7 +179,7 @@
     - Beta-adrenergic and histamine receptors stimulate PTH release, but the physiological role is unclear, and the lecturer notes that a beta agonist could stimulate PTH
     - The Notes add that a rise in intracellular calcium inhibits PTH secretion, which they call unusual
 
-*(image unavailable in the shared repository: Calcium Decreases PTH Secretion Pathway - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E14 · Calcium-sensing receptor signaling that suppresses PTH secretion and gene expression, RLS p. 27*
 
@@ -199,7 +199,7 @@
 - Because filtered volume is about 180 L a day and most reabsorption is proximal, the capacity of the kidney to excrete phosphate is large
 - **The integrated response to a fall in calcium is more PTH, then more bone resorption, more active vitamin D, more gut absorption, calcium retention and phosphate loss in the kidney, so plasma calcium recovers and PTH is no longer stimulated**
 
-*(image unavailable in the shared repository: Calcium Regulation From PTH Multi-Organ Effects - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E14 · Multi-organ negative feedback response to PTH, RLS p. 29*
 
@@ -229,7 +229,7 @@
     - Once-daily PTH lowers osteoblast apoptosis, activates bone lining cells, and raises Cbfa1 in pre-osteoblasts, while continuous PTH raises RANKL, lowers OPG, and raises serum calcium
     - **Teriparatide, a recombinant PTH fragment, uses the intermittent effect to build bone in osteoporosis, and the lecturer notes that new bone formation is harder to achieve than blocking resorption**
 
-*(image unavailable in the shared repository: Bone Structure - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E14 · Bone structure with osteon, Haversian canal, and osteocyte, RLS p. 37*
 
@@ -241,7 +241,7 @@
 
 *Lecture Slides Photos, E14 · Osteoblast and osteoclast signaling through RANKL, RANK, and OPG, RLS p. 39*
 
-*(image unavailable in the shared repository: Intermittent Low-Dose PTH Increases Bone Formation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E14 · Intermittent low-dose PTH raises osteoblast differentiation and survival, RLS p. 41*
 
@@ -273,7 +273,7 @@
 
 *Lecture Slides Photos, E14 · FGF23 pathway in early chronic kidney disease, RLS p. 21*
 
-*(image unavailable in the shared repository: Pathogenesis of Secondary Hyperparathyroidism in CKD - Diagram.webp)*
+*(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, E14 · Pathogenesis of secondary hyperparathyroidism in chronic kidney disease, RLS p. 45*
 
@@ -291,15 +291,15 @@
     - **Low calcitriol lowers gut absorption and calcium and phosphate, PTH rises, bone resorption increases, and the kidney retains calcium and loses phosphate, but mineralization remains poor**
     - The distinguishing feature is renal handling, with hypocalcemia favoring calcium retention and phosphate loss and isolated hypophosphatemia favoring phosphate retention and calcium loss
 
-*(image unavailable in the shared repository: Calcium and Phosphate Regulation A - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E14 · Integrated response to hypocalcemia, Berne and Levy Fig. 40.10 A, RLS p. 47*
 
-*(image unavailable in the shared repository: Calcium and Phosphate Regulation B (Low Phosphate) - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E14 · Integrated response to hypophosphatemia, Fig. 40.10 B, RLS p. 48*
 
-*(image unavailable in the shared repository: Calcium and Phosphate Regulation C (Low Vitamin D) - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E14 · Integrated response to low vitamin D, Fig. 40.10 C, RLS p. 49*
 

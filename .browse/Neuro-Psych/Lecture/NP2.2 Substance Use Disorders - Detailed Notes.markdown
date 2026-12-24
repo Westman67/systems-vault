@@ -38,7 +38,7 @@ Alcohol acutely increases $\text{GABA}_\text{A}$ $\text{Cl}^-$ influx and suppre
 
 *Alcohol withdrawal progression: early autonomic/GI symptoms (3–36 h), generalized tonic-clonic seizures (6–48 h), visual alcoholic hallucinosis (12–48 h), and life-threatening delirium tremens (48+ h).*
 
-*(image unavailable in the shared repository: Symptoms-of-Alcohol-Withdrawal.webp)*
+*(figure not included in the shared copy: 740)*
 
 *CNS hyperexcitability in alcohol withdrawal beginning ~6–8 h after the last drink: tremors, agitation, insomnia, headache, fever, diaphoresis, tachycardia, hypertension, and GI upset.*
 

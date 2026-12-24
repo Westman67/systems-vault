@@ -44,7 +44,7 @@
 
 - **Women have a higher UTI incidence because the female urethra is 3 to 4 cm and the male urethra 14 to 20 cm, which lets rectal microbes enter more easily, and obesity markedly raises risk in women and little in men**
 
-*(image unavailable in the shared repository: Male and Female Urinary Tract Anatomy - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Male and female urinary tract anatomy, RLS p. 6*
 
@@ -76,7 +76,7 @@
 - There are three types of incontinence
     - **Stress is high intra-abdominal pressure overcoming outlet resistance, urge is detrusor overactivity, and overflow is decreased detrusor contractility or outlet obstruction that can back up to the kidneys**
 
-*(image unavailable in the shared repository: Types of Urinary Incontinence - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Stress, urge, and overflow incontinence, RLS p. 10*
 
@@ -87,7 +87,7 @@
     - Pseudoephedrine acts peripherally and gives alertness without the euphoria of amphetamines
     - Weight loss and pelvic floor rehabilitation help some patients, and urge drugs are tried off label
 
-*(image unavailable in the shared repository: SUI Drug Treatments - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R24 · Drug treatments for stress urinary incontinence, RLS p. 11*
 
@@ -110,7 +110,7 @@
 | Tolterodine | Once daily | Antimuscarinic |
 | Fesoterodine | Once daily, extended release | Prodrug |
 
-*(image unavailable in the shared repository: Antimuscarinic Agents for Urge Incontinence - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Antimuscarinic agents for urge incontinence, RLS p. 14*
 
@@ -123,7 +123,7 @@
 - **Botulinum toxin A, given by careful infusion of small doses, blocks acetylcholine release by destroying cholinergic nerve endings and lasts weeks until new endings regrow**
     - It acts on SNARE proteins and is not receptor specific, so misdosing or injection into skeletal muscle can harm skeletal muscle
 
-*(image unavailable in the shared repository: Mirabegron and Botulinum Toxin - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Mirabegron and botulinum toxin A, RLS p. 15*
 
@@ -140,7 +140,7 @@
 - **Finasteride and dutasteride are 5-alpha reductase inhibitors that block testosterone conversion to DHT, reduce prostate hypertrophy, and lower pressure on the urethra, but benefits take weeks**
     - DHT mediates many androgen effects including scalp hair loss, so these drugs may slow balding in some men
 
-*(image unavailable in the shared repository: Finasteride and Dutasteride - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *Lecture Slides Photos, R24 · Finasteride and dutasteride block testosterone conversion to DHT, RLS p. 17*
 

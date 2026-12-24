@@ -19,7 +19,7 @@ C30 separates three decisions: acute stability/cardioversion, rate versus rhythm
 prevention using CHA₂DS₂-VASc and patient context. Pulmonary-vein isolation and left-atrial-appendage
 occlusion target different problems and are not interchangeable.
 
-*(image unavailable in the shared repository: clinical-c30-slide-29.webp)*
+*(figure not included in the shared copy: 1400)*
 *The professor's AF summary: recognition, risks, evaluation, and treatment domains.*
 
 ## C36 case application
@@ -28,7 +28,7 @@ C36 applies the framework to a 73-year-old with symptomatic irregularly irregula
 case separates echocardiographic/thyroid and selected ischemic workup, rate-versus-rhythm strategy,
 and a second thromboembolic-risk pathway rather than treating “normal rate” as complete management.
 
-*(image unavailable in the shared repository: clinical-c36-slide-17.webp)*
+*(figure not included in the shared copy: 1400)*
 *The C36 RLS stroke-risk table used in the AF case; see the source-limited lecture for its supplied framework.*
 
 ## Cardio Pictures visual atlas
@@ -38,32 +38,32 @@ and a second thromboembolic-risk pathway rather than treating “normal rate” 
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Preferred pharmacologic antiarrhythmic therapy for atrial fibrillation.webp)*
+*(figure not included in the shared copy: 900)*
 *Preferred pharmacologic antiarrhythmic therapy for atrial fibrillation.*
 
-*(image unavailable in the shared repository: Pharmacologic rate control of atrial fibrillation.webp)*
+*(figure not included in the shared copy: 900)*
 *Pharmacologic rate control of atrial fibrillation.*
 
 *Pre-excited atrial fibrillation.*
 
-*(image unavailable in the shared repository: CHA2DS2VAScscore.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — CHA2DS2VAScscore.*
 
-*(image unavailable in the shared repository: ECG findings in atrial fibrillation.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — ECG findings in atrial fibrillation.*
 
-*(image unavailable in the shared repository: Afib types fast and slow EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental six-second comparison — AF remains irregularly irregular with slow or rapid ventricular response; ventricular rate changes urgency and treatment, not the rhythm diagnosis.*
 
-*(image unavailable in the shared repository: Long-term anticoagulation options in atrial fibrillation and flutter.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Long-term anticoagulation options in atrial fibrillation and flutter.*
 
-*(image unavailable in the shared repository: Thrombotic risk in Afib and atrial flutter.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Thrombotic risk in Afib and atrial flutter.*
 
 ## Supplemental EKG description card
 
-*(image unavailable in the shared repository: Atrial fibrillation EKG description.webp)*
+*(figure not included in the shared copy: 650)*
 *Supplemental description of AF with rapid ventricular response: no discernible P waves and an irregularly irregular narrow-complex rhythm.*
 
 ## Retrieval prompts

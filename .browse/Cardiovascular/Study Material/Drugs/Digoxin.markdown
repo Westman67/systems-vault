@@ -18,13 +18,13 @@ vagomimetic action slows AV nodal conduction.
 - Narrow therapeutic index: nausea/vomiting, confusion, yellow halos, K⁺ disturbance, and many
   atrial/ventricular arrhythmias or AV blocks. Acute severe toxicity is treated with digoxin immune Fab.
 
-*(image unavailable in the shared repository: c22-digoxin-mechanism.webp)*
+*(figure not included in the shared copy: c22-digoxin-mechanism.webp)*
 *Na⁺/K⁺-ATPase inhibition links digoxin to increased intracellular Ca²⁺ and inotropy.*
 
-*(image unavailable in the shared repository: Digoxin ECG effect.webp)*
+*(figure not included in the shared copy: Digoxin ECG effect.webp)*
 *Therapeutic-level digoxin effect — PR lengthening, scooped ST depression, and QT shortening (distinct from toxic-level arrhythmias).*
 
-*(image unavailable in the shared repository: Digoxin Toxicity.webp)*
+*(figure not included in the shared copy: Digoxin Toxicity.webp)*
 *Toxicity by system, its classic risk factors (hypokalemia, hypomagnesemia, hypercalcemia, renal insufficiency, P-glycoprotein inhibitors), and the DigiFab antidote.*
 
 **First Aid:** p. 326
@@ -36,16 +36,16 @@ vagomimetic action slows AV nodal conduction.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Digoxin mechanism of action.webp)*
+*(figure not included in the shared copy: 900)*
 *Digoxin mechanism of action.*
 
-*(image unavailable in the shared repository: Clinical manifestations of digoxin toxicity.webp)*
+*(figure not included in the shared copy: 900)*
 *Clinical manifestations of digoxin toxicity.*
 
-*(image unavailable in the shared repository: Digoxin Mechanism.webp)*
+*(figure not included in the shared copy: 900)*
 *Digoxin mechanism linking Na+/K+-ATPase inhibition to increased intracellular calcium and AV-nodal slowing.*
 
-*(image unavailable in the shared repository: Digoxin.webp)*
+*(figure not included in the shared copy: 900)*
 *Digoxin mechanism, uses, toxicity, risk factors, and antidote overview.*
 
 ## Retrieval prompts

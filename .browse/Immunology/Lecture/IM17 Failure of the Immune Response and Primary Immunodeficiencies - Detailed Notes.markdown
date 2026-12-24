@@ -88,7 +88,7 @@ Without functional helper T cells, B cells cannot undergo T-dependent class swit
 <img src="../../../Immunology/Other/Media/SCID-Pathophysiology.webp" width="720" alt="SCID-Pathophysiology">
 *SCID etiologies (ADA vs X-linked IL2RG/JAK3), newborn TREC screening, absent thymic shadow, flow cytometry subsets, and clinical management.*
 
-<img src="../../../Immunology/Other/Media/SCID-Clinical-Presentation.webp" width="720" alt="SCID-Clinical-Presentation">
+*(figure not included in the shared copy: 720)*
 *SCID clinical hallmarks: tonsillar/lymph node hypoplasia, chronic mucocutaneous candidiasis, opportunistic pneumonia, chronic diarrhea, and live-vaccine contraindication.*
 
 <img src="../../../Immunology/Other/Media/DiGeorge-Syndrome.webp" width="720" alt="DiGeorge-Syndrome">

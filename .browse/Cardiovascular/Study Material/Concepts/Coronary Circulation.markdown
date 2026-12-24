@@ -26,19 +26,19 @@ aorta**, and run over the **epicardium** before penetrating the wall **subepicar
 ### Additional anatomy references (Cardio Pictures)
 
 
-*(image unavailable in the shared repository: Coronary Arteries of the Heart.webp)*
+*(figure not included in the shared copy: Coronary Arteries of the Heart.webp)*
 *Anterior and posterior views with full branch labeling (marginal, diagonal, posterior interventricular, SA-nodal branches).*
 
-*(image unavailable in the shared repository: Coronary Arteries Anterior View.webp)*
+*(figure not included in the shared copy: Coronary Arteries Anterior View.webp)*
 *Coronary arteries, anterior view — SA nodal branch, left main, circumflex, anterior descending
 (LAD), right coronary artery (RCA), right marginal branch, interventricular septal branches.*
 
-*(image unavailable in the shared repository: Coronary blood flow.webp)*
+*(figure not included in the shared copy: Coronary blood flow.webp)*
 *Coronary arterial tree — left main → LAD (+ diagonals) → anterior septum/anterior LV; left
 circumflex → lateral LV; right coronary → AV nodal artery → AV node, SA nodal artery → SA node,
 and the right ventricle.*
 
-*(image unavailable in the shared repository: Coronary Blood Supply Overview.webp)*
+*(figure not included in the shared copy: Coronary Blood Supply Overview.webp)*
 *Simplified coronary territories: right coronary artery (right atrium, right ventricle), left
 anterior descending (right ventricle, left ventricle, interventricular septum), left circumflex
 (left atrium, left ventricle), right marginal artery (right ventricle, apex).*
@@ -46,7 +46,7 @@ anterior descending (right ventricle, left ventricle, interventricular septum), 
 ### Coronary dominance
 
 
-*(image unavailable in the shared repository: Coronary Artery Distribution.webp)*
+*(figure not included in the shared copy: Coronary Artery Distribution.webp)*
 *All three dominance patterns side by side, including the less-often-discussed 7% codominant pattern.*
 **"Dominance" refers to which artery gives rise to the posterior descending artery** supplying the
 inferior wall and posterior interventricular septum — **not** which artery is anatomically larger.
@@ -59,11 +59,11 @@ In both patterns, the **LAD supplies roughly half of the total LV myocardium** (
 territory is substantially larger than the inferior-wall territory in three dimensions) —
 dominance describes the *inferior/posterior* territory only, not overall LV supply.
 
-*(image unavailable in the shared repository: Heart Circulation Dominance .webp)*
+*(figure not included in the shared copy: Heart Circulation Dominance .webp)*
 *Right- vs. left-dominant coronary circulation — which artery gives rise to the posterior
 descending artery.*
 
-*(image unavailable in the shared repository: Right dominant posterior coronary blood supply.webp)*
+*(figure not included in the shared copy: Right dominant posterior coronary blood supply.webp)*
 *Right-dominant circulation, posterior view — right coronary artery giving the AV nodal branch,
 right marginal branch, and posterior descending (interventricular) branch with its septal
 branches.*
@@ -101,7 +101,7 @@ arteriosinusoidal and arterioluminal vessels drain the subendocardium *directly 
 > coronary blood flow"*, and hence **coronary blood flow can increase 4–5-fold** at most.
 > See [Coronary Flow Reserve](Coronary%20Flow%20Reserve.markdown).
 
-*(image unavailable in the shared repository: Venous O2 Extraction.webp)*
+*(figure not included in the shared copy: Venous O2 Extraction.webp)*
 *High baseline myocardial oxygen extraction — coronary sinus PO₂ (~25 mmHg) is far lower than
 mixed systemic venous PO₂ (~40 mmHg), leaving almost no extraction reserve; the heart's only lever
 against rising demand is flow.*
@@ -135,7 +135,7 @@ them, the vessels collapse and limit flow.**"*
 **Most important mechanism controlling coronary vasodilation?** → **Metabolic vasodilation.**
 **Effect of sympathetic stimulation?** → **Increases coronary blood flow** — indirectly.
 
-*(image unavailable in the shared repository: Coronary Autoregulation Post-Stenosis.webp)*
+*(figure not included in the shared copy: Coronary Autoregulation Post-Stenosis.webp)*
 *Autoregulation in action — arteriolar vasodilation distal to a flow-limiting stenosis keeps resting flow unchanged, at the cost of consuming reserve.*
 
 ### [Collateral circulation](Collateral%20Circulation.markdown)
@@ -152,7 +152,7 @@ EKG **localizes infarcts to the culprit artery**: inferior **II/III/aVF → RCA*
 septal **V1–V3 → LAD**; lateral **I/aVL/V5–V6 → circumflex**; true posterior inferred from reciprocal
 anterior changes. See [Myocardial Ischemia and Infarction](Myocardial%20Ischemia%20and%20Infarction.markdown).
 
-*(image unavailable in the shared repository: Coronary Venous Drainage.webp)*
+*(figure not included in the shared copy: Coronary Venous Drainage.webp)*
 *Coronary arterial territories and venous drainage*
 
 ## Cardio Pictures visual atlas
@@ -162,13 +162,13 @@ anterior changes. See [Myocardial Ischemia and Infarction](Myocardial%20Ischemia
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Coronary blood supply diagram.webp)*
+*(figure not included in the shared copy: 900)*
 *Coronary arterial territories in anterior and posterior views.*
 
-*(image unavailable in the shared repository: Coronary blood supply.webp)*
+*(figure not included in the shared copy: 900)*
 *Coronary branches, dominance, perfusion territory, and nodal supply summary.*
 
-*(image unavailable in the shared repository: Heart dominance.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Heart dominance.*
 
 ## Appears in

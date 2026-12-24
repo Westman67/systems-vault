@@ -56,7 +56,7 @@ Once the syndrome is present, the therapeutic targets are:
 | **Contractility/remodeling** | Dilatation, hypertrophy, fibrosis, apoptosis and altered Ca²⁺ handling reduce pump performance | Prevent maladaptive remodeling; reserve positive inotropes for selected severe/acute settings |
 | **Rhythm/rate** | Tachyarrhythmia shortens filling and increases demand | Restore AV synchrony or slow rate to improve LV filling |
 
-*(image unavailable in the shared repository: c22-hf-treatment-strategies.webp)*
+*(figure not included in the shared copy: 1400)*
 *The lecture's preload, afterload, contractility/remodeling, and rhythm/rate framework.*
 
 See [Heart Failure](../Study%20Material/Concepts/Heart%20Failure.markdown), [Preload](../Study%20Material/Concepts/Preload.markdown), [Afterload](../Study%20Material/Concepts/Afterload.markdown), [Contractility](../Study%20Material/Concepts/Contractility.markdown), and
@@ -90,7 +90,7 @@ excreted sodium, extracellular fluid volume falls, and preload decreases.
 | **Mineralocorticoid receptor antagonist** — spironolactone, eplerenone | Collecting system; blocks aldosterone receptor | K⁺ sparing plus disease-modifying reduction in cardiac remodeling | Hyperkalemia, especially with ACEI/ARB; spironolactone causes gynecomastia/menstrual effects |
 | **ENaC inhibitor** — amiloride, triamterene | Collecting system; blocks epithelial Na⁺ channel | K⁺ conservation independent of aldosterone | Hyperkalemia |
 
-*(image unavailable in the shared repository: c22-diuretic-sites.webp)*
+*(figure not included in the shared copy: 1400)*
 *Major renal sites of diuretic action and their relationship to heart-failure volume control.*
 
 Overaggressive diuresis lowers filling, LVEDP, and stroke volume. Hypokalemia from loop/thiazide
@@ -103,10 +103,10 @@ creates the opposite risk, hyperkalemia. See [Diuretics in Heart Failure](../Stu
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Loop Diuretics.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental loop-diuretic hemodynamics.*
 
-*(image unavailable in the shared repository: Diuretic effect overview.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — How diuresis lowers congestion and filling pressure.*
 
 ### Venodilation
@@ -155,7 +155,7 @@ The lecture's approved survival-benefit drugs are:
 Start cautiously and titrate: the goal is to limit pathological stimulation without abolishing
 the physiologic sympathetic reserve required for daily activity.
 
-*(image unavailable in the shared repository: c22-beta-blockade-remodeling.webp)*
+*(figure not included in the shared copy: 1400)*
 *Chronic sympathetic activation drives receptor desensitization and remodeling; partial beta blockade interrupts that cascade.*
 
 ## Positive inotropes: short-term rescue or symptom relief, not routine disease modification
@@ -171,10 +171,10 @@ therefore limits it to selected NYHA III–IV disease or acute decompensation.
 | **Milrinone** | PDE3 inhibition → preserves cAMP; increases force/velocity of contraction and promotes lusitropy | Raises O₂ consumption; atrial/ventricular tachyarrhythmias; deck reports **28% increased mortality** in HF patients; mainly post-cardiac surgery |
 | **Digoxin** | Na⁺/K⁺-ATPase inhibition indirectly increases intracellular Ca²⁺ | Narrow therapeutic index, renal accumulation, drug interactions and many arrhythmias; improves symptoms/hospitalization but not mortality |
 
-*(image unavailable in the shared repository: c22-beta-agonist-inotropes.webp)*
+*(figure not included in the shared copy: 1400)*
 *The lecture's dose- and setting-dependent comparison of dobutamine, dopamine, and isoproterenol.*
 
-*(image unavailable in the shared repository: c22-milrinone.webp)*
+*(figure not included in the shared copy: 1400)*
 *Milrinone's PDE3 mechanism and the mortality/arrhythmia limitation emphasized in the deck.*
 
 ### Digoxin
@@ -184,7 +184,7 @@ the Na⁺ gradient that normally drives Na⁺/Ca²⁺ exchange; intracellular an
 Ca²⁺ consequently increase, strengthening actin-myosin coupling. At much lower doses, its central
 vagomimetic effect can slow AV nodal conduction in atrial fibrillation.
 
-*(image unavailable in the shared repository: c22-digoxin-mechanism.webp)*
+*(figure not included in the shared copy: 1400)*
 *Na⁺/K⁺-ATPase inhibition, altered Na⁺/Ca²⁺ exchange, and increased intracellular Ca²⁺ with digoxin.*
 
 The deck assigns digoxin to NYHA III–IV symptoms: it can improve exercise capacity and decrease HF
@@ -200,13 +200,13 @@ below **1 ng/mL** in the supplied material. See [Digoxin](../Study%20Material/Dr
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Digoxin Mechanism.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Digoxin mechanism and downstream hemodynamic effects.*
 
-*(image unavailable in the shared repository: Digoxin ECG effect.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Characteristic ECG effects of digoxin.*
 
-*(image unavailable in the shared repository: Digoxin Toxicity.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Clinical and rhythm manifestations of digoxin toxicity.*
 
 > [!NOTE]
@@ -214,10 +214,10 @@ below **1 ng/mL** in the supplied material. See [Digoxin](../Study%20Material/Dr
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Inotropes Dobutamine.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental dobutamine hemodynamics.*
 
-*(image unavailable in the shared repository: Inotropes Milrinone.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental milrinone mechanism.*
 
 ## Afterload reduction and RAAS blockade
@@ -236,7 +236,7 @@ diagram attributes this to loss of angiotensin-II-dependent **efferent** arterio
 especially during vigorous diuresis or low blood volume; a modest fall can be acceptable, while a
 more severe decline requires reassessment of volume status and therapy.
 
-*(image unavailable in the shared repository: c22-ace-arb-renal-hemodynamics.webp)*
+*(figure not included in the shared copy: 1400)*
 *ACEI/ARB therapy removes Ang-II-dependent efferent arteriolar support of glomerular pressure.*
 
 See [ACE Inhibitors](../Study%20Material/Drugs/ACE%20Inhibitors.markdown), [Angiotensin Receptor Blockers](../Study%20Material/Drugs/Angiotensin%20Receptor%20Blockers.markdown), and
@@ -252,7 +252,7 @@ cause hyperkalemia, particularly with ACEI/ARB therapy. See
 
 ### Chronic systolic-HF combination
 
-*(image unavailable in the shared repository: c22-chronic-systolic-hf-treatment.webp)*
+*(figure not included in the shared copy: 1400)*
 *The deck's summary regimen for chronic systolic heart failure.*
 
 The central combination is diuretic volume control plus evidence-based beta blockade, ACEI/ARB,
@@ -280,7 +280,7 @@ with the ARB valsartan as **Entresto**, forming an angiotensin-receptor/neprilys
 The PARADIGM comparison shown in the lecture found fewer cardiovascular deaths or HF
 hospitalizations with sacubitril/valsartan than with enalapril.
 
-*(image unavailable in the shared repository: c22-sacubitril-arni.webp)*
+*(figure not included in the shared copy: 1400)*
 *Sacubitril/valsartan combines neprilysin inhibition with angiotensin-receptor blockade.*
 
 See [Sacubitril-Valsartan](../Study%20Material/Drugs/Sacubitril-Valsartan.markdown).
@@ -290,10 +290,10 @@ See [Sacubitril-Valsartan](../Study%20Material/Drugs/Sacubitril-Valsartan.markdo
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Sacubitril.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental sacubitril/valsartan mechanism map.*
 
-*(image unavailable in the shared repository: Mechanism of action of sacubitril-valsartan.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Neprilysin and angiotensin-receptor effects of sacubitril/valsartan.*
 
 ### Vericiguat
@@ -310,7 +310,7 @@ water loss. Although developed for type 2 diabetes, the lecture emphasizes reduc
 death or HF hospitalization in patients **without diabetes** as well. It is treated as a major new
 HF class rather than merely a glucose-lowering drug.
 
-*(image unavailable in the shared repository: c22-dapagliflozin-outcomes.webp)*
+*(figure not included in the shared copy: 1400)*
 *Dapagliflozin outcome data in the lecture, including benefit in non-diabetic heart-failure patients.*
 
 See [SGLT2 Inhibitors in Heart Failure](../Study%20Material/Drugs/SGLT2%20Inhibitors%20in%20Heart%20Failure.markdown).
@@ -321,7 +321,7 @@ Ivabradine inhibits the SA-node pacemaker **I<sub>f</sub>** current, slowing hea
 directly blocking beta receptors. The lecture presents reduced death or hospitalization in HF
 patients unable to take beta blockers, such as patients with very brittle asthma.
 
-*(image unavailable in the shared repository: c22-ivabradine-outcomes.webp)*
+*(figure not included in the shared copy: 1400)*
 *Ivabradine inhibits I<sub>f</sub>; benefit in the lecture is restricted to patients not taking beta blockers.*
 
 See [Ivabradine](../Study%20Material/Drugs/Ivabradine.markdown).
@@ -331,7 +331,7 @@ See [Ivabradine](../Study%20Material/Drugs/Ivabradine.markdown).
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Ivabradine.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental ivabradine summary.*
 
 ## Evidence and sequencing
@@ -342,7 +342,7 @@ at standardized 12- and 36-month horizons. The lecturer cautions that the table 
 analysis and uses it to demonstrate the value of combining complementary mechanisms, not to dictate
 an immutable sequence.
 
-*(image unavailable in the shared repository: c22-hf-therapy-nnt.webp)*
+*(figure not included in the shared copy: 1400)*
 *Evidence table shown in the lecture; values depend on the cited analysis and follow-up horizon.*
 
 > [!NOTE]
@@ -350,19 +350,19 @@ an immutable sequence.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Heart Failure Treatment Pathway.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental heart-failure treatment pathway.*
 
-*(image unavailable in the shared repository: Additional pharmacotherapy for HErEF.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Additional pharmacotherapy for HErEF.*
 
-*(image unavailable in the shared repository: Initial pharmacotherapy for HErEF.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Initial pharmacotherapy for HErEF.*
 
-*(image unavailable in the shared repository: Mechanism of action- drugs used in heart failure .webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Mechanism of action- drugs used in heart failure.*
 
-*(image unavailable in the shared repository: Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Integrated chronic HFrEF pharmacotherapy map.*
 
 ## Diastolic heart failure in this lecture
@@ -374,7 +374,7 @@ but excessive preload reduction can impair filling of the stiff ventricle and lo
 and blood pressure. Beta blockers, non-dihydropyridine calcium-channel blockers, or low-dose
 digoxin are presented for rate control and longer filling time, especially with AF/flutter.
 
-*(image unavailable in the shared repository: c22-diastolic-hf-treatment.webp)*
+*(figure not included in the shared copy: 1400)*
 *The deck's diastolic-heart-failure treatment summary and preload caution.*
 
 ## Discrepancies between sources

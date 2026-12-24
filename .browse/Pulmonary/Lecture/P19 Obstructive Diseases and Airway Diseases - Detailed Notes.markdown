@@ -118,10 +118,10 @@ Severe asthma traps air dynamically and can progress to respiratory failure. Chr
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(image unavailable in the shared repository: obstructive-lung-diseases.webp)*
+*(figure not included in the shared copy: 1000)*
 *Compact pathology overview linking asthma, chronic bronchitis, emphysema, bronchiectasis, cystic fibrosis, and bronchiolitis to representative visuals.*
 
-*(image unavailable in the shared repository: flow-volume-loop-for-small-airway-obstructive-lung-disease.webp)*
+*(figure not included in the shared copy: 1000)*
 *Shows the scooped expiratory limb, air trapping, increased residual volume, and reduced vital capacity emphasized in the lecture.*
 
 ## Organisms Mentioned

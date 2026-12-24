@@ -23,12 +23,12 @@ A common cause is **rheumatic fever** → [Valve Stenosis](Valve%20Stenosis.mark
 
 **First Aid:** pp. 293, 296, 319
 
-*(image unavailable in the shared repository: Cardiac Pressure Curve-Mitral Stenosis.webp)*
+*(figure not included in the shared copy: Cardiac Pressure Curve-Mitral Stenosis.webp)*
 *LA–LV diastolic pressure gradient*
 
-*(image unavailable in the shared repository: Mitral Stenosis BP Time Graph.webp)*
+*(figure not included in the shared copy: Mitral Stenosis BP Time Graph.webp)*
 
-*(image unavailable in the shared repository: Mitral Stenosis BP Time Graph vs Normal.webp)*
+*(figure not included in the shared copy: Mitral Stenosis BP Time Graph vs Normal.webp)*
 *Same tracing beside the normal cycle — the persistent LA-LV diastolic gradient (and delayed LV filling) is the stenosis signature.*
 *Mitral stenosis pressure trace — the persistent LA–LV diastolic gradient.*
 
@@ -43,16 +43,16 @@ with inspiration).
 
 ## In Cardiovascular Pathology (C28)
 
-*(image unavailable in the shared repository: Mitral stenosis.webp)*
+*(figure not included in the shared copy: Mitral stenosis.webp)*
 *Downstream consequences of mitral stenosis — ↑CVP (JVD, hepatomegaly, edema), ↑PCWP
 (orthopnea, PND, hemoptysis), and ↓cardiac output (dyspnea, fatigue), matching the pathophysiology
 above.*
 
-*(image unavailable in the shared repository: Mitral valve calcification.webp)*
+*(figure not included in the shared copy: Mitral valve calcification.webp)*
 *Mitral annular (age-related, C-shaped, posterior annulus) vs. rheumatic (commissural) calcification
 patterns — the commissural pattern is the one this lecture’s rheumatic MS discussion describes.*
 
-*(image unavailable in the shared repository: A2-to-opening snap interval and mitral stenosis severity.webp)*
+*(figure not included in the shared copy: A2-to-opening snap interval and mitral stenosis severity.webp)*
 *A shorter A2-to-opening-snap interval tracks more severe mitral stenosis (higher LA pressure forces
 earlier valve opening).*
 
@@ -66,7 +66,7 @@ calcification, plus **commissural fusion** (not just leaflet thickening) — pro
 shortened, sometimes fused. Isolated mitral involvement in ~75% of rheumatic valve disease; combined
 mitral+aortic in ~25%; pulmonic involvement is essentially never seen.
 
-*(image unavailable in the shared repository: path-c28-ms-fish-mouth-gross.webp)*
+*(figure not included in the shared copy: path-c28-ms-fish-mouth-gross.webp)*
 *Chronic rheumatic mitral stenosis — the classic “fish-mouth” orifice, viewed from the left atrium.*
 
 **Pathophysiology, in pathology terms:** pure MS is a **diastolic filling problem with a structurally
@@ -90,13 +90,13 @@ See C28-1 - Cardiovascular Pathology - Native Valve Disease for the full discuss
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Mitral stenosis due to rheumatic heart disease.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Mitral stenosis due to rheumatic heart disease.*
 
-*(image unavailable in the shared repository: Mitral stenosis in adults.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Mitral stenosis in adults.*
 
-*(image unavailable in the shared repository: Rheumatic mitral valve disease.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Rheumatic mitral valve disease.*
 
 <!-- cardio-pictures-2026-08-12:end -->

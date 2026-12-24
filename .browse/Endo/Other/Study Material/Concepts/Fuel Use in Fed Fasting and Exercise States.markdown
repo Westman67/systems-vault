@@ -15,7 +15,7 @@
 - **Prolonged fasting and prolonged exercise lower insulin and raise glucagon and catecholamines, with fat then ketones**
 - **A sprint uses muscle glycogen and epinephrine drives muscle glycogenolysis**
 
-*(image unavailable in the shared repository: Fuel Switching Timeline.excalidraw.svg)*
+*(figure not included in the shared copy: 800)*
 
 *Editable source: open in Excalidraw. Diagram based on this concept note and its linked lecture sources.*
 

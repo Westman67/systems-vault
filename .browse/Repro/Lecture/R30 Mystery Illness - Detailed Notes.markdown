@@ -154,14 +154,14 @@ flowchart TD
     - If 6 months pass and then a period occurs, the 12-month clock restarts
     - The average age of menopause is 51 and has not changed for hundreds of years, unlike menarche, which is getting younger, and women now spend about one third of life postmenopausal (the lecturer gives a US lifespan of about 80)
 
-*(image unavailable in the shared repository: Womans Lifetime Perimenopause and Menopause - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R30 · Perimenopause and menopause across a woman's lifetime, RLS p. 31*
 
 - **The two key changes are loss of primary ovarian follicles and the resulting fall in serum and tissue estradiol**
     - The ovary fails (unlike PCOS, where the ovary is healthy but certain functions do not work), so follicles and the stroma that makes testosterone are lost
 
-*(image unavailable in the shared repository: Menopause Two Key Physiological Changes full slide - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R30 · Two key physiological changes of menopause, RLS p. 34*
 
@@ -187,7 +187,7 @@ flowchart TD
 
 - **The origin of the change is the ovary, with no follicle, no ovulation, low estrogen, and low progesterone, and loss of sex steroid negative feedback on the hypothalamus gives high FSH and high LH (hypergonadotropic hypogonadism)**
 
-*(image unavailable in the shared repository: Hypothalamic Pituitary Ovarian Axis - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R30 · Hypothalamic pituitary ovarian axis, RLS p. 37*
 
@@ -228,7 +228,7 @@ flowchart TD
 
 - Other systemic symptoms are fatigue, reduced sexual desire (partly from lost ovarian testosterone), anxiety, irritability and depression, cognitive difficulties during the transition, and backache and stiffness
 
-*(image unavailable in the shared repository: Menopause-related Symptoms Table - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R30 · Vasomotor, genitourinary, and other systemic menopausal symptoms, RLS p. 55*
 

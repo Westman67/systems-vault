@@ -29,7 +29,7 @@ flowchart LR
     I -->|Yes| K[Complicated effusion or empyema: antibiotics plus drainage and source control]
 ```
 
-*(image unavailable in the shared repository: 29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp)*
+*(figure not included in the shared copy: 29 - Suspected Pneumonia Diagnostic and Disposition Flow.webp)*
 
 **High-yield guardrails**
 - Fever and a positive culture are **not required** when the clinical syndrome and imaging fit.
@@ -60,7 +60,7 @@ flowchart LR
     I --> I1[ABG, vital capacity or inspiratory force, medication/CNS review, and sleep or neurologic testing]
 ```
 
-*(image unavailable in the shared repository: 30 - Dyspnea Stabilization and Localization Flow.webp)*
+*(figure not included in the shared copy: 30 - Dyspnea Stabilization and Localization Flow.webp)*
 
 **High-yield guardrails**
 - “Dyspnea” is a symptom, not a compartment. A normal pulmonary examination does not exclude PE.
@@ -87,7 +87,7 @@ flowchart LR
     I -->|Yes| K[Complicated effusion or empyema: chest-tube drainage plus antibiotics; escalate source control if persistent]
 ```
 
-*(image unavailable in the shared repository: 31 - Pleural Effusion Classification and Drainage Flow.webp)*
+*(figure not included in the shared copy: 31 - Pleural Effusion Classification and Drainage Flow.webp)*
 
 **High-yield guardrails**
 - Consolidation and effusion can both be dull to percussion: **fremitus rises over connected consolidation but falls over pleural fluid**.
@@ -119,7 +119,7 @@ flowchart LR
     L --> Q[CBC/coagulation, urinalysis/renal testing, autoimmune workup, and bronchoscopy when indicated]
 ```
 
-*(image unavailable in the shared repository: 32 - Hemoptysis Source and Localization Flow.webp)*
+*(figure not included in the shared copy: 32 - Hemoptysis Source and Localization Flow.webp)*
 
 **High-yield guardrails**
 - Amount matters, but airway obstruction and gas-exchange failure can make a smaller volume immediately dangerous.

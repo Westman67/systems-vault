@@ -43,7 +43,7 @@ possibly via a relative-hyperkalemia-driven, ACE-independent pathway) is part of
 collecting-duct principal cell reduces ENaC-mediated Na⁺ reabsorption and K⁺ secretion. See
 [Renin-Angiotensin-Aldosterone System](../Concepts/Renin-Angiotensin-Aldosterone%20System.markdown) for the full collecting-duct mechanism.
 
-*(image unavailable in the shared repository: c19-aldosterone-antagonists.webp)*
+*(figure not included in the shared copy: c19-aldosterone-antagonists.webp)*
 *Spironolactone versus eplerenone: receptor selectivity, gynecomastia, RALES, and EPHESUS.*
 
 ## In Cardiovascular Pharmacology (C22)
@@ -60,10 +60,10 @@ ACEI/ARB therapy increases the hyperkalemia risk.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Mineralocorticoid Receptor Antagonists.webp)*
+*(figure not included in the shared copy: 900)*
 *Mineralocorticoid-receptor-antagonist hemodynamic effects.*
 
-*(image unavailable in the shared repository: Potassium-sparing diuretics.webp)*
+*(figure not included in the shared copy: 900)*
 *Spironolactone and eplerenone structural relationship and endocrine adverse-effect contrast.*
 
 ## Retrieval prompts

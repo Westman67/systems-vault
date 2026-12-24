@@ -61,7 +61,7 @@ rather than escalating one mechanism indefinitely.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(image unavailable in the shared repository: Laboratory evaluation of hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Laboratory evaluation of hypertension.*
 
 ## Source-framework differences to preserve
@@ -84,10 +84,10 @@ treat demographic labeling as a mechanism by itself.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(image unavailable in the shared repository: Hyaline arteriolosclerosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Hyaline arteriolosclerosis.*
 
-*(image unavailable in the shared repository: Hyperplastic arteriolosclerosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Hyperplastic arteriolosclerosis.*
 
 ## Common confusions
@@ -109,34 +109,34 @@ treat demographic labeling as a mechanism by itself.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: ACE Inhibitors and ARBs Hemodynamic Effects.webp)*
+*(figure not included in the shared copy: 900)*
 *ACE-inhibitor/ARB hemodynamic effects.*
 
-*(image unavailable in the shared repository: Beta Blockers Hemodynamic Effects .webp)*
+*(figure not included in the shared copy: 900)*
 *Beta-blocker hemodynamic effects.*
 
-*(image unavailable in the shared repository: Hypertension treatment.webp)*
+*(figure not included in the shared copy: 900)*
 *Comorbidity-based treatment matrix.*
 
-*(image unavailable in the shared repository: Hypertensive emergency.webp)*
+*(figure not included in the shared copy: 900)*
 *Hypertensive-emergency drug summary.*
 
-*(image unavailable in the shared repository: Classification of hypertension in adults.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Classification of hypertension in adults.*
 
-*(image unavailable in the shared repository: First-line antihypertensive medications.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — First-line antihypertensive medications.*
 
-*(image unavailable in the shared repository: Interpretation of blood pressure readings.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Interpretation of blood pressure readings.*
 
-*(image unavailable in the shared repository: Lifestyle changes for managing hypertension.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Lifestyle changes for managing hypertension.*
 
-*(image unavailable in the shared repository: Second-line antihypertensive medications .webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Second-line antihypertensive medications.*
 
-*(image unavailable in the shared repository: String of beads sign in fibromuscular dysplasia.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — String of beads sign in fibromuscular dysplasia.*
 
 ## Retrieval prompts

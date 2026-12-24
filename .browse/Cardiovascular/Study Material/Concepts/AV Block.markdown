@@ -28,25 +28,25 @@ cause of a fixed regular bradycardia indistinguishable at the bedside from sinus
 > an infranodal location or differential progression risk. See the same flag in
 > C11-2 - Introduction to EKG - Rhythms, Ectopy and AV Block.
 
-*(image unavailable in the shared repository: AV Blocks Degrees.webp)*
+*(figure not included in the shared copy: AV Blocks Degrees.webp)*
 *The degrees of AV block: first, second (Wenckebach, Mobitz II), and third (complete).*
 
-*(image unavailable in the shared repository: AV Block Comp.webp)*
+*(figure not included in the shared copy: 950)*
 *Supplemental rapid comparison — use PR behavior, P-to-QRS coupling, and escape-QRS width/site to separate the four major AV-block patterns.*
 
-*(image unavailable in the shared repository: First-degree atrioventricular (AV) block EKG.webp)*
+*(figure not included in the shared copy: First-degree atrioventricular (AV) block EKG.webp)*
 *First-degree AV block — constant, prolonged PR interval (> 200 ms), every P conducted.*
 
-*(image unavailable in the shared repository: Mobitz type I second degree AV block (Wenckebach) EKG.webp)*
+*(figure not included in the shared copy: Mobitz type I second degree AV block (Wenckebach) EKG.webp)*
 *Mobitz I (Wenckebach) — progressive PR lengthening then a dropped QRS; the post-drop PR resets shorter.*
 
-*(image unavailable in the shared repository: Mobitz type II second-degree AV block EKG.webp)*
+*(figure not included in the shared copy: Mobitz type II second-degree AV block EKG.webp)*
 *Mobitz II — constant PR interval with a sudden, unpredicted dropped QRS.*
 
-*(image unavailable in the shared repository: Third-degree (complete) atrioventricular block EKG.webp)*
+*(figure not included in the shared copy: Third-degree (complete) atrioventricular block EKG.webp)*
 *Third-degree (complete) block — P waves and QRS complexes march independently (AV dissociation); ventricles paced by a lower escape rhythm.*
 
-*(image unavailable in the shared repository: Management of symptomatic bradycardia.webp)*
+*(figure not included in the shared copy: Management of symptomatic bradycardia.webp)*
 *Management of symptomatic bradycardia (of which advanced AV block is one cause) — atropine first for hemodynamic instability, escalating to transcutaneous/transvenous pacing.*
 
 ## Cardio Pictures visual atlas
@@ -56,15 +56,15 @@ cause of a fixed regular bradycardia indistinguishable at the bedside from sinus
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Second-degree atrioventricular block distinguishing features.webp)*
+*(figure not included in the shared copy: 900)*
 *Second-degree atrioventricular block distinguishing features.*
 
-*(image unavailable in the shared repository: Atrioventricular block.webp)*
+*(figure not included in the shared copy: 900)*
 *Atrioventricular block.*
 
 **Supplemental symptomatic-bradycardia pathway:** stabilize and monitor → identify unstable features → atropine 1 mg IV every 3–5 minutes (3 mg maximum) when unstable → if ineffective, pace or use dopamine/epinephrine infusion → identify reversible causes and obtain cardiology guidance for long-term pacing decisions.
 
-Source visual: Management of bradycardia.webp
+Source visual: *(figure not included in the shared copy: Management of bradycardia.webp)*
 
 ## Supplemental EKG description cards
 
@@ -73,12 +73,12 @@ Source visual: Management of bradycardia.webp
 >
 > These cards restate patterns already controlled by C11/C20/C37. They are retained as optional visual explanations rather than a second diagnostic source.
 
-*(image unavailable in the shared repository: First-degree atrioventricular block EKG description.webp)*
-*(image unavailable in the shared repository: Second-degree atrioventricular block EKG description.webp)*
-*(image unavailable in the shared repository: Second-degree atrioventricular block Mobitz I:Wenckebach EKG description.webp)*
-*(image unavailable in the shared repository: Mobitz type II second-degree atrioventricular block and bifascicular block EKG description.webp)*
-*(image unavailable in the shared repository: Third-degree atrioventricular block (complete heart block) EKG description.webp)*
-*(image unavailable in the shared repository: Third-degree atrioventricular block EKG description.webp)*
+*(figure not included in the shared copy: 650)*
+*(figure not included in the shared copy: 500)*
+*(figure not included in the shared copy: 650)*
+*(figure not included in the shared copy: 500)*
+*(figure not included in the shared copy: 500)*
+*(figure not included in the shared copy: 650)*
 *Use PR behavior, P-to-QRS coupling, and escape morphology. The bifascicular detail on one supplemental card is not used to expand the module lecture scope.*
 
 ## Retrieval prompts

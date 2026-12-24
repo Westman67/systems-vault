@@ -75,7 +75,7 @@
 - **Venous blood leaves by the suprarenal veins to the inferior vena cava**
     - The right suprarenal vein drains straight into the inferior vena cava and the left drains through the left renal vein
 
-*(image unavailable in the shared repository: Adrenal Arterial Supply and Venous Drainage - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E24 · Adrenal arterial supply and venous drainage, RLS p. 14*
 
@@ -131,7 +131,7 @@
 | Other stimulators | Angiotensin II, ADH (vasopressin), catecholamines, ghrelin, estradiol |
 | Inhibitors | Oxytocin, somatostatin, dopamine, leptin |
 
-*(image unavailable in the shared repository: CRH ACTH Hypothalamic Pituitary Adrenal Axis - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *Lecture Slides Photos, E24 · CRH and ACTH axis with release triggers, RLS p. 17*
 
@@ -230,7 +230,7 @@
     - Renin comes from juxtaglomerular cells when low ECF volume lowers renal perfusion pressure
     - Angiotensin II also constricts vessels
 
-*(image unavailable in the shared repository: Renin Angiotensin Aldosterone System - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E24 · Renin-angiotensin-aldosterone cascade, RLS p. 25*
 
@@ -677,7 +677,7 @@ flowchart TD
     - The damage is worse in StAR deficiency
     - This is a two-stage failure, the enzyme defect first and then cell loss
 
-*(image unavailable in the shared repository: StAR and Cholesterol Desmolase Deficiency - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *Lecture Slides Photos, E24 · StAR and cholesterol desmolase deficiency, RLS pp. 70–71*
 
@@ -762,7 +762,7 @@ flowchart TD
 
 *Lecture Slides Photos, E24 · Skin crease pigmentation, RLS p. 78*
 
-*(image unavailable in the shared repository: Addison Disease Features - Diagram.webp)*
+*(figure not included in the shared copy: 320)*
 
 *Lecture Slides Photos, E24 · Features of Addison disease, RLS p. 78*
 
@@ -831,7 +831,7 @@ flowchart TD
 
 - The figure also shows red cheeks, thin skin, bruising, distended abdomen, and poor wound healing
 
-*(image unavailable in the shared repository: Cushing Syndrome Symptom Frequency - Diagram.webp)*
+*(figure not included in the shared copy: 600)*
 
 *Lecture Slides Photos, E24 · Approximate frequency of Cushing findings, RLS p. 81*
 

@@ -9,7 +9,7 @@ blood passes through the ductus venosus to the IVC/right atrium. Preferential st
 foramen ovale supplies the left heart, coronary arteries, and brain. Because fetal PVR is high, most
 RV output bypasses the lungs through the ductus arteriosus.
 
-*(image unavailable in the shared repository: clinical-c39-slide-015.webp)*
+*(figure not included in the shared copy: 1400)*
 *C39 professor figure: parallel fetal circulation and the three bypass pathways.*
 
 At birth, placental separation raises SVR and lung expansion lowers PVR. LA pressure then exceeds RA
@@ -18,7 +18,7 @@ therefore decompensate only after birth; PGE₁/Prostin preserves ductal flow un
 
 ## Cardio Pictures supplement
 
-*(image unavailable in the shared repository: Fetal circulation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental fetal-circulation overview; the C39 professor slide above remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -29,28 +29,28 @@ therefore decompensate only after birth; PGE₁/Prostin preserves ductal flow un
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Aortic (pharyngeal) arch arteries & derivatives.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Aortic (pharyngeal) arch arteries & derivatives.*
 
-*(image unavailable in the shared repository: Atrial septation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Atrial septation.*
 
-*(image unavailable in the shared repository: Fetal and postnatal circulation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Fetal and postnatal circulation.*
 
-*(image unavailable in the shared repository: Fetal circulation copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Fetal circulation.*
 
-*(image unavailable in the shared repository: Foramen ovale.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Foramen ovale.*
 
-*(image unavailable in the shared repository: Formation of the aorta & pulmonary trunk.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Formation of the aorta & pulmonary trunk.*
 
-*(image unavailable in the shared repository: Primitive heart folding.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Primitive heart folding.*
 
-*(image unavailable in the shared repository: Transition from fetal to neonatal circulation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Transition from fetal to neonatal circulation.*
 
 <!-- cardio-pictures-2026-08-12:end -->

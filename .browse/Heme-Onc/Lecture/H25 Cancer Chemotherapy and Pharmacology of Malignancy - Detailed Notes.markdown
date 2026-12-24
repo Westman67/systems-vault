@@ -31,7 +31,7 @@
   - Other classic combos: CMF, COP, FAC.
 - General resistance mechanisms: ↓ active uptake, altered molecular target, ↑ DNA repair, defective apoptosis, and overexpression of **P-glycoprotein (`MDR1`)** efflux pumps (multidrug cross-resistance).
 
-*(image unavailable in the shared repository: Cell-Cycle-Inhibitor-Locations.webp)*
+*(figure not included in the shared copy: Cell-Cycle-Inhibitor-Locations.webp)*
 
 ### Shared Chemotherapy Toxicities
 
@@ -50,7 +50,7 @@
 
 Shared mechanism: Lose leaving groups via intramolecular cyclization (forming reactive ethyleniminium / carbonium ions) to **covalently alkylate N7 of guanine**, causing miscoding (G pairs with T), depurination, and DNA cross-links. Cytotoxicity manifests in dividing cells (G₁/S susceptible; G₂ arrest). Resistance: ↓ permeability, ↑ DNA repair, ↑ glutathione (nucleophilic thiols). Class risks: secondary tumors, sterility, teratogenicity; vesicants require central venous ports.
 
-*(image unavailable in the shared repository: Cyclophosphamide.webp)*
+*(figure not included in the shared copy: Cyclophosphamide.webp)*
 
 | Agent | Key Mechanism & PK | Signature Toxicities, Rescue & Clinical Notes |
 |---|---|---|
@@ -70,11 +70,11 @@ Shared mechanism: Lose leaving groups via intramolecular cyclization (forming re
 
 Actively transported into hypermetabolic tumor cells; **all are prodrugs EXCEPT Methotrexate**. Cause severe delayed GI mucositis/diarrhea (not direct acute CNS emesis).
 
-*(image unavailable in the shared repository: Metho-5FU.webp)*
+*(figure not included in the shared copy: Metho-5FU.webp)*
 
 <img src="../../../Heme-Onc/Other/Media/De-Novo-Purine-Pyrimidine.webp" alt="De-Novo-Purine-Pyrimidine">
 
-*(image unavailable in the shared repository: Purine-Salvage.webp)*
+*(figure not included in the shared copy: Purine-Salvage.webp)*
 
 | Agent | Exact Enzyme Target & Resistance | Signature Toxicities, Interactions & Rescue Rules |
 |---|---|---|
@@ -91,9 +91,9 @@ Actively transported into hypermetabolic tumor cells; **all are prodrugs EXCEPT 
 
 <img src="../../../Heme-Onc/Other/Media/Imatinib.webp" alt="Imatinib">
 
-*(image unavailable in the shared repository: VEGF-Inhibitors.webp)*
+*(figure not included in the shared copy: VEGF-Inhibitors.webp)*
 
-*(image unavailable in the shared repository: Immunosuppressants.webp)*
+*(figure not included in the shared copy: Immunosuppressants.webp)*
 
 | Class / Agent | Phase & Mechanism | Signature Toxicities, Resistance & Rescue |
 |---|---|---|

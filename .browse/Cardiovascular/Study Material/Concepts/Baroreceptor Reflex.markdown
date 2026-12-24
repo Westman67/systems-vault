@@ -25,16 +25,16 @@ parasympathetic efferents → SA/AV nodes, myocardium, arterioles, venules.
 
 **First Aid:** pp. 299–300
 
-*(image unavailable in the shared repository: Baroreceptor Reflex Pathway.webp)*
+*(figure not included in the shared copy: Baroreceptor Reflex Pathway.webp)*
 *The reflex arc: receptors → NTS → autonomic efferents*
 
-*(image unavailable in the shared repository: Baroreceptor Reflex.webp)*
+*(figure not included in the shared copy: Baroreceptor Reflex.webp)*
 *The baroreceptor reflex arc — carotid/aortic baroreceptors, afferents, cardioregulatory center, efferents.*
 
-*(image unavailable in the shared repository: Decreased BP Baroreceptor.webp)*
+*(figure not included in the shared copy: Decreased BP Baroreceptor.webp)*
 *Reflex response to decreased BP — ↑firing loss → ↑HR/contractility, vasoconstriction (pressor).*
 
-*(image unavailable in the shared repository: Increased BP Baroreceptor.webp)*
+*(figure not included in the shared copy: Increased BP Baroreceptor.webp)*
 *Reflex response to increased BP — ↑firing → ↓HR/contractility, vasodilation (depressor).*
 
 ## Cardio Pictures visual atlas
@@ -44,10 +44,10 @@ parasympathetic efferents → SA/AV nodes, myocardium, arterioles, venules.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Baroreceptors and chemoreceptors.webp)*
+*(figure not included in the shared copy: 900)*
 *Integrated baroreceptor and chemoreceptor afferent pathways to brainstem autonomic output.*
 
-*(image unavailable in the shared repository: Barp and chemor.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Barp and chemor.*
 
 ## Retrieval prompts

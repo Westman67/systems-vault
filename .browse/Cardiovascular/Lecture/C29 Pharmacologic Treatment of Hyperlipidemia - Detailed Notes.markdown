@@ -9,7 +9,7 @@
 >
 > Links lipoprotein pathways to lipid-lowering targets: high-intensity statins (`HMG-CoA` reductase → ↑hepatic LDLR), ezetimibe (`NPC1L1`), PCSK9 inhibitors (`evolocumab/alirocumab`), bempedoic acid, bile-acid resins, fibrates (`PPAR-α`, severe TG, myopathy gemfibrozil+statin caution), and omega-3 icosapent ethyl.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-01.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 About this note**
@@ -26,7 +26,7 @@ apoproteins. In the circulation, lipoprotein lipase removes triglyceride from VL
 and then cholesterol-rich LDL. LDL returns cholesterol to hepatocytes or peripheral cells through
 the LDL receptor. The receptor may recycle to the surface or be diverted to degradation by PCSK9.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-03.webp)*
+*(figure not included in the shared copy: 1400)*
 *Hepatic production, circulating remodeling, LDL-receptor uptake, and the major drug intervention points.*
 
 This mechanism predicts the pharmacology:
@@ -41,10 +41,10 @@ This mechanism predicts the pharmacology:
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Lipid-lowering agents.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental lipid-lowering class comparison.*
 
-*(image unavailable in the shared repository: Overview of lipid metabolism and lipid-lowering agents .webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Lipoprotein pathways paired with lipid-lowering drug targets.*
 
 > [!NOTE]
@@ -52,10 +52,10 @@ This mechanism predicts the pharmacology:
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Lipoproteins.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Lipoproteins.*
 
-*(image unavailable in the shared repository: Common patterns of dyslipidemias & their causes.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Common patterns of dyslipidemias & their causes.*
 
 ## Phenotype comes before drug choice
@@ -71,7 +71,7 @@ The lecture reviews the Fredrickson phenotypes as a way to identify the dominant
 | Type IV | VLDL | Triglyceride-directed treatment |
 | Type V | VLDL + chylomicrons | Severe mixed hypertriglyceridemia strategy |
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-05.webp)*
+*(figure not included in the shared copy: 1400)*
 *Fredrickson classification: the elevated particle explains the measured lipid pattern.*
 
 > [!NOTE]
@@ -87,7 +87,7 @@ The lecture reviews the Fredrickson phenotypes as a way to identify the dominant
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Secondary causes of dyslipidemia.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Secondary causes of dyslipidemia.*
 
 ## Statins: first-line LDL reduction
@@ -97,7 +97,7 @@ Lower hepatocyte cholesterol activates SREBP-dependent expression of LDL recepto
 plasma LDL uptake. The receptor response—not simply blocking one synthetic molecule—is the key
 explanation for their clinical LDL effect.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-08.webp)*
+*(figure not included in the shared copy: 1400)*
 *Statin inhibition of HMG-CoA reductase and the downstream fall in hepatic cholesterol.*
 
 The lecture includes agents such as atorvastatin and rosuvastatin and distinguishes lactone/prodrug
@@ -111,7 +111,7 @@ Major cautions in the supplied material:
 - Avoidance during pregnancy in the course framework.
 - Drug-interaction differences among individual statins matter more than memorizing every structure.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-12.webp)*
+*(figure not included in the shared copy: 1400)*
 *Statin uses and major toxicities in the professor deck.*
 
 > [!NOTE]
@@ -119,7 +119,7 @@ Major cautions in the supplied material:
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Indications for statin therapy in the prevention of ASCVD.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Visual indications for statin therapy in ASCVD prevention.*
 
 ## Preserving the LDL receptor: PCSK9-directed therapy
@@ -128,8 +128,8 @@ PCSK9 binds LDL receptors and targets them for lysosomal degradation. **Alirocum
 **evolocumab** are monoclonal antibodies that prevent PCSK9 from binding the receptor; more receptors
 therefore recycle to the hepatocyte surface and remove LDL from plasma.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-13.webp)*
-*(image unavailable in the shared repository: cvpharm-c29-slide-14.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *PCSK9 synthesis and antibody blockade of LDL-receptor degradation.*
 
 The lecture positions these agents for severe LDL elevation, familial hypercholesterolemia, or
@@ -143,7 +143,7 @@ practical limitations.
 **Bempedoic acid** inhibits ATP-citrate lyase upstream of HMG-CoA reductase, reducing cholesterol
 synthesis and promoting LDL-receptor expression. It provides another hepatic synthetic-pathway target.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-15.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Ezetimibe
 
@@ -151,7 +151,7 @@ Ezetimibe is converted to an active glucuronide that inhibits intestinal cholest
 Reduced delivery to the liver increases LDL-receptor expression and lowers plasma LDL. The course
 emphasizes its usefulness in combination with a statin when a single mechanism is insufficient.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-16.webp)*
+*(figure not included in the shared copy: 1400)*
 *Blocking intestinal cholesterol uptake complements reduced hepatic synthesis.*
 
 ### Bile-acid sequestrants
@@ -161,7 +161,7 @@ recycling. The liver consumes cholesterol to replace lost bile acids and upregul
 Because these resins remain in the gut, their main problems are GI intolerance and binding/interference
 with other drugs. They may raise triglycerides, so the lipid phenotype matters.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-21.webp)*
+*(figure not included in the shared copy: 1400)*
 *Bile-acid sequestration converts fecal bile-acid loss into hepatic cholesterol demand.*
 
 ## Triglyceride-directed agents
@@ -173,14 +173,14 @@ oxidation while reducing VLDL/triglycerides. The lecture presents them as major 
 hypertriglyceridemia. Combination with a statin can increase muscle-toxicity risk, with agent-specific
 differences.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-23.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Niacin
 
 Niacin reduces hepatic VLDL secretion, lowering VLDL/LDL and raising HDL while lowering lipoprotein(a)
 in the course table. Flushing, pruritus, metabolic toxicity, and limited tolerability constrain its use.
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-24.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Omega-3 fatty acids
 
@@ -192,15 +192,15 @@ The transcript distinguishes this indication from simply treating a mildly abnor
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Antihyperlipidemic agents.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Antihyperlipidemic agents.*
 
-*(image unavailable in the shared repository: Effects and indications of lipid-lowering treatments.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Effects and indications of lipid-lowering treatments.*
 
 ## Combination logic
 
-*(image unavailable in the shared repository: cvpharm-c29-slide-25.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Useful combinations attack different steps:
 

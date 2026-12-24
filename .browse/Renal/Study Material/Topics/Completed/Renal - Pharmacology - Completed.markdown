@@ -133,11 +133,11 @@ flowchart LR
 
 *Schematic · ceiling of sodium excretion by class from the course summary table (class pattern, not a patient prediction)*
 
-*(image unavailable in the shared repository: R17 RLS p24.webp)*
+*(figure not included in the shared copy: 620)*
 
 *RLS p. 24, R17 · General effects of diuretics on urinary Na⁺, K⁺, Ca²⁺, Mg²⁺, and Cl⁻ with the notes the lecturer attached*
 
-*(image unavailable in the shared repository: R17 RLS p07.webp)*
+*(figure not included in the shared copy: 620)*
 
 *RLS p. 7, R17 · Sites and mechanisms of action of diuretics (Goodman and Gilman)*
 
@@ -155,7 +155,7 @@ flowchart LR
 
 ### Thick ascending limb, loop diuretics
 
-*(image unavailable in the shared repository: R16 RLS p22.webp)*
+*(figure not included in the shared copy: 560)*
 
 *RLS p. 22, R16 · Ion transport across the thick ascending limb cell (Katzung)*
 
@@ -173,7 +173,7 @@ flowchart LR
 
 ### Distal convoluted tubule, thiazides and thiazide-like agents
 
-*(image unavailable in the shared repository: R17 RLS p09.webp)*
+*(figure not included in the shared copy: 560)*
 
 *RLS p. 9, R17 · Ion transport across the distal convoluted tubule with PTH influence (Katzung)*
 
@@ -244,7 +244,7 @@ flowchart TD
 
 *Schematic · loops and thiazides raise distal flow and ENaC-driven K⁺ and H⁺ loss, whereas ENaC and MR blockers do the opposite*
 
-*(image unavailable in the shared repository: R7 Slide 019 - Diuretic Effects on Potassium and Acid Base Balance.webp)*
+*(figure not included in the shared copy: 700)*
 
 *Lecture Slides Photos, R7 · Why loops, thiazides, and the Bartter, Gitelman, and Liddle syndromes cause hypokalemia and metabolic alkalosis*
 
@@ -304,11 +304,11 @@ flowchart TD
     - Vitamin D preparations, phosphate binders, cinacalcet, sodium bicarbonate and citrates, ESAs, iron, and daprodustat
 - Keep potassium and volume tradeoffs visible
 
-*(image unavailable in the shared repository: R31 RLS p12.webp)*
+*(figure not included in the shared copy: 600)*
 
 *RLS p. 12, R31 · Change in albuminuria versus hazard ratio for the renal end point and ESRD (RENAAL analysis)*
 
-*(image unavailable in the shared repository: R31 RLS p18.webp)*
+*(figure not included in the shared copy: 640)*
 
 *RLS p. 18, R31 · CKD mineral and bone pathway with the four listed interventions*
 

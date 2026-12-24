@@ -41,15 +41,15 @@
     - **Cotyledons must be intact and complete, because missing tissue left in the uterus can cause bleeding or infection**
     - The membranes can be infected or inflamed, which is acute chorioamnionitis
 
-*(image unavailable in the shared repository: Decidual Regions in Early Pregnancy Diagram - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Decidual regions in early pregnancy, RLS p. 4*
 
-*(image unavailable in the shared repository: Full-Term Placenta Fetal and Maternal Sides Diagram - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Full-term placenta, fetal and maternal sides, RLS p. 4*
 
-*(image unavailable in the shared repository: Placenta and Fetal Circulation Anatomy Diagram - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Placental anatomy and fetal and maternal circulation, RLS p. 5*
 
@@ -61,7 +61,7 @@
     - **More than 95% occur in the fallopian tube**
     - Sites include the interstitial (cornual) end, the isthmus, the ampulla, the infundibulum, the ovary, the abdominal cavity, a cesarean section scar in the myometrium, and the cervix
 
-*(image unavailable in the shared repository: Fallopian Tube Ectopic Pregnancy Sites Diagram - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Sites of ectopic pregnancy, RLS p. 6*
 
@@ -78,7 +78,7 @@
     - Possible outcomes on the slide are spontaneous expulsion, embryonal death with involution, continued growth with rupture, and rarely a viable term fetus
     - The Lecture Slides annotation says rupture can happen outside that window
 
-*(image unavailable in the shared repository: Ruptured Ectopic Pregnancy Laparoscopic Photo - Clinical Photo.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Ruptured ectopic pregnancy at about 5 weeks on laparoscopy, RLS p. 6*
 
@@ -111,7 +111,7 @@
 
 - **A scar in the myometrium, as after a previous cesarean section, is an important risk factor, and the rise in cesarean deliveries is linked to the rising incidence**
 
-*(image unavailable in the shared repository: Placenta Accreta Increta Percreta Diagram - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Placenta accreta, increta, and percreta, RLS p. 8*
 
@@ -128,7 +128,7 @@
 - **About 70% of twins are dizygotic and 30% are monozygotic**
     - The lecturer says this explains why some twins are hard to tell apart and others are not
 
-*(image unavailable in the shared repository: Twin Placentation Chart - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Twin placentation by timing of splitting, RLS p. 10*
 
@@ -152,15 +152,15 @@
     - Membrane rupture opens the way to more ascending infection, and the fetus needs amniotic fluid for lung and organ development
     - In a term fetus amniotic fluid infection is common (5–25%) with no major sequelae in most cases, but there is a 2–3 times higher risk of intubation, low Apgar, pneumonia, sepsis, seizures, respiratory distress, and cerebral palsy
 
-*(image unavailable in the shared repository: Normal Membranes Gross - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R17 · Normal membranes, RLS p. 11*
 
-*(image unavailable in the shared repository: Chorioamnionitis Opaque Membranes Gross - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R17 · Opaque membranes of chorioamnionitis, RLS p. 11*
 
-*(image unavailable in the shared repository: Routes of Placental Infection Diagram - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R17 · Routes of placental infection, RLS p. 12*
 
@@ -195,7 +195,7 @@
 
 *Lecture Slides Photos, R17 · Origin of complete and partial hydatidiform moles, RLS p. 15*
 
-*(image unavailable in the shared repository: Complete Mole Uterus Gross - Gross.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Complete mole filling the uterine cavity, RLS p. 19*
 
@@ -229,11 +229,11 @@
     - Its risk of choriocarcinoma is very low, but 5–10% have persistent disease (lower if evacuated early), so β-hCG follow-up is mandatory, and a previous partial mole raises the chance of another mole of either type
     - The Lecture Slides annotation says the slide term trisomy for 69 chromosomes is inaccurate and it is triploidy
 
-*(image unavailable in the shared repository: Partial Mole Histology Hydropic Villi - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Partial mole with hydropic villi mixed with small villi, RLS p. 28*
 
-*(image unavailable in the shared repository: Partial Mole Histology Edematous and Normal Villi - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Partial mole, edematous and normal-looking villi, RLS p. 29*
 
@@ -251,11 +251,11 @@
     - Chemotherapy is used, like methotrexate for ectopic pregnancy, because the trophoblast is proliferating
     - The Lecture Slides annotation classifies invasive mole as gestational trophoblastic neoplasia
 
-*(image unavailable in the shared repository: Invasive Mole Gross Two Panels - Gross.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Invasive mole, hemorrhagic mass in the uterine wall, RLS p. 31*
 
-*(image unavailable in the shared repository: Invasive Mole Histology - Histology.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R17 · Hydropic villi within the myometrium, RLS p. 31*
 
@@ -278,15 +278,15 @@
     - Residual tumor in the uterus may be inconspicuous
     - After diagnosis the patient is scanned for metastases, and complete evacuation plus normal β-hCG follow-up matters because residual villi can transform
 
-*(image unavailable in the shared repository: Choriocarcinoma Hemorrhagic Mass Gross - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R17 · Choriocarcinoma, hemorrhagic uterine mass, RLS p. 34*
 
-*(image unavailable in the shared repository: Choriocarcinoma Uterus Gross with Hemorrhage - Gross.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R17 · Uterine choriocarcinoma invading the wall with hemorrhage, RLS p. 34*
 
-*(image unavailable in the shared repository: Choriocarcinoma Histology - Histology.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, R17 · Choriocarcinoma with cytotrophoblasts and syncytiotrophoblasts, RLS p. 34*
 

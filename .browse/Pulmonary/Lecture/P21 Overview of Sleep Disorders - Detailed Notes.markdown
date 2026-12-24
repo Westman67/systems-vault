@@ -102,7 +102,7 @@ Insomnia requires daytime impairment and is treated first with CBT-I. OSA risk r
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(image unavailable in the shared repository: Obstructive sleep apnea.webp)*
+*(figure not included in the shared copy: 1000)*
 *Anatomic comparison shows normal airflow and pharyngeal collapse in OSA.*
 
 <img src="../../../Pulmonary/Other/Media/Comprehensive%20Study%20Guide/Obstructive-Sleep-Apnea.webp" width="1000" alt="obstructive-sleep-apnea">

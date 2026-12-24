@@ -31,7 +31,7 @@
 
 - Puberty is the transition from juvenile to adult reproductive function
 
-*(image unavailable in the shared repository: Female Reproductive System Sagittal Section - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R1 · Female reproductive system sagittal section, RLS p. 4*
 
@@ -40,7 +40,7 @@
     - **Thelarche** is the onset of breast development
     - **Adrenarche** is increased adrenal androgen (male-type sex steroid) secretion
 
-*(image unavailable in the shared repository: Female sexual maturity rating (Tanner stages) - Diagram.webp)*
+*(figure not included in the shared copy: 400)*
 
 *3rd Party, R1 · Diagram · Female sexual maturity rating (Tanner stages)*
 
@@ -51,7 +51,7 @@
     - Lower leptin in athletes is associated with later menarche
     - Leptin is described as accelerating hypothalamic GnRH (gonadotropin-releasing hormone) pulses
 
-*(image unavailable in the shared repository: Normal pubertal growth in girls - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R1 · Diagram · Normal pubertal growth in girls*
 
@@ -159,7 +159,7 @@ flowchart TD
     - **Activin promotes FSH**
     - Inhibin and activin are peptide hormones made by granulosa cells
 
-*(image unavailable in the shared repository: Steps of folliculogenesis - Table.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R1 · Table · Steps of folliculogenesis*
 
@@ -174,7 +174,7 @@ flowchart TD
     - The LH surge is the abrupt midcycle peak of LH
     - Ovulation (release of the oocyte from the follicle) follows about **36 hours later** in this lecture
 
-*(image unavailable in the shared repository: Ovulation - Diagram.webp)*
+*(figure not included in the shared copy: 360)*
 
 *3rd Party, R1 · Diagram · Ovulation*
 
@@ -263,7 +263,7 @@ flowchart TD
 
 *Sources RLS pp. 15–18 and 26, transcript pp. 4–5 and 8*
 
-*(image unavailable in the shared repository: Physiological effects of LH and FSH - Table.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R1 · Table · Physiological effects of LH and FSH*
 
@@ -361,7 +361,7 @@ flowchart TD
 - Its major targets here are breast and uterus
     - Brain and dermal (skin) effects are also mentioned
 
-*(image unavailable in the shared repository: Estrogen table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R1 · Table · Estrogen, adds potency, pregnancy, and receptor detail beyond R1*
 
@@ -392,7 +392,7 @@ flowchart TD
 
 *Sources RLS p. 19 and transcript pp. 5–6*
 
-*(image unavailable in the shared repository: Overview of female sex hormones - Table.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R1 · Table · Overview of female sex hormones*
 
@@ -451,7 +451,7 @@ flowchart TD
     - injections and implants
     - hormonal or copper IUDs
 
-*(image unavailable in the shared repository: Contraception methods & adverse effects - Table.webp)*
+*(figure not included in the shared copy: 560)*
 
 *3rd Party, R1 · Table · Contraception methods & adverse effects*
 
@@ -459,13 +459,13 @@ flowchart TD
 
 *3rd Party, R1 · Table · Overview of combined hormonal contraceptives*
 
-*(image unavailable in the shared repository: Diaphragm contraceptive - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *3rd Party, R1 · Diagram · Diaphragm contraceptive*
 
 - Combined estrogen–progestin pills are illustrated with **21 active days and 7 placebo days**
 
-*(image unavailable in the shared repository: Contraindications for the use of combined hormonal contraceptives - Table.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R1 · Table · Contraindications for the use of combined hormonal contraceptives*
 
@@ -500,15 +500,15 @@ flowchart TD
 
 *Sources RLS pp. 35–37 and transcript pp. 10–11*
 
-*(image unavailable in the shared repository: Copper IUD - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *3rd Party, R1 · Diagram · Copper IUD*
 
-*(image unavailable in the shared repository: Levonorgestrel IUD - Diagram.webp)*
+*(figure not included in the shared copy: 480)*
 
 *3rd Party, R1 · Diagram · Levonorgestrel IUD*
 
-*(image unavailable in the shared repository: Subdermal progestin implant - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *3rd Party, R1 · Diagram · Subdermal progestin implant*
 
@@ -521,7 +521,7 @@ flowchart TD
 - **Mifepristone competitively binds the intracellular progesterone receptor**
     - It was formerly RU-486 and is listed with the brand Mifeprex
 
-*(image unavailable in the shared repository: Antiprogestins table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *3rd Party, R1 · Table · Antiprogestins, also names ulipristal, which R1 does not teach*
 
@@ -536,7 +536,7 @@ flowchart TD
 
 *Sources RLS pp. 38–39 and transcript pp. 11–12*
 
-*(image unavailable in the shared repository: Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis - Diagram.webp)*
+*(figure not included in the shared copy: 640)*
 
 *3rd Party, R1 · Diagram · Drugs influencing the function of the hypothalamic-pituitary-gonadal-axis*
 

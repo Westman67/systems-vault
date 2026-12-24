@@ -62,7 +62,7 @@ release from the **zona glomerulosa** of the adrenal gland.
 > **Historical note:** renin was discovered in **1898** (Tigerstedt), roughly twice as old as
 > aldosterone, characterized in the early **1950s**.
 
-*(image unavailable in the shared repository: RAAS.webp)*
+*(figure not included in the shared copy: RAAS.webp)*
 *The full renin-angiotensin-aldosterone cascade, end to end.*
 
 **Four drug classes, four points of attack on this cascade** — a **renin inhibitor** (aliskiren,
@@ -70,7 +70,7 @@ blocking the very first step), **ACE inhibitors** (blocking angiotensin I → II
 **angiotensin receptor blockers/ARBs** (blocking the AT1 receptor), and **aldosterone/
 mineralocorticoid receptor antagonists** (blocking aldosterone's nuclear receptor).
 
-*(image unavailable in the shared repository: c19-raas-drug-targets.webp)*
+*(figure not included in the shared copy: c19-raas-drug-targets.webp)*
 *The supplied C19 deck's four pharmacologic interruption points and aldosterone's renal and direct cardiovascular effects.*
 
 > [!NOTE]
@@ -78,10 +78,10 @@ mineralocorticoid receptor antagonists** (blocking aldosterone's nuclear recepto
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Renin-angiotensin-aldosterone system flowchart.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Renin-angiotensin-aldosterone system flowchart.*
 
-*(image unavailable in the shared repository: Renin-angiotensin-aldosterone system & antihypertensives.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — RAAS pathway with pharmacologic targets.*
 
 ## Where renin comes from, and what regulates its release
@@ -124,10 +124,10 @@ pressure rises, Ca²⁺ entry constricts the afferent arteriole, raising resista
 blood flow constant — tying afferent-arteriole Ca²⁺ handling back to the same renin-release
 machinery.
 
-*(image unavailable in the shared repository: RAAS Feedback and Stim.webp)*
+*(figure not included in the shared copy: RAAS Feedback and Stim.webp)*
 *Renal stimuli for renin release, and the RAAS feedback loop.*
 
-*(image unavailable in the shared repository: c19-renin-release-regulation.webp)*
+*(figure not included in the shared copy: c19-renin-release-regulation.webp)*
 *Slide summary: cAMP stimulates renin release, whereas increased intracellular Ca²⁺ and cGMP inhibit it.*
 
 ## Angiotensin II — more than a vasoconstrictor
@@ -171,7 +171,7 @@ Beyond the classic vasoconstriction/aldosterone axis, angiotensin II has a long 
 (and aldosterone) levels — but the lecturer cautioned against over-attributing every RAAS benefit to
 any single mechanism (e.g., "it's all inflammation") given how many parallel direct effects exist.
 
-*(image unavailable in the shared repository: c19-angiotensin-ii-effects.webp)*
+*(figure not included in the shared copy: c19-angiotensin-ii-effects.webp)*
 *Ang II effects integrated across hemodynamic, renal, neural, trophic, inflammatory, oxidative, and thrombotic pathways.*
 
 > [!NOTE]
@@ -179,7 +179,7 @@ any single mechanism (e.g., "it's all inflammation") given how many parallel dir
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Glomerular effect of angiotensin II blockade.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Efferent-arteriolar effect of angiotensin-II blockade.*
 
 ## Aldosterone receptor antagonists
@@ -218,7 +218,7 @@ the **EPHESUS trial**, eplerenone showed **no difference from placebo in gynecom
 practical trade-off between the two drugs is largely **cost** — spironolactone is inexpensive;
 eplerenone can be expensive — which drives real-world drug choice given comparable efficacy.
 
-*(image unavailable in the shared repository: c19-aldosterone-antagonists.webp)*
+*(figure not included in the shared copy: c19-aldosterone-antagonists.webp)*
 *Spironolactone versus eplerenone: structures, receptor selectivity, RALES gynecomastia, and EPHESUS comparison.*
 
 ## ACE inhibitors
@@ -278,7 +278,7 @@ who have proteinuria (e.g., early diabetic nephropathy).
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: ACE Inhibitors and ARBs Hemodynamic Effects.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental ACE-inhibitor/ARB hemodynamic summary.*
 
 ## Angiotensin receptor blockers (ARBs)
@@ -344,7 +344,7 @@ interrupts this axis, at any point, causes hyperkalemia**:
 - **NSAIDs** (block PGE₂/PGI₂-stimulated renin release).
 - **Beta blockers** (block β₁-stimulated renin release from the JG cell).
 
-*(image unavailable in the shared repository: c19-raas-hyperkalemia-pathway.webp)*
+*(figure not included in the shared copy: c19-raas-hyperkalemia-pathway.webp)*
 *RAAS drug sites and the collecting-duct ENaC/K⁺ mechanism that unifies class-wide hyperkalemia.*
 
 ## Practice questions (from the lecture)

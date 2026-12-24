@@ -1,3 +1,13 @@
+---
+title: Renal - R1 Picture Quiz Preflight Audit
+type: production-log
+system: Renal
+lecture_id: R1
+status: complete
+cssclasses:
+  - study-guide
+---
+
 # R1 Picture Quiz preflight
 
 All 16 PNG captures decoded successfully and were reviewed individually. No exact file duplicates were found. Four captures show progressively annotated versions of one cortical field. An overview and detail pair form another shared source family. There are 12 visual source families, not 16 independent unseen images.

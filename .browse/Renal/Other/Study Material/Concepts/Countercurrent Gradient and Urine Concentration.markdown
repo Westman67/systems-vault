@@ -20,7 +20,7 @@
     - Water can then move out by osmosis
 - **Without the gradient, ADH-induced permeability alone cannot maximize concentration**
 
-*(image unavailable in the shared repository: R7 Slide 006 - Countercurrent Mechanism and Medullary Osmotic Gradient.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, R7 · Countercurrent mechanism and medullary osmotic gradient*
 

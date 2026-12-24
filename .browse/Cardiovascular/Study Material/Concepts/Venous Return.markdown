@@ -71,13 +71,13 @@ $$VR = \frac{PVP - RAP}{R_v} \;=\; \frac{MSFP - RAP}{RVR}$$
   are what make this framing work.
 
 
-*(image unavailable in the shared repository: CV Function Curve Decreasing Venous Return.webp)*
+*(figure not included in the shared copy: CV Function Curve Decreasing Venous Return.webp)*
 *A downward shift of the venous return curve — decreased venous return.*
 
-*(image unavailable in the shared repository: CV Function Curve Decreased VR.webp)*
+*(figure not included in the shared copy: CV Function Curve Decreased VR.webp)*
 *Decreased venous return (e.g. venodilator) — the vascular curve shifts left/down.*
 
-*(image unavailable in the shared repository: CV Function Curve Increased VR.webp)*
+*(figure not included in the shared copy: CV Function Curve Increased VR.webp)*
 *Increased venous return (e.g. IV saline) — the vascular curve shifts right/up.*
 
 ## Retrieval prompts

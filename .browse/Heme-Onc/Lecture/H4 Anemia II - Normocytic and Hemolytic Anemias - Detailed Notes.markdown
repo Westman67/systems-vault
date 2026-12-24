@@ -49,7 +49,7 @@
   - **Hydroxyurea (Gold Standard):** Mildly suppresses marrow to **induce HbF (10–15%)**, reducing HbS (90% -> ~75%) and halving crises/complications; monitor **ANC**. Adjuncts: crizanlizumab, L-glutamine.
   - Curative Options: HLA-matched sibling allogeneic BMT (converts blood to carrier trait) or **CRISPR gene editing (Casgevy)** targeting ***BCL11A*** (knocks out HbF silencer -> raises **HbF to ~60%**, drops HbS to ~30%; approved for ≥12 years with ≥4 pain crises in 2 years at ~$3M, requiring myeloablative conditioning).
 
-*(image unavailable in the shared repository: Hydroxyurea.webp)*
+*(figure not included in the shared copy: Hydroxyurea.webp)*
 
 ### Membranopathies and Enzymopathies
 

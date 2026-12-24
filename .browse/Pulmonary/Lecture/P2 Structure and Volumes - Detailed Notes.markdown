@@ -90,10 +90,10 @@ Identify tidal oscillations first, then locate maximal inspiration and expiratio
 >
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-*(image unavailable in the shared repository: Positional changes of the thorax and diaphragm during breathing.webp)*
+*(figure not included in the shared copy: 1000)*
 *Positional changes of the thorax and diaphragm during breathing.*
 
-*(image unavailable in the shared repository: lung-volumes-and-capacities-diagram.webp)*
+*(figure not included in the shared copy: 1000)*
 *Lung volumes and capacities diagram.*
 
 ## Emphasized Exam Content

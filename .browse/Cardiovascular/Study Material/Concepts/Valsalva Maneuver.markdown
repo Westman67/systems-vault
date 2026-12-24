@@ -24,25 +24,25 @@ shortest RR during) quantifies **parasympathetic function** (e.g. diabetic auton
 
 Tests the [Baroreceptor Reflex](Baroreceptor%20Reflex.markdown); compare the tilt-table test for [Orthostatic Hypotension](Orthostatic%20Hypotension.markdown).
 
-*(image unavailable in the shared repository: bp-valsalva-tilt.webp)*
+*(figure not included in the shared copy: bp-valsalva-tilt.webp)*
 *The Valsalva maneuver as a bedside probe of autonomic (parasympathetic) function.*
 
-*(image unavailable in the shared repository: Valsalva 2.webp)*
+*(figure not included in the shared copy: Valsalva 2.webp)*
 *The four phases of the Valsalva maneuver and their physiological effects.*
 
-*(image unavailable in the shared repository: Valsalva Actual.webp)*
+*(figure not included in the shared copy: Valsalva Actual.webp)*
 *The Valsalva maneuver technique — breath-hold and strain against a closed glottis.*
 
-*(image unavailable in the shared repository: Valsalva Key.webp)*
+*(figure not included in the shared copy: Valsalva Key.webp)*
 *MAP and HR across the maneuver — the overshoot and reflex bradycardia on release.*
 
-*(image unavailable in the shared repository: Valsalva Manuever Hemodynamic.webp)*
+*(figure not included in the shared copy: Valsalva Manuever Hemodynamic.webp)*
 *Blood pressure and heart rate hemodynamics staged across the four phases.*
 
-*(image unavailable in the shared repository: Valsalva Recorded.webp)*
+*(figure not included in the shared copy: Valsalva Recorded.webp)*
 *The detailed mechanism: strain-phase pressor response, release-phase depressor response.*
 
-*(image unavailable in the shared repository: Valvalva Phase 2.webp)*
+*(figure not included in the shared copy: Valvalva Phase 2.webp)*
 *A concise phases I–IV summary of the aortic pressure and HR response.*
 
 ## In Clinical Cardiology (C13)

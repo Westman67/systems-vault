@@ -18,7 +18,7 @@ action potential and by how much Ca²⁺ the SR is holding.
 stimulation](Beta-Adrenergic%20Receptor%20Signaling.markdown) increases SR Ca²⁺ release, enlarging the [Calcium Transient](Calcium%20Transient.markdown) and raising
 [contractility](Contractility.markdown).
 
-*(image unavailable in the shared repository: muscle-ca-handling-proteins.webp)*
+*(figure not included in the shared copy: muscle-ca-handling-proteins.webp)*
 *The key Ca²⁺-handling proteins, including the ryanodine receptor.*
 
 ## Appears in

@@ -85,7 +85,7 @@ metabolites.**
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Loss of nitric oxide–mediated vasodilation in dysfunctional endothelium.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Loss of nitric oxide–mediated vasodilation in dysfunctional endothelium.*
 
 <!-- cardio-pictures-2026-08-12:end -->

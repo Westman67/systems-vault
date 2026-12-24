@@ -33,11 +33,11 @@
     - The vitamin D diagram shows D3 from UV light acting on skin 7-dehydrocholesterol, D2 and D3 from diet or supplements, liver calcidiol formation, and kidney production of calcitriol or inactive 24,25-dihydroxyvitamin D
     - Calcitriol increases intestinal calcium absorption and bone resorption while decreasing renal calcium and phosphate excretion, increasing serum calcium and phosphate
 
-*(image unavailable in the shared repository: PTH Calcium Homeostasis - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *E23 RLS p. 3, PTH effects on bone and kidney*
 
-*(image unavailable in the shared repository: Vitamin D Calcium Homeostasis - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *E23 RLS p. 4, vitamin D synthesis and actions*
 
@@ -68,11 +68,11 @@ $$\text{Corrected calcium (mg/dL)}=\text{measured total calcium (mg/dL)}+0.8\,[4
 - When PTH is not suppressed, evaluate for FHH when there is young onset, a family history, or very low urinary calcium
     - The flowchart specifically gives age under 40 years or fractional calcium excretion of 0.01 or less as prompts to consider FHH
 
-*(image unavailable in the shared repository: Hypercalcemia Diagnostic Approach - Algorithm.webp)*
+*(figure not included in the shared copy: 620)*
 
 *E23 RLS p. 9, clinical history and examination in the hypercalcemia work-up*
 
-*(image unavailable in the shared repository: Hypercalcemia Diagnostic Testing - Algorithm.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Sources E23 RLS pp. 7, 9–10*
 
@@ -81,11 +81,11 @@ $$\text{Corrected calcium (mg/dL)}=\text{measured total calcium (mg/dL)}+0.8\,[4
     - Osteolytic metastases are associated with breast carcinoma, multiple myeloma, lymphoma, and leukemia, while excess active vitamin D is associated with lymphoma or ovarian dysgerminoma
 - The clinical-features figure lists fatigue and muscle weakness, nephrogenic diabetes insipidus, polyuria, polydipsia, dehydration, kidney insufficiency, anorexia, nausea/vomiting, constipation, pancreatitis, hyporeflexia, poor concentration, lethargy, confusion, stupor, coma, prolonged PR, shortened QT, widened QRS, and arrhythmia (usually bradycardia) in moderate to severe acute hypercalcemia
 
-*(image unavailable in the shared repository: Hypercalcemia Clinical Features - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *E23 RLS p. 6, multisystem clinical features*
 
-*(image unavailable in the shared repository: Hypercalcemia of Malignancy Mechanisms - Table.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Sources E23 RLS pp. 6, 8*
 
@@ -121,11 +121,11 @@ $$\text{Corrected calcium (mg/dL)}=\text{measured total calcium (mg/dL)}+0.8\,[4
 - Trousseau sign is carpopedal spasm after cuff inflation above systolic pressure for three minutes
 - The Albright hereditary osteodystrophy slide emphasizes short stature, round face, and shortened fourth and fifth metacarpals
 
-*(image unavailable in the shared repository: Chvostek Sign - Clinical Illustration.webp)*
+*(figure not included in the shared copy: 560)*
 
 *E23 RLS p. 16, Chvostek sign*
 
-*(image unavailable in the shared repository: Trousseau Sign - Clinical Illustration.webp)*
+*(figure not included in the shared copy: 560)*
 
 *E23 RLS p. 17, Trousseau sign*
 
@@ -154,7 +154,7 @@ $$\text{Corrected calcium (mg/dL)}=\text{measured total calcium (mg/dL)}+0.8\,[4
 - For osteopenia, its figure gives treatment at a calculated 10-year probability of hip fracture at least 3% or major osteoporosis-related fracture at least 20%
     - These thresholds are recorded as slide teaching, not presented here as individualized medical guidance
 
-*(image unavailable in the shared repository: Osteoporosis Pharmacotherapy Thresholds - Table.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Sources E23 RLS pp. 24, 26*
 
@@ -171,7 +171,7 @@ $$\text{Corrected calcium (mg/dL)}=\text{measured total calcium (mg/dL)}+0.8\,[4
 - The slide lists bisphosphonates for postmenopausal women, men, and corticosteroid users, denosumab for high fracture risk or bisphosphonate intolerance, teriparatide after severe osteoporosis or other therapy failure, abaloparatide for high-risk postmenopausal women, and romosozumab for high fracture risk
     - These are the deck's summary categories, not a patient-specific prescribing algorithm
 
-*(image unavailable in the shared repository: Osteoporosis Pharmacology - Table.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Source E23 RLS p. 25*
 

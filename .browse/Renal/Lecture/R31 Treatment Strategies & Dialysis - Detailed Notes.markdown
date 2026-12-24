@@ -30,7 +30,7 @@
 - Higher albuminuria raises risk even at a given GFR · a seemingly preserved GFR does not erase clinically important proteinuria
 - The slide's GFR bands are G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29 and G5 <15 mL/min/1.73 m² · albuminuria classes are A1 <30, A2 30–299 and A3 ≥300 mg/g in the map. The heat map is a prognosis/monitoring aid, not a dialysis-start rule. (RLS pp. 2–3 · annotated slides pp. 1–2 · transcript pp. 1–2)
 
-*(image unavailable in the shared repository: R31 RLS p03.webp)*
+*(figure not included in the shared copy: 680)*
 
 - The professor lists blood pressure, glycemic control, diet, acidosis and anemia with asterisks as particularly supported modifiable progression factors, plus medication use, tobacco and obesity
 - The **DCCT** graph illustrates less albuminuria with tighter glycemic control, not a claim that every person needs the same glycemic target
@@ -57,7 +57,7 @@
 - Proposed benefits are less hyperfiltration, proteinuria, uremic toxin load, oxidative stress, acid and phosphorus burden · the counterweight is inadequate calories, hypercatabolism and **protein–energy wasting**, especially when diabetes complicates food choices
 - The lecturer favors modest restriction and plant-forward choices with dietitian support rather than an indiscriminate restriction. (RLS p. 17 · annotated slides p. 9 · transcript pp. 5–6)
 
-*(image unavailable in the shared repository: R31 RLS p12.webp)*
+*(figure not included in the shared copy: 680)*
 
 ## Mitigate complications of declining function
 
@@ -74,7 +74,7 @@
 - The lecturer recalls historical dialysis Hb **5–7 g/dL**, then cautions that ESA normalization to **13–14 g/dL** raised MI, stroke and mortality in the studies discussed · his approximate treatment aim is **10–11 g/dL**
 - These are lecture-era teaching figures, not a current patient-specific target. (Annotated slides pp. 10–13 · transcript pp. 6–8)
 
-*(image unavailable in the shared repository: R31 RLS p18.webp)*
+*(figure not included in the shared copy: 680)*
 
 - The figures on acidosis and anemia are mechanistic explanations, not evidence that correcting one laboratory value alone reverses all CKD risk
 - The RLS emphasizes treating progression and complications together. (RLS pp. 17–22, 37)
@@ -85,13 +85,13 @@
 - Uremic features listed are nausea, vomiting, fatigue, anorexia, pruritus, mental-status change, seizure, pericarditis and pleuritis
 - These are lecture-era examples and do not make an isolated GFR number an automatic start order · symptoms, trajectory, access and patient preference matter. (RLS pp. 23–24 · annotated slides p. 14 · transcript pp. 9–10)
 
-*(image unavailable in the shared repository: R31 RLS p24.webp)*
+*(figure not included in the shared copy: 680)*
 
 - Dialysis removes solutes by **diffusion down a concentration gradient** across a semipermeable membrane · refreshing dialysate sustains the gradient. **Ultrafiltration** removes water by a separate driving force
 - In hemodialysis, blood passes an extracorporeal membrane and transmembrane pressure drives water removal
 - In peritoneal dialysis, the patient's peritoneum is the membrane and dextrose-containing dialysate creates an osmotic gradient for water movement · the RLS calls this “oncotic pressure.” Solute diffusion and fluid removal must not be conflated. (RLS pp. 25–29 · annotated slides pp. 15, 18 · transcript pp. 9–11)
 
-*(image unavailable in the shared repository: R31 RLS p25.webp)*
+*(figure not included in the shared copy: 680)*
 
 | Option | What it offers | Burden or risk | Source |
 |---|---|---|---|
@@ -110,7 +110,7 @@
 - The PD illustration infuses **2 L** dextrose dialysate and may drain **3 L**, the extra liter representing osmotic fluid removal
 - Manual and automated overnight PD both exist · sterile exchanges protect against peritonitis. (Annotated slides pp. 16–18 · transcript pp. 9–10)
 
-*(image unavailable in the shared repository: R31 RLS p27.webp)*
+*(figure not included in the shared copy: 680)*
 
 - **Living-related** and **living-unrelated** kidneys permit shorter waits, more predictable/preemptive scheduling and shorter ischemia · living-related donation may ease matching
 - Exchange “chains” can pair otherwise incompatible donors/recipients. **Deceased-donor** kidney supply can entail a longer wait and cold ischemia
@@ -123,7 +123,7 @@
 - The lecturer's New York deceased-donor wait of **5–6 years**, 20–30-person exchange chains and expanded donor discussions (hepatitis-C–affected, vascular disease/CKD, and selected HIV-positive programs) are source-era examples, **not** current eligibility, wait-time or infection-policy guidance
 - Hepatitis C treatability is mentioned as one reason donor selection has broadened. (Annotated slides pp. 19–21 · transcript pp. 11–12)
 
-*(image unavailable in the shared repository: R31 RLS p33.webp)*
+*(figure not included in the shared copy: 680)*
 
 - The final lecture point is that a patient may decline dialysis or transplant, continue medical management and eventually choose hospice · in an elderly or terminally ill person, treatment burden may outweigh marginal survival benefit
 - The decision is not “dialysis or abandonment.” (RLS pp. 36–37 · annotated slides p. 22 · transcript pp. 12–13)

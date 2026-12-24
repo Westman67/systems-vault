@@ -31,7 +31,7 @@
     - Decreased dopamine activity causes **hyperprolactinemia**, and **dopamine agonists** treat **prolactinoma**
     - **TRH** from the hypothalamus stimulates both **TSH** and **prolactin**; **oxytocin** and **vasopressin** come from the posterior pituitary
 
-*(image unavailable in the shared repository: Prolactin regulation.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Scholar Rx Brick, EX.4 · Hypothalamic dopamine inhibition and TRH/suckling prolactin regulation*
 

@@ -124,7 +124,7 @@
     - Thyroid hormone also enhances GH and IGF-1 secretion to support bone growth and maturation
     - Puberty gives the growth spurt of about 3 inches in 6 months, earlier in females, and males get about two extra years of growth, which helps explain their greater average height
     - After puberty and sex steroids fall, GH is a little lower than prepubertal but still high
-*(image unavailable in the shared repository: GH Secretion Across the Lifespan - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E8 · GH secretion from birth through senescence, RLS p. 7*
 
@@ -175,11 +175,11 @@
     - The indirect anabolic effects through liver IGF-1 shift the body toward less fat and more muscle
 - GH acts directly on most tissues by decreasing glucose use and on adipose tissue by releasing fatty acids, and indirectly through liver IGF-1 on cartilage, bone, muscle, and other organs
 
-*(image unavailable in the shared repository: Target Tissue Responses to GH - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 
 *Lecture Slides Photos, E8 · Target tissue responses to GH in bone, linear growth, adipose tissue, and muscle, RLS p. 9*
 
-*(image unavailable in the shared repository: GH Receptor JAK STAT Signaling - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E8 · GH receptor JAK2, STAT, and ERK signaling to IGF-1 transcription, RLS p. 10*
 
@@ -276,11 +276,11 @@ $$H_{boy} = \frac{H_{father} + H_{mother} + 5}{2} \qquad H_{girl} = \frac{H_{fat
 
 *Lecture Slides Photos, E8 · GH and IGF-1 effects in adipose tissue, liver, and muscle in fed versus fasted states, RLS p. 16*
 
-*(image unavailable in the shared repository: GH Insulin and IGF-1 Interactions - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E8 · GH, IGF-1, and insulin with protein intake, carbohydrate intake, and fasting, RLS p. 18*
 
-*(image unavailable in the shared repository: Physiological Actions of IGF-1 - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E8 · Other physiological actions of IGF-1 across organ systems, RLS p. 17*
 
@@ -410,7 +410,7 @@ flowchart TD
 
 *Lecture Slides Photos, E8 · Estrogen, progesterone, and prolactin steps in breast development, RLS p. 25*
 
-*(image unavailable in the shared repository: Mammary Alveolus Cell Types - Diagram.webp)*
+*(figure not included in the shared copy: 360)*
 
 *Lecture Slides Photos, E8 · Alveolus with secretory epithelial and myoepithelial cells, RLS p. 24*
 

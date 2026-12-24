@@ -17,6 +17,16 @@
 - **Drug Surfaces:** [Drug Comparator](../Drugs/Heme-Onc%20-%20Drug%20Comparator.markdown) · [Drug Index](../Drugs/Heme-Onc%20Drug%20Index.markdown) · [Antimetabolites](../Drugs/Antimetabolites%20and%20Cell-Cycle%20S-Phase%20Chemotherapy.markdown) · [Alkylators & Platinums](../Drugs/Alkylating%20Agents%20and%20Platinum%20Compounds.markdown) · [Microtubules/Topo/Abx](../Drugs/Microtubule%2C%20Topoisomerase%2C%20and%20Antitumor%20Antibiotic%20Agents.markdown) · [Targeted -ibs/-mabs](../Drugs/Targeted%20Small-Molecule%20and%20Monoclonal%20Antibody%20Therapies.markdown) · [Growth Factors & Adjuncts](../Drugs/Hematopoietic%20Growth%20Factors%20and%20Transfusion%20Adjuncts.markdown)
 - **6 Integration Pathways:** [Anemia Workup](../Integration/From%20MCV%20and%20Reticulocytes%20to%20Anemia%20Mechanism%20and%20Therapy.markdown) · [Hemostasis Localization](../Integration/From%20Mixing%20Study%20and%20Platelets%20to%20Hemostasis%20Localization.markdown) · [Thrombosis & Antithrombotics](../Integration/From%20Thrombosis%20Mechanism%20to%20Antithrombotic%20and%20Reversal%20Selection.markdown) · [Transfusion Triage](../Integration/From%20Transfusion%20Reaction%20Timing%20to%20Mechanism%20and%20Immediate%20Action.markdown) · [Malignant Heme Cytogenetics](../Integration/From%20Cytogenetics%20and%20Morphology%20to%20Hematologic%20Malignancy%20Therapy.markdown) · [Cancer Hallmarks & Regimens](../Integration/From%20Hallmarks%20of%20Cancer%20and%20Oncogenes%20to%20Targeted%20and%20Cytotoxic%20Regimens.markdown)
 
+> [!TIP]
+> **💡 A four-pass study loop**
+>
+> 1. **Orient:** scan the unit headings and the high-yield benchmark table; choose one unit rather than rereading the whole guide at once.
+> 2. **Retrieve:** hide the benchmark and exam-trap columns, then recall the discriminator before revealing the answer.
+> 3. **Apply:** work one linked Integration Pathway without looking at its resolution, then use a comparator to explain the closest alternative.
+> 4. **Close gaps:** open only the relevant canonical lecture note, update your own error list, and return later to retest the missed distinction.
+>
+> For a fast survey, use [Lectures in One Minute](Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown). For faculty emphasis and exam boundaries, use [Emphasized Exam Content](Heme-Onc%20-%20Emphasized%20Exam%20Content.markdown).
+
 ## High-Yield Formulas, Cutoffs & Core Benchmarks (`H1`–`H26`)
 
 | Concept / Test | High-yield benchmark | Key exam trap |
@@ -59,6 +69,12 @@
 - **Leukemia & Lymphoma Diagnostic Pillars (`H14`, `H20`, `H26`):** **`≥20%` blasts** separates acute (`AML` **`MPO+/Auer rods`** vs. `ALL` **`TdT+`**, CNS prophylaxis) from chronic; **CLL is `CD5+ CD23+`** (`smudge cells`) vs. **Mantle `CD5+ CD23− t(11;14)`**; **Hairy cell (`BRAF V600E, dry tap`) → cladribine**. Never diagnose lymphoma from a CBC alone — obtain **excisional node biopsy** + **PET-CT**: **Hodgkin (`CD15+/30+ RS cells`)**, **DLBCL (`R-CHOP`)**, **Burkitt (`t(8;14) MYC` + `TLS`)**, **Follicular (`t(14;18) BCL2`)**.
 - **Emergencies:** **`t(15;17)` APL (`DIC`) → emergent `ATRA + ATO`**; **leukostasis (`>100k` blasts)** → leukapheresis/hydroxyurea; **TLS (`↑K, ↑PO₄, ↑UA, ↓Ca`)** → hyperhydration + allopurinol/rasburicase.
 - **Plasma Cell Dyscrasias (`H21`):** **MGUS (`<10%`, `<3 g/dL`) → Smoldering → Active MM (`≥10% + CRAB`)** (`VTD/VRD` + bortezomib `VZV ppx`, watch carfilzomib/lenalidomide clots). **AL amyloid (`lambda`)**: **Congo red (`apple-green`)**, macroglossia, periorbital purpura, nephrotic kidneys, restrictive heart, ↓FX. **Waldenström (`IgM, MYD88`)** hyperviscosity → **plasmapheresis**.
+
+> [!TIP]
+> **💡 First Aid myeloma recall cue (paraphrased)**
+>
+> **CRAB** is an end-organ injury checklist—calcium, renal function, anemia, and bone lesions—not a stand-alone screening test. Interpret it alongside clonal plasma-cell burden. *(First Aid for the USMLE Step 1, 2023, vol. 2, pp. 436–437.)*
+
 - **MPNs (`H22`):** **`t(9;22)` CML (`↓NAP`, `imatinib/dasatinib`)** vs. **`JAK2 V617F / CALR / MPL`** triad: **PV (`↓EPO`, aquagenic pruritus, phlebotomy `<45%`)**, **ET (`plts ≥450k`, `>1.5M` bleeding from ↓vWF)**, **PMF (`dry tap`, teardrops, leukoerythroblastic → `ruxolitinib`)**.
 
 <img src="../../../../Heme-Onc/Other/Media/Tumor-Lysis-Syndrome.webp" width="740" alt="Tumor-Lysis-Syndrome">

@@ -50,7 +50,7 @@
     - All adrenocortical steroid hormones are made from cholesterol
     - Chromaffin cells of the medulla are named for cytoplasmic granules that darken with chromium salts
 
-*(image unavailable in the shared repository: Adrenal Gland Anatomy - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E25 · Adrenal gland anatomy with the three cortical zones and medulla, RLS p. 4*
 
@@ -78,7 +78,7 @@
     - Low renal perfusion, low filtered sodium, and sympathetic activation drive the juxtaglomerular apparatus to make renin
     - Aldosterone causes sodium retention, potassium wasting, and metabolic alkalosis through the mineralocorticoid receptor
 
-*(image unavailable in the shared repository: Adrenal Hormone Regulation Axes - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *Lecture Slides Photos, E25 · Sympathetic, HPA, and renin–angiotensin–aldosterone regulation of the adrenal, RLS p. 6*
 
@@ -90,7 +90,7 @@
     - Catecholamines are cleared by MAO and COMT to metabolites such as homovanillic acid
     - Androgens act through the androgen receptor for pubic and axillary hair and libido, and cortisol acts through the glucocorticoid receptor for protein catabolism, insulin resistance, immune response, hypertension, increased appetite, and memory
 
-*(image unavailable in the shared repository: Adrenal Steroidogenesis Pathway - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E25 · Adrenal steroid synthesis pathway with enzymes and products, RLS p. 6*
 
@@ -218,7 +218,7 @@
     - Other findings are weight gain, moon face, central truncal obesity, a dorsal fat pad ("buffalo hump"), acne, hyperpigmentation (acanthosis nigricans), polycythemia, oligomenorrhea or amenorrhea, infertility, virilization, depression, sleep disturbance, and memory loss
     - The diagram adds hirsutism, thinning scalp hair, plethora, immunosuppression, and skin ulcers
 
-*(image unavailable in the shared repository: Cushing Syndrome Clinical Features - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E25 · Clinical features of Cushing syndrome, RLS p. 17*
 
@@ -261,7 +261,7 @@
     - **Cushing disease and 21-hydroxylase deficiency both give bilateral hyperplasia from high ACTH even though cortisol is opposite, high in Cushing disease from primary ACTH excess and low in 21-hydroxylase deficiency from compensatory ACTH rise**
     - A block in 21-hydroxylase also lowers aldosterone and mineralocorticoid, so salt wasting and potassium rise can occur
 
-*(image unavailable in the shared repository: CAH Steroid Synthesis Pathway - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E25 · Steroid synthesis pathway and consequences of CAH blocks, RLS p. 19*
 
@@ -271,7 +271,7 @@
     - There is also corticotroph hyperplasia in the anterior pituitary because both pituitary and adrenal lose cortisol feedback
     - The CT in 21-hydroxylase deficiency shows marked adrenal enlargement with areas of fat-containing tissue resembling myelolipoma (benign adipose and hematopoietic tissue)
 
-*(image unavailable in the shared repository: Congenital Adrenal Hyperplasia - CT.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, E25 · Marked adrenal enlargement in 21-hydroxylase deficiency, RLS p. 20*
 
@@ -285,7 +285,7 @@
     - Men have no major consequences
     - Hirsutism is excess terminal hair in an androgen-dependent distribution
 
-*(image unavailable in the shared repository: Hirsutism - Clinical Photo.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, E25 · Hirsutism in androgen excess, RLS p. 21*
 
@@ -372,7 +372,7 @@
 | **Salt wasting** | May occur from aldosterone deficiency | Generally absent |
 | **Cortisol deficiency** | Present | Present |
 
-*(image unavailable in the shared repository: Addison Disease Hand Hyperpigmentation - Clinical Photo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E25 · Hand hyperpigmentation in Addison disease, RLS p. 27*
 
@@ -392,11 +392,11 @@
 | **Metastatic carcinoma** | Enlarged glands with distorted architecture |
 | **Secondary hypoadrenalism** | Small flat glands with little lipid, atrophic cortex with loss of cytoplasmic lipid in the fasciculata and reticularis, **preserved medulla** |
 
-*(image unavailable in the shared repository: Waterhouse-Friderichsen Syndrome Adrenal - Histology.webp)*
+*(figure not included in the shared copy: 400)*
 
 *Lecture Slides Photos, E25 · Extensive hemorrhage and thrombosis in Waterhouse-Friderichsen syndrome, RLS p. 28*
 
-*(image unavailable in the shared repository: Caseating Granuloma of Adrenal - Gross.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, E25 · Yellow caseating granulomatous material replacing adrenal architecture, RLS p. 28*
 
@@ -507,7 +507,7 @@
     - Micronodules can be pigmented with lipofuscin, and in PPNAD the nodules are pigmented and may be surrounded by atrophic cortex
     - The cortex between the nodules is often atrophic on the slide, and the lecturer described surrounding tissue as hyperplastic in contrast to functioning adenomas
 
-*(image unavailable in the shared repository: Adrenal Hyperplasia Histology Patterns Labeled - Diagram.webp)*
+*(figure not included in the shared copy: 700)*
 
 *Lecture Slides Photos, E25 · Diffuse, macronodular, and pigmented micronodular hyperplasia histology, RLS p. 39*
 
@@ -625,7 +625,7 @@
     - Up to 70% of patients are asymptomatic and the finding is incidental
     - Symptoms are mass effect with back or abdominal pain, and adrenal insufficiency when most of both adrenals are replaced
 
-*(image unavailable in the shared repository: Adrenal Metastases Primary Sites - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, E25 · Primary tumor sites that metastasize to the adrenal, RLS p. 49*
 
@@ -754,7 +754,7 @@
     - **Favorable features are INSS stages 1, 2, and 4S, age under 18 months, Schwannian or ganglionic differentiation, abundant lymphoid infiltrates, neck, thorax, or pelvic location, hyperdiploid DNA, and no telomerase expression**
     - **Unfavorable features are INSS stages 3 and 4, increasing age, MYCN amplification (10 or more copies per cell), ALK amplification, chromosome 1p36.3 or 11q23 deletion, and near-diploid DNA**
 
-*(image unavailable in the shared repository: INSS Neuroblastoma Staging - Diagram.webp)*
+*(figure not included in the shared copy: 460)*
 
 *Lecture Slides Photos, E25 · International Neuroblastoma Staging System stages 1 to 4S, RLS p. 62*
 

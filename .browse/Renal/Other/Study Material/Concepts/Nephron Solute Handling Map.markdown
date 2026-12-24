@@ -65,7 +65,7 @@ $$
 
 *Sources* R3 RLS pp. 13–19 · Notes pp. 9–16 · R4 RLS pp. 7–12 · R1.1 RLS pp. 7–8 · R3 RLS pp. 11–12, 19 · R26 RLS pp. 4, 7–8, 24 · pre-lecture transcript p. 1
 
-*(image unavailable in the shared repository: R1.1 RLS p05 complete.webp)*
+*(figure not included in the shared copy: 750)*
 
 *R1.1 RLS p. 5 · Vascular and tubular route, with the glomerular filter and the three tubular directions in the figure atlas below*
 
@@ -80,7 +80,7 @@ $$
 | Distal convoluted tubule | Reabsorbs NaCl without matching water<br>active Ca²⁺ and Mg²⁺ fine-tuning | NCC<br>late-DCT TRPV5 and TRPM6<br>PTH/other course-listed modulators | Gitelman/thiazide pattern, renal Mg loss. R7 RLS pp. 13–14<br>R17 RLS pp. 7–12<br>R26 RLS pp. 10–12, 28–29 |
 | Late distal/collecting system | Na⁺ uptake and K⁺ secretion by principal cells<br>regulated water and inner-medullary urea uptake<br>acid/base work by intercalated cells | ENaC, ROMK/BK, aldosterone<br>V2–cAMP–AQP2 and UT-A1/3<br>α-cell H⁺ pumps and β-cell HCO₃⁻ secretion | Liddle, aldosterone excess/deficiency, central/nephrogenic DI, acidification defects. R7 RLS pp. 15–16<br>R8 RLS pp. 6, 9, 35–36<br>R9 RLS pp. 19–22 |
 
-*(image unavailable in the shared repository: R8 RLS p05 complete.webp)*
+*(figure not included in the shared copy: 750)*
 
 *R8 RLS p. 5 · Overview with schematic percentages that do not replace the solute-specific denominators below*
 
@@ -96,11 +96,11 @@ $$
 
 *Sources* R3 RLS pp. 15–16 · R6 RLS p. 23 · R7 RLS pp. 6, 11, 15 · R8 RLS pp. 9–10, 33–36
 
-*(image unavailable in the shared repository: R6 RLS p23 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 23, R6 · Proximal tubule water transport*
 
-*(image unavailable in the shared repository: R8 RLS p09 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 9, R8 · Antidiuretic hormone mechanism in principal cells*
 
@@ -110,15 +110,15 @@ $$
 | Cl⁻ | Freely filtered. In the proximal segment, most Cl⁻ recovery is paracellular, especially later after earlier water/HCO₃⁻ uptake raises luminal [Cl⁻]<br>a smaller portion uses formate/oxalate exchange. The “80%” in R6 is of **proximal Cl⁻ reabsorption**, not the whole filtered load | TAL NKCC2 and DCT NCC transport Cl⁻ with Na⁺<br>basolateral channels provide exit. Loss of salt transport increases urinary chloride, with loop effects especially prominent in R16 | R6 RLS p. 24<br>Notes pp. 10–11<br>R7 RLS pp. 12–14<br>R16 RLS pp. 22–25 |
 | K⁺ | Freely filtered<br>about 65% of filtered K⁺ reabsorbed proximally, largely by water-driven paracellular movement | TAL lumen-positive voltage supports paracellular recovery. Principal-cell Na⁺/K⁺-ATPase loads K⁺ and ROMK/BK secrete it<br>aldosterone, distal Na⁺ delivery, and flow favor loss. α-intercalated H⁺/K⁺-ATPase can reclaim K⁺. Thus final K⁺ excretion cannot be inferred solely from proximal uptake | R6 RLS pp. 21–24<br>R7 RLS pp. 12, 15–16<br>R8 RLS pp. 6, 16–20 |
 
-*(image unavailable in the shared repository: R6 RLS p22 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 22, R6 · Proximal tubule sodium transport*
 
-*(image unavailable in the shared repository: R7 RLS p12 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 12, R7 · Thick ascending limb Na⁺/K⁺/2Cl⁻ cotransporter*
 
-*(image unavailable in the shared repository: R7 RLS p16 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 16, R7 · Principal and intercalated cell transporters*
 
@@ -135,11 +135,11 @@ $$
 | NH₃/NH₄⁺ | Proximal glutamine metabolism yields two NH₄⁺ plus the course's two new HCO₃⁻ equivalents<br>NH₄⁺ enters the lumen, and diffusible NH₃ can bind secreted H⁺ downstream to be trapped and excreted as NH₄⁺ | Acidosis increases ammoniagenesis. Severe nephron loss can reduce total acid disposal even when residual nephrons still acidify urine. The R16 lecture warns that CA inhibition in cirrhosis can impair NH₄⁺ trapping/excretion | R9 RLS p. 22<br>R12 RLS pp. 47–53<br>R16 RLS pp. 15–16 |
 | Phosphate | Small filtered phosphate is normally cotransported with Na⁺ in PT<br>the course does not give a full segmental phosphate percentage or named carrier. Some filtered phosphate remains as titratable urinary buffer | Acidosis reduces phosphate reabsorption in the R9 teaching. The R16 CA-inhibitor slide also lists increased phosphate excretion as a use<br>that is source-specific, not a general patient protocol | R6 RLS p. 22<br>R9 RLS p. 21<br>R16 RLS pp. 12–13 |
 
-*(image unavailable in the shared repository: R6 RLS p25 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 25, R6 · Proximal tubule bicarbonate transport*
 
-*(image unavailable in the shared repository: R9 RLS p22 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 22, R9 · Renal ammonia and ammonium generation*
 
@@ -150,11 +150,11 @@ $$
 | Ca²⁺ | Protein-bound Ca is not freely filtered<br>R26 uses its filterable load as the denominator. About 65% is recovered in PT, largely paracellular with salt/water<br>about 25% in TAL through NKCC2/ROMK-generated lumen positivity<br>about 8% actively in late DCT2/connecting tubule through TRPV5/TRPV6, calbindin and basolateral export | PTH, 1,25-vitamin D and other listed factors increase distal recovery. Loop blockade raises calciuria<br>thiazide-associated reduced urinary Ca has both distal and chronic proximal explanations in the lecture. Activating CaSR/Bartter-like changes promote loss<br>inactivating CaSR in FHH gives hypercalcemia with low urinary Ca | R26 RLS pp. 4, 7–14<br>pre-lecture transcript pp. 1, 3–4<br>R17 RLS pp. 7–9 |
 | Mg²⁺ | R26 says about 70–80% of plasma Mg is ultrafilterable. Of that load, roughly 15–25% is reclaimed proximally, about 70% paracellularly in TAL through the claudin-16/19 path, and about 5–10% actively in DCT through TRPM6 with basolateral exit including CNNM2. These approximate ranges are source contexts, not additive universal constants | Loop/Bartter/CaSR/claudin problems waste Mg at TAL<br>thiazide/Gitelman/TRPM6/EGF-pathway problems waste Mg distally. PPIs lower intestinal Mg uptake rather than directly blocking a named nephron transporter. Severe Mg deficiency can remove ROMK inhibition and sustain renal K⁺ loss | R26 RLS pp. 24–29, 31–39, 46<br>pre-lecture transcript pp. 4–6 |
 
-*(image unavailable in the shared repository: R26 RLS p09.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 9, R26 · Calcium handling along the nephron*
 
-*(image unavailable in the shared repository: R26 RLS p28.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 28, R26 · Magnesium handling along the nephron*
 
@@ -170,11 +170,11 @@ $$
 | Uric acid/urate | Course material treats urate as filtered and tubule-transported but does not supply a complete fractional or molecular segment map | R17 teaches that volume depletion promotes urate reabsorption and some diuretics impair tubular secretion, contributing to hyperuricemia/gout. Do not infer a specific urate transporter from these lectures | R17 RLS pp. 5–6, 12 |
 | Oxalate, citrate, sulfate | The lectures name these in acid-buffer or stone contexts but do not provide a complete nephron transport map for each | R26's Crohn case links intestinal oxalate absorption, urinary oxalate, low citrate, and calcium-oxalate stones<br>R9 lists citrate/sulfate among titratable-buffer contexts. This is not enough to assert a segment-specific reabsorptive percentage | R9 RLS p. 21<br>R26 RLS pp. 19–20 |
 
-*(image unavailable in the shared repository: R6 RLS p27 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 27, R6 · Proximal tubule glucose transport*
 
-*(image unavailable in the shared repository: R3 RLS p15 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 15, R3 · Filtration, reabsorption, and secretion in the nephron*
 
@@ -197,11 +197,11 @@ $$
 | Glomerular injury, CKD, or tubular injury | Filter barrier, functional nephron mass, or PT | Protein/RBC leak and/or lower filtered volume in glomerular disease<br>fewer functioning nephrons limit acid and fixed-solute excretion<br>PT injury can cause glycosuria, aminoaciduria and bicarbonate loss despite a different filtration picture | R3 RLS p. 25<br>R12 RLS pp. 47–62<br>R14 RLS pp. 21–32 |
 | CaSR, claudin, TRPV5, TRPM6, or EGF-pathway defects<br>selected Mg-wasting drugs | TAL/DCT divalent transport | FHH lowers urinary Ca despite high serum Ca<br>activating CaSR/claudin loss and loops waste Ca/Mg at TAL<br>Gitelman, TRPM6 or EGF-pathway impairment and certain drugs waste Mg at DCT | R26 RLS pp. 14, 27–39 |
 
-*(image unavailable in the shared repository: R17 RLS p07.webp)*
+*(figure not included in the shared copy: 750)*
 
 *RLS p. 7, R17 · Sites and mechanisms of diuretic action*
 
-*(image unavailable in the shared repository: R17 RLS p24.webp)*
+*(figure not included in the shared copy: 750)*
 
 *RLS p. 24, R17 · General effects of diuretics*
 
@@ -218,143 +218,143 @@ $$
 
 ### Filter and clearance
 
-*(image unavailable in the shared repository: R1.1 RLS p07 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 7, R1.1 · Glomerular Filtration Barrier Layers*
 
-*(image unavailable in the shared repository: R1.1 RLS p08 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 8, R1.1 · Glomerular Filtration Barrier Size and Charge Selectivity*
 
-*(image unavailable in the shared repository: R3 RLS p09 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 9, R3 · Glomerular Fluid Filtration*
 
-*(image unavailable in the shared repository: R3 RLS p11 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 11, R3 · Solute Filtration and Reflection Coefficient*
 
-*(image unavailable in the shared repository: R3 RLS p16 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 16, R3 · Clearance Criteria for Measuring GFR*
 
-*(image unavailable in the shared repository: R3 RLS p18 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 18, R3 · Clearance Change with Tubular Reabsorption*
 
-*(image unavailable in the shared repository: R4 RLS p06 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 6, R4 · Renal Plasma Flow and PAH Clearance*
 
 ### Proximal transport
 
-*(image unavailable in the shared repository: R6 RLS p07 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 7, R6 · Index of Concentration and Fractional Fluid Reabsorption*
 
-*(image unavailable in the shared repository: R6 RLS p08 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 8, R6 · Index of Concentration for Reabsorption and Secretion*
 
-*(image unavailable in the shared repository: R6 RLS p09 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 9, R6 · Proximal Tubule Concentration Profiles*
 
-*(image unavailable in the shared repository: R6 RLS p13 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 13, R6 · Proximal Tubule Reabsorption Pathways*
 
-*(image unavailable in the shared repository: R6 RLS p15 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 15, R6 · Peritubular Capillary Solute Reabsorption and Secretion*
 
-*(image unavailable in the shared repository: R6 RLS p24 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 24, R6 · Proximal Tubule Chloride Transport*
 
-*(image unavailable in the shared repository: R6 RLS p26 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 26, R6 · Proximal Tubule Amino Acid and Drug Transport*
 
-*(image unavailable in the shared repository: R6 RLS p28 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 28, R6 · Glucose Filtration Reabsorption and Excretion Curves*
 
 ### Gradient and distal transport
 
-*(image unavailable in the shared repository: R7 RLS p06 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 6, R7 · Countercurrent Mechanism and Medullary Osmotic Gradient*
 
-*(image unavailable in the shared repository: R7 RLS p07 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 7, R7 · Sodium Chloride and Urea Contributions to the Medullary Gradient*
 
-*(image unavailable in the shared repository: R7 RLS p14 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 14, R7 · Distal Tubule NCC and ENaC Transporters*
 
-*(image unavailable in the shared repository: R7 RLS p18 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 18, R7 · Nephron Transporter Summary*
 
-*(image unavailable in the shared repository: R7 RLS p19 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 19, R7 · Diuretic Effects on Potassium and Acid Base Balance*
 
-*(image unavailable in the shared repository: R8 RLS p06 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 6, R8 · Aldosterone Mechanism in Principal Cells*
 
-*(image unavailable in the shared repository: R8 RLS p16 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 16, R8 · Renal Potassium Regulation*
 
-*(image unavailable in the shared repository: R8 RLS p35 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 35, R8 · ADH Aquaporin and Urea Transport*
 
 ### Acid-base and drugs
 
-*(image unavailable in the shared repository: R9 RLS p17 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 17, R9 · Renal Acid Base Regulation Overview*
 
-*(image unavailable in the shared repository: R9 RLS p18 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 18, R9 · Proximal Tubule Bicarbonate Reabsorption*
 
-*(image unavailable in the shared repository: R9 RLS p20 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 20, R9 · Collecting Duct New Bicarbonate Generation*
 
-*(image unavailable in the shared repository: R9 RLS p21 complete.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 21, R9 · Titratable Acid Excretion*
 
-*(image unavailable in the shared repository: R16 RLS p22.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 22, R16 · Source figure*
 
-*(image unavailable in the shared repository: R17 RLS p09.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 9, R17 · Source figure*
 
 ### Calcium and magnesium
 
-*(image unavailable in the shared repository: R26 RLS p07.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 7, R26 · Source figure*
 
-*(image unavailable in the shared repository: R26 RLS p10.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 10, R26 · Source figure*
 
-*(image unavailable in the shared repository: R26 RLS p24.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 24, R26 · Source figure*
 
-*(image unavailable in the shared repository: R26 RLS p26.webp)*
+*(figure not included in the shared copy: 700)*
 
 *RLS p. 26, R26 · Source figure*
 

@@ -26,7 +26,7 @@ stimulation](Beta-Adrenergic%20Receptor%20Signaling.markdown) increases channel 
 > nifedipine and the rest of the dihydropyridine/non-dihydropyridine class) are covered
 > pharmacologically in [Calcium Channel Blockers](../Drugs/Calcium%20Channel%20Blockers.markdown).
 
-*(image unavailable in the shared repository: Calcium Channel Blockers MoA.webp)*
+*(figure not included in the shared copy: Calcium Channel Blockers MoA.webp)*
 *Calcium-channel-blocker mechanism of action*
 
 ## Appears in

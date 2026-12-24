@@ -51,8 +51,8 @@
 - Causes besides calculi include urinary retention from BPH or urethral stricture, intrinsic ureteral stricture, clots, and masses such as prostate, bladder, upper-tract urothelial, urethral, cervical or uterine cancer, lymphoma, sarcoma or leiomyoma
 - External hematoma compression is discussed in the Q&A. (RLS pp. 7, 30–31 · Lecture Slides pp. 4, 17–18 · transcript pp. 2, 5–6, 14)
 
-*(image unavailable in the shared repository: R33 RLS p006.webp)*
-*(image unavailable in the shared repository: R33 RLS p011.webp)*
+*(figure not included in the shared copy: 720)*
+*(figure not included in the shared copy: 720)*
 
 ### Infected obstruction is a drainage emergency
 
@@ -64,7 +64,7 @@
 - He notes that even a very small obstructing stone can cause this emergency
 - Stents are temporary because symptoms and encrustation can develop. (RLS pp. 28, 31–33 · Lecture Slides pp. 15–20 · transcript pp. 5–7)
 
-*(image unavailable in the shared repository: R33 RLS p032.webp)*
+*(figure not included in the shared copy: 720)*
 
 ## Stone procedures and post-procedure issues
 
@@ -80,8 +80,8 @@
 - Symptom control discussed includes ketorolac/other NSAIDs when appropriate, anti-nausea treatment, and tamsulosin for some ureteral stones
 - Stents can cause renal discomfort and bladder frequency/urgency · the course names tamsulosin, anticholinergics, β₃ agonists and urinary analgesics for symptoms. (RLS pp. 9, 12–27, 29, 33 · Lecture Slides pp. 7–14, 16, 20 · transcript pp. 3–7)
 
-*(image unavailable in the shared repository: R33 RLS p014.webp)*
-*(image unavailable in the shared repository: R33 RLS p018.webp)*
+*(figure not included in the shared copy: 720)*
+*(figure not included in the shared copy: 720)*
 
 ## Identify the actual stone before choosing prevention
 
@@ -104,10 +104,10 @@
 - Uric-acid stones relate especially to pH rather than only urinary uric-acid amount
 - Cystinuria is explicitly identified as a repeatedly tested rare condition. (RLS pp. 38, 43–46 · Lecture Slides pp. 24, 27–29 · transcript pp. 9, 11–12)
 
-*(image unavailable in the shared repository: R33 RLS p036.webp)*
-*(image unavailable in the shared repository: R33 RLS p043.webp)*
-*(image unavailable in the shared repository: R33 RLS p046.webp)*
-*(image unavailable in the shared repository: R33 RLS p047.webp)*
+*(figure not included in the shared copy: 720)*
+*(figure not included in the shared copy: 720)*
+*(figure not included in the shared copy: 720)*
+*(figure not included in the shared copy: 720)*
 
 ## Three closing urology cautions and an imaging example
 

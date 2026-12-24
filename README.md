@@ -26,7 +26,7 @@
 
 | System | Covers | Lectures | Comparators | Integration notes | Start here |
 |---|---|---:|---:|---:|---|
-| ❤️ **Cardiovascular** | Excitation–contraction coupling, ECG, hemodynamics, microcirculation, baroreflexes, imaging | Reference library | 8 | 18 | [Hub](.browse/Cardiovascular/Cardiovascular%20Hub.markdown) · [Study Guide](.browse/Cardiovascular/Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown) · [Lectures](.browse/Cardiovascular/Lecture/Cardiovascular%20-%20Lecture%20Index.markdown) |
+| ❤️ **Cardiovascular** | Excitation–contraction coupling, ECG, hemodynamics, microcirculation, baroreflexes, imaging | 45 | 8 | 17 | [Hub](.browse/Cardiovascular/Cardiovascular%20Hub.markdown) · [Study Guide](.browse/Cardiovascular/Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown) · [Lectures](.browse/Cardiovascular/Lecture/Cardiovascular%20-%20Lecture%20Index.markdown) |
 | 🫁 **Pulmonary** | Mechanics, spirometry, gas exchange, chest imaging, sleep, obstructive and restrictive disease | 39 | 8 | 14 | [Hub](.browse/Pulmonary/Pulmonary%20Hub.markdown) · [Study Guide](.browse/Pulmonary/Study%20Material/Study%20Guide/Pulmonary%20-%20Comprehensive%20Study%20Guide.markdown) · [Lectures](.browse/Pulmonary/Lecture/Pulmonary%20-%20Lecture%20Index.markdown) |
 | 🧪 **Renal** | Filtration and tubular transport, fluid and acid–base, diuretics, glomerular and tubulointerstitial disease | 41 | 8 | 11 | [Hub](.browse/Renal/Renal%20Hub.markdown) · [Study Guide](.browse/Renal/Study%20Material/Study%20Guide/Renal%20-%20Comprehensive%20Study%20Guide.markdown) · [Lectures](.browse/Renal/Lecture/Renal%20-%20Lecture%20Index.markdown) |
 | 🌸 **Repro** | HPG physiology, menstrual cycle, pregnancy, GYN/GU/placental and breast pathology | 36 | 14 | 6 | [Hub](.browse/Repro/Repro%20Hub.markdown) · [Study Guide](.browse/Repro/Study%20Material/Study%20Guide/Repro%20-%20Comprehensive%20Study%20Guide.markdown) · [Lectures](.browse/Repro/Lecture/Repro%20-%20Lecture%20Index.markdown) |
@@ -70,6 +70,12 @@ flowchart LR
 3. **As a website:** use the local MkDocs build or manual build-only workflow in [`Other/Publishing/`](Other/Publishing/). Public deployment is not enabled by default.
 
 The repository includes portable Obsidian settings for automatic link updates, full-width reading, typed properties and responsive study-guide layouts. Workspace state and third-party plugins are intentionally excluded.
+
+## 🎯 Choose a study route
+
+- **First pass through a system:** open its Hub, skim the Comprehensive Study Guide, then use **Lectures in One Minute** to spot topics that need a closer read.
+- **Exam-focused review:** start with **Emphasized Exam Content** and the relevant exam map, retrieve the key distinctions from memory, then revisit the matching lecture notes.
+- **Reasoning practice:** work an **Integration** pathway, check a condition or drug comparator when two choices feel similar, and return to the lecture note for detail.
 
 ## 🗂️ Repository layout
 

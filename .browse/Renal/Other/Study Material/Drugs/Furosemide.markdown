@@ -42,7 +42,7 @@ flowchart LR
 
 *Schematic · consequences of NKCC2 blockade*
 
-*(image unavailable in the shared repository: R16 RLS p22.webp)*
+*(figure not included in the shared copy: 560)*
 
 *RLS p. 22, R16 · Ion transport across the thick ascending limb cell (Katzung)*
 

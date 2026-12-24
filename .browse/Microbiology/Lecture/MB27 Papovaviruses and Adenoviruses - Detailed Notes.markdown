@@ -42,7 +42,7 @@ Across the 7 DNA virus families, small DNA genomes lack host S-phase polymerases
 
 ## Human Papillomavirus (`Papillomaviridae`)
 
-<img src="../../../Microbiology/Other/Media/Sketchy-Human-Papillomavirus.webp" alt="Sketchy-Human-Papillomavirus">
+*(figure not included in the shared copy: Sketchy-Human-Papillomavirus.webp)*
 
 Accounting for `~75%` of all new and existing US STIs, HPV possesses a hardy naked capsid resistant to **UV light and drying** with worldwide, non-seasonal transmission. HPV persists silently by replicating inside **immunologically privileged keratinocytes**, suppressing antigen presentation until virions shed from terminally differentiated stratum corneum cells.
 

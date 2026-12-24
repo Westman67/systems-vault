@@ -41,7 +41,7 @@
     - The receptors sit mainly on the parathyroid chief cell surface, which is the most important site, and are also in the thick ascending limb of the loop of Henle and the distal convoluted tubule
     - In the kidney they help regulate calcium reabsorption and urinary calcium excretion
 
-*(image unavailable in the shared repository: Calcium Regulation by PTH Feedback - Diagram.webp)*
+*(figure not included in the shared copy: 380)*
 
 *Lecture Slides Photos, E16 · Low serum calcium acts through CaSR to raise PTH, which raises calcitriol, intestinal calcium absorption, renal calcium reabsorption, renal phosphate excretion, and bone resorption, RLS p. 3*
 
@@ -107,7 +107,7 @@
     - **Most laboratories report total serum calcium and not ionized calcium, and because total calcium includes bound and unbound fractions, abnormal protein levels can give an apparently abnormal calcium despite normal active calcium**
     - An abnormal total calcium does not by itself mean a true disturbance of calcium homeostasis
 
-*(image unavailable in the shared repository: Total Serum Calcium Fractions - Diagram.webp)*
+*(figure not included in the shared copy: 340)*
 
 *Lecture Slides Photos, E16 · Total serum calcium as ionized 50%, protein-bound 41%, and anion-complexed 9%, RLS p. 6*
 
@@ -115,7 +115,7 @@
     - **In acidemia hydrogen ions occupy more sites and displace calcium, so ionized calcium rises, and in alkalemia more binding sites are open, so ionized calcium falls without a necessary change in total calcium**
     - **Acute hyperventilation, which causes respiratory alkalosis, can therefore cause perioral paresthesias, muscle spasms, and tetany despite a normal total calcium**
 
-*(image unavailable in the shared repository: Albumin Binding of Calcium in Acidemia and Alkalemia - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E16 · Albumin binding of H+ and Ca2+ in acidemia, which raises ionized calcium, and in alkalemia, which lowers it, RLS p. 7*
 
@@ -250,7 +250,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 
 *Lecture Slides Photos, E16 · Bowed legs and a knee radiograph with cupping, fraying, and splaying, RLS p. 14*
 
-*(image unavailable in the shared repository: Rickets Wrist Radiograph - Radiograph.webp)* *(image unavailable in the shared repository: Rickets Hand Photo - Clinical Photo.webp)*
+*(figure not included in the shared copy: 420)* *(figure not included in the shared copy: 240)*
 
 *Lecture Slides Photos, E16 · Wrist radiograph with growth plate widening, irregular fraying, cupping, and splaying, and a clinical wrist, RLS p. 14*
 
@@ -412,7 +412,7 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - **The lecture also says to get the calcium back to normal before treating the underlying cause**
 - Disease-specific treatment is parathyroidectomy or monitoring for hyperparathyroidism, a low-calcium diet with glucocorticoids and treatment of the disease for granulomatous disease, and no treatment for FHH
 
-*(image unavailable in the shared repository: Calcium Homeostasis Feedback Cycle - Diagram.webp)*
+*(figure not included in the shared copy: 340)*
 
 *Lecture Slides Photos, E16 · Closing calcium homeostasis cycle with PTH and calcitonin, RLS p. 27*
 

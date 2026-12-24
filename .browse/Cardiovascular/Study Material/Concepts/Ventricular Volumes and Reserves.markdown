@@ -70,7 +70,7 @@ C8 uses RV volumes to explain how **cardiac activity changes RAP** and thus veno
 - **Right heart failure** → **↑RVESV → ↑RVEDV → ↑RVDP → ↑RAP** → gradient falls → **↓VR**.
 
 
-*(image unavailable in the shared repository: PV Loop Normal.webp)*
+*(figure not included in the shared copy: PV Loop Normal.webp)*
 *EDV, ESV and the reserves read directly off the normal pressure-volume loop.*
 
 ## Appears in

@@ -23,7 +23,7 @@
 
 ## 2. Migraine, cluster, neuralgia & secondary headache drugs (`NP2.24`, `NP2.26`)
 
-*(image unavailable in the shared repository: Migraines.webp)*
+*(figure not included in the shared copy: 740)*
 
 | Syndrome | Abortive / Acute drugs (`Mechanism & trap`) | Preventive / Definitive drugs (`Mechanism & trap`) |
 |---|---|---|

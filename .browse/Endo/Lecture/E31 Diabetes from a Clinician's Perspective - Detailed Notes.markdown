@@ -36,7 +36,7 @@
 
 ## Type 1 and type 2 compared
 
-*(image unavailable in the shared repository: Type 1 vs Type 2 Diabetes Comparison Table - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Type 1 and type 2 diabetes by cause, onset, insulin, symptoms, and risk factors · RLS p. 9*
 
 - **Type 1 is an immune attack on insulin-producing cells, and type 2 is resistance to insulin that is still being made**
@@ -100,7 +100,7 @@
     - Atherosclerotic cardiovascular disease
 - **Acanthosis nigricans is the exam sign of insulin resistance**, brown velvety plaques usually on the neck or axillae
 
-*(image unavailable in the shared repository: Acanthosis Nigricans Neck - Clinical Photo.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Velvety brown plaques of acanthosis nigricans on the neck · RLS p. 16*
 
 - Recall link, adiponectin raises insulin sensitivity and fat oxidation and lowers hepatic gluconeogenesis, and its low level in obesity helps explain the link
@@ -149,7 +149,7 @@ flowchart LR
 
 ## Excess counter-regulatory hormones
 
-*(image unavailable in the shared repository: Insulin and Counter-Regulatory Hormone Balance - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Insulin opposed by glucagon, growth hormone, cortisol, and epinephrine · RLS p. 20*
 
 | Source of excess | Disorder | Recall mechanism |
@@ -247,7 +247,7 @@ flowchart LR
     - In a trial, time to stage 3 rose from an average of 24 months to 48 months
 - Longer-term results and other immune therapies are still being studied
 
-*(image unavailable in the shared repository: Teplizumab Delay of Type 1 Diabetes Progression - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Teplizumab acts between stage 2 and stage 3 · RLS p. 35*
 
 - **Stage 2 is silent, so it is found mainly by antibody screening of siblings and other relatives of people with type 1**
@@ -281,19 +281,19 @@ flowchart LR
 
 ## Epidemiology
 
-*(image unavailable in the shared repository: US Diabetes and Prediabetes Report Card - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · 2026 CDC counts of diabetes and prediabetes · RLS p. 39*
 
 - **About 40.1 million people in the US have diabetes, about 1 in 8**, and more than 1 in 4 adults with it do not know
 - **About 115.2 million adults have prediabetes, more than 2 in 5**, and more than 8 in 10 do not know
 - Prediabetes causes no symptoms, which makes screening a public health need
 
-*(image unavailable in the shared repository: US Diabetes Prevalence Maps 2004 to 2019 - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · County prevalence of diagnosed diabetes rising from 2004 to 2019 · RLS p. 40*
 
 - Prevalence by group in 2017–2018 was highest in American Indian or Alaska Native adults
 
-*(image unavailable in the shared repository: Diabetes Prevalence by Race and Ethnicity - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Diagnosed diabetes by racial and ethnic group, 2017 to 2018 · RLS p. 41*
 
 | Group | Diagnosed diabetes |
@@ -462,7 +462,7 @@ flowchart LR
 - **Examine for loss of protective sensation, arterial disease, current ulcers, and deformities**
 - **Foot care teaching is essential**
 
-*(image unavailable in the shared repository: Diabetic Foot Care Tips - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · CDC foot care tips for people with diabetes · RLS p. 59*
 
 - Check feet daily and report cuts, redness, swelling, sores, blisters, corns, or calluses
@@ -519,13 +519,13 @@ flowchart LR
 
 ## Glucose monitoring
 
-*(image unavailable in the shared repository: Fingerstick Blood Glucose Monitoring - Clinical Photo.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Capillary blood applied to a meter test strip · RLS p. 69*
 
 - **Self-monitoring uses a fingerstick capillary sample on a single-use strip**
 - A written log with notes on food, activity, and illness helps interpret the values
 
-*(image unavailable in the shared repository: Handwritten Blood Glucose Log - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Patient glucose log with comments · RLS p. 69*
 
 - **Continuous glucose monitoring (CGM) reads interstitial fluid glucose** through a tiny catheter under an adhesive patch
@@ -533,14 +533,14 @@ flowchart LR
     - Readings go by Bluetooth to a phone
     - The lecturer called it the biggest change in diabetes management, replacing fingersticks as the gold standard for assessing control
 
-*(image unavailable in the shared repository: Continuous Glucose Monitor Placement and Display - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Sensor application, wear site, and phone display · RLS p. 70*
 
 *Sources RLS pp. 69–70, Tran pp. 13–14, LS p. 48*
 
 ## Reading CGM data
 
-*(image unavailable in the shared repository: Dexcom Reading and Trend Arrow Guide - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Color coding, trend arrows, and recent trace · RLS p. 71*
 
 | Trend arrow | Rate of change |
@@ -555,7 +555,7 @@ flowchart LR
 - Red also warns that glucose will reach 55 mg/dL or lower within 20 minutes
 - The default target band is 70–180 mg/dL
 
-*(image unavailable in the shared repository: LibreView CGM Daily Log - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · 24-hour traces with logged meals · RLS p. 72*
 
 - Logged meals show how food moves glucose, as after a large fast-food meal
@@ -573,7 +573,7 @@ flowchart LR
 | Fasting or premeal capillary glucose | **80–130 mg/dL** |
 | Peak after-meal capillary glucose, 1–2 hours after starting to eat | **below 180 mg/dL** |
 
-*(image unavailable in the shared repository: Glycemic Goals for Nonpregnant Adults Table - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · ADA 2026 glycemic goals for many nonpregnant adults · RLS p. 76*
 
 - **Goals are individualized**
@@ -621,7 +621,7 @@ flowchart LR
 - **No single eating plan is best, and medical nutrition therapy is individualized with a registered dietitian**
 - **Practice question, the recommended diet in type 2 is an individualized plan that keeps nutrient quality and total calories in mind**
 
-*(image unavailable in the shared repository: Nutrition Recommendations Table - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · ADA 2026 nutrition recommendations · RLS p. 80*
 
 - Aim for at least 5–7% weight loss with overweight or obesity
@@ -633,7 +633,7 @@ flowchart LR
 - With fixed insulin doses, keep carbohydrate timing and amount consistent
 - On an SGLT2 inhibitor with DKA risk, teach ketone checks and avoid a ketogenic diet
 
-*(image unavailable in the shared repository: Nutrition Behaviors to Encourage Table - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · ADA 2026 practical nutrition behaviors · RLS p. 81*
 
 - The lecturer recommended the practical habits such as planning weekly meals, shopping from a list, cooking ahead, and sharing preparation
@@ -646,7 +646,7 @@ flowchart LR
 - Type 2 may use insulin, non-insulin drugs, or both
 - Pharmacology lectures cover the individual drugs
 
-*(image unavailable in the shared repository: Non-Insulin Therapies for Type 2 Diabetes Table - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Common non-insulin drug classes by mechanism · RLS p. 85*
 
 | Mechanism | Class | Drugs on the slide |
@@ -668,7 +668,7 @@ flowchart LR
 
 - **Incretin agonists and SGLT2 inhibitors have approved benefits beyond glucose lowering**
 
-*(image unavailable in the shared repository: Incretin Agonist Non-Glycemic Indications Table - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · FDA-approved non-glycemic uses of incretin agonists by product · RLS p. 86*
 
 | Product | Approved non-glycemic uses (\* with or without diabetes) |
@@ -684,7 +684,7 @@ flowchart LR
 
 - Tirzepatide weight loss can reduce the need for CPAP in sleep apnea
 
-*(image unavailable in the shared repository: SGLT2 Inhibitor Non-Glycemic Indications Table - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · FDA-approved non-glycemic uses of SGLT2 inhibitors by drug · RLS p. 87*
 
 | SGLT2 inhibitor | Approved uses (\* with or without diabetes) |
@@ -721,26 +721,26 @@ flowchart LR
 
 ## Injections, pumps, and closed loop
 
-*(image unavailable in the shared repository: Subcutaneous Injection Technique - Clinical Photo.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Syringe and pen injections under the skin · RLS p. 89*
 
 - **Insulin and some incretin drugs are injected under the skin** by syringe from a vial or by pen
     - All insulins come in pens, with dose dialed and a new needle for each injection
 - **An insulin pump infuses insulin continuously through a catheter** changed every few days
 
-*(image unavailable in the shared repository: Insulin Pump Devices - Clinical Photo.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Tethered Tandem and Medtronic pumps and the Omnipod patch pump · RLS p. 90*
 
 - A patch pump such as Omnipod is tubeless and controlled by a phone
 - **A hybrid closed loop pairs a CGM with a pump that adjusts delivery from live glucose data**
     - Also called an artificial pancreas, which is not an implanted or transplanted organ
 
-*(image unavailable in the shared repository: Hybrid Closed Loop Pump and CGM - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Sensor and pump working together · RLS p. 91*
 
 - Combined reports show the glucose trace with insulin delivery to adjust pump settings
 
-*(image unavailable in the shared repository: Insulin Pump and CGM Daily Report - Diagram.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · One day of glucose, carbohydrate, bolus, and basal data · RLS p. 92*
 
 *Sources RLS pp. 89–92, Tran pp. 17–18*
@@ -769,7 +769,7 @@ flowchart LR
 
 ## Being prepared for a low
 
-*(image unavailable in the shared repository: Hypoglycemia Emergency Supplies - Clinical Photo.webp)*
+*(figure not included in the shared copy: 520)*
 *Lecture Slides Photos, E31 · Fast sugar, medical alert bracelet, phone alert, and glucagon products · RLS p. 97*
 
 - **Carry fast sugar** such as glucose gel, chewable tablets, or juice

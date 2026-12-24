@@ -35,7 +35,7 @@ Sound consists of longitudinal atmospheric pressure waves traveling at ~340 m/s 
 | Middle ear | Tympanic membrane; malleus, incus, **stapes**; stapedius & tensor tympani | **Impedance matching** (~200-fold pressure gain); acoustic protection reflex | Tympanic membrane is **~35× larger** than stapes footplate; malleus/incus = levers, stapes = piston at oval window; reflex stiffens ossicles against loud sounds |
 | Inner ear (cochlea) | Scala vestibuli, scala media, scala tympani; **organ of Corti** | Mechanical traveling wave → graded receptor potential → CN VIII spikes | **Round window** acts as pressure-release valve for incompressible fluid wave |
 
-*(image unavailable in the shared repository: Inner-ear-cochlea.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Bony and membranous labyrinth with cochlear cross-section showing scala vestibuli, scala media (organ of Corti between tectorial and basilar membranes), and scala tympani.*
 
@@ -59,7 +59,7 @@ Structural stiffness and width vary continuously along the basilar membrane, tur
 
 Sitting atop the basilar membrane, the **organ of Corti** contains one row of inner hair cells (IHCs) and three rows of outer hair cells (OHCs) beneath the overhanging **tectorial membrane**. Because the basilar and tectorial membranes hinge at different anchor points, vertical basilar membrane oscillation produces a lateral **shearing motion** that bends the apical hair-cell bundles back and forth while the cell bodies remain stationary.
 
-*(image unavailable in the shared repository: Hair-cell-transduction.webp)*
+*(figure not included in the shared copy: 740)*
 
 *Mechanoelectrical transduction: stereocilia deflection toward the tallest stereocilium tenses tip links to open apical channels, admitting $\text{K}^+$ (and $\text{Ca}^{2+}$) from endolymph to depolarize the hair cell.*
 

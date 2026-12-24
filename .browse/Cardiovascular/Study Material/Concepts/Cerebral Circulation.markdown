@@ -24,7 +24,7 @@ Underlies the [Cushing Reflex](Cushing%20Reflex.markdown) (↑ICP threatening CB
 > [!NOTE]
 > **📘 External reference figure — not from the lecture materials**
 >
-> *(image unavailable in the shared repository: ext-circle-of-willis.webp)*
+> *(figure not included in the shared copy: ext-circle-of-willis.webp)*
 > *The Circle of Willis — the anastomotic ring supplying the cerebral circulation.*
 > Source: Wikimedia Commons, *Circle of Willis en.svg* (Rhcastilhos, 2007), public domain.
 

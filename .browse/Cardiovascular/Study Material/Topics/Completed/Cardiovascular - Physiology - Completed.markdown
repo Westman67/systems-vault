@@ -46,7 +46,7 @@
 - Stretch increases force through overlap plus length-dependent Ca²⁺ sensitivity; preserve the
   C1 source discrepancy rather than memorizing one percentage split.
 
-*(image unavailable in the shared repository: muscle-ec-coupling.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor-derived C1 visual: L-type Ca²⁺ entry triggers RyR-mediated Ca²⁺ release, then Ca²⁺ binds
 troponin C to couple the action potential to contraction.*
 
@@ -55,7 +55,7 @@ troponin C to couple the action potential to contraction.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(image unavailable in the shared repository: Frank-Starling law.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Frank–Starling relation between filling and stroke volume.*
 
 ## C2 — action potentials, automaticity, and conduction
@@ -81,7 +81,7 @@ convert a fast response toward slow-response behavior.
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(image unavailable in the shared repository: Action potential and ion flux in myocardial contractile cells.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Contractile-cell action-potential phases and dominant ion fluxes.*
 
 ### Nodal automaticity
@@ -94,7 +94,7 @@ convert a fast response toward slow-response behavior.
 - Long action potential/refractory period prevents tetanus and limits immediate re-excitation;
   conduction block plus recovered tissue creates the substrate for re-entry.
 
-*(image unavailable in the shared repository: elec-slow-vs-fast-ap.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor-derived C2 comparison: fast-response working/Purkinje tissue versus slow-response nodal
 tissue. Rehearse the different phase-0 ion and phase-4 behavior before reading the labels.*
 
@@ -111,7 +111,7 @@ tissue. Rehearse the different phase-0 ion and phase-4 behavior before reading t
 **[LECTURER]** EDV is important because preload sets the initial fiber length and strongly determines
 the force available for the following beat.
 
-*(image unavailable in the shared repository: clincard-wiggers-jvp-heartsounds.webp)*
+*(figure not included in the shared copy: 1100)*
 *Professor-derived integrated Wiggers/JVP/heart-sound alignment.*
 
 ### PV-loop perturbations
@@ -130,7 +130,7 @@ the force available for the following beat.
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(image unavailable in the shared repository: Cardiac chamber pressures.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Chamber and great-vessel pressures across the cardiac cycle.*
 
 ## C4/C8 — cardiac output, venous return, and Guyton curves
@@ -163,7 +163,7 @@ all three.
 | Hemorrhage or venodilation | No direct cardiac shift | Parallel/left shift via ↓MSFP |
 | ↑RVR/TPR | No direct cardiac shift | Flattens slope; pressure-axis intercept/MSFP unchanged if volume/compliance unchanged |
 
-*(image unavailable in the shared repository: CV Function Curve Shifts.webp)*
+*(figure not included in the shared copy: 1050)*
 *[SUPPLEMENTAL] Cardio Pictures summary of cardiac-function shifts and venous-return shifts. Use the
 course table above for the exam wording and remember that changing resistance pivots rather than
 parallel-shifts the venous-return curve.*
@@ -239,7 +239,7 @@ $$Q_f = K_{fc}\times NFP$$
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(image unavailable in the shared repository: Myocardial perfusion during the cardiac cycle.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Phasic myocardial perfusion across systole and diastole.*
 
 ## C9 — reflex and exercise integration
@@ -259,7 +259,7 @@ $$Q_f = K_{fc}\times NFP$$
 > in that section. Know receptor location, CN IX versus X, NTS integration, and the full pressor and
 > depressor effector pattern—not merely “HR changes.”
 
-*(image unavailable in the shared repository: bp-pressor-depressor.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor-derived C9 visual: increased arterial pressure drives the depressor response; decreased
 pressure drives the coordinated pressor response across heart, arterioles, and veins.*
 

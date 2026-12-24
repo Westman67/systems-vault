@@ -41,7 +41,7 @@ Because the myocardium already extracts oxygen heavily at rest, increased work m
 **increased coronary flow**. The left ventricular subendocardium is especially vulnerable because
 systolic compression limits flow and uses part of its reserve even under baseline conditions.
 
-*(image unavailable in the shared repository: micro-phasic-coronary-flow.webp)*
+*(figure not included in the shared copy: micro-phasic-coronary-flow.webp)*
 *Left coronary flow is predominantly diastolic; systolic compression makes tachycardia a supply problem as well as a demand problem.*
 
 ## Fixed stenosis — reserve fails before resting flow
@@ -57,7 +57,7 @@ The distal arterioles compensate for a proximal stenosis by dilating. That prese
 leaves less ability to respond to exercise. Raising aortic pressure is not a clean solution: it also
 raises afterload and myocardial demand.
 
-*(image unavailable in the shared repository: path-cfr-stenosis.webp)*
+*(figure not included in the shared copy: path-cfr-stenosis.webp)*
 *Coronary flow reserve is consumed before resting flow fails.*
 
 ## From plaque phenotype to clinical syndrome
@@ -70,7 +70,7 @@ raises afterload and myocardial demand.
 | **NSTEMI** | Partial/non-occlusive thrombus or global supply failure | ACS or type-2 supply–demand mismatch | ST depression/T-wave inversion may occur; **troponin positive** | Subendocardial necrosis; does not reliably localize |
 | **STEMI** | Usually complete epicardial occlusion | Persistent acute occlusion | Territorial ST elevation with reciprocal change; troponin positive | Transmural injury pattern; localizes by leads |
 
-*(image unavailable in the shared repository: path-ischemic-spectrum.webp)*
+*(figure not included in the shared copy: path-ischemic-spectrum.webp)*
 *Fixed stenosis, acute plaque disruption, and thrombus create different points on the ischemic spectrum.*
 
 ## Why plaque rupture changes the problem
@@ -81,7 +81,7 @@ This is no longer merely a hydraulic narrowing. It is an **inflammatory and thro
 anti-ischemic therapy alone is insufficient. The clinical question becomes whether the thrombus is
 partial or complete, whether necrosis is present, and how urgently flow must be restored.
 
-*(image unavailable in the shared repository: clincard-pathogenesis-acs.webp)*
+*(figure not included in the shared copy: clincard-pathogenesis-acs.webp)*
 *Acute coronary syndrome links plaque inflammation to platelet activation, fibrin, vasoconstriction, and downstream ischemia.*
 
 ## Time converts reversible injury into infarction
@@ -98,7 +98,7 @@ partial or complete, whether necrosis is present, and how urgently flow must be 
 | **7–14 days** | Granulation tissue | Repair is underway but incomplete |
 | **4–8 weeks** | Collagenous scar | Permanent loss of contractile tissue; remodeling consequences remain |
 
-*(image unavailable in the shared repository: path-mi-timeline-table.webp)*
+*(figure not included in the shared copy: path-mi-timeline-table.webp)*
 *The pathology timeline predicts when electrical, inflammatory, and mechanical complications dominate.*
 
 ## Treatment map — identify which problem is being solved
@@ -116,10 +116,10 @@ partial or complete, whether necrosis is present, and how urgently flow must be 
 | Statin, BP control, smoking cessation, diet/exercise | Future plaque events | Modifies the atherosclerotic substrate and risk environment | Prevention is distinct from immediate symptom relief |
 
 
-*(image unavailable in the shared repository: Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.webp)*
+*(figure not included in the shared copy: Secondary prevention of cardiovascular events in patients with atherosclerotic cardiovascular disease.webp)*
 *Secondary prevention bundle — lifestyle plus BP/LDL/antiplatelet targets, once ASCVD is established.*
 
-*(image unavailable in the shared repository: Indications for statin therapy in the prevention of ASCVD.webp)*
+*(figure not included in the shared copy: Indications for statin therapy in the prevention of ASCVD.webp)*
 *Where statin intensity comes from — established ASCVD (secondary prevention) vs the primary-prevention thresholds (LDL, diabetes, 10-year risk).*
 ### The nitrate–beta blocker complement
 
@@ -136,7 +136,7 @@ redirect flow away from the threatened territory. Lowering demand or improving c
 flow follows different logic.
 
 
-*(image unavailable in the shared repository: Coronary Steal with Adenosine.webp)*
+*(figure not included in the shared copy: Coronary Steal with Adenosine.webp)*
 *Coronary steal made concrete — adenosine dilates the already-maximally-dilated post-stenotic bed no further, but preferentially dilates the healthy territory, redirecting flow away from the ischemic zone.*
 ## Stable CAD and ACS require different revascularization reasoning
 
@@ -170,31 +170,31 @@ flow follows different logic.
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: NSTEMI vs STEMI vs stable and unstable Angina.webp)*
+*(figure not included in the shared copy: 900)*
 *Clinical, biomarker, depth, and ECG comparison across ischemic syndromes.*
 
-*(image unavailable in the shared repository: ECG localization of STEMI.webp)*
+*(figure not included in the shared copy: 900)*
 *STEMI localization by lead and artery.*
 
-*(image unavailable in the shared repository: Myocardial infarction complications.webp)*
+*(figure not included in the shared copy: 900)*
 *Complications organized by post-infarction timing.*
 
-*(image unavailable in the shared repository: Antianginal therapy.webp)*
+*(figure not included in the shared copy: 900)*
 *Antianginal effects on myocardial oxygen demand.*
 
-*(image unavailable in the shared repository: ECG findings in complications of acute myocardial infarction.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — ECG findings in complications of acute myocardial infarction.*
 
-*(image unavailable in the shared repository: Heart dominance.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Heart dominance.*
 
-*(image unavailable in the shared repository: Management of STEMI.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Management of STEMI.*
 
-*(image unavailable in the shared repository: Overview of acute coronary syndrome (ACS).webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Overview of acute coronary syndrome (ACS).*
 
-*(image unavailable in the shared repository: Subendocardial and transmural myocardial infarction.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Subendocardial and transmural myocardial infarction.*
 
 ## Retrieval prompts

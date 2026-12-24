@@ -42,7 +42,7 @@
 | DHP CCB | Arteriolar/coronary dilation | Afterload/vasospasm | Reflex tachycardia, flushing, **bilateral pedal edema** |
 | Ranolazine | Late Na⁺-current pathway in C18 | Later-line symptom control | Treat as a distinct cellular lever, not a substitute for risk/ACS care |
 
-*(image unavailable in the shared repository: pharm-angina-types-and-treatment.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor-derived C18 visual: match angina phenotype to its dominant supply/demand problem and then
 to the drug lever.*
 
@@ -58,7 +58,7 @@ Nitroglycerin undergoes extensive first-pass destruction and is not used as an o
 | ARB (`-sartan`) | AT₁ receptor | Ang II remains but AT₁ action blocked; less cough | Hyperkalemia, creatinine change, fetal toxicity |
 | MR antagonist | Mineralocorticoid receptor | Spironolactone endocrine effects; eplerenone more selective | Hyperkalemia/renal monitoring |
 
-*(image unavailable in the shared repository: c19-raas-drug-targets.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor-derived C19 visual: renin, ACE, AT₁, and mineralocorticoid-receptor blockade placed on one
 RAAS pathway.*
 
@@ -70,7 +70,7 @@ Do not combine ACEI + ARB + direct renin inhibition reflexively.
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(image unavailable in the shared repository: Renin-angiotensin-aldosterone system & antihypertensives.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — RAAS pathway with pharmacologic targets.*
 
 ## Heart failure pharmacology
@@ -97,7 +97,7 @@ Acute negative inotropy can worsen a low-output decompensated state. Chronic evi
 blockade reduces catecholamine toxicity, rate, remodeling, and mortality. The time scale and patient
 state resolve the apparent contradiction.
 
-*(image unavailable in the shared repository: c22-beta-blockade-remodeling.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor-derived C22 mechanism: chronic evidence-based β-blockade interrupts sympathetic toxicity
 and adverse remodeling despite its immediate negative-inotropic effect.*
 
@@ -106,7 +106,7 @@ and adverse remodeling despite its immediate negative-inotropic effect.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(image unavailable in the shared repository: Pharmacotherapy for chronic heart failure with reduced ejection fraction.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Integrated chronic HFrEF pharmacotherapy map.*
 
 ## Antihypertensive strategy
@@ -158,7 +158,7 @@ with potassium and creatinine monitoring.
 - HIT: immune PF4 complex activates/consumes platelets → thrombocytopenia **and thrombosis**. Stop heparin
   and use the lecture-specified nonheparin anticoagulant; do not begin warfarin during active HIT.
 
-*(image unavailable in the shared repository: c23-professor-slide-06.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor slide C23-06: anticoagulant targets placed on the coagulation cascade. Retrieve each drug's
 monitoring and reversal from the course table above.*
 
@@ -167,7 +167,7 @@ monitoring and reversal from the course table above.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(image unavailable in the shared repository: Anticoagulants mechanisms of action.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Anticoagulant targets across the coagulation pathway.*
 
 ## Lipid-lowering drugs
@@ -185,7 +185,7 @@ monitoring and reversal from the course table above.*
 **[LECTURER]** C29 identifies the early HMG-CoA-reductase/LDL-receptor pathway slide as very important.
 C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 
-*(image unavailable in the shared repository: clinical-c31-slide-10.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor slide C31-10: the course's high-intensity statin examples and dose ranges.*
 
 > [!NOTE]
@@ -193,7 +193,7 @@ C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(image unavailable in the shared repository: Effects and indications of lipid-lowering treatments.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Effects and indications of lipid-lowering treatments.*
 
 ## Antiarrhythmics
@@ -210,7 +210,7 @@ C31 highlights high-intensity statin treatment in established MI/CAD/PVD risk.
 **[LECTURER]** C32 says PR/QRS/QT effects can be exam questions. Before choosing a drug, predict which
 interval and which tissue the mechanism changes.
 
-*(image unavailable in the shared repository: cvpharm-c32-slide-02.webp)*
+*(figure not included in the shared copy: 1050)*
 *Professor slide C32-02: Vaughan Williams classes as a visual scaffold; the table above supplies the
 electrophysiologic and surface-ECG consequences.*
 
@@ -219,11 +219,11 @@ electrophysiologic and surface-ECG consequences.*
 >
 > High-yield visual reinforcement; professor material above remains first-line.
 
-*(image unavailable in the shared repository: Overview of antiarrhythmic drug classes.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Vaughan Williams antiarrhythmic class overview.*
 
-*(image unavailable in the shared repository: Beta Blockers Pacemaker Graph Effect.webp)*
-*(image unavailable in the shared repository: CCB Pacemaker Graph Effect.webp)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
 *[SUPPLEMENTAL] Nodal-action-potential comparison: class II reduces sympathetic phase-4 drive;
 class IV verapamil/diltiazem reduce calcium-dependent nodal firing and conduction. Do not apply the
 class IV graph to vascular-selective dihydropyridines.*
@@ -233,7 +233,7 @@ class IV graph to vascular-selective dihydropyridines.*
 >
 > These visuals reinforce the course-controlled synthesis; use professor figures and finalized C-lecture wording for conflicts.
 
-*(image unavailable in the shared repository: EKG effects of antiarrhythmic drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — EKG effects of antiarrhythmic drugs.*
 
 ## Retrieval prompts

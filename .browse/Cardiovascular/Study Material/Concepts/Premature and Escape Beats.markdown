@@ -15,22 +15,22 @@
 - **R-on-T** — a PVC landing on the preceding T wave (relative-refractory vulnerable period) can trigger
   [VT/VF](Ventricular%20Arrhythmias.markdown). See [Refractory Period](Refractory%20Period.markdown) and [Automaticity](Automaticity.markdown).
 
-*(image unavailable in the shared repository: ekg-premature-beats.webp)*
+*(figure not included in the shared copy: ekg-premature-beats.webp)*
 *Premature beats — PAC/PJC (narrow) and PVC (wide, compensatory pause).*
 
-*(image unavailable in the shared repository: ekg-escape-beats.webp)*
+*(figure not included in the shared copy: ekg-escape-beats.webp)*
 *Escape beats — atrial, junctional and ventricular escape when a higher pacemaker fails.*
 
 ## Cardio Pictures visual atlas
 
-*(image unavailable in the shared repository: ECG rhythm strip with frequent premature ventricular complexes (PVCs).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental rhythm-strip set showing frequent ventricular ectopy.*
 > [!NOTE]
 > **📘 Info**
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Premature beats EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Premature beats.*
 
 

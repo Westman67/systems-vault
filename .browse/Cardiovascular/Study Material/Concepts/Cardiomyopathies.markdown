@@ -15,7 +15,7 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
   blocker or non-DHP calcium-channel blocker, then disopyramide/mavacamten, then septal reduction if
   symptoms persist. Avoid dehydration and high-dose diuresis that aggravate obstruction.
 
-*(image unavailable in the shared repository: clinical-c37-slide-40.webp)*
+*(figure not included in the shared copy: 1400)*
 *C37 professor slide — stepwise management of symptomatic obstructive HCM with a 70-mm Hg gradient.*
 
 ## Cardio Pictures visual atlas
@@ -25,78 +25,78 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
 >
 > Supplemental visuals from `Other/Cardio Pictures`; lecture/source claims remain in the linked canonical notes.
 
-*(image unavailable in the shared repository: Management of hypertrophic cardiomyopathy.webp)*
+*(figure not included in the shared copy: 900)*
 *Management of hypertrophic cardiomyopathy.*
 
-*(image unavailable in the shared repository: Distinguishing hypertrophic cardiomyopathy from athlete's heart.webp)*
+*(figure not included in the shared copy: 900)*
 *Distinguishing hypertrophic cardiomyopathy from athlete's heart.*
 
-*(image unavailable in the shared repository: Chagas disease histology.webp)*
+*(figure not included in the shared copy: 900)*
 *Chagas disease histology.*
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy gross view.webp)*
+*(figure not included in the shared copy: 900)*
 *Hypertrophic cardiomyopathy gross view.*
 
-*(image unavailable in the shared repository: Chagas Disease.webp)*
+*(figure not included in the shared copy: 900)*
 *Chagas Disease.*
 
-*(image unavailable in the shared repository: Myocarditis histology.webp)*
+*(figure not included in the shared copy: 900)*
 *Myocarditis histology.*
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy stain histology.webp)*
+*(figure not included in the shared copy: 900)*
 *Hypertrophic cardiomyopathy stain histology.*
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy.webp)*
+*(figure not included in the shared copy: 900)*
 *Hypertrophic cardiomyopathy.*
 
-*(image unavailable in the shared repository: Amyloid histology .webp)*
+*(figure not included in the shared copy: 900)*
 *Amyloid histology .*
 
-*(image unavailable in the shared repository: Effect of maneuvers on hypertrophic cardiomyopathy.webp)*
+*(figure not included in the shared copy: 900)*
 *Effect of maneuvers on hypertrophic cardiomyopathy.*
 
-*(image unavailable in the shared repository: Dilated cardiomyopathy gross view.webp)*
+*(figure not included in the shared copy: 900)*
 *Dilated cardiomyopathy gross view.*
 
-*(image unavailable in the shared repository: Causes of myocarditis.webp)*
+*(figure not included in the shared copy: 900)*
 *Causes of myocarditis.*
 
-*(image unavailable in the shared repository: Physical examination features of LVOT obstruction due to aortic stenosis & ypertrophic cardiomyopathy.webp)*
+*(figure not included in the shared copy: 900)*
 *Physical examination features of LVOT obstruction due to aortic stenosis & hypertrophic cardiomyopathy.*
 
-*(image unavailable in the shared repository: Dilated cardiomyopathy.webp)*
+*(figure not included in the shared copy: 900)*
 *Dilated cardiomyopathy.*
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Hypertrophic cardiomyopathy EKG.*
 
-*(image unavailable in the shared repository: Trypanosoma cruzi stain.webp)*
+*(figure not included in the shared copy: 900)*
 *Trypanosoma cruzi stain.*
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy vs normal histology.webp)*
+*(figure not included in the shared copy: 900)*
 *Hypertrophic cardiomyopathy vs normal histology.*
 
-*(image unavailable in the shared repository: Takotsubo Cardiomyopathy.webp)*
+*(figure not included in the shared copy: 900)*
 *Takotsubo Cardiomyopathy.*
 
-*(image unavailable in the shared repository: Restrictive cardiomyopathy vs constrictive pericarditis.webp)*
+*(figure not included in the shared copy: 900)*
 *Restrictive cardiomyopathy vs constrictive pericarditis.*
 
-*(image unavailable in the shared repository: Myocarditis.webp)*
+*(figure not included in the shared copy: 900)*
 *Myocarditis causes, presentation, and major complications.*
 
-*(image unavailable in the shared repository: Nonischemic Cardiomyopathy EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Tachycardia-mediated cardiomyopathy as a reversible nonischemic cause of systolic dysfunction.*
 
-*(image unavailable in the shared repository: Differential diagnosis of major cardiomyopathies.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Differential diagnosis of major cardiomyopathies.*
 
-*(image unavailable in the shared repository: Overview of cardiomyopathies.webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Overview of cardiomyopathies.*
 
 ## Supplemental EKG description card
 
-*(image unavailable in the shared repository: Hypertrophic cardiomyopathy EKG description.webp)*
+*(figure not included in the shared copy: 500)*
 *Supplemental HCM description card; diagnosis remains multimodal and the professor/material-based LVH plus repolarization framework remains first-line.*
 
 <!-- cardio-pictures-2026-08-12:start -->
@@ -107,10 +107,10 @@ Structural, histologic, ECG, etiologic, and management visuals for the cardiomyo
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Cardiac sarcoidosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Cardiac sarcoidosis.*
 
-*(image unavailable in the shared repository: Takotsubo cardiomyopathy (text extract).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Takotsubo cardiomyopathy (text extract).*
 
 <!-- cardio-pictures-2026-08-12:end -->

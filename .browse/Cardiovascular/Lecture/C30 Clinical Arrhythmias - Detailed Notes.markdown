@@ -9,7 +9,7 @@
 >
 > Separates unstable tachyarrhythmias (synchronized cardioversion/defibrillation) from stable rhythms, pairing atrial fibrillation rate/rhythm strategy with CHA₂DS₂-VASc stroke anticoagulation, AVNRT/WPW vagal/adenosine vs. procainamide logic, scar-related VT vs. SVT aberrancy, and pacemaker/ICD indications.
 
-*(image unavailable in the shared repository: clinical-c30-slide-01.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 About this note**
@@ -33,7 +33,7 @@ with baseline or rate-related aberrant conduction.
 | Narrow or wide? | Suggests supraventricular versus ventricular origin, with aberrancy as the caveat |
 | Stable or unstable? | Determines whether electrical intervention takes priority over diagnostic refinement |
 
-*(image unavailable in the shared repository: clinical-c30-slide-06.webp)*
+*(figure not included in the shared copy: 1400)*
 *The lecture's top-level arrhythmia categories.*
 
 > [!NOTE]
@@ -41,25 +41,25 @@ with baseline or rate-related aberrant conduction.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Management of adult tachycardia with a pulse (ACLS guidelines).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Management of adult tachycardia with a pulse (ACLS guidelines).*
 
-*(image unavailable in the shared repository: Narrow complex tachycardias.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental narrow-complex tachycardia comparison.*
 
-*(image unavailable in the shared repository: Tachycardia differential.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Tachycardia differential.*
 
-*(image unavailable in the shared repository: Types of Arrhythmia Flowchart.webp)*
-*(image unavailable in the shared repository: Causes of Arrhythmia Flowchart.webp)*
+*(figure not included in the shared copy: 900)*
+*(figure not included in the shared copy: 900)*
 *Supplemental rhythm-classification and palpitations-differential organizers. Diagnose from the ECG and the professor's fast/slow, narrow/wide, regular/irregular, stable/unstable sequence above.*
 
-*(image unavailable in the shared repository: Intravenous adenosine for diagnosis of undifferentiated narrow-complex tachycardia EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Adenosine as a diagnostic maneuver in regular narrow-complex tachycardia.*
 
 ## Capturing intermittent arrhythmia
 
-*(image unavailable in the shared repository: clinical-c30-slide-09.webp)*
+*(figure not included in the shared copy: 1400)*
 
 - **12-lead ECG** captures the current rhythm and morphology.
 - **Telemetry** provides inpatient continuous monitoring.
@@ -79,8 +79,8 @@ AV nodal re-entrant tachycardia uses dual pathways in or near the AV node. The a
 activated rapidly through a compact nodal circuit; P waves may be hidden within or immediately after the
 QRS.
 
-*(image unavailable in the shared repository: clinical-c30-slide-14.webp)*
-*(image unavailable in the shared repository: clinical-c30-slide-20.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 Acute treatment aims to interrupt AV nodal conduction: vagal maneuvers, then an AV-node-blocking drug
 such as adenosine when appropriate. Recurrent symptomatic disease can be treated with catheter ablation
@@ -91,10 +91,10 @@ of the slow pathway.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Pathophysiology of typical atrioventricular nodal reentrant tachycardia (AVNRT).webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Pathophysiology of typical atrioventricular nodal reentrant tachycardia (AVNRT).*
 
-*(image unavailable in the shared repository: Atrioventricular nodal reentrant tachycardia (AVNRT) EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Representative AVNRT tracing.*
 
 ### AVRT and Wolff–Parkinson–White
@@ -102,8 +102,8 @@ of the slow pathway.
 AV re-entrant tachycardia uses the AV node in one limb and an **accessory pathway** in the other.
 Wolff–Parkinson–White pre-excitation produces a **short PR interval and delta wave** in sinus rhythm.
 
-*(image unavailable in the shared repository: clinical-c30-slide-15.webp)*
-*(image unavailable in the shared repository: clinical-c30-slide-16.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 > [!WARNING]
 > **⚠️ Pre-excited atrial fibrillation**
@@ -118,22 +118,22 @@ Wolff–Parkinson–White pre-excitation produces a **short PR interval and delt
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
 
-*(image unavailable in the shared repository: Wolff-Parkinson-White syndrome EKG 2.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental WPW reentry pathways.*
 
-*(image unavailable in the shared repository: ECG findings in AVRT.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — ECG findings in AVRT.*
 
-*(image unavailable in the shared repository: Orthodromic and antidromic AVRT EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Orthodromic and antidromic AVRT.*
 
-*(image unavailable in the shared repository: WPW Acessory PAthway.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — WPW Acessory PAthway.*
 
-*(image unavailable in the shared repository: Wolff-Parkinson-White (WPW) syndrome and pattern EKG 1.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Wolff-Parkinson-White (WPW) syndrome and pattern.*
 
-*(image unavailable in the shared repository: Wolff-Parkinson-White (WPW) Delta Waves EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental focused tracing — the slurred QRS upstroke is the delta wave of manifest pre-excitation; the professor WPW slides above remain first-line.*
 
 > [!NOTE]
@@ -141,7 +141,7 @@ Wolff–Parkinson–White pre-excitation produces a **short PR interval and delt
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: ECG patterns in Wolff-Parkinson-White syndrome.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — ECG patterns in Wolff-Parkinson-White syndrome.*
 
 ## Atrial fibrillation
@@ -150,7 +150,7 @@ AF is the most common sustained arrhythmia in the lecture. Disorganized atrial a
 coordinated atrial contraction, creates an irregularly irregular ventricular response, and permits blood
 stasis—especially in the left atrial appendage—with thromboembolic stroke risk.
 
-*(image unavailable in the shared repository: clinical-c30-slide-22.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Three parallel decisions
 
@@ -162,27 +162,27 @@ stasis—especially in the left atrial appendage—with thromboembolic stroke ri
 3. **Stroke prevention:** use the lecture's CHA₂DS₂-VASc framework and patient bleeding/valve context to
    select anticoagulation.
 
-*(image unavailable in the shared repository: clinical-c30-slide-24.webp)*
+*(figure not included in the shared copy: 1400)*
 *CHA₂DS₂-VASc is a stroke-risk tool, not a description of AF symptoms.*
 
 Anticoagulant options include warfarin with INR monitoring and direct oral anticoagulants. Left atrial
 appendage occlusion is a nonpharmacologic stroke-prevention option for selected patients who cannot
 remain on long-term anticoagulation.
 
-*(image unavailable in the shared repository: clinical-c30-slide-26.webp)*
+*(figure not included in the shared copy: 1400)*
 
 Pulmonary-vein isolation targets common AF triggers around the pulmonary veins; the lecture emphasizes
 that ablation is an invasive risk–benefit decision, not a guarantee that stroke-risk assessment disappears.
 
-*(image unavailable in the shared repository: clinical-c30-slide-27.webp)*
-*(image unavailable in the shared repository: clinical-c30-slide-29.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Common indications for select antiarrhythmic drugs.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Common indications for select antiarrhythmic drugs.*
 
 > [!NOTE]
@@ -190,28 +190,28 @@ that ablation is an invasive risk–benefit decision, not a guarantee that strok
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Preferred pharmacologic antiarrhythmic therapy for atrial fibrillation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Preferred pharmacologic antiarrhythmic therapy for atrial fibrillation.*
 
-*(image unavailable in the shared repository: Pharmacologic rate control of atrial fibrillation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Pharmacologic rate control of atrial fibrillation.*
 
-*(image unavailable in the shared repository: CHA2DS2VAScscore.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — CHA2DS2VAScscore.*
 
-*(image unavailable in the shared repository: ECG findings in atrial fibrillation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — ECG findings in atrial fibrillation.*
 
-*(image unavailable in the shared repository: Long-term anticoagulation options in atrial fibrillation and flutter.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Long-term anticoagulation options in atrial fibrillation and flutter.*
 
-*(image unavailable in the shared repository: Thrombotic risk in Afib and atrial flutter.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Thrombotic risk in Afib and atrial flutter.*
 
-*(image unavailable in the shared repository: Atrial fibrillation with rapid ventricular response EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Representative atrial fibrillation with rapid ventricular response.*
 
-*(image unavailable in the shared repository: Afib types fast and slow EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Six-second strips contrast slower and rapid ventricular responses;
 the irregularly irregular pattern persists in both, while the professor framework above governs management.*
 
@@ -221,25 +221,25 @@ Typical flutter is a macro-re-entrant atrial circuit, often producing characteri
 regular conduction ratio. Management still separates ventricular rate control, rhythm conversion/ablation,
 and thromboembolic risk.
 
-*(image unavailable in the shared repository: clinical-c30-slide-30.webp)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Atrial flutter EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Representative atrial flutter tracing.*
 
-*(image unavailable in the shared repository: Atrial flutter EKG 2.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Regular ventricular R–R intervals with repeating flutter waves;
 separate atrial activity from the conducted ventricular rate.*
 
-*(image unavailable in the shared repository: Paroxysmal supraventricular tachycardia.webp)*
+*(figure not included in the shared copy: 800)*
 *Supplemental Cardio Pictures — PSVT is an abrupt-onset/offset narrow-complex tachycardia; the
 professor's rhythm-first framework above remains authoritative.*
 
-*(image unavailable in the shared repository: Atrial Flutter Treatment.webp)*
+*(figure not included in the shared copy: 800)*
 *Supplemental Cardio Pictures — Atrial-flutter management still separates rate/rhythm control,
 cardioversion, and thromboembolic-risk assessment; the professor framework above remains first-line.*
 
@@ -249,7 +249,7 @@ Treat a wide-complex tachycardia as VT when the distinction is uncertain, especi
 with prior MI, ischemic cardiomyopathy, reduced EF, or structural heart disease. Scar can form the
 substrate for a re-entry circuit; ischemia and abnormal automaticity can also trigger ventricular rhythms.
 
-*(image unavailable in the shared repository: clinical-c30-slide-33.webp)*
+*(figure not included in the shared copy: 1400)*
 
 ### Acute decision
 
@@ -262,8 +262,8 @@ The session's postoperative ischemic-HF case shows that recurrent VT can cause s
 support, prompting escalation through antiarrhythmic loading, ablation/hemodynamic support, ECMO, and
 transplant-level management.
 
-*(image unavailable in the shared repository: clinical-c30-slide-36.webp)*
-*(image unavailable in the shared repository: clinical-c30-slide-39.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 Catheter ablation maps the re-entry circuit and interrupts its critical isthmus. An ICD terminates future
 lethal rhythms but does not remove the underlying scar.
@@ -273,16 +273,16 @@ lethal rhythms but does not remove the underlying scar.
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Wide complex tachycardias EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental wide-complex tachycardia comparison.*
 
-*(image unavailable in the shared repository: Monomorphic ventricular tachycardia (VT) EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Representative monomorphic ventricular tachycardia.*
 
-*(image unavailable in the shared repository: Torsades de pointes EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Representative torsades de pointes.*
 
-*(image unavailable in the shared repository: Ventricular fibrillation EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Representative ventricular fibrillation.*
 
 > [!NOTE]
@@ -290,7 +290,7 @@ lethal rhythms but does not remove the underlying scar.
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Origin locations of common supraventricular arrhythmias.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Origin locations of common supraventricular arrhythmias.*
 
 ## Bradyarrhythmias and pacing
@@ -298,18 +298,18 @@ lethal rhythms but does not remove the underlying scar.
 Acute symptomatic bradycardia may require atropine and temporary transcutaneous/transvenous pacing.
 Persistent symptomatic sinus-node disease or high-grade AV block may require a permanent pacemaker.
 
-*(image unavailable in the shared repository: clinical-c30-slide-41.webp)*
-*(image unavailable in the shared repository: clinical-c30-slide-43.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 > [!NOTE]
 > **📘 Cardio Pictures supplement**
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Sick sinus syndrome copy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental sick-sinus tracing.*
 
-*(image unavailable in the shared repository: Management of bradycardia.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Management of bradycardia.*
 
 ## Device roles are different
@@ -321,8 +321,8 @@ Persistent symptomatic sinus-node disease or high-grade AV block may require a p
 | CRT | Resynchronize dyssynchronous ventricular contraction, especially selected HFrEF with LBBB/wide QRS |
 | Subcutaneous ICD | Defibrillation without transvenous intracardiac leads; lacks the full pacing role of a transvenous system |
 
-*(image unavailable in the shared repository: clinical-c30-slide-45.webp)*
-*(image unavailable in the shared repository: clinical-c30-slide-47.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 *ICD and CRT indications depend on rhythm history, EF, symptoms, QRS morphology, and optimized therapy.*
 
 > [!NOTE]
@@ -330,7 +330,7 @@ Persistent symptomatic sinus-node disease or high-grade AV block may require a p
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Paced ventricular rhythm EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Paced ventricular rhythm.*
 
 > [!NOTE]
@@ -338,13 +338,13 @@ Persistent symptomatic sinus-node disease or high-grade AV block may require a p
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: Pacemaker types overview.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Pacemaker types overview.*
 
-*(image unavailable in the shared repository: Indications for cardiac resynchronization therapy in patients with heart failure.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Indications for cardiac resynchronization therapy in patients with heart failure.*
 
-*(image unavailable in the shared repository: Indications for implantable cardioverter-defibrillator placement.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — Indications for implantable cardioverter-defibrillator placement.*
 
 ## Applied cases
@@ -354,8 +354,8 @@ Persistent symptomatic sinus-node disease or high-grade AV block may require a p
 - A survivor of out-of-hospital shockable arrest: evaluate ischemia and ventricular function because
   coronary disease and scar are major VT/VF substrates; secondary-prevention ICD assessment follows.
 
-*(image unavailable in the shared repository: clinical-c30-slide-50.webp)*
-*(image unavailable in the shared repository: clinical-c30-slide-54.webp)*
+*(figure not included in the shared copy: 1400)*
+*(figure not included in the shared copy: 1400)*
 
 ## First Aid cross-reference
 

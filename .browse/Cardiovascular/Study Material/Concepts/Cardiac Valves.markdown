@@ -28,7 +28,7 @@ Failure to open = **[stenosis](Valve%20Stenosis.markdown)**; failure to close = 
 
 **First Aid:** p. 288
 
-*(image unavailable in the shared repository: Cardiac Auscultation.webp)*
+*(figure not included in the shared copy: Cardiac Auscultation.webp)*
 *Auscultation areas and murmur timing, mapped to the valves that produce them.*
 
 ## Cardio Pictures visual atlas
@@ -38,10 +38,10 @@ Failure to open = **[stenosis](Valve%20Stenosis.markdown)**; failure to close = 
 >
 > Supplemental visuals from `Other/Cardio Pictures`; professor lecture content remains authoritative.
 
-*(image unavailable in the shared repository: Etiology of valvular heart conditions .webp)*
+*(figure not included in the shared copy: 900)*
 *Course-aligned supplemental visual — Etiology of valvular heart conditions.*
 
-*(image unavailable in the shared repository: Overview of prosthetic heart valve replacement options.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental reference — Overview of prosthetic heart valve replacement options.*
 
 
@@ -53,7 +53,7 @@ Failure to open = **[stenosis](Valve%20Stenosis.markdown)**; failure to close = 
 >
 > Supplemental visuals are placed here to reinforce the course-controlled explanation above.
 
-*(image unavailable in the shared repository: Preferred prosthetic valve type by position and patient age.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture: Preferred prosthetic valve type by position and patient age.*
 
 <!-- cardio-pictures-2026-08-12:end -->

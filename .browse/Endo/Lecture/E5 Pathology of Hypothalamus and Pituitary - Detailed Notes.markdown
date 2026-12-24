@@ -59,11 +59,11 @@
     - Basophils are corticotrophs (POMC, ACTH, MSH), gonadotrophs (FSH, LH), and thyrotrophs (TSH)
     - **Neural impulses reach the posterior pituitary, where AVP (also ADH) promotes water conservation by the kidneys and oxytocin (OXT) causes myoepithelial contraction for milk let-down and uterine contraction in childbirth**
 
-*(image unavailable in the shared repository: Anterior Pituitary Histology Acidophils Basophils Chromophobes - Histology.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E5 · Anterior pituitary acidophils, basophils, and chromophobes, RLS p. 5*
 
-*(image unavailable in the shared repository: Posterior Pituitary Histology - Histology.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E5 · Posterior pituitary histology, RLS p. 5*
 
@@ -76,11 +76,11 @@
 | **TRH, with somatostatin inhibiting** | **TSH** | Stimulates synthesis and release of thyroid hormones |
 | **POMC** | ACTH, MSH, β-LPH, enkephalins, endorphins | Precursor that controls appetite, metabolism, and pain perception |
 
-*(image unavailable in the shared repository: Hypothalamic Releasing Hormones and Anterior Pituitary Effects Table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, E5 · Hypothalamic releasing hormones and anterior pituitary effects, RLS p. 5*
 
-*(image unavailable in the shared repository: Neural Impulses and Posterior Pituitary Effects Table - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, E5 · Neural impulses and posterior pituitary effects, RLS p. 5*
 
@@ -124,7 +124,7 @@
     - The lecturer mentioned a possible link to metabolic abnormalities such as diabetes and dyslipidemia, which is not an established causal relationship
 - **Prolactinoma is the most common functional PitNET**
 
-*(image unavailable in the shared repository: Prolactin Axis Hypothalamic Pituitary Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Prolactin axis, dopamine inhibition, and hypogonadism, RLS p. 8*
 
@@ -142,7 +142,7 @@
     - The slide also lists that hypergonadism can be physiological in postmenopausal women
     - Treatment is GnRH agonists or aromatase inhibitors
 
-*(image unavailable in the shared repository: Gonadotropin Axis Hypothalamic Pituitary Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Gonadotropin axis, RLS p. 9*
 
@@ -162,15 +162,15 @@
     - **Gigantism is extremely rare because GH-secreting PitNETs are uncommon in childhood, and gigantism and acromegalic features can coexist when excess starts before closure and continues**
     - The lecture showed Robert Wadlow, thought to have gigantism, and Andre the Giant with typical acromegalic features such as large lips, nose, hands, and a protruding jaw, and a woman before and after developing a GH-secreting tumor
 
-*(image unavailable in the shared repository: Growth Hormone Axis Hypothalamic Pituitary Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Growth hormone axis with somatostatin, GHRH, IGF-1, lipolysis, and growth, RLS p. 10*
 
-*(image unavailable in the shared repository: GH Excess Photo Tall Man With Two Women - Clinical Photo.webp)*
+*(figure not included in the shared copy: 340)*
 
 *Lecture Slides Photos, E5 · Historical photograph of extreme tall stature, RLS p. 11*
 
-*(image unavailable in the shared repository: GH Excess Photo Group of Men - Clinical Photo.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E5 · Historical photograph of a man with acromegalic features, RLS p. 11*
 
@@ -210,7 +210,7 @@
     - The slide's central diagram reverses the abbreviations, so thyroxine is T4 and triiodothyronine is T3
     - The axis figure shows thyroid hormone raising heart rate, thermogenesis and metabolism, GI motility, protein synthesis, and muscle contraction
 
-*(image unavailable in the shared repository: TSH Axis Hypothalamic Pituitary Regulation - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · TSH axis, RLS p. 13*
 
@@ -226,7 +226,7 @@
     - Diabetes insipidus and diabetes mellitus share polyuria and polydipsia but have distinct mechanisms
     - SIADH is the opposite mismatch, with continued renal water reabsorption and concentrated urine despite low plasma osmolality
 
-*(image unavailable in the shared repository: Posterior Pituitary Hormone Actions - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Posterior pituitary hormone actions, RLS p. 14*
 
@@ -317,11 +317,11 @@
     - Pituitary underdevelopment causes deficiencies and not excess, so acromegaly and hyperthyroidism were wrong answers to the lecturer's poll
     - Most are rare and genetic, with no need to memorize the genes
 
-*(image unavailable in the shared repository: Primary and Secondary Brain Vesicles - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E5 · Primary and secondary brain vesicles, RLS p. 21*
 
-*(image unavailable in the shared repository: Pituitary Embryology Rathke Pouch - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E5 · Pituitary embryology and Rathke's pouch, RLS p. 21*
 
@@ -334,7 +334,7 @@
     - Seizures, developmental delay, and cerebral palsy can occur
     - MRI shows anterior pituitary hypoplasia, an absent infundibulum, bilateral optic nerve hypoplasia, an ectopic posterior pituitary, and an absent septum pellucidum
 
-*(image unavailable in the shared repository: Septo Optic Dysplasia Presenting Features Pyramid - Diagram.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Septo-optic dysplasia presenting features, RLS p. 22*
 
@@ -344,7 +344,7 @@
     - Variably associated features are obesity, sleep disorder, precocious puberty, developmental delay, temperature instability, autism spectrum disorder, and sensorineural hearing loss
     - Midline brain abnormalities are the third element, and the figure prints 75 to 80% beside the presenting features without saying what it counts
 
-*(image unavailable in the shared repository: Septo Optic Dysplasia MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E5 · Septo-optic dysplasia MRI with anterior pituitary hypoplasia and ectopic posterior pituitary, adapted from Eur J Hum Genet, RLS p. 22*
 
@@ -358,19 +358,19 @@
     - Presentation is neurologic with seizures, developmental delay, and hydrocephalus, and craniofacial with cleft lip or palate, cyclopia (a single or incompletely separated eye), and a depressed nose
     - Diagnosis is noninvasive prenatal testing with ultrasonography or MRI
 
-*(image unavailable in the shared repository: Alobar Holoprosencephaly MRI and Face - Clinical Photo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Alobar holoprosencephaly, RLS p. 23*
 
-*(image unavailable in the shared repository: Semilobar Holoprosencephaly MRI and Face - Clinical Photo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Semilobar holoprosencephaly, RLS p. 23*
 
-*(image unavailable in the shared repository: Lobar Holoprosencephaly MRI and Face - Clinical Photo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Lobar holoprosencephaly, RLS p. 23*
 
-*(image unavailable in the shared repository: Middle Interhemispheric Fusion Holoprosencephaly MRI and Face - Clinical Photo.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Middle interhemispheric fusion variant, RLS p. 23*
 
@@ -398,13 +398,13 @@
 - **Ectopic neurohypophysis is a malposition of the posterior pituitary, for example in the suprasellar region, from early neural induction of Rathke's pouch with HESX1**
     - Sagittal T1 MRI shows a high-signal 3 to 8 mm nodule at the median eminence and an absent posterior pituitary bright spot
 
-*(image unavailable in the shared repository: Pituitary Aplasia Hypoplasia Stalk Interruption Types - Diagram.webp)*
+*(figure not included in the shared copy: 340)*
 
 *Lecture Slides Photos, E5 · Pituitary hypoplasia, ectopic posterior pituitary, and stalk interruption types, RLS p. 25*
 
 - The figure compares a normal gland with infundibular thinning, anterior pituitary hypoplasia, ectopic posterior pituitary, absent stalk and posterior pituitary, and stalk interruption syndrome
 
-*(image unavailable in the shared repository: Ectopic Posterior Pituitary MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Ectopic posterior pituitary with hypoplastic anterior pituitary on sagittal MRI, RLS p. 26*
 
@@ -416,11 +416,11 @@
     - Compression symptoms occur in 5 to 15% as headache, visual disturbance, and hypopituitarism
     - Small asymptomatic cysts need no intervention, and symptomatic cysts are drained and the capsule removed, which relieves compression and does not treat a hormone-secreting lesion
 
-*(image unavailable in the shared repository: Rathke Cleft Cyst Histology - Histology.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E5 · Rathke cleft cyst epithelium, Trifanescu et al 2011, RLS p. 27*
 
-*(image unavailable in the shared repository: Rathke Cleft Cyst MRI - Radiograph.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Rathke cleft cyst on MRI, Trifanescu et al 2011, RLS p. 27*
 
@@ -435,7 +435,7 @@
     - Causes are ischemia, tumors that compress without being functional, immune disorders, trauma, radiation, and therapy
     - Multiple deficiencies are common, though isolated ones are possible
 
-*(image unavailable in the shared repository: Anterior Pituitary Cell Zone Distribution - Diagram.webp)*
+*(figure not included in the shared copy: 440)*
 
 *Lecture Slides Photos, E5 · Distribution of hormone-producing cells in the anterior pituitary, RLS p. 29*
 
@@ -738,7 +738,7 @@
     - It is 1% of intracranial tumors and 5 to 10% of sellar tumors in children
     - About 75% present with mass effect, in children with growth restriction from GH deficiency, and gonadotropin deficiency and DI are also common
 
-*(image unavailable in the shared repository: Craniopharyngioma Lateral and Inferior Views - Diagram.webp)*
+*(figure not included in the shared copy: 340)*
 
 *Lecture Slides Photos, E5 · Craniopharyngioma lateral and inferior views, RLS p. 49*
 
@@ -765,7 +765,7 @@
 
 *Lecture Slides Photos, E5 · Papillary craniopharyngioma, RLS p. 50*
 
-*(image unavailable in the shared repository: Craniopharyngioma MRI and CT - Radiograph.webp)*
+*(figure not included in the shared copy: 420)*
 
 *Lecture Slides Photos, E5 · Craniopharyngioma MRI and CT, RLS p. 51*
 
@@ -783,7 +783,7 @@
     - Other neoplasms are vascular and mesenchymal tumors, lymphomas, and germ cell tumors (germinoma and non-germinomatous)
     - Infiltrating neoplasms are PitNETs and craniopharyngiomas
 
-*(image unavailable in the shared repository: Hypothalamic Tumors Classification - Diagram.webp)*
+*(figure not included in the shared copy: 620)*
 
 *Lecture Slides Photos, E5 · Hypothalamic tumor classification, Cancers 2019, RLS p. 53*
 

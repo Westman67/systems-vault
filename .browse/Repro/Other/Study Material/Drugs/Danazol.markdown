@@ -17,7 +17,7 @@ The Lecture Slides annotation adds that danazol suppresses gonadotropin release 
 
 This note preserves the supplied lecture's teaching. It has not been checked against current prescribing guidance.
 
-*(image unavailable in the shared repository: Danazol and Fluoxymesterone Structures - Diagram.webp)*
+*(figure not included in the shared copy: 560)*
 
 *Lecture Slides Photos, R20 · Danazol and fluoxymesterone, RLS p. 52*
 

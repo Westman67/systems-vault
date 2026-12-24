@@ -77,14 +77,14 @@
 
 - **Warburg Effect (Aerobic Glycolysis):** Cancer cells upregulate glucose transporters and glycolytic enzymes to run glycolysis *even with abundant O₂*, shunting pyruvate carbons into biosynthetic pathways for proliferation. Basis of **FDG-PET** imaging.
 
-*(image unavailable in the shared repository: PD-1-or-PD-L1.webp)*
+*(figure not included in the shared copy: PD-1-or-PD-L1.webp)*
 
 - Immune Surveillance & Evasion:
   - 1st line of defense: Intrinsic cell-cycle/DNA-repair checkpoints; 2nd line: **NK cells** and **cytotoxic CD8⁺ T cells**.
   - Tumor evasion: Overexpression of **PD-L1** engages **PD-1** on CD8⁺ T cells (exhaustion/apoptosis); secretion of **TGF-β** suppresses antitumor immunity.
 - Angiogenesis: Beyond **1–2 mm**, diffusion fails → hypoxia stabilizes **HIF-1α** (normally degraded via **VHL** protein) → stimulates **VEGF** → sprouts leaky neovessels supporting growth and hematogenous escape.
 
-*(image unavailable in the shared repository: VEGF-Inhibitors.webp)*
+*(figure not included in the shared copy: VEGF-Inhibitors.webp)*
 
 ### Invasion, Metastatic Routes, and Tropisms
 

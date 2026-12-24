@@ -85,10 +85,10 @@ Obstructive and restrictive patterns provide a first framework, while vascular, 
 >
 > Visual reinforcement for this lecture; professor sources and lecture wording remain first-line.
 
-*(image unavailable in the shared repository: asthma-vs-copd.webp)*
+*(figure not included in the shared copy: 1000)*
 *Compact comparison of the two major obstructive disease phenotypes emphasized in the lecture.*
 
-*(image unavailable in the shared repository: copd-vs-healthy-alveoli-and-airway.webp)*
+*(figure not included in the shared copy: 1000)*
 *Contrasts normal airways and alveoli with chronic bronchitis and emphysema changes.*
 
 ## Organisms Mentioned

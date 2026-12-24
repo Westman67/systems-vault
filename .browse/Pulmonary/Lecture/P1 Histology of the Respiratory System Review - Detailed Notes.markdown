@@ -105,7 +105,7 @@ Goblet-cell mucin forms a mucus layer above a clearer, hydrated periciliary phas
 >
 > Answer-safe images already selected from the lecture source for visual retrieval.
 
-*(image unavailable in the shared repository: alveolus-and-respiratory-bronchiole-histology.webp)*
+*(figure not included in the shared copy: 1000)*
 *Alveolus and respiratory bronchiole histology.*
 
 <img src="../../../Pulmonary/Other/Media/Comprehensive%20Study%20Guide/Conducting-and-Respiratory-Zone-Histology-Overview.webp" width="1000" alt="conducting-and-respiratory-zone-histology-overview">

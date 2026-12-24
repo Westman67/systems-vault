@@ -50,7 +50,7 @@ depolarize in close succession, superimposing into one smooth, uniform arc.
 > the **LV itself is spared** any direct hemodynamic disturbance, since the obstruction sits
 > proximal to it.
 
-*(image unavailable in the shared repository: ekg-atrial-enlargement.webp)*
+*(figure not included in the shared copy: ekg-atrial-enlargement.webp)*
 *P-wave changes: peaked "P pulmonale" (right atrial enlargement) vs. notched "P mitrale" / biphasic
 V1 (left atrial enlargement).*
 
@@ -59,7 +59,7 @@ V1 (left atrial enlargement).*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: ECG findings in left atrial & right atrial enlargement.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — P-wave patterns of left- and right-atrial enlargement.*
 
 ### The ventricular depolarization sequence — and why it matters mechanically
@@ -89,7 +89,7 @@ and Q in V6 both represent right-ventricular/septal forces; S in V1 and R in V6 
 left-ventricular forces.** The R wave's gradual growth from V1 through V6 is called **normal R-wave
 progression**; anything disrupting normal ventricular conduction disrupts this progression too.
 
-*(image unavailable in the shared repository: ekg-r-wave-progression.webp)*
+*(figure not included in the shared copy: ekg-r-wave-progression.webp)*
 *Order of ventricular depolarization (horizontal plane) — R in V1/Q in V6 represent the RV; S in
 V1/R in V6 represent the LV. This sequence is what produces normal R-wave progression V1→V6.*
 
@@ -102,7 +102,7 @@ V1/R in V6 represent the LV. This sequence is what produces normal R-wave progre
 
 | Normal transition | Supplemental right-shift example |
 |---|---|
-| *(image unavailable in the shared repository: QRS Normal Transition Zone.webp)* | *(image unavailable in the shared repository: QRS Right Shift Transition zone.webp)* |
+| *(figure not included in the shared copy: 440)* | *(figure not included in the shared copy: 440)* |
 
 > [!NOTE]
 > **📘 Electrical conduction runs endocardium → epicardium — the opposite of blood supply**
@@ -152,7 +152,7 @@ combining several criteria rather than relying on any single one.
 > aVF is predominantly negative**, the axis has shifted past 0° toward −30°/−45° — **left axis
 > deviation** — consistent with the increased leftward forces of LVH.
 
-*(image unavailable in the shared repository: ekg-lvh.webp)*
+*(figure not included in the shared copy: ekg-lvh.webp)*
 *Left ventricular hypertrophy — increased left-sided voltage with "strain" ST-T changes.*
 
 See [Chamber Enlargement and Hypertrophy on EKG](../Study%20Material/Concepts/Chamber%20Enlargement%20and%20Hypertrophy%20on%20EKG.markdown).
@@ -162,13 +162,13 @@ See [Chamber Enlargement and Hypertrophy on EKG](../Study%20Material/Concepts/Ch
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Concentric and eccentric left ventricular hypertrophy.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Concentric and eccentric left ventricular hypertrophy.*
 
-*(image unavailable in the shared repository: Left ventricular hypertrophy EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Representative ECG pattern of left-ventricular hypertrophy.*
 
-*(image unavailable in the shared repository: Right ventricular hypertrophy EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Representative ECG pattern of right-ventricular hypertrophy.*
 
 ## Bundle branch block (wide QRS > 0.12 s)
@@ -207,7 +207,7 @@ rather than via the fast His-Purkinje pathway. This both **widens the QRS** and 
 
 | | |
 |---|---|
-| *(image unavailable in the shared repository: ekg-rbbb.webp)* | *(image unavailable in the shared repository: ekg-lbbb.webp)* |
+| *(figure not included in the shared copy: ekg-rbbb.webp)* | *(figure not included in the shared copy: ekg-lbbb.webp)* |
 | *Right bundle branch block — RSR′ ("rabbit ears") in V1* | *Left bundle branch block — wide, often notched complex* |
 
 **The wide QRS in general = anything originating below the AV node** (i.e., anything that bypasses
@@ -236,22 +236,22 @@ See [Bundle Branch Block](../Study%20Material/Concepts/Bundle%20Branch%20Block.m
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Second-degree atrioventricular block distinguishing features.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Second-degree atrioventricular block distinguishing features.*
 
-*(image unavailable in the shared repository: Atrioventricular block.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Atrioventricular block.*
 
-*(image unavailable in the shared repository: Right vs left bundle branch block EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — detailed LBBB/RBBB comparison table; the professor morphology above remains first-line.*
 
-*(image unavailable in the shared repository: LBBB vs RBBB EKG comp.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Side-by-side morphology of left- and right-bundle branch block.*
 
-*(image unavailable in the shared repository: Left Bundle Branch Block EKG vs. Normal EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental LBBB-versus-normal width comparison. Use the professor-derived V1/V6 morphology above to identify the blocked side; a wide QRS alone is not specific for LBBB.*
 
-*(image unavailable in the shared repository: RBBB vs Normal EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental RBBB-versus-normal comparison — the V1 terminal R′ appears in a widened QRS; use the professor sequence above as the diagnostic anchor.*
 
 ## ST segment and T wave — electrical instability
@@ -290,16 +290,16 @@ See [ST Segment and T Wave Changes](../Study%20Material/Concepts/ST%20Segment%20
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Electrical alternans EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Electrical alternans.*
 
-*(image unavailable in the shared repository: Abnormalities of the ST segment.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Abnormalities of the ST segment.*
 
-*(image unavailable in the shared repository: T Wave variations EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — T Wave variations.*
 
-*(image unavailable in the shared repository: ST Elevations EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Visual differential for ST-segment elevation patterns.*
 
 > [!NOTE]
@@ -307,7 +307,7 @@ See [ST Segment and T Wave Changes](../Study%20Material/Concepts/ST%20Segment%20
 >
 > Visual reinforcement for this section; professor/current-course figures and wording remain first-line.
 
-*(image unavailable in the shared repository: ST-segment variation.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Picture — ST-segment variation.*
 
 ## Myocardial ischemia and infarction
@@ -349,10 +349,10 @@ See [ST Segment and T Wave Changes](../Study%20Material/Concepts/ST%20Segment%20
 
 Cross-links [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circulation.markdown).
 
-*(image unavailable in the shared repository: Coronary Venous Drainage.webp)*
+*(figure not included in the shared copy: Coronary Venous Drainage.webp)*
 *Coronary arterial territories and venous drainage*
 
-*(image unavailable in the shared repository: ekg-coronary-territories.webp)*
+*(figure not included in the shared copy: ekg-coronary-territories.webp)*
 *Coronary territories underlying the EKG localization: RCA (inferior), LAD (anterior/septal), circumflex (lateral).*
 
 > [!TIP]
@@ -390,7 +390,7 @@ Cross-links [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circu
 > useful afterward to gauge infarct extent, but should never delay reperfusion when the EKG is
 > already diagnostic.
 
-*(image unavailable in the shared repository: ekg-stemi.webp)*
+*(figure not included in the shared copy: ekg-stemi.webp)*
 *STEMI — a transmural infarct produces an electrical "hole," giving ST elevation and Q waves.*
 
 > [!IMPORTANT]
@@ -405,7 +405,7 @@ Cross-links [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circu
 > from ordinary R-wave progression — a *pathologic* Q wave is a much deeper, abnormal deflection,
 > not to be confused with that normal septal Q.)
 
-*(image unavailable in the shared repository: ekg-stemi-evolution.webp)*
+*(figure not included in the shared copy: ekg-stemi-evolution.webp)*
 *STEMI evolution: normal → hyperacute T → ST elevation → Q-wave → T-wave inversion → recovery.*
 
 > [!NOTE]
@@ -413,7 +413,7 @@ Cross-links [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circu
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: ECG localization of STEMI.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental STEMI localization reference.*
 
 ## Quick systematic read (the summary slide)
@@ -430,10 +430,10 @@ Cross-links [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circu
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Normal Sinus Rhythm EKG.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Normal Sinus Rhythm.*
 
-*(image unavailable in the shared repository: EKG Cheat Sheet.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — EKG Cheat Sheet.*
 
 ## First Aid cross-reference

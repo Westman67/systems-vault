@@ -183,7 +183,7 @@ capillary blood pressure**.
 
 #### The misconception slide (slide 7) — "Inaccurate models of microcirculation"
 
-*(image unavailable in the shared repository: micro-inaccurate-models.webp)*
+*(figure not included in the shared copy: micro-inaccurate-models.webp)*
 *The lecturer's annotated slide rejecting the metarteriole/precapillary-sphincter model as a mesenteric peculiarity.*
 
 > [!CAUTION]
@@ -414,7 +414,7 @@ A **tissue characteristic**, depending on the **number and size of endothelial p
 
 #### The four [Starling forces](../Study%20Material/Concepts/Starling%20Forces.markdown) (slide 11)
 
-*(image unavailable in the shared repository: micro-starling-nfp.webp)*
+*(figure not included in the shared copy: micro-starling-nfp.webp)*
 *The four Starling forces and how net filtration pressure changes from the arterial to the venous end of the capillary.*
 
 | | Force | Normal value | Effect |
@@ -517,7 +517,7 @@ system"* (C7).
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Capillary fluid exchange.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental capillary-fluid-exchange schematic.*
 
 ### Key numbers
@@ -868,7 +868,7 @@ Both release **ACh → vasodilation**. Slide 16 annotates the first system **"Un
 **NO** → into smooth muscle → **guanylate cyclase** → relaxation. See [Nitric Oxide](../Study%20Material/Concepts/Nitric%20Oxide.markdown) and
 [cGMP Signaling](../Study%20Material/Concepts/cGMP%20Signaling.markdown).
 
-*(image unavailable in the shared repository: Endothelium Dependent Vasodilation.webp)*
+*(figure not included in the shared copy: Endothelium Dependent Vasodilation.webp)*
 *The full ACh/shear → eNOS → NO → cGMP pathway.*
 
 > [!IMPORTANT]
@@ -899,7 +899,7 @@ Both release **ACh → vasodilation**. Slide 16 annotates the first system **"Un
 
 **Practice questions 10, 12 and 13 all live here.** See [Neural Control of Vascular Tone](../Study%20Material/Concepts/Neural%20Control%20of%20Vascular%20Tone.markdown).
 
-*(image unavailable in the shared repository: Heart Innervation.webp)*
+*(figure not included in the shared copy: Heart Innervation.webp)*
 *Autonomic innervation of the cardiovascular system.*
 
 ---
@@ -982,7 +982,7 @@ nitroprusside response preserved** ⇒ the defect is in the **endothelium**, not
 Practice **Q15** asks which is *not* a mechanism of ACh-induced dilation — ✅ **a. cAMP-dependent**
 (ACh works through **cGMP**). See [Endothelium-Dependent and Independent Vasodilation](../Study%20Material/Concepts/Endothelium-Dependent%20and%20Independent%20Vasodilation.markdown).
 
-*(image unavailable in the shared repository: Effect of Vasodilators on VSM.webp)*
+*(figure not included in the shared copy: Effect of Vasodilators on VSM.webp)*
 *Vasodilator actions on vascular smooth muscle, endothelium-dependent and -independent.*
 
 ---
@@ -1151,7 +1151,7 @@ $$\text{Shear stress} \rightarrow \textbf{eNOS} \rightarrow \text{O}_2 + \text{L
 
 #### Factors controlling arteriolar tone at rest (slide 24)
 
-*(image unavailable in the shared repository: micro-arteriolar-tone.webp)*
+*(figure not included in the shared copy: micro-arteriolar-tone.webp)*
 *Arteriolar tone as a dynamic balance between distending (myogenic/pressure) and constricting/dilating influences.*
 
 | **Vasoconstriction (↑ tone)** | **Vasodilation (↓ tone)** |
@@ -1208,7 +1208,7 @@ and **regular exercise** raises shear stress and stimulates NO release.
 
 #### a) [Functional (active, exercise) hyperemia](../Study%20Material/Concepts/Functional%20Hyperemia.markdown) (slides 26–28)
 
-*(image unavailable in the shared repository: micro-functional-hyperemia.webp)*
+*(figure not included in the shared copy: micro-functional-hyperemia.webp)*
 *Functional (active) hyperemia — blood flow rises to match increased metabolic activity.*
 
 > [!TIP]
@@ -1248,7 +1248,7 @@ local metabolites.**
 
 #### b) [Reactive hyperemia](../Study%20Material/Concepts/Reactive%20Hyperemia.markdown) (slides 29–31)
 
-*(image unavailable in the shared repository: micro-reactive-hyperemia.webp)*
+*(figure not included in the shared copy: micro-reactive-hyperemia.webp)*
 *Reactive hyperemia — the flow overshoot following a period of occlusion.*
 
 > [!TIP]
@@ -1305,7 +1305,7 @@ none of the above**; metabolic vasodilation causes the largest decrease in resis
 
 #### c) [Autoregulation](../Study%20Material/Concepts/Autoregulation.markdown) (slides 32–33)
 
-*(image unavailable in the shared repository: micro-autoregulation.webp)*
+*(figure not included in the shared copy: micro-autoregulation.webp)*
 *Autoregulation — blood flow held relatively constant across a range of perfusion pressures.*
 
 > [!TIP]
@@ -1500,7 +1500,7 @@ Practice **Q28**: which of these requires vasomotor nerves from outside the musc
 > **"α receptors → constriction"** plus the **β₂ skeletal-muscle exception**. **They agree**; C6 simply does
 > not subdivide α. See [Adrenergic Receptors in Vascular Smooth Muscle](../Study%20Material/Concepts/Adrenergic%20Receptors%20in%20Vascular%20Smooth%20Muscle.markdown).
 
-*(image unavailable in the shared repository: Beta vs. Alpha Receptors.webp)*
+*(figure not included in the shared copy: Beta vs. Alpha Receptors.webp)*
 *α vs. β receptor distribution and effects across the vasculature.*
 
 ---
@@ -1755,16 +1755,16 @@ protect the heart tissue from injury by ensuring an alternative blood supply."*
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Coronary blood supply diagram.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental coronary-territory anatomy.*
 
-*(image unavailable in the shared repository: Coronary blood supply.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental coronary supply and dominance summary.*
 
-*(image unavailable in the shared repository: Heart dominance.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Course-aligned supplemental visual — Heart dominance.*
 
-*(image unavailable in the shared repository: Coronary Artery Distribution.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Major coronary-artery territories.*
 
 ### 2. Oxygen extraction — why the heart is different (slide 27, notes p. 31)
@@ -1887,10 +1887,10 @@ coronary perfusion, while regular exercise improves endothelial function** — s
 
 ### 4. [Phasic coronary blood flow](../Study%20Material/Concepts/Phasic%20Coronary%20Blood%20Flow.markdown) (slide 38)
 
-*(image unavailable in the shared repository: Left Ventricle Perfusion and HR.webp)*
+*(figure not included in the shared copy: Left Ventricle Perfusion and HR.webp)*
 *LV myocardial perfusion falls in systole, peaks in diastole.*
 
-*(image unavailable in the shared repository: micro-phasic-coronary-flow.webp)*
+*(figure not included in the shared copy: micro-phasic-coronary-flow.webp)*
 *Phasic coronary flow — left-coronary flow occurs mainly in diastole (systolic myocardial compression).*
 
 *Boron and Boulpaep Fig. 24-4 / Berne & Levy Fig. 17.31.* **The driving pressure is aortic pressure to right
@@ -1948,7 +1948,7 @@ atrial pressure.**
 > That is the physiological reason **subendocardial ischemia comes first** — and why subendocardial infarcts
 > precede transmural ones.
 
-*(image unavailable in the shared repository: Coronary Autoregulation.webp)*
+*(figure not included in the shared copy: Coronary Autoregulation.webp)*
 *Coronary autoregulation, and how a stenosis consumes it.*
 
 **Total coronary flow is about 5% of cardiac output at rest.**
@@ -1977,12 +1977,12 @@ isovolumic contraction).
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Myocardial perfusion during the cardiac cycle.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Phasic myocardial perfusion across systole and diastole.*
 
 ### 5. [Coronary flow reserve](../Study%20Material/Concepts/Coronary%20Flow%20Reserve.markdown) (slide 39)
 
-*(image unavailable in the shared repository: micro-coronary-flow-reserve.webp)*
+*(figure not included in the shared copy: micro-coronary-flow-reserve.webp)*
 *Coronary flow reserve — the gap between resting and maximal flow, consumed by worsening stenosis.*
 
 > [!TIP]
@@ -2069,16 +2069,16 @@ flow** *(not the difference — distractor e; not the maximal flow itself — di
 >
 > Visual reinforcement for this section; professor slides and lecture wording above remain first-line.
 
-*(image unavailable in the shared repository: Coronary Steal Syndrome.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Supplemental coronary-steal schematic.*
 
-*(image unavailable in the shared repository: Coronary Autoregulation Post-Stenosis.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Autoregulatory vasodilation downstream from a coronary stenosis.*
 
-*(image unavailable in the shared repository: Coronary Occlusion with Adenosine.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Adenosine perfusion pattern in coronary occlusion.*
 
-*(image unavailable in the shared repository: Coronary Steal with Adenosine.webp)*
+*(figure not included in the shared copy: 900)*
 *Supplemental Cardio Pictures — Coronary steal during pharmacologic vasodilation.*
 
 ### Key numbers
@@ -2192,7 +2192,7 @@ line that is this lecture's central fact, stated in five words:
 That is the p. 289 counterpart of the lecture's **coronary sinus PO₂ = 20 mmHg vs. mixed venous 40 mmHg**.
 See [Coronary Circulation](../Study%20Material/Concepts/Coronary%20Circulation.markdown).
 
-*(image unavailable in the shared repository: Coronary Venous Drainage.webp)*
+*(figure not included in the shared copy: Coronary Venous Drainage.webp)*
 *Coronary arterial territories and venous drainage*
 
 **Wall tension follows Laplace's law**, given here as **wall tension = pressure × radius**, and
