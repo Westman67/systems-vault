@@ -66,7 +66,7 @@ Smallpox (`R0 = 3–6`, human-only reservoir) transmits via respiratory droplets
   - Pure red cell aplasia and **hydrops fetalis:** Severe chronic anemia in immunocompromised hosts; crosses the placenta to cause severe fetal anemia, congestive heart failure (hydrops fetalis), and fetal death in `<10%` of primary maternal infections.
 - Diagnosis and management: B19 DNA PCR (serum, blood, respiratory) plus serology (IgM for `2–3 months`; IgG lifelong, `60–90%` elderly seropositive). No antiviral or vaccine exists; manage Fifth disease and aplastic crisis symptomatically (RBC transfusion if severe), and give **commercial IVIG** for persistent infection in immunocompromised patients.
 
-*(figure not included in the shared copy: Sketchy-Parvovirus-B19.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-Parvovirus-B19.webp" alt="Sketchy-Parvovirus-B19">
 
 ## Slow Viruses / Prions (`PrP^Sc`)
 

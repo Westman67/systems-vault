@@ -61,7 +61,7 @@ Described by Hippocrates ("flowing seed" urethral discharge) and visualized insi
 
 Spread via **respiratory droplets** and saliva, *N. meningitidis* asymptomatically colonizes `10–25%` of adults (up to `90%` in military/dorms), sparking outbreaks in daycares, dorms, and mass gatherings (e.g., Hajj). Across the 21-nation **African meningitis belt** (`~300M` people), **dry-season** epidemics erupt when indoor crowding coincides with dry, cracked nasal mucosa breaching host barriers.
 
-*(figure not included in the shared copy: 420)*
+<img src="../../../Microbiology/Other/Media/Bacterial-Meningitis-Causes-by-Age.webp" width="420" alt="Bacterial-Meningitis-Causes-by-Age">
 
 - Age tropism & CNS invasion: **#1 bacterial meningitis** in adolescents and young adults (`15–19 years`; vs. GBS, *E. coli*, *Listeria* in neonates). Following nasopharyngeal colonization, `Opc` mediates blood–brain barrier transmigration, killing within `1–2 days` (**50% untreated mortality**; `~3%` US CFR).
 - Clinical syndromes:

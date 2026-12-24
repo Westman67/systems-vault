@@ -67,7 +67,7 @@ Conserve mental energy on exams by reading the stem lead-in and answer choices f
   - *Mycoplasma pneumoniae*: 22-yr-old woman with 8-day cough, diffuse bronchopneumonia, negative routine cultures, and **4°C cold agglutinins** (autoimmune hemolytic anemia) → does NOT Gram stain (no cell wall → unstained **"ghosts"**; smallest free-living bacterium; name "myco" = fungal-like **mycelloid** colonies, NOT mycolic acids) → treat with **azithromycin** (or doxycycline; β-lactams and vancomycin fail; reserve toxic gentamicin).
 - Meningitis by age & non-vector zoonosis (`Q9a`, `Q16`): **Brucellosis** (unpasteurized dairy) transmits **without an arthropod vector** (vs. plague flea, Lyme/*Anaplasma* *Ixodes*, epidemic typhus body louse).
 
-*(figure not included in the shared copy: Bacterial-Meningitis-Causes-by-Age.webp)*
+<img src="../../../Microbiology/Other/Media/Bacterial-Meningitis-Causes-by-Age.webp" alt="Bacterial-Meningitis-Causes-by-Age">
 
 ## Lab 6 Synthesis: Anaerobes, Mycobacteria, Capsules, and Parasites
 

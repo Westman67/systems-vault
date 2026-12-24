@@ -45,7 +45,7 @@ Vertical transmission means maternal-to-fetus or maternal-to-infant spread. Mate
 
 ## Congenital Rubella
 
-*(figure not included in the shared copy: Sketchy-Rubella-Virus.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-Rubella-Virus.webp" alt="Sketchy-Rubella-Virus">
 
 - **Virology:** enveloped, positive-sense RNA virus in genus `Rubivirus`, family `Matonaviridae`; icosahedral nucleocapsid; envelope **hemagglutinin** mediates attachment and fusion. Humans are the only reservoir.
 - **Epidemiology:** incubation 2–3 weeks; respiratory droplets, like measles; peaks late winter and spring, formerly cycling every 6–9 years (vaccination ended the cycle). Communicable from **7 days before to 5–7 days after rash onset**, and infants with congenital rubella syndrome (CRS) may shed for up to a year.

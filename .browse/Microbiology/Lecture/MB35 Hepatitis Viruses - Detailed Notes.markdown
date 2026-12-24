@@ -44,7 +44,7 @@ WHO's goal is to eliminate hepatitis as a public health threat by **2030**: the 
 
 ## Hepatitis A
 
-*(figure not included in the shared copy: Sketchy-Hepatitis-A-Virus.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-Hepatitis-A-Virus.webp" alt="Sketchy-Hepatitis-A-Virus">
 
 - **Course and diagnosis:** ALT rises with acute hepatitis, but by presentation viremia and stool shedding may already have ceased. Contacts matter for the **2 weeks before** presentation, the infectious period. **IgM anti-HAV** diagnoses acute infection; **IgG** appears later, persists, and marks past infection (a patient with hepatitis and IgG only likely has another illness).
 - **Epidemiology:** exposure occurs in early childhood in sub-Saharan Africa and India but in **adulthood in the US** (reported cases peak at ages 30–39 and into the 40s–50s).

@@ -14,7 +14,7 @@
 - **Segmented Viruses (`BOAR`):** **B**unyaviruses (`3`), **O**rthomyxoviruses (**Influenza `8` — `antigenic shift` pandemic**), **A**renaviruses (`2`), **R**eoviruses (**Rotavirus `11`**).
 - **Infectious Naked Genomes:** Pure **DNA** or **`(+)ssRNA`** genomes (`picornavirus, flavivirus, togavirus`) are **directly infectious** (`(+)ssRNA` translates immediately via host ribosomes!), whereas `(−)ssRNA` and `dsRNA` require **packaged viral RdRp** inside the virion (`MB26`).
 
-*(figure not included in the shared copy: 720)*
+<img src="../../../../Microbiology/Other/Media/Sketchy-Measles-Mumps-Parainfluenza.webp" width="720" alt="Sketchy-Measles-Mumps-Parainfluenza">
 
 ## Pediatric Viral Exanthems & Antiviral Decision Path (`MB28`–`MB32`, `MB37`)
 

@@ -92,7 +92,7 @@ Exudative pharyngitis is group A *Streptococcus pyogenes* when rapid testing is 
 | Diabetes, infraorbital pain, bony destruction, black nasal necrosis | Rhinocerebral mucormycosis from broad aseptate vascular-invasive molds | Surgical debridement plus amphotericin B. Posaconazole is also active |
 | Fever, behavior change, seizures, temporal-lobe MRI signal | HSV-1 encephalitis with mononuclear parenchymal inflammation, intranuclear inclusions, and neuronophagia | Treat immediately with IV acyclovir. HSV-2 was contrasted as a viral meningitis cause |
 
-*(figure not included in the shared copy: Bacterial-Meningitis-Causes-by-Age.webp)*
+<img src="../../../Microbiology/Other/Media/Bacterial-Meningitis-Causes-by-Age.webp" alt="Bacterial-Meningitis-Causes-by-Age">
 
 ## Tropical Neurologic Infections
 

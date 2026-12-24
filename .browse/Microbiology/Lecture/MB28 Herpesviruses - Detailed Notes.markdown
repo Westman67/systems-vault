@@ -64,7 +64,7 @@ HSV-1 and HSV-2 carry ~150 kbp dsDNA genomes sharing **50–70% homology** and c
 - Diagnosis and Acyclovir pharmacology: Culture shows CPE in 24 h; confirm with immunofluorescence, PCR, or **Tzanck smear** (base scrapings revealing **multinucleated giant cells** and Cowdry type A eosinophilic intranuclear inclusions with a clear halo).
   - **Acyclovir** (IV, PO, cream/ointment; FDA-approved for genital herpes and HSV encephalitis; valacyclovir and famciclovir are oral-only, narrower, costlier) mimics **guanine** and requires initial phosphorylation by **viral thymidine kinase** (restricting activation to infected cells) plus host di/tri-phosphorylation. DNA polymerase incorporates it, causing **chain termination** (missing 3'-OH sugar group). It inhibits lytic replication only (never latency); high doses (`20 mg/kg/dose`) risk **polyuric renal failure**.
 
-*(figure not included in the shared copy: Sketchy-HSV-1-and-HSV-2.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-HSV-1-and-HSV-2.webp" alt="Sketchy-HSV-1-and-HSV-2">
 
 ### Varicella-Zoster Virus (`VZV / HHV-3`)
 
@@ -73,7 +73,7 @@ VZV (~125 kbp dsDNA; long/short segments yielding **2 isomeric forms**) spreads 
 - Reactivation and complications: VZV lies latent in cerebral or **dorsal (posterior) root ganglia**. Reactivation (**shingles / herpes zoster**) affects `10–20%` of infected persons (increasing with age and immunosuppression), causing painful **unilateral dermatomal vesicles** and postherpetic neuralgia lasting months. The most common varicella complication is secondary bacterial skin infection; severe disease in adults/immunocompromised includes viral pneumonia, encephalitis, and hemorrhagic chickenpox.
 - Diagnosis, treatment, and vaccines: Clinical appearance, PCR, ELISA. Antivirals (acyclovir, famciclovir, valacyclovir) are approved (rarely needed in children); **VZIG** prevents viremic spread. VZV is the only herpesvirus with vaccines: **Varivax** (live attenuated at age 1 yr) and **Shingrix** (recombinant inactivated subunit, 2 doses at age >=50 yr).
 
-*(figure not included in the shared copy: Sketchy-Varicella-Zoster-Virus.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-Varicella-Zoster-Virus.webp" alt="Sketchy-Varicella-Zoster-Virus">
 
 ## Betaherpesviruses: CMV, HHV-6, and HHV-7
 
@@ -91,13 +91,13 @@ Unlike rapid alphas (12–24 h), CMV replicates slowly (**5 days in culture**; 3
 
 - Diagnosis and management: Virus isolation, EM, serology, DNA PCR. Treat with hyperimmune globulin or **ganciclovir** (acyclovir fails because CMV lacks thymidine kinase and uses an alternative viral kinase to activate ganciclovir).
 
-*(figure not included in the shared copy: Sketchy-Cytomegalovirus.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-Cytomegalovirus.webp" alt="Sketchy-Cytomegalovirus">
 
 ### Human Herpesviruses 6 and 7 (`HHV-6`, `HHV-7`)
 
 Discovered in 1986 (`HHV-6A/6B`, ~90% prevalence) and 1990 (`HHV-7` from CD4+ T cells, ~97% adult seropositivity), both spread via respiratory/close contact in early childhood and replicate in lymphoid tissue and T cells. **HHV-6B** (and less often HHV-7) causes **roseola infantum** (fever followed by rash); **HHV-6A** is linked to multiple sclerosis; and **HHV-6 can transactivate/reactivate EBV**.
 
-*(figure not included in the shared copy: Sketchy-HHV-6-Roseola.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-HHV-6-Roseola.webp" alt="Sketchy-HHV-6-Roseola">
 
 ## Gammaherpesviruses: Epstein-Barr Virus and HHV-8
 
@@ -127,13 +127,13 @@ EBV infects ~95% of adults worldwide and was the **first human tumor virus ident
 | **Past Infection** | − | − | + | Lifelong `VCA IgG (+)` and `EBNA-1 IgG (+)` |
 | **Reactivation** | + | + | + | Re-emergence of `VCA IgM` and `EA(D) IgG` atop baseline `EBNA-1 IgG` |
 
-*(figure not included in the shared copy: Sketchy-Epstein-Barr-Virus.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-Epstein-Barr-Virus.webp" alt="Sketchy-Epstein-Barr-Virus">
 
 ### Human Herpesvirus 8 (`KSHV / Kaposi Sarcoma-Associated Herpesvirus`)
 
 Unlike all other herpesviruses, **HHV-8 is NOT ubiquitous** (`1–5%` US seroprevalence). HHV-8 DNA is found in nearly 100% of **Kaposi sarcoma** cases and is also associated with **primary effusion lymphoma** and **multicentric Castleman disease**.
 
-*(figure not included in the shared copy: Sketchy-HHV-8-Kaposi-Sarcoma.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-HHV-8-Kaposi-Sarcoma.webp" alt="Sketchy-HHV-8-Kaposi-Sarcoma">
 
 ## Navigation
 

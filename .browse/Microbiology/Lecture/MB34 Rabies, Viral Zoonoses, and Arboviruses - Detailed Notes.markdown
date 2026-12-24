@@ -62,7 +62,7 @@ A zoonosis needs a **pathogen**, a natural host or **reservoir** (usually asympt
 - **Diagnosis:** IgM (within days) or **RT-PCR**; culture only in a **BSL-4** facility; later IgM/IgG, immunohistochemistry.
 - **Treatment and vaccines:** quarantine and supportive care (electrolytes, oxygen, blood pressure); an FDA-approved **cocktail of three humanized monoclonal antibodies against GP**, best given right after exposure. Vaccines: **rVSV expressing Zaire GP** (single dose, FDA 2019) and an **adenovirus-vectored bivalent Zaire + Sudan** vaccine (days 0 and 56). Sporadic cases continue.
 
-| *(figure not included in the shared copy: 330)* | *(figure not included in the shared copy: 330)* |
+| <img src="../../../Microbiology/Other/Media/Sketchy-Rabies-Virus.webp" width="330" alt="Sketchy-Rabies-Virus"> | <img src="../../../Microbiology/Other/Media/Sketchy-Ebolavirus-and-Marburgvirus.webp" width="330" alt="Sketchy-Ebolavirus-and-Marburgvirus"> |
 |---|---|
 | Rabies virus: bullet-shaped negative-sense `Rhabdoviridae` | Ebolavirus and Marburgvirus: filamentous negative-sense `Filoviridae` |
 
@@ -99,7 +99,7 @@ Arboviruses are maintained by **biological transfer** via hematophagous arthropo
 - Most infections are subclinical; clinical cases begin flu-like and may progress to encephalitis. Treatment is **supportive**, and **only Japanese encephalitis has a vaccine**; mosquito control is key.
 - EEE and WEE occur in the US (the Massachusetts trick-or-treat cancellation was due to **Eastern** equine encephalitis, as corrected in the lecture).
 
-*(figure not included in the shared copy: Sketchy-Equine-Encephalitis-Chikungunya.webp)*
+<img src="../../../Microbiology/Other/Media/Sketchy-Equine-Encephalitis-Chikungunya.webp" alt="Sketchy-Equine-Encephalitis-Chikungunya">
 
 ## Yellow Fever
 

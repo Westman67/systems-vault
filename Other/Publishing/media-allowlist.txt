@@ -1,4 +1,48 @@
 # Curated private-collaboration media. Regenerate with select_shareable_media.py.
+Cardiovascular/Other/Media/Action potential and ion flux in myocardial contractile cells.webp
+Cardiovascular/Other/Media/CV Function Curve Shifts.webp
+Cardiovascular/Other/Media/Cardiac chamber pressures.webp
+Cardiovascular/Other/Media/EKG effects of antiarrhythmic drugs.webp
+Cardiovascular/Other/Media/Hypertension treatment.webp
+Cardiovascular/Other/Media/Manuever effects.webp
+Cardiovascular/Other/Media/Myocardial perfusion during the cardiac cycle.webp
+Cardiovascular/Other/Media/bp-exercise-redistribution.webp
+Cardiovascular/Other/Media/bp-pressor-depressor.webp
+Cardiovascular/Other/Media/c0-cardiac-muscle-structure.webp
+Cardiovascular/Other/Media/c0-poiseuille-law.webp
+Cardiovascular/Other/Media/c0-resistance-series-parallel.webp
+Cardiovascular/Other/Media/c19-raas-drug-targets.webp
+Cardiovascular/Other/Media/c23-professor-slide-06.webp
+Cardiovascular/Other/Media/c24-cold-warm-wet-dry-table.webp
+Cardiovascular/Other/Media/c27-stemi-evolution-grid.webp
+Cardiovascular/Other/Media/c43-ar-pv-loop.webp
+Cardiovascular/Other/Media/c43-normal-pv-loop.webp
+Cardiovascular/Other/Media/clincard-c17-stemi-reperfusion-algorithm.webp
+Cardiovascular/Other/Media/clincard-jvp-waveform-labeled.webp
+Cardiovascular/Other/Media/clincard-pathogenesis-acs.webp
+Cardiovascular/Other/Media/clincard-wiggers-jvp-heartsounds.webp
+Cardiovascular/Other/Media/clinical-c37-slide-07.webp
+Cardiovascular/Other/Media/clinical-c37-slide-10.webp
+Cardiovascular/Other/Media/clinical-c38-slide-22.webp
+Cardiovascular/Other/Media/clinical-c38-slide-26.webp
+Cardiovascular/Other/Media/clinical-c38-slide-33.webp
+Cardiovascular/Other/Media/clinical-c38-slide-35.webp
+Cardiovascular/Other/Media/clinical-c39-slide-020.webp
+Cardiovascular/Other/Media/clinical-c39-slide-084.webp
+Cardiovascular/Other/Media/cvpharm-c32-slide-02.webp
+Cardiovascular/Other/Media/ekg-coronary-territories.webp
+Cardiovascular/Other/Media/ekg-lbbb.webp
+Cardiovascular/Other/Media/ekg-rbbb.webp
+Cardiovascular/Other/Media/ekg-waves-intervals.webp
+Cardiovascular/Other/Media/elec-slow-vs-fast-ap.webp
+Cardiovascular/Other/Media/muscle-ec-coupling.webp
+Cardiovascular/Other/Media/nutcvd-dash-diet-bp-graph.webp
+Cardiovascular/Other/Media/path-c28-as-calcification-histology.webp
+Cardiovascular/Other/Media/path-c28-ms-fish-mouth-gross.webp
+Cardiovascular/Other/Media/path-hf-diastolic-pvloop.webp
+Cardiovascular/Other/Media/path-hf-systolic-pvloop.webp
+Cardiovascular/Other/Media/path-mi-timeline-table.webp
+Cardiovascular/Other/Media/path-vulnerable-plaque.webp
 Endo/Other/Media/E1 - Endocrine Histology/Adrenal cortex zones H&E - Histology.webp
 Endo/Other/Media/E1 - Endocrine Histology/Adrenal medulla blood supply and catecholamine synthesis - Diagram.webp
 Endo/Other/Media/E1 - Endocrine Histology/Anterior pituitary cell types H&E - Histology.webp
@@ -295,18 +339,33 @@ Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Calcium regulation loop
 Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/PTH release and actions.webp
 Endo/Other/Media/EX.7 - Calcium and Phosphate Metabolism/Vitamin D activation.webp
 Endo/Other/Media/EX.8 - Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders/CAH pathway and enzyme deficiency table.webp
+Heme-Onc/Other/Media/AA-Pathway.webp
 Heme-Onc/Other/Media/Apoptosis.webp
 Heme-Onc/Other/Media/CML.webp
+Heme-Onc/Other/Media/Cell-Cycle-Inhibitor-Locations.webp
 Heme-Onc/Other/Media/Cell-Cycle-Regulation.webp
 Heme-Onc/Other/Media/Chemo-Man-Side-Effects.webp
+Heme-Onc/Other/Media/Clotting.webp
 Heme-Onc/Other/Media/Coag-Cascade.webp
 Heme-Onc/Other/Media/Coag-Overview.webp
+Heme-Onc/Other/Media/Coag-Pathway.webp
+Heme-Onc/Other/Media/Cyclophosphamide.webp
+Heme-Onc/Other/Media/De-Novo-Nucleotide-Inhibitors.webp
 Heme-Onc/Other/Media/De-Novo-Purine-Pyrimidine.webp
 Heme-Onc/Other/Media/G1-Checkpoint.webp
+Heme-Onc/Other/Media/Hemolysis-Mechanisms.webp
+Heme-Onc/Other/Media/Hydroxyurea.webp
 Heme-Onc/Other/Media/Imatinib.webp
+Heme-Onc/Other/Media/Immunosuppressants.webp
+Heme-Onc/Other/Media/Metho-5FU.webp
 Heme-Onc/Other/Media/Mixing-Study.webp
+Heme-Onc/Other/Media/PD-1-or-PD-L1.webp
+Heme-Onc/Other/Media/Platelet-Mechanisms.webp
+Heme-Onc/Other/Media/Purine-Salvage.webp
 Heme-Onc/Other/Media/Sickle-Complications.webp
+Heme-Onc/Other/Media/Simplified-Coagulation.webp
 Heme-Onc/Other/Media/Tumor-Lysis-Syndrome.webp
+Heme-Onc/Other/Media/VEGF-Inhibitors.webp
 Immunology/Other/Media/Allergy-Mechanisms.webp
 Immunology/Other/Media/Arachidonic-Acid-Pathways.webp
 Immunology/Other/Media/B-T-Cell-Activation.webp
@@ -322,7 +381,9 @@ Immunology/Other/Media/MHC-Antigen-Presentation-Pathways.webp
 Immunology/Other/Media/MHC-T-Cell-Interactions.webp
 Immunology/Other/Media/Myasthenia-Gravis.webp
 Immunology/Other/Media/Phases-of-Wound-Healing.webp
+Immunology/Other/Media/Primary-Immune-Response.webp
 Immunology/Other/Media/Regulatory-T-Cells.webp
+Immunology/Other/Media/SCID-Clinical-Presentation.webp
 Immunology/Other/Media/SCID-Pathophysiology.webp
 Immunology/Other/Media/T-Cell-Differentiation.webp
 Immunology/Other/Media/T-Cell-Effector-Secretions.webp
@@ -331,22 +392,85 @@ Immunology/Other/Media/Type-II-Hypersensitivity.webp
 Immunology/Other/Media/Type-III-Hypersensitivity.webp
 Immunology/Other/Media/Type-IV-Hypersensitivity.webp
 Immunology/Other/Media/Wiskott-Aldrich-Syndrome.webp
+Microbiology/Other/Media/Bacterial-Meningitis-Causes-by-Age.webp
+Microbiology/Other/Media/Sketchy-Coxsackievirus-A-and-B.webp
+Microbiology/Other/Media/Sketchy-Cytomegalovirus.webp
+Microbiology/Other/Media/Sketchy-Ebolavirus-and-Marburgvirus.webp
+Microbiology/Other/Media/Sketchy-Epstein-Barr-Virus.webp
+Microbiology/Other/Media/Sketchy-Equine-Encephalitis-Chikungunya.webp
+Microbiology/Other/Media/Sketchy-HHV-6-Roseola.webp
+Microbiology/Other/Media/Sketchy-HHV-8-Kaposi-Sarcoma.webp
 Microbiology/Other/Media/Sketchy-HIV-Life-Cycle.webp
 Microbiology/Other/Media/Sketchy-HIV-Overview.webp
+Microbiology/Other/Media/Sketchy-HSV-1-and-HSV-2.webp
+Microbiology/Other/Media/Sketchy-Hepatitis-A-Virus.webp
+Microbiology/Other/Media/Sketchy-Human-Papillomavirus.webp
 Microbiology/Other/Media/Sketchy-JC-and-BK-Polyomavirus.webp
+Microbiology/Other/Media/Sketchy-Measles-Mumps-Parainfluenza.webp
+Microbiology/Other/Media/Sketchy-Norovirus-Caliciviridae.webp
+Microbiology/Other/Media/Sketchy-Parvovirus-B19.webp
+Microbiology/Other/Media/Sketchy-Picornaviridae-Overview.webp
+Microbiology/Other/Media/Sketchy-Rabies-Virus.webp
+Microbiology/Other/Media/Sketchy-Rotavirus-Colorado-Tick-Fever.webp
+Microbiology/Other/Media/Sketchy-Rubella-Virus.webp
+Microbiology/Other/Media/Sketchy-Varicella-Zoster-Virus.webp
+Neuro-Psych/Other/Media/5-HT-2A.webp
 Neuro-Psych/Other/Media/ASM-MoA.webp
+Neuro-Psych/Other/Media/ASM-Neg.webp
+Neuro-Psych/Other/Media/ASM-Pos.webp
 Neuro-Psych/Other/Media/Alcohol-withdrawal-timeline.webp
+Neuro-Psych/Other/Media/Alzheimers-patho.webp
 Neuro-Psych/Other/Media/Alzheimers.webp
+Neuro-Psych/Other/Media/Amphetamines-MoA.webp
+Neuro-Psych/Other/Media/Anatomy-of-the-midbrain.webp
+Neuro-Psych/Other/Media/Antidepressant-MoA.webp
+Neuro-Psych/Other/Media/Antipsychotics-Pathways.webp
+Neuro-Psych/Other/Media/BC-Rule-of-4.webp
+Neuro-Psych/Other/Media/Basal-Ganglia-Pathway.webp
+Neuro-Psych/Other/Media/Benzos.webp
+Neuro-Psych/Other/Media/Brainstem-blood-supply.webp
+Neuro-Psych/Other/Media/Carbonic-Anhydride.webp
 Neuro-Psych/Other/Media/Chiari-2-Malformations.webp
+Neuro-Psych/Other/Media/Cluster-headaches.webp
+Neuro-Psych/Other/Media/Common-Withdrawal-symptoms.webp
+Neuro-Psych/Other/Media/Coronal-brain.webp
+Neuro-Psych/Other/Media/Cytochrome-P450-II.webp
+Neuro-Psych/Other/Media/Delirium-causes.webp
+Neuro-Psych/Other/Media/Dopaminergic-pathways.webp
+Neuro-Psych/Other/Media/Drug-MoA-at-synapses.webp
 Neuro-Psych/Other/Media/Epilepsy.webp
+Neuro-Psych/Other/Media/Extrapyridymal-Effects.webp
+Neuro-Psych/Other/Media/GABA-A-Receptor-Modulators.webp
+Neuro-Psych/Other/Media/Hair-cell-transduction.webp
+Neuro-Psych/Other/Media/Huntingtons-BG.webp
+Neuro-Psych/Other/Media/Huntingtons.webp
+Neuro-Psych/Other/Media/Inner-ear-cochlea.webp
+Neuro-Psych/Other/Media/K-complex-and-sleep-spindles.webp
 Neuro-Psych/Other/Media/Major-cerebral-arteries.webp
+Neuro-Psych/Other/Media/Migraines.webp
+Neuro-Psych/Other/Media/NMS.webp
+Neuro-Psych/Other/Media/Opioid-Receptor-Physiology.webp
 Neuro-Psych/Other/Media/Opoid-Withdrawal.webp
+Neuro-Psych/Other/Media/Parkinsons-BG.webp
+Neuro-Psych/Other/Media/Parkinsons-Drugs-MoA.webp
+Neuro-Psych/Other/Media/Parkinsons.webp
 Neuro-Psych/Other/Media/Primary-Headaches.webp
+Neuro-Psych/Other/Media/Protective-suicide-factors.webp
 Neuro-Psych/Other/Media/Rule-of-4-illustration-TOTAL.webp
+Neuro-Psych/Other/Media/SS-vs-NMS-drugs.webp
 Neuro-Psych/Other/Media/SS-vs-NMS-symptoms-venn.webp
+Neuro-Psych/Other/Media/SSRIs.webp
 Neuro-Psych/Other/Media/Schizophrenia-Spectrum.webp
+Neuro-Psych/Other/Media/Secondary-Headaches.webp
 Neuro-Psych/Other/Media/Sensory-and-motor-tracts.webp
+Neuro-Psych/Other/Media/Sensory-region-of-membranous-labryinth.webp
+Neuro-Psych/Other/Media/Serotonin-Syndrome.webp
+Neuro-Psych/Other/Media/Sleep-cycle-changes.webp
 Neuro-Psych/Other/Media/Sleep-stages.webp
+Neuro-Psych/Other/Media/Sleep.webp
+Neuro-Psych/Other/Media/Stimulant-MoA.webp
+Neuro-Psych/Other/Media/Trigeminal-Neuralgia.webp
+Neuro-Psych/Other/Media/Ventral-CN.webp
 Neuro-Psych/Other/Media/Vertigo.webp
 Neuro-Psych/Other/Media/Wernicke-Korsakoff-Syndrome.webp
 Pulmonary/Other/Media/Comprehensive Study Guide/A Asbestos Related Pleural Plaques CT.webp
