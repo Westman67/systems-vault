@@ -96,6 +96,13 @@ Overusing acute OTC analgesics (acetaminophen, ibuprofen, naproxen) **>15 days/m
 
 *Rapid board-style comparison across tension headache, migraine, cluster headache, IIH, and trigeminal neuralgia.*
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+
+- **POUND** (Migraine): Pulsatile, One-day duration, Unilateral, Nausea, Disabling. *(First Aid p.555, Neurology and special senses)*
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

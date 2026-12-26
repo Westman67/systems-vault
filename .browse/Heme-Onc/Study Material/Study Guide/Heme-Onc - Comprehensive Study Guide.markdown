@@ -22,6 +22,33 @@
 >
 > For a fast survey, use [Lectures in One Minute](Heme-Onc%20-%20Lectures%20in%20One%20Minute.markdown). For faculty emphasis and exam boundaries, use [Emphasized Exam Content](Heme-Onc%20-%20Emphasized%20Exam%20Content.markdown).
 
+> [!NOTE]
+> **📘 Two-minute closed-book retrieval**
+>
+> Answer these before opening the key. Mark only missed distinctions, then retry them after a delay.
+>
+> 1. Anemia with a low MCV and corrected reticulocyte index below 2%: what broad mechanism is likely, and what should you check next?
+> 2. Microcytosis with Mentzer index 11, normal RDW, and increased HbA₂: which diagnosis is favored over iron deficiency?
+> 3. Which metabolites and neurologic clue separate vitamin B12 deficiency from folate deficiency?
+> 4. What bleeding pattern points toward platelet/vWF dysfunction versus a coagulation-factor problem?
+> 5. In a mixing study, what do correction and failure to correct suggest?
+> 6. Why is CRAB not enough by itself to diagnose active multiple myeloma?
+> 7. What is the first action when a transfusion reaction is suspected?
+
+<details>
+<summary>Answer key</summary>
+
+<ol>
+<li><strong>Underproduction.</strong> A low reticulocyte response suggests inadequate marrow output; use iron studies, smear, and the clinical context to distinguish causes.</li>
+<li><strong>β-thalassemia trait.</strong> A Mentzer index below 13, normal RDW, and increased HbA₂ favor thalassemia over iron deficiency.</li>
+<li><strong>B12:</strong> increased MMA and homocysteine, with possible neurologic findings. <strong>Folate:</strong> increased homocysteine with normal MMA and no subacute combined degeneration.</li>
+<li><strong>Platelet/vWF:</strong> mucocutaneous or immediate bleeding. <strong>Coagulation factors:</strong> deep-tissue bleeding or hemarthroses.</li>
+<li><strong>Correction</strong> favors factor deficiency; <strong>failure to correct</strong> favors an inhibitor. Interpret with the clinical context and incubation behavior.</li>
+<li><strong>CRAB describes end-organ injury.</strong> Active myeloma requires clonal marrow plasma cells ≥10% (or a biopsy-proven plasmacytoma) plus a myeloma-defining event such as CRAB or SLiM; use CRAB as a recall checklist, not a screening test. *(First Aid for the USMLE Step 1, 2023, vol. 2, pp. 436–437; paraphrased.)*</li>
+<li><strong>Stop the transfusion</strong> and begin the reaction evaluation.</li>
+</ol>
+</details>
+
 ## Contents
 
 1. [1. Hematopoiesis, bone marrow biology, and the CBC/smear approach](#1-hematopoiesis-bone-marrow-biology-and-the-cbcsmear-approach)

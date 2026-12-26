@@ -270,8 +270,7 @@ present. See [[NYHA Classification]] for the fuller functional-class table.
 **Drugs shown to prolong life in symptomatic systolic HF, as taught here:** ACE inhibitors or ARBs
 (candesartan/valsartan) or [[Sacubitril-Valsartan|sacubitril/valsartan (ARNI, Entresto)]];
 [[Beta Blockers|beta blockers]] (bisoprolol, metoprolol succinate, carvedilol);
-[[Aldosterone Receptor Antagonists|spironolactone/eplerenone]]; [[SGLT2 Inhibitors in Heart Failure|
-SGLT2 inhibitors]] (dapagliflozin/empagliflozin); isosorbide dinitrate/hydralazine specifically in
+[[Aldosterone Receptor Antagonists|spironolactone/eplerenone]]; [[SGLT2 Inhibitors in Heart Failure|SGLT2 inhibitors]] (dapagliflozin/empagliflozin); isosorbide dinitrate/hydralazine specifically in
 Black patients.
 
 **Drugs that improve symptoms or reduce HF hospitalization** (not shown to prolong life): digoxin

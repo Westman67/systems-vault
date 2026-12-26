@@ -82,6 +82,13 @@ The **thymus** is a bilobed **primary lymphoid organ** whose sole purpose is edu
 | **Cortex & medulla** | **Yes** | **No** (Red & White pulp) | **No** | **Yes** |
 | **Unique diagnostic ID** | Subcapsular sinus + cortex/medulla | **PALS**, red/white pulp, cords of Billroth | Dome epithelium (no goblet cells), M cells, crypts | **Hassall's corpuscles** (keratinized medulla) |
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Immunology - Mnemonics](../Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown).
+
+- **Th = third pouch;** **mature medulla** (Thymus): Thymus derived from third pharyngeal pouch; more mature T cells in medulla. *(First Aid p.117, Immunology)*
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

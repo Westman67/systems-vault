@@ -1290,3 +1290,9 @@
 - [EX.4 Hypothalamic-Pituitary Axis Brick](EX%20RXBricks/EX.4%20Hypothalamic-Pituitary%20Axis%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **Hypoperfused pituitary after hemorrhage** (Sheehan syndrome): Postpartum anterior pituitary ischemia. *(GuruPrep p.252, Endocrinology)*

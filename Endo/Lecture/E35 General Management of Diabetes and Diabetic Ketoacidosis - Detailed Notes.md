@@ -667,3 +667,9 @@ flowchart TD
 - [[Endo/Study Material/Conditions/Comparator/Diabetes Mellitus|Diabetes Mellitus comparator]]
 - [[Endo/Other/Study Material/Drugs/Metformin|Metformin]]
 - [[Endo/Other/Study Material/Drugs/Insulin|Insulin]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+
+- **FORM FITTING** (Metformin): Typically weight-neutral or modest weight loss; remember GI effects and possible B12 deficiency. *(GuruPrep p.269, Endocrinology)*

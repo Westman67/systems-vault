@@ -585,8 +585,7 @@ See [[Funny Current (If)]], [[L-Type Calcium Channel]], [[Ryanodine Receptor]], 
 - **Atropine** (muscarinic blocker) → **≈ 110–120 bpm** — inhibiting parasympathetic input **increases** HR
 - **Propranolol** (β-adrenergic blocker) → **≈ 50 bpm** — inhibiting sympathetic input **slightly
   decreases** HR
-- **Combined blockade → ≈ 100 bpm**, in **either order** — this is the **[[Intrinsic Heart Rate|intrinsic
-  heart rate]]**
+- **Combined blockade → ≈ 100 bpm**, in **either order** — this is the **[[Intrinsic Heart Rate|intrinsic heart rate]]**
 
 Rota's framing: *"Parasympathetic tone slows heart rate to 60–65. The advantage is that if you want to
 speed up your heart, you just withdraw the parasympathetic tone."*
@@ -1730,8 +1729,7 @@ Cardiac Output and Venous Return Practice Questions.
 - **(a) Arteriolar vasodilatation (reduced TPR)** in the **active muscles, heart and skin** circulations
 - **(b) Venoconstriction** — *"same effects as hypervolemia on the vascular function curve"*
 - **(c) Shifts in blood volume from the periphery towards the heart** due to the
-  **[[Skeletal Muscle Pump|skeletal muscle pump]]** and **[[Respiratory Effects on Venous Return|respiratory
-  activity]]**
+  **[[Skeletal Muscle Pump|skeletal muscle pump]]** and **[[Respiratory Effects on Venous Return|respiratory activity]]**
 
 *"All of this results in the altered vascular function curve (dashed line) with its **altered slope** (due
 to reduced TPR) and **right-shifted P<sub>mc</sub>** (now = **20 mmHg** in this example, due to venoconstriction).

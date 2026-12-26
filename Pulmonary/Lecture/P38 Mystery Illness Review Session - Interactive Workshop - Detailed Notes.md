@@ -107,9 +107,9 @@ On room air: pH 7.39, PaCO2 48, PaO2 56, HCO3− 29, base excess +4. The near-no
 
 At sea level, with R = 0.8:
 
-$$P_{A O_2}=0.21(760-47)-rac{48}{0.8}pprox 90\ 	ext{mmHg}$$
+$$P_{A O_2}=0.21(760-47)-\frac{48}{0.8}\approx 90\ \text{mmHg}$$
 
-$$A-approx 90-56=34\ 	ext{mmHg}$$
+$$A-a\approx 90-56=34\ \text{mmHg}$$
 
 The elevated gradient fits intrapulmonary V/Q disease.
 

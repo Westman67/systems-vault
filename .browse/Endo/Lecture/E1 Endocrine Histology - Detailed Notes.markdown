@@ -929,3 +929,9 @@ flowchart TD
 - [EX.2 Histology Brick](EX%20RXBricks/EX.2%20Histology%20of%20the%20Endocrine%20System%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **FLAT PiG** (Anterior pituitary): FSH, LH, ACTH, TSH, Prolactin, GH. *(First Aid p.352, Endocrine)*

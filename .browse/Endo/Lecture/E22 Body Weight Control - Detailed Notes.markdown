@@ -835,3 +835,9 @@ $$
 - [EX.12 Energy Homeostasis, Endocrine Pancreas and Neurohormonal Regulation of Appetite](EX%20RXBricks/EX.12%20Energy%20Homeostasis%2C%20Endocrine%20Pancreas%20and%20Neurohormonal%20Regulation%20of%20Appetite%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **Keeps you thin** (Leptin): Satiety via hypothalamus. *(First Aid p.361, Endocrine)*

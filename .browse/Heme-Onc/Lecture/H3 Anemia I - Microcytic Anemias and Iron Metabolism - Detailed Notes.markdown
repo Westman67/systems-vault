@@ -100,6 +100,14 @@
 > 2. 1-year-old Pakistani girl with poor growth, Hb 5.4, MCV 66, retic 3.7%, ↑LDH/bili, HbF 8%, **HbA₂ 6%**, normal iron -> **β-Thalassemia major**.
 > 3. 64-year-old woman with DM/HTN, Hb 6.8, MCV 83, low retics, **Cr 3.4**, ferritin 62, **EPO 2** -> **Anemia of chronic renal failure**.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+
+- **Crew cut** (Thalassemia): Skull marrow expansion. *(First Aid p.446, Hematology and oncology)*
+- **Five Ds** (Iron deficiency): Diet, decreased absorption, Drugs, Drain (blood loss), Demand. *(GuruPrep p.315, Hematology)*
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

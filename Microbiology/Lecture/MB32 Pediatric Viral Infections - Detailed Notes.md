@@ -85,6 +85,14 @@ Types 1–3 cause severe pediatric airway illness (types 1 & 2 peak in autumn, t
 
 - Prefusion (`Pre-F`) vaccine design: Because RSV `F` protein dramatically alters conformation upon fusion, modern vaccines (Abrysvo, Arexvy, mResvia) and monoclonal antibodies (nirsevimab / Beyfortus) target the **prefusion (`Pre-F`)** shape to induce potent neutralizing antibodies.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+
+- **4 Cs** (Measles): Cough, Coryza, Conjunctivitis, Koplik spots. *(First Aid p.188, Microbiology)*
+- **Seal-like bark** (Parainfluenza): Croup. *(First Aid p.188, Microbiology)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

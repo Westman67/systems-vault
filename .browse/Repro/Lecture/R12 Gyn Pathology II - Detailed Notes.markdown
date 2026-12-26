@@ -1508,3 +1508,12 @@ flowchart TD
 - [R9 Reproductive Histology](R9%20Reproductive%20Histology%20-%20Detailed%20Notes.markdown)
 - [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+
+- **Fried egg** (Dysgerminoma): Large cells with clear cytoplasm. *(First Aid p.687, Reproductive)*
+- **Powder burns, chocolate cysts** (Endometriosis): Dark pelvic implants and ovarian endometriomas. *(First Aid p.688, Reproductive)*
+- **SAC** (Yolk sac tumor): Schiller-Duval bodies, AFP, Children. *(First Aid p.687, Reproductive)*
+- **Globular boggy uterus** (Adenomyosis): Endometrial glands/stroma in myometrium. *(First Aid p.688, Reproductive)*

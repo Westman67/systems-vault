@@ -22,8 +22,7 @@ cssclasses:
 
 **The low-pressure, high-capacity return side of the systemic circulation** — the veins and venules that
 carry blood from the capillaries back to the right atrium. Functionally the circulation's **capacitance
-reservoir**: it holds most of the blood and, by changing its tone or filling, sets [[Venous Return|venous
-return]], and therefore [[Preload|preload]] and [[Cardiac Output|cardiac output]].
+reservoir**: it holds most of the blood and, by changing its tone or filling, sets [[Venous Return|venous return]], and therefore [[Preload|preload]] and [[Cardiac Output|cardiac output]].
 
 ## In Venous System (C8)
 

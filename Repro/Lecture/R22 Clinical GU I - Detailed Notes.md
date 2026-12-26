@@ -526,3 +526,9 @@ cssclasses:
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **Gleason glandular** (Prostate cancer): Gleason grade based on gland architecture. *(First Aid p.694, Reproductive)*

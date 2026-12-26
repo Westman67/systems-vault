@@ -739,3 +739,9 @@ flowchart TD
 - [[R26 Clinical Breast Diseases A Surgeon Perspective I - Detailed Notes|R26 Clinical Breast Diseases A Surgeon Perspective I]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **Powder burns, chocolate cysts** (Endometriosis): Dark pelvic implants and ovarian endometriomas. *(First Aid p.688, Reproductive)*

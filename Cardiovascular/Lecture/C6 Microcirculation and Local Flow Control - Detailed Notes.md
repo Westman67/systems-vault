@@ -2110,6 +2110,13 @@ predicts physiologically:
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+
+- **CHALK** (Autoregulation): CO2, H+, Adenosine, Lactate, K+ local metabolic vasodilators. *(First Aid p.321, Cardiovascular)*
+
 ## Navigation
 
 - [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]

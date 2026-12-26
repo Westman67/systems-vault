@@ -227,3 +227,11 @@
 - [Adrenal physiology](E24%20Physiology%20of%20the%20Adrenal%20Glands%20-%20Detailed%20Notes.markdown)
 - [Adrenal pathology](E25%20Adrenal%20Pathology%20-%20Detailed%20Notes.markdown)
 - [Adrenal case studies](E30%20Adrenal%20Disorders%20Blank%20Case%20Studies%20-%20Detailed%20Notes.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **A BIG FIB** (Cortisol): Appetite, BP, Insulin resistance, Gluconeogenesis; decreased Fibroblasts, Inflammatory/immune responses, Bone formation. *(First Aid p.361, Endocrine)*
+- **Primary pigments;** **tertiary treatment** (Adrenal insufficiency): Primary high ACTH pigmentation; tertiary hypothalamic suppression after steroids. *(First Aid p.374, Endocrine)*
+- **MA:** **mineralocorticoids / androgens** (Congenital adrenal hyperplasia): 11β: mineralocorticoid effect ↑, androgen ↑; 17α: mineralocorticoid effect ↑, androgen ↓; 21: mineralocorticoid ↓, androgen ↑. *(GuruPrep p.255, Endocrinology)*

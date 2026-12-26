@@ -96,6 +96,13 @@ Kinetoplastids alternate between an insect vector and mammalian host via flagell
 | **Chagas Disease** (*Trypanosoma cruzi*) | Reduviid (triatomine) bug feces rubbed into bite (or unpasteurized **açaí**); intracellular | Acute (children): fever, unilateral painless eyelid swelling (**Romaña's sign**); 10–30 yr latency → 10–30% chronic denervation causing megacardia/cardiomyopathy, megaesophagus, megacolon | Serology (`IgG/IgM` — intracellular amastigotes scarce/hard to find). Treat seropositives immediately with benznidazole PO × 60 d to prevent irreversible organ damage |
 | **Leishmaniasis** (*L. donovani / infantum* [Visceral], *L. major / tropica* [Cutaneous], *L. braziliensis* [Mucocutaneous]) | **Sandfly**; intracellular amastigotes in **RES macrophages** | **Visceral (Kala-azar):** massive hepatosplenomegaly, wasting despite appetite, pancytopenia (`75–95%` 2-yr mortality untreated). Cutaneous: skin ulcer (or anergic diffuse cutaneous). Mucocutaneous: destructive nasal/palatal erosion | Biopsy/smear shows abundant macrophages packed with amastigotes (and rod kinetoplasts). Liposomal amphotericin B (binds ergosterol), **miltefosine**, or **pentavalent antimonials** (topical for simple cutaneous) |
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **Maltese cross** (Babesia): Intraerythrocytic tetrads. *(First Aid p.175, Microbiology)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

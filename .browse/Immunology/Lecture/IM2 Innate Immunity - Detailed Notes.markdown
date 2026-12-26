@@ -114,6 +114,14 @@ The innate immune system pre-exists at entry portals to eradicate or contain ~90
 - NK cell activation balance: NK cells integrate **activating stress receptors** against inhibitory receptors recognizing self MHC class I (downregulated on virus-infected or stressed cells).
 - **DC–NK gating checkpoint:** Why do tissue DCs not needlessly trigger adaptive immunity during trivial infections? Strongly activated NK cells kill virus-infected DCs locally to keep responses contained; only when antigen-loaded DCs outnumber local NK killing capacity do they migrate via lymphatics to lymph nodes to prime T cells.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Immunology - Mnemonics](../Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown).
+
+- **Hot T-bone stEAK** (Cytokines): IL-1 fever, IL-2 T cells, IL-3 bone marrow, IL-4 IgE, IL-5 IgA, IL-6 acute phase. *(First Aid p.127, Immunology)*
+- **Interfere** (Interferons): Inhibit viral replication. *(First Aid p.128, Immunology)*
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

@@ -791,3 +791,10 @@ cssclasses:
 - [[Repro/Other/Study Material/Study Guide/Repro - Running Study Guide|Running Study Guide]]
 - [[Repro/Other/Study Material/Topics/Repro - Pathology|Repro Pathology topic]] and [[Repro/Other/Study Material/Topics/Repro - Clinical|Repro Clinical topic]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **Fried egg** (Seminoma): Clear cytoplasm and central nuclei. *(First Aid p.693, Reproductive)*
+- **Gleason glandular** (Prostate cancer): Gleason grade based on gland architecture. *(First Aid p.694, Reproductive)*

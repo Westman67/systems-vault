@@ -29,8 +29,7 @@ It is opened not by voltage but by **Ca²⁺ itself** — the trigger Ca²⁺ ad
 Total release is the **summation of individual CICR events**, modulated by how much Ca²⁺ enters per
 action potential and by how much Ca²⁺ the SR is holding.
 
-**Regulation:** PKA phosphorylation of RyR2 during [[Beta-Adrenergic Receptor Signaling|β-adrenergic
-stimulation]] increases SR Ca²⁺ release, enlarging the [[Calcium Transient]] and raising
+**Regulation:** PKA phosphorylation of RyR2 during [[Beta-Adrenergic Receptor Signaling|β-adrenergic stimulation]] increases SR Ca²⁺ release, enlarging the [[Calcium Transient]] and raising
 [[Contractility|contractility]].
 
 ![[muscle-ca-handling-proteins.webp]]

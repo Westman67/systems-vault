@@ -67,6 +67,16 @@
 | *C. pneumoniae* | Human-to-human respiratory droplets; multiple cytoplasmic inclusions | Sinusitis, pharyngitis, bronchitis, **single-lobe atypical walking pneumonia** (indistinguishable from *Mycoplasma* and *Legionella*) | **Microimmunofluorescence (MIF)**: IgM `>1:16` or rising IgG; Rx: macrolides, **doxycycline**, levofloxacin |
 | *C. psittaci* (Psittacosis) | **ONLY zoonotic *Chlamydia***: inhaled dried feces/urine/secretions of **parrots & birds** (bird handlers, smuggled birds lacking tetracycline feed); **cell lysis** | 25–100 US cases/yr; mild flu-like OR biphasic severe pneumonia: blood → liver/spleen RES (focal necrosis) → lungs (alveolar thickening, hemorrhage, mucus plugs → cyanosis), CNS coma; **5% mortality**, 2-mo recovery | Bird exposure history + **MIF** (IgM `>1:16` or rising IgG); Rx: **doxycycline** / macrolides (treat birds; no contact prophylaxis) |
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **Cold without a coat** (Mycoplasma): Cold agglutinins; lacks cell wall. *(First Aid p.169, Microbiology)*
+- **Parrots pneumonia** (C psittaci): Avian reservoir; atypical pneumonia. *(First Aid p.167, Microbiology)*
+- **Really Chilly and Cold** (Obligate intracellular): Rickettsia, Chlamydia, Coxiella. *(First Aid p.146, Microbiology)*
+- **Walking pneumonia** (Mycoplasma pneumoniae): Atypical pneumonia. *(First Aid p.169, Microbiology)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

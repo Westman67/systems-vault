@@ -328,8 +328,7 @@ mitral regurgitation, tricuspid regurgitation (holosystolic, "closed-valve").*
 
 **Regurgitation — which valves are closed?**
 
-- **[Mitral regurgitation](../Study%20Material/Concepts/Mitral%20Regurgitation.markdown)** vs. **[tricuspid
-  regurgitation](../Study%20Material/Concepts/Tricuspid%20Regurgitation.markdown)** — both holosystolic; tricuspid regurgitation is louder on inspiration (right
+- **[Mitral regurgitation](../Study%20Material/Concepts/Mitral%20Regurgitation.markdown)** vs. **[tricuspid regurgitation](../Study%20Material/Concepts/Tricuspid%20Regurgitation.markdown)** — both holosystolic; tricuspid regurgitation is louder on inspiration (right
   side), mitral regurgitation on expiration (left side).
 - **(VSD)** — the slide places a **ventricular septal defect** murmur in this same
   regurgitant/holosystolic category (a "closed-valve" logic doesn't strictly apply, but the
@@ -424,6 +423,13 @@ index, chronic venous insufficiency, PMI/heaves/thrills. **Follow the lecture fo
 *Content drawn only from the supplied Clinical Cardiology materials.*
 
 ---
+
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+
+- **Kentucky / Tennessee** (Heart sounds): Kentucky cadence approximates S3 (early diastole); Tennessee approximates S4 (late diastole). *(GuruPrep p.187, Cardiology)*
 
 ## Navigation
 

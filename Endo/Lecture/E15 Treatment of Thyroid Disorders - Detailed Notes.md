@@ -751,3 +751,9 @@ cssclasses:
 - [[EX.6 All About the Thyroid - Detailed Notes|EX.6 All About the Thyroid]]
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+
+- **4 Ps** (Thyroid storm): Propranolol, PTU, Prednisolone/glucocorticoid, Potassium iodide (order matters). *(First Aid p.367, Endocrine)*

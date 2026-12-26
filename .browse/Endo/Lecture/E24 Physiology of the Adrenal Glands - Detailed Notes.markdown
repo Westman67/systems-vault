@@ -1288,3 +1288,12 @@ flowchart TD
 - [EX.8 Physiology, Pathology and Pharmacology of Adrenal Cortex and Medullary Disorders](EX%20RXBricks/EX.8%20Physiology%2C%20Pathology%20and%20Pharmacology%20of%20Adrenal%20Cortex%20and%20Medullary%20Disorders%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **A BIG FIB** (Cortisol): Appetite, BP, Insulin resistance, Gluconeogenesis; decreased Fibroblasts, Inflammatory/immune responses, Bone formation. *(First Aid p.361, Endocrine)*
+- **MOON FACIES** (Cushing syndrome): Metabolic syndrome, Obesity, Osteoporosis, Neuropsychiatric, Facial plethora, Androgens, Cataract, Immunosuppression, Ecchymoses, Skin changes. *(First Aid p.373, Endocrine)*
+- **CUSHION** (Cushing syndrome): Truncal obesity and moon facies. *(GuruPrep p.253, Endocrinology)*
+- **MA:** **mineralocorticoids / androgens** (Congenital adrenal hyperplasia): 11β: mineralocorticoid effect ↑, androgen ↑; 17α: mineralocorticoid effect ↑, androgen ↓; 21: mineralocorticoid ↓, androgen ↑. *(GuruPrep p.255, Endocrinology)*

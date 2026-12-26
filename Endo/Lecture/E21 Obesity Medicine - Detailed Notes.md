@@ -706,3 +706,9 @@ flowchart LR
 - [[Endo/Lecture/E20 Physiology of Energy Homeostasis - Integration of Metabolism - Detailed Notes|E20 Physiology of Energy Homeostasis - Integration of Metabolism]]
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+
+- **GULP = delayed gastric emptying** (GLP-1 receptor agonists): Increase glucose-dependent insulin secretion, slow gastric emptying, increase satiety. *(GuruPrep p.269, Endocrinology)*

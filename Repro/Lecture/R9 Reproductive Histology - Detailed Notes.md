@@ -805,3 +805,9 @@ flowchart TD
 - [[R2 Male Physiology - Detailed Notes|R2 Male Physiology]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **Mittel middle hurts** (Ovulation): Mittelschmerz ovulatory pain. *(First Aid p.671, Reproductive)*

@@ -120,3 +120,10 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 - [Intrinsic versus extrinsic restriction](../Study%20Material/Concepts/How%20intrinsic%20and%20extrinsic%20restrictive%20lung%20disease%20differ.markdown)
 - [Organizing pneumonia versus UIP](../Study%20Material/Concepts/How%20organizing%20pneumonia%20differs%20from%20UIP.markdown)
 - [Major ILD discriminators](../Study%20Material/Concepts/How%20exposure%20and%20pathology%20separate%20major%20interstitial%20lung%20diseases.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Pulmonary - Mnemonics](../Study%20Material/Mnemonics/Pulmonary%20-%20Mnemonics.markdown).
+
+- **SARCOIDS** (Sarcoidosis): Schaumann, Asteroid bodies, Rheumatoid-like arthritis, Calcium elevated, Ocular uveitis, Interstitial fibrosis, vitamin D activation, Skin changes. *(First Aid p.717, Respiratory)*
+- **Silly egg sandwich I found is mine** (Silicosis): Eggshell calcification; sandblasting, foundries, mines. *(First Aid p.718, Respiratory)*

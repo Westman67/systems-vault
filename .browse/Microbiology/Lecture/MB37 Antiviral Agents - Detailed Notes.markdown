@@ -110,6 +110,14 @@ Tenofovir plus emtricitabine is also common pre-exposure prophylaxis. In adheren
 
 Additional awareness-only agents included injectable six-monthly **lenacapavir**, a capsid inhibitor, and investigational **islatravir**, a nucleoside translocation inhibitor.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **Hemagglutinin in;** **neuraminidaway** (Influenza): HA mediates entry; NA facilitates viral release. *(First Aid p.187, Microbiology)*
+- **Sudden shift vs gradual drift** (Influenza): Shift reassortment; drift point mutations. *(First Aid p.187, Microbiology)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

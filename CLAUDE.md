@@ -41,6 +41,10 @@ See `Other/Next-Block Blueprint.md` for full templates. Avoid duplicating conten
 - Visual extraction & quizzes: `lecture-visual-extractor` (or `rls-picture-quiz-extractor`), `pictures-by-lecture`, `build-medical-picture-quiz`, `build-standalone-exam-quiz-v2`, `quiz-question-quality-audit`. (`web-image-gathering` is opt-in only.)
 - See `Other/Production/Skill Integration/Skillshare Patch and Consolidation Guide.md` for global skill alignment.
 
+## Mnemonics
+- Full First Aid 2023 and GuruPrep mnemonic lists live in `<System>/Study Material/Mnemonics/<System> - Mnemonics.md` (and `Other/Mnemonics/Vault - Mnemonics - General Topics.md` for topics with no system folder). Every row has a source tag.
+- Lecture notes may carry a `## Mnemonics` section (≤5 entries, source-tagged). `vault-complete` step 7 adds it for new lectures. Source library: `~/Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
+
 ## Git & Obsidian boundaries
 - This directory is a Git repository (`.gitignore` excludes heavy media/binaries and volatile Obsidian state). Commit clean milestones when requested.
 - Move/rename notes through Obsidian's link-aware FileManager/CLI when live; never bulk-rewrite historical blocks unless requested.

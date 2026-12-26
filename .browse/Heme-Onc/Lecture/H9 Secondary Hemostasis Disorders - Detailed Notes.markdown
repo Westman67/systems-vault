@@ -92,6 +92,13 @@ TMAs generate platelet-rich hyaline microthrombi that shear RBCs into **schistoc
 
 - Other acquired disorders: HLH (severe coagulopathy + hypofibrinogenemia), **nephrotic syndrome** (urinary antithrombin III loss alongside albumin $\rightarrow$ thrombosis), and protein-losing enteropathy (GI loss of Proteins C/S and ATIII $\rightarrow$ thrombosis).
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+
+- **Enteric baKteria;** **antibiotiKs** (Vitamin K): Gut bacteria synthesize vitamin K; antibiotics may reduce it. *(First Aid p.440, Hematology and oncology)*
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

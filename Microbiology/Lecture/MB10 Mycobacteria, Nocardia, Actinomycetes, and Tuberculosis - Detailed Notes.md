@@ -96,6 +96,14 @@ Over `30` environmental **MOTT** species live in soil and water with no person-t
 | Syndromes | Immunocompromised (Th1 defect): lung abscesses, **mycetoma**, **CNS abscess** | **50% cervicofacial** jaw abscesses/sinuses; single hematogenous brain abscess |
 | Treatment | **TMP–SMX** (+ cephalosporin or **amikacin** if severe) | **Penicillins** + surgical drainage/debridement |
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+
+- **SNAP** (Nocardia vs Actinomyces): Sulfonamide for Nocardia; Actinomyces penicillin. *(First Aid p.158, Microbiology)*
+- **Sulfur granules** (Actinomyces): Yellow granules in draining sinus tracts. *(First Aid p.158, Microbiology)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

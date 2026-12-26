@@ -8,6 +8,7 @@
 > **📘 Module setup**
 >
 > The `Microbiology` module unites **bacteriology, antimicrobial pharmacology & resistance, clinical microbiology labs (`Labs 2–6`), mycology, parasitology, virology, antivirals, STIs, and integrated infectious diseases (`MB1`–`MB38`)** distilled from Year 1 Semester 2 `ID&HD`. All **38 canonical notes**, **7 Condition Comparators**, **6 Class Drug Cards**, **8 Integration Pathways**, **22 WebP diagrams**, and **38 SHA-256 manifests** live inside `Microbiology/`.
+- **Mnemonics (First Aid 2023 + GuruPrep):** [Microbiology Mnemonics](Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown)
 
 ## Start here (Step 1 & Cumulative Review)
 

@@ -458,3 +458,9 @@
 - [R19 Clinical Gyn Primary and Secondary Amenorrhea](R19%20Clinical%20Gyn%20Primary%20and%20Secondary%20Amenorrhea%20-%20Detailed%20Notes.markdown)
 - [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+
+- **Hypertensive Moms Love Nifedipine** (Hypertension in pregnancy): Hydralazine, Methyldopa, Labetalol, Nifedipine. *(First Aid p.682, Reproductive)*

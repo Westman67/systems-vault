@@ -82,6 +82,13 @@
 > 3. 41-year-old woman with paresthesias, clumsiness, Hb 6.8, **MCV 99**, low B12 (42), ↑MMA, low ferritin -> **Combined Vitamin B12 deficiency and iron deficiency anemia** (consider chronic antacid/PPI use).
 > 4. RA patient on methotrexate developing macrocytic anemia -> **Impaired DNA synthesis**.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+
+- **MMA fighter kicked in the head** (Vitamin B12 deficiency): Increased methylmalonic acid and neurologic abnormalities in B12 deficiency. *(GuruPrep p.317, Hematology)*
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

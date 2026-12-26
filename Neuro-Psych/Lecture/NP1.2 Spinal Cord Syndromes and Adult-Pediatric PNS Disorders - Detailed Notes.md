@@ -131,6 +131,14 @@ The **motor unit** comprises one anterior horn alpha motor neuron plus all skele
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+
+- **Five Ds** (Botulism): Dysarthria, Descending flaccid paralysis, Dysphagia, Deep tendon reflexes absent, Diplopia. *(GuruPrep p.110, Neurology & special senses)*
+- **Glove and stocking** (Polyneuropathy): Distal symmetric sensory distribution. *(GuruPrep p.107, Neurology & special senses)*
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]

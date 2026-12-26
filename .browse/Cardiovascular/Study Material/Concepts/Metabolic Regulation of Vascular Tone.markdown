@@ -14,8 +14,7 @@ regulation and to tissue hormones/autacoids.
 
 This is one of the five regulatory systems the lecture asks you to be able to describe, alongside
 sympathetic ([Adrenergic Receptors in Vascular Smooth Muscle](Adrenergic%20Receptors%20in%20Vascular%20Smooth%20Muscle.markdown)), parasympathetic, hormonal, and
-tissue hormones/autacoids including [endothelium-derived
-mediators](Endothelium-Derived%20Relaxing%20Factors.markdown).
+tissue hormones/autacoids including [endothelium-derived mediators](Endothelium-Derived%20Relaxing%20Factors.markdown).
 
 The block objectives return to metabolic control later, under **Microcirculation** — functional and
 reactive hyperemia, autoregulation, and coronary flow regulation.

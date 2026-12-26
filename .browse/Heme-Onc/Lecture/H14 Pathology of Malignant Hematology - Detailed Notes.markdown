@@ -165,6 +165,16 @@
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+
+- **Three Ts** (Adult T-cell leukemia/lymphoma): HTLV-1 endemic regions: Tokyo/Japan, Togo/West Africa, Trinidad/Caribbean. *(GuruPrep p.335, Hematology)*
+- **Flower cell** (Adult T-cell leukemia/lymphoma): Multilobulated nuclei on peripheral smear. *(GuruPrep p.335, Hematology)*
+- **2 owl eyes × 15 = 30** (Hodgkin lymphoma): Reed-Sternberg CD15+, CD30+. *(First Aid p.455, Hematology and oncology)*
+- **Owl eyes** (Hodgkin lymphoma): Reed-Sternberg nucleoli. *(First Aid p.455, Hematology and oncology)*
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

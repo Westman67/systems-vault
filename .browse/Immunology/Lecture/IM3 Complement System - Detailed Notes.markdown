@@ -74,6 +74,14 @@ Complement requires tight positive (Factor B, Factor D, Properdin on the alterna
 
 - Clinical Case — Terminal MAC Defect (C8 Deficiency): A **19-year-old male** presents to the ER with severe headache, confusion, stiff neck, fever, hypotension, tachycardia, and a **rash**, with a prior episode of **meningitis** in high school. Workup reveals **C8 deficiency** — a **Late-stage** complement defect preventing **MAC (C5b-9)** assembly and predisposing to recurrent ***Neisseria meningitidis*** bacteremia/meningitis.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Immunology - Mnemonics](../Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown).
+
+- **General Motors makes classic cars** (Complement): IgG and IgM trigger classical pathway. *(First Aid p.125, Immunology)*
+- **A = anaphylaxis;** **B binds bacteria** (Complement): C3a/C4a/C5a anaphylatoxins; C3b opsonization. *(First Aid p.125, Immunology)*
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

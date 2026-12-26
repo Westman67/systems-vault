@@ -17,8 +17,7 @@ cssclasses:
 ---
 # Vascular Function Curve
 
-**The relationship between [[Cardiac Output|cardiac output]] and [[Central Venous Pressure|central venous
-pressure]] — how much CVP results from a given CO.**
+**The relationship between [[Cardiac Output|cardiac output]] and [[Central Venous Pressure|central venous pressure]] — how much CVP results from a given CO.**
 
 > [!important] Which variable is which
 > On the standalone curve, **CO is the independent variable and CVP is the dependent variable.** The guide

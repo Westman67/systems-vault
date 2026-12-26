@@ -11,6 +11,7 @@ cssclasses:
 
 > [!info] Module setup
 > The Reproductive module is the second module of the Renal–Reproduction–Endocrine course (Academic Year 2026–27) and runs Oct 28 to Nov 19, 2026. It covers female and male HPG physiology, menstrual cycle and menopause, pregnancy and neonatal transition, GU/GYN/breast embryology and histology, GYN/GU/placental/breast pathology, primary and secondary amenorrhea, hypertension in pregnancy, reproductive and urologic pharmacology, GYN/GU oncology, and GU radiology. All **36 processed units** (`R0`–`R33` including `R14.1` and `R14.2`, plus `RX`) are source-verified and integrated across the Comprehensive Study Guide, Condition Comparators, Drug/Hormone Comparators, Emphasized Exam Content, and Integration layers.
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Repro/Study Material/Mnemonics/Repro - Mnemonics|Repro Mnemonics]]
 
 ## Start here (Step 1 & Cumulative Review)
 

@@ -1424,6 +1424,13 @@ opening; the **AV node** in the **interatrial septum near the coronary sinus ope
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+
+- **Ca opens firsT** (Pacemaker action potential): T-type calcium channels contribute to early pacemaker depolarization; L-type channels drive phase 0. *(GuruPrep p.176, Cardiology)*
+
 ## Navigation
 
 - [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]

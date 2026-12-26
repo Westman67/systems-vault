@@ -487,6 +487,9 @@ PD is a prion-like **α-synucleinopathy** (Lewy bodies appear in fetal nigral gr
 
 **Common trap:** Always screen **Huntington disease** patients for **suicidality**—especially when prescribing **VMAT2 inhibitors**—and remember that **dextromethorphan + quinidine** treats **pseudobulbar affect** while **baclofen/tizanidine** treat spasticity in ALS (`NP2.11`).
 
+> [!tip] First Aid repeat-expansion recall cue (paraphrased)
+> **CAG → Huntington disease; CTG → myotonic dystrophy; CGG → Fragile X.** Match the repeat to the syndrome before using anticipation as a clue. *(First Aid for the USMLE Step 1, 2023, vol. 1, p. 61.)*
+
 *Further reading:* [[Neuro-Psych/Lecture/NP2.9 Extrapyramidal Motor Function and Basal Ganglia - Detailed Notes|NP2.9 Detailed Notes]] · [[Neuro-Psych/Lecture/NP2.10 Parkinson Disease and Huntington Disease - Detailed Notes|NP2.10 Detailed Notes]] · [[Neuro-Psych/Lecture/NP2.11 Parkinson and Neurodegenerative Pharmacology - Detailed Notes|NP2.11 Detailed Notes]] · [[Neuro-Psych/Study Material/Drugs/Antipsychotics, EPS, NMS, and Movement Disorder Pharmacology|Movement Pharm Card]]
 
 ---

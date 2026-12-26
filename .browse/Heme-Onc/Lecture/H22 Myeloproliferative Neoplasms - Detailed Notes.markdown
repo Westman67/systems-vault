@@ -109,6 +109,13 @@
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+
+- **Bone marrow cries** (Myelofibrosis): Teardrop erythrocytes. *(First Aid p.459, Hematology and oncology)*
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

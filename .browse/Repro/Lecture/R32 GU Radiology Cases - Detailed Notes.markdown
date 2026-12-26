@@ -468,3 +468,12 @@
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Repro%20-%20Running%20Study%20Guide.markdown)
 - [Repro Pathology topic](../Other/Study%20Material/Topics/Repro%20-%20Pathology.markdown), [Repro Clinical topic](../Other/Study%20Material/Topics/Repro%20-%20Clinical.markdown), and [Repro Physiology topic](../Other/Study%20Material/Topics/Repro%20-%20Physiology.markdown)
 - [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+
+- **TERRORtoma** (Teratoma): Tumor can contain tissues derived from multiple germ layers. *(GuruPrep p.76, Reproduction)*
+- **Powder burns, chocolate cysts** (Endometriosis): Dark pelvic implants and ovarian endometriomas. *(First Aid p.688, Reproductive)*
+- **Globular boggy uterus** (Adenomyosis): Endometrial glands/stroma in myometrium. *(First Aid p.688, Reproductive)*
+- **Bell clapper** (Testicular torsion): Anatomic deformity allowing rotation. *(First Aid p.691, Reproductive)*

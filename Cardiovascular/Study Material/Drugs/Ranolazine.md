@@ -40,8 +40,7 @@ hydrolysis and cardiac function.
 potassium current (I<sub>Kr</sub>)**, **prolonging the QT interval**. See
 [[Delayed Rectifier Potassium Current (IK)]] for the underlying current.
 
-*(Mentioned alongside, for contrast: **ivabradine** blocks the [[Funny Current (If)|funny
-channel]] and lowers heart rate without reducing contractility — useful when β-blockers can't be
+*(Mentioned alongside, for contrast: **ivabradine** blocks the [[Funny Current (If)|funny channel]] and lowers heart rate without reducing contractility — useful when β-blockers can't be
 used, though not detailed further in this lecture. **Nicorandil**, a potassium-channel-acting
 antianginal, was also named as an emerging option but not covered in depth.)*
 

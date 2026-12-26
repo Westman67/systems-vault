@@ -6,7 +6,7 @@
 <p align="center">
   <img alt="lectures" src="https://img.shields.io/badge/lectures-339-6366f1?style=for-the-badge">
   <img alt="systems" src="https://img.shields.io/badge/systems-9-0ea5e9?style=for-the-badge">
-  <img alt="notes" src="https://img.shields.io/badge/study%20notes-1,333-14b8a6?style=for-the-badge">
+  <img alt="notes" src="https://img.shields.io/badge/study%20notes-1,342-14b8a6?style=for-the-badge">
   <img alt="figures" src="https://img.shields.io/badge/figures-4,023-f59e0b?style=for-the-badge">
   <img alt="Obsidian" src="https://img.shields.io/badge/made%20with-Obsidian-7c3aed?style=for-the-badge&logo=obsidian&logoColor=white">
 </p>
@@ -106,6 +106,7 @@ A curated subset of figures (863 of about 4,023 WebP images) is tracked in Git s
 
 - Keep the repository **private**; invite only collaborators authorized to view the underlying course-derived work.
 - Open pull requests for broad structural changes.
+- Pull requests that change Markdown or publishing inputs run publishing tests and verify generated `README.md`, `.browse/`, and media-allowlist outputs are current.
 - Do not commit source PDFs, credentials, installed plugins or personal workspace state.
 - Run the vault verifier and `git diff --check` before merging.
 

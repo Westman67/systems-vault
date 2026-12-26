@@ -256,3 +256,11 @@
 - [R24 Pharmacology Therapy for GU Disorders](R24%20Pharmacology%20Therapy%20for%20GU%20Disorders%20-%20Detailed%20Notes.markdown)
 - [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+
+- **Estradiol two ovaries** (Estrogen): Estradiol primary ovarian estrogen. *(First Aid p.670, Reproductive)*
+- **Progesterone pro-gestation;** **prolactin pro-lactation** (Hormones): Progesterone supports gestation; prolactin stimulates milk synthesis. *(First Aid p.670, Reproductive)*
+- **AD = adrenal;** **A-E aromatase** (Androgen synthesis): Androstenedione adrenal; aromatase converts androgens to estrogens. *(First Aid p.675, Reproductive)*

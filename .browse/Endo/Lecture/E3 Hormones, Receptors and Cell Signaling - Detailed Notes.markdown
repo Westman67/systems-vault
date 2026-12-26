@@ -470,3 +470,10 @@ flowchart TD
 - [EX.3 General Principles Brick](EX%20RXBricks/EX.3%20General%20Principles%20of%20Endocrinology%2C%20Receptors%20and%20Hormone%20Action%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **GET a JAKed PIG** (JAK-STAT): G-CSF, EPO, TPO, Prolactin, Immunomodulatory cytokines, GH. *(First Aid p.362, Endocrine)*
+- **GROWTH** (Receptor tyrosine kinases): Growth factors (e.g., EGF, PDGF, VEGF) and insulin. *(GuruPrep p.250, Endocrinology)*

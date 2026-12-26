@@ -67,8 +67,7 @@ unusually careful about the limits of EF as a contractility index:
 > 3. Despite these, *"the EF is a reasonable index of contractility as a first approximation and it has
 >    widespread clinical use."*
 
-The load-independent alternative is the **slope of the [[End-Systolic Pressure-Volume Relationship|ESPVR /
-E<sub>max</sub>]] line**, which an isolated preload change does not move at all.
+The load-independent alternative is the **slope of the [[End-Systolic Pressure-Volume Relationship|ESPVR / E<sub>max</sub>]] line**, which an isolated preload change does not move at all.
 
 See [[Ventricular Volumes and Reserves]] for the volumes EF is built from.
 

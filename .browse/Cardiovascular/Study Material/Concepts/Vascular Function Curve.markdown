@@ -4,8 +4,7 @@
 <sub>Cardiovascular</sub>
 
 
-**The relationship between [cardiac output](Cardiac%20Output.markdown) and [central venous
-pressure](Central%20Venous%20Pressure.markdown) — how much CVP results from a given CO.**
+**The relationship between [cardiac output](Cardiac%20Output.markdown) and [central venous pressure](Central%20Venous%20Pressure.markdown) — how much CVP results from a given CO.**
 
 > [!IMPORTANT]
 > **⭐ Which variable is which**

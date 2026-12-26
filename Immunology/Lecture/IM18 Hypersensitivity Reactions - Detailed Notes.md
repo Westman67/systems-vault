@@ -130,6 +130,16 @@ Rising allergy prevalence in developed nations reflects two complementary evolut
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology - Mnemonics]].
+
+- **ABCD** (Hypersensitivity): Anaphylactic/atopic I; antiBody II; Complex III; Delayed IV. *(First Aid p.131, Immunology)*
+- **4 Ts** (Type IV hypersensitivity): T cells, Transplant rejection, TB skin test, Touch/contact dermatitis. *(First Aid p.132, Immunology)*
+- **First and fast** (Type I hypersensitivity): Immediate IgE-mediated reaction. *(First Aid p.131, Immunology)*
+- **Three things stuck together** (Type III hypersensitivity): Antigen, antibody and complement in immune complexes. *(First Aid p.132, Immunology)*
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

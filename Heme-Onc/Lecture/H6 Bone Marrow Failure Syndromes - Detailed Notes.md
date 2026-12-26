@@ -86,6 +86,13 @@ First described by **Paul Ehrlich (1885)** in benzene-exposed workers, aplastic 
 > 3. 25-year-old with 4 months of pancytopenia, macrocytosis, low retics, and negative PNH + negative inherited BMF workup -> **Autoimmune acquired aplastic anemia**.
 > 4. Absent **CD55 and CD59** on flow cytometry reflects a ***PIGA*** mutation (PNH).
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc - Mnemonics]].
+
+- **Reducing Volume From Inside Diaphysis** (Aplastic anemia): Radiation, Viral agents, Fanconi, Idiopathic immune, Drugs. *(First Aid p.448, Hematology and oncology)*
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]

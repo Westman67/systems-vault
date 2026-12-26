@@ -88,6 +88,13 @@ Ask directly about suicidal ideation before discharge (e.g., an unkempt older wi
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+
+- **SAD PERSONS** (Suicide risk): Sex, Age, Depression, Prior attempt, Ethanol/drugs, Rational thinking loss, Sickness, Organized plan, No support, Stated intent. Historical exam mnemonic, not standalone clinical risk assessment. *(First Aid p.601, Psychiatry)*
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]

@@ -540,3 +540,10 @@
 - [EX.7 Calcium and Phosphate Metabolism](EX%20RXBricks/EX.7%20Calcium%20and%20Phosphate%20Metabolism%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **Tones down calcium;** **keeps in bones** (Calcitonin): Inhibits osteoclast-mediated resorption. *(First Aid p.358, Endocrine)*
+- **CalciTONin TONES down calcium** (Calcitonin): Opposes osteoclast-mediated resorption, lowers calcium. *(GuruPrep p.261, Endocrinology)*

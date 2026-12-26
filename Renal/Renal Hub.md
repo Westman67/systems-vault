@@ -11,6 +11,7 @@ cssclasses:
 
 > [!info] Module setup
 > The Renal module is the first module of the Renal–Reproduction–Endocrine course (Year 2). It covers renal histology, fluid compartments and EABV, glomerular filtration and autoregulation, tubular solute and countercurrent handling, ADH/aldosterone, acid–base regulation and RTA, diuretics, glomerular/tubulointerstitial/vascular/cystic-congenital pathology, divalent cations and CKD-MBD, nephrolithiasis and urologic malignancies, and dialysis. All **41 processed lectures (`R1`–`R41`)** are source-verified (with `R40` handout-only complete and `R22.2` embryology excluded as supplemental) and integrated across the Comprehensive Study Guide, Condition Comparators, Drug Comparator, Lectures in One Minute, Emphasized Exam Content, and 11 Integration pathways.
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Renal/Study Material/Mnemonics/Renal - Mnemonics|Renal Mnemonics]]
 
 ## Start here (Step 1 & Cumulative Review)
 

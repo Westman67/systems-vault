@@ -746,3 +746,9 @@
 - [EX.6 All About the Thyroid](EX%20RXBricks/EX.6%20All%20About%20the%20Thyroid%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **4 Ps** (Thyroid storm): Propranolol, PTU, Prednisolone/glucocorticoid, Potassium iodide (order matters). *(First Aid p.367, Endocrine)*

@@ -1163,3 +1163,12 @@
 - [E24 Physiology of the Adrenal Glands](E24%20Physiology%20of%20the%20Adrenal%20Glands%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **Rule of 10s** (Pheochromocytoma): Historical approximate figures for malignant, bilateral, extra-adrenal, calcified, childhood tumors; outdated estimates. *(First Aid p.376, Endocrine)*
+- **5 Ps** (Pheochromocytoma): Pressure, Pain/headache, Perspiration, Palpitations, Pallor. *(First Aid p.376, Endocrine)*
+- **N neural crest, normotensive, NSE, N-myc** (Neuroblastoma): Classic differentiating cues versus pheochromocytoma (BP may rise). *(First Aid p.375, Endocrine)*
+- **MA:** **mineralocorticoids / androgens** (Congenital adrenal hyperplasia): 11β: mineralocorticoid effect ↑, androgen ↑; 17α: mineralocorticoid effect ↑, androgen ↓; 21: mineralocorticoid ↓, androgen ↑. *(GuruPrep p.255, Endocrinology)*

@@ -93,6 +93,16 @@ Because HD involves excessive striatal dopaminergic signaling, chorea treatment 
 | Psychiatric & psychosis profile | ~40% mood; visual hallucinations; **ONLY quetiapine/clozapine/pimavanserin safe** | 30–70% mood (HIGH SUICIDE RISK); auditory/paranoid psychosis; **standard antipsychotics safe** |
 | Motor pharmacotherapy | Increase DA (carbidopa-levodopa, DA agonists) | Decrease DA (**VMAT2 inhibitors**, D2 blockers) |
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+
+- **TRAP;** **Parkinsynuclein** (Parkinson disease): Tremor, Rigidity, Akinesia/bradykinesia, Postural instability; α-synuclein. *(First Aid p.557, Neurology and special senses)*
+- **Hunt four letters;** **CAG** (Huntington disease): Chr4 HTT; caudate loss of ACh and GABA. *(First Aid p.557, Neurology and special senses)*
+- **TRAPS** (Parkinson disease): Tremor, Rigidity, Akinesia, Postural instability, Shuffling gait/Small handwriting. *(GuruPrep p.95, Neurology & special senses)*
+- **Hunter Gasping** (Huntington disease): GABA and acetylcholine decrease (classic exam association). *(GuruPrep p.133, Psychiatry)*
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)

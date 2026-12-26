@@ -780,3 +780,9 @@ cssclasses:
 - [[E29 Medical Treatment of Diabetes - Detailed Notes|E29 Medical Treatment of Diabetes]]
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+
+- **2 regulates INsulIN** (Insulin secretion): α2 inhibits; β2 stimulates insulin release. *(First Aid p.359, Endocrine)*

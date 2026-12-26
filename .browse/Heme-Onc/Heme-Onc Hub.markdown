@@ -8,6 +8,7 @@
 > **📘 Module setup**
 >
 > The Hematology and Neoplasia (`Heme-Onc`) module is a Year 1 Semester 2 foundational–clinical block sequencing benign hematology before hematologic and solid-tumor malignancy. It spans CBC/anemia diagnostics, bone marrow failure syndromes, primary and secondary hemostasis, thrombophilia and antithrombotics, transfusion medicine, leukemias, lymphomas, plasma cell dyscrasias, myeloproliferative neoplasms, carcinogenesis, radiobiology, inherited cancer predisposition syndromes, and oncology pharmacology. All **26 sessions (`H1`–`H26`)** live in `Heme-Onc/Lecture/` alongside **6 Condition Comparators**, **5 Class Drug Cards**, **6 Integration Pathways**, **27 WebP diagrams**, and **26 SHA-256 manifests** (*History of Medicine / `HoM` excluded by vault scope*).
+- **Mnemonics (First Aid 2023 + GuruPrep):** [Heme-Onc Mnemonics](Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown)
 
 ## Start here (NBME & Step 1 Review)
 

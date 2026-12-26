@@ -72,6 +72,17 @@ Short, plump, environmental non-fermenter and occasional colonizer; forms the "A
 - Molecular pathogenesis: Colonizes ciliated tracheal/upper-airway epithelium using filamentous hemagglutinin (FHA, binds galactose in membrane **sulfatides**), **pertactin**, and **pili**, impairing ciliary clearance. Pertussis toxin (`AB` exotoxin) binds **lactosylceramide** on ciliated cells (`S2` B-subunit) and ADP-ribosylates `Gi` (A-subunit), elevating intracellular cAMP to drive ion/fluid loss, **thick mucus**, and lymphocytosis.
 - Vaccine evolution & waning immunity: Legacy **whole-cell pertussis** (inactivated bacteria carrying innate **LPS** and **peptidoglycan** adjuvants that strongly stimulate initial immunity) cut US incidence **`>99%`** (`>200,000` → `~1,000/yr`) at the price of severe reactogenicity. Modern acellular vaccines (**`DTaP`**, **`Tdap`** booster; `3` early formulations) combine **pertussis toxoid** + FHA ± pertactin/pili with a milder adjuvant; alongside vaccine hesitancy, **rapidly waning immunity** (resurgence in `13–14`-year-olds despite an `11–12` yr booster, briefly interrupted by COVID-19 masking) sustains periodic outbreaks.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **100-day cough** (Pertussis): Prolonged paroxysmal cough. *(First Aid p.151, Microbiology)*
+- **Catarrhal coryza;** **paroxysmal whoop** (Pertussis): Stages of pertussis. *(First Aid p.162, Microbiology)*
+- **Aeruginosa aerobic** (Pseudomonas): Obligate aerobe (can respire anaerobically with appropriate acceptors). *(First Aid p.162, Microbiology)*
+- **PSEUDOMONAS** (Pseudomonas): Pneumonia, Sepsis, Ecthyma, UTI, Diabetes, Osteomyelitis, Mucoid capsule, Otitis externa, Nosocomial, Addiction/injection use, Skin. *(First Aid p.162, Microbiology)*
+- **Silver helmet, charcoal campfire, iron dagger, missing sister** (Legionella): Silver stain; BCYE agar with cysteine and iron. *(First Aid p.162, Microbiology)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

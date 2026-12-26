@@ -737,3 +737,11 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 - [[EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors - Detailed Notes|EX.9 Multiple Endocrine Neoplasia Syndromes and Neuroendocrine Tumors]]
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+
+- **3 Cs** (Medullary thyroid carcinoma): C cells, Calcitonin, Congo red amyloid. *(First Aid p.368, Endocrine)*
+- **MENACED** (Medullary thyroid carcinoma): MEN2 association, C-cell origin, calcitonin/amyloid; RET alterations. *(GuruPrep p.258, Endocrinology)*
+- **P prevalent, palpable nodes** (Papillary thyroid carcinoma): Common thyroid malignancy with lymphatic spread. *(First Aid p.368, Endocrine)*

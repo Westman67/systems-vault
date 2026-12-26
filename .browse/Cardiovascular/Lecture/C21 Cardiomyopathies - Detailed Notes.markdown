@@ -333,6 +333,14 @@ See C21 Professor Slide Visual Atlas for all 41 meaningful professor pages in so
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+
+- **PLEASE Help** (Restrictive cardiomyopathy): Postradiation, Löffler, Endocardial fibroelastosis, Amyloid, Sarcoid, Hemochromatosis. *(First Aid p.336, Cardiovascular)*
+- **ABCCCDD** (Dilated cardiomyopathy): Alcohol, Beriberi, Coxsackievirus, Cocaine, Chagas, Daunorubicin, Doxorubicin. *(GuruPrep p.187, Cardiology)*
+
 ## Navigation
 
 - [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)

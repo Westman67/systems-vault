@@ -16,6 +16,7 @@ cssclasses:
 
 - **High-yield final review:** [[Endo - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Endo/Study Material/Study Guide/Endo - Emphasized Exam Content|Emphasized Exam Content]] · [[Endo - Lectures in One Minute|Lectures in One Minute]]
 - **Side-by-side comparators:** [[Endo - Condition Comparators|Condition Comparators]] · [[Endo - Drug Comparator|Drug Comparator]] · [[Endo - Hormone Comparator|Hormone Comparator]] · [[Endo - Conditions Quick HY Review|Conditions Quick HY Review]]
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Endo/Study Material/Mnemonics/Endo - Mnemonics|Endo Mnemonics]]
 - **Completed topic & concept roll-ups:** [[Endo - Physiology - Completed|Physiology]] · [[Endo - Pathology - Completed|Pathology]] · [[Endo - Pharmacology - Completed|Pharmacology]] · [[Endo - Diagnostics - Completed|Diagnostics]] · [[Endo - Clinical - Completed|Clinical]] · [[Endo/Study Material/Concepts/Completed/Endo Concepts - Completed|Completed Concepts]] · [[Endo/Study Material/Drugs/Completed/Endo Drugs - Completed|Completed Drugs]]
 - **Integration pathways (Weeks 2–4):**
   - [[Endo/Study Material/Integration/SIADH, Diabetes Insipidus, and Water Balance Workup|SIADH, Diabetes Insipidus, and Water Balance Workup]]

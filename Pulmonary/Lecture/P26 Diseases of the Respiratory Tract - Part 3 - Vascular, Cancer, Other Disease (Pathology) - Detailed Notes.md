@@ -250,3 +250,9 @@ Explicitly framed by the lecturer as self-study/supplemental material meshing wi
 - [[How diffuse alveolar damage produces the phases and outcome of ARDS|Diffuse alveolar damage and ARDS]]
 - [[How pathology and imaging together diagnose and stage pulmonary thromboembolic disease and pulmonary hypertension|Integrated PE/PHTN approach]]
 - [[Pulmonary/Other/Study Material/Study Guide/Pulmonary - Running Study Guide#P26 — Diseases of the Respiratory Tract - Part 3 - Vascular, Cancer, Other Disease (Pathology)|Running Study Guide]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Pulmonary - Mnemonics]].
+
+- **S squamous/small central smoking** (Lung cancer): Typical central smoking-associated cancers. *(First Aid p.725, Respiratory)*

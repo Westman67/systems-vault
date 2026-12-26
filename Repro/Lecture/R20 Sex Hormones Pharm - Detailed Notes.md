@@ -766,3 +766,12 @@ flowchart TD
 - [[R13 Puberty and Transgender Health - Detailed Notes|R13 Puberty and Transgender Health]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **Estradiol two ovaries** (Estrogen): Estradiol primary ovarian estrogen. *(First Aid p.670, Reproductive)*
+- **Progesterone pro-gestation;** **prolactin pro-lactation** (Hormones): Progesterone supports gestation; prolactin stimulates milk synthesis. *(First Aid p.670, Reproductive)*
+- **HAVOCS** (Menopause): Hot flashes, Atrophy of Vagina, Osteoporosis, Coronary disease, Sleep disturbance. *(First Aid p.675, Reproductive)*
+- **TERMbutaline** (Tocolytics): Terbutaline can delay uterine contractions; nifedipine is another tocolytic example. *(GuruPrep p.62, Reproduction)*

@@ -99,6 +99,14 @@ Reoviridae (isolated by Albert Sabin in 1959) possess a double-layered naked ico
 
 <img src="../../../Microbiology/Other/Media/Sketchy-Norovirus-Caliciviridae.webp" alt="Sketchy-Norovirus-Caliciviridae">
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **Right Out The Anus** (Rotavirus): Fecal-oral spread/diarrhea. *(First Aid p.186, Microbiology)*
+- **PERCH** (Picornaviruses): Polio, Echo, Rhino, Coxsackie, HAV. *(First Aid p.185, Microbiology)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

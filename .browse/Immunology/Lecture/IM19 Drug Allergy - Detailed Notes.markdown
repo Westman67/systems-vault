@@ -113,6 +113,13 @@ Chronic exposure to **procainamide** (highest risk), **hydralazine**, isoniazid,
 
 *Arachidonic acid metabolism: COX-1 blockade by aspirin and non-selective NSAIDs shunts substrate toward 5-LOX cysteinyl leukotrienes (LTC4, LTD4, LTE4), driving bronchospasm and nasal polyposis in AERD.*
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Immunology - Mnemonics](../Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown).
+
+- **ABCD** (Hypersensitivity): Anaphylactic/atopic I; antiBody II; Complex III; Delayed IV. *(First Aid p.131, Immunology)*
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

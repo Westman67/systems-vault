@@ -62,8 +62,7 @@ Tests the [[Baroreceptor Reflex]]; compare the tilt-table test for [[Orthostatic
 
 A second, distinct bedside use beyond the autonomic-reflex test above: **as an auscultation
 maneuver.** Raised intrathoracic pressure lowers venous return/preload, which **decreases most
-murmurs** — except the two that are **chamber-size dependent**, **[[Mitral Valve Prolapse|mitral
-valve prolapse]]** and **HOCM**, which get **louder** as the smaller chamber brings the obstructing
+murmurs** — except the two that are **chamber-size dependent**, **[[Mitral Valve Prolapse|mitral valve prolapse]]** and **HOCM**, which get **louder** as the smaller chamber brings the obstructing
 structures closer together. See [[Heart Murmurs]].
 
 ## Appears in

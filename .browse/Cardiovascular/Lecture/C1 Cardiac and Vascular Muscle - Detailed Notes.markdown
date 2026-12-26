@@ -238,8 +238,7 @@ tetanize because its action potential is short. See [Tetanization](../Study%20Ma
 > [SR](../Study%20Material/Concepts/Sarcoplasmic%20Reticulum.markdown) / [TnC](../Study%20Material/Concepts/Troponin%20Complex.markdown)** relationships this lecture builds.
 >
 > **Topics with no direct First Aid Cardiovascular entry:** the **[intercalated disc](../Study%20Material/Concepts/Intercalated%20Disc.markdown)**,
-> **[gap junctions and connexins](../Study%20Material/Concepts/Gap%20Junctions%20and%20Connexins.markdown)**, the **[functional
-> syncytium](../Study%20Material/Concepts/Functional%20Syncytium.markdown)**, **[T-tubule](../Study%20Material/Concepts/T%20Tubule.markdown)/dyad architecture**, **[sarcomere](../Study%20Material/Concepts/Sarcomere.markdown) banding**, the
+> **[gap junctions and connexins](../Study%20Material/Concepts/Gap%20Junctions%20and%20Connexins.markdown)**, the **[functional syncytium](../Study%20Material/Concepts/Functional%20Syncytium.markdown)**, **[T-tubule](../Study%20Material/Concepts/T%20Tubule.markdown)/dyad architecture**, **[sarcomere](../Study%20Material/Concepts/Sarcomere.markdown) banding**, the
 > **[cross-bridge cycle](../Study%20Material/Concepts/Cross-Bridge%20Cycle.markdown)**, **[sliding filament](../Study%20Material/Concepts/Sliding%20Filament%20Mechanism.markdown)**,
 > **[SERCA](../Study%20Material/Concepts/SERCA.markdown)**, **[phospholamban](../Study%20Material/Concepts/Phospholamban.markdown)** as a named protein, **[RyR](../Study%20Material/Concepts/Ryanodine%20Receptor.markdown)**, and
 > **[the calcium transient](../Study%20Material/Concepts/Calcium%20Transient.markdown)**. **Follow the lecture for all of these** — First Aid treats
@@ -796,10 +795,8 @@ ventricular contractility.
 > AV block), **hyperkalemia as a poor-prognosis marker**, **hypokalemia as permissive for digoxin binding at
 > the K⁺ site**, and the **antidote** (normalise K⁺, pacer, anti-digoxin Fab, Mg²⁺).
 >
-> **Topics with no direct First Aid Cardiovascular entry:** the **[staircase
-> (Bowditch) phenomenon](../Study%20Material/Concepts/Staircase%20Phenomenon.markdown)**, **[lusitropy](../Study%20Material/Concepts/Lusitropy.markdown)** as a named property, **dP/dt** as an index,
-> **[the calcium transient](../Study%20Material/Concepts/Calcium%20Transient.markdown)**, and **[the force-velocity
-> relationship](../Study%20Material/Concepts/Force-Velocity%20Relationship.markdown)**. **Follow the lecture for these.**
+> **Topics with no direct First Aid Cardiovascular entry:** the **[staircase (Bowditch) phenomenon](../Study%20Material/Concepts/Staircase%20Phenomenon.markdown)**, **[lusitropy](../Study%20Material/Concepts/Lusitropy.markdown)** as a named property, **dP/dt** as an index,
+> **[the calcium transient](../Study%20Material/Concepts/Calcium%20Transient.markdown)**, and **[the force-velocity relationship](../Study%20Material/Concepts/Force-Velocity%20Relationship.markdown)**. **Follow the lecture for these.**
 
 
 #### What First Aid actually says
@@ -1369,9 +1366,7 @@ From the spoken lecture — the same mechanism is used in **pulmonary hypertensi
 > [Protein Kinase G](../Study%20Material/Concepts/Protein%20Kinase%20G.markdown).
 >
 > **Topics with no direct First Aid Cardiovascular entry:** **EDHF** and **H₂O₂** as a hyperpolarising
-> factor; **[EDRF](../Study%20Material/Concepts/Endothelium-Derived%20Relaxing%20Factors.markdown)** as a category; **[superoxide
-> and oxidant stress](../Study%20Material/Concepts/Superoxide%20and%20Oxidant%20Stress.markdown)**; **[α₂ and β₂ receptor subtypes on
-> VSM](../Study%20Material/Concepts/Adrenergic%20Receptors%20in%20Vascular%20Smooth%20Muscle.markdown)**; **[metabolic regulation](../Study%20Material/Concepts/Metabolic%20Regulation%20of%20Vascular%20Tone.markdown)** as a named mechanism; and
+> factor; **[EDRF](../Study%20Material/Concepts/Endothelium-Derived%20Relaxing%20Factors.markdown)** as a category; **[superoxide and oxidant stress](../Study%20Material/Concepts/Superoxide%20and%20Oxidant%20Stress.markdown)**; **[α₂ and β₂ receptor subtypes on VSM](../Study%20Material/Concepts/Adrenergic%20Receptors%20in%20Vascular%20Smooth%20Muscle.markdown)**; **[metabolic regulation](../Study%20Material/Concepts/Metabolic%20Regulation%20of%20Vascular%20Tone.markdown)** as a named mechanism; and
 > **PDE-5 as a mechanism** (sildenafil appears only as a label on the p. 322 map). **Follow the lecture for
 > these.**
 

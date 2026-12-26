@@ -432,6 +432,14 @@ cases are often labeled idiopathic in the lecturer's experience.
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+
+- **Pea COAT** (Pulsus paradoxus): Pericarditis, Croup, OSA, Asthma/COPD, Tamponade. *(First Aid p.338, Cardiovascular)*
+- **Swinging heart** (Pericardial effusion): Large effusion can produce electrical alternans. *(First Aid p.338, Cardiovascular)*
+
 ## Navigation
 
 - [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)

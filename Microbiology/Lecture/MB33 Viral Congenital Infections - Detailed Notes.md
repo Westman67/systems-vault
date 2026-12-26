@@ -119,6 +119,15 @@ A term infant is small for gestational age with jaundice, petechiae/purpura, hep
 - The lecture excludes syphilis because the baby has no rash (toxoplasmosis also lacks rash); rubella depends on maternal immune status, but epidemiologically **CMV** is most likely.
 - Send **CMV testing from saliva or urine**, plus tests for the other STORCH organisms.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+
+- **ToRCHHeS** (Congenital infections): Toxoplasma, Rubella, CMV, HIV, Herpes simplex, Syphilis. *(First Aid p.202, Microbiology)*
+- **Blueberry muffin rash** (Congenital rubella): Dermal extramedullary hematopoiesis. *(First Aid p.187, Microbiology)*
+- **Eye heart ruby earrings** (Congenital rubella): Cataracts, PDA, sensorineural deafness. *(First Aid p.202, Microbiology)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

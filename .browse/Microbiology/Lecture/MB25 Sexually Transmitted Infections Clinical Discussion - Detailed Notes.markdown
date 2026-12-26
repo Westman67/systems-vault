@@ -85,6 +85,13 @@ Classify every genital sore by **number, pain, purulence, edge quality, and lymp
   - Pregnancy rule: Hospitalize and desensitize to penicillin if allergic—doxycycline is contraindicated and penicillin is mandatory to prevent congenital syphilis.
 - Long-term STI risk reduction: Offer **HIV PrEP**, condoms/barrier education, and preventive vaccines: **Hepatitis B** (birth series), **HPV**, **meningococcal** (recommended for sexually active individuals, especially MSM), and **mpox**.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **Secondary systemic** (Syphilis): Systemic manifestations in secondary disease. *(First Aid p.166, Microbiology)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

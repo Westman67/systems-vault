@@ -12,6 +12,7 @@ cssclasses:
 
 > [!info] Module setup
 > The Neuroscience, Brain, and Behavior (`Neuro-Psych` / `LBB`) module bridges **Year 1 Semester 2 neuroanatomy, spinal/brainstem localization, stroke, CNS infection/demyelination, neurodevelopment, receptor/anesthetic pharmacology, and developmental/mood psychiatry (`Exam 1`: `NP1.1`–`NP1.10`)** directly into **motor/basal ganglia disease, neurodegeneration, epilepsy, special senses, sleep, headaches, neuro-oncology, neurocritical care, psychosis, trauma, FND, forensics, and substance-use toxicology (`Exam 2`: `NP2.1`–`NP2.33`)**. All **43 canonical notes**, **8 Condition Comparators**, **7 Class Drug Cards**, **8 Integration Pathways**, **72 WebP diagrams**, and **43 SHA-256 manifests** live inside `Neuro-Psych/`.
+- **Mnemonics (First Aid 2023 + GuruPrep):** [[Neuro-Psych/Study Material/Mnemonics/Neuro-Psych - Mnemonics|Neuro-Psych Mnemonics]]
 
 ## Start here (Step 1 & Cumulative Review)
 

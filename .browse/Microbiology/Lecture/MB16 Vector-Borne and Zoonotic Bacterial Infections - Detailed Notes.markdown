@@ -99,6 +99,14 @@ Tiny, non-encapsulated, non-motile Gram-negative coccobacilli infecting **erythr
 | *Bartonella quintana* (**Trench / 5-day fever**) | **Body louse feces** (no animal host); homeless/alcoholism; non-TLR4 LPS | Infects RBCs, erythroblasts, endothelium → recurrent `4–5 d` fevers + shin bone pain; HIV → **culture-negative endocarditis**, **bacillary angiomatosis** | Blood PCR (cannot separate *B. henselae*), serology. Rx: **doxycycline + gentamicin** (endocarditis); doxy or erythromycin × 3 mo (angiomatosis) |
 | *Bartonella henselae* (**Cat scratch disease**) | **Cat scratches/bites/fleas**; small pleomorphic Gram− rod | Endothelial infection; #3 pediatric FUO: papule + **suppurative adenopathy** (`7–60 d`), **Parinaud oculoglandular**, neuroretinitis, hepatosplenic; HIV **bacillary angiomatosis** | Clinical + serology (blood PCR/culture insensitive). Rx: **azithromycin** × 5 d (LN), + rifampin (hepatosplenic), rifampin + doxy × 4–6 wk (CNS/eye) |
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **Unpasteurized and undulant** (Brucella): Unpasteurized dairy, undulant fever. *(First Aid p.162, Microbiology)*
+- **Medusa head** (Bacillus anthracis): Colony pattern. *(First Aid p.156, Microbiology)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

@@ -8,6 +8,7 @@
 > **📘 Module setup**
 >
 > The Pulmonary module is the second block of the Year 2 Cardio–Pulmonary sequence. It covers respiratory histology and mechanics, lung volumes and spirometry, gas exchange and hypoxemia mechanisms, ventilatory control, chest imaging, sleep-disordered breathing, obstructive and restrictive lung diseases, pulmonary vascular disease and thoracic neoplasms, bacterial/viral/fungal pneumonias, upper-airway ENT and congenital anomalies, and acute respiratory failure. All **39 processed lectures (`P1`–`P40`, with `P22-23` combined)** are integrated across the Comprehensive Study Guide, Condition Comparators, Drug Comparator, Lectures in One Minute, Emphasized Exam Content, Completed Topics, and 14 Integration pathways. `P16` is complete through its explicit P38 case resolution, and `P40` is RLS-only complete.
+- **Mnemonics (First Aid 2023 + GuruPrep):** [Pulmonary Mnemonics](Study%20Material/Mnemonics/Pulmonary%20-%20Mnemonics.markdown)
 
 ## Start here (Step 1 & Cumulative Review)
 

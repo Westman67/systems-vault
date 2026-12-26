@@ -138,6 +138,13 @@ Visible light (300–800 nm) traverses cornea -> iris/pupil -> lens -> vitreous 
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+
+- **Rule of 4s;** **factors of 12 except 1 and 2** (Brainstem): 4 CN above pons (I–IV), 4 in pons region (V–VIII), 4 medulla region (IX–XII); medial nuclei III, IV, VI, XII. *(First Aid p.537, Neurology and special senses)*
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)

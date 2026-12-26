@@ -432,8 +432,7 @@ to a pro-arrhythmic inotrope.
 
 **Case C:** preload is very high (PCWP 38 — the patient can't breathe at this wedge pressure and is
 at risk of intubation), afterload is low (BP very low), and a **large V-wave (45)** on the wedge
-tracing — the systolic regurgitant wave — indicates **[[Mitral Regurgitation|mitral
-regurgitation]]**. This is a sick patient needing blood-pressure support (a pressor), inotropic
+tracing — the systolic regurgitant wave — indicates **[[Mitral Regurgitation|mitral regurgitation]]**. This is a sick patient needing blood-pressure support (a pressor), inotropic
 support, and — because the underlying valve lesion limits how far preload reduction alone can help
 — consideration of mechanical support (e.g. an intra-aortic balloon pump) or surgery. Treatment
 specifics are deferred to the Part 3 (HF treatment) session.

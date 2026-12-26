@@ -237,8 +237,7 @@ tetanize because its action potential is short. See [[Tetanization]].
 > [[Sarcoplasmic Reticulum|SR]] / [[Troponin Complex|TnC]]** relationships this lecture builds.
 >
 > **Topics with no direct First Aid Cardiovascular entry:** the **[[Intercalated Disc|intercalated disc]]**,
-> **[[Gap Junctions and Connexins|gap junctions and connexins]]**, the **[[Functional Syncytium|functional
-> syncytium]]**, **[[T Tubule|T-tubule]]/dyad architecture**, **[[Sarcomere|sarcomere]] banding**, the
+> **[[Gap Junctions and Connexins|gap junctions and connexins]]**, the **[[Functional Syncytium|functional syncytium]]**, **[[T Tubule|T-tubule]]/dyad architecture**, **[[Sarcomere|sarcomere]] banding**, the
 > **[[Cross-Bridge Cycle|cross-bridge cycle]]**, **[[Sliding Filament Mechanism|sliding filament]]**,
 > **[[SERCA]]**, **[[Phospholamban|phospholamban]]** as a named protein, **[[Ryanodine Receptor|RyR]]**, and
 > **[[Calcium Transient|the calcium transient]]**. **Follow the lecture for all of these** — First Aid treats
@@ -769,10 +768,8 @@ ventricular contractility.
 > AV block), **hyperkalemia as a poor-prognosis marker**, **hypokalemia as permissive for digoxin binding at
 > the K⁺ site**, and the **antidote** (normalise K⁺, pacer, anti-digoxin Fab, Mg²⁺).
 >
-> **Topics with no direct First Aid Cardiovascular entry:** the **[[Staircase Phenomenon|staircase
-> (Bowditch) phenomenon]]**, **[[Lusitropy|lusitropy]]** as a named property, **dP/dt** as an index,
-> **[[Calcium Transient|the calcium transient]]**, and **[[Force-Velocity Relationship|the force-velocity
-> relationship]]**. **Follow the lecture for these.**
+> **Topics with no direct First Aid Cardiovascular entry:** the **[[Staircase Phenomenon|staircase (Bowditch) phenomenon]]**, **[[Lusitropy|lusitropy]]** as a named property, **dP/dt** as an index,
+> **[[Calcium Transient|the calcium transient]]**, and **[[Force-Velocity Relationship|the force-velocity relationship]]**. **Follow the lecture for these.**
 
 
 #### What First Aid actually says
@@ -1314,9 +1311,7 @@ From the spoken lecture — the same mechanism is used in **pulmonary hypertensi
 > [[Protein Kinase G]].
 >
 > **Topics with no direct First Aid Cardiovascular entry:** **EDHF** and **H₂O₂** as a hyperpolarising
-> factor; **[[Endothelium-Derived Relaxing Factors|EDRF]]** as a category; **[[Superoxide and Oxidant Stress|superoxide
-> and oxidant stress]]**; **[[Adrenergic Receptors in Vascular Smooth Muscle|α₂ and β₂ receptor subtypes on
-> VSM]]**; **[[Metabolic Regulation of Vascular Tone|metabolic regulation]]** as a named mechanism; and
+> factor; **[[Endothelium-Derived Relaxing Factors|EDRF]]** as a category; **[[Superoxide and Oxidant Stress|superoxide and oxidant stress]]**; **[[Adrenergic Receptors in Vascular Smooth Muscle|α₂ and β₂ receptor subtypes on VSM]]**; **[[Metabolic Regulation of Vascular Tone|metabolic regulation]]** as a named mechanism; and
 > **PDE-5 as a mechanism** (sildenafil appears only as a label on the p. 322 map). **Follow the lecture for
 > these.**
 

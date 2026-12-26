@@ -599,3 +599,10 @@ flowchart TD
 - [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **Estradiol two ovaries** (Estrogen): Estradiol primary ovarian estrogen. *(First Aid p.670, Reproductive)*
+- **Mittel middle hurts** (Ovulation): Mittelschmerz ovulatory pain. *(First Aid p.671, Reproductive)*

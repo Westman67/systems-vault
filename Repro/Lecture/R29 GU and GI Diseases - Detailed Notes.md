@@ -430,3 +430,9 @@ flowchart TD
 - [[R16 GU Pathology II - Detailed Notes|R16 GU Pathology II]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **Powder burns, chocolate cysts** (Endometriosis): Dark pelvic implants and ovarian endometriomas. *(First Aid p.688, Reproductive)*

@@ -87,6 +87,13 @@ First isolated from human tonsillar adenoids (`1953`), adenoviruses encompass `>
   2. **Vectored vaccines**: Serotypes 4 & 7 and replication-defective 5, 26, and 35 carrying HIV, Ebola, and COVID-19 (AstraZeneca) antigens.
   3. **Oncolytic virotherapy**: **E1B-deleted adenoviruses** cannot block p53 in normal cells (abortive) and therefore selectively replicate in and lyse p53-deficient tumor cells.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+
+- **JC Junky Cerebrum;** **BK Bad Kidney** (Polyomaviruses): JC PML; BK nephropathy. *(First Aid p.182, Microbiology)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

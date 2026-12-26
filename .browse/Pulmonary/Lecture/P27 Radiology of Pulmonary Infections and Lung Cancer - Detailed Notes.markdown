@@ -135,3 +135,9 @@ No explicit negative study guidance was identified.
 - [Pulmonary - Diagnostics](../Other/Study%20Material/Topics/Pulmonary%20-%20Diagnostics.markdown)
 - [Pulmonary - Clinical](../Other/Study%20Material/Topics/Pulmonary%20-%20Clinical.markdown)
 - [Pulmonary - Pharmacology](../Other/Study%20Material/Topics/Pulmonary%20-%20Pharmacology.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Pulmonary - Mnemonics](../Study%20Material/Mnemonics/Pulmonary%20-%20Mnemonics.markdown).
+
+- **S squamous/small central smoking** (Lung cancer): Typical central smoking-associated cancers. *(First Aid p.725, Respiratory)*

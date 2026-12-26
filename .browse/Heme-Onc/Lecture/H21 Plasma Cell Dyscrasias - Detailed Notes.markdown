@@ -108,6 +108,16 @@
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+
+- **M spike;** **CRAB** (Multiple myeloma): Monoclonal paraprotein; hyperCalcemia, Renal dysfunction, Anemia, Bone lesions. *(First Aid p.457, Hematology and oncology)*
+- **CRAB** (Multiple myeloma): HyperCalcemia, Renal dysfunction, Anemia, Bone lesions. *(GuruPrep p.333, Hematology)*
+- **Macro = biggest IgM** (Waldenström): IgM monoclonal gammopathy/hyperviscosity. *(First Aid p.457, Hematology and oncology)*
+- **MACRO = largest Ig** (Waldenström macroglobulinemia): IgM monoclonal protein and hyperviscosity. *(GuruPrep p.333, Hematology)*
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

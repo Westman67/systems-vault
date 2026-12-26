@@ -128,6 +128,13 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+
+- **SUPERior** (Superego): Moral standards and conscience. *(GuruPrep p.128, Psychiatry)*
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]

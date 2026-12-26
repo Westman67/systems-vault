@@ -111,6 +111,14 @@ Across dementia progression, anxiety and depression predominate in early stages,
 
 Emerging tools include blood-based tau biomarker assays, APOE4 testing, and investigational ECT for refractory dementia agitation (not yet standard care).
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
+
+- **DIRE** (Dementia): Decline in cognitive function, Impairment, Rule out delirium, Exclude mental disorder. *(GuruPrep p.97, Neurology & special senses)*
+- **Delirium changes sensorium** (Delirium): Acute fluctuating attention/awareness. *(First Aid p.597, Psychiatry)*
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

@@ -100,6 +100,14 @@ Annual vaccination is recommended for **everyone `≥6 months`** (`40–60%` eff
 
 - H5N1 Highly Pathogenic Avian Influenza: Endemic in migratory waterfowl; causes `75–100%` poultry mortality (entire flocks culled; 10% US laying hens affected) and **~48% human mortality** (`954` cases / `464` deaths, 2003–2024). Recent US **dairy cattle** spillover sheds virus in **raw unpasteurized milk** and nasal secretions (`67` US human cases, `1` death in LA), with zero human-to-human transmission to date. Avoid sick birds and raw milk; cook poultry/eggs to 165°F.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+
+- **Hemagglutinin in;** **neuraminidaway** (Influenza): HA mediates entry; NA facilitates viral release. *(First Aid p.187, Microbiology)*
+- **Sudden shift vs gradual drift** (Influenza): Shift reassortment; drift point mutations. *(First Aid p.187, Microbiology)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

@@ -54,6 +54,8 @@ ICON = {"TIP": "💡", "NOTE": "📘", "IMPORTANT": "⭐", "WARNING": "⚠️", 
 def is_public(rel):
     if rel in EXCLUDE_FILES or os.path.basename(rel) in EXCLUDE_FILES:
         return False
+    if rel.startswith("Other/Mnemonics/"):
+        return rel.endswith(".md")
     if rel.startswith(("Other/", ".browse/", "docs/", ".git/", ".claudian/", ".obsidian/")):
         return False
     if any(p in "/" + rel for p in EXCLUDE_PARTS):

@@ -196,6 +196,17 @@ Because active muscle tension and length vary independently during isometric con
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+
+- **Rule of 4s;** **factors of 12 except 1 and 2** (Brainstem): 4 CN above pons (I–IV), 4 in pons region (V–VIII), 4 medulla region (IX–XII); medial nuclei III, IV, VI, XII. *(First Aid p.537, Neurology and special senses)*
+- **VPL vibration pain pressure proprioception light touch** (Thalamus): Somatic sensory relay from body. *(First Aid p.530, Neurology and special senses)*
+- **Very Pretty Makeup on Face** (Thalamus): VPM relays face sensation and taste. *(First Aid p.530, Neurology and special senses)*
+- **C5–6 pick up sticks;** **C7–8 lay them straight** (Spinal reflexes): Biceps/brachioradialis (C5–6), triceps (predominantly C7). *(GuruPrep p.111, Neurology & special senses)*
+- **L1–2 move testicles;** L3–4 kick the door; S1–2 buckle shoe; **S3–4 winks galore** (Spinal reflexes): Cremasteric, patellar, Achilles, anal wink respectively (root contribution varies). *(GuruPrep p.111, Neurology & special senses)*
+
 ## Navigation
 
 - Hub & Index: [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown) · [Neuro-Psych - Lecture Index](Neuro-Psych%20-%20Lecture%20Index.markdown)

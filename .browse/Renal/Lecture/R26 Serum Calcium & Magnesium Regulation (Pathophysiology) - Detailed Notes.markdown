@@ -232,3 +232,9 @@
 - [Renal Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown)
 - [Renal Conditions Study Review](../Study%20Material/Conditions/Renal%20-%20Conditions%20Study%20Review.markdown)
 - [Renal Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+
+- **Stones, bones, groans, thrones, psychiatric overtones** (Hypercalcemia): Classic hypercalcemic manifestations. *(First Aid p.631, Renal)*

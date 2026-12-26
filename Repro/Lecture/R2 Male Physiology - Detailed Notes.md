@@ -577,3 +577,11 @@ flowchart TD
 - [[Repro/Other/Study Material/Drugs/Repro Drug Index|Drug Index]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **S support/sensitive/sperm/FSH;** **Leydig LH** (Sertoli/Leydig): Sertoli nourish spermatogenesis and secrete inhibin B; Leydig LH stimulates testosterone. *(First Aid p.668, Reproductive)*
+- **Gonium going;** **zoon zooming** (Spermatogenesis): Spermatogonium precursor; spermatozoon mature mobile cell. *(First Aid p.669, Reproductive)*
+- **SEVEN UP** (Sperm path): Seminiferous tubules, Epididymis, Vas deferens, Ejaculatory duct, Nothing (placeholder), Urethra, Penis. *(GuruPrep p.73, Reproduction)*

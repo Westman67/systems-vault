@@ -627,8 +627,7 @@ See [Funny Current (If)](../Study%20Material/Concepts/Funny%20Current%20%28If%29
 - **Atropine** (muscarinic blocker) → **≈ 110–120 bpm** — inhibiting parasympathetic input **increases** HR
 - **Propranolol** (β-adrenergic blocker) → **≈ 50 bpm** — inhibiting sympathetic input **slightly
   decreases** HR
-- **Combined blockade → ≈ 100 bpm**, in **either order** — this is the **[intrinsic
-  heart rate](../Study%20Material/Concepts/Intrinsic%20Heart%20Rate.markdown)**
+- **Combined blockade → ≈ 100 bpm**, in **either order** — this is the **[intrinsic heart rate](../Study%20Material/Concepts/Intrinsic%20Heart%20Rate.markdown)**
 
 Rota's framing: *"Parasympathetic tone slows heart rate to 60–65. The advantage is that if you want to
 speed up your heart, you just withdraw the parasympathetic tone."*
@@ -1862,8 +1861,7 @@ Cardiac Output and Venous Return Practice Questions.
 - **(a) Arteriolar vasodilatation (reduced TPR)** in the **active muscles, heart and skin** circulations
 - **(b) Venoconstriction** — *"same effects as hypervolemia on the vascular function curve"*
 - **(c) Shifts in blood volume from the periphery towards the heart** due to the
-  **[skeletal muscle pump](../Study%20Material/Concepts/Skeletal%20Muscle%20Pump.markdown)** and **[respiratory
-  activity](../Study%20Material/Concepts/Respiratory%20Effects%20on%20Venous%20Return.markdown)**
+  **[skeletal muscle pump](../Study%20Material/Concepts/Skeletal%20Muscle%20Pump.markdown)** and **[respiratory activity](../Study%20Material/Concepts/Respiratory%20Effects%20on%20Venous%20Return.markdown)**
 
 *"All of this results in the altered vascular function curve (dashed line) with its **altered slope** (due
 to reduced TPR) and **right-shifted P<sub>mc</sub>** (now = **20 mmHg** in this example, due to venoconstriction).

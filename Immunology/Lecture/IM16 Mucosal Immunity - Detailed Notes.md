@@ -99,6 +99,13 @@ The mucosal immune system lines the GI tract, respiratory airways, conjunctiva, 
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Immunology - Mnemonics]].
+
+- **As** (Selective IgA deficiency): Asymptomatic, Airway/GI infections, Autoimmunity, Atopy, Anaphylaxis to IgA-containing blood products. *(First Aid p.135, Immunology)*
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

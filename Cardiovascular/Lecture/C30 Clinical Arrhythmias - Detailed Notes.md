@@ -368,6 +368,14 @@ Complete professor visual sequence: C30 Visual Coverage Map.
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+
+- **Sawtooth** (Atrial flutter): Flutter waves. *(First Aid p.332, Cardiovascular)*
+- **Saw-tooth** (Atrial flutter): Flutter waves on ECG. *(GuruPrep p.173, Cardiology)*
+
 ## Navigation
 
 - [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]

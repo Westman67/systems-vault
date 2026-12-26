@@ -1,13 +1,44 @@
 name: Build private study site
 
 on:
+  pull_request:
+    paths:
+      - '**.md'
+      - '**/*.md'
+      - '.browse/**'
+      - 'Other/Publishing/**'
+      - 'README.md'
+      - 'mkdocs.yml'
+      - '.github/workflows/build-study-site.yml'
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
+  validate-generated-study-surfaces:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m unittest discover -s Other/Publishing -p 'test_*.py'
+      - run: python3 Other/Publishing/select_shareable_media.py
+      - run: python3 Other/Publishing/build_github_docs.py --clean
+      - run: python3 Other/Publishing/build_readme.py
+      - name: Require generated outputs to be committed
+        run: |
+          git diff --exit-code -- README.md .browse Other/Publishing/media-allowlist.txt
+          untracked="$(git ls-files --others --exclude-standard -- .browse Other/Publishing/media-allowlist.txt)"
+          if [ -n "$untracked" ]; then
+            printf 'Untracked generated outputs:\n%s\n' "$untracked"
+            exit 1
+          fi
+
   build:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

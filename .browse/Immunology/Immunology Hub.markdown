@@ -8,6 +8,7 @@
 > **📘 Module setup**
 >
 > The `Immunology` module distills the host-defense, inflammation/repair, physical/radiation injury, adaptive immunity, immunodeficiency, hypersensitivity, autoimmunity, transplantation, immunodiagnosis, and EBM diagnostic-accuracy sessions from Year 1 Semester 2 `ID&HD Exam 1` (`IM1`–`IM24`). All **24 canonical notes**, **5 Condition Comparators**, **4 Class Drug Cards**, **6 Integration Pathways**, **26 WebP diagrams**, and **24 SHA-256 manifests** live inside `Immunology/`.
+- **Mnemonics (First Aid 2023 + GuruPrep):** [Immunology Mnemonics](Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown)
 
 ## Start here (Step 1 & Cumulative Review)
 

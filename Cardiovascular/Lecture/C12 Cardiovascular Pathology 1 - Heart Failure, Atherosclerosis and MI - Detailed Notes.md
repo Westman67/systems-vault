@@ -663,6 +663,13 @@ Epicardial coronary **anatomy** → **atherosclerosis** (inflammation) → super
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+
+- **A copy cat named Willis** (Atherosclerosis): Abdominal aorta, Coronary, Popliteal, Carotid, circle of Willis (classic relative distribution). *(First Aid p.326, Cardiovascular)*
+
 ## Navigation
 
 - [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]

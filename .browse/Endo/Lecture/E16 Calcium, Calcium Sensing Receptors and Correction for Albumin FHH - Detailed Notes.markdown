@@ -823,3 +823,11 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - [E9 Physiologist and Clinician Mini-Case Study Review](E9%20Physiologist%20and%20Clinician%20Mini-Case%20Study%20Review%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **Stones, thrones, bones, groans, psychiatric overtones** (Hypercalcemia): Renal stones, polyuria, bone pain, GI symptoms, neuropsychiatric changes. *(First Aid p.370, Endocrine)*
+- **Bones, stones, groans, moans** (Hypercalcemia): Bone discomfort, kidney stones, abdominal complaints, neuropsychiatric symptoms. *(GuruPrep p.262, Endocrinology)*
+- **CRAMPS** (Hypocalcemia): Neuromuscular excitability, cramps/tetany, paresthesias and related signs. *(GuruPrep p.262, Endocrinology)*

@@ -33,8 +33,7 @@ cssclasses:
 
 Classify each lesion by shunt direction, pulmonary blood flow, pressure versus volume load, and whether
 postnatal survival depends on an open ductus or atrial communication. Left-to-right lesions are initially
-acyanotic but can cause pulmonary overcirculation and eventually [[Eisenmenger Syndrome|Eisenmenger
-reversal]]. Right-to-left or parallel lesions cause systemic desaturation when pulmonary flow or mixing is
+acyanotic but can cause pulmonary overcirculation and eventually [[Eisenmenger Syndrome|Eisenmenger reversal]]. Right-to-left or parallel lesions cause systemic desaturation when pulmonary flow or mixing is
 inadequate.
 
 ![[clinical-c39-slide-020.webp|1400]]

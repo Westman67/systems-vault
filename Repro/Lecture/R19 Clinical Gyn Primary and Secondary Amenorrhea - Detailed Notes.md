@@ -967,3 +967,10 @@ cssclasses:
 - [[R13 Puberty and Transgender Health - Detailed Notes|R13 Puberty and Transgender Health]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].
+
+- **Estradiol two ovaries** (Estrogen): Estradiol primary ovarian estrogen. *(First Aid p.670, Reproductive)*
+- **SHOX short** (Turner syndrome): Haploinsufficiency contributes to short stature. *(First Aid p.677, Reproductive)*

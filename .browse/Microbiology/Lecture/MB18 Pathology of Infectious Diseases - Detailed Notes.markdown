@@ -75,6 +75,14 @@ The lower respiratory tract (below the glottis), CSF, eye, and bloodstream are n
 - Sequential stain selection: Start with **H&E**, then target based on clinical differential: **Gram stain** (bacteria — narrows to cocci vs. rods, though culture still separates *S. aureus* vs. CoNS), **GMS silver** (black fungi: *P. jirovecii* **crushed ping-pong balls**, *Aspergillus* **45° septate hyphae**), **PAS** (*Candida* **spaghetti & meatballs**; also glycogen), **India ink** (*Cryptococcus* clear capsular halo), immunohistochemistry (IHC), or molecular **PCR** / resistance testing (electron microscopy is rarely used clinically).
 - Integrated Autopsy Case (*Pasteurella multocida*): A 43-year-old woman with prior IVDU, **hepatitis C cirrhosis**, North Carolina travel, daycare employment, and household cats died within 2 days with a hemorrhagic thigh rash and lower-leg bullae (differential: **vasculitis, thrombocytopenia, or DIC**), densely hemorrhagic lungs, and pauci-cellular skin tissue packed with Gram-negative coccobacilli. Cirrhotic edema created weeping lower-extremity blisters that her **cat repeatedly licked**, inoculating normal feline oropharyngeal flora ***Pasteurella multocida***—causing fatal fulminant sepsis with minimal host inflammation due to cirrhosis-associated immunodeficiency.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Microbiology - Mnemonics](../Study%20Material/Mnemonics/Microbiology%20-%20Mnemonics.markdown).
+
+- **Lepromatous lethal;** **lionlike** (Leprosy): Diffuse lepromatous disease with leonine facies. *(First Aid p.160, Microbiology)*
+- **Glove and stocking sensory loss** (Leprosy): Peripheral neuropathy. *(First Aid p.160, Microbiology)*
+
 ## Navigation
 
 - [Microbiology Hub](../Microbiology%20Hub.markdown)

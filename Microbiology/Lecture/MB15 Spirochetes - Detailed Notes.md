@@ -106,6 +106,17 @@ Lyme disease is the #1 reported arthropod-borne illness in the US, concentrated 
   2. Late / organ phase (**Weil's disease**): Organisms clear from blood into target organs—hallmark **renal dysfunction** and liver failure. **Immune-complex deposition** clogs hepatic and renal microvessels causing **jaundice** (icteric sclera), acute kidney injury, hemorrhagic manifestations, **aseptic meningitis** (10% mortality), LOS-driven septic shock, and adult **pulmonary hemorrhage / ARDS**.
 - Diagnosis & Rx: Early (first few days) = **PCR** or blood culture; later = urine culture/PCR (human urinary shedding sustains transmission in poor sanitation) and serology (antibodies appear ~1 week). Treat with **doxycycline** or penicillin.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+
+- **Little Twirling Bacteria** (Spirochetes): Leptospira, Treponema, Borrelia. *(First Aid p.165, Microbiology)*
+- **Secondary systemic** (Syphilis): Systemic manifestations in secondary disease. *(First Aid p.166, Microbiology)*
+- **B recurrentis = relapsing** (Relapsing fever): Louse-borne relapsing fever. *(First Aid p.168, Microbiology)*
+- **Key Lyme pie to the FACE** (Lyme disease): Facial palsy, Arthritis, Cardiac block, Erythema migrans. *(First Aid p.165, Microbiology)*
+- **Bull's-eye rash** (Lyme disease): Erythema migrans (may not have central clearing). *(First Aid p.165, Microbiology)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

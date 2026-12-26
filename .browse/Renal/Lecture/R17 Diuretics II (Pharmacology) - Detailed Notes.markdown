@@ -141,3 +141,10 @@
 ## Related
 
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Pharmacology](../Other/Study%20Material/Topics/Renal%20-%20Pharmacology.markdown) · [Diuretic Segment and Electrolyte Logic](../Other/Study%20Material/Concepts/Diuretic%20Segment%20and%20Electrolyte%20Logic.markdown) · [Renal - Hydrochlorothiazide](../Other/Study%20Material/Drugs/Renal%20-%20Hydrochlorothiazide.markdown) · [Amiloride](../Other/Study%20Material/Drugs/Amiloride.markdown) · [spironolactone](../Other/Study%20Material/Drugs/Spironolactone.markdown) · [R16](R16%20Diuretics%20I%20%28Pharmacology%29%20-%20Detailed%20Notes.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+
+- **HyperGLUC** (Thiazides): HyperGlycemia, hyperLipidemia, hyperUricemia, hyperCalcemia. *(GuruPrep p.231, Nephrology)*
+- **-one** (MR antagonists): Spironolactone/eplerenone antagonize aldosterone receptor. *(First Aid p.649, Renal)*

@@ -119,3 +119,11 @@
 ## Related
 
 - [R18 nephritic pathology](R18%20Renal%20Pathology%20-%20Glomerular%20Diseases%20%28Part%201%29%20%28Nephritic%20Diseases%29%20%28Pathology%29%20-%20Detailed%20Notes.markdown) · [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Biopsy pattern logic](../Other/Study%20Material/Concepts/Glomerular%20Biopsy%20Pattern%20Logic.markdown) · [Integration](../Study%20Material/Integration/From%20Nephrotic%20Protein%20Loss%20to%20Renal%20Vein%20Thrombosis.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+
+- **4 Is** (Minimal change disease): Idiopathic, Infection, Immunization, Immune stimulus (typical triggers). *(First Aid p.638, Renal)*
+- **Four Is** (Minimal change disease): Idiopathic, Infection, Immunization, Immune stimulus. *(GuruPrep p.234, Nephrology)*
+- **Spike and dome** (Membranous nephropathy): Subepithelial immune deposits with intervening basement membrane spikes. *(GuruPrep p.235, Nephrology)*

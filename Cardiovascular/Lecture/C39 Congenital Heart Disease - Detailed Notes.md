@@ -604,6 +604,17 @@ Complete professor visual sequence: C39 Visual Coverage Map.
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].
+
+- **Endomethacin ends;** **E1/E2 keep open** (Ductus arteriosus): Indomethacin can close PDA; prostaglandins maintain patency. *(First Aid p.308, Cardiovascular)*
+- **PROV** (Tetralogy of Fallot): Pulmonary stenosis, RVH, Overriding aorta, VSD. *(First Aid p.323, Cardiovascular)*
+- **Egg on a string** (Transposition): CXR silhouette. *(First Aid p.323, Cardiovascular)*
+- **PROVe** (Tetralogy of Fallot): Pulmonary stenosis, Right ventricular hypertrophy, Overriding aorta, Ventricular septal defect. *(GuruPrep p.164, Cardiology)*
+- **Machinery murmur** (Patent ductus arteriosus): Continuous murmur. *(First Aid p.324, Cardiovascular)*
+
 ## Navigation
 
 - [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]

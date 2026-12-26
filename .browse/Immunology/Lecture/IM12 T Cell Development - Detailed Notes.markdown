@@ -124,6 +124,15 @@ Central tolerance is incomplete because tissue-restricted self-proteins may be a
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Immunology - Mnemonics](../Study%20Material/Mnemonics/Immunology%20-%20Mnemonics.markdown).
+
+- **B = Bone marrow;** **T = Thymus** (B vs T cells): Sites of lymphocyte maturation. *(First Aid p.115, Immunology)*
+- **Th = third pouch;** **mature medulla** (Thymus): Thymus derived from third pharyngeal pouch; more mature T cells in medulla. *(First Aid p.117, Immunology)*
+- **CATCH-22** (DiGeorge syndrome): Cardiac defects, Abnormal facies, Thymic hypoplasia, Cleft palate, Hypocalcemia; 22q11 deletion. *(First Aid p.135, Immunology)*
+
 ## Navigation
 
 - [Immunology Hub](../Immunology%20Hub.markdown)

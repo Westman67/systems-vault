@@ -74,8 +74,7 @@ The examinable grid, in reserve terms:
 | ↑ **Afterload** | **↑** | ↓ | — (systolic reserve *restored*) |
 
 **The exercise PV loop shows both reserves being spent at once:** ↑preload with **reduced end-diastolic
-reserve**, ↑contractility with **reduced end-systolic reserve**, giving ↑SV and ↑[[Stroke Work|stroke
-work]].
+reserve**, ↑contractility with **reduced end-systolic reserve**, giving ↑SV and ↑[[Stroke Work|stroke work]].
 
 Related: [[Ejection Fraction]] (SV/EDV), [[End-Systolic Pressure-Volume Relationship]] (the E<sub>max</sub> line
 through the loop's upper-left corner).

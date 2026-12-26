@@ -252,6 +252,7 @@ __MEDIA__
 
 - Keep the repository **private**; invite only collaborators authorized to view the underlying course-derived work.
 - Open pull requests for broad structural changes.
+- Pull requests that change Markdown or publishing inputs run publishing tests and verify generated `README.md`, `.browse/`, and media-allowlist outputs are current.
 - Do not commit source PDFs, credentials, installed plugins or personal workspace state.
 - Run the vault verifier and `git diff --check` before merging.
 

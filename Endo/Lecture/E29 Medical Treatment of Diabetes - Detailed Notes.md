@@ -788,3 +788,13 @@ flowchart LR
 - [[Endo/Lecture/E6 Medical Treatment of Pituitary Disorders - Detailed Notes|E6 Medical Treatment of Pituitary Disorders]]
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+
+- **FORM FITTING** (Metformin): Typically weight-neutral or modest weight loss; remember GI effects and possible B12 deficiency. *(GuruPrep p.269, Endocrinology)*
+- **DisulFIRam first;** **FLOZ in urine** (Sulfonylureas and SGLT2 inhibitors): First-gen sulfonylurea reaction; SGLT2 inhibitors increase glucosuria. *(First Aid p.380, Endocrine)*
+- **Glucose FLOZ in the urine** (SGLT2 inhibitors): Block glucose reabsorption in proximal tubule. *(GuruPrep p.269, Endocrinology)*
+- **Decreased Peptidase 4 ↑ insulin** (DPP-4 inhibitors): Block incretin degradation. *(GuruPrep p.269, Endocrinology)*
+- **Will tide you over after insulin** (Pramlintide): Amylin analog that delays gastric emptying, suppresses glucagon, promotes satiety. *(GuruPrep p.269, Endocrinology)*

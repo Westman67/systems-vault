@@ -309,3 +309,9 @@ Causes include post-surgical or post-traumatic malunion, congenital premature fu
 - [Congenital neonatal distress integration](../Study%20Material/Integration/How%20anatomy%20and%20imaging%20localize%20congenital%20causes%20of%20neonatal%20respiratory%20distress.markdown)
 - [P33 — Upper Airway Pathology](P33%20Otolaryngology%20-%20Upper%20Airway%20Pathology%20-%20Detailed%20Notes.markdown)
 - [Pulmonary - Lecture Index](Pulmonary%20-%20Lecture%20Index.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Pulmonary - Mnemonics](../Study%20Material/Mnemonics/Pulmonary%20-%20Mnemonics.markdown).
+
+- **Every Pulmonologist Can See Alveoli** (Lung development): Embryonic, Pseudoglandular, Canalicular, Saccular, Alveolar. *(First Aid p.700, Respiratory)*

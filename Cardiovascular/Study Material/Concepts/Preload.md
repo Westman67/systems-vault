@@ -81,8 +81,7 @@ on the heart itself. Preload *is* the [[Venous Return|venous return]], once it h
 
 ### A new index: right atrial pressure ≈ CVP
 
-For whole-circulation analysis, preload is indexed by **[[Central Venous Pressure|central venous
-pressure]]** — the x-axis of the [[Cardiac Function Curve|cardiac function curve]] and of the
+For whole-circulation analysis, preload is indexed by **[[Central Venous Pressure|central venous pressure]]** — the x-axis of the [[Cardiac Function Curve|cardiac function curve]] and of the
 [[Guyton Plot|Guyton plot]]. Rota: *"more blood coming at the right atrium, increasing pressure — that
 means an increase in preload."*
 

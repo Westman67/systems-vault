@@ -751,3 +751,10 @@ flowchart LR
 - [[Endo/Lecture/E1 Endocrine Histology - Detailed Notes|E1 Endocrine Histology]]
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
+
+- **Tones down calcium;** **keeps in bones** (Calcitonin): Inhibits osteoclast-mediated resorption. *(First Aid p.358, Endocrine)*
+- **CalciTONin TONES down calcium** (Calcitonin): Opposes osteoclast-mediated resorption, lowers calcium. *(GuruPrep p.261, Endocrinology)*

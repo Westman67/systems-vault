@@ -93,6 +93,15 @@
 - **Dipyridamole:** Inhibits cAMP phosphodiesterase + adenosine reuptake $\rightarrow$ vasodilation + antiplatelet effect; combined with aspirin for **secondary stroke/TIA prevention**.
 - **Cilostazol:** **PDE-3 inhibitor** raising cAMP $\rightarrow$ vasodilation + platelet inhibition; used for **intermittent claudication**.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Heme-Onc - Mnemonics](../Study%20Material/Mnemonics/Heme-Onc%20-%20Mnemonics.markdown).
+
+- **AspIRin = IRreversible COX** (Aspirin): Irreversibly acetylates COX, reducing platelet thromboxane A2. *(GuruPrep p.321, Hematology)*
+- **Cut this clot PLeASE** (Thrombolytics): –plase drugs activate plasminogen to plasmin. *(GuruPrep p.321, Hematology)*
+- **Enteric baKteria;** **antibiotiKs** (Vitamin K): Gut bacteria synthesize vitamin K; antibiotics may reduce it. *(First Aid p.440, Hematology and oncology)*
+
 ## Navigation
 
 - [Heme-Onc Hub](../Heme-Onc%20Hub.markdown)

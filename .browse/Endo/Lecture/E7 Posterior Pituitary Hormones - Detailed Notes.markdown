@@ -749,3 +749,9 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 - [E6 Medical Treatment of Pituitary Disorders](E6%20Medical%20Treatment%20of%20Pituitary%20Disorders%20-%20Detailed%20Notes.markdown)
 - [Endo - Lecture Index](Endo%20-%20Lecture%20Index.markdown)
 - [Endo Hub](../Endo%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Endo - Mnemonics](../Study%20Material/Mnemonics/Endo%20-%20Mnemonics.markdown).
+
+- **Anti-OXYdant** (Posterior pituitary hormones): ANTIdiuretic hormone and OXYtocin. *(GuruPrep p.251, Endocrinology)*

@@ -23,8 +23,7 @@ the **right atrium** from the systemic circulation. Expressed in **L/min**, like
 $$VR = \frac{AoP - RAP}{TPR}$$
 
 Venous return is [[Ohms Law and Driving Force|Ohm's law]] applied to the whole systemic circuit: the
-aorta-to-right-atrium pressure gradient divided by [[Total Peripheral Resistance|total peripheral
-resistance]].
+aorta-to-right-atrium pressure gradient divided by [[Total Peripheral Resistance|total peripheral resistance]].
 
 ## In Cardiac Output and Venous Return
 

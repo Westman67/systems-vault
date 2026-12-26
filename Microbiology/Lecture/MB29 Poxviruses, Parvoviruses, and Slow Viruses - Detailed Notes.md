@@ -89,6 +89,15 @@ Smallpox (`R0 = 3–6`, human-only reservoir) transmits via respiratory droplets
   - Animal diseases: Scrapie (sheep/goats), **BSE** (cattle), transmissible mink encephalopathy, and **chronic wasting disease** (mule, deer, elk—avoid venison in Colorado).
 - Differential diagnosis and control: Differentiate from viral encephalopathies—PML (JC virus), SSPE (measles, 1–10+ yr post-infection), PRP (progressive rubella panencephalitis), and rabies. No antemortem serologic test or cure exists (confirmed on **autopsy** via amyloid plaques, spongiform vacuoles, and PrP immunohistochemistry). Control relies on stopping cannibalism/infectious feed, culling BSE herds (zero US cattle cases), neurosurgical decontamination, and breeding `PrP^C`-deficient livestock.
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+
+- **Milkmaid blisters** (Cowpox): Cowpox lesions associated with animal contact. *(First Aid p.182, Microbiology)*
+- **P antigen** (Parvovirus): B19 binds P antigen on erythroid cells. *(First Aid p.184, Microbiology)*
+- **Slapped cheek** (Parvovirus B19): Erythema infectiosum. *(First Aid p.182, Microbiology)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

@@ -135,6 +135,17 @@ WHO's goal is to eliminate hepatitis as a public health threat by **2030**: the 
 | Fulminant risk in certain groups | E |
 | Treatment | A supportive; B entecavir/tenofovir (peg-interferon rarely); C direct-acting antivirals; D peg-interferon (bulevirtide coming); E ribavirin may help |
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Microbiology - Mnemonics]].
+
+- **Vowels hit your bowels** (Hepatitis): HAV and HEV fecal-oral, nonenveloped. *(First Aid p.192, Microbiology)*
+- **3 Bs** (Hepatitis B): Blood, Bedroom, Birthing. *(First Aid p.192, Microbiology)*
+- **A = acute, asymptomatic in children, absent carrier** (Hepatitis A): Typically acute self-limited disease. *(First Aid p.192, Microbiology)*
+- **Ground-glass hepatocytes** (Hepatitis B): HBsAg accumulation. *(First Aid p.192, Microbiology)*
+- **Chronic, cirrhosis, carcinoma, carrier** (Hepatitis C): HCV chronic disease and malignancy risk. *(First Aid p.192, Microbiology)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

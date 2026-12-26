@@ -434,3 +434,9 @@
 - [R12 Gyn Pathology II](R12%20Gyn%20Pathology%20II%20-%20Detailed%20Notes.markdown)
 - [Repro - Lecture Index](Repro%20-%20Lecture%20Index.markdown)
 - [Repro Hub](../Repro%20Hub.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Repro - Mnemonics](../Study%20Material/Mnemonics/Repro%20-%20Mnemonics.markdown).
+
+- **Cannonball metastases** (Choriocarcinoma): Hematogenous lung nodules. *(First Aid p.682, Reproductive)*

@@ -243,6 +243,16 @@ Complete professor visual sequence: C31 Visual Coverage Map.
 
 ---
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Cardiovascular - Mnemonics](../Study%20Material/Mnemonics/Cardiovascular%20-%20Mnemonics.markdown).
+
+- **Ouchy Osler;** **Roth retina** (Endocarditis): Painful nodules; retinal hemorrhages. *(First Aid p.339, Cardiovascular)*
+- **BEAR** (Aortic regurgitation): Bicuspid valve, Endocarditis, Aortic root dilation, Rheumatic fever. *(First Aid p.317, Cardiovascular)*
+- **SAD** (Aortic stenosis): Syncope, Angina, Dyspnea. *(First Aid p.317, Cardiovascular)*
+- **Pulsus parvus et tardus** (Aortic stenosis): Weak delayed arterial pulse. *(First Aid p.317, Cardiovascular)*
+
 ## Navigation
 
 - [Cardiovascular Hub](../Cardiovascular%20Hub.markdown) · [Cardiovascular - Lecture Index](Cardiovascular%20-%20Lecture%20Index.markdown) · [Lectures in One Minute](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Lectures%20in%20One%20Minute.markdown) · [Comprehensive Study Guide](../Study%20Material/Study%20Guide/Cardiovascular%20-%20Comprehensive%20Study%20Guide.markdown)

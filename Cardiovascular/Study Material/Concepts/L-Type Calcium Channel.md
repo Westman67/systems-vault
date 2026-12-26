@@ -29,8 +29,7 @@ myofilaments, but opens [[Ryanodine Receptor|RyR2]] to produce
 [[Calcium-Induced Calcium Release|CICR]]. Per the handout, **each L-type channel appears to control
 only one SR release channel**.
 
-**Regulation:** PKA phosphorylation downstream of [[Beta-Adrenergic Receptor Signaling|β-adrenergic
-stimulation]] increases channel open-time and enlarges I<sub>Ca</sub>, so the trigger pool — and hence the
+**Regulation:** PKA phosphorylation downstream of [[Beta-Adrenergic Receptor Signaling|β-adrenergic stimulation]] increases channel open-time and enlarges I<sub>Ca</sub>, so the trigger pool — and hence the
 [[Calcium Transient]] — grows.
 
 > [!note] Channel vs current vs drug class

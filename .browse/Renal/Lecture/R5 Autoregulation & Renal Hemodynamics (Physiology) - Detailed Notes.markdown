@@ -203,3 +203,9 @@
 ## Related
 
 - [Running Study Guide](../Other/Study%20Material/Study%20Guide/Renal%20-%20Running%20Study%20Guide.markdown) · [Renal - Physiology](../Other/Study%20Material/Topics/Renal%20-%20Physiology.markdown) · [Renal - Pharmacology](../Other/Study%20Material/Topics/Renal%20-%20Pharmacology.markdown) · [Renal - Clinical](../Other/Study%20Material/Topics/Renal%20-%20Clinical.markdown) · [Renal - Diagnostics](../Other/Study%20Material/Topics/Renal%20-%20Diagnostics.markdown) · [Tubuloglomerular Feedback and the JGA](../Other/Study%20Material/Concepts/Tubuloglomerular%20Feedback%20and%20the%20JGA.markdown) · [Vasoactive Control of Renal Filtration](../Other/Study%20Material/Concepts/Vasoactive%20Control%20of%20Renal%20Filtration.markdown) · [Volume Contraction and Glomerular Filtration](../Study%20Material/Integration/Volume%20Contraction%20and%20Glomerular%20Filtration.markdown) · [Renal - Lecture Index](Renal%20-%20Lecture%20Index.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+
+- **ACE = Angiotensin II Constricts Efferent** (Renal hemodynamics): Angiotensin II preferentially constricts efferent arteriole; ACE inhibition dilates it. *(GuruPrep p.230, Nephrology)*

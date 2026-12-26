@@ -149,3 +149,9 @@
 ## Related
 
 - [R15 urinalysis](R15%20Urinalysis%20-%20Detailed%20Notes.markdown) · [R19 glomerular disease](R19%20Glomerular%20Diseases%20%28Part%202%29%20%28Nephrotic%20Diseases%29%20%28Pathology%29%20-%20Detailed%20Notes.markdown) · [Renal organism review](../Other/Study%20Material/Organisms/Renal%20-%20Organisms%20Mentioned.markdown) · [Renal - Pathology](../Other/Study%20Material/Topics/Renal%20-%20Pathology.markdown) · [Integration](../Study%20Material/Integration/From%20Vesicoureteral%20Reflux%20to%20Renal%20Scarring.markdown)
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Renal - Mnemonics](../Study%20Material/Mnemonics/Renal%20-%20Mnemonics.markdown).
+
+- **Muddy brown casts** (Acute tubular injury): Granular casts from injured tubular epithelial cells. *(First Aid p.634, Renal)*

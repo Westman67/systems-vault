@@ -184,3 +184,9 @@ cssclasses:
 ## Related
 
 - [[R14 Intro to Renal Pathology - Detailed Notes|R14 intro pathology]] · [[R15 Urinalysis - Detailed Notes|R15 urinalysis]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal - Diagnostics]] · [[Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned|Organism review]]
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal - Mnemonics]].
+
+- **Wire Loopus** (Lupus nephritis): Wire-loop capillary loops from subendothelial immune-complex deposits in proliferative lupus nephritis. *(GuruPrep p.235, Nephrology)*

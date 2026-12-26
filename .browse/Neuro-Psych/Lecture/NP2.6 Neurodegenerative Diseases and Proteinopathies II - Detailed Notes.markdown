@@ -89,6 +89,13 @@ Normal membrane prion protein (PrP) can misfold into a self-propagating, neuroto
 
 Before diagnosing neurodegenerative dementia, systematically exclude reversible mimics using the **VITAMINS** framework: **V**ascular (multi-infarct, strategic infarct, AVM), **I**nfection (neurosyphilis, Whipple, Lyme, HIV, HSV, fungal), **T**oxic-metabolic (Wernicke encephalopathy, osmotic demyelination, hepatic encephalopathy, porphyria), **A**utoimmune (autoimmune/paraneoplastic encephalitis, ADEM, lupus cerebritis), **M**alignancy (CNS lymphoma, gliomatosis cerebri, metastases), **I**atrogenic (anticholinergics, psychotropics, polypharmacy), **N**eurodegenerative (AD, DLB, FTLD, CJD, PSP, CBD), and **S**ystemic/Seizure/Structural (sarcoid, **nonconvulsive status epilepticus**, NPH, intracranial hypotension).
 
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [Neuro-Psych - Mnemonics](../Study%20Material/Mnemonics/Neuro-Psych%20-%20Mnemonics.markdown).
+
+- **AcetYlcholine from meYnert** (Alzheimer disease): Loss of cholinergic neurons in nucleus basalis of Meynert. *(GuruPrep p.95, Neurology & special senses)*
+
 ## Navigation
 
 - [Neuro-Psych Hub](../Neuro-Psych%20Hub.markdown)
