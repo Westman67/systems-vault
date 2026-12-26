@@ -232,6 +232,48 @@ Explicitly framed by the lecturer as self-study/supplemental material meshing wi
 | Fungus | *Pneumocystis* | genus | Comparator | Named in the multifocal-infiltrate differential; no species was given. | supplementary RLS p. 3 |
 | Parasite | *Echinococcus* | genus | Comparator | Named in the cavitary-lesion/abscess differential; the slide spells it “Ecchinococcus.” | supplementary RLS p. 3 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P26/Pulmonary hamartoma - RLS p7.webp|720]]
+> *P26 RLS, PDF p. 7 · Pulmonary hamartoma*
+>
+> ![[Pulmonary/Other/Media/P26/Pulmonary adenocarcinoma - RLS p18.webp|720]]
+> *P26 RLS, PDF p. 18 · Pulmonary adenocarcinoma*
+>
+> ![[Pulmonary/Other/Media/P26/Squamous cell carcinoma - RLS p23.webp|720]]
+> *P26 RLS, PDF p. 23 · Squamous cell carcinoma*
+>
+> ![[Pulmonary/Other/Media/P26/Small cell lung carcinoma - RLS p32.webp|720]]
+> *P26 RLS, PDF p. 32 · Small cell lung carcinoma*
+>
+> ![[Pulmonary/Other/Media/P26/Pulmonary carcinoid tumor - RLS p37.webp|720]]
+> *P26 RLS, PDF p. 37 · Pulmonary carcinoid tumor*
+>
+> ![[Pulmonary/Other/Media/P26/Malignant pleural mesothelioma - RLS p40.webp|720]]
+> *P26 RLS, PDF p. 40 · Malignant pleural mesothelioma*
+>
+> ![[Pulmonary/Other/Media/P26/Pulmonary thromboembolism - RLS p49.webp|720]]
+> *P26 RLS, PDF p. 49 · Pulmonary thromboembolism*
+>
+> ![[Pulmonary/Other/Media/P26/Pulmonary infarction - RLS p53.webp|720]]
+> *P26 RLS, PDF p. 53 · Pulmonary infarction*
+>
+> ![[Pulmonary/Other/Media/P26/Plexiform lesion of pulmonary hypertension - RLS p64.webp|720]]
+> *P26 RLS, PDF p. 64 · Plexiform lesion of pulmonary hypertension*
+>
+> ![[Pulmonary/Other/Media/P26/Goodpasture syndrome - RLS p69.webp|720]]
+> *P26 RLS, PDF p. 69 · Goodpasture syndrome*
+>
+> ![[Pulmonary/Other/Media/P26/Granulomatosis with polyangiitis - RLS p70.webp|720]]
+> *P26 RLS, PDF p. 70 · Granulomatosis with polyangiitis*
+>
+> ![[Pulmonary/Other/Media/P26/Diffuse alveolar damage - RLS p78.webp|720]]
+> *P26 RLS, PDF p. 78 · Diffuse alveolar damage*
+>
+> ![[Pulmonary/Other/Media/P26/Acute respiratory distress syndrome - RLS p82.webp|720]]
+> *P26 RLS, PDF p. 82 · Acute respiratory distress syndrome*
+
 ## Emphasized Exam Content
 - Boxed **Step I High-yield** tables mark: (1) adenocarcinoma pearls (most common overall and in non-smokers; TTF-1+; peripheral; variable oncogene drivers); (2) the five-tumor summary (smoking/location/marker/pearl across adenocarcinoma, squamous, small cell, carcinoid, mesothelioma); (3) small cell versus carcinoid (high-grade/aggressive/non-surgical/poor prognosis versus low-grade/local/surgical/very good prognosis); (4) the PHTN vascular-progression sequence (medial hypertrophy → intimal proliferation → intimal fibrosis → plexiform/irreversible lesions); (5) Goodpasture syndrome versus GPA (antibody, immunofluorescence, lung/kidney findings, pathology).
 - "N2 nodes" (ipsilateral mediastinal and subcarinal lymph nodes) is explicitly boxed as important to lung-cancer staging: N2 disease is locally advanced with significantly decreased 5-year survival versus early-stage disease.

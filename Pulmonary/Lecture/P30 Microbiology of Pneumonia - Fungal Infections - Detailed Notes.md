@@ -77,6 +77,33 @@ Fungi cannot fix CO₂; chitin/ergosterol distinguish fungal structures; systemi
 | Fungus | *Paracoccidioides brasiliensis* | species | Core organism | Dimorphic captain’s-wheel yeast causing pulmonary, mucosal, and skin granulomatous disease. | RLS pp. 8, 19; transcript p. 5; practice questions p. 2 |
 | Fungus | *Pneumocystis* | genus | Comparator | Named in the HIV-associated fungal-infection counseling material; species not specified. | RLS p. 35 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P30/Coccidioidomycosis endemic geography - RLS p10.webp|720]]
+> *P30 RLS, PDF p. 10 · Coccidioidomycosis endemic geography*
+>
+> ![[Pulmonary/Other/Media/P30/Histoplasma capsulatum - RLS p14.webp|720]]
+> *P30 RLS, PDF p. 14 · Histoplasma capsulatum*
+>
+> ![[Pulmonary/Other/Media/P30/Blastomyces dermatitidis - RLS p18.webp|720]]
+> *P30 RLS, PDF p. 18 · Blastomyces dermatitidis*
+>
+> ![[Pulmonary/Other/Media/P30/Paracoccidioides - RLS p20.webp|720]]
+> *P30 RLS, PDF p. 20 · Paracoccidioides*
+>
+> ![[Pulmonary/Other/Media/P30/Aspergillus fumigatus - RLS p25.webp|720]]
+> *P30 RLS, PDF p. 25 · Aspergillus fumigatus*
+>
+> ![[Pulmonary/Other/Media/P30/Aspergilloma - RLS p26.webp|720]]
+> *P30 RLS, PDF p. 26 · Aspergilloma*
+>
+> ![[Pulmonary/Other/Media/P30/Cryptococcus neoformans - RLS p32.webp|720]]
+> *P30 RLS, PDF p. 32 · Cryptococcus neoformans*
+>
+> ![[Pulmonary/Other/Media/P30/Disseminated cryptococcosis - RLS p34.webp|720]]
+> *P30 RLS, PDF p. 34 · Disseminated cryptococcosis*
+
 ## Emphasized Exam Content
 - **P30-EMPH-01:** Chitin wall and ergosterol membrane are important selective targets.
 - **P30-EMPH-02:** Thermal dimorphism and geography/exposure are important endemic-mycosis discriminators.

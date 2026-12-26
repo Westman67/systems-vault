@@ -149,6 +149,141 @@ Death may result from local obstruction and respiratory failure, infection/cache
 | Virus | SARS-CoV-2 (“COVID”) | species | Comparator | Diffuse/bilateral viral pneumonia and ARDS comparator. | transcript pp. 45, 77 |
 | Fungus | *Aspergillus* | genus | Comparator | Aspergilloma colonizing a pre-existing cavity versus invasive aspergillosis in an immunosuppressed host. | transcript pp. 83–84 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P39/Premature infant with respiratory distress - RLS p2.webp|720]]
+> *P39 RLS, PDF p. 2 · Premature infant with respiratory distress*
+>
+> ![[Pulmonary/Other/Media/P39/Hyaline membrane disease - RLS p4.webp|720]]
+> *P39 RLS, PDF p. 4 · Hyaline membrane disease*
+>
+> ![[Pulmonary/Other/Media/P39/Alveolar collapse with hyaline membranes - RLS p6.webp|720]]
+> *P39 RLS, PDF p. 6 · Alveolar collapse with hyaline membranes*
+>
+> ![[Pulmonary/Other/Media/P39/Immature type II pneumocytes and surfactant deficiency - RLS p8.webp|720]]
+> *P39 RLS, PDF p. 8 · Immature type II pneumocytes and surfactant deficiency*
+>
+> ![[Pulmonary/Other/Media/P39/Neonatal respiratory distress syndrome - RLS p10.webp|720]]
+> *P39 RLS, PDF p. 10 · Neonatal respiratory distress syndrome*
+>
+> ![[Pulmonary/Other/Media/P39/Diffuse ground-glass neonatal RDS - RLS p11.webp|720]]
+> *P39 RLS, PDF p. 11 · Diffuse ground-glass neonatal RDS*
+>
+> ![[Pulmonary/Other/Media/P39/Airless heavy dark-red neonatal lung - RLS p12.webp|720]]
+> *P39 RLS, PDF p. 12 · Airless heavy dark-red neonatal lung*
+>
+> ![[Pulmonary/Other/Media/P39/Dextrocardia, congenital diaphragmatic hernia, and bilateral pneumothorax - RLS p13.webp|720]]
+> *P39 RLS, PDF p. 13 · Dextrocardia, congenital diaphragmatic hernia, and bilateral pneumothorax*
+>
+> ![[Pulmonary/Other/Media/P39/Bronchopulmonary dysplasia - RLS p16.webp|720]]
+> *P39 RLS, PDF p. 16 · Bronchopulmonary dysplasia*
+>
+> ![[Pulmonary/Other/Media/P39/Diffuse alveolar damage - RLS p19.webp|720]]
+> *P39 RLS, PDF p. 19 · Diffuse alveolar damage*
+>
+> ![[Pulmonary/Other/Media/P39/Diffuse alveolar damage components - RLS p21.webp|720]]
+> *P39 RLS, PDF p. 21 · Diffuse alveolar damage components*
+>
+> ![[Pulmonary/Other/Media/P39/Increased-permeability alveolar injury - RLS p22.webp|720]]
+> *P39 RLS, PDF p. 22 · Increased-permeability alveolar injury*
+>
+> ![[Pulmonary/Other/Media/P39/ARDS diffuse bilateral opacities - RLS p24.webp|720]]
+> *P39 RLS, PDF p. 24 · ARDS diffuse bilateral opacities*
+>
+> ![[Pulmonary/Other/Media/P39/ARDS diffuse bilateral opacities - RLS p25.webp|720]]
+> *P39 RLS, PDF p. 25 · ARDS diffuse bilateral opacities*
+>
+> ![[Pulmonary/Other/Media/P39/Cardiogenic edema, pleural effusion, and pulmonary contusion - RLS p26.webp|720]]
+> *P39 RLS, PDF p. 26 · Cardiogenic edema, pleural effusion, and pulmonary contusion*
+>
+> ![[Pulmonary/Other/Media/P39/Recent and organized pulmonary thromboembolism - RLS p31.webp|720]]
+> *P39 RLS, PDF p. 31 · Recent and organized pulmonary thromboembolism*
+>
+> ![[Pulmonary/Other/Media/P39/Pulmonary arteries adjacent to airways - RLS p33.webp|720]]
+> *P39 RLS, PDF p. 33 · Pulmonary arteries adjacent to airways*
+>
+> ![[Pulmonary/Other/Media/P39/Recent versus organized thromboembolism - RLS p34.webp|720]]
+> *P39 RLS, PDF p. 34 · Recent versus organized thromboembolism*
+>
+> ![[Pulmonary/Other/Media/P39/Saddle and branch pulmonary emboli on CT angiography - RLS p36.webp|720]]
+> *P39 RLS, PDF p. 36 · Saddle and branch pulmonary emboli on CT angiography*
+>
+> ![[Pulmonary/Other/Media/P39/Hampton hump from pulmonary embolism - RLS p37.webp|720]]
+> *P39 RLS, PDF p. 37 · Hampton hump from pulmonary embolism*
+>
+> ![[Pulmonary/Other/Media/P39/Patchy confluent bronchopneumonia - RLS p42.webp|720]]
+> *P39 RLS, PDF p. 42 · Patchy confluent bronchopneumonia*
+>
+> ![[Pulmonary/Other/Media/P39/Suppurative bronchopneumonia - RLS p43.webp|720]]
+> *P39 RLS, PDF p. 43 · Suppurative bronchopneumonia*
+>
+> ![[Pulmonary/Other/Media/P39/Extensive bronchopneumonia with confluent areas - RLS p45.webp|720]]
+> *P39 RLS, PDF p. 45 · Extensive bronchopneumonia with confluent areas*
+>
+> ![[Pulmonary/Other/Media/P39/Bronchopneumonia radiographic pattern - RLS p47.webp|720]]
+> *P39 RLS, PDF p. 47 · Bronchopneumonia radiographic pattern*
+>
+> ![[Pulmonary/Other/Media/P39/Bronchopneumonia - RLS p48.webp|720]]
+> *P39 RLS, PDF p. 48 · Bronchopneumonia*
+>
+> ![[Pulmonary/Other/Media/P39/Round pneumonia - RLS p49.webp|720]]
+> *P39 RLS, PDF p. 49 · Round pneumonia*
+>
+> ![[Pulmonary/Other/Media/P39/Mycoplasma pneumonia - RLS p50.webp|720]]
+> *P39 RLS, PDF p. 50 · Mycoplasma pneumonia*
+>
+> ![[Pulmonary/Other/Media/P39/Miliary tuberculosis - RLS p51.webp|720]]
+> *P39 RLS, PDF p. 51 · Miliary tuberculosis*
+>
+> ![[Pulmonary/Other/Media/P39/CHF with cardiomegaly and pulmonary edema - RLS p52.webp|720]]
+> *P39 RLS, PDF p. 52 · CHF with cardiomegaly and pulmonary edema*
+>
+> ![[Pulmonary/Other/Media/P39/Aspiration pneumonia - RLS p54.webp|720]]
+> *P39 RLS, PDF p. 54 · Aspiration pneumonia*
+>
+> ![[Pulmonary/Other/Media/P39/Post-pneumonic lung abscess - RLS p55.webp|720]]
+> *P39 RLS, PDF p. 55 · Post-pneumonic lung abscess*
+>
+> ![[Pulmonary/Other/Media/P39/Lung abscess with air-fluid level - RLS p57.webp|720]]
+> *P39 RLS, PDF p. 57 · Lung abscess with air-fluid level*
+>
+> ![[Pulmonary/Other/Media/P39/Necrotizing and organizing pneumonia - RLS p60.webp|720]]
+> *P39 RLS, PDF p. 60 · Necrotizing and organizing pneumonia*
+>
+> ![[Pulmonary/Other/Media/P39/Loculated empyema - RLS p61.webp|720]]
+> *P39 RLS, PDF p. 61 · Loculated empyema*
+>
+> ![[Pulmonary/Other/Media/P39/Centriacinar emphysema - RLS p62.webp|720]]
+> *P39 RLS, PDF p. 62 · Centriacinar emphysema*
+>
+> ![[Pulmonary/Other/Media/P39/Centriacinar emphysema - RLS p65.webp|720]]
+> *P39 RLS, PDF p. 65 · Centriacinar emphysema*
+>
+> ![[Pulmonary/Other/Media/P39/Centriacinar emphysema - RLS p66.webp|720]]
+> *P39 RLS, PDF p. 66 · Centriacinar emphysema*
+>
+> ![[Pulmonary/Other/Media/P39/Centriacinar emphysema with superimposed pneumonia - RLS p67.webp|720]]
+> *P39 RLS, PDF p. 67 · Centriacinar emphysema with superimposed pneumonia*
+>
+> ![[Pulmonary/Other/Media/P39/Pneumothorax - RLS p68.webp|720]]
+> *P39 RLS, PDF p. 68 · Pneumothorax*
+>
+> ![[Pulmonary/Other/Media/P39/Necrotic invasive lung carcinoma - RLS p71.webp|720]]
+> *P39 RLS, PDF p. 71 · Necrotic invasive lung carcinoma*
+>
+> ![[Pulmonary/Other/Media/P39/Squamous cell carcinoma - RLS p72.webp|720]]
+> *P39 RLS, PDF p. 72 · Squamous cell carcinoma*
+>
+> ![[Pulmonary/Other/Media/P39/Squamous cell carcinoma of the right upper lobe - RLS p74.webp|720]]
+> *P39 RLS, PDF p. 74 · Squamous cell carcinoma of the right upper lobe*
+>
+> ![[Pulmonary/Other/Media/P39/Right-upper-lobe lung carcinoma - RLS p75.webp|720]]
+> *P39 RLS, PDF p. 75 · Right-upper-lobe lung carcinoma*
+>
+> ![[Pulmonary/Other/Media/P39/Golden S sign from an obstructing lung mass - RLS p76.webp|720]]
+> *P39 RLS, PDF p. 76 · Golden S sign from an obstructing lung mass*
+
 ## Emphasized Exam Content
 <!-- exam-guidance:P39:emphasized:start -->
 - <!-- emphasis-id:P39-EMPH-01 --> Recognize hyaline membranes with alveolar collapse in premature-neonatal RDS and acute DAD/ARDS in the appropriate setting.

@@ -128,6 +128,63 @@ The separate 28-page final review broadens the image-recognition set. Its distin
 | Bacterium | *Streptococcus pneumoniae* | species | Core organism | Most common cause of pediatric round pneumonia and classic lobar consolidation. | RLS pp. 12, 17; supplementary review p. 8 |
 | Virus | respiratory syncytial virus (RSV) | broader group/common label | Comparator | Included in the diffuse-pneumonia organism differential. | RLS p. 12; transcript p. 3 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P27/Lobar localization by silhouette sign - RLS p9.webp|720]]
+> *P27 RLS, PDF p. 9 · Lobar localization by silhouette sign*
+>
+> ![[Pulmonary/Other/Media/P27/Lobar consolidation - RLS p10.webp|720]]
+> *P27 RLS, PDF p. 10 · Lobar consolidation*
+>
+> ![[Pulmonary/Other/Media/P27/Air bronchogram - RLS p15.webp|720]]
+> *P27 RLS, PDF p. 15 · Air bronchogram*
+>
+> ![[Pulmonary/Other/Media/P27/Round pneumonia - RLS p17.webp|720]]
+> *P27 RLS, PDF p. 17 · Round pneumonia*
+>
+> ![[Pulmonary/Other/Media/P27/Rounded atelectasis - RLS p19.webp|720]]
+> *P27 RLS, PDF p. 19 · Rounded atelectasis*
+>
+> ![[Pulmonary/Other/Media/P27/Compressive atelectasis from pleural effusion - RLS p22.webp|720]]
+> *P27 RLS, PDF p. 22 · Compressive atelectasis from pleural effusion*
+>
+> ![[Pulmonary/Other/Media/P27/Pleural effusion on ultrasound - RLS p23.webp|720]]
+> *P27 RLS, PDF p. 23 · Pleural effusion on ultrasound*
+>
+> ![[Pulmonary/Other/Media/P27/Empyema - RLS p25.webp|720]]
+> *P27 RLS, PDF p. 25 · Empyema*
+>
+> ![[Pulmonary/Other/Media/P27/Empyema on ultrasound - RLS p26.webp|720]]
+> *P27 RLS, PDF p. 26 · Empyema on ultrasound*
+>
+> ![[Pulmonary/Other/Media/P27/Necrotizing pneumonia - RLS p29.webp|720]]
+> *P27 RLS, PDF p. 29 · Necrotizing pneumonia*
+>
+> ![[Pulmonary/Other/Media/P27/Pulmonary abscess - RLS p30.webp|720]]
+> *P27 RLS, PDF p. 30 · Pulmonary abscess*
+>
+> ![[Pulmonary/Other/Media/P27/Septic pulmonary emboli - RLS p33.webp|720]]
+> *P27 RLS, PDF p. 33 · Septic pulmonary emboli*
+>
+> ![[Pulmonary/Other/Media/P27/Pulmonary metastases - RLS p36.webp|720]]
+> *P27 RLS, PDF p. 36 · Pulmonary metastases*
+>
+> ![[Pulmonary/Other/Media/P27/Post-obstructive atelectasis - RLS p41.webp|720]]
+> *P27 RLS, PDF p. 41 · Post-obstructive atelectasis*
+>
+> ![[Pulmonary/Other/Media/P27/Central versus peripheral lung cancer - RLS p43.webp|720]]
+> *P27 RLS, PDF p. 43 · Central versus peripheral lung cancer*
+>
+> ![[Pulmonary/Other/Media/P27/Lung cancer staging - RLS p44.webp|720]]
+> *P27 RLS, PDF p. 44 · Lung cancer staging*
+>
+> ![[Pulmonary/Other/Media/P27/Metabolically active lung mass - RLS p45.webp|720]]
+> *P27 RLS, PDF p. 45 · Metabolically active lung mass*
+>
+> ![[Pulmonary/Other/Media/P27/CT-guided lung biopsy - RLS p46.webp|720]]
+> *P27 RLS, PDF p. 46 · CT-guided lung biopsy*
+
 ## Emphasized Exam Content
 No P27 statement met the strict threshold for lecturer-declared exam emphasis. The annotations contain high-value corrections and localization rules, preserved above, but formatting or repetition alone was not promoted.
 

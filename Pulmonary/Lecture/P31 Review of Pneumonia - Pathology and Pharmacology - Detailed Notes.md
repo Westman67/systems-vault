@@ -149,6 +149,30 @@ flowchart TD
 | Fungus | endemic fungi | broader group/common label | Comparator | Broad atypical-pneumonia category. | RLS p. 40 |
 | Fungus | *Pneumocystis jirovecii* | species | Comparator | Opportunistic atypical/interstitial pneumonia. | RLS p. 40 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P31/Left-sided pneumonia with parapneumonic effusion - RLS p4.webp|720]]
+> *P31 RLS, PDF p. 4 · Left-sided pneumonia with parapneumonic effusion*
+>
+> ![[Pulmonary/Other/Media/P31/Loculated parapneumonic effusion on CT - RLS p5.webp|720]]
+> *P31 RLS, PDF p. 5 · Loculated parapneumonic effusion on CT*
+>
+> ![[Pulmonary/Other/Media/P31/Red hepatization of lobar pneumonia - RLS p18.webp|720]]
+> *P31 RLS, PDF p. 18 · Red hepatization of lobar pneumonia*
+>
+> ![[Pulmonary/Other/Media/P31/Atypical or viral interstitial pneumonia - RLS p21.webp|720]]
+> *P31 RLS, PDF p. 21 · Atypical or viral interstitial pneumonia*
+>
+> ![[Pulmonary/Other/Media/P31/Air bronchograms within consolidation - RLS p50.webp|720]]
+> *P31 RLS, PDF p. 50 · Air bronchograms within consolidation*
+>
+> ![[Pulmonary/Other/Media/P31/Pulmonary abscess with cavitation and air-fluid level - RLS p70.webp|720]]
+> *P31 RLS, PDF p. 70 · Pulmonary abscess with cavitation and air-fluid level*
+>
+> ![[Pulmonary/Other/Media/P31/Loculated parapneumonic effusion - RLS p80.webp|720]]
+> *P31 RLS, PDF p. 80 · Loculated parapneumonic effusion*
+
 ## Emphasized Exam Content
 - **P31-EMPH-01:** Diagnose pneumonia from a compatible clinical syndrome plus imaging; cultures and fever are not required.
 - **P31-EMPH-02:** The treatment “crux” is severity/site, pneumonia type, and patient-specific resistant-pathogen/immune risk.

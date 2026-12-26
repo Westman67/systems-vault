@@ -173,6 +173,58 @@ cssclasses:
 - Hyperaldosteronism and mineralocorticoid deficiency
 - Steroid-related osteoporosis and hyperglycemia
 
+## Lecture visuals
+
+> [!example]- Original lecture slides
+> ![[Endo/Other/Media/E27/E27 RLS p3 - Classification and Therapeutic Overview full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 3 · Classification and Therapeutic Overview*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p4 - Classification and Therapeutic Overview Biosynthesis full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 4 · Biosynthesis*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p5 - Classification and Therapeutic Overview full slide - Diagram (2).webp|720]]
+> *E27 RLS, PDF p. 5 · *
+>
+> ![[Endo/Other/Media/E27/E27 RLS p6 - Regulatory mechanisms full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 6 · Regulatory mechanisms*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p7 - Mechanisms of Action full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 7 · Mechanisms of Action*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p10 - Physiological effects Mineralocorticoids Electrolyte and water balance full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 10 · Physiological effects Mineralocorticoids Electrolyte and water balance*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p13 - Pharmacokinetics and pharmacodynamics full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 13 · Pharmacokinetics and pharmacodynamics*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p15 - Replacement therapy for adrenal insufficiency full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 15 · Replacement therapy for adrenal insufficiency*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p17 - Cushing’s Syndrome and Cushing’s Disease full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 17 · Cushing’s Syndrome and Cushing’s Disease*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p18 - Dexamethasone suppression test full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 18 · Dexamethasone suppression test*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p22 - Inhibitors of Adrenocortical Steroids full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 22 · Inhibitors of Adrenocortical Steroids*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p23 - Inhibitors of Adrenocortical Steroids Metyrapone full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 23 · Inhibitors of Adrenocortical Steroids Metyrapone*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p24 - Metyrapone stimulation test full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 24 · Metyrapone stimulation test*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p25 - Etomidate (Amidate) as an inhibitor of cortisol and aldosterone full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 25 · Etomidate (Amidate) as an inhibitor of cortisol and aldosterone*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p26 - Mifepristone (Korlym) full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 26 · Mifepristone (Korlym)*
+>
+> ![[Endo/Other/Media/E27/E27 RLS p27 - Take home messages full slide - Diagram.webp|720]]
+> *E27 RLS, PDF p. 27 · Take home messages*
+>
+
 ## Emphasized Exam Content
 
 - The lecturer explicitly highlights cortisol's mineralocorticoid activity, protection of mineralocorticoid receptors by 11β-HSD2, ACTH suppression in CAH treatment, adrenal insufficiency after cortisol-lowering therapy, and the four take-home themes above

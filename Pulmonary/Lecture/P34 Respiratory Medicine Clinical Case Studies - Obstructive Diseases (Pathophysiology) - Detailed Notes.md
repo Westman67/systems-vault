@@ -209,6 +209,66 @@ Antibiotics are central in acute bacterial exacerbation but chronic antibiotics 
 | Virus | respiratory syncytial virus (RSV) | broader group/common label | Comparator | Named asthma-triggering respiratory infection and vaccination target in COPD prevention. | RLS pp. 8, 57 |
 | Fungus | mold | broader group/common label | Comparator | Environmental asthma trigger; no genus or species is identified. | RLS p. 8 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P34/Hyperreactive airways - RLS p9.webp|720]]
+> *P34 RLS, PDF p. 9 · Hyperreactive airways*
+>
+> ![[Pulmonary/Other/Media/P34/Wheeze phase and intrathoracic obstruction severity - RLS p10.webp|720]]
+> *P34 RLS, PDF p. 10 · Wheeze phase and intrathoracic obstruction severity*
+>
+> ![[Pulmonary/Other/Media/P34/Asthma airway inflammation and bronchoconstriction - RLS p11.webp|720]]
+> *P34 RLS, PDF p. 11 · Asthma airway inflammation and bronchoconstriction*
+>
+> ![[Pulmonary/Other/Media/P34/Reversible obstructive spirometry in asthma - RLS p12.webp|720]]
+> *P34 RLS, PDF p. 12 · Reversible obstructive spirometry in asthma*
+>
+> ![[Pulmonary/Other/Media/P34/Corticosteroid effects in asthma - RLS p17.webp|720]]
+> *P34 RLS, PDF p. 17 · Corticosteroid effects in asthma*
+>
+> ![[Pulmonary/Other/Media/P34/Asthma biologic target selection - RLS p18.webp|720]]
+> *P34 RLS, PDF p. 18 · Asthma biologic target selection*
+>
+> ![[Pulmonary/Other/Media/P34/Asthma pathogenesis and prevention opportunities - RLS p19.webp|720]]
+> *P34 RLS, PDF p. 19 · Asthma pathogenesis and prevention opportunities*
+>
+> ![[Pulmonary/Other/Media/P34/COPD and emphysema hyperinflation - RLS p22.webp|720]]
+> *P34 RLS, PDF p. 22 · COPD and emphysema hyperinflation*
+>
+> ![[Pulmonary/Other/Media/P34/COPD airway and alveolar pathology - RLS p27.webp|720]]
+> *P34 RLS, PDF p. 27 · COPD airway and alveolar pathology*
+>
+> ![[Pulmonary/Other/Media/P34/Chronic bronchitis histopathology - RLS p28.webp|720]]
+> *P34 RLS, PDF p. 28 · Chronic bronchitis histopathology*
+>
+> ![[Pulmonary/Other/Media/P34/Obstructive-airway remodeling - RLS p30.webp|720]]
+> *P34 RLS, PDF p. 30 · Obstructive-airway remodeling*
+>
+> ![[Pulmonary/Other/Media/P34/Chronic bronchitis comparison - RLS p31.webp|720]]
+> *P34 RLS, PDF p. 31 · Chronic bronchitis comparison*
+>
+> ![[Pulmonary/Other/Media/P34/Emphysema histopathology - RLS p34.webp|720]]
+> *P34 RLS, PDF p. 34 · Emphysema histopathology*
+>
+> ![[Pulmonary/Other/Media/P34/Emphysema versus normal lung - RLS p35.webp|720]]
+> *P34 RLS, PDF p. 35 · Emphysema versus normal lung*
+>
+> ![[Pulmonary/Other/Media/P34/COPD mucus imbalance - RLS p37.webp|720]]
+> *P34 RLS, PDF p. 37 · COPD mucus imbalance*
+>
+> ![[Pulmonary/Other/Media/P34/Emphysema acinar subtypes - RLS p39.webp|720]]
+> *P34 RLS, PDF p. 39 · Emphysema acinar subtypes*
+>
+> ![[Pulmonary/Other/Media/P34/COPD small-airway disease - RLS p43.webp|720]]
+> *P34 RLS, PDF p. 43 · COPD small-airway disease*
+>
+> ![[Pulmonary/Other/Media/P34/COPD exacerbation risk factors - RLS p55.webp|720]]
+> *P34 RLS, PDF p. 55 · COPD exacerbation risk factors*
+>
+> ![[Pulmonary/Other/Media/P34/Fletcher–Peto lung-function decline - RLS p56.webp|720]]
+> *P34 RLS, PDF p. 56 · Fletcher–Peto lung-function decline*
+
 ## Emphasized Exam Content
 No explicit lecturer exam cue was identified in the written RLS. Case-question structure and repeated figures were treated as educational organization, not as verified “this will be tested” language.
 

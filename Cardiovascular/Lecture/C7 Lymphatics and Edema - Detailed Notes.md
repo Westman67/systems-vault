@@ -320,7 +320,12 @@ That is the physiological basis of the clinical advice underlying compression an
 #### Lecture notes
 `Lymphatic System - Lecture Notes (Sun).pdf`
 
-### Related
+### Lecture visuals
+
+![[Cardiovascular/Other/Media/C7/Lymphatic drainage and fluid exchange - Lecture source.webp|680]]
+*C7 Lymphatics (Physiology) Lecture Slides.pdf, PDF p. 1 · Lymphatic drainage and fluid exchange*
+
+## Related
 
 - Module index: [[Cardiovascular/Lecture/C7 Lymphatics and Edema - Detailed Notes|Lymphatic System MOC]]
 - **Next:** [[Cardiovascular/Lecture/C7 Lymphatics and Edema - Detailed Notes|C7-2 - Lymphatic System - Edema and Capillary Filtration]]

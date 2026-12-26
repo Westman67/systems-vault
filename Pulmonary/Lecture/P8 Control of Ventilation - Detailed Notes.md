@@ -91,6 +91,30 @@ P8 explains the receptor-level mechanism behind P7's outcomes. Mr. Smoke's low P
 **Concepts**  [[Why central and peripheral chemoreceptors detect different things|Chemoreceptors]]  [[How ventilation adapts immediately and over days to high altitude|Altitude adaptation]]
 
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P8/Respiratory control center in the pons and medulla oblongata - RLS p6.webp|720]]
+> *P8 RLS, PDF p. 6 · Respiratory control center in the pons and medulla oblongata*
+>
+> ![[Pulmonary/Other/Media/P8/Pontine and medullary respiratory control centers - RLS p7.webp|720]]
+> *P8 RLS, PDF p. 7 · Pontine and medullary respiratory control centers*
+>
+> ![[Pulmonary/Other/Media/P8/Afferent inputs to the respiratory control center - RLS p12.webp|720]]
+> *P8 RLS, PDF p. 12 · Afferent inputs to the respiratory control center*
+>
+> ![[Pulmonary/Other/Media/P8/Breathing patterns after brainstem transection - RLS p18.webp|720]]
+> *P8 RLS, PDF p. 18 · Breathing patterns after brainstem transection*
+>
+> ![[Pulmonary/Other/Media/P8/Alveolar ventilation relationships with PAO2 and PACO2 - RLS p21.webp|720]]
+> *P8 RLS, PDF p. 21 · Alveolar ventilation relationships with PAO2 and PACO2*
+>
+> ![[Pulmonary/Other/Media/P8/Central and peripheral chemoreceptors - RLS p24.webp|720]]
+> *P8 RLS, PDF p. 24 · Central and peripheral chemoreceptors*
+>
+> ![[Pulmonary/Other/Media/P8/Three-phase ventilatory response to exercise - RLS p39.webp|720]]
+> *P8 RLS, PDF p. 39 · Three-phase ventilatory response to exercise*
+
 ## Emphasized Exam Content
 
 - **Peripheral chemoreceptor ventilation rises sharply when PaO2 falls below about 60 mm Hg.**

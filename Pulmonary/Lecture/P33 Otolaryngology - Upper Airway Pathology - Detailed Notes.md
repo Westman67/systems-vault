@@ -203,6 +203,72 @@ Immediate cough with oral intake, recurrent aspiration, and pneumonia are clues.
 | Fungus | *Rhizopus* | genus | Core organism | Invasive fungal sinusitis organism. | RLS p. 17; transcript p. 5 |
 | Fungus | histoplasmosis (“histo”) | broader group/common label | Comparator | Infectious/granulomatous cause of acquired subglottic stenosis; no species inferred. | RLS p. 37; transcript p. 11 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P33/Choanal atresia - RLS p3.webp|720]]
+> *P33 RLS, PDF p. 3 · Choanal atresia*
+>
+> ![[Pulmonary/Other/Media/P33/Peritonsillar abscess - RLS p4.webp|720]]
+> *P33 RLS, PDF p. 4 · Peritonsillar abscess*
+>
+> ![[Pulmonary/Other/Media/P33/Acute epiglottitis - RLS p5.webp|720]]
+> *P33 RLS, PDF p. 5 · Acute epiglottitis*
+>
+> ![[Pulmonary/Other/Media/P33/Tracheoesophageal fistula on barium esophagram - RLS p6.webp|720]]
+> *P33 RLS, PDF p. 6 · Tracheoesophageal fistula on barium esophagram*
+>
+> ![[Pulmonary/Other/Media/P33/Nasal polyps - RLS p10.webp|720]]
+> *P33 RLS, PDF p. 10 · Nasal polyps*
+>
+> ![[Pulmonary/Other/Media/P33/Kiesselbach and Woodruff plexuses - RLS p12.webp|720]]
+> *P33 RLS, PDF p. 12 · Kiesselbach and Woodruff plexuses*
+>
+> ![[Pulmonary/Other/Media/P33/Complicated sinusitis with orbital involvement - RLS p14.webp|720]]
+> *P33 RLS, PDF p. 14 · Complicated sinusitis with orbital involvement*
+>
+> ![[Pulmonary/Other/Media/P33/Invasive fungal sinusitis - RLS p17.webp|720]]
+> *P33 RLS, PDF p. 17 · Invasive fungal sinusitis*
+>
+> ![[Pulmonary/Other/Media/P33/Peritonsillar abscess on physical examination - RLS p20.webp|720]]
+> *P33 RLS, PDF p. 20 · Peritonsillar abscess on physical examination*
+>
+> ![[Pulmonary/Other/Media/P33/Laryngomalacia before and after supraglottoplasty - RLS p25.webp|720]]
+> *P33 RLS, PDF p. 25 · Laryngomalacia before and after supraglottoplasty*
+>
+> ![[Pulmonary/Other/Media/P33/Recurrent respiratory papillomatosis - RLS p30.webp|720]]
+> *P33 RLS, PDF p. 30 · Recurrent respiratory papillomatosis*
+>
+> ![[Pulmonary/Other/Media/P33/Recurrent respiratory papillomatosis with tracheal and pulmonary involvement - RLS p31.webp|720]]
+> *P33 RLS, PDF p. 31 · Recurrent respiratory papillomatosis with tracheal and pulmonary involvement*
+>
+> ![[Pulmonary/Other/Media/P33/Acute epiglottitis with thumbprint sign - RLS p34.webp|720]]
+> *P33 RLS, PDF p. 34 · Acute epiglottitis with thumbprint sign*
+>
+> ![[Pulmonary/Other/Media/P33/Croup with steeple sign and subglottic edema - RLS p35.webp|720]]
+> *P33 RLS, PDF p. 35 · Croup with steeple sign and subglottic edema*
+>
+> ![[Pulmonary/Other/Media/P33/Acquired subglottic stenosis - RLS p37.webp|720]]
+> *P33 RLS, PDF p. 37 · Acquired subglottic stenosis*
+>
+> ![[Pulmonary/Other/Media/P33/Cotton-Myer subglottic stenosis grading - RLS p38.webp|720]]
+> *P33 RLS, PDF p. 38 · Cotton-Myer subglottic stenosis grading*
+>
+> ![[Pulmonary/Other/Media/P33/Intrinsic tracheomalacia - RLS p41.webp|720]]
+> *P33 RLS, PDF p. 41 · Intrinsic tracheomalacia*
+>
+> ![[Pulmonary/Other/Media/P33/Extrinsic tracheal compression - RLS p42.webp|720]]
+> *P33 RLS, PDF p. 42 · Extrinsic tracheal compression*
+>
+> ![[Pulmonary/Other/Media/P33/Types of tracheoesophageal fistula - RLS p44.webp|720]]
+> *P33 RLS, PDF p. 44 · Types of tracheoesophageal fistula*
+>
+> ![[Pulmonary/Other/Media/P33/Tracheoesophageal fistula on barium esophagram - RLS p45.webp|720]]
+> *P33 RLS, PDF p. 45 · Tracheoesophageal fistula on barium esophagram*
+>
+> ![[Pulmonary/Other/Media/P33/Bacterial tracheitis - RLS p46.webp|720]]
+> *P33 RLS, PDF p. 46 · Bacterial tracheitis*
+
 ## Emphasized Exam Content
 - **P33-EMPH-01:** The laryngeal lumen normally obliterates at 6 weeks before recanalizing; failed recanalization explains congenital obstruction.
 - **P33-EMPH-02:** Distinguish *Mucor* broad nonseptate ~90° branching from *Aspergillus* septate ~45° branching.

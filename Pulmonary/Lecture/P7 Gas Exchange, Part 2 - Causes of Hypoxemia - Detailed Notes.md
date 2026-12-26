@@ -112,6 +112,36 @@ Other clinical causes worth knowing: hypoventilation of non-pulmonary origin inc
 **Concepts**  [[How the A-a gradient separates intrapulmonary from extrapulmonary hypoxemia|A-a gradient]]  [[How each cause of hypoxemia responds to oxygen and hyperventilation|Treatment response table]]
 
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P7/Shunt, V and Q mismatch, diffusion impairment = intrapulmonary, increased A-a gradient. Hypoven - RLS p8.webp|720]]
+> *P7 RLS, PDF p. 8 · Shunt, V and Q mismatch, diffusion impairment = intrapulmonary, increased A-a gradient. Hypoventilation, low inspired pO2 = extrapulmonary, normal A-a gradient*
+>
+> ![[Pulmonary/Other/Media/P7/Right-to-left anatomic shunt causes the normal A-a gradient; left-to-right anatomic shunt does  - RLS p11.webp|720]]
+> *P7 RLS, PDF p. 11 · Right-to-left anatomic shunt causes the normal A-a gradient; left-to-right anatomic shunt does not cause hypoxemia; functional shunt (perfused, unventilated alveoli) causes hypoxemia*
+>
+> ![[Pulmonary/Other/Media/P7/Alveolar CO2 affects alveolar O2, but alveolar O2 does not affect alveolar CO2 - RLS p14.webp|720]]
+> *P7 RLS, PDF p. 14 · Alveolar CO2 affects alveolar O2, but alveolar O2 does not affect alveolar CO2*
+>
+> ![[Pulmonary/Other/Media/P7/V and Q is highest at the apex (relatively more ventilation than perfusion) and lowest at the b - RLS p25.webp|720]]
+> *P7 RLS, PDF p. 25 · V and Q is highest at the apex (relatively more ventilation than perfusion) and lowest at the base (relatively more perfusion than ventilation) in the upright lung*
+>
+> ![[Pulmonary/Other/Media/P7/Apex PAO2=130 (V and Q=3.0), middle PAO2=100 (V and Q=1.0), base PAO2=70 (V and Q=0.6); mixed P - RLS p29.webp|720]]
+> *P7 RLS, PDF p. 29 · Apex PAO2=130 (V and Q=3.0), middle PAO2=100 (V and Q=1.0), base PAO2=70 (V and Q=0.6); mixed PaO2=90 mmHg, skewed toward the base because more blood flow originates there*
+>
+> ![[Pulmonary/Other/Media/P7/At high elevation (e.g. Everest), trachea pO2 falls to about 42 mmHg and alveolar pO2 to 30-35  - RLS p45.webp|720]]
+> *P7 RLS, PDF p. 45 · At high elevation (e.g. Everest), trachea pO2 falls to about 42 mmHg and alveolar pO2 to 30-35 mmHg; the low pressure gradient slows diffusion so equilibration may not complete even in a normal lung*
+>
+> ![[Pulmonary/Other/Media/P7/Supplemental O2 helps V and Q mismatch, diffusion impairment, hypoventilation, and low inspired - RLS p53.webp|720]]
+> *P7 RLS, PDF p. 53 · Supplemental O2 helps V and Q mismatch, diffusion impairment, hypoventilation, and low inspired pO2, but provides minimal benefit to a person with normal lungs because hemoglobin is already saturated (19.7 ml and 100ml either way)*
+>
+> ![[Pulmonary/Other/Media/P7/Mr. Smoke: severe hypoxemia (PaO2 43) and hypercapnia (PaCO2 64) from emphysema, an obstructive - RLS p72.webp|720]]
+> *P7 RLS, PDF p. 72 · Mr. Smoke: severe hypoxemia (PaO2 43) and hypercapnia (PaCO2 64) from emphysema, an obstructive disease causing shunt, V and Q mismatch, and diffusion impairment together*
+>
+> ![[Pulmonary/Other/Media/P7/Shipbuilder Bob: moderate hypoxemia (PaO2 76) with normal PaCO2 (37) from asbestosis, a restric - RLS p84.webp|720]]
+> *P7 RLS, PDF p. 84 · Shipbuilder Bob: moderate hypoxemia (PaO2 76) with normal PaCO2 (37) from asbestosis, a restrictive disease causing diffusion impairment and V and Q mismatch; near-normal CO2 reflects preserved compensatory hyperventilation*
+
 ## Emphasized Exam Content
 
 - **The shunt summary slide contains the required distinctions among anatomic and physiologic shunts and their oxygen response.**

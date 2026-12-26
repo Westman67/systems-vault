@@ -156,6 +156,57 @@ Think beyond the lung: chronic sinusitis/nasal polyps; pancreatic insufficiency,
 | Bacterium | *Pseudomonas aeruginosa* | species | Core organism | Mucoid BAL isolate driving the CF pulmonary exacerbation and targeted IV therapy. | Extra handout p. 1; RLS p. 23; transcript pp. 23–24 |
 | Bacterium | *Burkholderia cepacia* complex (“B. cepacia”) | broader group/common label | Comparator | Prognostically important CF airway isolate named during culture-directed treatment discussion. | transcript p. 24 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P38/Digital clubbing and positive Schamroth sign - RLS p4.webp|720]]
+> *P38 RLS, PDF p. 4 · Digital clubbing and positive Schamroth sign*
+>
+> ![[Pulmonary/Other/Media/P38/Autosomal recessive cystic-fibrosis inheritance - RLS p10.webp|720]]
+> *P38 RLS, PDF p. 10 · Autosomal recessive cystic-fibrosis inheritance*
+>
+> ![[Pulmonary/Other/Media/P38/Cystic-fibrosis bronchiectasis with mucus plugging and air trapping - RLS p17.webp|720]]
+> *P38 RLS, PDF p. 17 · Cystic-fibrosis bronchiectasis with mucus plugging and air trapping*
+>
+> ![[Pulmonary/Other/Media/P38/Five mechanisms of hypoxemia - RLS p19.webp|720]]
+> *P38 RLS, PDF p. 19 · Five mechanisms of hypoxemia*
+>
+> ![[Pulmonary/Other/Media/P38/Alveolar gas equation and A-a gradient - RLS p21.webp|720]]
+> *P38 RLS, PDF p. 21 · Alveolar gas equation and A-a gradient*
+>
+> ![[Pulmonary/Other/Media/P38/Hypoxemia response and A-a framework - RLS p22.webp|720]]
+> *P38 RLS, PDF p. 22 · Hypoxemia response and A-a framework*
+>
+> ![[Pulmonary/Other/Media/P38/Room-air A-a gradient calculation - RLS p25.webp|720]]
+> *P38 RLS, PDF p. 25 · Room-air A-a gradient calculation*
+>
+> ![[Pulmonary/Other/Media/P38/Pneumothorax complicating cystic fibrosis - RLS p29.webp|720]]
+> *P38 RLS, PDF p. 29 · Pneumothorax complicating cystic fibrosis*
+>
+> ![[Pulmonary/Other/Media/P38/CF air trapping and cough causing pneumothorax - RLS p30.webp|720]]
+> *P38 RLS, PDF p. 30 · CF air trapping and cough causing pneumothorax*
+>
+> ![[Pulmonary/Other/Media/P38/Affected-side-up positioning in unilateral pneumothorax - RLS p32.webp|720]]
+> *P38 RLS, PDF p. 32 · Affected-side-up positioning in unilateral pneumothorax*
+>
+> ![[Pulmonary/Other/Media/P38/Multiorgan cystic-fibrosis manifestations - RLS p33.webp|720]]
+> *P38 RLS, PDF p. 33 · Multiorgan cystic-fibrosis manifestations*
+>
+> ![[Pulmonary/Other/Media/P38/CFTR mutation classes and protein fate - RLS p35.webp|720]]
+> *P38 RLS, PDF p. 35 · CFTR mutation classes and protein fate*
+>
+> ![[Pulmonary/Other/Media/P38/CFTR mutation class reference - RLS p37.webp|720]]
+> *P38 RLS, PDF p. 37 · CFTR mutation class reference*
+>
+> ![[Pulmonary/Other/Media/P38/CFTR modulator combinations - RLS p39.webp|720]]
+> *P38 RLS, PDF p. 39 · CFTR modulator combinations*
+>
+> ![[Pulmonary/Other/Media/P38/Cystic-fibrosis survival improvement - RLS p41.webp|720]]
+> *P38 RLS, PDF p. 41 · Cystic-fibrosis survival improvement*
+>
+> ![[Pulmonary/Other/Media/P38/Mutation-agnostic CF genetic therapies - RLS p42.webp|720]]
+> *P38 RLS, PDF p. 42 · Mutation-agnostic CF genetic therapies*
+
 ## Emphasized Exam Content
 <!-- exam-guidance:P38:emphasized:start -->
 - <!-- emphasis-id:P38-EMPH-01 --> Treat high-90s sweat chloride plus a compatible phenotype as diagnostic CF evidence.

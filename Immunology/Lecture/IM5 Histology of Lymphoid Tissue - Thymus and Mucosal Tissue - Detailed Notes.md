@@ -100,3 +100,8 @@ The **thymus** is a bilobed **primary lymphoid organ** whose sole purpose is edu
 - [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Immunology/Study Material/Study Guide/Immunology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Immunology/Study Material/Study Guide/Immunology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+![[Immunology/Other/Media/IM5/Thymic histology and Hassall corpuscles - Lecture source.webp|680]]
+*ID&HD 14- Histology of the Lymphoid Tissue - Thymus & Mucosal Tissue.pdf, PDF p. 14 · Thymic histology and Hassall corpuscles*

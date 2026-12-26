@@ -94,6 +94,27 @@ BCYE plus cysteine/iron and intracellular growth identifies *Legionella*, favori
 | Bacterium | viridans streptococci | broader group/common label | Question distractor | Alpha-hemolytic comparator distinguished from S. pneumoniae by optochin; question-only mention. | practice questions p. 2 |
 | Virus | influenza virus | broader group/common label | Core organism | Damages lung defenses and permits secondary bacterial invasion, especially H. influenzae and pneumococcus. | RLS pp. 5, 9; transcript pp. 1, 3–4 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P28/Streptococcus pneumoniae - RLS p5.webp|720]]
+> *P28 RLS, PDF p. 5 · Streptococcus pneumoniae*
+>
+> ![[Pulmonary/Other/Media/P28/Staphylococcus aureus - RLS p6.webp|720]]
+> *P28 RLS, PDF p. 6 · Staphylococcus aureus*
+>
+> ![[Pulmonary/Other/Media/P28/Legionella pneumophila - RLS p7.webp|720]]
+> *P28 RLS, PDF p. 7 · Legionella pneumophila*
+>
+> ![[Pulmonary/Other/Media/P28/Klebsiella pneumoniae - RLS p10.webp|720]]
+> *P28 RLS, PDF p. 10 · Klebsiella pneumoniae*
+>
+> ![[Pulmonary/Other/Media/P28/Mycoplasma pneumoniae - RLS p15.webp|720]]
+> *P28 RLS, PDF p. 15 · Mycoplasma pneumoniae*
+>
+> ![[Pulmonary/Other/Media/P28/Chlamydia trachomatis pneumonia - RLS p16.webp|720]]
+> *P28 RLS, PDF p. 16 · Chlamydia trachomatis pneumonia*
+
 ## Emphasized Exam Content
 - **P28-EMPH-01:** Distinguish *Chlamydia* (envelope without peptidoglycan) from *Mycoplasma* (no cell wall); explicitly framed as a tricky exam distinction.
 - **P28-EMPH-02:** Lactose fermentation alone does not uniquely identify *E. coli*; complete biochemical identification, such as TSI.

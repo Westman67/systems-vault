@@ -93,6 +93,42 @@ Carbon monoxide binds hemoglobin 250 times more avidly than O2, so even modest i
 **Concept**  [[Why the oxygen-hemoglobin dissociation curve shifts right or left|Dissociation curve shifts]]
 
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P6/Left panel: emphysema (obstructive disease) destroys alveolar septa, enlarging airspaces. Right - RLS p3.webp|720]]
+> *P6 RLS, PDF p. 3 · Left panel: emphysema (obstructive disease) destroys alveolar septa, enlarging airspaces. Right panel: asbestosis (restrictive disease) chest X-ray*
+>
+> ![[Pulmonary/Other/Media/P6/Alveolar PAO2=100, PACO2=40 mmHg; arterial blood essentially equals alveolar gas after equilibr - RLS p9.webp|720]]
+> *P6 RLS, PDF p. 9 · Alveolar PAO2=100, PACO2=40 mmHg; arterial blood essentially equals alveolar gas after equilibration*
+>
+> ![[Pulmonary/Other/Media/P6/Normal lung: PaO2 reaches 100 mmHg by about 1 and 3 of capillary length. Abnormal and grossly a - RLS p13.webp|720]]
+> *P6 RLS, PDF p. 13 · Normal lung: PaO2 reaches 100 mmHg by about 1 and 3 of capillary length. Abnormal and grossly abnormal lungs: equilibration is slower and may not complete, especially with exercise-shortened transit time*
+>
+> ![[Pulmonary/Other/Media/P6/Type I pneumocyte = thin gas-exchange surface; Type II pneumocyte = surfactant production; Type - RLS p15.webp|720]]
+> *P6 RLS, PDF p. 15 · Type I pneumocyte = thin gas-exchange surface; Type II pneumocyte = surfactant production; Type III (alveolar macrophage) = immune defense*
+>
+> ![[Pulmonary/Other/Media/P6/O2 and N2O are perfusion-limited (early plateau); CO is diffusion-limited (keeps rising, never  - RLS p16.webp|720]]
+> *P6 RLS, PDF p. 16 · O2 and N2O are perfusion-limited (early plateau); CO is diffusion-limited (keeps rising, never plateaus)*
+>
+> ![[Pulmonary/Other/Media/P6/Normal arterial blood: 0.3 ml and 100ml dissolved + 19.7 ml and 100ml hemoglobin-bound = 20.0 m - RLS p21.webp|720]]
+> *P6 RLS, PDF p. 21 · Normal arterial blood: 0.3 ml and 100ml dissolved + 19.7 ml and 100ml hemoglobin-bound = 20.0 ml O2 and 100ml blood total*
+>
+> ![[Pulmonary/Other/Media/P6/Hemoglobin A = 2 alpha + 2 beta chains, each with a heme group containing one iron atom that re - RLS p25.webp|720]]
+> *P6 RLS, PDF p. 25 · Hemoglobin A = 2 alpha + 2 beta chains, each with a heme group containing one iron atom that reversibly binds one O2 (4 O2 per hemoglobin)*
+>
+> ![[Pulmonary/Other/Media/P6/p50 approximately 25-27 mmHg; mixed venous blood approximately 75% saturated at PO2 40; arteria - RLS p26.webp|720]]
+> *P6 RLS, PDF p. 26 · p50 approximately 25-27 mmHg; mixed venous blood approximately 75% saturated at PO2 40; arterial blood approximately 98% saturated at PO2 100*
+>
+> ![[Pulmonary/Other/Media/P6/Right shift: down pH, up pCO2, up temperature, up 2,3-DPG (favors O2 unloading in tissue). Left - RLS p27.webp|720]]
+> *P6 RLS, PDF p. 27 · Right shift: down pH, up pCO2, up temperature, up 2,3-DPG (favors O2 unloading in tissue). Left shift: opposite changes (favors O2 loading in lungs)*
+>
+> ![[Pulmonary/Other/Media/P6/Carbon monoxide poisoning: reduced total O2 content (capped saturation) plus impaired O2 unload - RLS p28.webp|720]]
+> *P6 RLS, PDF p. 28 · Carbon monoxide poisoning: reduced total O2 content (capped saturation) plus impaired O2 unloading (left-shifted residual curve)*
+>
+> ![[Pulmonary/Other/Media/P6/O2 binding hemoglobin at the lungs lowers its affinity for CO2 and H+ (Haldane effect), releasi - RLS p32.webp|720]]
+> *P6 RLS, PDF p. 32 · O2 binding hemoglobin at the lungs lowers its affinity for CO2 and H+ (Haldane effect), releasing CO2 from carbaminohemoglobin and driving HCO3- back into the RBC (reverse chloride shift) to reform CO2 for exhalation*
+
 ## Emphasized Exam Content
 
 - **Know the red-outlined normal gas partial-pressure values used across atmospheric, alveolar, arterial, and venous compartments.**

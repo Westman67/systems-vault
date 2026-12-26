@@ -138,6 +138,33 @@ BMPR2 mutation was taught as the most common known genetic cause; the spoken pre
 | Virus | hepatitis C virus | broader group/common label | Incidental mention | Direct-acting hepatitis-C antivirals appear in the possible drug/toxin association list; the virus itself is not otherwise taught. | RLS p. 15 |
 | Parasite | schistosomiasis | broader group/common label | Comparator | Parasitic disease label associated with Group 1 PAH; no genus or species is inferred. | RLS pp. 7, 14 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P32/Pulmonary arterial hypertension arteriopathy - RLS p8.webp|720]]
+> *P32 RLS, PDF p. 8 · Pulmonary arterial hypertension arteriopathy*
+>
+> ![[Pulmonary/Other/Media/P32/Right-heart strain on ECG - RLS p23.webp|720]]
+> *P32 RLS, PDF p. 23 · Right-heart strain on ECG*
+>
+> ![[Pulmonary/Other/Media/P32/Central pulmonary-artery enlargement with peripheral pruning - RLS p24.webp|720]]
+> *P32 RLS, PDF p. 24 · Central pulmonary-artery enlargement with peripheral pruning*
+>
+> ![[Pulmonary/Other/Media/P32/Right-ventricular pressure overload on echocardiography - RLS p25.webp|720]]
+> *P32 RLS, PDF p. 25 · Right-ventricular pressure overload on echocardiography*
+>
+> ![[Pulmonary/Other/Media/P32/Mismatched perfusion defects suggesting chronic thromboembolic PH - RLS p27.webp|720]]
+> *P32 RLS, PDF p. 27 · Mismatched perfusion defects suggesting chronic thromboembolic PH*
+>
+> ![[Pulmonary/Other/Media/P32/Survival advantage in long-term CCB responders - RLS p49.webp|720]]
+> *P32 RLS, PDF p. 49 · Survival advantage in long-term CCB responders*
+>
+> ![[Pulmonary/Other/Media/P32/Four therapeutic pathways in PAH - RLS p53.webp|720]]
+> *P32 RLS, PDF p. 53 · Four therapeutic pathways in PAH*
+>
+> ![[Pulmonary/Other/Media/P32/Potts shunt physiology - RLS p60.webp|720]]
+> *P32 RLS, PDF p. 60 · Potts shunt physiology*
+
 ## Emphasized Exam Content
 - **P32-EMPH-01:** The updated PH threshold around 20 mmHg is quiz-relevant; preserve the source's ≥20-versus->20 wording difference.
 - **P32-EMPH-02:** Distinguish PH from PAH and pre-capillary from post-capillary physiology; the wrong vasodilator phenotype can cause pulmonary edema.

@@ -184,6 +184,42 @@ Controller failure may reflect:
 - A markedly lethargic patient who cannot protect the airway may require intubation and invasive ventilation.
 - Correct the underlying cause immediately. For opioid overdose, give **naloxone (Narcan)** while ventilation is supported with bagging, NIV, or invasive ventilation as appropriate.
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P35/Controller–ventilatory pump–gas exchanger model of respiratory failure - RLS p4.webp|720]]
+> *P35 RLS, PDF p. 4 · Controller–ventilatory pump–gas exchanger model of respiratory failure*
+>
+> ![[Pulmonary/Other/Media/P35/Right upper lobe pneumonia - RLS p5.webp|720]]
+> *P35 RLS, PDF p. 5 · Right upper lobe pneumonia*
+>
+> ![[Pulmonary/Other/Media/P35/Mechanisms of hypoxemic respiratory failure - RLS p7.webp|720]]
+> *P35 RLS, PDF p. 7 · Mechanisms of hypoxemic respiratory failure*
+>
+> ![[Pulmonary/Other/Media/P35/Acute respiratory distress syndrome (ARDS) - RLS p8.webp|720]]
+> *P35 RLS, PDF p. 8 · Acute respiratory distress syndrome (ARDS)*
+>
+> ![[Pulmonary/Other/Media/P35/Normal chest radiograph in ventilatory-pump failure - RLS p10.webp|720]]
+> *P35 RLS, PDF p. 10 · Normal chest radiograph in ventilatory-pump failure*
+>
+> ![[Pulmonary/Other/Media/P35/Carbon dioxide is much more soluble than oxygen - RLS p12.webp|720]]
+> *P35 RLS, PDF p. 12 · Carbon dioxide is much more soluble than oxygen*
+>
+> ![[Pulmonary/Other/Media/P35/PaCO2 varies inversely with alveolar ventilation - RLS p13.webp|720]]
+> *P35 RLS, PDF p. 13 · PaCO2 varies inversely with alveolar ventilation*
+>
+> ![[Pulmonary/Other/Media/P35/Myasthenic ptosis due to ventilatory-pump weakness - RLS p15.webp|720]]
+> *P35 RLS, PDF p. 15 · Myasthenic ptosis due to ventilatory-pump weakness*
+>
+> ![[Pulmonary/Other/Media/P35/Respiratory system equation of motion - RLS p19.webp|720]]
+> *P35 RLS, PDF p. 19 · Respiratory system equation of motion*
+>
+> ![[Pulmonary/Other/Media/P35/Pressure control sets pressure; volume control sets tidal volume and flow - RLS p20.webp|720]]
+> *P35 RLS, PDF p. 20 · Pressure control sets pressure; volume control sets tidal volume and flow*
+>
+> ![[Pulmonary/Other/Media/P35/Low-volume chest radiograph in obesity hypoventilation - RLS p21.webp|720]]
+> *P35 RLS, PDF p. 21 · Low-volume chest radiograph in obesity hypoventilation*
+
 ## Emphasized Exam Content
 - **Localize first:** gas exchanger versus ventilatory pump versus controller, then match support to the failed physiology. <!-- emphasis-id:P35-EMPH-01 -->
 - **For type 1 failure**, identify V/Q mismatch, diffusion impairment, and shunt; use the P/F ratio to quantify impaired oxygenation. <!-- emphasis-id:P35-EMPH-02 -->

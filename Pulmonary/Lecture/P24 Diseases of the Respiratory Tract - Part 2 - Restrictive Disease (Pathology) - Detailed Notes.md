@@ -110,6 +110,57 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 | Fungus | *Aspergillus* | genus | Core organism | Can colonize a pre-existing bulla or cavity to form an aspergilloma/fungus ball. | annotated slides p. 5; transcript p. 4 |
 | Fungus | *Histoplasma* | genus | Comparator | Named fungal infection to exclude when evaluating non-necrotizing granulomas. | transcript p. 17 |
 
+## Lecture visuals
+
+> [!example]- Original RLS slides
+> ![[Pulmonary/Other/Media/P24/Restrictive flow-volume loop - RLS p3.webp|720]]
+> *P24 RLS, PDF p. 3 · Restrictive flow-volume loop*
+>
+> ![[Pulmonary/Other/Media/P24/Organizing pneumonia (BOOP and COP) - RLS p15.webp|720]]
+> *P24 RLS, PDF p. 15 · Organizing pneumonia (BOOP and COP)*
+>
+> ![[Pulmonary/Other/Media/P24/Organizing pneumonia - RLS p16.webp|720]]
+> *P24 RLS, PDF p. 16 · Organizing pneumonia*
+>
+> ![[Pulmonary/Other/Media/P24/Interstitial lung disease - RLS p20.webp|720]]
+> *P24 RLS, PDF p. 20 · Interstitial lung disease*
+>
+> ![[Pulmonary/Other/Media/P24/Hypersensitivity pneumonitis - RLS p28.webp|720]]
+> *P24 RLS, PDF p. 28 · Hypersensitivity pneumonitis*
+>
+> ![[Pulmonary/Other/Media/P24/Asbestos exposure - RLS p35.webp|720]]
+> *P24 RLS, PDF p. 35 · Asbestos exposure*
+>
+> ![[Pulmonary/Other/Media/P24/Asbestos bodies - RLS p37.webp|720]]
+> *P24 RLS, PDF p. 37 · Asbestos bodies*
+>
+> ![[Pulmonary/Other/Media/P24/Silicosis - RLS p39.webp|720]]
+> *P24 RLS, PDF p. 39 · Silicosis*
+>
+> ![[Pulmonary/Other/Media/P24/Sarcoidosis - RLS p43.webp|720]]
+> *P24 RLS, PDF p. 43 · Sarcoidosis*
+>
+> ![[Pulmonary/Other/Media/P24/Asteroid body - RLS p44.webp|720]]
+> *P24 RLS, PDF p. 44 · Asteroid body*
+>
+> ![[Pulmonary/Other/Media/P24/Thoracic sarcoidosis - RLS p49.webp|720]]
+> *P24 RLS, PDF p. 49 · Thoracic sarcoidosis*
+>
+> ![[Pulmonary/Other/Media/P24/Erythema nodosum - RLS p52.webp|720]]
+> *P24 RLS, PDF p. 52 · Erythema nodosum*
+>
+> ![[Pulmonary/Other/Media/P24/Usual interstitial pneumonia (UIP) - RLS p62.webp|720]]
+> *P24 RLS, PDF p. 62 · Usual interstitial pneumonia (UIP)*
+>
+> ![[Pulmonary/Other/Media/P24/Fibroblastic focus in UIP - RLS p63.webp|720]]
+> *P24 RLS, PDF p. 63 · Fibroblastic focus in UIP*
+>
+> ![[Pulmonary/Other/Media/P24/End-stage pulmonary fibrosis - RLS p64.webp|720]]
+> *P24 RLS, PDF p. 64 · End-stage pulmonary fibrosis*
+>
+> ![[Pulmonary/Other/Media/P24/Idiopathic pulmonary fibrosis (UIP pattern) - RLS p65.webp|720]]
+> *P24 RLS, PDF p. 65 · Idiopathic pulmonary fibrosis (UIP pattern)*
+
 ## Emphasized Exam Content
 - General ILD concepts and the prototypes HP, asbestos-related disease, sarcoidosis, and IPF/UIP are the intended scope.
 - Farmer's lung and bird breeder's lung are the HP exposures to prioritize.
