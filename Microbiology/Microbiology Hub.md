@@ -16,6 +16,8 @@ cssclasses:
 
 ## Start here (Step 1 & Cumulative Review)
 
+[[Microbiology/Study Material/Concepts/Microbiology - Concept Library|Concept Library]]
+
 - **High-yield review:** [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]] · [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]] · [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
 - **Side-by-side comparators & quick review:** [[Microbiology/Study Material/Conditions/Comparator/Microbiology - Condition Comparators|Condition Comparators]] · [[Microbiology/Study Material/Conditions/Microbiology - Conditions Quick HY Review|Conditions Quick HY Review]] · [[Microbiology/Study Material/Drugs/Microbiology - Drug Comparator|Drug Comparator]] · [[Microbiology/Study Material/Drugs/Microbiology Drug Index|Drug Index]]
 - **7 Condition Comparator sheets:**
