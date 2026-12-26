@@ -81,8 +81,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E35",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E35/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E35",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E35/_extraction_index.csv",
     "source_sha256": {
       "RLS": "f1b29622e83ca8d370689959d486d41014c7f50bc8c6a0c705115a53889daa42"
     },
@@ -108,8 +108,8 @@
     "image_root": null
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E35 - General Management of Diabetes and Diabetic Ketoacidosis",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E35 - General Management of Diabetes and Diabetic Ketoacidosis/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E35 - General Management of Diabetes and Diabetic Ketoacidosis",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E35 - General Management of Diabetes and Diabetic Ketoacidosis/_pictures-by-lecture.json",
     "candidates_inspected": 16,
     "selected": 12,
     "exact_duplicates_skipped": 0,

@@ -68,8 +68,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E5",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E5/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E5",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E5/_extraction_index.csv",
     "source_sha256": {
       "RLS": "4f4f65502d4cd4144feccdaa4500300c8995d4a94a0193d7d4f0e60a694f3a6d"
     },
@@ -140,8 +140,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E5 - Pathology of Hypothalamus and Pituitary",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E5 - Pathology of Hypothalamus and Pituitary/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E5 - Pathology of Hypothalamus and Pituitary",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E5 - Pathology of Hypothalamus and Pituitary/_pictures-by-lecture.json",
     "candidates_inspected": 300,
     "selected": 35,
     "exact_duplicates_skipped": 0,

@@ -79,8 +79,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E17",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E17/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E17",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E17/_extraction_index.csv",
     "source_sha256": {
       "RLS": "f1ffff830ccfab4af711bc1896658f41a53233e3c107c4b0fb940869bfdb2954"
     },
@@ -138,8 +138,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash and whose non-full-slide figures were copied unchanged into the media folder and embedded. There is no Lecture Slides file for E17."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E17 - Parathyroid Pathology and MEN 1 Syndrome",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E17 - Parathyroid Pathology and MEN 1 Syndrome/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E17 - Parathyroid Pathology and MEN 1 Syndrome",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E17 - Parathyroid Pathology and MEN 1 Syndrome/_pictures-by-lecture.json",
     "candidates_inspected": 110,
     "selected": 17,
     "exact_duplicates_skipped": 0,

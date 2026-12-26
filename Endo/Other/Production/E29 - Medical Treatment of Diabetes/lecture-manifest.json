@@ -91,8 +91,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E29",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E29/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E29",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E29/_extraction_index.csv",
     "source_sha256": {
       "E29": "d119d7669cb8c5856f91fe7815130517c6e97279a744e1e9db439e26d7ec7001"
     },
@@ -122,8 +122,8 @@
     "note": "Reused existing verified study-visual export (42 published PNGs, 63 set-aside rows, 0 hash mismatches against immutable E29 RLS SHA-256). Four-edge full-size QA rejected the cropped Insulin Preparations figure (bottom caption clipped), split Bromocriptine MACE figure (left box border sliver), and split 2015 ADA Combination Therapy figure (omitted right-hand A1C box), using their clean full-slide variants instead."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E29 - Medical Treatment of Diabetes",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E29 - Medical Treatment of Diabetes/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E29 - Medical Treatment of Diabetes",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E29 - Medical Treatment of Diabetes/_pictures-by-lecture.json",
     "candidates_inspected": 97,
     "selected": 17,
     "exact_duplicates_skipped": 0,

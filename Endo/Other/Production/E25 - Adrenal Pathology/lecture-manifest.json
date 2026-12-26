@@ -67,8 +67,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E25 Merged RLS",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E25 Merged RLS/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E25 Merged RLS",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E25 Merged RLS/_extraction_index.csv",
     "source_sha256": {
       "E25 RLS": "9eab81a286f0aed24d394b8d472f9ba612aecec0de3831b7f0a995539c59c18c"
     },
@@ -122,8 +122,8 @@
     "note": "The supplied RLS is a merged edition, the updated deck plus 7 original-deck slides inserted at PDF pp. 7, 22, 37, 39, 49, 56, and 60. The earlier E25 and E25 New RLS exports did not match the merged hash, so a new export was built by remapping the curated crops of the new-RLS export to merged page numbers and taking the original-deck crops from the older export. Uncaptioned crops were pixel-checked against the merged PDF pages and the captioned composites and original-deck items were reviewed on contact sheets, and the 41 embedded figures were examined more closely. The Pheochromocytoma Cell Nests Labeled image has a webcam notch in the source slide that clips one label. The Lecture Slides PDF re-renders the RLS slides with typed commentary, which is carried into the note. The earlier E25 and E25 New RLS folders were left untouched. A four-edge QA pass found the Cushing Syndrome Diagnostic Workup algorithm truncated in the original export; it was re-cropped from the immutable merged RLS PDF p. 18 and rechecked at full size on all four edges. The export index and vault media copy now match the repaired image"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E25 - Adrenal Pathology",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E25 - Adrenal Pathology/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E25 - Adrenal Pathology",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E25 - Adrenal Pathology/_pictures-by-lecture.json",
     "candidates_inspected": 53,
     "selected": 28,
     "exact_duplicates_skipped": 0,

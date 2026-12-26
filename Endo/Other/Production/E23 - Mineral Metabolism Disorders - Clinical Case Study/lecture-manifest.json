@@ -51,8 +51,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E23",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E23/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E23",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E23/_extraction_index.csv",
     "source_sha256": {
       "E23_RLS": "640fee244dc808404387f5bb55c11e59e5cf4e985ac60a2886d39f123c3b60db"
     },
@@ -78,8 +78,8 @@
     "note": "14 full-slide study visuals, preserving all labels and edges, source page and hash checked; selected embeds are separate readable full-slide media copies."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E23 - Mineral Metabolism Disorders - Clinical Case Study",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E23 - Mineral Metabolism Disorders - Clinical Case Study/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E23 - Mineral Metabolism Disorders - Clinical Case Study",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E23 - Mineral Metabolism Disorders - Clinical Case Study/_pictures-by-lecture.json",
     "candidates_inspected": 6,
     "selected": 5,
     "exact_duplicates_skipped": 0,

@@ -67,8 +67,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E28",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E28/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E28",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E28/_extraction_index.csv",
     "source_sha256": {
       "E28 RLS": "bcda472db154947d5564c1361c352900b6d72eac40c9a84693b779cba9195794"
     },
@@ -106,8 +106,8 @@
     "note": "The existing export matched the RLS hash. All images were viewed on contact sheets and the embedded figures were examined at readable size, with full-slide variants used where a crop clipped content. The final 30 axis label is clipped on source slides pp. 14 and 16, and arrows hide some labels on p. 34. Two unused crops from an earlier draft remain in the media copy folder"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E28 - Physiology of the Endocrine Pancreas",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E28 - Physiology of the Endocrine Pancreas/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E28 - Physiology of the Endocrine Pancreas",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E28 - Physiology of the Endocrine Pancreas/_pictures-by-lecture.json",
     "candidates_inspected": 42,
     "selected": 21,
     "exact_duplicates_skipped": 0,

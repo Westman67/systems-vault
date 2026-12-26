@@ -83,8 +83,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E22",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E22/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E22",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E22/_extraction_index.csv",
     "source_sha256": {
       "E22 RLS": "8895e81f6d989334ee5d6354de283da559378bd0c4691920a0f1966cf4ec13fa"
     },
@@ -113,8 +113,8 @@
     "note": "Reused the existing RLS export whose index PDF hash matches the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed commentary, so its pictures are the RLS slide images and its annotation text is carried into the note. All 38 PNG hashes match the index and every published image was reviewed on a contact sheet, with the 16 embedded images compared against their full slides, and the leptin flowchart crop that cut its left label was replaced by the full-slide view."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E22 - Body Weight Control",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E22 - Body Weight Control/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E22 - Body Weight Control",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E22 - Body Weight Control/_pictures-by-lecture.json",
     "candidates_inspected": 47,
     "selected": 5,
     "exact_duplicates_skipped": 0,

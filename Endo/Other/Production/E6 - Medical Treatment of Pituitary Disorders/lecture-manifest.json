@@ -75,8 +75,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E6",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E6/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E6",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E6/_extraction_index.csv",
     "source_sha256": {
       "RLS": "94e34e2b271fb10bb47518bc4fb67d9c895fbca18e106de4d6b65f0ffaf68c63"
     },
@@ -105,8 +105,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E6 - Medical Treatment of Pituitary Disorders",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E6 - Medical Treatment of Pituitary Disorders/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E6 - Medical Treatment of Pituitary Disorders",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E6 - Medical Treatment of Pituitary Disorders/_pictures-by-lecture.json",
     "candidates_inspected": 230,
     "selected": 34,
     "exact_duplicates_skipped": 0,

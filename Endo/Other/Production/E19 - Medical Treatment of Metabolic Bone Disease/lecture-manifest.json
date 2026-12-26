@@ -70,8 +70,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E19",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E19/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E19",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E19/_extraction_index.csv",
     "source_sha256": {
       "E19 RLS": "115118e645ede66d3b3150b88f3a527cdf91f74885de0da5b034944da4c1ba4e"
     },
@@ -93,8 +93,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E19 - Medical Treatment of Metabolic Bone Disease",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E19 - Medical Treatment of Metabolic Bone Disease/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E19 - Medical Treatment of Metabolic Bone Disease",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E19 - Medical Treatment of Metabolic Bone Disease/_pictures-by-lecture.json",
     "candidates_inspected": 120,
     "selected": 19,
     "exact_duplicates_skipped": 0,

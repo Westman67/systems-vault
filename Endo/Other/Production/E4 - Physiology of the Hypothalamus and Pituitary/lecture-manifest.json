@@ -75,8 +75,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E4",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E4/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E4",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E4/_extraction_index.csv",
     "source_sha256": {
       "RLS": "62a5d34a6f0cad280c9d5189989db84b729e5acb702599dc1e467c398d8810b5"
     },
@@ -99,8 +99,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E4 - Physiology of the Hypothalamus and Pituitary",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E4 - Physiology of the Hypothalamus and Pituitary/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E4 - Physiology of the Hypothalamus and Pituitary",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E4 - Physiology of the Hypothalamus and Pituitary/_pictures-by-lecture.json",
     "candidates_inspected": 280,
     "selected": 27,
     "exact_duplicates_skipped": 0,

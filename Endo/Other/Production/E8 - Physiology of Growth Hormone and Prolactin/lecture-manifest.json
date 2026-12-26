@@ -66,8 +66,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E8",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E8/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E8",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E8/_extraction_index.csv",
     "source_sha256": {
       "RLS": "9e66cff6571469cb3aca534521bdd6d483d50b7f780e31baaee5d85104ac3de2"
     },
@@ -96,8 +96,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E8 - Physiology of Growth Hormone and Prolactin",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E8 - Physiology of Growth Hormone and Prolactin/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E8 - Physiology of Growth Hormone and Prolactin",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E8 - Physiology of Growth Hormone and Prolactin/_pictures-by-lecture.json",
     "candidates_inspected": 180,
     "selected": 28,
     "exact_duplicates_skipped": 0,

@@ -53,8 +53,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E30",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E30/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E30",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E30/_extraction_index.csv",
     "source_sha256": {
       "RLS": "75f4b4cf1741230bc8fb6c18b75101d5dd77e93815a1425cad0aa1629a08b9bd"
     },
@@ -63,8 +63,8 @@
     "verified": true
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E30 - Adrenal Disorders Blank Case Studies",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E30 - Adrenal Disorders Blank Case Studies/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E30 - Adrenal Disorders Blank Case Studies",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E30 - Adrenal Disorders Blank Case Studies/_pictures-by-lecture.json",
     "candidates_inspected": 81,
     "selected": 10,
     "exact_duplicates_skipped": 0,

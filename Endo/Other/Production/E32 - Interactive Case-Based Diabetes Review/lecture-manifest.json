@@ -74,8 +74,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E32",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E32/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E32",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E32/_extraction_index.csv",
     "source_sha256": {
       "RLS": "013b9c0fcef205779f1e438d2de48ef8c457a56872e381c533e1258c995107e8"
     },
@@ -93,8 +93,8 @@
     "note": "Export made earlier on 2026-12-10 was reused after hash and edge checks"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E32 - Interactive Case-Based Diabetes Review",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E32 - Interactive Case-Based Diabetes Review/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E32 - Interactive Case-Based Diabetes Review",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E32 - Interactive Case-Based Diabetes Review/_pictures-by-lecture.json",
     "candidates_inspected": 38,
     "selected": 13,
     "exact_duplicates_skipped": 0,

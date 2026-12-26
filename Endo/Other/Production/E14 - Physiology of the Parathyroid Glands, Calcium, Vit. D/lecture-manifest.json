@@ -82,8 +82,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E14",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E14/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E14",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E14/_extraction_index.csv",
     "source_sha256": {
       "E14 RLS": "9006ae191328d575043bb7b1db21efd6b784a535887978327cb02904dd5724a2"
     },
@@ -122,8 +122,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E14 - Physiology of the Parathyroid Glands, Calcium, Vit. D/_pictures-by-lecture.json",
     "candidates_inspected": 120,
     "selected": 30,
     "exact_duplicates_skipped": 0,

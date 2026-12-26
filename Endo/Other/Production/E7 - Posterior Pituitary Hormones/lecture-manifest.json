@@ -72,8 +72,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E7",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E7/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E7",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E7/_extraction_index.csv",
     "source_sha256": {
       "RLS": "20f0b0774d0adc070722a6eea411b274f13faf705b14a6070bd7fe0cb29f6ce6"
     },
@@ -106,8 +106,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note. The E7 export crops are manual crops of the full slide scans, and the AVP and thirst versus serum sodium crop shows its citation cut at the right edge of the source slide."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E7 - Posterior Pituitary Hormones",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E7 - Posterior Pituitary Hormones/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E7 - Posterior Pituitary Hormones",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E7 - Posterior Pituitary Hormones/_pictures-by-lecture.json",
     "candidates_inspected": 150,
     "selected": 15,
     "exact_duplicates_skipped": 0,

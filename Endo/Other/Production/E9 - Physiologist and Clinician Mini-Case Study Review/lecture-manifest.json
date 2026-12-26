@@ -87,8 +87,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E9",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E9/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E9",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E9/_extraction_index.csv",
     "source_sha256": {
       "RLS": "e129102e47154cd0ac88a4b5ebfec9512cc3a0a6d068b6daca3695f81a2b7a28",
       "Video frame (transcript record)": "ed3b58068bbe098eb2bacfa6c4d0e9638e7596db4a844a880ac8b8392e7468a6"
@@ -110,8 +110,8 @@
     "note": "The automatic extractor finds no figures in the 26-page RLS because the diagrams are small unlabeled images, so the export is the earlier hand crops of the Case 7 diagrams (re-pointed to RLS p. 13) plus figures cropped from frames of the case review video, with full-slide frames kept beside them. The video file is no longer tracked as a source, so the frame crops are recorded against the retained local video transcript and each index row says it is a video frame. Hash tags in the index are RLS and Video frame (transcript record). The Lecture Slides PDF re-renders the RLS slides with typed notes and adds no pictures of its own."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E9 - Physiologist and Clinician Mini-Case Study Review",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E9 - Physiologist and Clinician Mini-Case Study Review/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E9 - Physiologist and Clinician Mini-Case Study Review",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E9 - Physiologist and Clinician Mini-Case Study Review/_pictures-by-lecture.json",
     "candidates_inspected": 230,
     "selected": 34,
     "exact_duplicates_skipped": 0,

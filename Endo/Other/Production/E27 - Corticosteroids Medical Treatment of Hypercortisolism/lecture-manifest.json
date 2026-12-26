@@ -63,8 +63,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E27",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E27/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E27",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E27/_extraction_index.csv",
     "source_sha256": {
       "RLS": "9d48b9428bb1fe6b3f358eadd28c2f63a8e0af96caaa50e0235b0f8496ecfb59",
       "Slides": "8e52d2492108fc6dbf7e4a4671edd4d337134cf827af5afc8c082e7919901af7"
@@ -74,8 +74,8 @@
     "verified": true
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E27 - Corticosteroids Medical Treatment of Hypercortisolism",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E27 - Corticosteroids Medical Treatment of Hypercortisolism/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E27 - Corticosteroids Medical Treatment of Hypercortisolism",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E27 - Corticosteroids Medical Treatment of Hypercortisolism/_pictures-by-lecture.json",
     "candidates_inspected": 81,
     "selected": 7,
     "exact_duplicates_skipped": 0,

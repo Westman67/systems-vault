@@ -78,8 +78,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E2",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E2/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E2",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E2/_extraction_index.csv",
     "source_sha256": {
       "RLS": "7c246722887c595d15acdfe14f0a2458f3ca86652ec24d7a2262ed94a7424dae"
     },
@@ -103,8 +103,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note. The Long loop feedback crop has a green arrow decoration cut off by the slide edge in the source."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E2 - Introduction to Endocrine Physiology",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E2 - Introduction to Endocrine Physiology/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E2 - Introduction to Endocrine Physiology",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E2 - Introduction to Endocrine Physiology/_pictures-by-lecture.json",
     "candidates_inspected": 300,
     "selected": 30,
     "exact_duplicates_skipped": 0,

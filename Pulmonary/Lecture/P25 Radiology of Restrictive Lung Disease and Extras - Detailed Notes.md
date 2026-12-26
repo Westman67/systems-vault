@@ -34,10 +34,34 @@ Neuromuscular weakness causes prolonged hypoventilation because the chest wall c
 - Causes of pulmonary hypoplasia listed as Step 1 material: congenital diaphragmatic hernia, omphalocele, gastroschisis, and prune-belly (Eagle-Barrett) syndrome.
 - Ascites restricts breathing; the slide also linked hepatopulmonary syndrome to hypoxemia through pulmonary vasodilation and noted that pleural effusions can further reduce capacity.
 
+### RLS visual examples
+
+> [!example]- Lecture slide images
+> ![[Pulmonary/Other/Media/P25/Duchenne muscular dystrophy with restrictive lung disease - X-ray.webp|720]]
+> *P25 RLS PDF p. 6 · Duchenne muscular dystrophy with restrictive lung disease*
+>
+> ![[Pulmonary/Other/Media/P25/Scoliosis causing extrinsic restrictive lung disease - X-ray.webp|720]]
+> *P25 RLS PDF p. 10 · Scoliosis causing extrinsic restrictive lung disease*
+>
+> ![[Pulmonary/Other/Media/P25/Kyphosis - X-ray.webp|720]]
+> *P25 RLS PDF p. 11 · Kyphosis*
+>
+> ![[Pulmonary/Other/Media/P25/Ankylosing spondylitis - X-ray.webp|720]]
+> *P25 RLS PDF p. 12 · Ankylosing spondylitis*
+>
+> ![[Pulmonary/Other/Media/P25/Pectus excavatum - CT.webp|720]]
+> *P25 RLS PDF p. 14 · Pectus excavatum*
+
 ## Pleural and asbestos-related restriction
 Pleural effusion/empyema, pneumothorax, pleural fibrosis, and pleural thickening prevent full lung expansion. Causes of pleural thickening shown include chronic infection, empyema, asbestos exposure, trauma, radiation, and tuberculosis/fungal infection.
 
 Asbestos produces restriction through two routes: pleural plaques/thickening and basal-predominant diffuse interstitial fibrosis. CT can show calcified pleural plaques and basal reticulation/honeycombing.
+
+### RLS visual examples for pleural disease
+
+> [!example]- Lecture slide images
+> ![[Pulmonary/Other/Media/P25/Asbestos-related restrictive lung disease - CT.webp|720]]
+> *P25 RLS PDF p. 19 · Asbestos-related restrictive lung disease*
 
 ## ILD classification and HRCT
 ILD affects the interstitium and typically creates reticular imaging. Abnormal healing thickens/scars the interstitium, producing slowly progressive dyspnea, dry cough, fatigue, impaired oxygenation, and eventually pulmonary fibrosis. The RLS classified ILD as:
@@ -61,6 +85,21 @@ Drug-fibrosis mnemonics highlighted **cyclophosphamide, carmustine, busulfan, me
 
 UIP/IPF shows secondary-lobule distortion with traction bronchiectasis and end-stage honeycomb cysts, predominantly **basal and subpleural**, with a variable amount of ground-glass attenuation. Histology and HRCT separate IPF from other ILDs; the lecture stressed its lack of response to conventional immunosuppressants.
 
+### RLS visual examples for interstitial disease
+
+> [!example]- Lecture slide images
+> ![[Pulmonary/Other/Media/P25/HRCT pattern classification - CT.webp|720]]
+> *P25 RLS PDF p. 28 · HRCT pattern classification*
+>
+> ![[Pulmonary/Other/Media/P25/Radiation fibrosis - CT.webp|720]]
+> *P25 RLS PDF p. 24 · Radiation fibrosis*
+>
+> ![[Pulmonary/Other/Media/P25/Rheumatoid arthritis-associated ILD - CT.webp|720]]
+> *P25 RLS PDF p. 25 · Rheumatoid arthritis-associated ILD*
+>
+> ![[Pulmonary/Other/Media/P25/Usual interstitial pneumonia (UIP) - CT.webp|720]]
+> *P25 RLS PDF p. 29 · Usual interstitial pneumonia (UIP)*
+
 ## Pulmonary edema and CHF
 Cardiogenic edema results from increased hydrostatic pulmonary-capillary pressure. Noncardiogenic edema reflects increased capillary permeability or decreased plasma oncotic pressure.
 
@@ -74,6 +113,15 @@ Kerley B lines are peripheral, short **1–2 cm**, horizontal lines near the cos
 
 Pleural effusion is excess pleural fluid; bilateral effusions most commonly accompany CHF. Other causes shown: tumor, pneumonia, collagen-vascular/abdominal disease, pulmonary edema, and pulmonary embolism.
 
+### RLS visual examples for pulmonary edema
+
+> [!example]- Lecture slide images
+> ![[Pulmonary/Other/Media/P25/Cardiogenic pulmonary edema - X-ray.webp|720]]
+> *P25 RLS PDF p. 33 · Cardiogenic pulmonary edema*
+>
+> ![[Pulmonary/Other/Media/P25/Pleural effusion - X-ray.webp|720]]
+> *P25 RLS PDF p. 34 · Pleural effusion*
+
 ## Pulmonary embolism and CTEPH
 - A clinical prompt of acute dyspnea plus unilateral leg swelling should trigger DVT/PE. Symptoms range from none to dyspnea, chest pain, or palpitations; signs include low oxygen saturation, tachypnea, and tachycardia.
 - DVT ultrasound uses gray scale, compression, color, and Doppler. PE is usually diagnosed by **CTPA** as a pulmonary-arterial filling defect; alternatives are V/Q scan or conventional pulmonary angiography.
@@ -81,6 +129,30 @@ Pleural effusion is excess pleural fluid; bilateral effusions most commonly acco
 - V/Q is less useful with underlying lung disease because scans may be nondiagnostic. It is useful when iodinated contrast/CTPA is contraindicated (renal insufficiency or contrast allergy) and in young women to reduce breast exposure. The deck notes similar overall radiation risk while CTPA exposes breast more and V/Q exposes fetus more.
 - Treatment options shown: anticoagulation, thrombectomy, and possible thrombolysis. Untreated PE may cause pulmonary infarction; classic radiographic signs include a peripheral wedge-shaped Hampton hump, Westermark oligemia, and prominent pulmonary artery/Fleischner sign, but chest radiographs can be subtle.
 - Chronic emboli can cause **CTEPH**. The lecture described V/Q as more sensitive than CTPA for screening and stressed accurate diagnosis because pulmonary endarterectomy can cure this form of pulmonary hypertension.
+
+### RLS visual examples for pulmonary embolism
+
+> [!example]- Lecture slide images
+> ![[Pulmonary/Other/Media/P25/Pulmonary embolism - X-ray.webp|720]]
+> *P25 RLS PDF p. 35 · Pulmonary embolism*
+>
+> ![[Pulmonary/Other/Media/P25/Venous thromboembolism (DVT with PE) - CT.webp|720]]
+> *P25 RLS PDF p. 37 · Venous thromboembolism (DVT with PE)*
+>
+> ![[Pulmonary/Other/Media/P25/High-probability V and Q scan for pulmonary embolism - Nuclear Imaging.webp|720]]
+> *P25 RLS PDF p. 39 · High-probability V/Q scan for pulmonary embolism*
+>
+> ![[Pulmonary/Other/Media/P25/Pulmonary embolism on pulmonary angiography - Angiography.webp|720]]
+> *P25 RLS PDF p. 40 · Pulmonary embolism on pulmonary angiography*
+>
+> ![[Pulmonary/Other/Media/P25/Pulmonary infarction from pulmonary embolism - X-ray.webp|720]]
+> *P25 RLS PDF p. 41 · Pulmonary infarction from pulmonary embolism*
+>
+> ![[Pulmonary/Other/Media/P25/Fleischner sign of pulmonary embolism - X-ray.webp|720]]
+> *P25 RLS PDF p. 42 · Fleischner sign of pulmonary embolism*
+>
+> ![[Pulmonary/Other/Media/P25/Chronic thromboembolic pulmonary hypertension (CTEPH) - Nuclear Imaging.webp|720]]
+> *P25 RLS PDF p. 43 · Chronic thromboembolic pulmonary hypertension (CTEPH)*
 
 ## Emphasized Exam Content
 - Step 1 labels identify ankylosing spondylitis as a restrictive chest-wall cause; pulmonary-hypoplasia associations; asbestos causing pleural and basal interstitial restriction; and the classic fibrogenic drugs cyclophosphamide, carmustine, busulfan, methotrexate, amiodarone, and bleomycin.

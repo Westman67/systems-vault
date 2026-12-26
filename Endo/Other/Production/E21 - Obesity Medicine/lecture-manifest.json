@@ -54,8 +54,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E21",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E21/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E21",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E21/_extraction_index.csv",
     "source_sha256": {
       "E21 RLS": "c9b6039b1c1f8b43ca21450535d222a91846ac5c970ece73fce3abd632d35b32"
     },
@@ -81,8 +81,8 @@
     "note": "Reused the existing RLS export whose index PDF hash matches the manifest RLS hash. The 45 indexed rows are 34 slide crops and full-slide views plus 11 reviewed clip-art rows kept under _Clip art. All PNG hashes match the index and every published image was reviewed on contact sheets, with the 13 embedded crops compared against their full slides."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E21 - Obesity Medicine",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E21 - Obesity Medicine/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E21 - Obesity Medicine",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E21 - Obesity Medicine/_pictures-by-lecture.json",
     "candidates_inspected": 58,
     "selected": 8,
     "exact_duplicates_skipped": 0,

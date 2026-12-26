@@ -80,8 +80,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E31",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E31/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E31",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E31/_extraction_index.csv",
     "source_sha256": {
       "E31 RLS": "4d8e97af6f536e38664f75d1b3ce12ee65ee6bdcec43051ab420be26b2701e40"
     },
@@ -128,8 +128,8 @@
     "note": "The export matched the RLS hash and all images were viewed. One acanthosis crop has cut-off caption text and was not embedded"
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E31 - Diabetes from a Clinician's Perspective",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E31 - Diabetes from a Clinician's Perspective/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E31 - Diabetes from a Clinician's Perspective",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E31 - Diabetes from a Clinician's Perspective/_pictures-by-lecture.json",
     "candidates_inspected": 216,
     "selected": 32,
     "exact_duplicates_skipped": 0,

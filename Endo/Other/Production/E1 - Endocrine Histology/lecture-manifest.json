@@ -76,8 +76,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E1",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E1/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E1",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E1/_extraction_index.csv",
     "source_sha256": {
       "RLS": "cabd375b49d493d986836b8a2b89183371e620e2668d777d1610ac3e64338f1c"
     },
@@ -127,8 +127,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note. Bitemporal hemianopsia was reused from _Clip art after review, and the posterior pituitary features table is clipped by the source slide itself."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E1 - Endocrine Histology",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E1 - Endocrine Histology/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E1 - Endocrine Histology",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E1 - Endocrine Histology/_pictures-by-lecture.json",
     "candidates_inspected": 260,
     "selected": 44,
     "exact_duplicates_skipped": 0,

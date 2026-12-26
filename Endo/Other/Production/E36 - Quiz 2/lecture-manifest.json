@@ -55,8 +55,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E36",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E36/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E36",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E36/_extraction_index.csv",
     "source_sha256": {
       "Handout": "fa8d997cdbd8db8e503800e5157821e66f27aafcdc791e5b6534ae6bbc1f4c4d"
     },

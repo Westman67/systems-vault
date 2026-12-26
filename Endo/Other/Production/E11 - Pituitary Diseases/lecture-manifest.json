@@ -62,8 +62,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E11",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E11/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E11",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E11/_extraction_index.csv",
     "source_sha256": {
       "RLS": "3b597589a1779da2ea7a37e450a36964421dae4b797dad4f0e90b07ba569978d"
     },
@@ -93,8 +93,8 @@
     "note": "Staged a fresh export with the bundled extractor, reviewed every image on contact sheets, and renamed files by eye to describe each slide. The published index hashes match the manifest RLS hash. There is no Lecture Slides file for E11."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E11 - Pituitary Diseases",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E11 - Pituitary Diseases/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E11 - Pituitary Diseases",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E11 - Pituitary Diseases/_pictures-by-lecture.json",
     "candidates_inspected": 110,
     "selected": 27,
     "exact_duplicates_skipped": 0,

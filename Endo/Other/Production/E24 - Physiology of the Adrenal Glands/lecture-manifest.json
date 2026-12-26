@@ -119,8 +119,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E24",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E24/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E24",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E24/_extraction_index.csv",
     "source_sha256": {
       "E24 RLS": "27f533c8817cfb660ddb5e2ca165c46f8149ca1b1271f634af4c3aacc57f15e2"
     },
@@ -158,8 +158,8 @@
     "note": "Reused the existing RLS export whose index PDF hash matches the manifest RLS hash. Every published PNG was reviewed on contact sheets. Three crops that cut off text (RLS pp. 16, 22, 38) were re-cropped from the source page, with the clipped originals and the earlier index kept in Lecture Slides/_Set Aside/E24. The Lecture Slides PDF re-renders the RLS slides with typed commentary and small annotation diagrams, whose teaching is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E24 - Physiology of the Adrenal Glands",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E24 - Physiology of the Adrenal Glands/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E24 - Physiology of the Adrenal Glands",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E24 - Physiology of the Adrenal Glands/_pictures-by-lecture.json",
     "candidates_inspected": 42,
     "selected": 24,
     "exact_duplicates_skipped": 0,

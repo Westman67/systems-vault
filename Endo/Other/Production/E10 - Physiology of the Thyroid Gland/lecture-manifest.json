@@ -80,8 +80,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E10",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E10/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E10",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E10/_extraction_index.csv",
     "source_sha256": {
       "RLS": "d06ebf4d9224bec7b4b219c0d9d3aa82cd28a1c2e4080661447a060e8e1933ea"
     },
@@ -112,8 +112,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The export holds slide figures cropped from the RLS and the set-aside label fragments and picture frames in a _Clip art folder. The Lecture Slides PDF re-renders the RLS slides with typed notes and adds no pictures of its own."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E10 - Physiology of the Thyroid Gland",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E10 - Physiology of the Thyroid Gland/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E10 - Physiology of the Thyroid Gland",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E10 - Physiology of the Thyroid Gland/_pictures-by-lecture.json",
     "candidates_inspected": 210,
     "selected": 37,
     "exact_duplicates_skipped": 0,

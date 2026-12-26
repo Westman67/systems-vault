@@ -71,8 +71,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E12",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E12/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E12",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E12/_extraction_index.csv",
     "source_sha256": {
       "RLS": "895021ee13f50edbda0f89a8acc77c9c874b8dc7c41007c5eab2f1db44b271e3"
     },
@@ -116,8 +116,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E12 - Autoimmune Thyroid Disorders, Multinodular Goiter/_pictures-by-lecture.json",
     "candidates_inspected": 220,
     "selected": 50,
     "exact_duplicates_skipped": 0,

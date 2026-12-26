@@ -83,8 +83,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E16",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E16/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E16",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E16/_extraction_index.csv",
     "source_sha256": {
       "RLS": "c4fa04b0b72251100dce3175ad62a50573ebd4f6460daa008bc018862103b921"
     },
@@ -115,8 +115,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash and whose 18 non-full-slide crops were copied unchanged into the media folder and embedded. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note. The revised ELS deck was audited for incremental text teaching; its visual artwork was not added to the existing RLS study-visual export."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E16 - Calcium, Calcium Sensing Receptors and Correction for Albumin FHH/_pictures-by-lecture.json",
     "candidates_inspected": 120,
     "selected": 26,
     "exact_duplicates_skipped": 0,

@@ -63,8 +63,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E13",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E13/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E13",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E13/_extraction_index.csv",
     "source_sha256": {
       "RLS": "74f84ed52884bfdd2706fe7ac76f20223445410bd32a6ded2807e875f9faf841"
     },
@@ -80,8 +80,8 @@
     "note": "The extractor found no figures because the RLS pages are screen captures, so the three figures were cropped by hand from the rendered pages with their crop boxes and source hash in the index, and full-slide views were kept beside them. The pages carry cursor and participant tile overlays."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E13 - Quiz 1 Review",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E13 - Quiz 1 Review/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E13 - Quiz 1 Review",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E13 - Quiz 1 Review/_pictures-by-lecture.json",
     "candidates_inspected": 100,
     "selected": 30,
     "exact_duplicates_skipped": 0,

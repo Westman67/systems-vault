@@ -71,8 +71,8 @@
   },
   "study_visuals": {
     "status": "complete",
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E18",
-    "index": "/Users/chriselwell/Desktop/Endo Pictures/Lecture Slides/E18/_extraction_index.csv",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E18",
+    "index": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/Lecture Slides/E18/_extraction_index.csv",
     "source_sha256": {
       "E18 RLS": "5d6eb539996b7b7738c818c061a0d5d69e19b4cf817b9db603f5c3010294719e"
     },
@@ -111,8 +111,8 @@
     "note": "Reused the existing RLS export whose index hashes match the manifest RLS hash. The Lecture Slides PDF re-renders the RLS slides with typed annotations, so its pictures are the RLS slide images and its annotation text is carried into the note."
   },
   "pictures_by_lecture": {
-    "root": "/Users/chriselwell/Desktop/Endo Pictures/E18 - Thyroid Neoplasms - Histopath Molecular Genetics",
-    "manifest": "/Users/chriselwell/Desktop/Endo Pictures/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/_pictures-by-lecture.json",
+    "root": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E18 - Thyroid Neoplasms - Histopath Molecular Genetics",
+    "manifest": "/Users/chriselwell/Desktop/Everything Else/NYMC/Blocks/Year 2/Endo/Endo Pictures/E18 - Thyroid Neoplasms - Histopath Molecular Genetics/_pictures-by-lecture.json",
     "candidates_inspected": 140,
     "selected": 31,
     "exact_duplicates_skipped": 0,
