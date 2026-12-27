@@ -179,6 +179,11 @@ Early ILD can be asymptomatic; exercise testing may reveal otherwise occult exch
 - [[How organizing pneumonia differs from UIP|Organizing pneumonia versus UIP]]
 - [[How exposure and pathology separate major interstitial lung diseases|Major ILD discriminators]]
 
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Pneumoconiosis zone discriminator:** asbestosis uniquely favors the lower lung zones (with calcified pleural plaques), whereas silicosis (small upper-zone nodules, hilar eggshell calcifications, increased TB and Caplan rheumatoid pneumoconiosis risk), coal workers' pneumoconiosis (dense upper-zone fibrosis, distinct from asymptomatic urban anthracosis), and berylliosis (upper-zone granulomas) favor the upper zones. *(FA CPR Pulm p.28-29, FA Cases Pulm p.34-35)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Pulmonary - Mnemonics]].

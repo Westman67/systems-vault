@@ -1,6 +1,7 @@
 filters:
   and:
     - 'file.ext == "md"'
+    - '!file.folder.endsWith("Other/Templates")'
 
 properties:
   note.system:

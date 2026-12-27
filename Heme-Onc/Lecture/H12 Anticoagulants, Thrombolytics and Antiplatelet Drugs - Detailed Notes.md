@@ -108,6 +108,7 @@ cssclasses:
 - **AspIRin = IRreversible COX** (Aspirin): Irreversibly acetylates COX, reducing platelet thromboxane A2. *(GuruPrep p.321, Hematology)*
 - **Cut this clot PLeASE** (Thrombolytics): –plase drugs activate plasminogen to plasmin. *(GuruPrep p.321, Hematology)*
 - **Enteric baKteria;** **antibiotiKs** (Vitamin K): Gut bacteria synthesize vitamin K; antibiotics may reduce it. *(First Aid p.440, Hematology and oncology)*
+- **WEPT** (Warfarin monitoring): Warfarin affects the Extrinsic pathway, increasing PT (monitored via PT/INR). *(FA Cases HO p.113)*
 
 ## Navigation
 

@@ -136,6 +136,12 @@ Monoclonal antibody suffixes track species origin: `-omab` (murine), `-ximab` (c
 | **Rituximab** | Chimeric anti-CD20 mAb | Depletes pre-B and mature B cells while sparing stem cells, pro-B cells, and plasma cells; ~50% response in RA | Infusion reactions, HBV reactivation, hypogammaglobulinemia |
 | **Abatacept** | CTLA4–IgG1 Fc | Binds B7 (CD80/CD86) outcompeting CD28 to deprive T cells of Signal 2 | Respiratory infections; do not combine with TNF blockers |
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **SLE lab trap and cardiac lesions:** antiphospholipid antibodies cross-react with cardiolipin antigen, causing a **false-positive nontreponemal syphilis screen (RPR/VDRL)**. Cardiac involvement includes fibrinous pericarditis (friction rub) and **Libman-Sacks nonbacterial endocarditis** (vegetations on both sides of valve leaflets). *(FA Cases MSK p.57)*
+> - **Drug-induced lupus discriminator:** **anti-histone antibodies** point to drug-induced lupus (classic triggers include hydralazine, procainamide, and isoniazid). *(FA Cases MSK p.57)*
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

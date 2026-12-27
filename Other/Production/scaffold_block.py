@@ -263,9 +263,11 @@ def update_bookmarks(system: str, dry_run: bool) -> None:
             {"type": "file", "ctime": 1796500000005, "path": f"Systems Vault/{system}/Study Material/Drugs/{system} - Drug Comparator.md", "title": "Drug Comparator"},
         ],
     }
-    # Keep Vault Control & Bases group, replace any older active block group or prepend new group
-    kept = [it for it in data.get("items", []) if it.get("title") == "Vault Control & Bases"]
-    data["items"] = kept + [new_group]
+    # Keep every other bookmark; replace only a same-named group, placed after Vault Control & Bases
+    items = [it for it in data.get("items", []) if it.get("title") != new_group["title"]]
+    pos = next((i + 1 for i, it in enumerate(items) if it.get("title") == "Vault Control & Bases"), 0)
+    items.insert(pos, new_group)
+    data["items"] = items
     if dry_run:
         print(f"[DRY RUN] Would update {bm_path} with '{system} — Active Study' bookmark group.")
     else:

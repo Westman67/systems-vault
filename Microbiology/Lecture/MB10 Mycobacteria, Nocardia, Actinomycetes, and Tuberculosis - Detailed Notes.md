@@ -103,6 +103,7 @@ Over `30` environmental **MOTT** species live in soil and water with no person-t
 
 - **SNAP** (Nocardia vs Actinomyces): Sulfonamide for Nocardia; Actinomyces penicillin. *(First Aid p.158, Microbiology)*
 - **Sulfur granules** (Actinomyces): Yellow granules in draining sinus tracts. *(First Aid p.158, Microbiology)*
+- **Nagging Pests Must Breathe** (Obligate aerobes): *Nocardia*, *Pseudomonas*, *Mycobacteria*, *Bacillus*. *(FA Cases Micro p.7)*
 
 ## Navigation
 

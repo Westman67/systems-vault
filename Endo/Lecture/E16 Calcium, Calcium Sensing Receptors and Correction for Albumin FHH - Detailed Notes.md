@@ -829,6 +829,12 @@ $$\text{Corrected calcium (mg/dL)} = \text{measured calcium} + 0.8 \times (4.0 -
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Acute hypercalcemia sequence:** start with vigorous hydration, add a loop diuretic if hypercalcemia persists to promote calciuresis, and use calcitonin or bisphosphonates when needed. *(FA Cases Endo p.20)*
+> - **Parathyroidectomy rule:** remove the single affected gland for a solitary adenoma, whereas parathyroid hyperplasia typically requires removing 3.5 glands. *(FA Cases Endo p.20)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].

@@ -1302,3 +1302,4 @@ flowchart TD
 - **MOON FACIES** (Cushing syndrome): Metabolic syndrome, Obesity, Osteoporosis, Neuropsychiatric, Facial plethora, Androgens, Cataract, Immunosuppression, Ecchymoses, Skin changes. *(First Aid p.373, Endocrine)*
 - **CUSHION** (Cushing syndrome): Truncal obesity and moon facies. *(GuruPrep p.253, Endocrinology)*
 - **MA:** **mineralocorticoids / androgens** (Congenital adrenal hyperplasia): 11β: mineralocorticoid effect ↑, androgen ↑; 17α: mineralocorticoid effect ↑, androgen ↓; 21: mineralocorticoid ↓, androgen ↑. *(GuruPrep p.255, Endocrinology)*
+- **The deeper you go, the sweeter it gets** (Adrenal cortex zones): Outer to inner cortex produces Salt (zona glomerulosa, aldosterone), Sugar (zona fasciculata, cortisol), and Sex (zona reticularis, androgens/DHEAS). *(FA Cases Endo p.40)*

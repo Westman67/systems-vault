@@ -442,6 +442,11 @@ cssclasses:
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Third-trimester bleeding discriminator:** placental abruption causes painful dark bleeding with uterine contractions (clinical diagnosis). Placenta previa causes painless bright red bleeding without fetal distress (transabdominal ultrasound). Vasa previa (velamentous cord insertion) causes painless bleeding at membrane rupture with rapid fetal distress (TVUS with Doppler). *(FA Cases Repro p.3)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].

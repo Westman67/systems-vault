@@ -1169,6 +1169,11 @@ cssclasses:
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Hyperaldosteronism ECG hypokalemia pattern:** potassium depletion produces prominent U waves, flattened T waves, and ST-segment depression, increasing the risk of torsades de pointes and other arrhythmias. *(FA Cases Endo p.33)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].

@@ -332,6 +332,11 @@ See C21 Professor Slide Visual Atlas for all 41 meaningful professor pages in so
 ---
 
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Functional murmur mechanism in DCM:** ventricular enlargement dilates the mitral annulus and displaces papillary muscles, producing a holosystolic mitral regurgitation murmur at the apex plus an early diastolic rumble from increased LA-to-LV inflow. *(FA Cases Cardio p.33-34)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].

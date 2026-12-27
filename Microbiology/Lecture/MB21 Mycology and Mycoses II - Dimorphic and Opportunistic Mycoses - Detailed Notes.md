@@ -88,6 +88,11 @@ Because early fungal pneumonia or systemic disease often mimics bacterial/TB inf
 9. Are you receiving chemotherapy (neutropenia / palate or pulmonary invasion)?
 10. Do you have pneumonia symptoms failing standard antibacterial therapy?
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Dimorphic mycosis vignette discriminators:** *Coccidioides* (Southwestern US, increased incidence after earthquakes, spherule much larger than RBCs filled with endospores) causes pneumonia, meningitis, arthralgias, and erythema nodosum. *Blastomyces* (East of Mississippi River, broad-based budding same size as RBCs) disseminates to skin and bone. *(FA Cases Micro p.131-132)*
+
 ## Navigation
 
 - [[Microbiology/Microbiology Hub|Microbiology Hub]]

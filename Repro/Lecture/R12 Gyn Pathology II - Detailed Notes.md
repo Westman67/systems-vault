@@ -1516,6 +1516,11 @@ flowchart TD
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Ovarian stromal tumor bedside cues:** Meigs syndrome pairs an ovarian fibroma with ascites and a right-sided pleural effusion that resolve after fibroma resection. Sertoli-Leydig tumors cause androgen excess (irregular menses, hirsutism in ~50%, acne). *(FA CPR Repro p.76, FA Cases HO p.84)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].

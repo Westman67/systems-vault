@@ -758,3 +758,4 @@ flowchart LR
 
 - **Tones down calcium;** **keeps in bones** (Calcitonin): Inhibits osteoclast-mediated resorption. *(First Aid p.358, Endocrine)*
 - **CalciTONin TONES down calcium** (Calcitonin): Opposes osteoclast-mediated resorption, lowers calcium. *(GuruPrep p.261, Endocrinology)*
+- **4Bs** (Thyroid hormone T3 actions): Brain maturation, Bone growth (synergy with GH), Beta-adrenergic upregulation (increased beta-1 receptors), Basal metabolic rate (increased Na+/K+ ATPase). *(FA Cases Endo p.23)*

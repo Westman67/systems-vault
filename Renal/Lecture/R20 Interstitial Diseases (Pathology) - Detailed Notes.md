@@ -157,6 +157,11 @@ cssclasses:
 
 - [[R15 Urinalysis - Detailed Notes|R15 urinalysis]] · [[R19 Glomerular Diseases (Part 2) (Nephrotic Diseases) (Pathology) - Detailed Notes|R19 glomerular disease]] · [[Renal/Other/Study Material/Organisms/Renal - Organisms Mentioned|Renal organism review]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|Integration]]
 
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **AIN hypersensitivity triad trap:** the classic triad of fever, rash, and eosinophilia/eosinophiluria appears together in fewer than 10% of drug-induced acute interstitial nephritis cases, so absence of the triad does not rule out AIN. *(FA CPR Renal p.19, FA Cases Renal p.3)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal - Mnemonics]].

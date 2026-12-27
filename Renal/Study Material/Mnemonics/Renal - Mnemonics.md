@@ -14,7 +14,7 @@ cssclasses:
 > Expansions are paraphrased and not independently fact-checked. Where a cue conflicts with your lecture notes, trust the lecture.
 > Reference files: `Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
 
-**66 entries.**
+**68 entries.**
 
 ## Nephrology — GuruPrep
 
@@ -91,6 +91,13 @@ cssclasses:
 | MR antagonists | **-one** | Spironolactone/eplerenone antagonize aldosterone receptor. | (First Aid p.649, Renal) |
 | ACE inhibitors | **CATCHH** | Cough, Angioedema, Teratogenicity, Creatinine rise, Hyperkalemia, Hypotension. | (First Aid p.650, Renal) |
 | Aliskiren | **Kills renin** | Direct renin inhibitor. | (First Aid p.650, Renal) |
+
+## Renal — First Aid CPR & Cases
+
+| Topic | Cue | Meaning | Source |
+|---|---|---|---|
+| High anion gap metabolic acidosis (HAGMA) | **MUDPILES** | Methanol, Uremia, Diabetic/alcoholic ketoacidosis, Propylene glycol/Paraldehyde (or Phenformin), Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates.<br>Note: FA CPR also lists isopropyl alcohol under I, though it causes an osmolar gap without metabolic acidosis. | (FA CPR Renal p.100, FA Cases Renal p.45) |
+| Normal anion gap metabolic acidosis (NAGMA) | **HARDASS** | Hyperalimentation, Addison disease, Renal tubular acidosis, Diarrhea, Acetazolamide, Spironolactone, Saline infusion. | (FA CPR Renal p.101, FA Cases Renal p.45) |
 
 - See also
   - [[Vault - Mnemonics - General Topics]] for biochemistry, pharmacology, GI, musculoskeletal, pathology and public-health mnemonics that

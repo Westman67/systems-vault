@@ -79,6 +79,11 @@ Illicit (heroin, **fentanyl**—now the leading cause of accidental overdose dea
 | PCP *(Angel dust)* | NMDA antagonist; violent agitation, paranoid delusions, disorganized speech, **nystagmus**, HTN, hyperthermia | **Mimics schizophrenia**; **loss of pain sensation + superhuman strength**; 20 mg → seizures, coma, death (benzos/restraints) |
 | Cannabis vs. K-2/Spice | THC at CB1 (red eyes, tachycardia, ↑ appetite, memory impairment); withdrawal irritability/insomnia | Adolescent **IQ drop & amotivational syndrome**; ***TK1* gene → permanent psychosis/schizophrenia**. **K-2/Spice = up to 100× CB1 potency** → delirium, psychosis, unstable vitals |
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Alcohol withdrawal time course:** autonomic hyperactivity (tachycardia, hypertension, sweating, tremor, agitation) begins 4-10 hours after cessation. Hallucinations (typically visual) and seizures occur at 1-3 days. Delirium tremens (disorientation, hypertension, tachycardia, fever, hallucinations, seizures) emerges at 2-4 days. *(FA Cases Pharm p.10)*
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

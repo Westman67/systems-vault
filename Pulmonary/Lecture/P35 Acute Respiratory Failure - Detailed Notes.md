@@ -246,3 +246,8 @@ Controller failure may reflect:
 - [[How controller pump and gas exchanger failure localize acute respiratory failure|Acute respiratory failure localization]]
 - [[How physiology pathology and imaging localize restrictive lung disease|Restrictive disease localization]]
 - [[Pulmonary - Lecture Index|Pulmonary - Lecture Index]]
+
+> [!tip]- Clinical pattern supplement (External: FA CPR)
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **ARDS timeline and three phases:** noncardiogenic pulmonary edema (normal PCWP, PaO2/FiO2 <300, bilateral infiltrates) typically develops 6-72 hours after insult (sepsis, pneumonia, aspiration, trauma, pancreatitis) and progresses through exudative (<7-10 d, neutrophil/ROS endothelial leak), proliferative (1-2 wk, type II pneumocyte hyperplasia), and fibrotic (>2 wk) stages. *(FA CPR Pulm p.16-17)*

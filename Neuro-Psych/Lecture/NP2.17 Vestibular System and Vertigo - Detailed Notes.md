@@ -89,6 +89,11 @@ Caloric irrigation tests horizontal VOR integrity at the bedside or in comatose 
 
 - Clinical correlation (peripheral vs. central vertigo): *BPPV* (supplementary clinical correlate: dislodged utricular otoconia entering the posterior semicircular canal) causes **seconds** of positional vertigo without hearing loss (Dix-Hallpike → Epley). *Ménière disease* causes **minutes to hours** of episodic vertigo with tinnitus, aural fullness, and fluctuating low-frequency SNHL. *Vestibular neuritis* causes **>1 day** of acute continuous vertigo without hearing loss (vs. *labyrinthitis* with SNHL). On **HINTS** testing for acute continuous vertigo, peripheral lesions show an abnormal Head Impulse Test, unidirectional horizontal nystagmus suppressed by fixation, and no skew deviation, whereas a normal HIT, direction-changing nystagmus, or vertical skew signals a **central posterior-circulation stroke**.
 
+> [!tip]- Clinical pattern supplement (External: FA CPR)
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Dix-Hallpike positioning cue:** turn the seated patient's head 45 degrees to one side, lower them supine with the head extended ~20 degrees past the edge of the bed, and watch for brief (<1 min) positional vertigo with nystagmus toward the affected side, then treat with the Epley maneuver. *(FA CPR Neuro p.161, p.163)*
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

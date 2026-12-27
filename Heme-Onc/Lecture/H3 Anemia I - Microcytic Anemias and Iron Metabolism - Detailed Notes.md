@@ -106,6 +106,12 @@ cssclasses:
 > 3. 64-year-old woman with DM/HTN, Hb 6.8, MCV 83, low retics, **Cr 3.4**, ferritin 62, **EPO 2** -> **Anemia of chronic renal failure**.
 
 
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Bedside cues:** pagophagia (craving and chewing ice), koilonychia (spoon nails), cheilosis, and esophageal webs (Plummer-Vinson syndrome) point to iron deficiency anemia. *(FA CPR HO p.6, FA Cases HO p.16)*
+> - **Workup rule:** newly diagnosed iron deficiency anemia in men or postmenopausal women requires evaluating for occult GI blood loss (especially colon cancer) unless another cause is obvious. Hookworm is the leading cause worldwide. *(FA Cases HO p.17)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc - Mnemonics]].

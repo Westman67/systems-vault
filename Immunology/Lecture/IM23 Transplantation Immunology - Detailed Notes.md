@@ -100,6 +100,11 @@ Unlike solid organs, BMT requires sharing **at least one HLA Class I and one HLA
 - **Recipient thymic selection:** Developing donor thymocytes undergo positive selection on RECIPIENT thymic cortical epithelial cells (plus potential extrathymic AIRE/FOXN1 backup in skin), restricting them to recipient-type HLA.
 - **Donor APC restriction:** Once exported, mature donor T cells must recognize microbial peptides presented on DONOR-derived tissue macrophages and dendritic cells; without ≥ 1 shared Class I and Class II allele, donor CTLs and helper T cells would be functionally blind, leaving the patient profoundly immunodeficient.
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Rejection biopsy histology cues:** hyperacute rejection shows **fibrinoid necrosis of small vessels** with thromboses. Acute rejection can emerge as early as 1 week (or recur whenever immunosuppression lapses) with T-cell and macrophage infiltration. Chronic rejection shows **fibrosis of graft blood vessels** (intimal proliferation/narrowing) leading to a small, scarred organ. *(FA Cases Immuno p.33-34)*
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]

@@ -128,3 +128,8 @@ No explicit negative study guidance was identified.
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Diagnostics|Pulmonary - Diagnostics]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Clinical|Pulmonary - Clinical]]
 - [[Pulmonary/Other/Study Material/Topics/Pulmonary - Pharmacology|Pulmonary - Pharmacology]]
+
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Age-stratified CAP pattern:** *Mycoplasma pneumoniae* (no cell wall, only bacterial membrane containing cholesterol) is the leading cause of atypical "walking" pneumonia in teenagers and young adults (18-40 years), whereas *S. pneumoniae*, *H. influenzae*, anaerobes, and viruses predominate across older adult groups. *(FA Cases Pulm p.39)*

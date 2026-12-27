@@ -109,6 +109,12 @@ cssclasses:
   - **Uremia / renal failure:** Impairs adhesion and aggregation (decreased $\text{TXA}_2$, low serotonin/ADP, impaired granule release, vWF dysfunction).
   - Cardiac disease: Cyanotic congenital heart disease and extracorporeal circulation (ECMO).
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Platelet vs coagulation lab split:** qualitative defects (Glanzmann thrombasthenia, Bernard-Soulier syndrome) and quantitative thrombocytopenia prolong bleeding time with normal PT and PTT, whereas coagulation factor deficiencies prolong PT and/or PTT with normal bleeding time. *(FA Cases HO p.92)*
+> - **vWD management cue:** desmopressin (DDAVP) stimulates release of vWF from endothelial stores in mild disease, while severe disease uses factor VIII concentrates containing high vWF antigen (avoiding cryoprecipitate due to viral inactivation limits). *(FA Cases HO p.113)*
+
 ## Navigation
 
 - [[Heme-Onc/Heme-Onc Hub|Heme-Onc Hub]]

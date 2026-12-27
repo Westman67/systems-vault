@@ -527,6 +527,11 @@ cssclasses:
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Acute scrotum exam discriminator:** epididymitis shows normal Doppler flow and a positive Prehn sign (pain relieved with scrotal elevation), whereas testicular torsion lacks cremasteric reflex and Doppler flow and requires emergent surgical detorsion/orchiopexy. *(FA Cases Repro p.55)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].

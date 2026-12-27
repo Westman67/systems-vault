@@ -664,6 +664,12 @@ Epicardial coronary **anatomy** → **atherosclerosis** (inflammation) → super
 ---
 
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Post-MI complication timeline:** 0-24 hours brings cardiogenic shock, heart failure, and ventricular arrhythmia. Days 1-3 bring postinfarction fibrinous pericarditis. Days 3-14 bring papillary muscle, septal, or free-wall rupture. Weeks to months bring Dressler syndrome and ventricular aneurysm with mural thrombus risk. *(FA Cases Cardio p.62-63)*
+> - **Atypical presentation trap:** diabetic neuropathy blunts cardiac pain signaling, causing silent or atypical MI presentations, and inferior MI can present primarily with abdominal discomfort. *(FA Cases Cardio p.62)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].

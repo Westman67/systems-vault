@@ -738,6 +738,11 @@ The lecturer did not run the polls live, so there is no spoken key, and the answ
 - [[Endo - Lecture Index|Endo - Lecture Index]]
 - [[Endo/Endo Hub|Endo Hub]]
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Thyroglossal duct cyst exam cue:** failure of the thyroglossal duct to degenerate by week 10 leaves a mobile midline neck mass (most often near the hyoid bone) that elevates with both swallowing and tongue protrusion, often noticed after an upper respiratory infection. *(FA Cases Endo p.46-47)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].

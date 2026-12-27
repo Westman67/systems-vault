@@ -1196,6 +1196,11 @@ flowchart TD
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Gestational diabetes screening and fetal anomaly cue:** GDM is screened at 24-28 weeks with a 1-hour OGTT followed by a 3-hour 100 g OGTT (cutoffs >95 fasting, >180 at 1 h, >155 at 2 h, >140 mg/dL at 3 h). Sacral agenesis is classically associated with pregestational maternal diabetes rather than isolated GDM. *(FA Cases Repro p.28)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Repro - Mnemonics]].

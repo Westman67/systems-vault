@@ -798,3 +798,8 @@ flowchart LR
 - [[R9 Reproductive Histology - Detailed Notes|R9 Reproductive Histology]]
 - [[Repro - Lecture Index|Repro - Lecture Index]]
 - [[Repro/Repro Hub|Repro Hub]]
+
+> [!tip]- Clinical pattern supplement (External: FA CPR)
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Postmenopausal bleeding and Lynch cues:** any postmenopausal vaginal bleeding warrants transvaginal ultrasound and/or endometrial biopsy, with endometrial thickness >=4 mm requiring tissue sampling to exclude hyperplasia or cancer. Patients with Lynch syndrome begin annual endometrial screening at age 35. *(FA CPR Repro p.55)*

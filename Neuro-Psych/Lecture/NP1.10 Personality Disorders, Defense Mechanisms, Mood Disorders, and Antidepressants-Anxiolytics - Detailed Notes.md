@@ -134,6 +134,7 @@ Antidepressant biology bridges the monoamine hypothesis (supported by **reserpin
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
 
 - **SUPERior** (Superego): Moral standards and conscience. *(GuruPrep p.128, Psychiatry)*
+- **Schiz-oid likes to av-oid others** (Schizoid vs schizotypal): Schizoid personality disorder features voluntary social withdrawal and avoidance of relationships without the eccentric or magical thinking of schizotypal. *(FA CPR Pysch p.64)*
 
 ## Navigation
 

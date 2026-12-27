@@ -668,6 +668,12 @@ flowchart TD
 - [[Endo/Other/Study Material/Drugs/Metformin|Metformin]]
 - [[Endo/Other/Study Material/Drugs/Insulin|Insulin]]
 
+> [!tip]- Clinical pattern supplement (External: FA CPR)
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **HHS versus DKA pattern:** hyperosmolar hyperglycemic state typically occurs in T2DM with days of polyuria, polydipsia, altered mental status, and marked serum hyperosmolality without ketoacidosis, managed with aggressive normal saline, IV insulin drip, and potassium repletion. *(FA CPR Endo p.97-98)*
+> - **Exogenous insulin hypoglycemia signature:** elevated serum insulin paired with low proinsulin, low C-peptide, and a negative sulfonylurea/meglitinide screen confirms exogenous insulin administration. *(FA CPR Endo p.86)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].

@@ -259,6 +259,12 @@ Complete professor visual sequence: C33 Visual Coverage Map.
 ---
 
 
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Ruptured AAA bedside triad:** abdominal pain, hypotension, and a palpable pulsatile epigastric mass (sometimes accompanied by Cullen or Grey Turner ecchymoses from retroperitoneal hemorrhage) require emergent surgical or endovascular repair. *(FA CPR CARDIO p.94)*
+> - **Temporal (giant cell) arteritis warning:** jaw claudication, unilateral temple headache, and transient visual blurring demand immediate corticosteroids to prevent irreversible blindness from ophthalmic or posterior ciliary artery ischemia. *(FA Cases Cardio p.75-76)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].

@@ -149,6 +149,7 @@ Visible light (300–800 nm) traverses cornea -> iris/pupil -> lens -> vitreous 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Neuro-Psych - Mnemonics]].
 
 - **Rule of 4s;** **factors of 12 except 1 and 2** (Brainstem): 4 CN above pons (I–IV), 4 in pons region (V–VIII), 4 medulla region (IX–XII); medial nuclei III, IV, VI, XII. *(First Aid p.537, Neurology and special senses)*
+- **PAM** (Horner syndrome triad): Ptosis, Anhidrosis, Miosis (oculosympathetic pathway disruption). *(FA Cases Neuro p.41)*
 
 ## Navigation
 

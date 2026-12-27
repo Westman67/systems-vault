@@ -117,6 +117,11 @@ cssclasses:
 ---
 
 
+> [!tip]- Clinical pattern supplement (External: FA CPR)
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **PV microvascular vignette cues:** erythromelalgia (intermittent red, warm, puffy, intensely burning extremities) and splanchnic thrombosis (such as splenic vein thrombosis) are classic board triggers for polycythemia vera. *(FA CPR HO p.48)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc - Mnemonics]].

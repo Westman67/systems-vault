@@ -20,15 +20,15 @@ cssclasses:
 
 | System | Lectures | Source-ready | Blocking | Concepts | Drugs | Integration | Comprehensive guide |
 |---|---:|---:|---:|---:|---:|---|---|
-| [[Cardiovascular/Cardiovascular Hub\|Cardiovascular]] | 45 | 45 | 0 | 250 | 26 | 17 notes | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide\|validated]] |
-| [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 39 | 39 | 0 | 72 | 40 | 14 notes | [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide\|validated]] |
-| [[Renal/Renal Hub\|Renal]] | 41 | 41 | 0 | 31 | 24 | 11 notes | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|validated]] |
-| [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | 6 notes | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|validated]] |
-| [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|validated]] |
-| [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | 26 | 26 | 0 | 0 | 5 | 6 notes | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide\|validated]] |
-| [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | 43 | 43 | 0 | 0 | 7 | 8 notes | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide\|validated]] |
-| [[Immunology/Immunology Hub\|Immunology]] | 24 | 24 | 0 | 0 | 4 | 6 notes | [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide\|validated]] |
-| [[Microbiology/Microbiology Hub\|Microbiology]] | 38 | 38 | 0 | 0 | 6 | 8 notes | [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide\|validated]] |
+| [[Cardiovascular/Cardiovascular Hub\|Cardiovascular]] | 45 | 45 | 0 | 250 | 26 | 17 notes | [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide\|not recorded]] |
+| [[Pulmonary/Pulmonary Hub\|Pulmonary]] | 39 | 39 | 0 | 72 | 40 | 14 notes | [[Pulmonary/Study Material/Study Guide/Pulmonary - Comprehensive Study Guide\|out of date]] |
+| [[Renal/Renal Hub\|Renal]] | 41 | 41 | 0 | 31 | 24 | 11 notes | [[Renal/Study Material/Study Guide/Renal - Comprehensive Study Guide\|out of date]] |
+| [[Repro/Repro Hub\|Repro]] | 36 | 36 | 0 | 62 | 56 | 6 notes | [[Repro/Study Material/Study Guide/Repro - Comprehensive Study Guide\|out of date]] |
+| [[Endo/Endo Hub\|Endo]] | 47 | 47 | 0 | 64 | 19 | 7 notes | [[Endo/Study Material/Study Guide/Endo - Comprehensive Study Guide\|out of date]] |
+| [[Heme-Onc/Heme-Onc Hub\|Heme-Onc]] | 26 | 26 | 0 | 0 | 5 | 6 notes | [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide\|not recorded]] |
+| [[Neuro-Psych/Neuro-Psych Hub\|Neuro-Psych]] | 43 | 43 | 0 | 0 | 7 | 8 notes | [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide\|not recorded]] |
+| [[Immunology/Immunology Hub\|Immunology]] | 24 | 24 | 0 | 0 | 4 | 6 notes | [[Immunology/Study Material/Study Guide/Immunology - Comprehensive Study Guide\|not recorded]] |
+| [[Microbiology/Microbiology Hub\|Microbiology]] | 38 | 38 | 0 | 0 | 6 | 8 notes | [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide\|not recorded]] |
 
 > [!note] Count conventions
 > `Integration` counts pathway notes (excluding index files). For `Renal`, `Repro`, and `Endo`, individual legacy `Concepts` and `Drugs` counts reflect notes archived in `<System>/Other/Study Material/`; their active `Study Material/` folders keep the lean Comparators and Completed roll-ups.

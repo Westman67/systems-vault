@@ -172,3 +172,8 @@ cssclasses:
 - [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal Clinical]]
 - [[Renal/Other/Study Material/Topics/Renal - Diagnostics|Renal Diagnostics]]
 - [[Renal/Other/Study Material/Topics/Renal - Pharmacology|Renal Pharmacology]]
+
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Enteric hyperoxaluria mechanism:** in fat malabsorption states such as Crohn disease, unabsorbed intestinal fatty acids bind luminal calcium that would normally precipitate oxalate, leaving free oxalate to be absorbed and excreted in urine. *(FA Cases Renal p.51)*

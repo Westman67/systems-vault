@@ -173,6 +173,11 @@ cssclasses:
 ---
 
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Hodgkin lymphoma subtype histology cues:** nodular sclerosis (most common, young women, good prognosis) shows fibrous bands dividing nodes into nodules with lacunar cells. Lymphocyte-predominant shows lymphohistiocytic "popcorn cells." Lymphocyte-depleted (least common, HIV/elderly, poor prognosis) shows plentiful Reed-Sternberg cells with scant lymphocytes. *(FA Cases HO p.60)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Heme-Onc - Mnemonics]].

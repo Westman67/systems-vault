@@ -358,6 +358,12 @@ comparison and First Aid p. 315 supplement.*
 
 ---
 
+## Mnemonics
+
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]] and [[Heme-Onc - Mnemonics]].
+
+- **WEPT** (Warfarin monitoring): Warfarin affects the Extrinsic pathway, increasing PT (monitored via PT/INR). *(FA Cases HO p.113)*
+
 ## Navigation
 
 - [[Cardiovascular/Cardiovascular Hub|Cardiovascular Hub]] · [[Cardiovascular/Lecture/Cardiovascular - Lecture Index|Cardiovascular - Lecture Index]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Lectures in One Minute|Lectures in One Minute]] · [[Cardiovascular/Study Material/Study Guide/Cardiovascular - Comprehensive Study Guide|Comprehensive Study Guide]]

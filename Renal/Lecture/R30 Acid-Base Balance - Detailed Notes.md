@@ -181,3 +181,16 @@ cssclasses:
 ## Related
 
 - [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Physiology|Renal - Physiology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal - Lecture Index|Renal - Lecture Index]]
+
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **NAGMA workup cue:** in normal anion gap (hyperchloremic) metabolic acidosis, calculate the urinary anion gap (UAG) to estimate urinary NH4+ excretion and distinguish renal (RTA) from GI bicarbonate loss. *(FA CPR Renal p.101)*
+> - **Mixed acid-base trap:** if measured PaCO2 drops below the lower limit predicted by Winter's formula, an independent primary respiratory alkalosis is also present (classic in salicylate toxicity). *(FA Cases Renal p.45)*
+
+## Mnemonics
+
+> Added from external reference libraries (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ. Full lists: [[Renal - Mnemonics]].
+
+- **MUDPILES** (High anion gap metabolic acidosis): Methanol, Uremia, Diabetic/alcoholic ketoacidosis, Propylene glycol/Paraldehyde (or Phenformin), Iron/Isoniazid, Lactic acidosis, Ethylene glycol, Salicylates. *(FA CPR Renal p.100, FA Cases Renal p.45)*
+- **HARDASS** (Normal anion gap metabolic acidosis): Hyperalimentation, Addison disease, Renal tubular acidosis, Diarrhea, Acetazolamide, Spironolactone, Saline infusion. *(FA CPR Renal p.101, FA Cases Renal p.45)*

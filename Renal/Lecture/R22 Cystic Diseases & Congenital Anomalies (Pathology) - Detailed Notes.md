@@ -185,3 +185,8 @@ cssclasses:
 ## Related
 
 - [[R20 Interstitial Diseases (Pathology) - Detailed Notes|R20 interstitial disease]] · [[Renal/Other/Study Material/Study Guide/Renal - Running Study Guide|Running Study Guide]] · [[Renal/Other/Study Material/Topics/Renal - Pathology|Renal - Pathology]] · [[Renal/Other/Study Material/Topics/Renal - Clinical|Renal - Clinical]] · [[Renal/Study Material/Integration/From Vesicoureteral Reflux to Renal Scarring|Integration]]
+
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Pediatric VUR workup and prognosis:** children under age 2 with a febrile UTI warrant renal and bladder ultrasound first, followed by voiding cystourethrogram (VCUG) if abnormal. Roughly 80% of low-grade VUR resolves spontaneously versus only ~12% of high-grade VUR. *(FA CPR Renal p.71, FA Cases Renal p.68)*

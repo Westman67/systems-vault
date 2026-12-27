@@ -104,6 +104,12 @@ Autoimmune encephalitis (13.7/100,000) rivals infectious encephalitis (11.6/100,
 
 ---
 
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **MS visual and heat cues:** optic neuritis classically presents with pain on extraocular movement, red color desaturation, a relative afferent pupillary defect, and symptom worsening with heat exposure (Uhthoff phenomenon). *(FA CPR Neuro p.59)*
+> - **MS epidemiology and CSF specificity:** risk rises in higher latitudes (lower sunlight and vitamin D exposure). Oligoclonal bands are sensitive (85-95%) but not specific, as they can also appear in Lyme disease and SLE. *(FA Cases Neuro p.63-64)*
+
 ## Navigation
 
 - Hub & Index: [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]] · [[Neuro-Psych/Lecture/Neuro-Psych - Lecture Index|Neuro-Psych - Lecture Index]]

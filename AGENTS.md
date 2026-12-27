@@ -35,15 +35,15 @@ See `Other/Next-Block Blueprint.md` for full templates. Avoid duplicating conten
 - **Live Views:** Use Obsidian Bases in `Other/Bases/` instead of manually maintaining static tables wherever possible.
 
 ## Skill routing
-- Prefer project-local overrides in `../.claude/skills/` when present, otherwise use synced Skillshare skills.
+- Prefer project-local overrides in `../.claude/skills/` when present, otherwise use synced Skillshare skills. When both a local skill and a namespaced cloud copy are visible, select the exact unnamespaced skill named in these instructions unless the user explicitly requests a cloud copy.
 - Core lecture intake: `vault-complete`, `conditions-mentioned`, `integrate-photos`, `vault-fact-check`.
 - End-of-block synthesis: `complete-system`, `complete-study-guide`, `build-synthesis-notes`, `medical-vault-control-center`.
 - Visual extraction & quizzes: `lecture-visual-extractor` (or `rls-picture-quiz-extractor`), `pictures-by-lecture`, `build-medical-picture-quiz`, `build-standalone-exam-quiz-v2`, `quiz-question-quality-audit`. (`web-image-gathering` is opt-in only.)
 - See `Other/Production/Skill Integration/Skillshare Patch and Consolidation Guide.md` for global skill alignment.
 
-## Mnemonics
-- Full First Aid 2023 and GuruPrep mnemonic lists live in `<System>/Study Material/Mnemonics/<System> - Mnemonics.md` (and `Other/Mnemonics/Vault - Mnemonics - General Topics.md` for topics with no system folder). Every row has a source tag.
-- Lecture notes may carry a `## Mnemonics` section (≤5 entries, source-tagged). `vault-complete` step 7 adds it for new lectures. Source library: `~/Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
+## Mnemonics & Clinical Pattern Supplements
+- Full First Aid 2023, GuruPrep, and First Aid CPR / Cases mnemonic lists live in `<System>/Study Material/Mnemonics/<System> - Mnemonics.md` (and `Other/Mnemonics/Vault - Mnemonics - General Topics.md` for topics with no system folder). Every row has a source tag.
+- Lecture notes may carry a `## Mnemonics` section (≤5 entries, source-tagged) and an optional collapsed `> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)` callout (≤4 bullets) ONLY when the supplement strictly adds non-redundant exam pattern value and **never contradicts professor lecture sources**. Source library: `~/Desktop/Everything Else/USMLE Step 1 Mneumonics/` (`Step_1_Mnemonics_GuruPrep.csv`, `Step_1_Mnemonics_First_Aid_2023.csv`, `Step_1_Mnemonics_FA_CPR_and_Cases.csv`, `Clinical_Patterns_and_Cases_Index.json`, read-only).
 
 ## Git & Obsidian boundaries
 - This directory is a Git repository (`.gitignore` excludes heavy media/binaries and volatile Obsidian state). Commit clean milestones when requested.

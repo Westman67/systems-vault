@@ -2,6 +2,7 @@ filters:
   and:
     - 'file.ext == "md"'
     - 'type == "detailed-lecture-note"'
+    - '!file.folder.endsWith("Other/Templates")'
 
 properties:
   note.system:

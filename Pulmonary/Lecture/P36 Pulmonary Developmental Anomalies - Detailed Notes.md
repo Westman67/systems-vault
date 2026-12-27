@@ -442,6 +442,11 @@ Causes include post-surgical or post-traumatic malunion, congenital premature fu
 - [[P33 Otolaryngology - Upper Airway Pathology - Detailed Notes|P33 — Upper Airway Pathology]]
 - [[Pulmonary - Lecture Index|Pulmonary - Lecture Index]]
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Neonatal RDS clinical cues:** insufficient surfactant causes adhesive atelectasis with CXR "ground-glass opacities" and air bronchograms. Cortisol promotes surfactant synthesis (antenatal dexamethasone lowers risk), whereas fetal hyperinsulinemia impairs it (increasing risk in infants of diabetic mothers and elective C-section deliveries). *(FA Cases Pulm p.27)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Pulmonary - Mnemonics]].

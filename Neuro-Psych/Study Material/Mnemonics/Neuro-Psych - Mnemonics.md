@@ -14,7 +14,7 @@ cssclasses:
 > Expansions are paraphrased and not independently fact-checked. Where a cue conflicts with your lecture notes, trust the lecture.
 > Reference files: `Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
 
-**295 entries.**
+**297 entries.**
 
 ## Neurology & special senses — GuruPrep
 
@@ -330,6 +330,13 @@ cssclasses:
 | Barbiturates | **Bar is low, but risk is high** | Narrow therapeutic index and risk of respiratory/cardiovascular depression. | (GuruPrep p.151, Psychiatry) |
 | Alcohol withdrawal | **Seizures come second; DT is deadly** | Typical sequence tremor, seizures or hallucinosis, then delirium tremens; intervals vary. | (GuruPrep p.151, Psychiatry) |
 | Alcohol-associated liver injury | **TOAST to alcohol** | AST:ALT ratio around 2:1 is a classic pattern, not a definitive diagnostic finding. | (GuruPrep p.151, Psychiatry) |
+
+## Neurology & Psychiatry — First Aid CPR & Cases
+
+| Topic | Cue | Meaning | Source |
+|---|---|---|---|
+| Horner syndrome triad | **PAM** | Ptosis, Anhidrosis, Miosis (oculosympathetic pathway disruption). | (FA Cases Neuro p.41) |
+| Schizoid vs schizotypal personality disorder | **Schiz-oid likes to av-oid others** | Schizoid personality disorder is marked by voluntary social withdrawal and avoidance of close relationships (vs eccentric/magical thinking in schizotypal). | (FA CPR Pysch p.64) |
 
 - See also
   - [[Vault - Mnemonics - General Topics]] for biochemistry, pharmacology, GI, musculoskeletal, pathology and public-health mnemonics that

@@ -760,3 +760,4 @@ $$\text{Fluid deficit (L)} = V_1 \times \frac{\mathrm{Na_1} - \mathrm{Na_2}}{\ma
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Endo - Mnemonics]].
 
 - **Anti-OXYdant** (Posterior pituitary hormones): ANTIdiuretic hormone and OXYtocin. *(GuruPrep p.251, Endocrinology)*
+- **Low to high, pons will die / High to low, brain will blow** (Sodium correction): Rapid hyponatremia correction risks osmotic demyelination (central pontine myelinolysis). Rapid hypernatremia correction risks cerebral edema. *(FA Cases Endo p.45)*

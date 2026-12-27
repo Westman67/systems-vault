@@ -554,6 +554,12 @@ vault's primary source for that material.
 ---
 
 
+> [!tip]- Clinical pattern supplement (External: FA CPR / FA Cases)
+> Added from external study material (First Aid CPR & Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Acute vs subacute IE valve context:** acute endocarditis (*S. aureus*, *N. gonorrhoeae*, *S. pneumoniae*) attacks previously normal valves. Subacute endocarditis (*S. viridans*, *S. epidermidis*, enterococci, HACEK) colonizes previously damaged or prosthetic valves. *(FA Cases Cardio p.37)*
+> - **Nonbacterial vegetations:** marantic (nonbacterial thrombotic) endocarditis accompanies malignancy or hypercoagulable states, whereas Libman-Sacks endocarditis accompanies SLE. *(FA CPR MB p.44, FA Cases Cardio p.37)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].

@@ -14,7 +14,7 @@ cssclasses:
 > Expansions are paraphrased and not independently fact-checked. Where a cue conflicts with your lecture notes, trust the lecture.
 > Reference files: `Desktop/Everything Else/USMLE Step 1 Mneumonics/` (read-only).
 
-**189 entries.**
+**192 entries.**
 
 ## Microbiology — First Aid 2023
 
@@ -209,6 +209,14 @@ cssclasses:
 | HIV protease inhibitors | **Navir tease protease** | Names often end -navir. | (First Aid p.220, Microbiology) |
 | HIV entry inhibitors | **EnFUvirtide FUsion; maraviROC dOCking** | Enfuvirtide blocks gp41 fusion; maraviroc blocks CCR5. | (First Aid p.220, Microbiology) |
 | Pregnancy adverse drug effects | **Safe children take really good care** | Sulfonamides, Aminoglycosides, Fluoroquinolones, Clarithromycin, Tetracyclines, Ribavirin, Griseofulvin, Chloramphenicol (risk depends on drug/timing). | (First Aid p.221, Microbiology) |
+
+## Microbiology — First Aid CPR & Cases
+
+| Topic | Cue | Meaning | Source |
+|---|---|---|---|
+| Antipseudomonal antibiotics | **CAMPFIRE** | Carbapenems, Aminoglycosides, Monobactams, Polymyxins, Fluoroquinolones, thIrd- and fouRth-generation cephalosporins, Extended-spectrum penicillins. | (FA Cases Immuno p.29-30) |
+| Obligate aerobic bacteria | **Nagging Pests Must Breathe** | Nocardia, Pseudomonas, Mycobacteria, Bacillus. | (FA Cases Micro p.7) |
+| Killed (inactivated) vaccines | **RIP Always** | Rabies, Influenza (inactivated), Polio (Salk), Hepatitis A. | (FA Cases Micro p.127) |
 
 - See also
   - [[Vault - Mnemonics - General Topics]] for biochemistry, pharmacology, GI, musculoskeletal, pathology and public-health mnemonics that

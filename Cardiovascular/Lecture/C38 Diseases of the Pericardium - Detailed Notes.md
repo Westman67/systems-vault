@@ -415,6 +415,12 @@ cases are often labeled idiopathic in the lecturer's experience.
 ---
 
 
+> [!tip]- Clinical pattern supplement (External: FA CPR)
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Tamponade bedside and CXR cues:** large pericardial effusions produce a "water bottle" cardiac silhouette on CXR, and pulsus paradoxus can be felt as weak pulses on inspiration that return to normal on expiration. *(FA CPR CARDIO p.39)*
+> - **Pleuritis discriminator:** isolated pleurisy causes inspiratory chest pain and a pleural friction rub responsive to NSAIDs, but the ECG remains normal (unlike acute pericarditis). *(FA CPR CARDIO p.19)*
+
 ## Mnemonics
 
 > Added from external reference libraries (First Aid 2023, GuruPrep); not part of the lecture. Trust the lecture where they differ. Full lists: [[Cardiovascular - Mnemonics]].

@@ -77,6 +77,11 @@ Primary CNS tumors divide by origin into neural tube (gliomas, glioneuronal, neu
 - Craniopharyngioma vs. CNS germ cell tumors: Craniopharyngioma (suprasellar, partly cystic, from **Rathke pouch** remnants) mirrors odontogenic **ameloblastoma** histologically (palisaded periphery, stellate reticulum, keratin pearls, marginal brain invasion). Germ cell tumors (young patients, higher Asian incidence, midline pineal/3rd ventricle/hypothalamus from arrested yolk-sac migration) include **germinoma** (polygonal flat-sided cells, clear cytoplasm, **PLAP+ / OCT3/4+**, **exquisitely radiosensitive/curable**), teratoma (all 3 germ layers; rare monodermal ovarian ependymoma), choriocarcinoma (hemorrhagic, **β-hCG+**), yolk sac tumor (**AFP+**, Schiller-Duval bodies), and embryonal carcinoma (OCT3/4+, CD30+).
 - Brain metastases: Most common CNS tumors nationally (**lung > breast > kidney > melanoma > colorectal**); immune evasion lets circulating tumor cells establish an immunosuppressive CNS niche. Classically **multiple, sharply demarcated** nodules (vs. imperceptibly infiltrating gliomas); **melanoma** shows disproportionate CNS tropism and black hemorrhagic gross appearance, while breast cancer classically drives leptomeningeal carcinomatosis.
 
+> [!tip]- Clinical pattern supplement (External: FA Cases)
+> Added from external study material (First Aid Cases), not part of the lecture. Trust the lecture where they differ.
+>
+> - **Metastases and NF2 cues:** hematogenous brain metastases most often arise from lung, breast, melanoma, renal cell carcinoma, and GI primaries and typically localize supratentorially. NF2 results from mutation of the merlin gene on chromosome 22 (cytoskeletal contact inhibition). *(FA Cases Neuro p.57, p.73)*
+
 ## Navigation
 
 - [[Neuro-Psych/Neuro-Psych Hub|Neuro-Psych Hub]]

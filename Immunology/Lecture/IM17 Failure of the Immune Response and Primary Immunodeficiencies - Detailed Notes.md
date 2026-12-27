@@ -152,6 +152,13 @@ Without functional helper T cells, B cells cannot undergo T-dependent class swit
 
 ---
 
+> [!tip]- Clinical pattern supplement (External: FA CPR)
+> Added from external study material (First Aid Clinical Pattern Recognition), not part of the lecture. Trust the lecture where they differ.
+>
+> - **CGD screening assays and catalase mechanism:** diagnosis uses an abnormal **dihydrorhodamine (DHR)** flow cytometry assay (reduced green fluorescence) or negative **nitroblue tetrazolium (NBT)** dye reduction test. Catalase-negative organisms supply their own H2O2 that CGD neutrophils can still convert to HOCl, whereas catalase-positive organisms degrade their own H2O2. *(FA CPR IM p.13-14)*
+> - **Chédiak-Higashi clinical cues:** giant granules in granulocytes and platelets also cause primary hemostasis bleeding defects, peripheral neuropathy, pancytopenia, and risk of **hemophagocytic lymphohistiocytosis (HLH)**. *(FA CPR IM p.15)*
+> - **Terminal complement (C5-C9) prevention:** recurrent *Neisseria* infections (*N. meningitidis*, *N. gonorrhoeae*) warrant **meningococcal vaccination** alongside acute antibiotic treatment. *(FA CPR IM p.15-16)*
+
 ## Navigation
 
 - [[Immunology/Immunology Hub|Immunology Hub]]
