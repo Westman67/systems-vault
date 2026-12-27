@@ -78,3 +78,17 @@ Because patients rarely volunteer sexual complaints despite major quality-of-lif
 - [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
 - [[Neuro-Psych/Study Material/Conditions/Comparator/Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes|Auditory, Vestibular, Neuro-Ophthalmology, and Autonomic-Bladder Syndromes]]
 - [[Neuro-Psych/Study Material/Drugs/Neurodegenerative, Headache, and Sleep Pharmacotherapy|Neurodegenerative, Headache, and Sleep Pharmacotherapy]]
+
+## Lecture visuals
+
+![[Neuro-Psych/Other/Media/NP2.21/Bladder dysfunction after spinal cord injury - Lecture Source.webp|720]]
+*LBB21 Bladder Control and Sexual Dysfunction.pdf, PDF p. 24 · Bladder dysfunction after spinal cord injury*
+
+![[Neuro-Psych/Other/Media/NP2.21/Supraspinal control of continence - Lecture Source.webp|720]]
+*LBB21 Bladder Control and Sexual Dysfunction.pdf, PDF p. 12 · Supraspinal control of continence*
+
+![[Neuro-Psych/Other/Media/NP2.21/Autonomic innervation of the urinary tract - Lecture Source.webp|720]]
+*LBB21 Bladder Control and Sexual Dysfunction.pdf, PDF p. 9 · Autonomic innervation of the urinary tract*
+
+![[Neuro-Psych/Other/Media/NP2.21/Autonomic dysreflexia - Lecture Source.webp|720]]
+*LBB21 Bladder Control and Sexual Dysfunction.pdf, PDF p. 25 · Autonomic dysreflexia*

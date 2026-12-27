@@ -126,3 +126,11 @@ cssclasses:
 - [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Lectures in One Minute|Heme-Onc - Lectures in One Minute]]
 - [[Heme-Onc/Study Material/Study Guide/Heme-Onc - Comprehensive Study Guide|Heme-Onc - Comprehensive Study Guide]]
 - [[Heme-Onc/Study Material/Conditions/Comparator/Anemias and Bone Marrow Failure Syndromes|Condition Comparator: Anemias & BMF]]
+
+## Lecture visuals
+
+![[Heme-Onc/Other/Media/H3/Iron handling and iron deficiency - Lecture Source.webp|720]]
+*!3:4 Anemia I:II .pdf, PDF p. 9 · Iron handling and iron deficiency*
+
+![[Heme-Onc/Other/Media/H3/Microcytic anemia lecture examples - Lecture Source.webp|720]]
+*!3:4 Anemia I:II .pdf, PDF p. 26 · Microcytic anemia lecture examples*

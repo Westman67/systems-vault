@@ -82,3 +82,11 @@ How you deliver the FND diagnosis is therapeutic in itself. Deliver a definitive
 - Study Guides: [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Lectures in One Minute|Neuro-Psych - Lectures in One Minute]] · [[Neuro-Psych/Study Material/Study Guide/Neuro-Psych - Comprehensive Study Guide|Neuro-Psych - Comprehensive Study Guide]]
 - Related Lecture: [[Neuro-Psych/Lecture/NP2.16 Functional Neurologic Disorders I - Detailed Notes|NP2.16 — Functional Neurologic Disorders I]]
 - Comparators & Integration: [[Neuro-Psych/Study Material/Conditions/Comparator/Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies|Psychotic Disorders, Functional Neurologic Disorders, and Psychiatric Emergencies]] · [[Neuro-Psych/Study Material/Integration/From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology|From Mood, Psychosis, or Trauma Timeline to DSM-5-TR Diagnosis and Psychopharmacology]]
+
+## Lecture visuals
+
+![[Neuro-Psych/Other/Media/NP2.28/Functional neurologic symptoms - Lecture Source.webp|720]]
+*LBB28 Functional Neurologic Disorders II.pdf, PDF p. 21 · Functional neurologic symptoms*
+
+![[Neuro-Psych/Other/Media/NP2.28/Hoover sign demonstration - Lecture Source.webp|720]]
+*LBB28 Functional Neurologic Disorders II.pdf, PDF p. 18 · Hoover sign demonstration*

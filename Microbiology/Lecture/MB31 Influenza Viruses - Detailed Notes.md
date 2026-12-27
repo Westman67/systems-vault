@@ -115,3 +115,14 @@ Annual vaccination is recommended for **everyone `≥6 months`** (`40–60%` eff
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+![[Microbiology/Other/Media/MB31/Influenza immune response and clinical findings - Lecture Source.webp|720]]
+*ID&HD 86 - Influenza Viruses .pdf, PDF p. 20 · Influenza immune response and clinical findings*
+
+![[Microbiology/Other/Media/MB31/Influenza replication and hemagglutinin - Lecture Source.webp|720]]
+*ID&HD 86 - Influenza Viruses .pdf, PDF p. 15 · Influenza replication and hemagglutinin*
+
+![[Microbiology/Other/Media/MB31/Influenza antigenic variability - Lecture Source.webp|720]]
+*ID&HD 86 - Influenza Viruses .pdf, PDF p. 9 · Influenza antigenic variability*

@@ -103,3 +103,14 @@ Classify every genital sore by **number, pain, purulence, edge quality, and lymp
 - [[Microbiology/Study Material/Study Guide/Microbiology - Comprehensive Study Guide|Comprehensive Study Guide]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Emphasized Exam Content|Emphasized Exam Content]]
 - [[Microbiology/Study Material/Study Guide/Microbiology - Lectures in One Minute|Lectures in One Minute]]
+
+## Lecture visuals
+
+![[Microbiology/Other/Media/MB25/Chancroid clinical images - Lecture Source.webp|720]]
+*ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion .pdf, PDF p. 41 · Chancroid clinical images*
+
+![[Microbiology/Other/Media/MB25/Primary syphilis clinical images - Lecture Source.webp|720]]
+*ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion .pdf, PDF p. 40 · Primary syphilis clinical images*
+
+![[Microbiology/Other/Media/MB25/Secondary syphilis clinical images - Lecture Source.webp|720]]
+*ID&HD 76 - Sexually Transmitted Infections - Clinical Discussion .pdf, PDF p. 38 · Secondary syphilis clinical images*
